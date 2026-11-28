@@ -58,11 +58,13 @@ die ursprüngliche Analyse und Planung (Entscheidungen aus Abschnitt 9 siehe 0.2
   4. Rechtssätze, Titel, Beschreibung, Querverweise `data/source/vertiefung/<tranche>.json`
      → `node scripts/kg/apply-vertiefung.mjs <spec>` (setzt „vertieft“ erst, wenn alle §§ am Druck geprüft sind; prüft Wortlaut-Anker)
   5. `npm run build`, CQs ergänzen (zu weit gewordene SPARQL-Abfragen älterer CQs schärfen), `npm run check`, commit, push
-- Tranchen: **t1 = Ldr. I 4–10** (44 Rechtssätze), **t2 = Ldr. I 11–20** (48 Rechtssätze, 14 neue Konzepte, CQ 33–38).
-  Vertieft sind damit Ldr. I 1–20, 31, 41–47 (Pilot) – offen: I 21–30, 32–40, 48–71, Bücher II/III, Lehnrecht. Details in der lokalen `TODO.md`.
+- Tranchen: **t1 = Ldr. I 4–10** (44 Rechtssätze), **t2 = I 11–20** (48), **t3 = I 21–30** (42; Art. 26 fehlt nach Lübben
+  in der Hs.), **t4 = I 32–40** (24), **t5 = I 48–59** (49). Zusammen mit dem Pilot sind Ldr. I 1–59 vertieft (117 Konzepte,
+  CQ 1–56). Offen: I 60–71, Bücher II/III, Lehnrecht. Details in der lokalen `TODO.md`.
 - Antworten großer Modelle (gemma3:12b, Stil „erklärend“): Zitatprüfung toleriert Beugung bei Begriffszitaten; Begriffsverweise
-  ohne mitgelieferte Erklärung werden nur markiert. Ergebnis: 30 von 32 Antworten gültig belegt, alle Ablehnungen korrekt
-  (`docs/pilot/eval-gemma3-12b.md`).
+  ohne mitgelieferte Erklärung werden nur markiert. Vergleich auf dem Stand nach t3/t4: gemma3:12b 2/44 verworfen,
+  Ablehnungen 42/44, erwarteter Artikel 35/39; qwen3:14b 4/50 verworfen, 47/50, 35/45 (`docs/pilot/eval-*.md`).
+  gemma3:12b bleibt das große Standardmodell der Startskripte.
 
 ### 0.4 Nächste Schritte (nach Freigabe)
 
