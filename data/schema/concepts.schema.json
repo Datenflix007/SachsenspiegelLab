@@ -23,6 +23,7 @@
           "formen_original": { "type": "array", "items": { "type": "string" } },
           "definition": { "$ref": "article.schema.json#/$defs/feld" },
           "broader": { "type": "array", "items": { "type": "string", "pattern": "^(rolle|begriff):[a-z0-9-]+$" } },
+          "related": { "type": "array", "items": { "type": "string", "pattern": "^(rolle|begriff):[a-z0-9-]+$" } },
           "drw": { "type": ["string", "null"], "format": "uri" },
           "provenienz": { "$ref": "article.schema.json#/$defs/provenienz" },
           "hinweis": { "type": "string" }

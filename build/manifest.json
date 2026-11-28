@@ -1,0 +1,53 @@
+{
+  "name": "SachsenspiegelLab – Wissensgraph",
+  "version": "1.a52dbd99cef2",
+  "quelle": "A. Lübben (Hg.), Der Sachsenspiegel, Landrecht und Lehnrecht, nach dem Oldenburger Codex picturatus von 1336, Oldenburg 1879 (OCR, gemeinfrei)",
+  "lizenzHinweis": "Editionstext gemeinfrei; Übersetzungen, Rechtssätze und Beschreibungen: KI-Entwürfe des SachsenspiegelLab, sofern nicht als geprüft markiert.",
+  "counts": {
+    "articles": 11,
+    "paragraphs": 20,
+    "rechtssaetze": 66,
+    "concepts": 57,
+    "chunks": 86,
+    "triples": 4329
+  },
+  "embedding": {
+    "model": "Xenova/multilingual-e5-small",
+    "dtype": "q8",
+    "pooling": "mean",
+    "normalize": true,
+    "dim": 384,
+    "queryPrefix": "query: ",
+    "passagePrefix": "passage: ",
+    "transformersJs": "4.3.2",
+    "storage": "int8 (round(v*127)), zeilenweise, je Vektor neu normieren",
+    "count": 86,
+    "file": "embeddings.bin"
+  },
+  "files": {
+    "graph.ttl": {
+      "sha256": "aeb6721481d14cc50cf1a29c4657f8ad595dffb36044cc0147fcfba91b4f4a53",
+      "bytes": 181211
+    },
+    "graph.jsonld": {
+      "sha256": "c1ca21ac2d8e36e083a5b91cc055d7081df0ee154973fd4a8ad6b5f5948e3426",
+      "bytes": 174489
+    },
+    "kg.json": {
+      "sha256": "3d6736deec301edabe428c4df91f7561c63a36c9a8238370bf4b2bea6669cf3e",
+      "bytes": 133766
+    },
+    "cq-questions.json": {
+      "sha256": "20f24d930d23f80e8bb8acf3619ecd3592e6504d2280fe87df7a460a0bd706d1",
+      "bytes": 5416
+    },
+    "search-index.json": {
+      "sha256": "de7872b95757b41b343af718a154485ad5e718e1e5c701bec77d665a070ac9a7",
+      "bytes": 90527
+    },
+    "embeddings.bin": {
+      "sha256": "df25e2c7fac13e5d40332ac175f4e8f28ddd9237fbc056996ca06eb35825a741",
+      "bytes": 33024
+    }
+  }
+}

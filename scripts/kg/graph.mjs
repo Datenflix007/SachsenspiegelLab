@@ -42,7 +42,9 @@ export async function buildStore({ withOntology = true } = {}) {
   const concepts = await loadConcepts();
   const store = new Store();
   for (const { doc } of articles) store.addQuads(await toQuads(doc, ctx));
-  store.addQuads(await toQuads(concepts, ctx));
+  // _info nicht mitgeben: sonst würde „konzepte“ (@graph) zu einem benannten Graphen
+  const { _info, ...conceptGraph } = concepts;
+  store.addQuads(await toQuads(conceptGraph, ctx));
   derive(store, articles);
   if (withOntology) {
     const ttl = await readFile(p("data/ontology.ttl"), "utf8");
