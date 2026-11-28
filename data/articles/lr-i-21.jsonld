@@ -2,29 +2,52 @@
   "@context": "../context.jsonld",
   "id": "lr-i-21",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 21,
   "zitierform": "Ldr. I 21",
   "status": "ki-entwurf",
   "ueberschrift_original": null,
   "titel_modern": {
-    "text": "Leibzucht der Frau",
+    "text": "Leibzucht der Frau: Bestellung, Schutz und Verwirkung",
     "provenienz": "ki-entwurf"
   },
   "beschreibung_modern": {
-    "text": "Die Leibzucht ist die zentrale Witwenversorgung am Grundbesitz.",
+    "text": "Frauen kann mit Zustimmung der Erben Eigen auf Lebenszeit (Leibzucht) gegeben werden, im Gericht, wo das Eigen liegt. Niemand kann ihnen die Leibzucht brechen, außer sie verwirken sie selbst, etwa durch Abholzen von Obstbäumen oder Vertreiben der zugehörigen Leute, und machen es nicht fristgerecht wieder gut. Auch bei rechtmäßiger Scheidung behält die Frau ihre Leibzucht.",
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:leibzucht",
+      "begriff:eigen",
+      "begriff:gewere",
+      "begriff:auflassung"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:frau",
+      "rolle:ehefrau",
+      "rolle:erbe",
+      "rolle:ehemann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-20",
+      "art": "inhaltlich",
+      "grund": "Morgengabe und Rechte der Witwe",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-31",
+      "art": "inhaltlich",
+      "grund": "Gut der Ehegatten",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-i-21-s1",
@@ -50,21 +73,66 @@
       "text_ocr": "Men mot ok wol vrowen eghen gheuen to eren liue, wo iunk se sin, mit eruen ghelof, in den richte dar dat eghen leghet in ieweliker stede, wo dar koninghes ban si.",
       "text_original": {
         "text": "Men mot ok wol vrowen eghen gheuen to eren liue, wo iunk se sin, mit eruen ghelof, in den richte dar dat eghen leghet in ieweliker stede, wo dar koninghes ban si.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dar dat eghen",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 20",
+          "hinweis": "„dat“ kursiv; Lübben Fn. 2: fehlt Hs."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "koninghes ban",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 20",
+          "hinweis": "„es“ kursiv (Besserung Lübbens); Lübben Fn. 3: Hs. koningh."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Man darf Frauen, wie jung sie auch sind, mit Zustimmung der Erben Eigen auf Lebenszeit geben, und zwar in dem Gericht, in dem das Eigen liegt, an jeder Stätte, an der Königsbann gilt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-21-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Man darf Frauen, wie jung sie auch sind, mit Zustimmung der Erben Eigen auf Lebenszeit geben, im Gericht, in dem das Eigen liegt.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "Frauen mit Zustimmung der Erben Eigen auf Lebenszeit geben",
+          "objekt": "Eigen",
+          "objekt_rolle": "rolle:frau",
+          "bedingung": "mit Zustimmung der Erben, im Gericht, wo das Eigen liegt, an einer Stätte mit Königsbann",
+          "ausnahme": null,
+          "wortlaut": "Men mot ok wol vrowen eghen gheuen to eren liue, wo iunk se sin, mit eruen ghelof",
+          "beleg": "lr-i-21 § 1",
+          "begriffe": [
+            "begriff:leibzucht",
+            "begriff:eigen",
+            "begriff:auflassung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-21-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. I 21 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "IIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: V"
+      },
       "luebben": {
         "seite": "20",
         "zeile": 21,
@@ -82,15 +150,114 @@
       },
       "text_ocr": "Liftucht ne kan den urowen nin man braken, neweder naboren erue noch niinan uppc den dat göd besterft, se ne verwerket suluen, so dat se ouetbome uphowe eder lüde wise uan den göde, de dar to boren sin, eder to weleker wis se ere liftught ut eren weren lat, se ne wederdot binnen eren rechten deghedincghen, also se dar vmme schaldighet wirf, dar mach se sc mede vorlesen. Wirt dan en man uan sinen wiuc mit rechte schedeu, se behalt doch ere liftucht, de he er geuen heuet an sinen eghenen.",
       "text_original": {
-        "text": "Liftucht ne kan den urowen nin man braken, neweder naboren erue noch niinan uppc den dat göd besterft, se ne verwerket suluen, so dat se ouetbome uphowe eder lüde wise uan den göde, de dar to boren sin, eder to weleker wis se ere liftught ut eren weren lat, se ne wederdot binnen eren rechten deghedincghen, also se dar vmme schaldighet wirf, dar mach se sc mede vorlesen. Wirt dan en man uan sinen wiuc mit rechte schedeu, se behalt doch ere liftucht, de he er geuen heuet an sinen eghenen.",
-        "provenienz": "quelle"
+        "text": "Liftucht ne kan den urowen nin man braken, neweder naboren erue noch niman uppe den dat göd besterft, se ne verwerket suluen, so dat se ouetbome uphowe eder lude wise uan den göde, de dar to boren sin, eder to weleker wis se ere liftught ut eren weren lat, se ne wederdot binnen eren rechten deghedincghen, also se dar vmme schuldighet wirt, dar mach se se mede vorlesen. Wirt dan en man uan sinen wiue mit rechte scheden, se behalt doch ere liftucht, de he er geuen heuet an sinen eghenen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "noch niinan uppc den",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "noch niman uppe den",
+          "beleg_druck": "Druckbild Lübben S. 20"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eder lüde wise",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eder lude wise",
+          "beleg_druck": "Druckbild Lübben S. 20"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "schaldighet wirf, dar mach se sc mede",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schuldighet wirt, dar mach se se mede",
+          "beleg_druck": "Druckbild Lübben S. 20"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uan sinen wiuc mit rechte schedeu",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uan sinen wiue mit rechte scheden",
+          "beleg_druck": "Druckbild Lübben S. 20"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Die Leibzucht kann den Frauen niemand brechen, weder der nachgeborene Erbe noch sonst jemand, auf den das Gut fällt, es sei denn, sie verwirkt sie selbst: indem sie Obstbäume aushaut oder Leute, die zum Gut gehören, davon vertreibt, oder auf welche Weise auch immer sie ihre Leibzucht aus ihrer Gewere lässt. Macht sie das nicht binnen ihrer rechten Gerichtsfristen wieder gut, sobald sie deswegen beschuldigt wird, so kann sie die Leibzucht dadurch verlieren. Wird ein Mann von seiner Frau mit Recht geschieden, so behält sie dennoch ihre Leibzucht, die er ihr an seinem Eigen gegeben hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-21-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Die Leibzucht kann den Frauen niemand brechen, weder der nachgeborene Erbe noch ein anderer, an den das Gut fällt.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "darf_nicht",
+          "handlung": "der Frau ihre Leibzucht brechen",
+          "objekt": null,
+          "objekt_rolle": "rolle:frau",
+          "bedingung": null,
+          "ausnahme": "außer sie verwirkt sie selbst",
+          "wortlaut": "Liftucht ne kan den urowen nin man braken, neweder naboren erue noch niman uppe den dat göd besterft",
+          "beleg": "lr-i-21 § 2",
+          "begriffe": [
+            "begriff:leibzucht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-21-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Haut die Frau Obstbäume um, vertreibt sie zugehörige Leute oder lässt sie die Leibzucht sonst aus ihrer Gewere und macht es nach der Beschuldigung nicht in den rechten Fristen wieder gut, kann sie die Leibzucht verlieren.",
+          "adressat": "rolle:frau",
+          "modalitaet": "wird",
+          "handlung": "die Leibzucht verlieren, wenn sie sie verwirkt und nicht fristgerecht wiedergutmacht",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn sie die Leibzucht verwirkt und nicht in den rechten Gerichtsfristen wiedergutmacht",
+          "ausnahme": null,
+          "wortlaut": "se ne wederdot binnen eren rechten deghedincghen, also se dar vmme schuldighet wirt, dar mach se se mede vorlesen",
+          "beleg": "lr-i-21 § 2",
+          "begriffe": [
+            "begriff:leibzucht",
+            "begriff:gewere"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-21-s2-r3",
+          "typ": "Rechtssatz",
+          "satz": "Wird ein Mann von seiner Frau mit Recht geschieden, behält sie dennoch die Leibzucht, die er ihr an seinem Eigen gegeben hat.",
+          "adressat": "rolle:ehefrau",
+          "modalitaet": "wird",
+          "handlung": "ihre Leibzucht auch nach rechtmäßiger Scheidung behalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "bei rechtmäßiger Scheidung",
+          "ausnahme": null,
+          "wortlaut": "se behalt doch ere liftucht, de he er geuen heuet an sinen eghenen",
+          "beleg": "lr-i-21 § 2",
+          "begriffe": [
+            "begriff:leibzucht",
+            "begriff:eigen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

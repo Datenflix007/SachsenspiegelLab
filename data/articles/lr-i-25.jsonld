@@ -2,36 +2,69 @@
   "@context": "../context.jsonld",
   "id": "lr-i-25",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 25,
   "zitierform": "Ldr. I 25",
   "status": "ki-entwurf",
   "ueberschrift_original": null,
   "titel_modern": {
-    "text": "Geistliche, Mönche und Erbrecht",
+    "text": "Priester, Mönche und Klostereintritt: Folgen für Erbe, Landrecht und Lehen",
     "provenienz": "ki-entwurf"
   },
   "beschreibung_modern": {
-    "text": "Der Klostereintritt wirkt wie ein bürgerlicher Tod im Recht der Laien.",
+    "text": "Der Priester teilt mit den Brüdern, der Mönch nicht. Ein unmündig ins Kloster gegebenes Kind darf vor der Mündigkeit austreten und behält Land- und Lehnrecht. Wer mündig eintritt, verliert beide und seine Lehen werden frei, auch wenn er binnen eines Jahres austritt. Tritt er ohne Willen seiner Ehefrau ein und fordert sie ihn zurück, behält er das Landrecht, nicht aber das Lehen. Die fahrende Habe eines verstorbenen oder ins Kloster gegebenen Kindes geht an seine Erben.",
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:erbe",
+      "begriff:lehen",
+      "begriff:lehnrecht",
+      "begriff:heerschild",
+      "begriff:muendigkeit",
+      "begriff:fahrende-habe",
+      "begriff:zeugenbeweis"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:priester",
+      "rolle:moench",
+      "rolle:kind",
+      "rolle:mann",
+      "rolle:ehefrau",
+      "rolle:bruder",
+      "rolle:erbe"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-5",
+      "art": "inhaltlich",
+      "grund": "Erbrecht des Priesters",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-3",
+      "art": "inhaltlich",
+      "grund": "Heerschild",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-i-25-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. I 25 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "22",
         "zeile": 26,
@@ -50,21 +83,73 @@
       "text_ocr": "De pape delt mit den brodere unde nicht mit den moneke.",
       "text_original": {
         "text": "De pape delt mit den brodere unde nicht mit den moneke.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "De pape delt",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 22",
+          "hinweis": "Lübben Fn. 3: Die Initiale D fehlt."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Priester teilt mit den Brüdern, der Mönch dagegen nicht.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-25-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Priester teilt mit den Brüdern, der Mönch dagegen nicht.",
+          "adressat": "rolle:priester",
+          "modalitaet": "wird",
+          "handlung": "mit den Brüdern teilen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De pape delt mit den brodere unde nicht mit den moneke",
+          "beleg": "lr-i-25 § 1",
+          "begriffe": [
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-25-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Der Mönch teilt nicht mit den Brüdern.",
+          "adressat": "rolle:moench",
+          "modalitaet": "darf_nicht",
+          "handlung": "mit den Brüdern am Erbe teilen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "unde nicht mit den moneke",
+          "beleg": "lr-i-25 § 1",
+          "begriffe": [
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-25-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. I 25 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "22",
         "zeile": 27,
@@ -83,21 +168,56 @@
       "text_ocr": "Moneket men en kint binnen sinen iaren, dat mot wol binnen sinen iaren utvaren unde behalt lenrecht unde lantrecht.",
       "text_original": {
         "text": "Moneket men en kint binnen sinen iaren, dat mot wol binnen sinen iaren utvaren unde behalt lenrecht unde lantrecht.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "iaren utvaren",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 22",
+          "hinweis": "Lübben Fn. 4: Hs. vt- utvaren (‚vt‘ am Zeilenschluss, ‚utvaren‘ am Anfang der nächsten)."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wird ein Kind als Unmündiger zum Mönch gemacht, so darf es noch vor seiner Mündigkeit austreten und behält Lehnrecht und Landrecht.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-25-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wird ein Kind unmündig ins Kloster gegeben, darf es vor seiner Mündigkeit austreten und behält Lehnrecht und Landrecht.",
+          "adressat": "rolle:kind",
+          "modalitaet": "darf",
+          "handlung": "als unmündig ins Kloster Gegebenes vor der Mündigkeit austreten und Land- und Lehnrecht behalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn es unmündig ins Kloster gegeben wurde",
+          "ausnahme": null,
+          "wortlaut": "dat mot wol binnen sinen iaren utvaren unde behalt lenrecht unde lantrecht",
+          "beleg": "lr-i-25 § 2",
+          "begriffe": [
+            "begriff:muendigkeit",
+            "begriff:lehnrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-25-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. I 25 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "22",
         "zeile": 29,
@@ -115,16 +235,60 @@
       },
       "text_ocr": "Begift sie auer en j| man, de to sinen iaren comen is, he heuet sie uan lantrechte unde uan lenrechte gheleget unde sine len sin ledieb, wante he den herescbilt heuet uppe gheuen, ersten men des tügh hebbe an den moniken, dar he begheuen was, eder in seuen mannen siner ghenoten, de ene in den leuende hebbe£ ghesen, alne uare he ut in enen iare, alse grawer monike recht is.",
       "text_original": {
-        "text": "Begift sie auer en j| man, de to sinen iaren comen is, he heuet sie uan lantrechte unde uan lenrechte gheleget unde sine len sin ledieb, wante he den herescbilt heuet uppe gheuen, ersten men des tügh hebbe an den moniken, dar he begheuen was, eder in seuen mannen siner ghenoten, de ene in den leuende hebbe£ ghesen, alne uare he ut in enen iare, alse grawer monike recht is.",
-        "provenienz": "quelle"
+        "text": "Begift sic auer en man, de to sinen iaren comen is, he heuet sic uan lantrechte unde uan lenrechte gheleget unde sine len sin ledich, wante he den hereschilt heuet uppe gheuen, ersten men des tügh hebbe an den moniken, dar he begheuen was, eder in seuen mannen siner ghenoten, de ene in den leuende hebbet ghesen, alne uare he ut in enen iare, alse grawer monike recht is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "en j| man",
-          "lesung": "en man",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
+          "ocr": "Begift sie auer en j| man",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Begift sic auer en man",
+          "beleg_druck": "Druckbild Lübben S. 22–23",
+          "hinweis": "Im Druck „en ‖ (f. 20) man“ (Blattwechsel der Hs.)."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "he heuet sie uan",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he heuet sic uan",
+          "beleg_druck": "Druckbild Lübben S. 22–23"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sine len sin ledieb, wante he den herescbilt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sine len sin ledich, wante he den hereschilt",
+          "beleg_druck": "Druckbild Lübben S. 22–23"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "in den leuende hebbe£ ghesen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "in den leuende hebbet ghesen",
+          "beleg_druck": "Druckbild Lübben S. 22–23",
+          "hinweis": "„t“ kursiv (Besserung Lübbens); Lübben Fn. 1 (S. 23): Hs. hebbe."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "alne uare he ut",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 22–23",
+          "hinweis": "„he“ kursiv; Lübben Fn. 2: fehlt Hs."
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
           "provenienz": "ki-entwurf"
         }
       ],
@@ -132,14 +296,40 @@
         "text": "Tritt aber ein Mann ins Kloster ein, der mündig ist, so hat er sich des Landrechts und des Lehnrechts entäußert, und seine Lehen werden frei, weil er den Heerschild aufgegeben hat – sofern man dafür Zeugnis hat von den Mönchen, bei denen er eingetreten ist, oder von sieben Männern seines Standes, die ihn im Ordensleben gesehen haben –, auch wenn er innerhalb eines Jahres wieder austritt, wie es das Recht der grauen Mönche ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-25-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Tritt ein mündiger Mann ins Kloster ein, hat er sich des Landrechts und Lehnrechts begeben und seine Lehen werden frei, weil er den Heerschild aufgegeben hat – auch wenn er binnen eines Jahres wieder austritt.",
+          "adressat": "rolle:moench",
+          "modalitaet": "wird",
+          "handlung": "durch Klostereintritt als Mündiger Land- und Lehnrecht verlieren",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn das Zeugnis der Mönche oder von sieben Standesgenossen vorliegt",
+          "ausnahme": null,
+          "wortlaut": "he heuet sic uan lantrechte unde uan lenrechte gheleget unde sine len sin ledich",
+          "beleg": "lr-i-25 § 3",
+          "begriffe": [
+            "begriff:lehen",
+            "begriff:lehnrecht",
+            "begriff:heerschild",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-25-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Ldr. I 25 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "23",
         "zeile": 3,
@@ -157,15 +347,78 @@
       },
       "text_ocr": "Heuet auer he sie begheuen ane sines echten wiues willen, vnde uorderet se ene to senetrechte ut den leuende, sin lantreclit heuet he behalden vnde nicht sin len, dar he afghestan is, wente en mau mot wol sinen hereschilt neder legghen ane sines wiues ghelof.",
       "text_original": {
-        "text": "Heuet auer he sie begheuen ane sines echten wiues willen, vnde uorderet se ene to senetrechte ut den leuende, sin lantreclit heuet he behalden vnde nicht sin len, dar he afghestan is, wente en mau mot wol sinen hereschilt neder legghen ane sines wiues ghelof.",
-        "provenienz": "quelle"
+        "text": "Heuet auer he sic begheuen ane sines echten wiues willen, vnde uorderet se ene to senetrechte ut den leuende, sin lantrecht heuet he behalden vnde nicht sin len, dar he afghestan is, wente en man mot wol sinen hereschilt neder legghen ane sines wiues ghelof.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Heuet auer he sie begheuen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Heuet auer he sic begheuen",
+          "beleg_druck": "Druckbild Lübben S. 23"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sin lantreclit heuet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sin lantrecht heuet",
+          "beleg_druck": "Druckbild Lübben S. 23"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wente en mau mot",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wente en man mot",
+          "beleg_druck": "Druckbild Lübben S. 23"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Ist er aber ohne den Willen seiner Ehefrau eingetreten und fordert sie ihn nach Sendrecht aus dem Ordensleben zurück, so hat er sein Landrecht behalten, nicht aber sein Lehen, auf das er verzichtet hat; denn ein Mann darf seinen Heerschild auch ohne Zustimmung seiner Frau niederlegen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-25-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Ist ein Mann ohne den Willen seiner Ehefrau ins Kloster gegangen und fordert sie ihn nach Sendrecht zurück, behält er sein Landrecht, nicht aber sein Lehen.",
+          "adressat": "rolle:ehefrau",
+          "modalitaet": "darf",
+          "handlung": "den ohne ihren Willen eingetretenen Mann nach Sendrecht aus dem Kloster zurückfordern",
+          "objekt": null,
+          "objekt_rolle": "rolle:ehemann",
+          "bedingung": "wenn er ohne ihren Willen eingetreten ist",
+          "ausnahme": null,
+          "wortlaut": "vnde uorderet se ene to senetrechte ut den leuende, sin lantrecht heuet he behalden vnde nicht sin len",
+          "beleg": "lr-i-25 § 4",
+          "begriffe": [
+            "begriff:lehen"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-25-s4-r2",
+          "typ": "Rechtssatz",
+          "satz": "Ein Mann darf seinen Heerschild auch ohne Zustimmung seiner Frau niederlegen.",
+          "adressat": "rolle:mann",
+          "modalitaet": "darf",
+          "handlung": "den Heerschild ohne Zustimmung der Ehefrau niederlegen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "en man mot wol sinen hereschilt neder legghen ane sines wiues ghelof",
+          "beleg": "lr-i-25 § 4",
+          "begriffe": [
+            "begriff:heerschild"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-25-s5",
@@ -190,15 +443,63 @@
       },
       "text_ocr": "Streft en kint eder begift » men it binnen sinen iaren, swe sine varende haue under eme heuet, de sal se antworden den genen, uppe den se irsteruen moghte na sinen dode, se ne si mit sinen willen uordan.",
       "text_original": {
-        "text": "Streft en kint eder begift » men it binnen sinen iaren, swe sine varende haue under eme heuet, de sal se antworden den genen, uppe den se irsteruen moghte na sinen dode, se ne si mit sinen willen uordan.",
-        "provenienz": "quelle"
+        "text": "Streft en kint eder begift men it binnen sinen iaren, swe sine varende haue under eme heuet, de sal se antworden den genen, uppe den se irsteruen moghte na sinen dode, se ne si mit sinen willen uordan.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eder begift » men it",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eder begift men it",
+          "beleg_druck": "Druckbild Lübben S. 23"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "irsteruen moghte",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 23",
+          "hinweis": "Lübben Fn. 3: Hs. moghten."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mit sinen willen uordan.",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 23",
+          "hinweis": "Lübben Fn. 4: Art. 26 fehlt in der Hs. wie in sehr vielen anderen."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Stirbt ein Kind oder wird es in seiner Unmündigkeit ins Kloster gegeben, so soll derjenige, der seine fahrende Habe in Verwahrung hat, sie denen herausgeben, auf die sie nach seinem Tod vererben würde, es sei denn, sie ist mit seinem Willen verbraucht worden.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-25-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Stirbt ein Kind oder wird es unmündig ins Kloster gegeben, muss der, der seine fahrende Habe hat, sie denen herausgeben, die sie nach seinem Tod erben würden.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "die fahrende Habe eines verstorbenen oder ins Kloster gegebenen Kindes an dessen Erben herausgeben",
+          "objekt": null,
+          "objekt_rolle": "rolle:erbe",
+          "bedingung": null,
+          "ausnahme": "außer sie ist mit dem Willen des Kindes verbraucht",
+          "wortlaut": "swe sine varende haue under eme heuet, de sal se antworden den genen, uppe den se irsteruen moghte na sinen dode",
+          "beleg": "lr-i-25 § 5",
+          "begriffe": [
+            "begriff:fahrende-habe",
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

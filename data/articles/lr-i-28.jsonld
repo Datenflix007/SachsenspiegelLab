@@ -2,36 +2,58 @@
   "@context": "../context.jsonld",
   "id": "lr-i-28",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 28,
   "zitierform": "Ldr. I 28",
   "status": "ki-entwurf",
   "ueberschrift_original": null,
   "titel_modern": {
-    "text": "Erbloses Gut",
+    "text": "Erbloses Gut fällt nach Jahr und Tag an den Richter",
     "provenienz": "ki-entwurf"
   },
   "beschreibung_modern": {
-    "text": "Fiskalisches Heimfallrecht mit Schutzfrist für abwesende Erben.",
+    "text": "Fällt Heergewäte, Erbe oder Gerade erblos an, wird es nach dem Dreißigsten dem Richter oder Fronboten übergeben. Der Richter verwahrt es Jahr und Tag und nimmt es dann für sich, außer der Erbe ist gefangen oder im Dienst des Reiches oder Gottes außer Landes – dann muss er warten. Das gilt für fahrende Habe.",
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:erbloses-gut",
+      "begriff:dreissigster",
+      "begriff:fahrende-habe",
+      "begriff:heergewaete",
+      "begriff:gerade",
+      "begriff:erbe"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:richter",
+      "rolle:fronbote",
+      "rolle:erbe"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-27",
+      "art": "inhaltlich",
+      "grund": "Erbfolge bei Erbe, Gerade und Heergewäte",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-i-28-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. I 28 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "23",
         "zeile": 18,
@@ -49,15 +71,107 @@
       },
       "text_ocr": "So wat sodanes dinghes eruelos irsterft, herwede, erue eder rade, dat sal men antwerden den richtere eder des uronen boden, ofte het eschet, na den dritlighesten. Dat sal de richtere halden iar unde dagh vnuordan, unde Warden, ofte sie ieman dar to the na rechte. Sunt keret de richtere in sine nut, it ne si, dat de erue vanghen si eder in des rikes denest eder in godes denest buten lande. So mot he sin Warden mith den erue, alwent he weder come, wente he ne can sich an sinen erue de wile nicht uorsumen. Dit is gheredet uan uarender haue.",
       "text_original": {
-        "text": "So wat sodanes dinghes eruelos irsterft, herwede, erue eder rade, dat sal men antwerden den richtere eder des uronen boden, ofte het eschet, na den dritlighesten. Dat sal de richtere halden iar unde dagh vnuordan, unde Warden, ofte sie ieman dar to the na rechte. Sunt keret de richtere in sine nut, it ne si, dat de erue vanghen si eder in des rikes denest eder in godes denest buten lande. So mot he sin Warden mith den erue, alwent he weder come, wente he ne can sich an sinen erue de wile nicht uorsumen. Dit is gheredet uan uarender haue.",
-        "provenienz": "quelle"
+        "text": "So wat sodanes dinghes eruelos irsterft, herwede, erue eder rade, dat sal men antwerden den richtere eder des uronen boden, ofte het eschet, na den drittighesten. Dat sal de richtere halden iar unde dagh vnuordan, unde warden, ofte sic ieman dar to the na rechte. Sunt keret de richtere in sine nut, it ne si, dat de erue vanghen si eder in des rikes denest eder in godes denest buten lande. So mot he sin warden mith den erue, alwent he weder come, wente he ne can sich an sinen erue de wile nicht uorsumen. Dit is gheredet uan uarender haue.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "na den dritlighesten",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "na den drittighesten",
+          "beleg_druck": "Druckbild Lübben S. 23"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "unde Warden, ofte sie ieman",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde warden, ofte sic ieman",
+          "beleg_druck": "Druckbild Lübben S. 23"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sin Warden mith",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sin warden mith",
+          "beleg_druck": "Druckbild Lübben S. 23"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Dit is gheredet",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 23",
+          "hinweis": "Im Druck „Dit is ‖ (f. 21) gheredet“ (Blattwechsel der Hs.)."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Was von solchen Dingen ohne Erben anfällt, Heergewäte, Erbe oder Gerade, das soll man nach dem Dreißigsten dem Richter oder dem Fronboten übergeben, wenn er es fordert. Der Richter soll es Jahr und Tag unverbraucht aufbewahren und abwarten, ob jemand es mit Recht beansprucht. Danach wendet der Richter es zu seinem Nutzen, es sei denn, der Erbe ist gefangen oder im Dienst des Reiches oder in Gottes Dienst außer Landes. Dann muss er mit dem Erbe warten, bis er zurückkommt, denn in dieser Zeit kann er sein Erbe nicht versäumen. Dies gilt für fahrende Habe.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-28-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Erbloses Heergewäte, Erbe oder Gerade muss man nach dem Dreißigsten dem Richter oder dem Fronboten übergeben, wenn er es fordert.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "erbloses Gut nach dem Dreißigsten dem Richter oder Fronboten übergeben",
+          "objekt": null,
+          "objekt_rolle": "rolle:richter",
+          "bedingung": "wenn er es fordert, nach dem Dreißigsten",
+          "ausnahme": null,
+          "wortlaut": "dat sal men antwerden den richtere eder des uronen boden, ofte het eschet, na den drittighesten",
+          "beleg": "lr-i-28 § 1",
+          "begriffe": [
+            "begriff:erbloses-gut",
+            "begriff:dreissigster"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-28-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Der Richter muss es Jahr und Tag unverbraucht verwahren und abwarten, ob jemand es mit Recht beansprucht.",
+          "adressat": "rolle:richter",
+          "modalitaet": "muss",
+          "handlung": "erbloses Gut Jahr und Tag unverbraucht verwahren",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Dat sal de richtere halden iar unde dagh vnuordan",
+          "beleg": "lr-i-28 § 1",
+          "begriffe": [
+            "begriff:erbloses-gut"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-28-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Danach wendet der Richter es zu seinem Nutzen.",
+          "adressat": "rolle:richter",
+          "modalitaet": "darf",
+          "handlung": "erbloses Gut nach Jahr und Tag für sich nehmen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "außer der Erbe ist gefangen oder im Dienst des Reiches oder Gottes außer Landes; dann muss er bis zu dessen Rückkehr warten",
+          "wortlaut": "Sunt keret de richtere in sine nut",
+          "beleg": "lr-i-28 § 1",
+          "begriffe": [
+            "begriff:erbloses-gut",
+            "begriff:fahrende-habe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

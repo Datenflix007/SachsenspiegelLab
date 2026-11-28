@@ -2,36 +2,69 @@
   "@context": "../context.jsonld",
   "id": "lr-i-24",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 24,
   "zitierform": "Ldr. I 24",
   "status": "ki-entwurf",
   "ueberschrift_original": null,
   "titel_modern": {
-    "text": "Morgengabe und Gerade",
+    "text": "Morgengabe, Musteil und Gerade: was der Witwe zusteht",
     "provenienz": "ki-entwurf"
   },
   "beschreibung_modern": {
-    "text": "Der Geradekatalog ist eine wichtige Quelle für Sachkultur und weibliche Lebenswelt im 13. Jahrhundert.",
+    "text": "Nach dem Heergewäte nimmt die Witwe ihre Morgengabe (Feldpferde, Rinder, Ziegen und Schweine auf der Weide, Zäune und Bauholz); Mastschweine gehören zum Musteil. Zur Gerade gehören u. a. Schafe, Gänse, Kisten, Bettzeug, Tücher, Becken, Leuchter, Frauenkleider, Schmuck, Psalter und Andachtsbücher sowie kleine Kleinode; ungeschnittenes Tuch und unverarbeitetes Gold und Silber nicht. Alles Übrige gehört zum Erbe.",
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:morgengabe",
+      "begriff:musteil",
+      "begriff:gerade",
+      "begriff:erbe",
+      "begriff:heergewaete"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:witwe",
+      "rolle:frau",
+      "rolle:erbe"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-20",
+      "art": "inhaltlich",
+      "grund": "Morgengabe",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-22",
+      "art": "inhaltlich",
+      "grund": "Heergewäte und Musteil",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-27",
+      "art": "inhaltlich",
+      "grund": "Vererbung der Gerade",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-i-24-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. I 24 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "22",
         "zeile": 10,
@@ -49,15 +82,45 @@
       },
       "text_ocr": "Na den herwede sal dat wif nemen ere morgengaue, dar höret to alle ueltperde, rindere, tzeghen vnde swin, de uor den herden gat, tunete unde timber.",
       "text_original": {
-        "text": "Na den herwede sal dat wif nemen ere morgengaue, dar höret to alle ueltperde, rindere, tzeghen vnde swin, de uor den herden gat, tunete unde timber.",
-        "provenienz": "quelle"
+        "text": "Na den herwede sal dat wif nemen ere morgengaue, dar horet to alle ueltperde, rindere, tzeghen vnde swin, de uor den herden gat, tunete unde timber.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dar höret to alle",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dar horet to alle",
+          "beleg_druck": "Druckbild Lübben S. 22"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Nach dem Heergewäte soll die Frau ihre Morgengabe nehmen; dazu gehören alle Feldpferde, Rinder, Ziegen und Schweine, die mit dem Hirten auf die Weide gehen, außerdem Zäune und Bauholz.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-24-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Nach dem Heergewäte nimmt die Frau ihre Morgengabe; dazu gehören alle Feldpferde, Rinder, Ziegen und Schweine, die mit dem Hirten gehen, Zäune und Bauholz.",
+          "adressat": "rolle:witwe",
+          "modalitaet": "darf",
+          "handlung": "nach dem Heergewäte ihre Morgengabe nehmen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Na den herwede sal dat wif nemen ere morgengaue, dar horet to alle ueltperde, rindere, tzeghen vnde swin",
+          "beleg": "lr-i-24 § 1",
+          "begriffe": [
+            "begriff:morgengabe",
+            "begriff:heergewaete"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-24-s2",
@@ -82,15 +145,52 @@
       },
       "text_ocr": "Mesteswin boret auer to der müsdele.",
       "text_original": {
-        "text": "Mesteswin boret auer to der müsdele.",
-        "provenienz": "quelle"
+        "text": "Mesteswin horet auer to der müsdele.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Mesteswin boret auer",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Mesteswin horet auer",
+          "beleg_druck": "Druckbild Lübben S. 22"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Mastschweine gehören aber zum Musteil.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-24-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Mastschweine gehören zum Musteil.",
+          "adressat": "rolle:witwe",
+          "modalitaet": "ist",
+          "handlung": "Mastschweine als Teil des Musteils erhalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Mesteswin horet auer to der müsdele",
+          "beleg": "lr-i-24 § 2",
+          "begriffe": [
+            "begriff:musteil"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-24-s3",
@@ -116,15 +216,112 @@
       },
       "text_ocr": "So nimpt se al dat to der rade bort, dat sunt alle schap, gense, kisten mit upghehauenen leden, al garn, bedde, polen, kussene, lilakene, dischlakene, dwelen, badelakene, beckene, luchtere, lin unde wiflike cledere, vingherne, armgolt, tzapel, saltere und alle boke, de to godes deneste höret, de urowen pleget to lesende, zedelen, laden, teppete, vmmehanghe, rucghelaken unde al ghebende. Dit hört to der vrowen rade. Noch is manigb clenode, dat dar in bort, al ne nome ic is sunderliken nicht, alse bürste, schere, speyghele; al laken unghesneden to urowen clede, golt noch suluer unghewroght ne bort den vrowen night. Wat bouen dit benomede dingb is, dat hört al to den erue.",
       "text_original": {
-        "text": "So nimpt se al dat to der rade bort, dat sunt alle schap, gense, kisten mit upghehauenen leden, al garn, bedde, polen, kussene, lilakene, dischlakene, dwelen, badelakene, beckene, luchtere, lin unde wiflike cledere, vingherne, armgolt, tzapel, saltere und alle boke, de to godes deneste höret, de urowen pleget to lesende, zedelen, laden, teppete, vmmehanghe, rucghelaken unde al ghebende. Dit hört to der vrowen rade. Noch is manigb clenode, dat dar in bort, al ne nome ic is sunderliken nicht, alse bürste, schere, speyghele; al laken unghesneden to urowen clede, golt noch suluer unghewroght ne bort den vrowen night. Wat bouen dit benomede dingb is, dat hört al to den erue.",
-        "provenienz": "quelle"
+        "text": "So nimpt se al dat to der rade hort, dat sunt alle schap, gense, kisten mit upghehauenen leden, al garn, bedde, polen, kussene, lilakene, dischlakene, dwelen, badelakene, beckene, luchtere, lin unde wiflike cledere, vingherne, armgolt, tzapel, saltere und alle boke, de to godes deneste horet, de urowen pleget to lesende, zedelen, laden, teppete, vmmehanghe, rucghelaken unde al ghebende. Dit hort to der vrowen rade. Noch is manigh clenode, dat dar in hort, al ne nome ic is sunderliken nicht, alse burste, schere, speyghele; al laken unghesneden to urowen clede, golt noch suluer unghewroght ne hort den vrowen night. Wat bouen dit benomede dingh is, dat hort al to den erue.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "to der rade bort, dat sunt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "to der rade hort, dat sunt",
+          "beleg_druck": "Druckbild Lübben S. 22"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lilakene, dischlakene",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 22",
+          "hinweis": "Im Druck „lilakene, ‖ (f. 19b) disch-lakene“ (Blattwechsel der Hs.)."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "to godes deneste höret",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "to godes deneste horet",
+          "beleg_druck": "Druckbild Lübben S. 22"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Dit hört to der vrowen rade. Noch is manigb clenode, dat dar in bort",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Dit hort to der vrowen rade. Noch is manigh clenode, dat dar in hort",
+          "beleg_druck": "Druckbild Lübben S. 22"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "alse bürste",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "alse burste",
+          "beleg_druck": "Druckbild Lübben S. 22"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ne bort den vrowen night",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ne hort den vrowen night",
+          "beleg_druck": "Druckbild Lübben S. 22"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "benomede dingb is, dat hört al",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "benomede dingh is, dat hort al",
+          "beleg_druck": "Druckbild Lübben S. 22"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Dann nimmt sie alles, was zur Gerade gehört: alle Schafe, Gänse, Kisten mit aufklappbarem Deckel, alles Garn, Betten, Pfühle, Kissen, Leintücher, Tischtücher, Handtücher, Badetücher, Becken, Leuchter, Leinen und Frauenkleider, Fingerringe, Armreifen, Kopfschmuck, Psalter und alle Bücher für den Gottesdienst, in denen Frauen zu lesen pflegen, Sessel, Truhen, Teppiche, Wandbehänge, Rücklaken und allen Kopfputz. Das gehört zur Gerade der Frau. Dazu gehört noch manches Kleinod, auch wenn ich es nicht eigens nenne, wie Bürsten, Scheren und Spiegel. Ungeschnittenes Tuch für Frauenkleider sowie unverarbeitetes Gold und Silber gehören dagegen nicht den Frauen. Was über diese genannten Dinge hinausgeht, gehört alles zum Erbe.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-24-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Die Frau nimmt alles, was zur Gerade gehört: Schafe, Gänse, Kisten mit aufklappbarem Deckel, Garn, Betten, Kissen, Tücher, Becken, Leuchter, Leinen, Frauenkleider, Ringe, Armgold, Kopfschmuck, Psalter und Andachtsbücher, Sessel, Truhen, Teppiche, Wandbehänge und Kopfputz.",
+          "adressat": "rolle:witwe",
+          "modalitaet": "darf",
+          "handlung": "alles nehmen, was zur Gerade gehört",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "So nimpt se al dat to der rade hort",
+          "beleg": "lr-i-24 § 3",
+          "begriffe": [
+            "begriff:gerade"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-24-s3-r2",
+          "typ": "Rechtssatz",
+          "satz": "Ungeschnittenes Tuch sowie unverarbeitetes Gold und Silber gehören nicht den Frauen; was über die genannten Dinge hinausgeht, gehört zum Erbe.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "ist",
+          "handlung": "alles über die genannten Geradestücke Hinausgehende erhalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wat bouen dit benomede dingh is, dat hort al to den erue",
+          "beleg": "lr-i-24 § 3",
+          "begriffe": [
+            "begriff:gerade",
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-24-s4",
@@ -149,15 +346,50 @@
       },
       "text_ocr": "Wat des auer utestunt bi des doden mannes Huq, dat lose he, ofte he wille, den it to regbte boren sal.",
       "text_original": {
-        "text": "Wat des auer utestunt bi des doden mannes Huq, dat lose he, ofte he wille, den it to regbte boren sal.",
-        "provenienz": "quelle"
+        "text": "Wat des auer utestunt bi des doden mannes liue, dat lose he, ofte he wille, den it to reghte horen sal.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "des doden mannes Huq",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "des doden mannes liue",
+          "beleg_druck": "Druckbild Lübben S. 22"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "to regbte boren sal",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "to reghte horen sal",
+          "beleg_druck": "Druckbild Lübben S. 22"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Was davon aber schon zu Lebzeiten des verstorbenen Mannes verpfändet war, das mag auslösen, wem es von Rechts wegen zusteht, wenn er will.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-24-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Was davon zu Lebzeiten des verstorbenen Mannes verpfändet war, darf auslösen, wem es von Rechts wegen zusteht, wenn er will.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "darf",
+          "handlung": "zu Lebzeiten des Mannes Verpfändetes auslösen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "dat lose he, ofte he wille, den it to reghte horen sal",
+          "beleg": "lr-i-24 § 4",
+          "begriffe": [],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

@@ -2,29 +2,43 @@
   "@context": "../context.jsonld",
   "id": "lr-i-29",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 29,
   "zitierform": "Ldr. I 29",
   "status": "ki-entwurf",
   "ueberschrift_original": null,
   "titel_modern": {
-    "text": "Verschweigung bei Grundbesitz",
+    "text": "Verschweigung von Eigen und Hufen",
     "provenienz": "ki-entwurf"
   },
   "beschreibung_modern": {
-    "text": "Früher Ansatz von Verjährung bzw. Rechtsverlust durch Untätigkeit.",
+    "text": "Der Sachse verliert sein Recht an Eigen und Hufen durch Schweigen erst nach dreißig Jahren und Jahr und Tag. Das Reich und der Schwabe können ihr Erbe nie verschweigen, solange sie es bezeugen können.",
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:verschweigung",
+      "begriff:eigen",
+      "begriff:erbe"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:sachse",
+      "rolle:schwabe"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-19",
+      "art": "inhaltlich",
+      "grund": "Schwäbisches Erbrecht",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-i-29-s1",
@@ -49,15 +63,81 @@
       },
       "text_ocr": "An eghene unde an höue magh sie de sasse uorswighen binnen drittigh iaren unde iar unde daghe und er nicht. Dat rike unde de swaue ne moghen sie nimmer uorswighen an eren erue, de wile se dat ghetughen moghen.",
       "text_original": {
-        "text": "An eghene unde an höue magh sie de sasse uorswighen binnen drittigh iaren unde iar unde daghe und er nicht. Dat rike unde de swaue ne moghen sie nimmer uorswighen an eren erue, de wile se dat ghetughen moghen.",
-        "provenienz": "quelle"
+        "text": "An eghene unde an höue magh sic de sasse uorswighen binnen drittigh iaren unde iar unde daghe und er nicht. Dat rike unde de swaue ne moghen sic nimmer uorswighen an eren erue, de wile se dat ghetughen moghen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "magh sie de sasse",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "magh sic de sasse",
+          "beleg_druck": "Druckbild Lübben S. 23"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "moghen sie nimmer",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "moghen sic nimmer",
+          "beleg_druck": "Druckbild Lübben S. 23"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "An Eigen und an Hufen kann der Sachse sein Recht binnen dreißig Jahren und Jahr und Tag durch Schweigen verlieren, nicht früher. Das Reich und der Schwabe können ihr Erbe niemals durch Schweigen verlieren, solange sie es bezeugen können.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-29-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "An Eigen und Hufen kann der Sachse sein Recht binnen dreißig Jahren und Jahr und Tag durch Schweigen verlieren, nicht früher.",
+          "adressat": "rolle:sachse",
+          "modalitaet": "wird",
+          "handlung": "sein Recht an Eigen und Hufen nach dreißig Jahren und Jahr und Tag verschweigen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "An eghene unde an höue magh sic de sasse uorswighen binnen drittigh iaren unde iar unde daghe und er nicht",
+          "beleg": "lr-i-29 § 1",
+          "begriffe": [
+            "begriff:verschweigung",
+            "begriff:eigen"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-29-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Das Reich und der Schwabe können ihr Erbe niemals verschweigen, solange sie es bezeugen können.",
+          "adressat": "rolle:schwabe",
+          "modalitaet": "darf_nicht",
+          "handlung": "sein Erbe durch Schweigen verlieren",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "solange sie es bezeugen können",
+          "ausnahme": null,
+          "wortlaut": "Dat rike unde de swaue ne moghen sic nimmer uorswighen an eren erue, de wile se dat ghetughen moghen",
+          "beleg": "lr-i-29 § 1",
+          "begriffe": [
+            "begriff:verschweigung",
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf",
+          "hinweis": "„darf nicht“ hier im Sinne von „kann nicht verlieren“."
+        }
+      ]
     }
   ]
 }

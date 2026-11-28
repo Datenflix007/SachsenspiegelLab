@@ -34,9 +34,15 @@ _:b0_b6 ssp:provenienz ssp:ki-entwurf.
 _:b0_b7 a ssp:Feld;
     rdf:value "Heerschildordnung";
     ssp:provenienz ssp:ki-entwurf.
-_:b100_b0 ssp:provenienz ssp:ki-entwurf.
+_:b100_b0 ssp:betrifft begriff:eigen, begriff:erbe, begriff:verschweigung;
+    ssp:provenienz ssp:ki-entwurf.
 _:b100_b1 a ssp:Feld;
-    rdf:value "Früher Ansatz von Verjährung bzw. Rechtsverlust durch Untätigkeit.";
+    rdf:value "Der Sachse verliert sein Recht an Eigen und Hufen durch Schweigen erst nach dreißig Jahren und Jahr und Tag. Das Reich und der Schwabe können ihr Erbe nie verschweigen, solange sie es bezeugen können.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b100_b10 ssp:betrifft rolle:sachse, rolle:schwabe;
+    ssp:provenienz ssp:ki-entwurf.
+_:b100_b11 a ssp:Feld;
+    rdf:value "Verschweigung von Eigen und Hufen";
     ssp:provenienz ssp:ki-entwurf.
 _:b100_b2 ssp:handschriftSeite 31;
     ssp:zuordnung "estimate-lines".
@@ -48,16 +54,35 @@ _:b100_b3 a ssp:Fundstelle;
     ssp:luebbenSeite "23";
     ssp:luebbenZeile 27;
     ssp:methode "hocr-abgleich".
-_:b100_b4 a ssp:Feld;
-    rdf:value "An eghene unde an höue magh sie de sasse uorswighen binnen drittigh iaren unde iar unde daghe und er nicht. Dat rike unde de swaue ne moghen sie nimmer uorswighen an eren erue, de wile se dat ghetughen moghen.";
-    ssp:provenienz ssp:quelle.
-_:b100_b5 a ssp:Feld;
+_:b100_b4 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 23";
+    ssp:lesung "magh sic de sasse";
+    ssp:ocrForm "magh sie de sasse";
+    ssp:provenienz ssp:ki-entwurf.
+_:b100_b5 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 23";
+    ssp:lesung "moghen sic nimmer";
+    ssp:ocrForm "moghen sie nimmer";
+    ssp:provenienz ssp:ki-entwurf.
+_:b100_b6 a ssp:OcrHinweis;
+    ssp:art "zeichen";
+    ssp:hinweis "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.";
+    ssp:ocrForm "ö";
+    ssp:provenienz ssp:ki-entwurf.
+_:b100_b7 a ssp:Feld;
+    rdf:value "An eghene unde an höue magh sic de sasse uorswighen binnen drittigh iaren unde iar unde daghe und er nicht. Dat rike unde de swaue ne moghen sic nimmer uorswighen an eren erue, de wile se dat ghetughen moghen.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b100_b8 a ssp:Feld;
     rdf:value "An Eigen und an Hufen kann der Sachse sein Recht binnen dreißig Jahren und Jahr und Tag durch Schweigen verlieren, nicht früher. Das Reich und der Schwabe können ihr Erbe niemals durch Schweigen verlieren, solange sie es bezeugen können.";
     ssp:provenienz ssp:ki-entwurf.
-_:b100_b6 ssp:provenienz ssp:ki-entwurf.
-_:b100_b7 a ssp:Feld;
-    rdf:value "Verschweigung bei Grundbesitz";
-    ssp:provenienz ssp:ki-entwurf.
+_:b100_b9 a ssp:Querverweis;
+    ssp:art "inhaltlich";
+    ssp:grund "Schwäbisches Erbrecht";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:ziel id:lr-i-19.
 _:b101_b0 ssp:betrifft begriff:ebenbuertigkeit, begriff:erbe, begriff:heerschild, begriff:lehnrecht, begriff:sippe;
     ssp:provenienz ssp:ki-entwurf.
 _:b101_b1 a ssp:Feld;
@@ -256,13 +281,23 @@ _:b101_b9 a ssp:OcrHinweis;
     ssp:lesung "abraham";
     ssp:ocrForm "abrabam";
     ssp:provenienz ssp:ki-entwurf.
-_:b102_b0 ssp:provenienz ssp:ki-entwurf.
+_:b102_b0 ssp:betrifft begriff:erbe;
+    ssp:provenienz ssp:ki-entwurf.
 _:b102_b1 a ssp:Feld;
-    rdf:value "Territorialprinzip statt Personalprinzip im Erbrecht.";
+    rdf:value "Wer ins Land Sachsen zugezogen ist, empfängt Erbe nach dem Recht des Landes, nicht nach seinem eigenen, ob Bayer, Schwabe oder Franke.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b102_b10 ssp:betrifft rolle:erbe, rolle:zugezogener;
+    ssp:provenienz ssp:ki-entwurf.
+_:b102_b11 a ssp:Feld;
+    rdf:value "Erbrecht Zugezogener nach dem Recht des Landes";
     ssp:provenienz ssp:ki-entwurf.
 _:b102_b2 ssp:handschriftSeite 31;
     ssp:zuordnung "estimate-lines".
-_:b102_b3 a ssp:Fundstelle;
+_:b102_b3 a ssp:Feld;
+    rdf:value "XXVI";
+    ssp:hinweis "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b102_b4 a ssp:Fundstelle;
     ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n52/mode/1up>;
     ssp:digitalisatBlatt 53;
     ssp:luebbenBisSeite "23";
@@ -270,16 +305,30 @@ _:b102_b3 a ssp:Fundstelle;
     ssp:luebbenSeite "23";
     ssp:luebbenZeile 31;
     ssp:methode "hocr-abgleich".
-_:b102_b4 a ssp:Feld;
-    rdf:value "lewelich incomen man entfeyd erue in den lande to sassen na des Landes rechte, nicht na des mannes, he si beyer, swaue eder uranke.";
-    ssp:provenienz ssp:quelle.
-_:b102_b5 a ssp:Feld;
+_:b102_b5 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 23";
+    ssp:lesung "Iewelich incomen";
+    ssp:ocrForm "lewelich incomen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b102_b6 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 23";
+    ssp:lesung "na des landes rechte";
+    ssp:ocrForm "na des Landes rechte";
+    ssp:provenienz ssp:ki-entwurf.
+_:b102_b7 a ssp:Feld;
+    rdf:value "Iewelich incomen man entfeyd erue in den lande to sassen na des landes rechte, nicht na des mannes, he si beyer, swaue eder uranke.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b102_b8 a ssp:Feld;
     rdf:value "Jeder Zugezogene empfängt Erbe im Land Sachsen nach dem Recht des Landes und nicht nach dem seiner Person, sei er Bayer, Schwabe oder Franke.";
     ssp:provenienz ssp:ki-entwurf.
-_:b102_b6 ssp:provenienz ssp:ki-entwurf.
-_:b102_b7 a ssp:Feld;
-    rdf:value "Erbrecht Zugezogener";
-    ssp:provenienz ssp:ki-entwurf.
+_:b102_b9 a ssp:Querverweis;
+    ssp:art "inhaltlich";
+    ssp:grund "Schwäbisches Recht";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:ziel id:lr-i-19.
 _:b103_b0 ssp:betrifft begriff:eigen, begriff:erbe, begriff:fahrende-habe, begriff:gerade, begriff:gewere, begriff:verfuegung, begriff:vormundschaft;
     ssp:provenienz ssp:ki-entwurf.
 _:b103_b1 a ssp:Feld;
@@ -14943,6 +14992,24 @@ _:b313_b89 a ssp:Feld;
 _:b313_b9 a ssp:Feld;
     rdf:value "Der Vormund, der einer Person von Rechts wegen zusteht (Ehemann, nächster ebenbürtiger Schwertmage), im Unterschied zum vom Gericht bestellten.";
     ssp:provenienz ssp:ki-entwurf.
+_:b313_b90 a ssp:Feld;
+    rdf:value "Hausgesinde und gedungene Knechte des Verstorbenen; nach Ldr. I 22 § 2 erhalten sie zuerst ihren verdienten Lohn aus dem Erbe und Unterhalt bis zum Dreißigsten.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b313_b91 a ssp:Feld;
+    rdf:value "Ordensmann; nach Ldr. I 25 teilt der Mönch nicht mit den Brüdern, und wer mündig ins Kloster eintritt, verliert Landrecht und Lehnrecht.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b313_b92 a ssp:Feld;
+    rdf:value "Wer von außerhalb ins Land Sachsen gekommen ist (Bayer, Schwabe, Franke); er erbt nach dem Recht des Landes, nicht nach seinem eigenen (Ldr. I 30).";
+    ssp:provenienz ssp:ki-entwurf.
+_:b313_b93 a ssp:Feld;
+    rdf:value "Der dreißigste Tag nach dem Tod (mit der Totenfeier); bis dahin bleibt die Witwe im Gut, danach werden Musteil, Heergewäte und Gerade abgewickelt (Ldr. I 20, 22, 28).";
+    ssp:provenienz ssp:ki-entwurf.
+_:b313_b94 a ssp:Feld;
+    rdf:value "Nachlass ohne Erben; wird nach dem Dreißigsten dem Richter übergeben, der ihn Jahr und Tag verwahrt und dann für sich nimmt, außer der Erbe ist gefangen oder im Reichs- oder Gottesdienst außer Landes (Ldr. I 28).";
+    ssp:provenienz ssp:ki-entwurf.
+_:b313_b95 a ssp:Feld;
+    rdf:value "Verlust eines Rechts durch langes Schweigen; nach Ldr. I 29 beim Sachsen an Eigen und Hufen erst nach dreißig Jahren und Jahr und Tag, beim Reich und beim Schwaben nie, solange sie es bezeugen können.";
+    ssp:provenienz ssp:ki-entwurf.
 _:b31_b0 ssp:provenienz ssp:ki-entwurf.
 _:b31_b1 a ssp:Feld;
     rdf:value "Schutz des Zwischenherrn in der Lehnskette.";
@@ -21039,16 +21106,72 @@ _:b92_b9 a ssp:Fundstelle;
     ssp:luebbenSeite "19";
     ssp:luebbenZeile 27;
     ssp:methode "hocr-abgleich".
-_:b93_b0 ssp:provenienz ssp:ki-entwurf.
+_:b93_b0 ssp:betrifft begriff:auflassung, begriff:eigen, begriff:gewere, begriff:leibzucht;
+    ssp:provenienz ssp:ki-entwurf.
 _:b93_b1 a ssp:Feld;
-    rdf:value "Die Leibzucht ist die zentrale Witwenversorgung am Grundbesitz.";
+    rdf:value "Frauen kann mit Zustimmung der Erben Eigen auf Lebenszeit (Leibzucht) gegeben werden, im Gericht, wo das Eigen liegt. Niemand kann ihnen die Leibzucht brechen, außer sie verwirken sie selbst, etwa durch Abholzen von Obstbäumen oder Vertreiben der zugehörigen Leute, und machen es nicht fristgerecht wieder gut. Auch bei rechtmäßiger Scheidung behält die Frau ihre Leibzucht.";
     ssp:provenienz ssp:ki-entwurf.
-_:b93_b10 ssp:provenienz ssp:ki-entwurf.
-_:b93_b11 a ssp:Feld;
-    rdf:value "Leibzucht der Frau";
+_:b93_b10 a ssp:Fundstelle;
+    ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n47/mode/1up>;
+    ssp:digitalisatBlatt 48;
+    ssp:luebbenBisSeite "20";
+    ssp:luebbenBisZeile 29;
+    ssp:luebbenSeite "20";
+    ssp:luebbenZeile 21;
+    ssp:methode "hocr-abgleich".
+_:b93_b11 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 20";
+    ssp:lesung "noch niman uppe den";
+    ssp:ocrForm "noch niinan uppc den";
     ssp:provenienz ssp:ki-entwurf.
+_:b93_b12 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 20";
+    ssp:lesung "eder lude wise";
+    ssp:ocrForm "eder lüde wise";
+    ssp:provenienz ssp:ki-entwurf.
+_:b93_b13 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 20";
+    ssp:lesung "schuldighet wirt, dar mach se se mede";
+    ssp:ocrForm "schaldighet wirf, dar mach se sc mede";
+    ssp:provenienz ssp:ki-entwurf.
+_:b93_b14 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 20";
+    ssp:lesung "uan sinen wiue mit rechte scheden";
+    ssp:ocrForm "uan sinen wiuc mit rechte schedeu";
+    ssp:provenienz ssp:ki-entwurf.
+_:b93_b15 a ssp:OcrHinweis;
+    ssp:art "zeichen";
+    ssp:hinweis "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.";
+    ssp:ocrForm "ö";
+    ssp:provenienz ssp:ki-entwurf.
+_:b93_b16 a ssp:Feld;
+    rdf:value "Liftucht ne kan den urowen nin man braken, neweder naboren erue noch niman uppe den dat göd besterft, se ne verwerket suluen, so dat se ouetbome uphowe eder lude wise uan den göde, de dar to boren sin, eder to weleker wis se ere liftught ut eren weren lat, se ne wederdot binnen eren rechten deghedincghen, also se dar vmme schuldighet wirt, dar mach se se mede vorlesen. Wirt dan en man uan sinen wiue mit rechte scheden, se behalt doch ere liftucht, de he er geuen heuet an sinen eghenen.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b93_b17 a ssp:Feld;
+    rdf:value "Die Leibzucht kann den Frauen niemand brechen, weder der nachgeborene Erbe noch sonst jemand, auf den das Gut fällt, es sei denn, sie verwirkt sie selbst: indem sie Obstbäume aushaut oder Leute, die zum Gut gehören, davon vertreibt, oder auf welche Weise auch immer sie ihre Leibzucht aus ihrer Gewere lässt. Macht sie das nicht binnen ihrer rechten Gerichtsfristen wieder gut, sobald sie deswegen beschuldigt wird, so kann sie die Leibzucht dadurch verlieren. Wird ein Mann von seiner Frau mit Recht geschieden, so behält sie dennoch ihre Leibzucht, die er ihr an seinem Eigen gegeben hat.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b93_b18 a ssp:Querverweis;
+    ssp:art "inhaltlich";
+    ssp:grund "Morgengabe und Rechte der Witwe";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:ziel id:lr-i-20.
+_:b93_b19 a ssp:Querverweis;
+    ssp:art "inhaltlich";
+    ssp:grund "Gut der Ehegatten";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:ziel id:lr-i-31.
 _:b93_b2 ssp:handschriftSeite 27;
     ssp:zuordnung "estimate-lines".
+_:b93_b20 ssp:betrifft rolle:ehefrau, rolle:ehemann, rolle:erbe, rolle:frau;
+    ssp:provenienz ssp:ki-entwurf.
+_:b93_b21 a ssp:Feld;
+    rdf:value "Leibzucht der Frau: Bestellung, Schutz und Verwirkung";
+    ssp:provenienz ssp:ki-entwurf.
 _:b93_b3 a ssp:Fundstelle;
     ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n47/mode/1up>;
     ssp:digitalisatBlatt 48;
@@ -21057,38 +21180,110 @@ _:b93_b3 a ssp:Fundstelle;
     ssp:luebbenSeite "20";
     ssp:luebbenZeile 18;
     ssp:methode "hocr-abgleich".
-_:b93_b4 a ssp:Feld;
+_:b93_b4 a ssp:OcrHinweis;
+    ssp:art "fussnote";
+    ssp:belegDruck "Druckbild Lübben S. 20";
+    ssp:hinweis "„dat“ kursiv; Lübben Fn. 2: fehlt Hs.";
+    ssp:ocrForm "dar dat eghen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b93_b5 a ssp:OcrHinweis;
+    ssp:art "fussnote";
+    ssp:belegDruck "Druckbild Lübben S. 20";
+    ssp:hinweis "„es“ kursiv (Besserung Lübbens); Lübben Fn. 3: Hs. koningh.";
+    ssp:ocrForm "koninghes ban";
+    ssp:provenienz ssp:ki-entwurf.
+_:b93_b6 a ssp:Feld;
     rdf:value "Men mot ok wol vrowen eghen gheuen to eren liue, wo iunk se sin, mit eruen ghelof, in den richte dar dat eghen leghet in ieweliker stede, wo dar koninghes ban si.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
     ssp:provenienz ssp:quelle.
-_:b93_b5 a ssp:Feld;
+_:b93_b7 a ssp:Feld;
     rdf:value "Man darf Frauen, wie jung sie auch sind, mit Zustimmung der Erben Eigen auf Lebenszeit geben, und zwar in dem Gericht, in dem das Eigen liegt, an jeder Stätte, an der Königsbann gilt.";
     ssp:provenienz ssp:ki-entwurf.
-_:b93_b6 ssp:handschriftSeite 27;
+_:b93_b8 ssp:handschriftSeite 27;
     ssp:zuordnung "estimate-lines".
-_:b93_b7 a ssp:Fundstelle;
-    ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n47/mode/1up>;
-    ssp:digitalisatBlatt 48;
-    ssp:luebbenBisSeite "20";
-    ssp:luebbenBisZeile 29;
-    ssp:luebbenSeite "20";
-    ssp:luebbenZeile 21;
-    ssp:methode "hocr-abgleich".
-_:b93_b8 a ssp:Feld;
-    rdf:value "Liftucht ne kan den urowen nin man braken, neweder naboren erue noch niinan uppc den dat göd besterft, se ne verwerket suluen, so dat se ouetbome uphowe eder lüde wise uan den göde, de dar to boren sin, eder to weleker wis se ere liftught ut eren weren lat, se ne wederdot binnen eren rechten deghedincghen, also se dar vmme schaldighet wirf, dar mach se sc mede vorlesen. Wirt dan en man uan sinen wiuc mit rechte schedeu, se behalt doch ere liftucht, de he er geuen heuet an sinen eghenen.";
-    ssp:provenienz ssp:quelle.
 _:b93_b9 a ssp:Feld;
-    rdf:value "Die Leibzucht kann den Frauen niemand brechen, weder der nachgeborene Erbe noch sonst jemand, auf den das Gut fällt, es sei denn, sie verwirkt sie selbst: indem sie Obstbäume aushaut oder Leute, die zum Gut gehören, davon vertreibt, oder auf welche Weise auch immer sie ihre Leibzucht aus ihrer Gewere lässt. Macht sie das nicht binnen ihrer rechten Gerichtsfristen wieder gut, sobald sie deswegen beschuldigt wird, so kann sie die Leibzucht dadurch verlieren. Wird ein Mann von seiner Frau mit Recht geschieden, so behält sie dennoch ihre Leibzucht, die er ihr an seinem Eigen gegeben hat.";
+    rdf:value "IIII";
+    ssp:hinweis "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: V";
     ssp:provenienz ssp:ki-entwurf.
-_:b94_b0 ssp:provenienz ssp:ki-entwurf.
+_:b94_b0 ssp:betrifft begriff:dreissigster, begriff:eid, begriff:heergewaete, begriff:musteil, begriff:unschuldseid;
+    ssp:provenienz ssp:ki-entwurf.
 _:b94_b1 a ssp:Feld;
-    rdf:value "Der Artikel zeigt eine geordnete Reihenfolge bei der Nachlassabwicklung.";
+    rdf:value "Der Erbe darf vor dem Dreißigsten zur Witwe ins Gut kommen, um Verluste zu verhüten; mit seinem Rat richtet die Frau Begräbnis und Dreißigsten aus. Aus dem Erbe wird zuerst das Gesinde entlohnt und bis zum Dreißigsten versorgt. Danach teilt die Frau mit den Erben das Musteil und gibt das Heergewäte heraus (Schwert, bestes Pferd, Harnisch, Heerpfühl); was sie nicht hat, verweigert sie mit Unschuldseid. Mehrere Berechtigte: der Älteste nimmt das Schwert vorweg.";
     ssp:provenienz ssp:ki-entwurf.
-_:b94_b10 a ssp:Feld;
-    rdf:value "Aus dem Erbe soll man zuerst dem Gesinde den verdienten Lohn geben, so wie er ihnen bis zum Tod ihres Herrn zusteht, und man soll sie bis zum Dreißigsten unterhalten, damit sie sich eine neue Stelle suchen können; will der Erbe es aber, so sollen sie weiter dienen und Lohn erhalten. Ist ihnen zu viel Lohn gegeben worden, so müssen sie ihn nicht zurückgeben. Bestreitet man ihnen ihren Lohn für ein Jahr oder ein halbes Jahr, so können sie ihn mit Eid auf die Heiligen behaupten. Wer auf Gnade dient, muss den Erben um Gnade bitten. Stirbt der gedungene Knecht, bevor er seinen versprochenen Lohn verdient hat, so schuldet man seinen Erben nicht mehr Lohn, als er verdient hatte und ihm bis zu seinem Tod zustand.";
+_:b94_b10 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 20–21";
+    ssp:hinweis "„se“ in „alse“ kursiv (Besserung Lübbens); Lübben Fn. 4: Hs. al.";
+    ssp:lesung "ere uordenede lon, alse um";
+    ssp:ocrForm "ere uordenede Ion, als« um";
     ssp:provenienz ssp:ki-entwurf.
-_:b94_b11 ssp:handschriftSeite 28;
+_:b94_b11 a ssp:OcrHinweis;
+    ssp:art "fussnote";
+    ssp:belegDruck "Druckbild Lübben S. 20–21";
+    ssp:hinweis "Lübben Fn. 1 (S. 21): Hs. do do.";
+    ssp:ocrForm "tit, do ere here";
+    ssp:provenienz ssp:ki-entwurf.
+_:b94_b12 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 20–21";
+    ssp:lesung "dat se sic mogen besteden";
+    ssp:ocrForm "dat se sie mögen besteden";
+    ssp:provenienz ssp:ki-entwurf.
+_:b94_b13 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 20–21";
+    ssp:hinweis "Lübben Fn. 2: Richtiger ‚vuldenen unde vul lon‘.";
+    ssp:lesung "se scholen wol denen unde wol lon untfan";
+    ssp:ocrForm "se scbolen wol denen unde wol Ion untfan";
+    ssp:provenienz ssp:ki-entwurf.
+_:b94_b14 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 20–21";
+    ssp:lesung "des ne doruen se nicht weder gheuen";
+    ssp:ocrForm "des ne dornen se niebt weder gbenen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b94_b15 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 20–21";
+    ssp:lesung "uan enen haluen, dat moten se wol uppen hilighen behalden";
+    ssp:ocrForm "uan enen bahren, dat moten se wol uppen hilighen bekalden";
+    ssp:provenienz ssp:ki-entwurf.
+_:b94_b16 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 20–21";
+    ssp:lesung "Swe vppe ghenade denet, de mot den eruen ghenade manen";
+    ssp:ocrForm "Swe vppe gbenade denet, de mot den ernen gbenade manen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b94_b17 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 20–21";
+    ssp:hinweis "Im Druck „was, ‖ (f. 18) men is“ (Blattwechsel der Hs.).";
+    ssp:lesung "er he sin lon uordene, dat eme ghelouet was, men is sinen eruen nicht mer";
+    ssp:ocrForm "er he sin Ion uordene, dat eme gbelouet was, I (f* men is sinen eruen niebt mer";
+    ssp:provenienz ssp:ki-entwurf.
+_:b94_b18 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 20–21";
+    ssp:lesung "to gheuende den alse he uordenet hadde";
+    ssp:ocrForm "to gbeuende den alse be uordenet badde";
+    ssp:provenienz ssp:ki-entwurf.
+_:b94_b19 a ssp:Feld;
+    rdf:value "Van dem erue sal men erst den inghesinne gheuen ere uordenede lon, alse um toboret bet in de tit, do ere here starf, vnde men sal se halden bet to dem drittegesten, dat se sic mogen besteden; wil auer de erue, se scholen wol denen unde wol lon untfan. Is eme to uele lones ghegheuen, des ne doruen se nicht weder gheuen. Beseket men em eres lones uan enen iare eder uan enen haluen, dat moten se wol uppen hilighen behalden. Swe vppe ghenade denet, de mot den eruen ghenade manen. Streft ok de gemedede man, er he sin lon uordene, dat eme ghelouet was, men is sinen eruen nicht mer lones plichtich to gheuende den alse he uordenet hadde und eme borede to der tit, do he starf.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b94_b2 ssp:handschriftSeite 27;
     ssp:zuordnung "estimate-lines".
-_:b94_b12 a ssp:Fundstelle;
+_:b94_b20 a ssp:Feld;
+    rdf:value "Aus dem Erbe soll man zuerst dem Gesinde den verdienten Lohn geben, so wie er ihnen bis zum Tod ihres Herrn zusteht, und man soll sie bis zum Dreißigsten unterhalten, damit sie sich eine neue Stelle suchen können; will der Erbe es aber, so sollen sie weiter dienen und Lohn erhalten. Ist ihnen zu viel Lohn gegeben worden, so müssen sie ihn nicht zurückgeben. Bestreitet man ihnen ihren Lohn für ein Jahr oder ein halbes Jahr, so können sie ihn mit Eid auf die Heiligen behaupten. Wer auf Gnade dient, muss den Erben um Gnade bitten. Stirbt der gedungene Knecht, bevor er seinen versprochenen Lohn verdient hat, so schuldet man seinen Erben nicht mehr Lohn, als er verdient hatte und ihm bis zu seinem Tod zustand.";
+    ssp:hinweis "Lübben (Fn. 2) hält „vuldenen unde vul lon“ für richtiger als „wol denen unde wol lon“.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b94_b21 ssp:handschriftSeite 28;
+    ssp:zuordnung "estimate-lines".
+_:b94_b22 a ssp:Feld;
+    rdf:value "X";
+    ssp:hinweis "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b94_b23 a ssp:Fundstelle;
     ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n50/mode/1up>;
     ssp:digitalisatBlatt 51;
     ssp:luebbenBisSeite "21";
@@ -21096,15 +21291,42 @@ _:b94_b12 a ssp:Fundstelle;
     ssp:luebbenSeite "21";
     ssp:luebbenZeile 11;
     ssp:methode "hocr-abgleich".
-_:b94_b13 a ssp:Feld;
-    rdf:value "Dar na mot de urowe iegben den enien müsdelen alle bouede spise, de na den drittegesten ouerblef in iewelken boue eres mannes, eder war de wtts binnen sinen weren.";
-    ssp:provenienz ssp:quelle.
-_:b94_b14 a ssp:Feld;
+_:b94_b24 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 21";
+    ssp:hinweis "Lübben Fn. 3 (nach „alle“): Hs. alhe.";
+    ssp:lesung "ieghen den eruen müsdelen alle houede spise";
+    ssp:ocrForm "iegben den enien müsdelen alle bouede spise";
+    ssp:provenienz ssp:ki-entwurf.
+_:b94_b25 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 21";
+    ssp:lesung "in iewelken houe eres mannes, eder war de was binnen";
+    ssp:ocrForm "in iewelken boue eres mannes, eder war de wtts binnen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b94_b26 a ssp:OcrHinweis;
+    ssp:art "zeichen";
+    ssp:hinweis "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.";
+    ssp:ocrForm "ü";
+    ssp:provenienz ssp:ki-entwurf.
+_:b94_b27 a ssp:Feld;
+    rdf:value "Dar na mot de urowe ieghen den eruen müsdelen alle houede spise, de na den drittegesten ouerblef in iewelken houe eres mannes, eder war de was binnen sinen weren.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b94_b28 a ssp:Feld;
     rdf:value "Danach muss die Frau mit den Erben alle Hofspeise als Musteil teilen, die nach dem Dreißigsten auf jedem Hof ihres Mannes übrig geblieben ist oder wo sie sich sonst innerhalb seiner Gewere befand.";
     ssp:provenienz ssp:ki-entwurf.
-_:b94_b15 ssp:handschriftSeite 28;
+_:b94_b29 ssp:handschriftSeite 28;
     ssp:zuordnung "estimate-lines".
-_:b94_b16 a ssp:Fundstelle;
+_:b94_b3 a ssp:Feld;
+    rdf:value "VI";
+    ssp:hinweis "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b94_b30 a ssp:Feld;
+    rdf:value "XI";
+    ssp:hinweis "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b94_b31 a ssp:Fundstelle;
     ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n50/mode/1up>;
     ssp:digitalisatBlatt 51;
     ssp:luebbenBisSeite "21";
@@ -21112,35 +21334,53 @@ _:b94_b16 a ssp:Fundstelle;
     ssp:luebbenSeite "21";
     ssp:luebbenZeile 14;
     ssp:methode "hocr-abgleich".
-_:b94_b17 a ssp:Feld;
-    rdf:value "So sal de urowe to berwede gheuen eres mannes swert unde dat beste ors gbesadelet eder pert, dat beste harnascb, dat be badde to enes mannes liue, do he starf an sinen gheweren, enen herepole, dat is en bedde, en küssen, en lilaken, en discblaken, twe beckene unde enen dwelen. Dit is en gbemene herwede to gbeuende unde recht, allen ne settet dar de lüde mer to, dat dar to nicht ne bort Swes dat wif nicht ne heuet deser dinghe, des ne darf se nicht gheuen, ofte se ere vnschult dar to dot, dat ses nicht ne hebbe, vor iewelike schult sunderliken. Swat men auer dar bewisen mach, dar ne mach man noch wif nine unschult uore don.";
-    ssp:provenienz ssp:quelle.
-_:b94_b18 a ssp:Feld;
-    rdf:value "Dann soll die Frau als Heergewäte das Schwert ihres Mannes herausgeben, das beste Ross gesattelt oder das beste Pferd, den besten Harnisch, den er für seinen Leib hatte, als er in seiner Gewere starb, und einen Heerpfühl, das heißt ein Bett, ein Kissen, ein Leintuch, ein Tischtuch, zwei Becken und ein Handtuch. Das ist ein gewöhnliches Heergewäte, das zu geben Recht ist, auch wenn die Leute mehr hinzurechnen, was nicht dazugehört. Hat die Frau einige dieser Dinge nicht, so braucht sie sie nicht zu geben, wenn sie für jede Forderung einzeln ihren Unschuldseid leistet, dass sie es nicht habe. Was man aber nachweisen kann, dagegen kann weder Mann noch Frau einen Unschuldseid leisten.";
+_:b94_b32 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 21";
+    ssp:lesung "to herwede gheuen";
+    ssp:ocrForm "to berwede gheuen";
     ssp:provenienz ssp:ki-entwurf.
-_:b94_b19 ssp:handschriftSeite 28;
-    ssp:zuordnung "estimate-lines".
-_:b94_b2 ssp:handschriftSeite 27;
-    ssp:zuordnung "estimate-lines".
-_:b94_b20 a ssp:Fundstelle;
-    ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n50/mode/1up>;
-    ssp:digitalisatBlatt 51;
-    ssp:luebbenBisSeite "21";
-    ssp:luebbenBisZeile 26;
-    ssp:luebbenSeite "21";
-    ssp:luebbenZeile 24;
-    ssp:methode "hocr-abgleich".
-_:b94_b21 a ssp:Feld;
-    rdf:value "Swar * twe man eder die gheboren sin to enen 4J berwede, de elcleste nimpt dat swert to uoren, dat andre delet se under sik like*";
-    ssp:provenienz ssp:quelle.
-_:b94_b22 a ssp:Feld;
-    rdf:value "Sind zwei oder drei Männer gemeinsam zu einem Heergewäte berechtigt, so nimmt der älteste das Schwert vorweg; das Übrige teilen sie gleichmäßig unter sich.";
+_:b94_b33 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 21";
+    ssp:lesung "ors ghesadelet";
+    ssp:ocrForm "ors gbesadelet";
     ssp:provenienz ssp:ki-entwurf.
-_:b94_b23 ssp:provenienz ssp:ki-entwurf.
-_:b94_b24 a ssp:Feld;
-    rdf:value "Abwicklung des Nachlasses; Heergewäte";
+_:b94_b34 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 21";
+    ssp:lesung "dat beste harnasch, dat he hadde";
+    ssp:ocrForm "dat beste harnascb, dat be badde";
     ssp:provenienz ssp:ki-entwurf.
-_:b94_b3 a ssp:Fundstelle;
+_:b94_b35 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 21";
+    ssp:lesung "en kussen, en lilaken, en dischlaken";
+    ssp:ocrForm "en küssen, en lilaken, en discblaken";
+    ssp:provenienz ssp:ki-entwurf.
+_:b94_b36 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 21";
+    ssp:lesung "en ghemene herwede to gheuende";
+    ssp:ocrForm "en gbemene herwede to gbeuende";
+    ssp:provenienz ssp:ki-entwurf.
+_:b94_b37 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 21";
+    ssp:lesung "de lude mer to, dat dar to nicht ne hort. Swes";
+    ssp:ocrForm "de lüde mer to, dat dar to nicht ne bort Swes";
+    ssp:provenienz ssp:ki-entwurf.
+_:b94_b38 a ssp:OcrHinweis;
+    ssp:art "fussnote";
+    ssp:belegDruck "Druckbild Lübben S. 21";
+    ssp:hinweis "Im Druck „se ‖ (f. 18b) nicht“ (Blattwechsel der Hs.).";
+    ssp:ocrForm "des ne darf se nicht gheuen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b94_b39 a ssp:Feld;
+    rdf:value "So sal de urowe to herwede gheuen eres mannes swert unde dat beste ors ghesadelet eder pert, dat beste harnasch, dat he hadde to enes mannes liue, do he starf an sinen gheweren, enen herepole, dat is en bedde, en kussen, en lilaken, en dischlaken, twe beckene unde enen dwelen. Dit is en ghemene herwede to gheuende unde recht, allen ne settet dar de lude mer to, dat dar to nicht ne hort. Swes dat wif nicht ne heuet deser dinghe, des ne darf se nicht gheuen, ofte se ere vnschult dar to dot, dat ses nicht ne hebbe, vor iewelike schult sunderliken. Swat men auer dar bewisen mach, dar ne mach man noch wif nine unschult uore don.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b94_b4 a ssp:Fundstelle;
     ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n47/mode/1up>;
     ssp:digitalisatBlatt 48;
     ssp:luebbenBisSeite "20";
@@ -21148,15 +21388,77 @@ _:b94_b3 a ssp:Fundstelle;
     ssp:luebbenSeite "20";
     ssp:luebbenZeile 29;
     ssp:methode "hocr-abgleich".
-_:b94_b4 a ssp:Feld;
-    rdf:value "De erue mot wol uaren to der wedewen in dat god er den drittegesten, up dat he beware, dat des nicht uorloren werde, des ene angheroret. Mit sinen rade sal ok de urowe begraft unde den drittegesten don, anders ne sal he nine walt hebben bet in den drittegesten.";
-    ssp:provenienz ssp:quelle.
+_:b94_b40 a ssp:Feld;
+    rdf:value "Dann soll die Frau als Heergewäte das Schwert ihres Mannes herausgeben, das beste Ross gesattelt oder das beste Pferd, den besten Harnisch, den er für seinen Leib hatte, als er in seiner Gewere starb, und einen Heerpfühl, das heißt ein Bett, ein Kissen, ein Leintuch, ein Tischtuch, zwei Becken und ein Handtuch. Das ist ein gewöhnliches Heergewäte, das zu geben Recht ist, auch wenn die Leute mehr hinzurechnen, was nicht dazugehört. Hat die Frau einige dieser Dinge nicht, so braucht sie sie nicht zu geben, wenn sie für jede Forderung einzeln ihren Unschuldseid leistet, dass sie es nicht habe. Was man aber nachweisen kann, dagegen kann weder Mann noch Frau einen Unschuldseid leisten.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b94_b41 ssp:handschriftSeite 28;
+    ssp:zuordnung "estimate-lines".
+_:b94_b42 a ssp:Feld;
+    rdf:value "XII";
+    ssp:hinweis "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b94_b43 a ssp:Fundstelle;
+    ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n50/mode/1up>;
+    ssp:digitalisatBlatt 51;
+    ssp:luebbenBisSeite "21";
+    ssp:luebbenBisZeile 26;
+    ssp:luebbenSeite "21";
+    ssp:luebbenZeile 24;
+    ssp:methode "hocr-abgleich".
+_:b94_b44 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 21";
+    ssp:hinweis "Lübben Fn. 4 (nach „enen“): Hs. ener.";
+    ssp:lesung "Swar twe man eder dre gheboren sin to enen herwede, de eldeste";
+    ssp:ocrForm "Swar * twe man eder die gheboren sin to enen 4J berwede, de elcleste";
+    ssp:provenienz ssp:ki-entwurf.
+_:b94_b45 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 21";
+    ssp:lesung "under sik like.";
+    ssp:ocrForm "under sik like*";
+    ssp:provenienz ssp:ki-entwurf.
+_:b94_b46 a ssp:Feld;
+    rdf:value "Swar twe man eder dre gheboren sin to enen herwede, de eldeste nimpt dat swert to uoren, dat andre delet se under sik like.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b94_b47 a ssp:Feld;
+    rdf:value "Sind zwei oder drei Männer gemeinsam zu einem Heergewäte berechtigt, so nimmt der älteste das Schwert vorweg; das Übrige teilen sie gleichmäßig unter sich.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b94_b48 a ssp:Querverweis;
+    ssp:art "inhaltlich";
+    ssp:grund "Rechte der Witwe, Musteil";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:ziel id:lr-i-20.
+_:b94_b49 a ssp:Querverweis;
+    ssp:art "inhaltlich";
+    ssp:grund "Heergewäte bei unmündigen Söhnen";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:ziel id:lr-i-23.
 _:b94_b5 a ssp:Feld;
+    rdf:value "De erue mot wol uaren to der wedewen in dat god er den drittegesten, up dat he beware, dat des nicht uorloren werde, des ene angheroret. Mit sinen rade sal ok de urowe begraft unde den drittegesten don, anders ne sal he nine walt hebben bet in den drittegesten.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:quelle.
+_:b94_b50 a ssp:Querverweis;
+    ssp:art "inhaltlich";
+    ssp:grund "Heergewäte an den nächsten Schwertmagen";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:ziel id:lr-i-27.
+_:b94_b51 ssp:betrifft rolle:erbe, rolle:gesinde, rolle:schwertmage, rolle:witwe;
+    ssp:provenienz ssp:ki-entwurf.
+_:b94_b52 a ssp:Feld;
+    rdf:value "Nachlassabwicklung: Dreißigster, Gesindelohn, Musteil und Heergewäte";
+    ssp:provenienz ssp:ki-entwurf.
+_:b94_b6 a ssp:Feld;
     rdf:value "Der Erbe darf vor dem Dreißigsten zu der Witwe auf das Gut kommen, um darauf zu achten, dass nichts verloren geht, was ihn betrifft. Mit seinem Rat soll die Frau auch das Begräbnis und den Dreißigsten ausrichten; sonst soll er bis zum Dreißigsten keine Gewalt haben.";
     ssp:provenienz ssp:ki-entwurf.
-_:b94_b6 ssp:handschriftSeite 27, 28;
+_:b94_b7 ssp:handschriftSeite 27, 28;
     ssp:zuordnung "estimate-lines".
-_:b94_b7 a ssp:Fundstelle;
+_:b94_b8 a ssp:Feld;
+    rdf:value "VII";
+    ssp:hinweis "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: VIII";
+    ssp:provenienz ssp:ki-entwurf.
+_:b94_b9 a ssp:Fundstelle;
     ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n47/mode/1up>;
     ssp:digitalisatBlatt 48;
     ssp:luebbenBisSeite "21";
@@ -21164,42 +21466,12 @@ _:b94_b7 a ssp:Fundstelle;
     ssp:luebbenSeite "20";
     ssp:luebbenZeile 34;
     ssp:methode "hocr-abgleich".
-_:b94_b8 a ssp:OcrHinweis;
-    ssp:art "unsicher";
-    ssp:hinweis "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft";
-    ssp:lesung "was, men";
-    ssp:ocrForm "was, I (f* men";
+_:b95_b0 ssp:betrifft begriff:buergschaft, begriff:ebenbuertigkeit, begriff:heergewaete, begriff:muendigkeit, begriff:vormundschaft;
     ssp:provenienz ssp:ki-entwurf.
-_:b94_b9 a ssp:Feld;
-    rdf:value "Van dem erue sal men erst den inghesinne gheuen ere uordenede Ion, als« um toboret bet in de tit, do ere here starf, vnde men sal se halden bet to dem drittegesten, dat se sie mögen besteden; wil auer de erue, se scbolen wol denen unde wol Ion untfan. Is eme to uele lones ghegheuen, des ne dornen se niebt weder gbenen. Beseket men em eres lones uan enen iare eder uan enen bahren, dat moten se wol uppen hilighen bekalden. Swe vppe gbenade denet, de mot den ernen gbenade manen. Streft ok de gemedede man, er he sin Ion uordene, dat eme gbelouet was, I (f* men is sinen eruen niebt mer lones plichtich to gbeuende den alse be uordenet badde und eme borede to der tit, do he starf.";
-    ssp:provenienz ssp:quelle.
-_:b95_b0 ssp:provenienz ssp:ki-entwurf.
 _:b95_b1 a ssp:Feld;
-    rdf:value "Vormundschaft ist Verwaltung im Interesse des Mündels und unter Kontrolle des Erben.";
+    rdf:value "Sind die Söhne unmündig, nimmt der älteste ebenbürtige Schwertmage das Heergewäte und ist ihr Vormund, bis sie mündig sind; dann muss er es samt ihrem Gut herausgeben. Der rechte Vormund vertritt auch ein nach Lehnrecht mündiges, aber unfähiges Kind. Dem Erben des Kindes schuldet der Vormund jährliche Rechenschaft, außer er ist selbst Erbe. Er ist auch Vormund der Witwe, bis sie heiratet, wenn er ihr ebenbürtig ist.";
     ssp:provenienz ssp:ki-entwurf.
-_:b95_b10 ssp:provenienz ssp:ki-entwurf.
-_:b95_b11 a ssp:Feld;
-    rdf:value "Heergewäte und Vormundschaft über Unmündige";
-    ssp:provenienz ssp:ki-entwurf.
-_:b95_b2 ssp:handschriftSeite 28, 29;
-    ssp:zuordnung "estimate-lines".
-_:b95_b3 a ssp:Fundstelle;
-    ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n50/mode/1up>;
-    ssp:digitalisatBlatt 51;
-    ssp:luebbenBisSeite "21";
-    ssp:luebbenBisZeile 32;
-    ssp:luebbenSeite "21";
-    ssp:luebbenZeile 27;
-    ssp:methode "hocr-abgleich".
-_:b95_b4 a ssp:Feld;
-    rdf:value "Swar de sonen binnen eren iaren sin, ir eldeste euenbordighe swertmach nimpt dat herwede al ene und is der kindere uormunt dar an, bet se to eren iaren comen, so sal het eme weder gheuen, dar to al ir göd, he ne cunne se bereden, war het in ere bederf uordan hebbe eder it eme roflike und ane sine scult gheloset si.";
-    ssp:provenienz ssp:quelle.
-_:b95_b5 a ssp:Feld;
-    rdf:value "Sind die Söhne noch unmündig, so nimmt ihr ältester ebenbürtiger Schwertmage das Heergewäte allein und ist insoweit Vormund der Kinder, bis sie mündig werden; dann soll er es ihnen zurückgeben und dazu ihr ganzes Gut, es sei denn, er kann nachweisen, wofür er es zu ihrem Bedarf verwendet hat oder dass es ihm durch Raub und ohne seine Schuld genommen wurde.";
-    ssp:provenienz ssp:ki-entwurf.
-_:b95_b6 ssp:handschriftSeite 29;
-    ssp:zuordnung "estimate-lines".
-_:b95_b7 a ssp:Fundstelle;
+_:b95_b10 a ssp:Fundstelle;
     ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n50/mode/1up>;
     ssp:digitalisatBlatt 51;
     ssp:luebbenBisSeite "22";
@@ -21207,19 +21479,138 @@ _:b95_b7 a ssp:Fundstelle;
     ssp:luebbenSeite "21";
     ssp:luebbenZeile 32;
     ssp:methode "hocr-abgleich".
-_:b95_b8 a ssp:Feld;
-    rdf:value "Al si en kint to lenrechte to sinen iaren comen, sin rechte uoremunde sal it doch in sinen gode vorstan to sinen bederue, unde sinen heren in des kindes stede na des kindes rechte denen, de wile it sie suluen nicht bedenken ne can uan kintheyt eder nan dorheyt eder uan uncraft sines liues. Swe auer des kindes erue is, den sal des kindes uoremunde bereden uan iare to iare des kindes godes, unde ene des wis maken, dat hes in unpliclit nicht ne uordo, sint dat kint to einen iaren comen is, wente it is dicke cn der kindere uoremunde, unde en andere er erue. Swar auer de uoremunde ok erue is, dar ne darf he nemanne rekenen des kindes godes noch borghen setten. He is ok der wedewen uoremunde, bet se man nimpt, ofte he er euenbordich is.";
-    ssp:provenienz ssp:quelle.
-_:b95_b9 a ssp:Feld;
+_:b95_b11 a ssp:OcrHinweis;
+    ssp:art "fussnote";
+    ssp:belegDruck "Druckbild Lübben S. 21–22";
+    ssp:hinweis "„iaren“ kursiv; Lübben Fn. 5: fehlt Hs.";
+    ssp:ocrForm "to sinen iaren comen, sin rechte";
+    ssp:provenienz ssp:ki-entwurf.
+_:b95_b12 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 21–22";
+    ssp:lesung "de wile it sic suluen";
+    ssp:ocrForm "de wile it sie suluen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b95_b13 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 21–22";
+    ssp:lesung "eder uan dorheyt";
+    ssp:ocrForm "eder nan dorheyt";
+    ssp:provenienz ssp:ki-entwurf.
+_:b95_b14 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 21–22";
+    ssp:lesung "in unplicht nicht";
+    ssp:ocrForm "in unpliclit nicht";
+    ssp:provenienz ssp:ki-entwurf.
+_:b95_b15 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 21–22";
+    ssp:lesung "sint dat kint to sinen iaren";
+    ssp:ocrForm "sint dat kint to einen iaren";
+    ssp:provenienz ssp:ki-entwurf.
+_:b95_b16 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 21–22";
+    ssp:lesung "it is dicke en der";
+    ssp:ocrForm "it is dicke cn der";
+    ssp:provenienz ssp:ki-entwurf.
+_:b95_b17 a ssp:OcrHinweis;
+    ssp:art "fussnote";
+    ssp:belegDruck "Druckbild Lübben S. 21–22";
+    ssp:hinweis "Lübben Fn. 1 (S. 22): Hs. vo- uoremunde (‚vo‘ am Zeilenschluss, ‚uoremunde‘ am Anfang der nächsten); Fn. 2: Taf. Swe auer des kindes erue is.";
+    ssp:ocrForm "Swar auer de uoremunde ok erue is";
+    ssp:provenienz ssp:ki-entwurf.
+_:b95_b18 a ssp:Feld;
+    rdf:value "Al si en kint to lenrechte to sinen iaren comen, sin rechte uoremunde sal it doch in sinen gode vorstan to sinen bederue, unde sinen heren in des kindes stede na des kindes rechte denen, de wile it sic suluen nicht bedenken ne can uan kintheyt eder uan dorheyt eder uan uncraft sines liues. Swe auer des kindes erue is, den sal des kindes uoremunde bereden uan iare to iare des kindes godes, unde ene des wis maken, dat hes in unplicht nicht ne uordo, sint dat kint to sinen iaren comen is, wente it is dicke en der kindere uoremunde, unde en andere er erue. Swar auer de uoremunde ok erue is, dar ne darf he nemanne rekenen des kindes godes noch borghen setten. He is ok der wedewen uoremunde, bet se man nimpt, ofte he er euenbordich is.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b95_b19 a ssp:Feld;
     rdf:value "Auch wenn ein Kind nach Lehnrecht mündig geworden ist, soll sein rechter Vormund es doch in seinem Gut zu seinem Nutzen vertreten und an Stelle des Kindes nach dessen Recht dem Herrn dienen, solange es wegen Kindheit, Torheit oder körperlicher Schwäche nicht selbst für sich sorgen kann. Dem, der Erbe des Kindes ist, soll der Vormund Jahr für Jahr über das Gut des Kindes Rechenschaft geben und ihm Sicherheit dafür bieten, dass er es nicht pflichtwidrig verbraucht, seit das Kind mündig geworden ist; denn oft ist einer Vormund der Kinder und ein anderer ihr Erbe. Ist aber der Vormund zugleich Erbe, so braucht er niemandem über das Gut des Kindes Rechenschaft zu geben noch Bürgen zu stellen. Er ist auch Vormund der Witwe, bis sie wieder heiratet, wenn er ihr ebenbürtig ist.";
     ssp:provenienz ssp:ki-entwurf.
-_:b96_b0 ssp:provenienz ssp:ki-entwurf.
-_:b96_b1 a ssp:Feld;
-    rdf:value "Der Geradekatalog ist eine wichtige Quelle für Sachkultur und weibliche Lebenswelt im 13. Jahrhundert.";
-    ssp:provenienz ssp:ki-entwurf.
-_:b96_b10 ssp:handschriftSeite 29, 30;
+_:b95_b2 ssp:handschriftSeite 28, 29;
     ssp:zuordnung "estimate-lines".
-_:b96_b11 a ssp:Fundstelle;
+_:b95_b20 a ssp:Querverweis;
+    ssp:art "inhaltlich";
+    ssp:grund "Herausgabe des Kindesguts durch den Vormund";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:ziel id:lr-i-11.
+_:b95_b21 a ssp:Querverweis;
+    ssp:art "inhaltlich";
+    ssp:grund "Heergewäte";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:ziel id:lr-i-22.
+_:b95_b22 a ssp:Querverweis;
+    ssp:art "inhaltlich";
+    ssp:grund "Mündigkeit und Vormundschaft";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:ziel id:lr-i-42.
+_:b95_b23 a ssp:Querverweis;
+    ssp:art "inhaltlich";
+    ssp:grund "Vormundschaft über Frauen";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:ziel id:lr-i-45.
+_:b95_b24 ssp:betrifft rolle:erbe, rolle:kind, rolle:lehnsherr, rolle:muendel, rolle:rechter-vormund, rolle:schwertmage, rolle:sohn, rolle:vormund, rolle:witwe;
+    ssp:provenienz ssp:ki-entwurf.
+_:b95_b25 a ssp:Feld;
+    rdf:value "Heergewäte und Vormundschaft über unmündige Söhne; Rechenschaftspflicht des Vormunds";
+    ssp:provenienz ssp:ki-entwurf.
+_:b95_b3 a ssp:Feld;
+    rdf:value "XIII";
+    ssp:hinweis "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b95_b4 a ssp:Fundstelle;
+    ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n50/mode/1up>;
+    ssp:digitalisatBlatt 51;
+    ssp:luebbenBisSeite "21";
+    ssp:luebbenBisZeile 32;
+    ssp:luebbenSeite "21";
+    ssp:luebbenZeile 27;
+    ssp:methode "hocr-abgleich".
+_:b95_b5 a ssp:OcrHinweis;
+    ssp:art "zeichen";
+    ssp:hinweis "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.";
+    ssp:ocrForm "ö";
+    ssp:provenienz ssp:ki-entwurf.
+_:b95_b6 a ssp:Feld;
+    rdf:value "Swar de sonen binnen eren iaren sin, ir eldeste euenbordighe swertmach nimpt dat herwede al ene und is der kindere uormunt dar an, bet se to eren iaren comen, so sal het eme weder gheuen, dar to al ir göd, he ne cunne se bereden, war het in ere bederf uordan hebbe eder it eme roflike und ane sine scult gheloset si.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:quelle.
+_:b95_b7 a ssp:Feld;
+    rdf:value "Sind die Söhne noch unmündig, so nimmt ihr ältester ebenbürtiger Schwertmage das Heergewäte allein und ist insoweit Vormund der Kinder, bis sie mündig werden; dann soll er es ihnen zurückgeben und dazu ihr ganzes Gut, es sei denn, er kann nachweisen, wofür er es zu ihrem Bedarf verwendet hat oder dass es ihm durch Raub und ohne seine Schuld genommen wurde.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b95_b8 ssp:handschriftSeite 29;
+    ssp:zuordnung "estimate-lines".
+_:b95_b9 a ssp:Feld;
+    rdf:value "XIIII";
+    ssp:hinweis "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XV, XV";
+    ssp:provenienz ssp:ki-entwurf.
+_:b96_b0 ssp:betrifft begriff:erbe, begriff:gerade, begriff:heergewaete, begriff:morgengabe, begriff:musteil;
+    ssp:provenienz ssp:ki-entwurf.
+_:b96_b1 a ssp:Feld;
+    rdf:value "Nach dem Heergewäte nimmt die Witwe ihre Morgengabe (Feldpferde, Rinder, Ziegen und Schweine auf der Weide, Zäune und Bauholz); Mastschweine gehören zum Musteil. Zur Gerade gehören u. a. Schafe, Gänse, Kisten, Bettzeug, Tücher, Becken, Leuchter, Frauenkleider, Schmuck, Psalter und Andachtsbücher sowie kleine Kleinode; ungeschnittenes Tuch und unverarbeitetes Gold und Silber nicht. Alles Übrige gehört zum Erbe.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b96_b10 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 22";
+    ssp:lesung "Mesteswin horet auer";
+    ssp:ocrForm "Mesteswin boret auer";
+    ssp:provenienz ssp:ki-entwurf.
+_:b96_b11 a ssp:OcrHinweis;
+    ssp:art "zeichen";
+    ssp:hinweis "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.";
+    ssp:ocrForm "ü";
+    ssp:provenienz ssp:ki-entwurf.
+_:b96_b12 a ssp:Feld;
+    rdf:value "Mesteswin horet auer to der müsdele.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b96_b13 a ssp:Feld;
+    rdf:value "Mastschweine gehören aber zum Musteil.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b96_b14 ssp:handschriftSeite 29, 30;
+    ssp:zuordnung "estimate-lines".
+_:b96_b15 a ssp:Fundstelle;
     ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n51/mode/1up>;
     ssp:digitalisatBlatt 52;
     ssp:luebbenBisSeite "22";
@@ -21227,15 +21618,60 @@ _:b96_b11 a ssp:Fundstelle;
     ssp:luebbenSeite "22";
     ssp:luebbenZeile 13;
     ssp:methode "hocr-abgleich".
-_:b96_b12 a ssp:Feld;
-    rdf:value "So nimpt se al dat to der rade bort, dat sunt alle schap, gense, kisten mit upghehauenen leden, al garn, bedde, polen, kussene, lilakene, dischlakene, dwelen, badelakene, beckene, luchtere, lin unde wiflike cledere, vingherne, armgolt, tzapel, saltere und alle boke, de to godes deneste höret, de urowen pleget to lesende, zedelen, laden, teppete, vmmehanghe, rucghelaken unde al ghebende. Dit hört to der vrowen rade. Noch is manigb clenode, dat dar in bort, al ne nome ic is sunderliken nicht, alse bürste, schere, speyghele; al laken unghesneden to urowen clede, golt noch suluer unghewroght ne bort den vrowen night. Wat bouen dit benomede dingb is, dat hört al to den erue.";
-    ssp:provenienz ssp:quelle.
-_:b96_b13 a ssp:Feld;
+_:b96_b16 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 22";
+    ssp:lesung "to der rade hort, dat sunt";
+    ssp:ocrForm "to der rade bort, dat sunt";
+    ssp:provenienz ssp:ki-entwurf.
+_:b96_b17 a ssp:OcrHinweis;
+    ssp:art "fussnote";
+    ssp:belegDruck "Druckbild Lübben S. 22";
+    ssp:hinweis "Im Druck „lilakene, ‖ (f. 19b) disch-lakene“ (Blattwechsel der Hs.).";
+    ssp:ocrForm "lilakene, dischlakene";
+    ssp:provenienz ssp:ki-entwurf.
+_:b96_b18 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 22";
+    ssp:lesung "to godes deneste horet";
+    ssp:ocrForm "to godes deneste höret";
+    ssp:provenienz ssp:ki-entwurf.
+_:b96_b19 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 22";
+    ssp:lesung "Dit hort to der vrowen rade. Noch is manigh clenode, dat dar in hort";
+    ssp:ocrForm "Dit hört to der vrowen rade. Noch is manigb clenode, dat dar in bort";
+    ssp:provenienz ssp:ki-entwurf.
+_:b96_b2 ssp:handschriftSeite 29;
+    ssp:zuordnung "estimate-lines".
+_:b96_b20 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 22";
+    ssp:lesung "alse burste";
+    ssp:ocrForm "alse bürste";
+    ssp:provenienz ssp:ki-entwurf.
+_:b96_b21 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 22";
+    ssp:lesung "ne hort den vrowen night";
+    ssp:ocrForm "ne bort den vrowen night";
+    ssp:provenienz ssp:ki-entwurf.
+_:b96_b22 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 22";
+    ssp:lesung "benomede dingh is, dat hort al";
+    ssp:ocrForm "benomede dingb is, dat hört al";
+    ssp:provenienz ssp:ki-entwurf.
+_:b96_b23 a ssp:Feld;
+    rdf:value "So nimpt se al dat to der rade hort, dat sunt alle schap, gense, kisten mit upghehauenen leden, al garn, bedde, polen, kussene, lilakene, dischlakene, dwelen, badelakene, beckene, luchtere, lin unde wiflike cledere, vingherne, armgolt, tzapel, saltere und alle boke, de to godes deneste horet, de urowen pleget to lesende, zedelen, laden, teppete, vmmehanghe, rucghelaken unde al ghebende. Dit hort to der vrowen rade. Noch is manigh clenode, dat dar in hort, al ne nome ic is sunderliken nicht, alse burste, schere, speyghele; al laken unghesneden to urowen clede, golt noch suluer unghewroght ne hort den vrowen night. Wat bouen dit benomede dingh is, dat hort al to den erue.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b96_b24 a ssp:Feld;
     rdf:value "Dann nimmt sie alles, was zur Gerade gehört: alle Schafe, Gänse, Kisten mit aufklappbarem Deckel, alles Garn, Betten, Pfühle, Kissen, Leintücher, Tischtücher, Handtücher, Badetücher, Becken, Leuchter, Leinen und Frauenkleider, Fingerringe, Armreifen, Kopfschmuck, Psalter und alle Bücher für den Gottesdienst, in denen Frauen zu lesen pflegen, Sessel, Truhen, Teppiche, Wandbehänge, Rücklaken und allen Kopfputz. Das gehört zur Gerade der Frau. Dazu gehört noch manches Kleinod, auch wenn ich es nicht eigens nenne, wie Bürsten, Scheren und Spiegel. Ungeschnittenes Tuch für Frauenkleider sowie unverarbeitetes Gold und Silber gehören dagegen nicht den Frauen. Was über diese genannten Dinge hinausgeht, gehört alles zum Erbe.";
     ssp:provenienz ssp:ki-entwurf.
-_:b96_b14 ssp:handschriftSeite 30;
+_:b96_b25 ssp:handschriftSeite 30;
     ssp:zuordnung "estimate-lines".
-_:b96_b15 a ssp:Fundstelle;
+_:b96_b26 a ssp:Fundstelle;
     ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n51/mode/1up>;
     ssp:digitalisatBlatt 52;
     ssp:luebbenBisSeite "22";
@@ -21243,19 +21679,50 @@ _:b96_b15 a ssp:Fundstelle;
     ssp:luebbenSeite "22";
     ssp:luebbenZeile 24;
     ssp:methode "hocr-abgleich".
-_:b96_b16 a ssp:Feld;
-    rdf:value "Wat des auer utestunt bi des doden mannes Huq, dat lose he, ofte he wille, den it to regbte boren sal.";
-    ssp:provenienz ssp:quelle.
-_:b96_b17 a ssp:Feld;
+_:b96_b27 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 22";
+    ssp:lesung "des doden mannes liue";
+    ssp:ocrForm "des doden mannes Huq";
+    ssp:provenienz ssp:ki-entwurf.
+_:b96_b28 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 22";
+    ssp:lesung "to reghte horen sal";
+    ssp:ocrForm "to regbte boren sal";
+    ssp:provenienz ssp:ki-entwurf.
+_:b96_b29 a ssp:Feld;
+    rdf:value "Wat des auer utestunt bi des doden mannes liue, dat lose he, ofte he wille, den it to reghte horen sal.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b96_b3 a ssp:Feld;
+    rdf:value "XVI";
+    ssp:hinweis "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b96_b30 a ssp:Feld;
     rdf:value "Was davon aber schon zu Lebzeiten des verstorbenen Mannes verpfändet war, das mag auslösen, wem es von Rechts wegen zusteht, wenn er will.";
     ssp:provenienz ssp:ki-entwurf.
-_:b96_b18 ssp:provenienz ssp:ki-entwurf.
-_:b96_b19 a ssp:Feld;
-    rdf:value "Morgengabe und Gerade";
+_:b96_b31 a ssp:Querverweis;
+    ssp:art "inhaltlich";
+    ssp:grund "Morgengabe";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:ziel id:lr-i-20.
+_:b96_b32 a ssp:Querverweis;
+    ssp:art "inhaltlich";
+    ssp:grund "Heergewäte und Musteil";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:ziel id:lr-i-22.
+_:b96_b33 a ssp:Querverweis;
+    ssp:art "inhaltlich";
+    ssp:grund "Vererbung der Gerade";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:ziel id:lr-i-27.
+_:b96_b34 ssp:betrifft rolle:erbe, rolle:frau, rolle:witwe;
     ssp:provenienz ssp:ki-entwurf.
-_:b96_b2 ssp:handschriftSeite 29;
-    ssp:zuordnung "estimate-lines".
-_:b96_b3 a ssp:Fundstelle;
+_:b96_b35 a ssp:Feld;
+    rdf:value "Morgengabe, Musteil und Gerade: was der Witwe zusteht";
+    ssp:provenienz ssp:ki-entwurf.
+_:b96_b4 a ssp:Fundstelle;
     ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n51/mode/1up>;
     ssp:digitalisatBlatt 52;
     ssp:luebbenBisSeite "22";
@@ -21263,15 +21730,22 @@ _:b96_b3 a ssp:Fundstelle;
     ssp:luebbenSeite "22";
     ssp:luebbenZeile 10;
     ssp:methode "hocr-abgleich".
-_:b96_b4 a ssp:Feld;
-    rdf:value "Na den herwede sal dat wif nemen ere morgengaue, dar höret to alle ueltperde, rindere, tzeghen vnde swin, de uor den herden gat, tunete unde timber.";
-    ssp:provenienz ssp:quelle.
-_:b96_b5 a ssp:Feld;
+_:b96_b5 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 22";
+    ssp:lesung "dar horet to alle";
+    ssp:ocrForm "dar höret to alle";
+    ssp:provenienz ssp:ki-entwurf.
+_:b96_b6 a ssp:Feld;
+    rdf:value "Na den herwede sal dat wif nemen ere morgengaue, dar horet to alle ueltperde, rindere, tzeghen vnde swin, de uor den herden gat, tunete unde timber.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b96_b7 a ssp:Feld;
     rdf:value "Nach dem Heergewäte soll die Frau ihre Morgengabe nehmen; dazu gehören alle Feldpferde, Rinder, Ziegen und Schweine, die mit dem Hirten auf die Weide gehen, außerdem Zäune und Bauholz.";
     ssp:provenienz ssp:ki-entwurf.
-_:b96_b6 ssp:handschriftSeite 29;
+_:b96_b8 ssp:handschriftSeite 29;
     ssp:zuordnung "estimate-lines".
-_:b96_b7 a ssp:Fundstelle;
+_:b96_b9 a ssp:Fundstelle;
     ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n51/mode/1up>;
     ssp:digitalisatBlatt 52;
     ssp:luebbenBisSeite "22";
@@ -21279,93 +21753,12 @@ _:b96_b7 a ssp:Fundstelle;
     ssp:luebbenSeite "22";
     ssp:luebbenZeile 12;
     ssp:methode "hocr-abgleich".
-_:b96_b8 a ssp:Feld;
-    rdf:value "Mesteswin boret auer to der müsdele.";
-    ssp:provenienz ssp:quelle.
-_:b96_b9 a ssp:Feld;
-    rdf:value "Mastschweine gehören aber zum Musteil.";
+_:b97_b0 ssp:betrifft begriff:erbe, begriff:fahrende-habe, begriff:heerschild, begriff:lehen, begriff:lehnrecht, begriff:muendigkeit, begriff:zeugenbeweis;
     ssp:provenienz ssp:ki-entwurf.
-_:b97_b0 ssp:provenienz ssp:ki-entwurf.
 _:b97_b1 a ssp:Feld;
-    rdf:value "Der Klostereintritt wirkt wie ein bürgerlicher Tod im Recht der Laien.";
+    rdf:value "Der Priester teilt mit den Brüdern, der Mönch nicht. Ein unmündig ins Kloster gegebenes Kind darf vor der Mündigkeit austreten und behält Land- und Lehnrecht. Wer mündig eintritt, verliert beide und seine Lehen werden frei, auch wenn er binnen eines Jahres austritt. Tritt er ohne Willen seiner Ehefrau ein und fordert sie ihn zurück, behält er das Landrecht, nicht aber das Lehen. Die fahrende Habe eines verstorbenen oder ins Kloster gegebenen Kindes geht an seine Erben.";
     ssp:provenienz ssp:ki-entwurf.
-_:b97_b10 ssp:handschriftSeite 30;
-    ssp:zuordnung "estimate-lines".
-_:b97_b11 a ssp:Fundstelle;
-    ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n51/mode/1up>;
-    ssp:digitalisatBlatt 52;
-    ssp:luebbenBisSeite "22";
-    ssp:luebbenBisZeile 35;
-    ssp:luebbenSeite "22";
-    ssp:luebbenZeile 29;
-    ssp:methode "hocr-abgleich".
-_:b97_b12 a ssp:OcrHinweis;
-    ssp:art "unsicher";
-    ssp:hinweis "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft";
-    ssp:lesung "en man";
-    ssp:ocrForm "en j| man";
-    ssp:provenienz ssp:ki-entwurf.
-_:b97_b13 a ssp:Feld;
-    rdf:value "Begift sie auer en j| man, de to sinen iaren comen is, he heuet sie uan lantrechte unde uan lenrechte gheleget unde sine len sin ledieb, wante he den herescbilt heuet uppe gheuen, ersten men des tügh hebbe an den moniken, dar he begheuen was, eder in seuen mannen siner ghenoten, de ene in den leuende hebbe£ ghesen, alne uare he ut in enen iare, alse grawer monike recht is.";
-    ssp:provenienz ssp:quelle.
-_:b97_b14 a ssp:Feld;
-    rdf:value "Tritt aber ein Mann ins Kloster ein, der mündig ist, so hat er sich des Landrechts und des Lehnrechts entäußert, und seine Lehen werden frei, weil er den Heerschild aufgegeben hat – sofern man dafür Zeugnis hat von den Mönchen, bei denen er eingetreten ist, oder von sieben Männern seines Standes, die ihn im Ordensleben gesehen haben –, auch wenn er innerhalb eines Jahres wieder austritt, wie es das Recht der grauen Mönche ist.";
-    ssp:provenienz ssp:ki-entwurf.
-_:b97_b15 ssp:handschriftSeite 30;
-    ssp:zuordnung "estimate-lines".
-_:b97_b16 a ssp:Fundstelle;
-    ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n52/mode/1up>;
-    ssp:digitalisatBlatt 53;
-    ssp:luebbenBisSeite "23";
-    ssp:luebbenBisZeile 7;
-    ssp:luebbenSeite "23";
-    ssp:luebbenZeile 3;
-    ssp:methode "hocr-abgleich".
-_:b97_b17 a ssp:Feld;
-    rdf:value "Heuet auer he sie begheuen ane sines echten wiues willen, vnde uorderet se ene to senetrechte ut den leuende, sin lantreclit heuet he behalden vnde nicht sin len, dar he afghestan is, wente en mau mot wol sinen hereschilt neder legghen ane sines wiues ghelof.";
-    ssp:provenienz ssp:quelle.
-_:b97_b18 a ssp:Feld;
-    rdf:value "Ist er aber ohne den Willen seiner Ehefrau eingetreten und fordert sie ihn nach Sendrecht aus dem Ordensleben zurück, so hat er sein Landrecht behalten, nicht aber sein Lehen, auf das er verzichtet hat; denn ein Mann darf seinen Heerschild auch ohne Zustimmung seiner Frau niederlegen.";
-    ssp:provenienz ssp:ki-entwurf.
-_:b97_b19 ssp:handschriftSeite 30;
-    ssp:zuordnung "estimate-lines".
-_:b97_b2 ssp:handschriftSeite 30;
-    ssp:zuordnung "estimate-lines".
-_:b97_b20 a ssp:Fundstelle;
-    ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n52/mode/1up>;
-    ssp:digitalisatBlatt 53;
-    ssp:luebbenBisSeite "23";
-    ssp:luebbenBisZeile 10;
-    ssp:luebbenSeite "23";
-    ssp:luebbenZeile 7;
-    ssp:methode "hocr-abgleich".
-_:b97_b21 a ssp:Feld;
-    rdf:value "Streft en kint eder begift » men it binnen sinen iaren, swe sine varende haue under eme heuet, de sal se antworden den genen, uppe den se irsteruen moghte na sinen dode, se ne si mit sinen willen uordan.";
-    ssp:provenienz ssp:quelle.
-_:b97_b22 a ssp:Feld;
-    rdf:value "Stirbt ein Kind oder wird es in seiner Unmündigkeit ins Kloster gegeben, so soll derjenige, der seine fahrende Habe in Verwahrung hat, sie denen herausgeben, auf die sie nach seinem Tod vererben würde, es sei denn, sie ist mit seinem Willen verbraucht worden.";
-    ssp:provenienz ssp:ki-entwurf.
-_:b97_b23 ssp:provenienz ssp:ki-entwurf.
-_:b97_b24 a ssp:Feld;
-    rdf:value "Geistliche, Mönche und Erbrecht";
-    ssp:provenienz ssp:ki-entwurf.
-_:b97_b3 a ssp:Fundstelle;
-    ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n51/mode/1up>;
-    ssp:digitalisatBlatt 52;
-    ssp:luebbenBisSeite "22";
-    ssp:luebbenBisZeile 27;
-    ssp:luebbenSeite "22";
-    ssp:luebbenZeile 26;
-    ssp:methode "hocr-abgleich".
-_:b97_b4 a ssp:Feld;
-    rdf:value "De pape delt mit den brodere unde nicht mit den moneke.";
-    ssp:provenienz ssp:quelle.
-_:b97_b5 a ssp:Feld;
-    rdf:value "Der Priester teilt mit den Brüdern, der Mönch dagegen nicht.";
-    ssp:provenienz ssp:ki-entwurf.
-_:b97_b6 ssp:handschriftSeite 30;
-    ssp:zuordnung "estimate-lines".
-_:b97_b7 a ssp:Fundstelle;
+_:b97_b10 a ssp:Fundstelle;
     ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n51/mode/1up>;
     ssp:digitalisatBlatt 52;
     ssp:luebbenBisSeite "22";
@@ -21373,39 +21766,205 @@ _:b97_b7 a ssp:Fundstelle;
     ssp:luebbenSeite "22";
     ssp:luebbenZeile 27;
     ssp:methode "hocr-abgleich".
-_:b97_b8 a ssp:Feld;
+_:b97_b11 a ssp:OcrHinweis;
+    ssp:art "fussnote";
+    ssp:belegDruck "Druckbild Lübben S. 22";
+    ssp:hinweis "Lübben Fn. 4: Hs. vt- utvaren (‚vt‘ am Zeilenschluss, ‚utvaren‘ am Anfang der nächsten).";
+    ssp:ocrForm "iaren utvaren";
+    ssp:provenienz ssp:ki-entwurf.
+_:b97_b12 a ssp:Feld;
     rdf:value "Moneket men en kint binnen sinen iaren, dat mot wol binnen sinen iaren utvaren unde behalt lenrecht unde lantrecht.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
     ssp:provenienz ssp:quelle.
-_:b97_b9 a ssp:Feld;
+_:b97_b13 a ssp:Feld;
     rdf:value "Wird ein Kind als Unmündiger zum Mönch gemacht, so darf es noch vor seiner Mündigkeit austreten und behält Lehnrecht und Landrecht.";
     ssp:provenienz ssp:ki-entwurf.
-_:b98_b0 ssp:provenienz ssp:ki-entwurf.
-_:b98_b1 a ssp:Feld;
-    rdf:value "Das Erbrecht folgt getrennten Gütermassen nach Geschlecht und Stand.";
-    ssp:provenienz ssp:ki-entwurf.
-_:b98_b10 ssp:provenienz ssp:ki-entwurf.
-_:b98_b11 a ssp:Feld;
-    rdf:value "Zweifache Erbfolge: Gerade, Erbe, Heergewäte";
-    ssp:provenienz ssp:ki-entwurf.
-_:b98_b2 ssp:handschriftSeite 30, 31;
+_:b97_b14 ssp:handschriftSeite 30;
     ssp:zuordnung "estimate-lines".
-_:b98_b3 a ssp:Fundstelle;
+_:b97_b15 a ssp:Feld;
+    rdf:value "XIX";
+    ssp:hinweis "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b97_b16 a ssp:Fundstelle;
+    ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n51/mode/1up>;
+    ssp:digitalisatBlatt 52;
+    ssp:luebbenBisSeite "22";
+    ssp:luebbenBisZeile 35;
+    ssp:luebbenSeite "22";
+    ssp:luebbenZeile 29;
+    ssp:methode "hocr-abgleich".
+_:b97_b17 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 22–23";
+    ssp:hinweis "Im Druck „en ‖ (f. 20) man“ (Blattwechsel der Hs.).";
+    ssp:lesung "Begift sic auer en man";
+    ssp:ocrForm "Begift sie auer en j| man";
+    ssp:provenienz ssp:ki-entwurf.
+_:b97_b18 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 22–23";
+    ssp:lesung "he heuet sic uan";
+    ssp:ocrForm "he heuet sie uan";
+    ssp:provenienz ssp:ki-entwurf.
+_:b97_b19 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 22–23";
+    ssp:lesung "sine len sin ledich, wante he den hereschilt";
+    ssp:ocrForm "sine len sin ledieb, wante he den herescbilt";
+    ssp:provenienz ssp:ki-entwurf.
+_:b97_b2 ssp:handschriftSeite 30;
+    ssp:zuordnung "estimate-lines".
+_:b97_b20 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 22–23";
+    ssp:hinweis "„t“ kursiv (Besserung Lübbens); Lübben Fn. 1 (S. 23): Hs. hebbe.";
+    ssp:lesung "in den leuende hebbet ghesen";
+    ssp:ocrForm "in den leuende hebbe£ ghesen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b97_b21 a ssp:OcrHinweis;
+    ssp:art "fussnote";
+    ssp:belegDruck "Druckbild Lübben S. 22–23";
+    ssp:hinweis "„he“ kursiv; Lübben Fn. 2: fehlt Hs.";
+    ssp:ocrForm "alne uare he ut";
+    ssp:provenienz ssp:ki-entwurf.
+_:b97_b22 a ssp:OcrHinweis;
+    ssp:art "zeichen";
+    ssp:hinweis "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.";
+    ssp:ocrForm "ü";
+    ssp:provenienz ssp:ki-entwurf.
+_:b97_b23 a ssp:Feld;
+    rdf:value "Begift sic auer en man, de to sinen iaren comen is, he heuet sic uan lantrechte unde uan lenrechte gheleget unde sine len sin ledich, wante he den hereschilt heuet uppe gheuen, ersten men des tügh hebbe an den moniken, dar he begheuen was, eder in seuen mannen siner ghenoten, de ene in den leuende hebbet ghesen, alne uare he ut in enen iare, alse grawer monike recht is.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b97_b24 a ssp:Feld;
+    rdf:value "Tritt aber ein Mann ins Kloster ein, der mündig ist, so hat er sich des Landrechts und des Lehnrechts entäußert, und seine Lehen werden frei, weil er den Heerschild aufgegeben hat – sofern man dafür Zeugnis hat von den Mönchen, bei denen er eingetreten ist, oder von sieben Männern seines Standes, die ihn im Ordensleben gesehen haben –, auch wenn er innerhalb eines Jahres wieder austritt, wie es das Recht der grauen Mönche ist.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b97_b25 ssp:handschriftSeite 30;
+    ssp:zuordnung "estimate-lines".
+_:b97_b26 a ssp:Feld;
+    rdf:value "XX";
+    ssp:hinweis "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b97_b27 a ssp:Fundstelle;
     ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n52/mode/1up>;
     ssp:digitalisatBlatt 53;
     ssp:luebbenBisSeite "23";
-    ssp:luebbenBisZeile 13;
+    ssp:luebbenBisZeile 7;
     ssp:luebbenSeite "23";
-    ssp:luebbenZeile 11;
+    ssp:luebbenZeile 3;
     ssp:methode "hocr-abgleich".
-_:b98_b4 a ssp:Feld;
-    rdf:value "lewelich wif erft twier weghcne, ir rade an ir nesten nichten, de ere van wifhaluen tohoret, dat erue an den nesten, it si wif oder man.";
-    ssp:provenienz ssp:quelle.
-_:b98_b5 a ssp:Feld;
-    rdf:value "Jede Frau vererbt zweierlei: ihre Gerade an ihre nächste Nichte, die ihr von weiblicher Seite verwandt ist, das Erbe an den nächsten Verwandten, sei es Frau oder Mann.";
+_:b97_b28 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 23";
+    ssp:lesung "Heuet auer he sic begheuen";
+    ssp:ocrForm "Heuet auer he sie begheuen";
     ssp:provenienz ssp:ki-entwurf.
-_:b98_b6 ssp:handschriftSeite 31;
+_:b97_b29 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 23";
+    ssp:lesung "sin lantrecht heuet";
+    ssp:ocrForm "sin lantreclit heuet";
+    ssp:provenienz ssp:ki-entwurf.
+_:b97_b3 a ssp:Feld;
+    rdf:value "XVII";
+    ssp:hinweis "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b97_b30 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 23";
+    ssp:lesung "wente en man mot";
+    ssp:ocrForm "wente en mau mot";
+    ssp:provenienz ssp:ki-entwurf.
+_:b97_b31 a ssp:Feld;
+    rdf:value "Heuet auer he sic begheuen ane sines echten wiues willen, vnde uorderet se ene to senetrechte ut den leuende, sin lantrecht heuet he behalden vnde nicht sin len, dar he afghestan is, wente en man mot wol sinen hereschilt neder legghen ane sines wiues ghelof.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b97_b32 a ssp:Feld;
+    rdf:value "Ist er aber ohne den Willen seiner Ehefrau eingetreten und fordert sie ihn nach Sendrecht aus dem Ordensleben zurück, so hat er sein Landrecht behalten, nicht aber sein Lehen, auf das er verzichtet hat; denn ein Mann darf seinen Heerschild auch ohne Zustimmung seiner Frau niederlegen.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b97_b33 ssp:handschriftSeite 30;
     ssp:zuordnung "estimate-lines".
-_:b98_b7 a ssp:Fundstelle;
+_:b97_b34 a ssp:Fundstelle;
+    ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n52/mode/1up>;
+    ssp:digitalisatBlatt 53;
+    ssp:luebbenBisSeite "23";
+    ssp:luebbenBisZeile 10;
+    ssp:luebbenSeite "23";
+    ssp:luebbenZeile 7;
+    ssp:methode "hocr-abgleich".
+_:b97_b35 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 23";
+    ssp:lesung "eder begift men it";
+    ssp:ocrForm "eder begift » men it";
+    ssp:provenienz ssp:ki-entwurf.
+_:b97_b36 a ssp:OcrHinweis;
+    ssp:art "fussnote";
+    ssp:belegDruck "Druckbild Lübben S. 23";
+    ssp:hinweis "Lübben Fn. 3: Hs. moghten.";
+    ssp:ocrForm "irsteruen moghte";
+    ssp:provenienz ssp:ki-entwurf.
+_:b97_b37 a ssp:OcrHinweis;
+    ssp:art "fussnote";
+    ssp:belegDruck "Druckbild Lübben S. 23";
+    ssp:hinweis "Lübben Fn. 4: Art. 26 fehlt in der Hs. wie in sehr vielen anderen.";
+    ssp:ocrForm "mit sinen willen uordan.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b97_b38 a ssp:Feld;
+    rdf:value "Streft en kint eder begift men it binnen sinen iaren, swe sine varende haue under eme heuet, de sal se antworden den genen, uppe den se irsteruen moghte na sinen dode, se ne si mit sinen willen uordan.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b97_b39 a ssp:Feld;
+    rdf:value "Stirbt ein Kind oder wird es in seiner Unmündigkeit ins Kloster gegeben, so soll derjenige, der seine fahrende Habe in Verwahrung hat, sie denen herausgeben, auf die sie nach seinem Tod vererben würde, es sei denn, sie ist mit seinem Willen verbraucht worden.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b97_b4 a ssp:Fundstelle;
+    ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n51/mode/1up>;
+    ssp:digitalisatBlatt 52;
+    ssp:luebbenBisSeite "22";
+    ssp:luebbenBisZeile 27;
+    ssp:luebbenSeite "22";
+    ssp:luebbenZeile 26;
+    ssp:methode "hocr-abgleich".
+_:b97_b40 a ssp:Querverweis;
+    ssp:art "inhaltlich";
+    ssp:grund "Erbrecht des Priesters";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:ziel id:lr-i-5.
+_:b97_b41 a ssp:Querverweis;
+    ssp:art "inhaltlich";
+    ssp:grund "Heerschild";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:ziel id:lr-i-3.
+_:b97_b42 ssp:betrifft rolle:bruder, rolle:ehefrau, rolle:erbe, rolle:kind, rolle:mann, rolle:moench, rolle:priester;
+    ssp:provenienz ssp:ki-entwurf.
+_:b97_b43 a ssp:Feld;
+    rdf:value "Priester, Mönche und Klostereintritt: Folgen für Erbe, Landrecht und Lehen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b97_b5 a ssp:OcrHinweis;
+    ssp:art "fussnote";
+    ssp:belegDruck "Druckbild Lübben S. 22";
+    ssp:hinweis "Lübben Fn. 3: Die Initiale D fehlt.";
+    ssp:ocrForm "De pape delt";
+    ssp:provenienz ssp:ki-entwurf.
+_:b97_b6 a ssp:Feld;
+    rdf:value "De pape delt mit den brodere unde nicht mit den moneke.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:quelle.
+_:b97_b7 a ssp:Feld;
+    rdf:value "Der Priester teilt mit den Brüdern, der Mönch dagegen nicht.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b97_b8 ssp:handschriftSeite 30;
+    ssp:zuordnung "estimate-lines".
+_:b97_b9 a ssp:Feld;
+    rdf:value "XVIII";
+    ssp:hinweis "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b98_b0 ssp:betrifft begriff:ebenbuertigkeit, begriff:erbe, begriff:gerade, begriff:heergewaete, begriff:heerschild, begriff:sippe;
+    ssp:provenienz ssp:ki-entwurf.
+_:b98_b1 a ssp:Feld;
+    rdf:value "Jede Frau vererbt zweierlei: die Gerade an die nächste Nichte von weiblicher Seite, das Erbe an den nächsten Verwandten. Der Mann von ritterlicher Art vererbt das Erbe an den nächsten ebenbürtigen Verwandten und das Heergewäte an den nächsten Schwertmagen. Wer nicht ritterbürtig ist, hinterlässt Erbe, aber kein Heergewäte.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b98_b10 a ssp:Fundstelle;
     ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n52/mode/1up>;
     ssp:digitalisatBlatt 53;
     ssp:luebbenBisSeite "23";
@@ -21413,19 +21972,109 @@ _:b98_b7 a ssp:Fundstelle;
     ssp:luebbenSeite "23";
     ssp:luebbenZeile 13;
     ssp:methode "hocr-abgleich".
-_:b98_b8 a ssp:Feld;
-    rdf:value "lewelich man uan ridders art erft ok twier weghene: dat erue in den nesten euenbordighen magh, swe de si, unde dat herwede in den nesten swertmagb. Swelich man uan ridders art nicht nis, an dem tostad des hereschildes, de let hinder eme erue to nemende, alse he steift, unde nyn herwede.";
-    ssp:provenienz ssp:quelle.
-_:b98_b9 a ssp:Feld;
+_:b98_b11 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 23";
+    ssp:lesung "Iewelich man uan ridders";
+    ssp:ocrForm "lewelich man uan ridders";
+    ssp:provenienz ssp:ki-entwurf.
+_:b98_b12 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 23";
+    ssp:lesung "nesten swertmagh";
+    ssp:ocrForm "nesten swertmagb";
+    ssp:provenienz ssp:ki-entwurf.
+_:b98_b13 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 23";
+    ssp:lesung "alse he sterft";
+    ssp:ocrForm "alse he steift";
+    ssp:provenienz ssp:ki-entwurf.
+_:b98_b14 a ssp:Feld;
+    rdf:value "Iewelich man uan ridders art erft ok twier weghene: dat erue in den nesten euenbordighen magh, swe de si, unde dat herwede in den nesten swertmagh. Swelich man uan ridders art nicht nis, an dem tostad des hereschildes, de let hinder eme erue to nemende, alse he sterft, unde nyn herwede.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b98_b15 a ssp:Feld;
     rdf:value "Jeder Mann von ritterlicher Art vererbt ebenfalls zweierlei: das Erbe an seinen nächsten ebenbürtigen Verwandten, wer es auch sei, und das Heergewäte an den nächsten Schwertmagen. Wer nicht von ritterlicher Art ist, mit dem endet der Heerschild; er hinterlässt bei seinem Tod Erbe, aber kein Heergewäte.";
     ssp:provenienz ssp:ki-entwurf.
-_:b99_b0 ssp:provenienz ssp:ki-entwurf.
+_:b98_b16 a ssp:Querverweis;
+    ssp:art "inhaltlich";
+    ssp:grund "Erbfolge der Verwandten";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:ziel id:lr-i-17.
+_:b98_b17 a ssp:Querverweis;
+    ssp:art "inhaltlich";
+    ssp:grund "Heergewäte";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:ziel id:lr-i-22.
+_:b98_b18 a ssp:Querverweis;
+    ssp:art "inhaltlich";
+    ssp:grund "Gerade";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:ziel id:lr-i-24.
+_:b98_b19 ssp:betrifft rolle:erbe, rolle:frau, rolle:ritterbuertiger, rolle:schwertmage;
+    ssp:provenienz ssp:ki-entwurf.
+_:b98_b2 ssp:handschriftSeite 30, 31;
+    ssp:zuordnung "estimate-lines".
+_:b98_b20 a ssp:Feld;
+    rdf:value "Doppelte Erbfolge: Gerade und Erbe der Frau, Erbe und Heergewäte des Mannes";
+    ssp:provenienz ssp:ki-entwurf.
+_:b98_b3 a ssp:Feld;
+    rdf:value "XXI";
+    ssp:hinweis "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b98_b4 a ssp:Fundstelle;
+    ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n52/mode/1up>;
+    ssp:digitalisatBlatt 53;
+    ssp:luebbenBisSeite "23";
+    ssp:luebbenBisZeile 13;
+    ssp:luebbenSeite "23";
+    ssp:luebbenZeile 11;
+    ssp:methode "hocr-abgleich".
+_:b98_b5 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 23";
+    ssp:lesung "Iewelich wif erft twier weghene";
+    ssp:ocrForm "lewelich wif erft twier weghcne";
+    ssp:provenienz ssp:ki-entwurf.
+_:b98_b6 a ssp:Feld;
+    rdf:value "Iewelich wif erft twier weghene, ir rade an ir nesten nichten, de ere van wifhaluen tohoret, dat erue an den nesten, it si wif oder man.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b98_b7 a ssp:Feld;
+    rdf:value "Jede Frau vererbt zweierlei: ihre Gerade an ihre nächste Nichte, die ihr von weiblicher Seite verwandt ist, das Erbe an den nächsten Verwandten, sei es Frau oder Mann.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b98_b8 ssp:handschriftSeite 31;
+    ssp:zuordnung "estimate-lines".
+_:b98_b9 a ssp:Feld;
+    rdf:value "XXII";
+    ssp:hinweis "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXIII";
+    ssp:provenienz ssp:ki-entwurf.
+_:b99_b0 ssp:betrifft begriff:dreissigster, begriff:erbe, begriff:erbloses-gut, begriff:fahrende-habe, begriff:gerade, begriff:heergewaete;
+    ssp:provenienz ssp:ki-entwurf.
 _:b99_b1 a ssp:Feld;
-    rdf:value "Fiskalisches Heimfallrecht mit Schutzfrist für abwesende Erben.";
+    rdf:value "Fällt Heergewäte, Erbe oder Gerade erblos an, wird es nach dem Dreißigsten dem Richter oder Fronboten übergeben. Der Richter verwahrt es Jahr und Tag und nimmt es dann für sich, außer der Erbe ist gefangen oder im Dienst des Reiches oder Gottes außer Landes – dann muss er warten. Das gilt für fahrende Habe.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b99_b10 a ssp:Feld;
+    rdf:value "Was von solchen Dingen ohne Erben anfällt, Heergewäte, Erbe oder Gerade, das soll man nach dem Dreißigsten dem Richter oder dem Fronboten übergeben, wenn er es fordert. Der Richter soll es Jahr und Tag unverbraucht aufbewahren und abwarten, ob jemand es mit Recht beansprucht. Danach wendet der Richter es zu seinem Nutzen, es sei denn, der Erbe ist gefangen oder im Dienst des Reiches oder in Gottes Dienst außer Landes. Dann muss er mit dem Erbe warten, bis er zurückkommt, denn in dieser Zeit kann er sein Erbe nicht versäumen. Dies gilt für fahrende Habe.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b99_b11 a ssp:Querverweis;
+    ssp:art "inhaltlich";
+    ssp:grund "Erbfolge bei Erbe, Gerade und Heergewäte";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:ziel id:lr-i-27.
+_:b99_b12 ssp:betrifft rolle:erbe, rolle:fronbote, rolle:richter;
+    ssp:provenienz ssp:ki-entwurf.
+_:b99_b13 a ssp:Feld;
+    rdf:value "Erbloses Gut fällt nach Jahr und Tag an den Richter";
     ssp:provenienz ssp:ki-entwurf.
 _:b99_b2 ssp:handschriftSeite 31;
     ssp:zuordnung "estimate-lines".
-_:b99_b3 a ssp:Fundstelle;
+_:b99_b3 a ssp:Feld;
+    rdf:value "XXIIII";
+    ssp:hinweis "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b99_b4 a ssp:Fundstelle;
     ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n52/mode/1up>;
     ssp:digitalisatBlatt 53;
     ssp:luebbenBisSeite "23";
@@ -21433,15 +22082,33 @@ _:b99_b3 a ssp:Fundstelle;
     ssp:luebbenSeite "23";
     ssp:luebbenZeile 18;
     ssp:methode "hocr-abgleich".
-_:b99_b4 a ssp:Feld;
-    rdf:value "So wat sodanes dinghes eruelos irsterft, herwede, erue eder rade, dat sal men antwerden den richtere eder des uronen boden, ofte het eschet, na den dritlighesten. Dat sal de richtere halden iar unde dagh vnuordan, unde Warden, ofte sie ieman dar to the na rechte. Sunt keret de richtere in sine nut, it ne si, dat de erue vanghen si eder in des rikes denest eder in godes denest buten lande. So mot he sin Warden mith den erue, alwent he weder come, wente he ne can sich an sinen erue de wile nicht uorsumen. Dit is gheredet uan uarender haue.";
-    ssp:provenienz ssp:quelle.
-_:b99_b5 a ssp:Feld;
-    rdf:value "Was von solchen Dingen ohne Erben anfällt, Heergewäte, Erbe oder Gerade, das soll man nach dem Dreißigsten dem Richter oder dem Fronboten übergeben, wenn er es fordert. Der Richter soll es Jahr und Tag unverbraucht aufbewahren und abwarten, ob jemand es mit Recht beansprucht. Danach wendet der Richter es zu seinem Nutzen, es sei denn, der Erbe ist gefangen oder im Dienst des Reiches oder in Gottes Dienst außer Landes. Dann muss er mit dem Erbe warten, bis er zurückkommt, denn in dieser Zeit kann er sein Erbe nicht versäumen. Dies gilt für fahrende Habe.";
+_:b99_b5 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 23";
+    ssp:lesung "na den drittighesten";
+    ssp:ocrForm "na den dritlighesten";
     ssp:provenienz ssp:ki-entwurf.
-_:b99_b6 ssp:provenienz ssp:ki-entwurf.
-_:b99_b7 a ssp:Feld;
-    rdf:value "Erbloses Gut";
+_:b99_b6 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 23";
+    ssp:lesung "unde warden, ofte sic ieman";
+    ssp:ocrForm "unde Warden, ofte sie ieman";
+    ssp:provenienz ssp:ki-entwurf.
+_:b99_b7 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 23";
+    ssp:lesung "sin warden mith";
+    ssp:ocrForm "sin Warden mith";
+    ssp:provenienz ssp:ki-entwurf.
+_:b99_b8 a ssp:OcrHinweis;
+    ssp:art "fussnote";
+    ssp:belegDruck "Druckbild Lübben S. 23";
+    ssp:hinweis "Im Druck „Dit is ‖ (f. 21) gheredet“ (Blattwechsel der Hs.).";
+    ssp:ocrForm "Dit is gheredet";
+    ssp:provenienz ssp:ki-entwurf.
+_:b99_b9 a ssp:Feld;
+    rdf:value "So wat sodanes dinghes eruelos irsterft, herwede, erue eder rade, dat sal men antwerden den richtere eder des uronen boden, ofte het eschet, na den drittighesten. Dat sal de richtere halden iar unde dagh vnuordan, unde warden, ofte sic ieman dar to the na rechte. Sunt keret de richtere in sine nut, it ne si, dat de erue vanghen si eder in des rikes denest eder in godes denest buten lande. So mot he sin warden mith den erue, alwent he weder come, wente he ne can sich an sinen erue de wile nicht uorsumen. Dit is gheredet uan uarender haue.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
     ssp:provenienz ssp:ki-entwurf.
 _:b9_b0 ssp:provenienz ssp:ki-entwurf.
 _:b9_b1 a ssp:Feld;
@@ -21508,6 +22175,14 @@ begriff:busse-wergeld a ssp:Konzept, ssp:Rechtsbegriff;
     skos:prefLabel "Buße und Wergeld";
     ssp:formOriginal "böte", "weregelt";
     ssp:provenienz ssp:ki-entwurf.
+begriff:dreissigster a ssp:Konzept, ssp:Rechtsbegriff;
+    skos:altLabel "Totengedächtnis", "dreißigster Tag nach dem Tod";
+    skos:definition _:b313_b93;
+    skos:inScheme ssp:Rechtsbegriffe;
+    skos:prefLabel "Dreißigster";
+    skos:related begriff:heergewaete, begriff:musteil, rolle:witwe;
+    ssp:formOriginal "drittegesten", "drittighesten";
+    ssp:provenienz ssp:ki-entwurf.
 begriff:ebenbuertigkeit a ssp:Konzept, ssp:Rechtsbegriff;
     skos:altLabel "Standesgleichheit", "gleiche Geburt";
     skos:definition _:b313_b38;
@@ -21539,6 +22214,14 @@ begriff:erbe a ssp:Konzept, ssp:Rechtsbegriff;
     skos:inScheme ssp:Rechtsbegriffe;
     skos:prefLabel "Erbe (Nachlass)";
     ssp:formOriginal "erue";
+    ssp:provenienz ssp:ki-entwurf.
+begriff:erbloses-gut a ssp:Konzept, ssp:Rechtsbegriff;
+    skos:altLabel "Heimfall an den Richter";
+    skos:definition _:b313_b94;
+    skos:inScheme ssp:Rechtsbegriffe;
+    skos:prefLabel "Erbloses Gut";
+    skos:related begriff:fahrende-habe, rolle:richter;
+    ssp:formOriginal "eruelos";
     ssp:provenienz ssp:ki-entwurf.
 begriff:fahrende-habe a ssp:Konzept, ssp:Rechtsbegriff;
     skos:altLabel "Fahrhabe", "bewegliches Gut";
@@ -21770,6 +22453,14 @@ begriff:verfuegung a ssp:Konzept, ssp:Rechtsbegriff;
     skos:inScheme ssp:Rechtsbegriffe;
     skos:prefLabel "Verfügung über Gut";
     ssp:formOriginal "gheuen", "uercopen", "uergheuen", "uplaten";
+    ssp:provenienz ssp:ki-entwurf.
+begriff:verschweigung a ssp:Konzept, ssp:Rechtsbegriff;
+    skos:altLabel "Rechtsverlust durch Schweigen", "Verjährung";
+    skos:definition _:b313_b95;
+    skos:inScheme ssp:Rechtsbegriffe;
+    skos:prefLabel "Verschweigung";
+    skos:related begriff:eigen;
+    ssp:formOriginal "uorswighen";
     ssp:provenienz ssp:ki-entwurf.
 begriff:vormundschaft a ssp:Konzept, ssp:Rechtsbegriff;
     skos:altLabel "Geschlechtsvormundschaft", "Munt", "Vertretung";
@@ -27021,292 +27712,904 @@ id:lr-i-20-s9-r1 a ssp:Rechtssatz;
     ssp:wortlaut "Morgengaue behalt en wif uppen hiligen ane tuch".
 id:lr-i-21 a ssp:Artikel;
     ssp:artikelNr 21;
-    ssp:bearbeitungsstufe "basis";
+    ssp:bearbeitungsstufe "vertieft";
     ssp:begriffe _:b93_b0;
     ssp:beschreibungModern _:b93_b1;
+    ssp:betrifftBegriff begriff:auflassung, begriff:eigen, begriff:gewere, begriff:leibzucht;
+    ssp:betrifftRolle rolle:ehefrau, rolle:ehemann, rolle:erbe, rolle:frau;
     ssp:buch "lr-i";
     ssp:hatParagraph id:lr-i-21-s1, id:lr-i-21-s2;
-    ssp:rollen _:b93_b10;
+    ssp:querverweis _:b93_b18, _:b93_b19;
+    ssp:rollen _:b93_b20;
     ssp:status ssp:ki-entwurf;
-    ssp:titelModern _:b93_b11;
+    ssp:titelModern _:b93_b21;
+    ssp:verweistAuf id:lr-i-20, id:lr-i-31;
     ssp:zitierform "Ldr. I 21".
 id:lr-i-21-s1 a ssp:Paragraph;
     ssp:handschrift _:b93_b2;
+    ssp:hatRechtssatz id:lr-i-21-s1-r1;
     ssp:luebben _:b93_b3;
+    ssp:ocrHinweis _:b93_b4, _:b93_b5;
     ssp:paragraphNr 1;
     ssp:teilVon id:lr-i-21;
     ssp:textOcr "Men mot ok wol vrowen eghen gheuen to eren liue, wo iunk se sin, mit eruen ghelof, in den richte dar dat eghen leghet in ieweliker stede, wo dar koninghes ban si.";
-    ssp:textOriginal _:b93_b4;
-    ssp:uebersetzungFrei _:b93_b5;
+    ssp:textOriginal _:b93_b6;
+    ssp:uebersetzungFrei _:b93_b7;
     ssp:zitierform "Ldr. I 21 § 1".
+id:lr-i-21-s1-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:person;
+    ssp:bedingung "mit Zustimmung der Erben, im Gericht, wo das Eigen liegt, an einer Stätte mit Königsbann";
+    ssp:begriffe begriff:auflassung, begriff:eigen, begriff:leibzucht;
+    ssp:beleg "lr-i-21 § 1";
+    ssp:belegtIn id:lr-i-21-s1;
+    ssp:betrifftBegriff begriff:auflassung, begriff:eigen, begriff:leibzucht;
+    ssp:betrifftRolle rolle:frau, rolle:person;
+    ssp:handlung "Frauen mit Zustimmung der Erben Eigen auf Lebenszeit geben";
+    ssp:modalitaet ssp:darf;
+    ssp:objekt "Eigen";
+    ssp:objektRolle rolle:frau;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Man darf Frauen, wie jung sie auch sind, mit Zustimmung der Erben Eigen auf Lebenszeit geben, im Gericht, in dem das Eigen liegt.";
+    ssp:wortlaut "Men mot ok wol vrowen eghen gheuen to eren liue, wo iunk se sin, mit eruen ghelof".
 id:lr-i-21-s2 a ssp:Paragraph;
-    ssp:handschrift _:b93_b6;
-    ssp:luebben _:b93_b7;
+    ssp:handschrift _:b93_b8;
+    ssp:hatRechtssatz id:lr-i-21-s2-r1, id:lr-i-21-s2-r2, id:lr-i-21-s2-r3;
+    ssp:kapitelOldenburg _:b93_b9;
+    ssp:luebben _:b93_b10;
+    ssp:ocrHinweis _:b93_b11, _:b93_b12, _:b93_b13, _:b93_b14, _:b93_b15;
     ssp:paragraphNr 2;
     ssp:teilVon id:lr-i-21;
     ssp:textOcr "Liftucht ne kan den urowen nin man braken, neweder naboren erue noch niinan uppc den dat göd besterft, se ne verwerket suluen, so dat se ouetbome uphowe eder lüde wise uan den göde, de dar to boren sin, eder to weleker wis se ere liftught ut eren weren lat, se ne wederdot binnen eren rechten deghedincghen, also se dar vmme schaldighet wirf, dar mach se sc mede vorlesen. Wirt dan en man uan sinen wiuc mit rechte schedeu, se behalt doch ere liftucht, de he er geuen heuet an sinen eghenen.";
-    ssp:textOriginal _:b93_b8;
-    ssp:uebersetzungFrei _:b93_b9;
+    ssp:textOriginal _:b93_b16;
+    ssp:uebersetzungFrei _:b93_b17;
     ssp:zitierform "Ldr. I 21 § 2".
+id:lr-i-21-s2-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:erbe;
+    ssp:ausnahme "außer sie verwirkt sie selbst";
+    ssp:begriffe begriff:leibzucht;
+    ssp:beleg "lr-i-21 § 2";
+    ssp:belegtIn id:lr-i-21-s2;
+    ssp:betrifftBegriff begriff:leibzucht;
+    ssp:betrifftRolle rolle:erbe, rolle:frau;
+    ssp:handlung "der Frau ihre Leibzucht brechen";
+    ssp:modalitaet ssp:darf_nicht;
+    ssp:objektRolle rolle:frau;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Die Leibzucht kann den Frauen niemand brechen, weder der nachgeborene Erbe noch ein anderer, an den das Gut fällt.";
+    ssp:wortlaut "Liftucht ne kan den urowen nin man braken, neweder naboren erue noch niman uppe den dat göd besterft".
+id:lr-i-21-s2-r2 a ssp:Rechtssatz;
+    ssp:adressat rolle:frau;
+    ssp:bedingung "wenn sie die Leibzucht verwirkt und nicht in den rechten Gerichtsfristen wiedergutmacht";
+    ssp:begriffe begriff:gewere, begriff:leibzucht;
+    ssp:beleg "lr-i-21 § 2";
+    ssp:belegtIn id:lr-i-21-s2;
+    ssp:betrifftBegriff begriff:gewere, begriff:leibzucht;
+    ssp:betrifftRolle rolle:frau;
+    ssp:handlung "die Leibzucht verlieren, wenn sie sie verwirkt und nicht fristgerecht wiedergutmacht";
+    ssp:modalitaet ssp:wird;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Haut die Frau Obstbäume um, vertreibt sie zugehörige Leute oder lässt sie die Leibzucht sonst aus ihrer Gewere und macht es nach der Beschuldigung nicht in den rechten Fristen wieder gut, kann sie die Leibzucht verlieren.";
+    ssp:wortlaut "se ne wederdot binnen eren rechten deghedincghen, also se dar vmme schuldighet wirt, dar mach se se mede vorlesen".
+id:lr-i-21-s2-r3 a ssp:Rechtssatz;
+    ssp:adressat rolle:ehefrau;
+    ssp:bedingung "bei rechtmäßiger Scheidung";
+    ssp:begriffe begriff:eigen, begriff:leibzucht;
+    ssp:beleg "lr-i-21 § 2";
+    ssp:belegtIn id:lr-i-21-s2;
+    ssp:betrifftBegriff begriff:eigen, begriff:leibzucht;
+    ssp:betrifftRolle rolle:ehefrau;
+    ssp:handlung "ihre Leibzucht auch nach rechtmäßiger Scheidung behalten";
+    ssp:modalitaet ssp:wird;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Wird ein Mann von seiner Frau mit Recht geschieden, behält sie dennoch die Leibzucht, die er ihr an seinem Eigen gegeben hat.";
+    ssp:wortlaut "se behalt doch ere liftucht, de he er geuen heuet an sinen eghenen".
 id:lr-i-22 a ssp:Artikel;
     ssp:artikelNr 22;
-    ssp:bearbeitungsstufe "basis";
+    ssp:bearbeitungsstufe "vertieft";
     ssp:begriffe _:b94_b0;
     ssp:beschreibungModern _:b94_b1;
+    ssp:betrifftBegriff begriff:dreissigster, begriff:eid, begriff:heergewaete, begriff:musteil, begriff:unschuldseid;
+    ssp:betrifftRolle rolle:erbe, rolle:gesinde, rolle:schwertmage, rolle:witwe;
     ssp:buch "lr-i";
     ssp:hatParagraph id:lr-i-22-s1, id:lr-i-22-s2, id:lr-i-22-s3, id:lr-i-22-s4, id:lr-i-22-s5;
-    ssp:rollen _:b94_b23;
+    ssp:querverweis _:b94_b48, _:b94_b49, _:b94_b50;
+    ssp:rollen _:b94_b51;
     ssp:status ssp:ki-entwurf;
-    ssp:titelModern _:b94_b24;
+    ssp:titelModern _:b94_b52;
+    ssp:verweistAuf id:lr-i-20, id:lr-i-23, id:lr-i-27;
     ssp:zitierform "Ldr. I 22".
 id:lr-i-22-s1 a ssp:Paragraph;
     ssp:handschrift _:b94_b2;
-    ssp:luebben _:b94_b3;
+    ssp:hatRechtssatz id:lr-i-22-s1-r1, id:lr-i-22-s1-r2;
+    ssp:kapitelOldenburg _:b94_b3;
+    ssp:luebben _:b94_b4;
     ssp:paragraphNr 1;
     ssp:teilVon id:lr-i-22;
     ssp:textOcr "De erue mot wol uaren to der wedewen in dat god er den drittegesten, up dat he beware, dat des nicht uorloren werde, des ene angheroret. Mit sinen rade sal ok de urowe begraft unde den drittegesten don, anders ne sal he nine walt hebben bet in den drittegesten.";
-    ssp:textOriginal _:b94_b4;
-    ssp:uebersetzungFrei _:b94_b5;
+    ssp:textOriginal _:b94_b5;
+    ssp:uebersetzungFrei _:b94_b6;
     ssp:zitierform "Ldr. I 22 § 1".
+id:lr-i-22-s1-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:erbe;
+    ssp:bedingung "vor dem Dreißigsten";
+    ssp:begriffe begriff:dreissigster;
+    ssp:beleg "lr-i-22 § 1";
+    ssp:belegtIn id:lr-i-22-s1;
+    ssp:betrifftBegriff begriff:dreissigster;
+    ssp:betrifftRolle rolle:erbe;
+    ssp:handlung "vor dem Dreißigsten zur Witwe ins Gut kommen, um Verluste zu verhüten";
+    ssp:modalitaet ssp:darf;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Der Erbe darf vor dem Dreißigsten zur Witwe ins Gut kommen, um darauf zu achten, dass nichts verloren geht, was ihn betrifft.";
+    ssp:wortlaut "De erue mot wol uaren to der wedewen in dat god er den drittegesten".
+id:lr-i-22-s1-r2 a ssp:Rechtssatz;
+    ssp:adressat rolle:witwe;
+    ssp:begriffe begriff:dreissigster;
+    ssp:beleg "lr-i-22 § 1";
+    ssp:belegtIn id:lr-i-22-s1;
+    ssp:betrifftBegriff begriff:dreissigster;
+    ssp:betrifftRolle rolle:witwe;
+    ssp:handlung "Begräbnis und Dreißigsten mit dem Rat des Erben ausrichten";
+    ssp:modalitaet ssp:muss;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Mit dem Rat des Erben soll die Frau das Begräbnis und den Dreißigsten ausrichten; sonst hat der Erbe bis zum Dreißigsten keine Gewalt.";
+    ssp:wortlaut "Mit sinen rade sal ok de urowe begraft unde den drittegesten don".
 id:lr-i-22-s2 a ssp:Paragraph;
-    ssp:handschrift _:b94_b6;
-    ssp:luebben _:b94_b7;
-    ssp:ocrHinweis _:b94_b8;
+    ssp:handschrift _:b94_b7;
+    ssp:hatRechtssatz id:lr-i-22-s2-r1, id:lr-i-22-s2-r2, id:lr-i-22-s2-r3, id:lr-i-22-s2-r4;
+    ssp:kapitelOldenburg _:b94_b8;
+    ssp:luebben _:b94_b9;
+    ssp:ocrHinweis _:b94_b10, _:b94_b11, _:b94_b12, _:b94_b13, _:b94_b14, _:b94_b15, _:b94_b16, _:b94_b17, _:b94_b18;
     ssp:paragraphNr 2;
     ssp:teilVon id:lr-i-22;
     ssp:textOcr "Van dem erue sal men erst den inghesinne gheuen ere uordenede Ion, als« um toboret bet in de tit, do ere here starf, vnde men sal se halden bet to dem drittegesten, dat se sie mögen besteden; wil auer de erue, se scbolen wol denen unde wol Ion untfan. Is eme to uele lones ghegheuen, des ne dornen se niebt weder gbenen. Beseket men em eres lones uan enen iare eder uan enen bahren, dat moten se wol uppen hilighen bekalden. Swe vppe gbenade denet, de mot den ernen gbenade manen. Streft ok de gemedede man, er he sin Ion uordene, dat eme gbelouet was, I (f* men is sinen eruen niebt mer lones plichtich to gbeuende den alse be uordenet badde und eme borede to der tit, do he starf.";
-    ssp:textOriginal _:b94_b9;
-    ssp:uebersetzungFrei _:b94_b10;
+    ssp:textOriginal _:b94_b19;
+    ssp:uebersetzungFrei _:b94_b20;
     ssp:zitierform "Ldr. I 22 § 2".
+id:lr-i-22-s2-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:gesinde;
+    ssp:begriffe begriff:dreissigster;
+    ssp:beleg "lr-i-22 § 2";
+    ssp:belegtIn id:lr-i-22-s2;
+    ssp:betrifftBegriff begriff:dreissigster;
+    ssp:betrifftRolle rolle:gesinde;
+    ssp:handlung "zuerst den verdienten Lohn aus dem Erbe und Unterhalt bis zum Dreißigsten erhalten";
+    ssp:modalitaet ssp:wird;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Aus dem Erbe soll man zuerst dem Gesinde den bis zum Tod des Herrn verdienten Lohn geben und es bis zum Dreißigsten unterhalten, damit es sich eine neue Stelle suchen kann.";
+    ssp:wortlaut "Van dem erue sal men erst den inghesinne gheuen ere uordenede lon".
+id:lr-i-22-s2-r2 a ssp:Rechtssatz;
+    ssp:adressat rolle:gesinde;
+    ssp:beleg "lr-i-22 § 2";
+    ssp:belegtIn id:lr-i-22-s2;
+    ssp:betrifftRolle rolle:gesinde;
+    ssp:handlung "zu viel erhaltenen Lohn zurückgeben müssen";
+    ssp:hinweis "„darf nicht“ hier im Sinne von „muss nicht“.";
+    ssp:modalitaet ssp:darf_nicht;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Ist dem Gesinde zu viel Lohn gegeben worden, muss es ihn nicht zurückgeben.";
+    ssp:wortlaut "Is eme to uele lones ghegheuen, des ne doruen se nicht weder gheuen".
+id:lr-i-22-s2-r3 a ssp:Rechtssatz;
+    ssp:adressat rolle:gesinde;
+    ssp:begriffe begriff:eid;
+    ssp:beleg "lr-i-22 § 2";
+    ssp:belegtIn id:lr-i-22-s2;
+    ssp:betrifftBegriff begriff:eid;
+    ssp:betrifftRolle rolle:gesinde;
+    ssp:handlung "bestrittenen Lohn für ein Jahr oder ein halbes mit Eid behaupten";
+    ssp:modalitaet ssp:darf;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Bestreitet man dem Gesinde seinen Lohn für ein Jahr oder ein halbes, kann es ihn mit Eid auf die Heiligen behaupten.";
+    ssp:wortlaut "dat moten se wol uppen hilighen behalden".
+id:lr-i-22-s2-r4 a ssp:Rechtssatz;
+    ssp:adressat rolle:erbe;
+    ssp:beleg "lr-i-22 § 2";
+    ssp:belegtIn id:lr-i-22-s2;
+    ssp:betrifftRolle rolle:erbe;
+    ssp:handlung "den Erben eines vorzeitig verstorbenen Knechts nur den verdienten Lohn schulden";
+    ssp:modalitaet ssp:ist;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Stirbt der gedungene Knecht, bevor er den versprochenen Lohn verdient hat, schuldet man seinen Erben nur, was er bis zu seinem Tod verdient hatte.";
+    ssp:wortlaut "men is sinen eruen nicht mer lones plichtich to gheuende den alse he uordenet hadde".
 id:lr-i-22-s3 a ssp:Paragraph;
-    ssp:handschrift _:b94_b11;
-    ssp:luebben _:b94_b12;
+    ssp:handschrift _:b94_b21;
+    ssp:hatRechtssatz id:lr-i-22-s3-r1;
+    ssp:kapitelOldenburg _:b94_b22;
+    ssp:luebben _:b94_b23;
+    ssp:ocrHinweis _:b94_b24, _:b94_b25, _:b94_b26;
     ssp:paragraphNr 3;
     ssp:teilVon id:lr-i-22;
     ssp:textOcr "Dar na mot de urowe iegben den enien müsdelen alle bouede spise, de na den drittegesten ouerblef in iewelken boue eres mannes, eder war de wtts binnen sinen weren.";
-    ssp:textOriginal _:b94_b13;
-    ssp:uebersetzungFrei _:b94_b14;
+    ssp:textOriginal _:b94_b27;
+    ssp:uebersetzungFrei _:b94_b28;
     ssp:zitierform "Ldr. I 22 § 3".
+id:lr-i-22-s3-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:witwe;
+    ssp:bedingung "nach dem Dreißigsten";
+    ssp:begriffe begriff:dreissigster, begriff:musteil;
+    ssp:beleg "lr-i-22 § 3";
+    ssp:belegtIn id:lr-i-22-s3;
+    ssp:betrifftBegriff begriff:dreissigster, begriff:musteil;
+    ssp:betrifftRolle rolle:witwe;
+    ssp:handlung "mit den Erben die übrige Hofspeise als Musteil teilen";
+    ssp:modalitaet ssp:muss;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Nach dem Dreißigsten muss die Frau mit den Erben alle Hofspeise, die auf den Höfen ihres Mannes übrig ist, als Musteil teilen.";
+    ssp:wortlaut "Dar na mot de urowe ieghen den eruen müsdelen alle houede spise".
 id:lr-i-22-s4 a ssp:Paragraph;
-    ssp:handschrift _:b94_b15;
-    ssp:luebben _:b94_b16;
+    ssp:handschrift _:b94_b29;
+    ssp:hatRechtssatz id:lr-i-22-s4-r1, id:lr-i-22-s4-r2;
+    ssp:kapitelOldenburg _:b94_b30;
+    ssp:luebben _:b94_b31;
+    ssp:ocrHinweis _:b94_b32, _:b94_b33, _:b94_b34, _:b94_b35, _:b94_b36, _:b94_b37, _:b94_b38;
     ssp:paragraphNr 4;
     ssp:teilVon id:lr-i-22;
     ssp:textOcr "So sal de urowe to berwede gheuen eres mannes swert unde dat beste ors gbesadelet eder pert, dat beste harnascb, dat be badde to enes mannes liue, do he starf an sinen gheweren, enen herepole, dat is en bedde, en küssen, en lilaken, en discblaken, twe beckene unde enen dwelen. Dit is en gbemene herwede to gbeuende unde recht, allen ne settet dar de lüde mer to, dat dar to nicht ne bort Swes dat wif nicht ne heuet deser dinghe, des ne darf se nicht gheuen, ofte se ere vnschult dar to dot, dat ses nicht ne hebbe, vor iewelike schult sunderliken. Swat men auer dar bewisen mach, dar ne mach man noch wif nine unschult uore don.";
-    ssp:textOriginal _:b94_b17;
-    ssp:uebersetzungFrei _:b94_b18;
+    ssp:textOriginal _:b94_b39;
+    ssp:uebersetzungFrei _:b94_b40;
     ssp:zitierform "Ldr. I 22 § 4".
+id:lr-i-22-s4-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:witwe;
+    ssp:begriffe begriff:heergewaete;
+    ssp:beleg "lr-i-22 § 4";
+    ssp:belegtIn id:lr-i-22-s4;
+    ssp:betrifftBegriff begriff:heergewaete;
+    ssp:betrifftRolle rolle:witwe;
+    ssp:handlung "das Heergewäte ihres Mannes herausgeben";
+    ssp:modalitaet ssp:muss;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Die Frau soll als Heergewäte das Schwert ihres Mannes, das beste Ross gesattelt oder Pferd, den besten Harnisch und einen Heerpfühl (Bett, Kissen, Leintuch, Tischtuch, zwei Becken, Handtuch) herausgeben.";
+    ssp:wortlaut "So sal de urowe to herwede gheuen eres mannes swert unde dat beste ors ghesadelet eder pert".
+id:lr-i-22-s4-r2 a ssp:Rechtssatz;
+    ssp:adressat rolle:witwe;
+    ssp:ausnahme "was man ihr nachweisen kann, dagegen gibt es keinen Unschuldseid";
+    ssp:begriffe begriff:heergewaete, begriff:unschuldseid;
+    ssp:beleg "lr-i-22 § 4";
+    ssp:belegtIn id:lr-i-22-s4;
+    ssp:betrifftBegriff begriff:heergewaete, begriff:unschuldseid;
+    ssp:betrifftRolle rolle:witwe;
+    ssp:handlung "nicht vorhandene Stücke des Heergewätes mit Unschuldseid verweigern";
+    ssp:modalitaet ssp:darf;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Hat die Frau einzelne dieser Dinge nicht, muss sie sie nicht geben, wenn sie für jede Forderung einzeln ihren Unschuldseid leistet.";
+    ssp:wortlaut "des ne darf se nicht gheuen, ofte se ere vnschult dar to dot, dat ses nicht ne hebbe".
 id:lr-i-22-s5 a ssp:Paragraph;
-    ssp:handschrift _:b94_b19;
-    ssp:luebben _:b94_b20;
+    ssp:handschrift _:b94_b41;
+    ssp:hatRechtssatz id:lr-i-22-s5-r1;
+    ssp:kapitelOldenburg _:b94_b42;
+    ssp:luebben _:b94_b43;
+    ssp:ocrHinweis _:b94_b44, _:b94_b45;
     ssp:paragraphNr 5;
     ssp:teilVon id:lr-i-22;
     ssp:textOcr "Swar * twe man eder die gheboren sin to enen 4J berwede, de elcleste nimpt dat swert to uoren, dat andre delet se under sik like*";
-    ssp:textOriginal _:b94_b21;
-    ssp:uebersetzungFrei _:b94_b22;
+    ssp:textOriginal _:b94_b46;
+    ssp:uebersetzungFrei _:b94_b47;
     ssp:zitierform "Ldr. I 22 § 5".
+id:lr-i-22-s5-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:schwertmage;
+    ssp:bedingung "wenn mehrere zu demselben Heergewäte berechtigt sind";
+    ssp:begriffe begriff:heergewaete;
+    ssp:beleg "lr-i-22 § 5";
+    ssp:belegtIn id:lr-i-22-s5;
+    ssp:betrifftBegriff begriff:heergewaete;
+    ssp:betrifftRolle rolle:schwertmage;
+    ssp:handlung "als Ältester mehrerer Berechtigter das Schwert vorweg nehmen";
+    ssp:modalitaet ssp:darf;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Sind zwei oder drei Männer zu einem Heergewäte berechtigt, nimmt der älteste das Schwert vorweg; das Übrige teilen sie gleich.";
+    ssp:wortlaut "de eldeste nimpt dat swert to uoren, dat andre delet se under sik like".
 id:lr-i-23 a ssp:Artikel;
     ssp:artikelNr 23;
-    ssp:bearbeitungsstufe "basis";
+    ssp:bearbeitungsstufe "vertieft";
     ssp:begriffe _:b95_b0;
     ssp:beschreibungModern _:b95_b1;
+    ssp:betrifftBegriff begriff:buergschaft, begriff:ebenbuertigkeit, begriff:heergewaete, begriff:muendigkeit, begriff:vormundschaft;
+    ssp:betrifftRolle rolle:erbe, rolle:kind, rolle:lehnsherr, rolle:muendel, rolle:rechter-vormund, rolle:schwertmage, rolle:sohn, rolle:vormund, rolle:witwe;
     ssp:buch "lr-i";
     ssp:hatParagraph id:lr-i-23-s1, id:lr-i-23-s2;
-    ssp:rollen _:b95_b10;
+    ssp:querverweis _:b95_b20, _:b95_b21, _:b95_b22, _:b95_b23;
+    ssp:rollen _:b95_b24;
     ssp:status ssp:ki-entwurf;
-    ssp:titelModern _:b95_b11;
+    ssp:titelModern _:b95_b25;
+    ssp:verweistAuf id:lr-i-11, id:lr-i-22, id:lr-i-42, id:lr-i-45;
     ssp:zitierform "Ldr. I 23".
 id:lr-i-23-s1 a ssp:Paragraph;
     ssp:handschrift _:b95_b2;
-    ssp:luebben _:b95_b3;
+    ssp:hatRechtssatz id:lr-i-23-s1-r1, id:lr-i-23-s1-r2;
+    ssp:kapitelOldenburg _:b95_b3;
+    ssp:luebben _:b95_b4;
+    ssp:ocrHinweis _:b95_b5;
     ssp:paragraphNr 1;
     ssp:teilVon id:lr-i-23;
     ssp:textOcr "Swar de sonen binnen eren iaren sin, ir eldeste euenbordighe swertmach nimpt dat herwede al ene und is der kindere uormunt dar an, bet se to eren iaren comen, so sal het eme weder gheuen, dar to al ir göd, he ne cunne se bereden, war het in ere bederf uordan hebbe eder it eme roflike und ane sine scult gheloset si.";
-    ssp:textOriginal _:b95_b4;
-    ssp:uebersetzungFrei _:b95_b5;
+    ssp:textOriginal _:b95_b6;
+    ssp:uebersetzungFrei _:b95_b7;
     ssp:zitierform "Ldr. I 23 § 1".
+id:lr-i-23-s1-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:schwertmage;
+    ssp:bedingung "wenn die Söhne unmündig sind";
+    ssp:begriffe begriff:ebenbuertigkeit, begriff:heergewaete, begriff:muendigkeit, begriff:vormundschaft;
+    ssp:beleg "lr-i-23 § 1";
+    ssp:belegtIn id:lr-i-23-s1;
+    ssp:betrifftBegriff begriff:ebenbuertigkeit, begriff:heergewaete, begriff:muendigkeit, begriff:vormundschaft;
+    ssp:betrifftRolle rolle:schwertmage, rolle:sohn;
+    ssp:handlung "das Heergewäte für unmündige Söhne nehmen und deren Vormund sein";
+    ssp:modalitaet ssp:wird;
+    ssp:objektRolle rolle:sohn;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Sind die Söhne unmündig, nimmt ihr ältester ebenbürtiger Schwertmage das Heergewäte allein und ist insoweit ihr Vormund, bis sie mündig werden.";
+    ssp:wortlaut "ir eldeste euenbordighe swertmach nimpt dat herwede al ene und is der kindere uormunt dar an".
+id:lr-i-23-s1-r2 a ssp:Rechtssatz;
+    ssp:adressat rolle:schwertmage;
+    ssp:ausnahme "außer er weist Verwendung für ihren Bedarf oder schuldlosen Verlust durch Raub nach";
+    ssp:bedingung "wenn die Söhne mündig werden";
+    ssp:begriffe begriff:heergewaete, begriff:vormundschaft;
+    ssp:beleg "lr-i-23 § 1";
+    ssp:belegtIn id:lr-i-23-s1;
+    ssp:betrifftBegriff begriff:heergewaete, begriff:vormundschaft;
+    ssp:betrifftRolle rolle:schwertmage, rolle:sohn;
+    ssp:handlung "Heergewäte und Gut bei Mündigkeit der Söhne herausgeben";
+    ssp:modalitaet ssp:muss;
+    ssp:objektRolle rolle:sohn;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Werden die Söhne mündig, muss er ihnen das Heergewäte und ihr ganzes Gut herausgeben, außer er weist nach, dass er es für ihren Bedarf verwendet hat oder es ihm ohne Schuld geraubt wurde.";
+    ssp:wortlaut "so sal het eme weder gheuen, dar to al ir göd".
 id:lr-i-23-s2 a ssp:Paragraph;
-    ssp:handschrift _:b95_b6;
-    ssp:luebben _:b95_b7;
+    ssp:handschrift _:b95_b8;
+    ssp:hatRechtssatz id:lr-i-23-s2-r1, id:lr-i-23-s2-r2, id:lr-i-23-s2-r3, id:lr-i-23-s2-r4;
+    ssp:kapitelOldenburg _:b95_b9;
+    ssp:luebben _:b95_b10;
+    ssp:ocrHinweis _:b95_b11, _:b95_b12, _:b95_b13, _:b95_b14, _:b95_b15, _:b95_b16, _:b95_b17;
     ssp:paragraphNr 2;
     ssp:teilVon id:lr-i-23;
     ssp:textOcr "Al si en kint to lenrechte to sinen iaren comen, sin rechte uoremunde sal it doch in sinen gode vorstan to sinen bederue, unde sinen heren in des kindes stede na des kindes rechte denen, de wile it sie suluen nicht bedenken ne can uan kintheyt eder nan dorheyt eder uan uncraft sines liues. Swe auer des kindes erue is, den sal des kindes uoremunde bereden uan iare to iare des kindes godes, unde ene des wis maken, dat hes in unpliclit nicht ne uordo, sint dat kint to einen iaren comen is, wente it is dicke cn der kindere uoremunde, unde en andere er erue. Swar auer de uoremunde ok erue is, dar ne darf he nemanne rekenen des kindes godes noch borghen setten. He is ok der wedewen uoremunde, bet se man nimpt, ofte he er euenbordich is.";
-    ssp:textOriginal _:b95_b8;
-    ssp:uebersetzungFrei _:b95_b9;
+    ssp:textOriginal _:b95_b18;
+    ssp:uebersetzungFrei _:b95_b19;
     ssp:zitierform "Ldr. I 23 § 2".
+id:lr-i-23-s2-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:rechter-vormund;
+    ssp:bedingung "solange das Kind sich nicht selbst versorgen kann";
+    ssp:begriffe begriff:lehen, begriff:muendigkeit, begriff:vormundschaft;
+    ssp:beleg "lr-i-23 § 2";
+    ssp:belegtIn id:lr-i-23-s2;
+    ssp:betrifftBegriff begriff:lehen, begriff:muendigkeit, begriff:vormundschaft;
+    ssp:betrifftRolle rolle:kind, rolle:rechter-vormund;
+    ssp:handlung "ein nach Lehnrecht mündiges, aber unfähiges Kind vertreten und für es dem Herrn dienen";
+    ssp:modalitaet ssp:muss;
+    ssp:objektRolle rolle:kind;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Auch wenn ein Kind nach Lehnrecht mündig ist, soll sein rechter Vormund es in seinem Gut vertreten und an seiner Stelle dem Herrn dienen, solange es wegen Kindheit, Torheit oder körperlicher Schwäche nicht selbst für sich sorgen kann.";
+    ssp:wortlaut "sin rechte uoremunde sal it doch in sinen gode vorstan to sinen bederue".
+id:lr-i-23-s2-r2 a ssp:Rechtssatz;
+    ssp:adressat rolle:vormund;
+    ssp:ausnahme "nicht, wenn der Vormund selbst Erbe ist";
+    ssp:begriffe begriff:vormundschaft;
+    ssp:beleg "lr-i-23 § 2";
+    ssp:belegtIn id:lr-i-23-s2;
+    ssp:betrifftBegriff begriff:vormundschaft;
+    ssp:betrifftRolle rolle:erbe, rolle:vormund;
+    ssp:handlung "dem Erben des Kindes jährlich Rechenschaft und Sicherheit geben";
+    ssp:modalitaet ssp:muss;
+    ssp:objektRolle rolle:erbe;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Dem Erben des Kindes muss der Vormund Jahr für Jahr über das Gut des Kindes Rechenschaft geben und Sicherheit leisten, dass er es nicht pflichtwidrig verbraucht.";
+    ssp:wortlaut "den sal des kindes uoremunde bereden uan iare to iare des kindes godes".
+id:lr-i-23-s2-r3 a ssp:Rechtssatz;
+    ssp:adressat rolle:vormund;
+    ssp:bedingung "wenn er selbst Erbe ist";
+    ssp:begriffe begriff:buergschaft, begriff:vormundschaft;
+    ssp:beleg "lr-i-23 § 2";
+    ssp:belegtIn id:lr-i-23-s2;
+    ssp:betrifftBegriff begriff:buergschaft, begriff:vormundschaft;
+    ssp:betrifftRolle rolle:vormund;
+    ssp:handlung "als Vormund und Erbe zugleich zur Rechenschaft oder Bürgenstellung verpflichtet werden";
+    ssp:hinweis "„darf nicht“ hier im Sinne von „muss nicht“.";
+    ssp:modalitaet ssp:darf_nicht;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Ist der Vormund zugleich Erbe, braucht er niemandem über das Gut des Kindes Rechenschaft zu geben noch Bürgen zu stellen.";
+    ssp:wortlaut "dar ne darf he nemanne rekenen des kindes godes noch borghen setten".
+id:lr-i-23-s2-r4 a ssp:Rechtssatz;
+    ssp:adressat rolle:vormund;
+    ssp:bedingung "wenn er ihr ebenbürtig ist";
+    ssp:begriffe begriff:ebenbuertigkeit, begriff:vormundschaft;
+    ssp:beleg "lr-i-23 § 2";
+    ssp:belegtIn id:lr-i-23-s2;
+    ssp:betrifftBegriff begriff:ebenbuertigkeit, begriff:vormundschaft;
+    ssp:betrifftRolle rolle:vormund, rolle:witwe;
+    ssp:handlung "auch Vormund der Witwe, bis sie heiratet, wenn er ihr ebenbürtig ist";
+    ssp:modalitaet ssp:ist;
+    ssp:objektRolle rolle:witwe;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Er ist auch Vormund der Witwe, bis sie einen Mann nimmt, wenn er ihr ebenbürtig ist.";
+    ssp:wortlaut "He is ok der wedewen uoremunde, bet se man nimpt, ofte he er euenbordich is".
 id:lr-i-24 a ssp:Artikel;
     ssp:artikelNr 24;
-    ssp:bearbeitungsstufe "basis";
+    ssp:bearbeitungsstufe "vertieft";
     ssp:begriffe _:b96_b0;
     ssp:beschreibungModern _:b96_b1;
+    ssp:betrifftBegriff begriff:erbe, begriff:gerade, begriff:heergewaete, begriff:morgengabe, begriff:musteil;
+    ssp:betrifftRolle rolle:erbe, rolle:frau, rolle:witwe;
     ssp:buch "lr-i";
     ssp:hatParagraph id:lr-i-24-s1, id:lr-i-24-s2, id:lr-i-24-s3, id:lr-i-24-s4;
-    ssp:rollen _:b96_b18;
+    ssp:querverweis _:b96_b31, _:b96_b32, _:b96_b33;
+    ssp:rollen _:b96_b34;
     ssp:status ssp:ki-entwurf;
-    ssp:titelModern _:b96_b19;
+    ssp:titelModern _:b96_b35;
+    ssp:verweistAuf id:lr-i-20, id:lr-i-22, id:lr-i-27;
     ssp:zitierform "Ldr. I 24".
 id:lr-i-24-s1 a ssp:Paragraph;
     ssp:handschrift _:b96_b2;
-    ssp:luebben _:b96_b3;
+    ssp:hatRechtssatz id:lr-i-24-s1-r1;
+    ssp:kapitelOldenburg _:b96_b3;
+    ssp:luebben _:b96_b4;
+    ssp:ocrHinweis _:b96_b5;
     ssp:paragraphNr 1;
     ssp:teilVon id:lr-i-24;
     ssp:textOcr "Na den herwede sal dat wif nemen ere morgengaue, dar höret to alle ueltperde, rindere, tzeghen vnde swin, de uor den herden gat, tunete unde timber.";
-    ssp:textOriginal _:b96_b4;
-    ssp:uebersetzungFrei _:b96_b5;
+    ssp:textOriginal _:b96_b6;
+    ssp:uebersetzungFrei _:b96_b7;
     ssp:zitierform "Ldr. I 24 § 1".
+id:lr-i-24-s1-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:witwe;
+    ssp:begriffe begriff:heergewaete, begriff:morgengabe;
+    ssp:beleg "lr-i-24 § 1";
+    ssp:belegtIn id:lr-i-24-s1;
+    ssp:betrifftBegriff begriff:heergewaete, begriff:morgengabe;
+    ssp:betrifftRolle rolle:witwe;
+    ssp:handlung "nach dem Heergewäte ihre Morgengabe nehmen";
+    ssp:modalitaet ssp:darf;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Nach dem Heergewäte nimmt die Frau ihre Morgengabe; dazu gehören alle Feldpferde, Rinder, Ziegen und Schweine, die mit dem Hirten gehen, Zäune und Bauholz.";
+    ssp:wortlaut "Na den herwede sal dat wif nemen ere morgengaue, dar horet to alle ueltperde, rindere, tzeghen vnde swin".
 id:lr-i-24-s2 a ssp:Paragraph;
-    ssp:handschrift _:b96_b6;
-    ssp:luebben _:b96_b7;
+    ssp:handschrift _:b96_b8;
+    ssp:hatRechtssatz id:lr-i-24-s2-r1;
+    ssp:luebben _:b96_b9;
+    ssp:ocrHinweis _:b96_b10, _:b96_b11;
     ssp:paragraphNr 2;
     ssp:teilVon id:lr-i-24;
     ssp:textOcr "Mesteswin boret auer to der müsdele.";
-    ssp:textOriginal _:b96_b8;
-    ssp:uebersetzungFrei _:b96_b9;
+    ssp:textOriginal _:b96_b12;
+    ssp:uebersetzungFrei _:b96_b13;
     ssp:zitierform "Ldr. I 24 § 2".
+id:lr-i-24-s2-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:witwe;
+    ssp:begriffe begriff:musteil;
+    ssp:beleg "lr-i-24 § 2";
+    ssp:belegtIn id:lr-i-24-s2;
+    ssp:betrifftBegriff begriff:musteil;
+    ssp:betrifftRolle rolle:witwe;
+    ssp:handlung "Mastschweine als Teil des Musteils erhalten";
+    ssp:modalitaet ssp:ist;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Mastschweine gehören zum Musteil.";
+    ssp:wortlaut "Mesteswin horet auer to der müsdele".
 id:lr-i-24-s3 a ssp:Paragraph;
-    ssp:handschrift _:b96_b10;
-    ssp:luebben _:b96_b11;
+    ssp:handschrift _:b96_b14;
+    ssp:hatRechtssatz id:lr-i-24-s3-r1, id:lr-i-24-s3-r2;
+    ssp:luebben _:b96_b15;
+    ssp:ocrHinweis _:b96_b16, _:b96_b17, _:b96_b18, _:b96_b19, _:b96_b20, _:b96_b21, _:b96_b22;
     ssp:paragraphNr 3;
     ssp:teilVon id:lr-i-24;
     ssp:textOcr "So nimpt se al dat to der rade bort, dat sunt alle schap, gense, kisten mit upghehauenen leden, al garn, bedde, polen, kussene, lilakene, dischlakene, dwelen, badelakene, beckene, luchtere, lin unde wiflike cledere, vingherne, armgolt, tzapel, saltere und alle boke, de to godes deneste höret, de urowen pleget to lesende, zedelen, laden, teppete, vmmehanghe, rucghelaken unde al ghebende. Dit hört to der vrowen rade. Noch is manigb clenode, dat dar in bort, al ne nome ic is sunderliken nicht, alse bürste, schere, speyghele; al laken unghesneden to urowen clede, golt noch suluer unghewroght ne bort den vrowen night. Wat bouen dit benomede dingb is, dat hört al to den erue.";
-    ssp:textOriginal _:b96_b12;
-    ssp:uebersetzungFrei _:b96_b13;
+    ssp:textOriginal _:b96_b23;
+    ssp:uebersetzungFrei _:b96_b24;
     ssp:zitierform "Ldr. I 24 § 3".
+id:lr-i-24-s3-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:witwe;
+    ssp:begriffe begriff:gerade;
+    ssp:beleg "lr-i-24 § 3";
+    ssp:belegtIn id:lr-i-24-s3;
+    ssp:betrifftBegriff begriff:gerade;
+    ssp:betrifftRolle rolle:witwe;
+    ssp:handlung "alles nehmen, was zur Gerade gehört";
+    ssp:modalitaet ssp:darf;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Die Frau nimmt alles, was zur Gerade gehört: Schafe, Gänse, Kisten mit aufklappbarem Deckel, Garn, Betten, Kissen, Tücher, Becken, Leuchter, Leinen, Frauenkleider, Ringe, Armgold, Kopfschmuck, Psalter und Andachtsbücher, Sessel, Truhen, Teppiche, Wandbehänge und Kopfputz.";
+    ssp:wortlaut "So nimpt se al dat to der rade hort".
+id:lr-i-24-s3-r2 a ssp:Rechtssatz;
+    ssp:adressat rolle:erbe;
+    ssp:begriffe begriff:erbe, begriff:gerade;
+    ssp:beleg "lr-i-24 § 3";
+    ssp:belegtIn id:lr-i-24-s3;
+    ssp:betrifftBegriff begriff:erbe, begriff:gerade;
+    ssp:betrifftRolle rolle:erbe;
+    ssp:handlung "alles über die genannten Geradestücke Hinausgehende erhalten";
+    ssp:modalitaet ssp:ist;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Ungeschnittenes Tuch sowie unverarbeitetes Gold und Silber gehören nicht den Frauen; was über die genannten Dinge hinausgeht, gehört zum Erbe.";
+    ssp:wortlaut "Wat bouen dit benomede dingh is, dat hort al to den erue".
 id:lr-i-24-s4 a ssp:Paragraph;
-    ssp:handschrift _:b96_b14;
-    ssp:luebben _:b96_b15;
+    ssp:handschrift _:b96_b25;
+    ssp:hatRechtssatz id:lr-i-24-s4-r1;
+    ssp:luebben _:b96_b26;
+    ssp:ocrHinweis _:b96_b27, _:b96_b28;
     ssp:paragraphNr 4;
     ssp:teilVon id:lr-i-24;
     ssp:textOcr "Wat des auer utestunt bi des doden mannes Huq, dat lose he, ofte he wille, den it to regbte boren sal.";
-    ssp:textOriginal _:b96_b16;
-    ssp:uebersetzungFrei _:b96_b17;
+    ssp:textOriginal _:b96_b29;
+    ssp:uebersetzungFrei _:b96_b30;
     ssp:zitierform "Ldr. I 24 § 4".
+id:lr-i-24-s4-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:erbe;
+    ssp:beleg "lr-i-24 § 4";
+    ssp:belegtIn id:lr-i-24-s4;
+    ssp:betrifftRolle rolle:erbe;
+    ssp:handlung "zu Lebzeiten des Mannes Verpfändetes auslösen";
+    ssp:modalitaet ssp:darf;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Was davon zu Lebzeiten des verstorbenen Mannes verpfändet war, darf auslösen, wem es von Rechts wegen zusteht, wenn er will.";
+    ssp:wortlaut "dat lose he, ofte he wille, den it to reghte horen sal".
 id:lr-i-25 a ssp:Artikel;
     ssp:artikelNr 25;
-    ssp:bearbeitungsstufe "basis";
+    ssp:bearbeitungsstufe "vertieft";
     ssp:begriffe _:b97_b0;
     ssp:beschreibungModern _:b97_b1;
+    ssp:betrifftBegriff begriff:erbe, begriff:fahrende-habe, begriff:heerschild, begriff:lehen, begriff:lehnrecht, begriff:muendigkeit, begriff:zeugenbeweis;
+    ssp:betrifftRolle rolle:bruder, rolle:ehefrau, rolle:erbe, rolle:kind, rolle:mann, rolle:moench, rolle:priester;
     ssp:buch "lr-i";
     ssp:hatParagraph id:lr-i-25-s1, id:lr-i-25-s2, id:lr-i-25-s3, id:lr-i-25-s4, id:lr-i-25-s5;
-    ssp:rollen _:b97_b23;
+    ssp:querverweis _:b97_b40, _:b97_b41;
+    ssp:rollen _:b97_b42;
     ssp:status ssp:ki-entwurf;
-    ssp:titelModern _:b97_b24;
+    ssp:titelModern _:b97_b43;
+    ssp:verweistAuf id:lr-i-3, id:lr-i-5;
     ssp:zitierform "Ldr. I 25".
 id:lr-i-25-s1 a ssp:Paragraph;
     ssp:handschrift _:b97_b2;
-    ssp:luebben _:b97_b3;
+    ssp:hatRechtssatz id:lr-i-25-s1-r1, id:lr-i-25-s1-r2;
+    ssp:kapitelOldenburg _:b97_b3;
+    ssp:luebben _:b97_b4;
+    ssp:ocrHinweis _:b97_b5;
     ssp:paragraphNr 1;
     ssp:teilVon id:lr-i-25;
     ssp:textOcr "De pape delt mit den brodere unde nicht mit den moneke.";
-    ssp:textOriginal _:b97_b4;
-    ssp:uebersetzungFrei _:b97_b5;
+    ssp:textOriginal _:b97_b6;
+    ssp:uebersetzungFrei _:b97_b7;
     ssp:zitierform "Ldr. I 25 § 1".
+id:lr-i-25-s1-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:priester;
+    ssp:begriffe begriff:erbe;
+    ssp:beleg "lr-i-25 § 1";
+    ssp:belegtIn id:lr-i-25-s1;
+    ssp:betrifftBegriff begriff:erbe;
+    ssp:betrifftRolle rolle:priester;
+    ssp:handlung "mit den Brüdern teilen";
+    ssp:modalitaet ssp:wird;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Der Priester teilt mit den Brüdern, der Mönch dagegen nicht.";
+    ssp:wortlaut "De pape delt mit den brodere unde nicht mit den moneke".
+id:lr-i-25-s1-r2 a ssp:Rechtssatz;
+    ssp:adressat rolle:moench;
+    ssp:begriffe begriff:erbe;
+    ssp:beleg "lr-i-25 § 1";
+    ssp:belegtIn id:lr-i-25-s1;
+    ssp:betrifftBegriff begriff:erbe;
+    ssp:betrifftRolle rolle:moench;
+    ssp:handlung "mit den Brüdern am Erbe teilen";
+    ssp:modalitaet ssp:darf_nicht;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Der Mönch teilt nicht mit den Brüdern.";
+    ssp:wortlaut "unde nicht mit den moneke".
 id:lr-i-25-s2 a ssp:Paragraph;
-    ssp:handschrift _:b97_b6;
-    ssp:luebben _:b97_b7;
+    ssp:handschrift _:b97_b8;
+    ssp:hatRechtssatz id:lr-i-25-s2-r1;
+    ssp:kapitelOldenburg _:b97_b9;
+    ssp:luebben _:b97_b10;
+    ssp:ocrHinweis _:b97_b11;
     ssp:paragraphNr 2;
     ssp:teilVon id:lr-i-25;
     ssp:textOcr "Moneket men en kint binnen sinen iaren, dat mot wol binnen sinen iaren utvaren unde behalt lenrecht unde lantrecht.";
-    ssp:textOriginal _:b97_b8;
-    ssp:uebersetzungFrei _:b97_b9;
+    ssp:textOriginal _:b97_b12;
+    ssp:uebersetzungFrei _:b97_b13;
     ssp:zitierform "Ldr. I 25 § 2".
+id:lr-i-25-s2-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:kind;
+    ssp:bedingung "wenn es unmündig ins Kloster gegeben wurde";
+    ssp:begriffe begriff:lehnrecht, begriff:muendigkeit;
+    ssp:beleg "lr-i-25 § 2";
+    ssp:belegtIn id:lr-i-25-s2;
+    ssp:betrifftBegriff begriff:lehnrecht, begriff:muendigkeit;
+    ssp:betrifftRolle rolle:kind;
+    ssp:handlung "als unmündig ins Kloster Gegebenes vor der Mündigkeit austreten und Land- und Lehnrecht behalten";
+    ssp:modalitaet ssp:darf;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Wird ein Kind unmündig ins Kloster gegeben, darf es vor seiner Mündigkeit austreten und behält Lehnrecht und Landrecht.";
+    ssp:wortlaut "dat mot wol binnen sinen iaren utvaren unde behalt lenrecht unde lantrecht".
 id:lr-i-25-s3 a ssp:Paragraph;
-    ssp:handschrift _:b97_b10;
-    ssp:luebben _:b97_b11;
-    ssp:ocrHinweis _:b97_b12;
+    ssp:handschrift _:b97_b14;
+    ssp:hatRechtssatz id:lr-i-25-s3-r1;
+    ssp:kapitelOldenburg _:b97_b15;
+    ssp:luebben _:b97_b16;
+    ssp:ocrHinweis _:b97_b17, _:b97_b18, _:b97_b19, _:b97_b20, _:b97_b21, _:b97_b22;
     ssp:paragraphNr 3;
     ssp:teilVon id:lr-i-25;
     ssp:textOcr "Begift sie auer en j| man, de to sinen iaren comen is, he heuet sie uan lantrechte unde uan lenrechte gheleget unde sine len sin ledieb, wante he den herescbilt heuet uppe gheuen, ersten men des tügh hebbe an den moniken, dar he begheuen was, eder in seuen mannen siner ghenoten, de ene in den leuende hebbe£ ghesen, alne uare he ut in enen iare, alse grawer monike recht is.";
-    ssp:textOriginal _:b97_b13;
-    ssp:uebersetzungFrei _:b97_b14;
+    ssp:textOriginal _:b97_b23;
+    ssp:uebersetzungFrei _:b97_b24;
     ssp:zitierform "Ldr. I 25 § 3".
+id:lr-i-25-s3-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:moench;
+    ssp:bedingung "wenn das Zeugnis der Mönche oder von sieben Standesgenossen vorliegt";
+    ssp:begriffe begriff:heerschild, begriff:lehen, begriff:lehnrecht, begriff:zeugenbeweis;
+    ssp:beleg "lr-i-25 § 3";
+    ssp:belegtIn id:lr-i-25-s3;
+    ssp:betrifftBegriff begriff:heerschild, begriff:lehen, begriff:lehnrecht, begriff:zeugenbeweis;
+    ssp:betrifftRolle rolle:moench;
+    ssp:handlung "durch Klostereintritt als Mündiger Land- und Lehnrecht verlieren";
+    ssp:modalitaet ssp:wird;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Tritt ein mündiger Mann ins Kloster ein, hat er sich des Landrechts und Lehnrechts begeben und seine Lehen werden frei, weil er den Heerschild aufgegeben hat – auch wenn er binnen eines Jahres wieder austritt.";
+    ssp:wortlaut "he heuet sic uan lantrechte unde uan lenrechte gheleget unde sine len sin ledich".
 id:lr-i-25-s4 a ssp:Paragraph;
-    ssp:handschrift _:b97_b15;
-    ssp:luebben _:b97_b16;
+    ssp:handschrift _:b97_b25;
+    ssp:hatRechtssatz id:lr-i-25-s4-r1, id:lr-i-25-s4-r2;
+    ssp:kapitelOldenburg _:b97_b26;
+    ssp:luebben _:b97_b27;
+    ssp:ocrHinweis _:b97_b28, _:b97_b29, _:b97_b30;
     ssp:paragraphNr 4;
     ssp:teilVon id:lr-i-25;
     ssp:textOcr "Heuet auer he sie begheuen ane sines echten wiues willen, vnde uorderet se ene to senetrechte ut den leuende, sin lantreclit heuet he behalden vnde nicht sin len, dar he afghestan is, wente en mau mot wol sinen hereschilt neder legghen ane sines wiues ghelof.";
-    ssp:textOriginal _:b97_b17;
-    ssp:uebersetzungFrei _:b97_b18;
+    ssp:textOriginal _:b97_b31;
+    ssp:uebersetzungFrei _:b97_b32;
     ssp:zitierform "Ldr. I 25 § 4".
+id:lr-i-25-s4-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:ehefrau;
+    ssp:bedingung "wenn er ohne ihren Willen eingetreten ist";
+    ssp:begriffe begriff:lehen;
+    ssp:beleg "lr-i-25 § 4";
+    ssp:belegtIn id:lr-i-25-s4;
+    ssp:betrifftBegriff begriff:lehen;
+    ssp:betrifftRolle rolle:ehefrau, rolle:ehemann;
+    ssp:handlung "den ohne ihren Willen eingetretenen Mann nach Sendrecht aus dem Kloster zurückfordern";
+    ssp:modalitaet ssp:darf;
+    ssp:objektRolle rolle:ehemann;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Ist ein Mann ohne den Willen seiner Ehefrau ins Kloster gegangen und fordert sie ihn nach Sendrecht zurück, behält er sein Landrecht, nicht aber sein Lehen.";
+    ssp:wortlaut "vnde uorderet se ene to senetrechte ut den leuende, sin lantrecht heuet he behalden vnde nicht sin len".
+id:lr-i-25-s4-r2 a ssp:Rechtssatz;
+    ssp:adressat rolle:mann;
+    ssp:begriffe begriff:heerschild;
+    ssp:beleg "lr-i-25 § 4";
+    ssp:belegtIn id:lr-i-25-s4;
+    ssp:betrifftBegriff begriff:heerschild;
+    ssp:betrifftRolle rolle:mann;
+    ssp:handlung "den Heerschild ohne Zustimmung der Ehefrau niederlegen";
+    ssp:modalitaet ssp:darf;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Ein Mann darf seinen Heerschild auch ohne Zustimmung seiner Frau niederlegen.";
+    ssp:wortlaut "en man mot wol sinen hereschilt neder legghen ane sines wiues ghelof".
 id:lr-i-25-s5 a ssp:Paragraph;
-    ssp:handschrift _:b97_b19;
-    ssp:luebben _:b97_b20;
+    ssp:handschrift _:b97_b33;
+    ssp:hatRechtssatz id:lr-i-25-s5-r1;
+    ssp:luebben _:b97_b34;
+    ssp:ocrHinweis _:b97_b35, _:b97_b36, _:b97_b37;
     ssp:paragraphNr 5;
     ssp:teilVon id:lr-i-25;
     ssp:textOcr "Streft en kint eder begift » men it binnen sinen iaren, swe sine varende haue under eme heuet, de sal se antworden den genen, uppe den se irsteruen moghte na sinen dode, se ne si mit sinen willen uordan.";
-    ssp:textOriginal _:b97_b21;
-    ssp:uebersetzungFrei _:b97_b22;
+    ssp:textOriginal _:b97_b38;
+    ssp:uebersetzungFrei _:b97_b39;
     ssp:zitierform "Ldr. I 25 § 5".
+id:lr-i-25-s5-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:person;
+    ssp:ausnahme "außer sie ist mit dem Willen des Kindes verbraucht";
+    ssp:begriffe begriff:erbe, begriff:fahrende-habe;
+    ssp:beleg "lr-i-25 § 5";
+    ssp:belegtIn id:lr-i-25-s5;
+    ssp:betrifftBegriff begriff:erbe, begriff:fahrende-habe;
+    ssp:betrifftRolle rolle:erbe, rolle:person;
+    ssp:handlung "die fahrende Habe eines verstorbenen oder ins Kloster gegebenen Kindes an dessen Erben herausgeben";
+    ssp:modalitaet ssp:muss;
+    ssp:objektRolle rolle:erbe;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Stirbt ein Kind oder wird es unmündig ins Kloster gegeben, muss der, der seine fahrende Habe hat, sie denen herausgeben, die sie nach seinem Tod erben würden.";
+    ssp:wortlaut "swe sine varende haue under eme heuet, de sal se antworden den genen, uppe den se irsteruen moghte na sinen dode".
 id:lr-i-27 a ssp:Artikel;
     ssp:artikelNr 27;
-    ssp:bearbeitungsstufe "basis";
+    ssp:bearbeitungsstufe "vertieft";
     ssp:begriffe _:b98_b0;
     ssp:beschreibungModern _:b98_b1;
+    ssp:betrifftBegriff begriff:ebenbuertigkeit, begriff:erbe, begriff:gerade, begriff:heergewaete, begriff:heerschild, begriff:sippe;
+    ssp:betrifftRolle rolle:erbe, rolle:frau, rolle:ritterbuertiger, rolle:schwertmage;
     ssp:buch "lr-i";
     ssp:hatParagraph id:lr-i-27-s1, id:lr-i-27-s2;
-    ssp:rollen _:b98_b10;
+    ssp:querverweis _:b98_b16, _:b98_b17, _:b98_b18;
+    ssp:rollen _:b98_b19;
     ssp:status ssp:ki-entwurf;
-    ssp:titelModern _:b98_b11;
+    ssp:titelModern _:b98_b20;
+    ssp:verweistAuf id:lr-i-17, id:lr-i-22, id:lr-i-24;
     ssp:zitierform "Ldr. I 27".
 id:lr-i-27-s1 a ssp:Paragraph;
     ssp:handschrift _:b98_b2;
-    ssp:luebben _:b98_b3;
+    ssp:hatRechtssatz id:lr-i-27-s1-r1, id:lr-i-27-s1-r2;
+    ssp:kapitelOldenburg _:b98_b3;
+    ssp:luebben _:b98_b4;
+    ssp:ocrHinweis _:b98_b5;
     ssp:paragraphNr 1;
     ssp:teilVon id:lr-i-27;
     ssp:textOcr "lewelich wif erft twier weghcne, ir rade an ir nesten nichten, de ere van wifhaluen tohoret, dat erue an den nesten, it si wif oder man.";
-    ssp:textOriginal _:b98_b4;
-    ssp:uebersetzungFrei _:b98_b5;
+    ssp:textOriginal _:b98_b6;
+    ssp:uebersetzungFrei _:b98_b7;
     ssp:zitierform "Ldr. I 27 § 1".
+id:lr-i-27-s1-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:frau;
+    ssp:begriffe begriff:gerade, begriff:sippe;
+    ssp:beleg "lr-i-27 § 1";
+    ssp:belegtIn id:lr-i-27-s1;
+    ssp:betrifftBegriff begriff:gerade, begriff:sippe;
+    ssp:betrifftRolle rolle:frau;
+    ssp:handlung "die Gerade an die nächste Nichte von weiblicher Seite vererben";
+    ssp:modalitaet ssp:ist;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Jede Frau vererbt ihre Gerade an ihre nächste Nichte, die ihr von weiblicher Seite verwandt ist.";
+    ssp:wortlaut "Iewelich wif erft twier weghene, ir rade an ir nesten nichten, de ere van wifhaluen tohoret".
+id:lr-i-27-s1-r2 a ssp:Rechtssatz;
+    ssp:adressat rolle:frau;
+    ssp:begriffe begriff:erbe;
+    ssp:beleg "lr-i-27 § 1";
+    ssp:belegtIn id:lr-i-27-s1;
+    ssp:betrifftBegriff begriff:erbe;
+    ssp:betrifftRolle rolle:frau;
+    ssp:handlung "das Erbe an den nächsten Verwandten vererben";
+    ssp:modalitaet ssp:ist;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Das Erbe der Frau fällt an den nächsten Verwandten, sei es Frau oder Mann.";
+    ssp:wortlaut "dat erue an den nesten, it si wif oder man".
 id:lr-i-27-s2 a ssp:Paragraph;
-    ssp:handschrift _:b98_b6;
-    ssp:luebben _:b98_b7;
+    ssp:handschrift _:b98_b8;
+    ssp:hatRechtssatz id:lr-i-27-s2-r1, id:lr-i-27-s2-r2;
+    ssp:kapitelOldenburg _:b98_b9;
+    ssp:luebben _:b98_b10;
+    ssp:ocrHinweis _:b98_b11, _:b98_b12, _:b98_b13;
     ssp:paragraphNr 2;
     ssp:teilVon id:lr-i-27;
     ssp:textOcr "lewelich man uan ridders art erft ok twier weghene: dat erue in den nesten euenbordighen magh, swe de si, unde dat herwede in den nesten swertmagb. Swelich man uan ridders art nicht nis, an dem tostad des hereschildes, de let hinder eme erue to nemende, alse he steift, unde nyn herwede.";
-    ssp:textOriginal _:b98_b8;
-    ssp:uebersetzungFrei _:b98_b9;
+    ssp:textOriginal _:b98_b14;
+    ssp:uebersetzungFrei _:b98_b15;
     ssp:zitierform "Ldr. I 27 § 2".
+id:lr-i-27-s2-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:ritterbuertiger;
+    ssp:begriffe begriff:ebenbuertigkeit, begriff:erbe, begriff:heergewaete;
+    ssp:beleg "lr-i-27 § 2";
+    ssp:belegtIn id:lr-i-27-s2;
+    ssp:betrifftBegriff begriff:ebenbuertigkeit, begriff:erbe, begriff:heergewaete;
+    ssp:betrifftRolle rolle:ritterbuertiger;
+    ssp:handlung "Erbe an den nächsten ebenbürtigen Verwandten und Heergewäte an den nächsten Schwertmagen vererben";
+    ssp:modalitaet ssp:ist;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Jeder Mann von ritterlicher Art vererbt das Erbe an den nächsten ebenbürtigen Verwandten und das Heergewäte an den nächsten Schwertmagen.";
+    ssp:wortlaut "dat erue in den nesten euenbordighen magh, swe de si, unde dat herwede in den nesten swertmagh".
+id:lr-i-27-s2-r2 a ssp:Rechtssatz;
+    ssp:adressat rolle:mann;
+    ssp:bedingung "wenn er nicht von ritterlicher Art ist";
+    ssp:begriffe begriff:heergewaete, begriff:heerschild;
+    ssp:beleg "lr-i-27 § 2";
+    ssp:belegtIn id:lr-i-27-s2;
+    ssp:betrifftBegriff begriff:heergewaete, begriff:heerschild;
+    ssp:betrifftRolle rolle:mann;
+    ssp:handlung "als Nicht-Ritterbürtiger Erbe, aber kein Heergewäte hinterlassen";
+    ssp:modalitaet ssp:ist;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Wer nicht von ritterlicher Art ist, mit dem endet der Heerschild; er hinterlässt Erbe, aber kein Heergewäte.";
+    ssp:wortlaut "de let hinder eme erue to nemende, alse he sterft, unde nyn herwede".
 id:lr-i-28 a ssp:Artikel;
     ssp:artikelNr 28;
-    ssp:bearbeitungsstufe "basis";
+    ssp:bearbeitungsstufe "vertieft";
     ssp:begriffe _:b99_b0;
     ssp:beschreibungModern _:b99_b1;
+    ssp:betrifftBegriff begriff:dreissigster, begriff:erbe, begriff:erbloses-gut, begriff:fahrende-habe, begriff:gerade, begriff:heergewaete;
+    ssp:betrifftRolle rolle:erbe, rolle:fronbote, rolle:richter;
     ssp:buch "lr-i";
     ssp:hatParagraph id:lr-i-28-s1;
-    ssp:rollen _:b99_b6;
+    ssp:querverweis _:b99_b11;
+    ssp:rollen _:b99_b12;
     ssp:status ssp:ki-entwurf;
-    ssp:titelModern _:b99_b7;
+    ssp:titelModern _:b99_b13;
+    ssp:verweistAuf id:lr-i-27;
     ssp:zitierform "Ldr. I 28".
 id:lr-i-28-s1 a ssp:Paragraph;
     ssp:handschrift _:b99_b2;
-    ssp:luebben _:b99_b3;
+    ssp:hatRechtssatz id:lr-i-28-s1-r1, id:lr-i-28-s1-r2, id:lr-i-28-s1-r3;
+    ssp:kapitelOldenburg _:b99_b3;
+    ssp:luebben _:b99_b4;
+    ssp:ocrHinweis _:b99_b5, _:b99_b6, _:b99_b7, _:b99_b8;
     ssp:paragraphNr 1;
     ssp:teilVon id:lr-i-28;
     ssp:textOcr "So wat sodanes dinghes eruelos irsterft, herwede, erue eder rade, dat sal men antwerden den richtere eder des uronen boden, ofte het eschet, na den dritlighesten. Dat sal de richtere halden iar unde dagh vnuordan, unde Warden, ofte sie ieman dar to the na rechte. Sunt keret de richtere in sine nut, it ne si, dat de erue vanghen si eder in des rikes denest eder in godes denest buten lande. So mot he sin Warden mith den erue, alwent he weder come, wente he ne can sich an sinen erue de wile nicht uorsumen. Dit is gheredet uan uarender haue.";
-    ssp:textOriginal _:b99_b4;
-    ssp:uebersetzungFrei _:b99_b5;
+    ssp:textOriginal _:b99_b9;
+    ssp:uebersetzungFrei _:b99_b10;
     ssp:zitierform "Ldr. I 28 § 1".
+id:lr-i-28-s1-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:person;
+    ssp:bedingung "wenn er es fordert, nach dem Dreißigsten";
+    ssp:begriffe begriff:dreissigster, begriff:erbloses-gut;
+    ssp:beleg "lr-i-28 § 1";
+    ssp:belegtIn id:lr-i-28-s1;
+    ssp:betrifftBegriff begriff:dreissigster, begriff:erbloses-gut;
+    ssp:betrifftRolle rolle:person, rolle:richter;
+    ssp:handlung "erbloses Gut nach dem Dreißigsten dem Richter oder Fronboten übergeben";
+    ssp:modalitaet ssp:muss;
+    ssp:objektRolle rolle:richter;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Erbloses Heergewäte, Erbe oder Gerade muss man nach dem Dreißigsten dem Richter oder dem Fronboten übergeben, wenn er es fordert.";
+    ssp:wortlaut "dat sal men antwerden den richtere eder des uronen boden, ofte het eschet, na den drittighesten".
+id:lr-i-28-s1-r2 a ssp:Rechtssatz;
+    ssp:adressat rolle:richter;
+    ssp:begriffe begriff:erbloses-gut;
+    ssp:beleg "lr-i-28 § 1";
+    ssp:belegtIn id:lr-i-28-s1;
+    ssp:betrifftBegriff begriff:erbloses-gut;
+    ssp:betrifftRolle rolle:richter;
+    ssp:handlung "erbloses Gut Jahr und Tag unverbraucht verwahren";
+    ssp:modalitaet ssp:muss;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Der Richter muss es Jahr und Tag unverbraucht verwahren und abwarten, ob jemand es mit Recht beansprucht.";
+    ssp:wortlaut "Dat sal de richtere halden iar unde dagh vnuordan".
+id:lr-i-28-s1-r3 a ssp:Rechtssatz;
+    ssp:adressat rolle:richter;
+    ssp:ausnahme "außer der Erbe ist gefangen oder im Dienst des Reiches oder Gottes außer Landes; dann muss er bis zu dessen Rückkehr warten";
+    ssp:begriffe begriff:erbloses-gut, begriff:fahrende-habe;
+    ssp:beleg "lr-i-28 § 1";
+    ssp:belegtIn id:lr-i-28-s1;
+    ssp:betrifftBegriff begriff:erbloses-gut, begriff:fahrende-habe;
+    ssp:betrifftRolle rolle:richter;
+    ssp:handlung "erbloses Gut nach Jahr und Tag für sich nehmen";
+    ssp:modalitaet ssp:darf;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Danach wendet der Richter es zu seinem Nutzen.";
+    ssp:wortlaut "Sunt keret de richtere in sine nut".
 id:lr-i-29 a ssp:Artikel;
     ssp:artikelNr 29;
-    ssp:bearbeitungsstufe "basis";
+    ssp:bearbeitungsstufe "vertieft";
     ssp:begriffe _:b100_b0;
     ssp:beschreibungModern _:b100_b1;
+    ssp:betrifftBegriff begriff:eigen, begriff:erbe, begriff:verschweigung;
+    ssp:betrifftRolle rolle:sachse, rolle:schwabe;
     ssp:buch "lr-i";
     ssp:hatParagraph id:lr-i-29-s1;
-    ssp:rollen _:b100_b6;
+    ssp:querverweis _:b100_b9;
+    ssp:rollen _:b100_b10;
     ssp:status ssp:ki-entwurf;
-    ssp:titelModern _:b100_b7;
+    ssp:titelModern _:b100_b11;
+    ssp:verweistAuf id:lr-i-19;
     ssp:zitierform "Ldr. I 29".
 id:lr-i-29-s1 a ssp:Paragraph;
     ssp:handschrift _:b100_b2;
+    ssp:hatRechtssatz id:lr-i-29-s1-r1, id:lr-i-29-s1-r2;
     ssp:luebben _:b100_b3;
+    ssp:ocrHinweis _:b100_b4, _:b100_b5, _:b100_b6;
     ssp:paragraphNr 1;
     ssp:teilVon id:lr-i-29;
     ssp:textOcr "An eghene unde an höue magh sie de sasse uorswighen binnen drittigh iaren unde iar unde daghe und er nicht. Dat rike unde de swaue ne moghen sie nimmer uorswighen an eren erue, de wile se dat ghetughen moghen.";
-    ssp:textOriginal _:b100_b4;
-    ssp:uebersetzungFrei _:b100_b5;
+    ssp:textOriginal _:b100_b7;
+    ssp:uebersetzungFrei _:b100_b8;
     ssp:zitierform "Ldr. I 29 § 1".
+id:lr-i-29-s1-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:sachse;
+    ssp:begriffe begriff:eigen, begriff:verschweigung;
+    ssp:beleg "lr-i-29 § 1";
+    ssp:belegtIn id:lr-i-29-s1;
+    ssp:betrifftBegriff begriff:eigen, begriff:verschweigung;
+    ssp:betrifftRolle rolle:sachse;
+    ssp:handlung "sein Recht an Eigen und Hufen nach dreißig Jahren und Jahr und Tag verschweigen";
+    ssp:modalitaet ssp:wird;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "An Eigen und Hufen kann der Sachse sein Recht binnen dreißig Jahren und Jahr und Tag durch Schweigen verlieren, nicht früher.";
+    ssp:wortlaut "An eghene unde an höue magh sic de sasse uorswighen binnen drittigh iaren unde iar unde daghe und er nicht".
+id:lr-i-29-s1-r2 a ssp:Rechtssatz;
+    ssp:adressat rolle:schwabe;
+    ssp:bedingung "solange sie es bezeugen können";
+    ssp:begriffe begriff:erbe, begriff:verschweigung;
+    ssp:beleg "lr-i-29 § 1";
+    ssp:belegtIn id:lr-i-29-s1;
+    ssp:betrifftBegriff begriff:erbe, begriff:verschweigung;
+    ssp:betrifftRolle rolle:schwabe;
+    ssp:handlung "sein Erbe durch Schweigen verlieren";
+    ssp:hinweis "„darf nicht“ hier im Sinne von „kann nicht verlieren“.";
+    ssp:modalitaet ssp:darf_nicht;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Das Reich und der Schwabe können ihr Erbe niemals verschweigen, solange sie es bezeugen können.";
+    ssp:wortlaut "Dat rike unde de swaue ne moghen sic nimmer uorswighen an eren erue, de wile se dat ghetughen moghen".
 id:lr-i-3 a ssp:Artikel;
     ssp:artikelNr 3;
     ssp:bearbeitungsstufe "vertieft";
@@ -27480,24 +28783,43 @@ id:lr-i-3-s3-r5 a ssp:Rechtssatz;
     ssp:wortlaut "ere kindere sint doch ghelike na ir iewelic des andren erue to nemende, of se euenbordich sin".
 id:lr-i-30 a ssp:Artikel;
     ssp:artikelNr 30;
-    ssp:bearbeitungsstufe "basis";
+    ssp:bearbeitungsstufe "vertieft";
     ssp:begriffe _:b102_b0;
     ssp:beschreibungModern _:b102_b1;
+    ssp:betrifftBegriff begriff:erbe;
+    ssp:betrifftRolle rolle:erbe, rolle:zugezogener;
     ssp:buch "lr-i";
     ssp:hatParagraph id:lr-i-30-s1;
-    ssp:rollen _:b102_b6;
+    ssp:querverweis _:b102_b9;
+    ssp:rollen _:b102_b10;
     ssp:status ssp:ki-entwurf;
-    ssp:titelModern _:b102_b7;
+    ssp:titelModern _:b102_b11;
+    ssp:verweistAuf id:lr-i-19;
     ssp:zitierform "Ldr. I 30".
 id:lr-i-30-s1 a ssp:Paragraph;
     ssp:handschrift _:b102_b2;
-    ssp:luebben _:b102_b3;
+    ssp:hatRechtssatz id:lr-i-30-s1-r1;
+    ssp:kapitelOldenburg _:b102_b3;
+    ssp:luebben _:b102_b4;
+    ssp:ocrHinweis _:b102_b5, _:b102_b6;
     ssp:paragraphNr 1;
     ssp:teilVon id:lr-i-30;
     ssp:textOcr "lewelich incomen man entfeyd erue in den lande to sassen na des Landes rechte, nicht na des mannes, he si beyer, swaue eder uranke.";
-    ssp:textOriginal _:b102_b4;
-    ssp:uebersetzungFrei _:b102_b5;
+    ssp:textOriginal _:b102_b7;
+    ssp:uebersetzungFrei _:b102_b8;
     ssp:zitierform "Ldr. I 30 § 1".
+id:lr-i-30-s1-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:zugezogener;
+    ssp:begriffe begriff:erbe;
+    ssp:beleg "lr-i-30 § 1";
+    ssp:belegtIn id:lr-i-30-s1;
+    ssp:betrifftBegriff begriff:erbe;
+    ssp:betrifftRolle rolle:zugezogener;
+    ssp:handlung "Erbe nach dem Recht des Landes Sachsen empfangen";
+    ssp:modalitaet ssp:wird;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Jeder Zugezogene empfängt Erbe im Land Sachsen nach dem Recht des Landes, nicht nach seinem eigenen, sei er Bayer, Schwabe oder Franke.";
+    ssp:wortlaut "Iewelich incomen man entfeyd erue in den lande to sassen na des landes rechte, nicht na des mannes".
 id:lr-i-31 a ssp:Artikel;
     ssp:artikelNr 31;
     ssp:bearbeitungsstufe "vertieft";
@@ -36719,6 +38041,14 @@ rolle:gerichtlicher-vormund a ssp:Konzept, ssp:Rolle;
     skos:prefLabel "Vom Gericht bestellter Vormund";
     ssp:formOriginal "uoremunde uan richtes haluen";
     ssp:provenienz ssp:ki-entwurf.
+rolle:gesinde a ssp:Konzept, ssp:Rolle;
+    skos:altLabel "Dienstboten", "Lohndiener", "gedungener Knecht";
+    skos:broader rolle:person;
+    skos:definition _:b313_b90;
+    skos:inScheme ssp:Rollen;
+    skos:prefLabel "Gesinde";
+    ssp:formOriginal "gemedede man", "inghesinne";
+    ssp:provenienz ssp:ki-entwurf.
 rolle:kaiser a ssp:Konzept, ssp:Rolle;
     skos:altLabel "Träger der weltlichen Gewalt";
     skos:broader rolle:person;
@@ -36789,6 +38119,14 @@ rolle:mann a ssp:Konzept, ssp:Rolle;
     skos:inScheme ssp:Rollen;
     skos:prefLabel "Mann";
     ssp:formOriginal "man";
+    ssp:provenienz ssp:ki-entwurf.
+rolle:moench a ssp:Konzept, ssp:Rolle;
+    skos:altLabel "Klostereintritt", "Mönche", "Ordensmann";
+    skos:broader rolle:geistliche;
+    skos:definition _:b313_b91;
+    skos:inScheme ssp:Rollen;
+    skos:prefLabel "Mönch";
+    ssp:formOriginal "moneke", "monike";
     ssp:provenienz ssp:ki-entwurf.
 rolle:muendel a ssp:Konzept, ssp:Rolle;
     skos:altLabel "Schutzbefohlene", "vertretene Person";
@@ -36950,6 +38288,14 @@ rolle:witwe a ssp:Konzept, ssp:Rolle;
     skos:inScheme ssp:Rollen;
     skos:prefLabel "Witwe";
     ssp:formOriginal "wedewe";
+    ssp:provenienz ssp:ki-entwurf.
+rolle:zugezogener a ssp:Konzept, ssp:Rolle;
+    skos:altLabel "Eingewanderter", "Fremder";
+    skos:broader rolle:person;
+    skos:definition _:b313_b92;
+    skos:inScheme ssp:Rollen;
+    skos:prefLabel "Zugezogener";
+    ssp:formOriginal "incomen man";
     ssp:provenienz ssp:ki-entwurf.
 <https://datenflix007.github.io/SachsenspiegelLab/ontology> dcterms:description "Artikel, Paragraphen und atomare Rechtssätze des Sachsenspiegels (Edition Lübben 1879) mit Rollen, Rechtsbegriffen und Provenienz je Feld."@de;
     a owl:Ontology;

@@ -2,36 +2,71 @@
   "@context": "../context.jsonld",
   "id": "lr-i-27",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 27,
   "zitierform": "Ldr. I 27",
   "status": "ki-entwurf",
   "ueberschrift_original": null,
   "titel_modern": {
-    "text": "Zweifache Erbfolge: Gerade, Erbe, Heergewäte",
+    "text": "Doppelte Erbfolge: Gerade und Erbe der Frau, Erbe und Heergewäte des Mannes",
     "provenienz": "ki-entwurf"
   },
   "beschreibung_modern": {
-    "text": "Das Erbrecht folgt getrennten Gütermassen nach Geschlecht und Stand.",
+    "text": "Jede Frau vererbt zweierlei: die Gerade an die nächste Nichte von weiblicher Seite, das Erbe an den nächsten Verwandten. Der Mann von ritterlicher Art vererbt das Erbe an den nächsten ebenbürtigen Verwandten und das Heergewäte an den nächsten Schwertmagen. Wer nicht ritterbürtig ist, hinterlässt Erbe, aber kein Heergewäte.",
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:gerade",
+      "begriff:erbe",
+      "begriff:heergewaete",
+      "begriff:ebenbuertigkeit",
+      "begriff:heerschild",
+      "begriff:sippe"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:frau",
+      "rolle:ritterbuertiger",
+      "rolle:schwertmage",
+      "rolle:erbe"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-17",
+      "art": "inhaltlich",
+      "grund": "Erbfolge der Verwandten",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-22",
+      "art": "inhaltlich",
+      "grund": "Heergewäte",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-24",
+      "art": "inhaltlich",
+      "grund": "Gerade",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-i-27-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. I 27 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "23",
         "zeile": 11,
@@ -50,22 +85,74 @@
       },
       "text_ocr": "lewelich wif erft twier weghcne, ir rade an ir nesten nichten, de ere van wifhaluen tohoret, dat erue an den nesten, it si wif oder man.",
       "text_original": {
-        "text": "lewelich wif erft twier weghcne, ir rade an ir nesten nichten, de ere van wifhaluen tohoret, dat erue an den nesten, it si wif oder man.",
-        "provenienz": "quelle"
+        "text": "Iewelich wif erft twier weghene, ir rade an ir nesten nichten, de ere van wifhaluen tohoret, dat erue an den nesten, it si wif oder man.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lewelich wif erft twier weghcne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Iewelich wif erft twier weghene",
+          "beleg_druck": "Druckbild Lübben S. 23"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Jede Frau vererbt zweierlei: ihre Gerade an ihre nächste Nichte, die ihr von weiblicher Seite verwandt ist, das Erbe an den nächsten Verwandten, sei es Frau oder Mann.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-27-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Jede Frau vererbt ihre Gerade an ihre nächste Nichte, die ihr von weiblicher Seite verwandt ist.",
+          "adressat": "rolle:frau",
+          "modalitaet": "ist",
+          "handlung": "die Gerade an die nächste Nichte von weiblicher Seite vererben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Iewelich wif erft twier weghene, ir rade an ir nesten nichten, de ere van wifhaluen tohoret",
+          "beleg": "lr-i-27 § 1",
+          "begriffe": [
+            "begriff:gerade",
+            "begriff:sippe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-27-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Das Erbe der Frau fällt an den nächsten Verwandten, sei es Frau oder Mann.",
+          "adressat": "rolle:frau",
+          "modalitaet": "ist",
+          "handlung": "das Erbe an den nächsten Verwandten vererben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "dat erue an den nesten, it si wif oder man",
+          "beleg": "lr-i-27 § 1",
+          "begriffe": [
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-27-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. I 27 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXIII"
+      },
       "luebben": {
         "seite": "23",
         "zeile": 13,
@@ -83,15 +170,81 @@
       },
       "text_ocr": "lewelich man uan ridders art erft ok twier weghene: dat erue in den nesten euenbordighen magh, swe de si, unde dat herwede in den nesten swertmagb. Swelich man uan ridders art nicht nis, an dem tostad des hereschildes, de let hinder eme erue to nemende, alse he steift, unde nyn herwede.",
       "text_original": {
-        "text": "lewelich man uan ridders art erft ok twier weghene: dat erue in den nesten euenbordighen magh, swe de si, unde dat herwede in den nesten swertmagb. Swelich man uan ridders art nicht nis, an dem tostad des hereschildes, de let hinder eme erue to nemende, alse he steift, unde nyn herwede.",
-        "provenienz": "quelle"
+        "text": "Iewelich man uan ridders art erft ok twier weghene: dat erue in den nesten euenbordighen magh, swe de si, unde dat herwede in den nesten swertmagh. Swelich man uan ridders art nicht nis, an dem tostad des hereschildes, de let hinder eme erue to nemende, alse he sterft, unde nyn herwede.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lewelich man uan ridders",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Iewelich man uan ridders",
+          "beleg_druck": "Druckbild Lübben S. 23"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nesten swertmagb",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nesten swertmagh",
+          "beleg_druck": "Druckbild Lübben S. 23"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "alse he steift",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "alse he sterft",
+          "beleg_druck": "Druckbild Lübben S. 23"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Jeder Mann von ritterlicher Art vererbt ebenfalls zweierlei: das Erbe an seinen nächsten ebenbürtigen Verwandten, wer es auch sei, und das Heergewäte an den nächsten Schwertmagen. Wer nicht von ritterlicher Art ist, mit dem endet der Heerschild; er hinterlässt bei seinem Tod Erbe, aber kein Heergewäte.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-27-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Jeder Mann von ritterlicher Art vererbt das Erbe an den nächsten ebenbürtigen Verwandten und das Heergewäte an den nächsten Schwertmagen.",
+          "adressat": "rolle:ritterbuertiger",
+          "modalitaet": "ist",
+          "handlung": "Erbe an den nächsten ebenbürtigen Verwandten und Heergewäte an den nächsten Schwertmagen vererben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "dat erue in den nesten euenbordighen magh, swe de si, unde dat herwede in den nesten swertmagh",
+          "beleg": "lr-i-27 § 2",
+          "begriffe": [
+            "begriff:erbe",
+            "begriff:heergewaete",
+            "begriff:ebenbuertigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-27-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wer nicht von ritterlicher Art ist, mit dem endet der Heerschild; er hinterlässt Erbe, aber kein Heergewäte.",
+          "adressat": "rolle:mann",
+          "modalitaet": "ist",
+          "handlung": "als Nicht-Ritterbürtiger Erbe, aber kein Heergewäte hinterlassen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er nicht von ritterlicher Art ist",
+          "ausnahme": null,
+          "wortlaut": "de let hinder eme erue to nemende, alse he sterft, unde nyn herwede",
+          "beleg": "lr-i-27 § 2",
+          "begriffe": [
+            "begriff:heergewaete",
+            "begriff:heerschild"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

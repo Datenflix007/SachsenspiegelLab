@@ -2,36 +2,81 @@
   "@context": "../context.jsonld",
   "id": "lr-i-23",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 23,
   "zitierform": "Ldr. I 23",
   "status": "ki-entwurf",
   "ueberschrift_original": null,
   "titel_modern": {
-    "text": "Heergewäte und Vormundschaft über Unmündige",
+    "text": "Heergewäte und Vormundschaft über unmündige Söhne; Rechenschaftspflicht des Vormunds",
     "provenienz": "ki-entwurf"
   },
   "beschreibung_modern": {
-    "text": "Vormundschaft ist Verwaltung im Interesse des Mündels und unter Kontrolle des Erben.",
+    "text": "Sind die Söhne unmündig, nimmt der älteste ebenbürtige Schwertmage das Heergewäte und ist ihr Vormund, bis sie mündig sind; dann muss er es samt ihrem Gut herausgeben. Der rechte Vormund vertritt auch ein nach Lehnrecht mündiges, aber unfähiges Kind. Dem Erben des Kindes schuldet der Vormund jährliche Rechenschaft, außer er ist selbst Erbe. Er ist auch Vormund der Witwe, bis sie heiratet, wenn er ihr ebenbürtig ist.",
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:heergewaete",
+      "begriff:vormundschaft",
+      "begriff:muendigkeit",
+      "begriff:ebenbuertigkeit",
+      "begriff:buergschaft"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:schwertmage",
+      "rolle:vormund",
+      "rolle:rechter-vormund",
+      "rolle:sohn",
+      "rolle:kind",
+      "rolle:muendel",
+      "rolle:erbe",
+      "rolle:witwe",
+      "rolle:lehnsherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-11",
+      "art": "inhaltlich",
+      "grund": "Herausgabe des Kindesguts durch den Vormund",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-22",
+      "art": "inhaltlich",
+      "grund": "Heergewäte",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-42",
+      "art": "inhaltlich",
+      "grund": "Mündigkeit und Vormundschaft",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-45",
+      "art": "inhaltlich",
+      "grund": "Vormundschaft über Frauen",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-i-23-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. I 23 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "21",
         "zeile": 27,
@@ -51,21 +96,76 @@
       "text_ocr": "Swar de sonen binnen eren iaren sin, ir eldeste euenbordighe swertmach nimpt dat herwede al ene und is der kindere uormunt dar an, bet se to eren iaren comen, so sal het eme weder gheuen, dar to al ir göd, he ne cunne se bereden, war het in ere bederf uordan hebbe eder it eme roflike und ane sine scult gheloset si.",
       "text_original": {
         "text": "Swar de sonen binnen eren iaren sin, ir eldeste euenbordighe swertmach nimpt dat herwede al ene und is der kindere uormunt dar an, bet se to eren iaren comen, so sal het eme weder gheuen, dar to al ir göd, he ne cunne se bereden, war het in ere bederf uordan hebbe eder it eme roflike und ane sine scult gheloset si.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Sind die Söhne noch unmündig, so nimmt ihr ältester ebenbürtiger Schwertmage das Heergewäte allein und ist insoweit Vormund der Kinder, bis sie mündig werden; dann soll er es ihnen zurückgeben und dazu ihr ganzes Gut, es sei denn, er kann nachweisen, wofür er es zu ihrem Bedarf verwendet hat oder dass es ihm durch Raub und ohne seine Schuld genommen wurde.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-23-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Sind die Söhne unmündig, nimmt ihr ältester ebenbürtiger Schwertmage das Heergewäte allein und ist insoweit ihr Vormund, bis sie mündig werden.",
+          "adressat": "rolle:schwertmage",
+          "modalitaet": "wird",
+          "handlung": "das Heergewäte für unmündige Söhne nehmen und deren Vormund sein",
+          "objekt": null,
+          "objekt_rolle": "rolle:sohn",
+          "bedingung": "wenn die Söhne unmündig sind",
+          "ausnahme": null,
+          "wortlaut": "ir eldeste euenbordighe swertmach nimpt dat herwede al ene und is der kindere uormunt dar an",
+          "beleg": "lr-i-23 § 1",
+          "begriffe": [
+            "begriff:heergewaete",
+            "begriff:vormundschaft",
+            "begriff:ebenbuertigkeit",
+            "begriff:muendigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-23-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Werden die Söhne mündig, muss er ihnen das Heergewäte und ihr ganzes Gut herausgeben, außer er weist nach, dass er es für ihren Bedarf verwendet hat oder es ihm ohne Schuld geraubt wurde.",
+          "adressat": "rolle:schwertmage",
+          "modalitaet": "muss",
+          "handlung": "Heergewäte und Gut bei Mündigkeit der Söhne herausgeben",
+          "objekt": null,
+          "objekt_rolle": "rolle:sohn",
+          "bedingung": "wenn die Söhne mündig werden",
+          "ausnahme": "außer er weist Verwendung für ihren Bedarf oder schuldlosen Verlust durch Raub nach",
+          "wortlaut": "so sal het eme weder gheuen, dar to al ir göd",
+          "beleg": "lr-i-23 § 1",
+          "begriffe": [
+            "begriff:heergewaete",
+            "begriff:vormundschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-23-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. I 23 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XV, XV"
+      },
       "luebben": {
         "seite": "21",
         "zeile": 32,
@@ -83,15 +183,153 @@
       },
       "text_ocr": "Al si en kint to lenrechte to sinen iaren comen, sin rechte uoremunde sal it doch in sinen gode vorstan to sinen bederue, unde sinen heren in des kindes stede na des kindes rechte denen, de wile it sie suluen nicht bedenken ne can uan kintheyt eder nan dorheyt eder uan uncraft sines liues. Swe auer des kindes erue is, den sal des kindes uoremunde bereden uan iare to iare des kindes godes, unde ene des wis maken, dat hes in unpliclit nicht ne uordo, sint dat kint to einen iaren comen is, wente it is dicke cn der kindere uoremunde, unde en andere er erue. Swar auer de uoremunde ok erue is, dar ne darf he nemanne rekenen des kindes godes noch borghen setten. He is ok der wedewen uoremunde, bet se man nimpt, ofte he er euenbordich is.",
       "text_original": {
-        "text": "Al si en kint to lenrechte to sinen iaren comen, sin rechte uoremunde sal it doch in sinen gode vorstan to sinen bederue, unde sinen heren in des kindes stede na des kindes rechte denen, de wile it sie suluen nicht bedenken ne can uan kintheyt eder nan dorheyt eder uan uncraft sines liues. Swe auer des kindes erue is, den sal des kindes uoremunde bereden uan iare to iare des kindes godes, unde ene des wis maken, dat hes in unpliclit nicht ne uordo, sint dat kint to einen iaren comen is, wente it is dicke cn der kindere uoremunde, unde en andere er erue. Swar auer de uoremunde ok erue is, dar ne darf he nemanne rekenen des kindes godes noch borghen setten. He is ok der wedewen uoremunde, bet se man nimpt, ofte he er euenbordich is.",
-        "provenienz": "quelle"
+        "text": "Al si en kint to lenrechte to sinen iaren comen, sin rechte uoremunde sal it doch in sinen gode vorstan to sinen bederue, unde sinen heren in des kindes stede na des kindes rechte denen, de wile it sic suluen nicht bedenken ne can uan kintheyt eder uan dorheyt eder uan uncraft sines liues. Swe auer des kindes erue is, den sal des kindes uoremunde bereden uan iare to iare des kindes godes, unde ene des wis maken, dat hes in unplicht nicht ne uordo, sint dat kint to sinen iaren comen is, wente it is dicke en der kindere uoremunde, unde en andere er erue. Swar auer de uoremunde ok erue is, dar ne darf he nemanne rekenen des kindes godes noch borghen setten. He is ok der wedewen uoremunde, bet se man nimpt, ofte he er euenbordich is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "to sinen iaren comen, sin rechte",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 21–22",
+          "hinweis": "„iaren“ kursiv; Lübben Fn. 5: fehlt Hs."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "de wile it sie suluen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "de wile it sic suluen",
+          "beleg_druck": "Druckbild Lübben S. 21–22"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eder nan dorheyt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eder uan dorheyt",
+          "beleg_druck": "Druckbild Lübben S. 21–22"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "in unpliclit nicht",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "in unplicht nicht",
+          "beleg_druck": "Druckbild Lübben S. 21–22"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sint dat kint to einen iaren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sint dat kint to sinen iaren",
+          "beleg_druck": "Druckbild Lübben S. 21–22"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "it is dicke cn der",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "it is dicke en der",
+          "beleg_druck": "Druckbild Lübben S. 21–22"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Swar auer de uoremunde ok erue is",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 21–22",
+          "hinweis": "Lübben Fn. 1 (S. 22): Hs. vo- uoremunde (‚vo‘ am Zeilenschluss, ‚uoremunde‘ am Anfang der nächsten); Fn. 2: Taf. Swe auer des kindes erue is."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Auch wenn ein Kind nach Lehnrecht mündig geworden ist, soll sein rechter Vormund es doch in seinem Gut zu seinem Nutzen vertreten und an Stelle des Kindes nach dessen Recht dem Herrn dienen, solange es wegen Kindheit, Torheit oder körperlicher Schwäche nicht selbst für sich sorgen kann. Dem, der Erbe des Kindes ist, soll der Vormund Jahr für Jahr über das Gut des Kindes Rechenschaft geben und ihm Sicherheit dafür bieten, dass er es nicht pflichtwidrig verbraucht, seit das Kind mündig geworden ist; denn oft ist einer Vormund der Kinder und ein anderer ihr Erbe. Ist aber der Vormund zugleich Erbe, so braucht er niemandem über das Gut des Kindes Rechenschaft zu geben noch Bürgen zu stellen. Er ist auch Vormund der Witwe, bis sie wieder heiratet, wenn er ihr ebenbürtig ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-23-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Auch wenn ein Kind nach Lehnrecht mündig ist, soll sein rechter Vormund es in seinem Gut vertreten und an seiner Stelle dem Herrn dienen, solange es wegen Kindheit, Torheit oder körperlicher Schwäche nicht selbst für sich sorgen kann.",
+          "adressat": "rolle:rechter-vormund",
+          "modalitaet": "muss",
+          "handlung": "ein nach Lehnrecht mündiges, aber unfähiges Kind vertreten und für es dem Herrn dienen",
+          "objekt": null,
+          "objekt_rolle": "rolle:kind",
+          "bedingung": "solange das Kind sich nicht selbst versorgen kann",
+          "ausnahme": null,
+          "wortlaut": "sin rechte uoremunde sal it doch in sinen gode vorstan to sinen bederue",
+          "beleg": "lr-i-23 § 2",
+          "begriffe": [
+            "begriff:vormundschaft",
+            "begriff:muendigkeit",
+            "begriff:lehen"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-23-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Dem Erben des Kindes muss der Vormund Jahr für Jahr über das Gut des Kindes Rechenschaft geben und Sicherheit leisten, dass er es nicht pflichtwidrig verbraucht.",
+          "adressat": "rolle:vormund",
+          "modalitaet": "muss",
+          "handlung": "dem Erben des Kindes jährlich Rechenschaft und Sicherheit geben",
+          "objekt": null,
+          "objekt_rolle": "rolle:erbe",
+          "bedingung": null,
+          "ausnahme": "nicht, wenn der Vormund selbst Erbe ist",
+          "wortlaut": "den sal des kindes uoremunde bereden uan iare to iare des kindes godes",
+          "beleg": "lr-i-23 § 2",
+          "begriffe": [
+            "begriff:vormundschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-23-s2-r3",
+          "typ": "Rechtssatz",
+          "satz": "Ist der Vormund zugleich Erbe, braucht er niemandem über das Gut des Kindes Rechenschaft zu geben noch Bürgen zu stellen.",
+          "adressat": "rolle:vormund",
+          "modalitaet": "darf_nicht",
+          "handlung": "als Vormund und Erbe zugleich zur Rechenschaft oder Bürgenstellung verpflichtet werden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er selbst Erbe ist",
+          "ausnahme": null,
+          "wortlaut": "dar ne darf he nemanne rekenen des kindes godes noch borghen setten",
+          "beleg": "lr-i-23 § 2",
+          "begriffe": [
+            "begriff:vormundschaft",
+            "begriff:buergschaft"
+          ],
+          "provenienz": "ki-entwurf",
+          "hinweis": "„darf nicht“ hier im Sinne von „muss nicht“."
+        },
+        {
+          "id": "lr-i-23-s2-r4",
+          "typ": "Rechtssatz",
+          "satz": "Er ist auch Vormund der Witwe, bis sie einen Mann nimmt, wenn er ihr ebenbürtig ist.",
+          "adressat": "rolle:vormund",
+          "modalitaet": "ist",
+          "handlung": "auch Vormund der Witwe, bis sie heiratet, wenn er ihr ebenbürtig ist",
+          "objekt": null,
+          "objekt_rolle": "rolle:witwe",
+          "bedingung": "wenn er ihr ebenbürtig ist",
+          "ausnahme": null,
+          "wortlaut": "He is ok der wedewen uoremunde, bet se man nimpt, ofte he er euenbordich is",
+          "beleg": "lr-i-23 § 2",
+          "begriffe": [
+            "begriff:vormundschaft",
+            "begriff:ebenbuertigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

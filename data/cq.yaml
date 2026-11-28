@@ -17,7 +17,7 @@
       ?rs a ssp:Rechtssatz ; ssp:objektRolle rolle:witwe ; ssp:betrifftBegriff begriff:vormundschaft ;
           ssp:belegtIn/ssp:teilVon ?artikel .
     }
-  erwartet: [lr-i-45]
+  erwartet: [lr-i-23, lr-i-45]  # I 23 § 2: Vormund der Witwe, bis sie heiratet
   kern: [Schwertmage, ebenbürtig]
   im_pilot: true
 
@@ -314,7 +314,7 @@
       ?rs ssp:adressat ?a ; ssp:belegtIn/ssp:teilVon ?artikel .
       ?a skos:broader* rolle:frau .
     }
-  erwartet: [lr-i-5, lr-i-11, lr-i-17, lr-i-20, lr-i-31, lr-i-41, lr-i-45, lr-i-46, lr-i-47]  # wächst mit jeder vertieften Tranche
+  erwartet: [lr-i-5, lr-i-11, lr-i-17, lr-i-20, lr-i-21, lr-i-22, lr-i-24, lr-i-25, lr-i-27, lr-i-31, lr-i-41, lr-i-45, lr-i-46, lr-i-47]  # wächst mit jeder vertieften Tranche
   kern: [Vormund]
   im_pilot: true
 
@@ -323,7 +323,7 @@
   kategorie: graph
   sparql: |
     SELECT DISTINCT ?artikel WHERE { ?artikel ssp:verweistAuf id:lr-i-45 . }
-  erwartet: [lr-i-31, lr-i-41, lr-i-42]
+  erwartet: [lr-i-23, lr-i-31, lr-i-41, lr-i-42]
   kern: []
   im_pilot: true
 
@@ -415,7 +415,8 @@
   kategorie: recht
   sparql: |
     SELECT DISTINCT ?artikel WHERE {
-      ?rs ssp:adressat rolle:sachse ; ssp:belegtIn/ssp:teilVon ?artikel .
+      ?rs ssp:adressat rolle:sachse ; ssp:modalitaet ?m ; ssp:belegtIn/ssp:teilVon ?artikel .
+      FILTER(?m IN (ssp:ist, ssp:darf))
     }
   erwartet: [lr-i-18]
   kern: [Unschuld, Urteil]
@@ -426,7 +427,8 @@
   kategorie: verbot
   sparql: |
     SELECT DISTINCT ?artikel WHERE {
-      ?rs ssp:adressat rolle:schwabe ; ssp:modalitaet ssp:darf_nicht ; ssp:belegtIn/ssp:teilVon ?artikel .
+      ?rs ssp:adressat rolle:schwabe ; ssp:modalitaet ssp:darf_nicht ; ssp:satz ?s ; ssp:belegtIn/ssp:teilVon ?artikel .
+      FILTER(CONTAINS(LCASE(?s), "weiblichen"))
     }
   erwartet: [lr-i-17]
   kern: [Missetat]
@@ -453,4 +455,76 @@
     }
   erwartet: [lr-i-12]
   kern: [allein]
+  im_pilot: true
+
+# --- Tranche 3 (Ldr. I 21–30, vertieft; Art. 26 fehlt in der Hs.) ---
+
+- id: cq-39
+  frage: "Was muss die Witwe als Heergewäte herausgeben?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:witwe ; ssp:modalitaet ssp:muss ; ssp:betrifftBegriff begriff:heergewaete ;
+          ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-22]
+  kern: [Schwert, Pferd, Harnisch]
+  im_pilot: true
+
+- id: cq-40
+  frage: "Behält eine geschiedene Frau ihre Leibzucht?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:ehefrau ; ssp:betrifftBegriff begriff:leibzucht ; ssp:satz ?s ; ssp:belegtIn/ssp:teilVon ?artikel .
+      FILTER(CONTAINS(LCASE(?s), "geschieden"))
+    }
+  erwartet: [lr-i-21]
+  kern: [Leibzucht, behält]
+  im_pilot: true
+
+- id: cq-41
+  frage: "Was geschieht mit einem Nachlass, für den es keinen Erben gibt?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:erbloses-gut ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-28]
+  kern: [Richter, Jahr und Tag]
+  im_pilot: true
+
+- id: cq-42
+  frage: "Verliert ein Mann sein Lehen, wenn er ins Kloster geht?"
+  kategorie: ausnahme
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:moench ; ssp:betrifftBegriff begriff:lehen ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-25]
+  kern: [Lehen, Heerschild]
+  im_pilot: true
+
+- id: cq-43
+  frage: "Muss der Vormund dem Erben des Kindes Rechenschaft ablegen?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:vormund ; ssp:modalitaet ssp:muss ; ssp:objektRolle rolle:erbe ;
+          ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-23]
+  kern: [Jahr, Erbe]
+  im_pilot: true
+
+- id: cq-44
+  frage: "Was gehört zur Gerade einer Frau?"
+  kategorie: begriff
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:witwe ; ssp:modalitaet ssp:darf ; ssp:betrifftBegriff begriff:gerade ;
+          ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-24]
+  kern: [Schafe, Gänse, Kleider]
   im_pilot: true

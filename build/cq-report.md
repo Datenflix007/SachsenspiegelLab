@@ -1,10 +1,10 @@
 # Competency Questions – Ergebnis
 
-36 von 36 CQs liefern genau die erwarteten Artikel (SPARQL auf build/graph.ttl, Oxigraph).
+42 von 42 CQs liefern genau die erwarteten Artikel (SPARQL auf build/graph.ttl, Oxigraph).
 
 | ID | Frage | erwartet | Ergebnis | Status |
 |---|---|---|---|---|
-| cq-01 | Wer ist Vormund einer Witwe? | Ldr. I 45 | Ldr. I 45 | ok |
+| cq-01 | Wer ist Vormund einer Witwe? | Ldr. I 23, Ldr. I 45 | Ldr. I 23, Ldr. I 45 | ok |
 | cq-02 | Wer ist Vormund einer Ehefrau? | Ldr. I 42, Ldr. I 45 | Ldr. I 42, Ldr. I 45 | ok |
 | cq-03 | Was darf eine Ehefrau ohne Zustimmung ihres Mannes nicht tun? | Ldr. I 31, Ldr. I 45 | Ldr. I 31, Ldr. I 45 | ok |
 | cq-04 | Darf eine unverheiratete Frau ihr Eigen ohne Erlaubnis ihres Vormunds verkaufen? | Ldr. I 45 | Ldr. I 45 | ok |
@@ -29,8 +29,8 @@
 | cq-23 | Wer hat den ersten Heerschild? | Ldr. I 3 | Ldr. I 3 | ok |
 | cq-24 | Wem hat Gott das weltliche Schwert gegeben? | Ldr. I 1 | Ldr. I 1 | ok |
 | cq-25 | Wer erbt zuerst, wenn mehrere Verwandte vorhanden sind? | Ldr. I 3 | Ldr. I 3 | ok |
-| cq-26 | Welche Regeln gelten für Frauen (einschließlich Ehefrauen, Witwen und Jungfrauen)? | Ldr. I 11, Ldr. I 17, Ldr. I 20, Ldr. I 31, Ldr. I 41, Ldr. I 45, Ldr. I 46, Ldr. I 47, Ldr. I 5 | Ldr. I 11, Ldr. I 17, Ldr. I 20, Ldr. I 31, Ldr. I 41, Ldr. I 45, Ldr. I 46, Ldr. I 47, Ldr. I 5 | ok |
-| cq-27 | Welche Artikel verweisen auf Ldr. I 45? | Ldr. I 31, Ldr. I 41, Ldr. I 42 | Ldr. I 31, Ldr. I 41, Ldr. I 42 | ok |
+| cq-26 | Welche Regeln gelten für Frauen (einschließlich Ehefrauen, Witwen und Jungfrauen)? | Ldr. I 11, Ldr. I 17, Ldr. I 20, Ldr. I 21, Ldr. I 22, Ldr. I 24, Ldr. I 25, Ldr. I 27, Ldr. I 31, Ldr. I 41, Ldr. I 45, Ldr. I 46, Ldr. I 47, Ldr. I 5 | Ldr. I 11, Ldr. I 17, Ldr. I 20, Ldr. I 21, Ldr. I 22, Ldr. I 24, Ldr. I 25, Ldr. I 27, Ldr. I 31, Ldr. I 41, Ldr. I 45, Ldr. I 46, Ldr. I 47, Ldr. I 5 | ok |
+| cq-27 | Welche Artikel verweisen auf Ldr. I 45? | Ldr. I 23, Ldr. I 31, Ldr. I 41, Ldr. I 42 | Ldr. I 23, Ldr. I 31, Ldr. I 41, Ldr. I 42 | ok |
 | cq-28 | Darf eine Witwe wieder heiraten? | – | – | ok |
 | cq-29 | Welche Strafe steht auf Diebstahl? | – | – | nur Suche |
 | cq-30 | Was darf ein Mann seiner Frau als Morgengabe geben? | – | – | nur Suche |
@@ -42,3 +42,9 @@
 | cq-36 | Können Schwaben von der weiblichen Seite erben? | Ldr. I 17 | Ldr. I 17 | ok |
 | cq-37 | Was muss ein Vater seinen Kindern nach dem Tod der Mutter herausgeben? | Ldr. I 11 | Ldr. I 11 | ok |
 | cq-38 | Muss ein Bruder den Schaden mittragen, wenn sein Bruder das gemeinsame Gut verspielt? | Ldr. I 12 | Ldr. I 12 | ok |
+| cq-39 | Was muss die Witwe als Heergewäte herausgeben? | Ldr. I 22 | Ldr. I 22 | ok |
+| cq-40 | Behält eine geschiedene Frau ihre Leibzucht? | Ldr. I 21 | Ldr. I 21 | ok |
+| cq-41 | Was geschieht mit einem Nachlass, für den es keinen Erben gibt? | Ldr. I 28 | Ldr. I 28 | ok |
+| cq-42 | Verliert ein Mann sein Lehen, wenn er ins Kloster geht? | Ldr. I 25 | Ldr. I 25 | ok |
+| cq-43 | Muss der Vormund dem Erben des Kindes Rechenschaft ablegen? | Ldr. I 23 | Ldr. I 23 | ok |
+| cq-44 | Was gehört zur Gerade einer Frau? | Ldr. I 24 | Ldr. I 24 | ok |
