@@ -94,10 +94,15 @@ test("Commit: auf main → Branch kuration/<datum>, Nachricht mit Anzahl, kein P
   const r = await commitKuration("lr-i-1", { cwd: dir, date: new Date("2026-11-28T12:00:00Z") });
   assert.equal(r.branch, "kuration/2026-11-28");
   assert.deepEqual(r.switched, { von: "main", nach: "kuration/2026-11-28" });
-  assert.match(r.message, /^Kuration: lr-i-1 – \d+ Markierungen angepasst$/);
+  assert.match(r.message, /^Kuration: lr-i-1 – \d+ Markierungen? angepasst/);
   assert.equal(await git(["rev-parse", "--abbrev-ref", "HEAD"], dir), "kuration/2026-11-28");
   assert.equal(await git(["log", "-1", "--format=%s", "main"], dir), "init", "main bleibt unverändert");
   assert.equal(await git(["remote"], dir), "", "kein Remote, nichts gepusht");
+  // mit App-Daten wird gegenüber den automatischen Markierungen gezählt: genau 1 geändert
+  file.items[0].target.selector.value = file.items[0].target.selector.value.replace(/^xywh=(\d+)/, (m, x) => `xywh=${+x + 1}`);
+  await writeFile(join(dir, "data/kuration/lr-i-1.json"), JSON.stringify(file));
+  const r1 = await commitKuration("lr-i-1", { cwd: dir, data });
+  assert.equal(r1.message, "Kuration: lr-i-1 – 1 Markierung angepasst");
   // zweiter Commit ohne Änderung: kein leerer Commit
   const r2 = await commitKuration("lr-i-1", { cwd: dir });
   assert.equal(r2.commit, null);

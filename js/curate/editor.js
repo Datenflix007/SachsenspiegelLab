@@ -102,7 +102,7 @@ export async function openEditor({ data, articleId, page, status }) {
       <div class="kur-stagewrap">
         <svg class="kur-stage" xmlns="${SVGNS}" tabindex="0" aria-label="Seite der Handschrift mit Markierungen">
           <image class="kur-img" x="0" y="0" preserveAspectRatio="none"/>
-          <g class="kur-before"></g><g class="kur-marks"></g><g class="kur-handles"></g>
+          <g class="kur-marks"></g><g class="kur-before"></g><g class="kur-handles"></g>
           <rect class="kur-draft" visible="false"/>
         </svg>
         <div class="kur-zoom">
@@ -193,8 +193,16 @@ export async function openEditor({ data, articleId, page, status }) {
         return `<rect class="${cls}" data-id="${esc(m.id)}" x="${m.x}" y="${m.y}" width="${m.w}" height="${m.h}" style="--c:${c}"><title>${esc(secById.get(m.sectionId)?.sectionId || "")} · Satz ${m.satz == null ? "–" : m.satz + 1} · ${esc(PROVENIENZ[m.provenienz] || m.provenienz)}</title></rect>`;
       })
       .join("");
+    // Vorher: nur geänderte und gelöschte Markierungen gestrichelt (unveränderte lägen deckungsgleich darunter)
     gBefore.innerHTML = showBefore
-      ? baseline.marks.filter((m) => m.page === curPage).map((m) => `<rect class="kur-old" x="${m.x}" y="${m.y}" width="${m.w}" height="${m.h}"/>`).join("")
+      ? baseline.marks
+          .filter((m) => m.page === curPage)
+          .filter((o) => {
+            const n = byId(o.id);
+            return !n || n.page !== o.page || n.x !== o.x || n.y !== o.y || n.w !== o.w || n.h !== o.h;
+          })
+          .map((m) => `<rect class="kur-old" x="${m.x}" y="${m.y}" width="${m.w}" height="${m.h}"><title>vorher: ${m.x},${m.y},${m.w},${m.h}${byId(m.id) ? "" : " (gelöscht)"}</title></rect>`)
+          .join("")
       : "";
     // Anfasser für genau eine Auswahl
     gHandles.innerHTML = "";

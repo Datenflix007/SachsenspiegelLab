@@ -81,7 +81,7 @@ const seitenDiff = (a, b) => {
 const slim = (m) => ({ id: m.id, paragraph: m.sectionId, seite: m.page, satz: m.satz, xywh: `${m.x},${m.y},${m.w},${m.h}`, provenienz: m.provenienz });
 
 /** Commit einer Kurationsdatei; auf main/master zuerst Branch kuration/<datum>. Nie pushen. */
-export async function commitKuration(id, { cwd = ROOT, date = new Date() } = {}) {
+export async function commitKuration(id, { cwd = ROOT, date = new Date(), data = null } = {}) {
   let branch = await git(["rev-parse", "--abbrev-ref", "HEAD"], cwd);
   let switched = null;
   if (PROTECTED.includes(branch)) {
@@ -93,14 +93,18 @@ export async function commitKuration(id, { cwd = ROOT, date = new Date() } = {})
   }
   const before = await git(["show", `HEAD:${rel(id)}`], cwd).then(JSON.parse, () => null);
   const now = JSON.parse(await readFile(join(cwd, rel(id)), "utf8"));
-  const n = diffMarks((before?.items || []).map(fromAnnotation), now.items.map(fromAnnotation)).anzahl + seitenDiff(before, now).length;
+  // gezählt gegenüber dem letzten Commit; ohne frühere Datei gegenüber den automatischen Markierungen
+  const n = data
+    ? diffMarks(marksOf(before, data, id), marksOf(now, data, id)).anzahl
+    : diffMarks((before?.items || []).map(fromAnnotation), now.items.map(fromAnnotation)).anzahl;
+  const nSeiten = seitenDiff(before, now).length;
   // Kurationsdatei + die daraus erzeugten Daten der Artikelansicht (nur wenn geändert)
   const exists = (f) => stat(join(cwd, f)).then(() => true, () => false);
   const paths = [rel(id), ...(await Promise.all(GENERATED.map(async (f) => ((await exists(f)) ? f : null)))).filter(Boolean)];
   await git(["add", "--", ...paths], cwd);
   const staged = (await git(["diff", "--cached", "--name-only", "--", ...paths], cwd)).split("\n").filter(Boolean);
   if (!staged.includes(rel(id))) return { branch, switched, commit: null, hinweis: "Keine Änderungen gegenüber dem letzten Commit." };
-  const message = `Kuration: ${id} – ${n} Markierung${n === 1 ? "" : "en"} angepasst`;
+  const message = `Kuration: ${id} – ${n} Markierung${n === 1 ? "" : "en"} angepasst${nSeiten ? `, ${nSeiten} Seitenzuordnung${nSeiten === 1 ? "" : "en"}` : ""}`;
   await git(["commit", "-m", message, "--", ...staged], cwd);
   const hash = await git(["rev-parse", "--short", "HEAD"], cwd);
   return { branch, switched, commit: hash, message, dateien: staged };
@@ -152,7 +156,7 @@ async function api(req, res, url) {
   }
   if (action === "commit" && req.method === "POST") {
     try {
-      return send(200, { ok: true, ...(await commitKuration(id)) });
+      return send(200, { ok: true, ...(await commitKuration(id, { data: await appData() })) });
     } catch (e) {
       return send(500, { fehler: e.message });
     }

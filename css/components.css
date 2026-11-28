@@ -563,7 +563,7 @@ dialog.modal .row { display: flex; gap: 8px; justify-content: flex-end; flex-wra
 .kur-mark.prov-bestätigt { stroke-width: 3; fill: color-mix(in srgb, var(--c) 28%, transparent); }
 .kur-mark.is-hl { fill: rgba(250, 204, 21, .45); stroke: #eab308; }
 .kur-mark.is-sel { stroke: #fff; stroke-width: 3; fill: color-mix(in srgb, var(--c) 35%, transparent); }
-.kur-old { fill: none; stroke: #f87171; stroke-width: 1.6; stroke-dasharray: 6 4; vector-effect: non-scaling-stroke; pointer-events: none; }
+.kur-old { fill: rgba(248, 113, 113, .12); stroke: #f87171; stroke-width: 2.5; stroke-dasharray: 7 4; vector-effect: non-scaling-stroke; pointer-events: none; }
 .kur-handle { fill: #fff; stroke: #111; stroke-width: 1; vector-effect: non-scaling-stroke; }
 .kur-handle.h-nw, .kur-handle.h-se { cursor: nwse-resize; } .kur-handle.h-ne, .kur-handle.h-sw { cursor: nesw-resize; }
 .kur-handle.h-n, .kur-handle.h-s { cursor: ns-resize; } .kur-handle.h-e, .kur-handle.h-w { cursor: ew-resize; }
