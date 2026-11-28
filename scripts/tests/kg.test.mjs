@@ -89,3 +89,33 @@ test("Jeder Rechtssatz ist am Originaltext verankert", async () => {
   for (const a of Object.values(kg.articles))
     for (const par of a.paragraphen) for (const r of par.rechtssaetze) assert.ok(par.text_original.text.includes(r.wortlaut), `${r.id}: Wortlaut fehlt im Text`);
 });
+
+test("knowledge.md: Abschnitte, Zitat [Wissen: …] und Auswahl nur bei Wortbezug", async () => {
+  const { parseKnowledge } = await import("../kg/lib.mjs");
+  const w = parseKnowledge(await readFile(p("knowledge.md"), "utf8"));
+  assert.ok(w.length >= 5);
+  assert.ok(w.every((x) => x.id.startsWith("wissen-") && x.titel && x.text.length > 50 && x.status));
+  assert.ok(w.some((x) => x.titel === "Eike von Repgow"));
+  // Zitatprüfung
+  assert.equal(pruefeZitate("Er war Schöffe [Wissen: Eike von Repgow].", [], { wissenTitel: ["Eike von Repgow"] }).urteil, "ok");
+  assert.equal(pruefeZitate("Erfunden [Wissen: Erfundenes Kapitel].", [], { wissenTitel: ["Eike von Repgow"] }).urteil, "verworfen");
+  // Suche: Hintergrundfrage → Wissen; Rechtsfrage → kein Wissen
+  const kg = JSON.parse(await readFile(p("build/kg.json"), "utf8"));
+  const idx = JSON.parse(await readFile(p("build/search-index.json"), "utf8"));
+  const R = createRetriever({ chunks: idx.chunks, concepts: kg.concepts, articles: kg.articles, wissen: kg.wissen });
+  const eike = buildEvidence(R, search(R, "Wer war Eike von Repgow?", null));
+  assert.equal(eike[0].zitierform, "Wissen: Eike von Repgow");
+  assert.ok(eike.filter((b) => b.wissen).length <= 2);
+  const witwe = buildEvidence(R, search(R, "Wer ist Vormund einer Witwe?", null));
+  assert.ok(!witwe.some((b) => b.wissen), "Rechtsfragen bekommen kein Hintergrundwissen");
+  assert.ok(witwe[0].text.startsWith("[Ldr."));
+});
+
+test("Prompt: Rückfrage enthält den Verlauf, Wissen-Regel", async () => {
+  const { buildMessages, SYSTEM_PROMPT } = await import("../../js/kg/prompt.js");
+  assert.match(SYSTEM_PROMPT, /\[Wissen: …\]/);
+  const m = buildMessages("Und bei Kampf?", [{ text: "[Ldr. I 43 § 1] – …" }], { verlauf: [{ frage: "Wer ist Vormund einer Witwe?", antwort: "Der Schwertmage [Ldr. I 45 § 1]." }] });
+  assert.match(m[1].content, /Bisheriger Verlauf/);
+  assert.match(m[1].content, /Rückfrage: Und bei Kampf\?/);
+  assert.match(m[1].content, /Wer ist Vormund einer Witwe\?/);
+});

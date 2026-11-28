@@ -40,7 +40,7 @@ Erwartet: lr-i-45 · Treffer: 1
 ## cq-05: Wann braucht eine unverheiratete Frau doch die Erlaubnis ihres Vormunds, um ihr Eigen zu verkaufen?
 
 Erkannte Konzepte: rolle:frau, rolle:unverheiratete-frau, rolle:vormund, begriff:eigen, begriff:verfuegung  
-Belege: Ldr. I 45 § 2 · Ldr. I 41 § 1 · Ldr. I 47 § 2 · Ldr. I 47 § 1 · Ldr. I 42 § 1  
+Belege: Ldr. I 45 § 2 · Ldr. I 41 § 1 · Ldr. I 47 § 1 · Ldr. I 47 § 2 · Ldr. I 42 § 1  
 Erwartet: lr-i-45 · Treffer: 1
 
 ## cq-06: Was kann eine Jungfrau oder Witwe tun, wenn ihr Vormund sie aus ihrem Gut verdrängt?

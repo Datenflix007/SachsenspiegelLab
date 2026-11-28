@@ -79,6 +79,12 @@ Markierungen erscheinen öffentlich mit dem Badge „manuell kuratiert“ bzw. �
   Standard: Gemma 4 E2B), das **nur** aus den gelieferten Belegen antworten und jede Aussage mit `[Ldr. I 45 § 1]`
   zitieren darf. Eine Nachkontrolle verwirft Antworten mit Zitaten außerhalb der Belege. Ohne WebGPU: Belege und
   Rechtssätze als Trefferliste. Pilot: Ldr. I 1–3, 31, 41–47.
+  Die Seite ist ein Chat: links die Chats der Sitzung (nur in diesem Browser gespeichert), Rückfragen beziehen den
+  Verlauf ein, die gewählte Modell-Einstellung wird gemerkt. Unter jeder Antwort: „Angabe nicht korrekt“ bzw.
+  „Wissen ergänzen“ öffnet einen vorbereiteten Vorschlag (Pull Request) nach `knowledge/beitraege/`.
+- **Hintergrundwissen** – [`knowledge.md`](knowledge.md) (Eike von Repgow, Entstehung, Überlieferung, Bilderhandschriften …),
+  je Abschnitt mit Status und Quellen. Die Fragen-Seite nutzt es bei Hintergrundfragen als eigens gekennzeichneten
+  Beleg `[Wissen: …]` – nie als Sachsenspiegel-Text. Beiträge werden geprüft und erst dann übernommen.
 - **Graph erkunden** (`#graph`) – Rolle oder Rechtsbegriff wählen (Witwe, Vormund, Gewere …) → alle Rechtssätze dazu,
   nach Modalität (muss, darf, darf nicht, ist, wird) gruppiert, optional mit Unterrollen.
 - **Wissensgraph in der Artikelansicht** – für ausgewertete Artikel: moderner Titel und Beschreibung, Rollen, Begriffe,

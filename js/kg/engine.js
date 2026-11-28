@@ -75,7 +75,7 @@ export class QaEngine {
     this.E = index.embedding;
     const int8 = new Int8Array(bin);
     if (int8.length !== index.chunks.length * this.E.dim) throw new Error("embeddings.bin passt nicht zum Suchindex");
-    this.R = createRetriever({ chunks: index.chunks, concepts: kg.concepts, articles: kg.articles, vectors: dequantize(int8, this.E.dim), dim: this.E.dim });
+    this.R = createRetriever({ chunks: index.chunks, concepts: kg.concepts, articles: kg.articles, wissen: kg.wissen || [], vectors: dequantize(int8, this.E.dim), dim: this.E.dim });
     return this;
   });
 
@@ -131,13 +131,30 @@ export class QaEngine {
     await webllm.deleteModelAllInfoInCache(modelId);
   }
 
-  /** Suche + Belegpaket (ohne Sprachmodell nutzbar). */
-  async retrieve(question) {
+  /**
+   * Suche + Belegpaket (ohne Sprachmodell nutzbar).
+   * verlauf: frühere Runden [{frage, antwort, belege:[sectionId]}] – bei Rückfragen wird mit der vorigen Frage
+   * zusammen gesucht, und die Belege der letzten Runde bleiben (nachrangig) im Paket.
+   */
+  async retrieve(question, { verlauf = [] } = {}) {
     await this.loadIndex();
-    const qvec = await this.embed(question);
-    const res = search(this.R, question, qvec);
+    const last = verlauf.at(-1);
+    const res = search(this.R, question, await this.embed(question));
+    if (last) {
+      // Rückfrage: zuerst die Treffer der Rückfrage selbst (ihre eigenen Begriffe zählen), dann Treffer im Kontext
+      // der vorigen Frage (für knappe Rückfragen wie „Und bei der Ehefrau?“), zuletzt Belege der vorigen Antwort.
+      const query = `${last.frage} ${question}`;
+      const ctxRes = search(this.R, query, await this.embed(query));
+      const own = res.sections.filter((x) => x.via !== "querverweis").slice(0, 4);
+      const merged = [...own];
+      const have = new Set(merged.map((x) => x.sectionId));
+      for (const s of [...ctxRes.sections, ...res.sections]) if (merged.length < 7 && !have.has(s.sectionId)) (merged.push(s), have.add(s.sectionId));
+      for (const sid of (last.belege || []).slice(0, 2)) if (!have.has(sid)) merged.push({ sectionId: sid, via: "vorige Antwort", chunks: [], score: 0 });
+      res.sections = merged;
+      res.concepts = [...new Set([...res.concepts, ...ctxRes.concepts])];
+    }
     const evidence = buildEvidence(this.R, res);
-    return { ...res, evidence, dense: !!qvec };
+    return { ...res, evidence, dense: !!this.embedder };
   }
 
   /**
@@ -194,15 +211,16 @@ export class QaEngine {
   }
 
   /** Antwort erzeugen; onToken erhält den bisherigen Text. */
-  async answer(question, evidence, onToken) {
+  async answer(question, evidence, onToken, { verlauf = [] } = {}) {
+    const check = (text) => pruefeZitate(text, evidence.filter((b) => !b.wissen).map((b) => b.sectionId), { wissenTitel: evidence.filter((b) => b.wissen).map((b) => b.zitierform.replace(/^Wissen:\s*/, "")) });
     if (this.ollama && !this.llm) {
       const t0 = performance.now();
-      const clean = cleanAnswer(await this.answerOllama(buildMessages(question, evidence), onToken));
-      return { text: clean, ms: Math.round(performance.now() - t0), check: pruefeZitate(clean, evidence.map((b) => b.sectionId)) };
+      const clean = cleanAnswer(await this.answerOllama(buildMessages(question, evidence, { verlauf }), onToken));
+      return { text: clean, ms: Math.round(performance.now() - t0), check: check(clean) };
     }
     if (!this.llm) throw new Error("Kein Sprachmodell geladen.");
     const m = MODELS.find((x) => x.id === this.modelId || x.alt === this.modelId);
-    const messages = buildMessages(question, evidence, { noThink: !!m?.thinking });
+    const messages = buildMessages(question, evidence, { noThink: !!m?.thinking, verlauf });
     const t0 = performance.now();
     const stream = await this.llm.chat.completions.create({
       messages,
@@ -218,7 +236,7 @@ export class QaEngine {
       onToken?.(cleanAnswer(text));
     }
     const clean = cleanAnswer(text);
-    return { text: clean, ms: Math.round(performance.now() - t0), check: pruefeZitate(clean, evidence.map((b) => b.sectionId)) };
+    return { text: clean, ms: Math.round(performance.now() - t0), check: check(clean) };
   }
 }
 

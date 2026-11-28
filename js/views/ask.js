@@ -1,281 +1,449 @@
-// Ansicht „Fragen“: natürlichsprachliche Fragen an den Sachsenspiegel, beantwortet im Browser.
+// Ansicht „Fragen“: Chat mit Belegen. Links die Chats der Sitzung, rechts der Verlauf mit Rückfragen.
 //
-// Frage → Embedding (transformers.js) → Top-k Paragraphen/Rechtssätze (+ Volltext, + Graph)
-//       → Graph-Erweiterung → Prompt nur mit diesen Belegen → WebLLM → Zitatprüfung → Anzeige.
-// Ohne WebGPU oder ohne geladenes Modell: Trefferliste mit Rechtssätzen.
+// Frage → Embedding (transformers.js) → Suche (Bedeutung, Wörter, Graph) → Belegpaket (+ Hintergrundwissen aus
+// knowledge.md) → Sprachmodell (WebLLM im Browser oder lokales Ollama) → Zitatprüfung → Anzeige mit Belegen.
+// Rückmeldungen und Wissensbeiträge gehen als Vorschlag (Pull Request) an knowledge/beitraege/.
 
-import { html, esc, $, download, storage } from "../util.js";
+import { html, esc, $, $$, download, storage } from "../util.js";
 import { engine, MODELS, webgpuInfo, modelBytes, OLLAMA_MODEL } from "../kg/engine.js";
 import { splitSectionId } from "../kg/cite.js";
 import { ABLEHNUNG } from "../kg/prompt.js";
 
-
+const REPO = "https://github.com/Datenflix007/SachsenspiegelLab";
 const MOD = { darf: "darf", muss: "muss", darf_nicht: "darf nicht", ist: "ist", wird: "wird" };
-const gb = (bytes) => (bytes / 1e9).toLocaleString("de-DE", { maximumFractionDigits: 2 }) + " GB";
+const EXAMPLES_VISIBLE = 4;
+const CHATS_KEY = "ssl.chats.v1";
+
+// ---------- Chats (localStorage) ----------
+const loadChats = () => storage.get(CHATS_KEY, []);
+const saveChats = (chats) => storage.set(CHATS_KEY, chats.slice(0, 50));
+const newId = () => `c${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`;
+const fmtDate = (iso) => new Date(iso).toLocaleString("de-DE", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
 
 export function renderAsk(ctx) {
   const evalMode = ctx.params.get("eval") === "1";
+  const q0 = ctx.params.get("q") || "";
   const wantOllama = ctx.params.get("backend") === "ollama";
   const ollamaModel = ctx.params.get("model") || storage.get("ssl.ollamaModel", OLLAMA_MODEL);
-  const q0 = ctx.params.get("q") || "";
   const savedModel = storage.get("ssl.llmModel", MODELS[0].id);
 
-  const view = html`<div class="page page--narrow ask">
-    <div class="section-head" style="margin-top:0">
-      <h2>Fragen an den Sachsenspiegel</h2>
-      <p>Stellen Sie eine Frage in heutigem Deutsch. Die Antwort wird <b>nur aus belegten Textstellen</b> der Edition Lübben (1879) gebildet und läuft vollständig in Ihrem Browser; nichts wird an einen Server geschickt.</p>
-    </div>
-    <p class="notice">Pilotphase: Ausgewertet sind bisher <b>Ldr. I 1–3, 31 und 41–47</b> (Vormundschaft über Frauen, Ehegüterrecht, Stände, Heerschilde). Übersetzungen und Rechtssätze sind <b>KI-Entwürfe</b>. Fragen zu anderen Artikeln beantwortet das System mit „${ABLEHNUNG}“</p>
+  const view = html`<div class="chat">
+    <aside class="chat-side" aria-label="Chats">
+      <button type="button" class="btn btn--primary chat-new" data-new>＋ Neuer Chat</button>
+      <nav class="chat-list" data-chats aria-label="Bisherige Chats"></nav>
+      <details class="chat-help">
+        <summary>Wie funktioniert das?</summary>
+        <p>Die Frage wird nach Bedeutung, Wörtern und im Wissensgraphen gesucht. Das Sprachmodell bekommt <b>nur</b> die gefundenen
+          Belege und muss jede Aussage zitieren, z. B. [Ldr. I 45 § 1]. Zitate, die nicht in den Belegen stehen, führen zum
+          Verwerfen der Antwort. Inhaltliche Fehler bei korrektem Zitat erkennt die Prüfung nicht – bitte die Belege lesen.</p>
+        <p>Hintergrundwissen (Eike von Repgow, Überlieferung …) stammt aus <a href="${REPO}/blob/main/knowledge.md" target="_blank" rel="noopener">knowledge.md</a> und wird als [Wissen: …] gekennzeichnet.</p>
+        <p>Alles läuft im Browser bzw. auf Ihrem Rechner. Chats bleiben nur in diesem Browser gespeichert.</p>
+      </details>
+    </aside>
 
-    <section class="card ask-model" aria-labelledby="askModelH">
-      <h3 id="askModelH" class="eyebrow" style="margin:0 0 8px">Sprachmodell (lokal, WebGPU)</h3>
-      <p class="ask-status" data-gpu>Prüfe WebGPU …</p>
-      <div class="ask-model__row">
-        <label>Modell
-          <select data-model>
-            ${MODELS.map((m) => html`<option value="${m.id}" ${m.id === savedModel ? html`selected` : ""}>${m.label} – ca. ${m.size.toLocaleString("de-DE")} GB</option>`)}
-          </select>
-        </label>
-        <button type="button" class="btn btn--primary" data-load-llm disabled>Sprachmodell laden</button>
-        <button type="button" class="btn btn--ghost btn--small" data-clear-cache hidden>aus dem Cache löschen</button>
-      </div>
-      <p class="meta-source" data-model-info></p>
-      <div class="ask-semantic">
-        <button type="button" class="btn btn--small" data-load-emb>Semantische Suche aktivieren (ca. 120 MB)</button>
-        <span class="meta-source" data-emb-status>Ohne sie sucht die Seite nur nach Wörtern und Begriffen.</span>
-      </div>
-      <div class="ask-ollama">
-        <span class="eyebrow">oder lokal über Ollama</span>
-        <label class="visually-hidden" for="ollamaModel">Ollama-Modell</label>
-        <input id="ollamaModel" class="field" data-ollama-model value="${ollamaModel}" size="14" spellcheck="false" />
-        <button type="button" class="btn btn--small" data-connect-ollama>Mit lokalem Ollama verbinden</button>
-        <span class="meta-source" data-ollama-status>Kein WebGPU nötig. Am einfachsten mit dem Startskript <code>start.cmd</code> (Windows) bzw. <code>start.sh</code>.</span>
-      </div>
-      <div class="ask-progress" data-progress hidden>
-        <progress max="1" value="0"></progress>
-        <span data-progress-text></span>
-      </div>
-    </section>
+    <section class="chat-main">
+      <header class="chat-bar">
+        <div class="chat-model" data-model-bar><span class="warn-dot"></span> Antwortmodell wird geprüft …</div>
+        <button type="button" class="btn btn--small btn--ghost" data-settings aria-expanded="false">Einstellungen</button>
+      </header>
 
-    <form class="search-form ask-form" data-ask-form>
-      <div class="search-form__main">
+      <section class="chat-settings card" data-settings-panel hidden>
+        <div class="chat-settings__grid">
+          <div>
+            <h3 class="eyebrow">Im Browser (WebGPU)</h3>
+            <p class="meta-source" data-gpu>Prüfe WebGPU …</p>
+            <div class="ask-model__row">
+              <select data-model aria-label="Sprachmodell">
+                ${MODELS.map((m) => html`<option value="${m.id}" ${m.id === savedModel ? html`selected` : ""}>${m.label} – ca. ${m.size.toLocaleString("de-DE")} GB</option>`)}
+              </select>
+              <button type="button" class="btn btn--primary btn--small" data-load-llm disabled>Laden</button>
+              <button type="button" class="btn btn--ghost btn--small" data-clear-cache hidden>aus dem Cache löschen</button>
+            </div>
+            <p class="meta-source" data-model-info></p>
+          </div>
+          <div>
+            <h3 class="eyebrow">Oder lokal über Ollama</h3>
+            <div class="ask-model__row">
+              <input class="field" data-ollama-model value="${ollamaModel}" size="14" spellcheck="false" aria-label="Ollama-Modell" />
+              <button type="button" class="btn btn--small" data-connect-ollama>Verbinden</button>
+            </div>
+            <p class="meta-source" data-ollama-status>Kein WebGPU nötig; am einfachsten über <code>start.cmd</code> bzw. <code>start.sh</code>.</p>
+            <h3 class="eyebrow" style="margin-top:12px">Suche</h3>
+            <button type="button" class="btn btn--small" data-load-emb>Semantische Suche aktivieren (ca. 120 MB)</button>
+            <p class="meta-source" data-emb-status>Ohne sie sucht die Seite nach Wörtern und Begriffen.</p>
+          </div>
+        </div>
+        ${evalMode ? html`<p><button type="button" class="btn btn--small" data-eval>Evaluation aller Competency Questions starten</button> <span class="meta-source" data-eval-status></span></p>` : ""}
+      </section>
+      <div class="ask-progress" data-progress hidden><progress max="1" value="0"></progress><span data-progress-text></span></div>
+
+      <div class="chat-thread" data-thread aria-live="polite"></div>
+
+      <form class="chat-composer" data-ask-form>
         <label class="visually-hidden" for="askQ">Ihre Frage</label>
-        <input id="askQ" name="q" type="search" value="${q0}" placeholder="z. B. Wer ist Vormund einer Witwe?" autocomplete="off" />
-        <button class="btn btn--primary" type="submit">Fragen</button>
-      </div>
-    </form>
-    <div class="ask-examples" data-examples aria-label="Beispielfragen"></div>
-
-    <div data-out aria-live="polite"></div>
-
-    ${evalMode
-      ? html`<section class="card" style="margin-top:20px">
-          <h3 class="eyebrow">Evaluation</h3>
-          <p class="meta-source">Stellt alle Competency Questions nacheinander und exportiert Fragen, Belege, Antworten, Zitatprüfung und Laufzeiten als JSON.</p>
-          <button type="button" class="btn" data-eval>Evaluation starten</button>
-          <p class="meta-source" data-eval-status></p>
-        </section>`
-      : ""}
-
-    <details class="card" style="margin-top:20px">
-      <summary><b>Wie funktioniert das?</b></summary>
-      <ol style="color:var(--text-2);font-size:.92rem">
-        <li>Die Frage wird mit einem mehrsprachigen Embedding-Modell (<code>multilingual-e5-small</code>) in einen Vektor übersetzt – mit demselben Modell, mit dem beim Build alle Paragraphen und Rechtssätze eingebettet wurden.</li>
-        <li>Gesucht wird dreifach: nach Bedeutung (Vektoren), nach Wörtern (BM25) und im Wissensgraphen nach erkannten Rollen und Begriffen (z. B. „Witwe“ → auch Regeln für „unverheiratete Frau“ und „Frau“). Die Ergebnisse werden zusammengeführt.</li>
-        <li>Der Graph ergänzt Querverweise und Paragraphen mit derselben Rolle (gekennzeichnet).</li>
-        <li>Das Sprachmodell erhält <b>nur</b> diese Belege und muss jede Aussage im Format [Ldr. I 45 § 1] zitieren.</li>
-        <li>Nachkontrolle: Jedes Zitat muss in den gelieferten Belegen vorkommen. Sonst wird die Antwort verworfen; Absätze ohne Zitat werden markiert. Inhaltliche Fehler bei korrektem Zitat kann diese Prüfung nicht erkennen – bitte die Belege lesen.</li>
-      </ol>
-    </details>
+        <textarea id="askQ" name="q" rows="1" placeholder="Frage zum Sachsenspiegel, z. B. „Wer ist Vormund einer Witwe?“" autocomplete="off">${q0}</textarea>
+        <button class="btn btn--primary" type="submit" data-send>Fragen</button>
+      </form>
+      <p class="chat-note">Ausgewertet sind bisher Ldr. I 1–3, 31 und 41–47; Übersetzungen und Rechtssätze sind KI-Entwürfe. Kein Rechtsrat.</p>
+    </section>
   </div>`;
 
   function mount(root) {
-    const out = $("[data-out]", root);
+    const thread = $("[data-thread]", root);
+    const input = $("#askQ", root);
     const sel = $("[data-model]", root);
     const btnLlm = $("[data-load-llm]", root);
     const btnEmb = $("[data-load-emb]", root);
     const btnClear = $("[data-clear-cache]", root);
     const prog = $("[data-progress]", root);
-    const progBar = $("progress", prog);
-    const progText = $("[data-progress-text]", prog);
-    const modelInfo = $("[data-model-info]", root);
-    const gpuEl = $("[data-gpu]", root);
+    const panel = $("[data-settings-panel]", root);
     let gpu = { ok: false };
     let busy = false;
     let alive = true;
+    let chats = loadChats();
+    let current = null; // aktiver Chat (Objekt) oder null = neuer, leerer Chat
+    let showAllExamples = false;
 
+    // ---------- Einstellungen / Modellzeile ----------
     const showProgress = (frac, text) => {
       prog.hidden = false;
-      if (frac == null) progBar.removeAttribute("value");
-      else progBar.value = frac;
-      progText.textContent = text || "";
+      const bar = $("progress", prog);
+      if (frac == null) bar.removeAttribute("value");
+      else bar.value = frac;
+      $("[data-progress-text]", prog).textContent = text || "";
     };
     const hideProgress = () => (prog.hidden = true);
+    const setPanel = (open) => {
+      panel.hidden = !open;
+      $("[data-settings]", root).setAttribute("aria-expanded", String(open));
+    };
+    $("[data-settings]", root).addEventListener("click", () => setPanel(panel.hidden));
+
+    function renderModelBar() {
+      const bar = $("[data-model-bar]", root);
+      if (engine.ollama) bar.innerHTML = `<span class="ok-dot"></span> Antworten: <b>${esc(engine.ollama.model)}</b> <span class="meta-source">(Ollama, lokal)</span>`;
+      else if (engine.llm) bar.innerHTML = `<span class="ok-dot"></span> Antworten: <b>${esc(MODELS.find((m) => m.id === engine.modelId || m.alt === engine.modelId)?.label || engine.modelId)}</b> <span class="meta-source">(im Browser)</span>`;
+      else bar.innerHTML = `<span class="warn-dot"></span> Kein Sprachmodell geladen – Sie erhalten die passenden Belege. <button type="button" class="link-btn" data-open-settings>Modell einrichten</button>`;
+      bar.innerHTML += engine.embedder ? ` <span class="chip" title="Fragen werden nach Bedeutung gesucht">semantisch</span>` : "";
+    }
+    root.addEventListener("click", (e) => e.target.closest("[data-open-settings]") && setPanel(true));
 
     async function refreshModelInfo() {
       const m = MODELS.find((x) => x.id === sel.value);
       const id = gpu.f16 === false ? m.alt : m.id;
       storage.set("ssl.llmModel", m.id);
       const setButton = (cached) => {
-        if (engine.modelId === id) {
-          btnLlm.textContent = "geladen ✓";
-          btnLlm.disabled = true;
-        } else {
-          btnLlm.textContent = cached ? "Sprachmodell laden (aus dem Cache)" : `Sprachmodell laden (ca. ${m.size.toLocaleString("de-DE")} GB)`;
-          btnLlm.disabled = !gpu.ok || busy;
-        }
+        btnLlm.textContent = engine.modelId === id ? "geladen ✓" : cached ? "Laden (aus dem Cache)" : `Laden (ca. ${m.size.toLocaleString("de-DE")} GB)`;
+        btnLlm.disabled = engine.modelId === id || !gpu.ok || busy;
       };
-      setButton(false); // sofort bedienbar; Cache-Prüfung (lädt WebLLM) läuft nebenher
+      setButton(false);
+      $("[data-model-info]", root).textContent = `${m.note}. Benötigt ca. ${m.vram.toLocaleString("de-DE")} GB Grafikspeicher; einmaliger Download, danach im Browser-Cache.`;
       const cached = await Promise.race([engine.isCached(id), new Promise((r) => setTimeout(() => r(false), 8000))]);
       if (!alive || sel.value !== m.id) return;
       btnClear.hidden = !cached;
       setButton(cached);
-      modelInfo.textContent = `${m.note}. Benötigt ca. ${m.vram.toLocaleString("de-DE")} GB Grafikspeicher.${gpu.f16 === false ? " Ihre Grafikkarte kann kein shader-f16 – es wird die f32-Variante geladen (etwas größer)." : ""} ${cached ? "Bereits im Browser-Cache – kein erneuter Download." : "Wird einmalig heruntergeladen und im Browser-Cache gespeichert."}`;
       const bytes = await modelBytes(id);
-      if (bytes && alive && sel.value === m.id) modelInfo.textContent += ` Genaue Downloadgröße: ${gb(bytes)}.`;
+      if (bytes && alive && sel.value === m.id) $("[data-model-info]", root).textContent += ` Download: ${(bytes / 1e9).toLocaleString("de-DE", { maximumFractionDigits: 2 })} GB.`;
+      return cached;
     }
-
-    // Start: Index laden, WebGPU prüfen
-    engine
-      .loadIndex()
-      .then(() => {
-        renderExamples();
-        if (engine.embedder) markEmbReady();
-        if (q0 && !wantOllama) ask(q0);
-      })
-      .catch((e) => (out.innerHTML = `<p class="notice notice--warn" role="alert">Der Wissensgraph konnte nicht geladen werden (${esc(e.message)}).</p>`));
-    webgpuInfo().then((g) => {
-      gpu = g;
-      gpuEl.innerHTML = g.ok
-        ? `<span class="ok-dot"></span> WebGPU verfügbar${g.f16 ? "" : " (ohne shader-f16)"}. Das Modell wird erst nach Klick geladen.`
-        : `<span class="warn-dot"></span> ${esc(g.reason)} Antworten können nicht formuliert werden; Sie erhalten die passenden Belege und Rechtssätze.`;
-      if (engine.modelId) gpuEl.innerHTML += ` Geladen: <b>${esc(engine.modelId)}</b>.`;
-      refreshModelInfo();
-    });
     sel.addEventListener("change", refreshModelInfo);
 
-    btnEmb.addEventListener("click", async () => {
+    async function loadEmbedder() {
+      if (engine.embedder) return markEmbReady();
       btnEmb.disabled = true;
       try {
         await engine.loadIndex();
         await engine.loadEmbedder((p) => showProgress(p.total ? p.loaded / p.total : null, p.text));
+        storage.set("ssl.semantic", true);
         markEmbReady();
       } catch (e) {
         $("[data-emb-status]", root).textContent = `Fehler: ${e.message}`;
         btnEmb.disabled = false;
       }
       hideProgress();
-    });
+    }
     function markEmbReady() {
       btnEmb.textContent = "Semantische Suche aktiv ✓";
       btnEmb.disabled = true;
       $("[data-emb-status]", root).textContent = "Fragen werden nach Bedeutung gesucht (multilingual-e5-small).";
+      renderModelBar();
     }
+    btnEmb.addEventListener("click", loadEmbedder);
 
-    btnLlm.addEventListener("click", async () => {
+    async function loadLlm() {
       const m = MODELS.find((x) => x.id === sel.value);
       const id = gpu.f16 === false ? m.alt : m.id;
       busy = true;
       btnLlm.disabled = true;
-      sel.disabled = true;
       try {
-        if (!engine.embedder) {
-          await engine.loadIndex();
-          await engine.loadEmbedder((p) => showProgress(p.total ? p.loaded / p.total : null, p.text));
-          markEmbReady();
-        }
+        await loadEmbedder();
         showProgress(0, "Sprachmodell wird vorbereitet …");
         await engine.loadLlm(id, (p) => showProgress(p.progress, p.text));
-        gpuEl.innerHTML = `<span class="ok-dot"></span> Sprachmodell geladen: <b>${esc(id)}</b>.`;
+        storage.set("ssl.backend", { typ: "webllm", modell: m.id });
+        setPanel(false);
       } catch (e) {
-        gpuEl.innerHTML = `<span class="warn-dot"></span> Laden fehlgeschlagen: ${esc(e.message)}`;
+        $("[data-gpu]", root).textContent = `Laden fehlgeschlagen: ${e.message}`;
       }
       busy = false;
-      sel.disabled = false;
       hideProgress();
+      renderModelBar();
       refreshModelInfo();
-    });
-    async function connectOllama() {
-      const st = $("[data-ollama-status]", root);
-      const model = $("[data-ollama-model]", root).value.trim() || OLLAMA_MODEL;
-      st.textContent = "Verbinde …";
-      try {
-        await engine.connectOllama(model);
-        storage.set("ssl.ollamaModel", model);
-        st.textContent = `Verbunden: ${engine.ollama.model} (Ollama, lokal).`;
-        gpuEl.innerHTML = `<span class="ok-dot"></span> Antworten kommen vom lokalen Ollama: <b>${esc(engine.ollama.model)}</b>.`;
-        if (!engine.embedder) {
-          await engine.loadEmbedder((p) => showProgress(p.total ? p.loaded / p.total : null, p.text));
-          markEmbReady();
-          hideProgress();
-        }
-        refreshModelInfo();
-        return true;
-      } catch (e) {
-        st.textContent = e.message;
-        return false;
-      }
     }
-    $("[data-connect-ollama]", root).addEventListener("click", connectOllama);
-    if (wantOllama && !engine.ollama) engine.loadIndex().then(connectOllama).then((ok) => ok && q0 && ask(q0));
-    else if (engine.ollama) $("[data-ollama-status]", root).textContent = `Verbunden: ${engine.ollama.model} (Ollama, lokal).`;
-
+    btnLlm.addEventListener("click", loadLlm);
     btnClear.addEventListener("click", async () => {
       const m = MODELS.find((x) => x.id === sel.value);
       await engine.clearCache(gpu.f16 === false ? m.alt : m.id);
       refreshModelInfo();
     });
 
-    function renderExamples() {
-      const ex = engine.cqs.filter((c) => c.im_pilot && c.kategorie !== "graph");
-      $("[data-examples]", root).innerHTML = `<span class="eyebrow">Beispiele</span> ${ex
-        .map((c) => `<button type="button" class="chip chip--link" data-ex="${esc(c.frage)}" title="${c.negativ ? "Negativbeispiel: dazu enthält der Text keine Aussage" : esc(c.kategorie)}">${esc(c.frage)}</button>`)
-        .join(" ")}`;
+    async function connectOllama({ quiet = false } = {}) {
+      const st = $("[data-ollama-status]", root);
+      const model = $("[data-ollama-model]", root).value.trim() || OLLAMA_MODEL;
+      st.textContent = "Verbinde …";
+      try {
+        await engine.connectOllama(model);
+        storage.set("ssl.ollamaModel", model);
+        storage.set("ssl.backend", { typ: "ollama", modell: model });
+        st.textContent = `Verbunden: ${engine.ollama.model}.`;
+        renderModelBar();
+        loadEmbedder();
+        setPanel(false);
+        return true;
+      } catch (e) {
+        st.textContent = e.message;
+        if (!quiet) setPanel(true);
+        return false;
+      }
+    }
+    $("[data-connect-ollama]", root).addEventListener("click", () => connectOllama());
+
+    // Start: Index, WebGPU, gemerkte Einstellung wiederherstellen
+    const ready = engine.loadIndex().then(() => {
+      renderSide();
+      renderThread();
+    });
+    ready.catch((e) => (thread.innerHTML = `<p class="notice notice--warn" role="alert">Der Wissensgraph konnte nicht geladen werden (${esc(e.message)}).</p>`));
+    renderModelBar();
+    // Gemerkte Einstellung sofort anwenden: nichts eingerichtet → Einstellungen offen; Ollama → gleich verbinden.
+    const pref = storage.get("ssl.backend", null);
+    const start = (async () => {
+      await ready.catch(() => {});
+      if (engine.ready) return;
+      if (wantOllama || pref?.typ === "ollama") {
+        if (pref?.typ === "ollama" && !wantOllama) $("[data-ollama-model]", root).value = pref.modell;
+        const ok = await connectOllama({ quiet: true });
+        if (!ok) setPanel(true);
+      } else {
+        if (!pref) setPanel(true);
+        if (storage.get("ssl.semantic", false)) loadEmbedder();
+      }
+    })();
+    webgpuInfo().then(async (g) => {
+      gpu = g;
+      $("[data-gpu]", root).textContent = g.ok ? `WebGPU verfügbar${g.f16 ? "" : " (ohne shader-f16, f32-Variante)"}.` : `${g.reason} Nutzen Sie Ollama oder erhalten Sie nur Belege.`;
+      const cached = await refreshModelInfo();
+      await start;
+      // zuletzt genutztes Browser-Modell liegt im Cache → automatisch laden
+      if (!engine.ready && pref?.typ === "webllm" && g.ok && cached && sel.value === pref.modell) loadLlm();
+    });
+    start.then(() => q0 && alive && ask(q0));
+
+    // ---------- Chats links ----------
+    function renderSide() {
+      const list = $("[data-chats]", root);
+      list.innerHTML = chats.length
+        ? chats
+            .map(
+              (c) => `<div class="chat-item ${current?.id === c.id ? "is-on" : ""}">
+                <button type="button" class="chat-item__open" data-chat="${c.id}" title="${esc(c.runden.map((r) => r.frage).join(" · "))}">
+                  <span class="chat-item__title">${esc(c.titel)}</span>
+                  <span class="chat-item__meta">${fmtDate(c.geaendert)} · ${c.runden.length} Frage${c.runden.length === 1 ? "" : "n"}</span>
+                </button>
+                <button type="button" class="chat-item__del" data-del="${c.id}" title="Chat löschen" aria-label="Chat löschen">×</button>
+              </div>`
+            )
+            .join("")
+        : `<p class="meta-source">Noch keine Chats. Ihre Fragen erscheinen hier.</p>`;
     }
     root.addEventListener("click", (e) => {
-      const b = e.target.closest("[data-ex]");
-      if (!b) return;
-      $("#askQ", root).value = b.dataset.ex;
-      ask(b.dataset.ex);
+      const open = e.target.closest("[data-chat]");
+      const del = e.target.closest("[data-del]");
+      if (open) {
+        current = chats.find((c) => c.id === open.dataset.chat) || null;
+        renderSide();
+        renderThread();
+        input.focus();
+      } else if (del) {
+        chats = chats.filter((c) => c.id !== del.dataset.del);
+        if (current?.id === del.dataset.del) current = null;
+        saveChats(chats);
+        renderSide();
+        renderThread();
+      } else if (e.target.closest("[data-new]")) {
+        current = null;
+        renderSide();
+        renderThread();
+        input.focus();
+      }
     });
 
+    // ---------- Verlauf ----------
+    function renderThread() {
+      if (!current || !current.runden.length) {
+        thread.innerHTML = emptyState();
+        return;
+      }
+      thread.innerHTML = current.runden.map((r, i) => roundHtml(r, i === current.runden.length - 1)).join("");
+    }
+    function emptyState() {
+      const ex = engine.cqs.filter((c) => c.im_pilot && c.kategorie !== "graph");
+      const pos = ex.filter((c) => !c.negativ);
+      const visible = [...pos.slice(0, EXAMPLES_VISIBLE - 1), { frage: "Wer war Eike von Repgow?", kategorie: "hintergrund" }];
+      const rest = [...pos.slice(EXAMPLES_VISIBLE - 1), ...ex.filter((c) => c.negativ)];
+      return `<div class="chat-empty">
+        <h2>Fragen an den Sachsenspiegel</h2>
+        <p>Antworten entstehen nur aus belegten Textstellen der Edition Lübben (1879) – jede Aussage mit Fundstelle.</p>
+        <div class="chat-examples">
+          ${visible.map((c) => `<button type="button" class="chip chip--link" data-ex="${esc(c.frage)}">${esc(c.frage)}</button>`).join("")}
+          ${
+            showAllExamples
+              ? rest.map((c) => `<button type="button" class="chip chip--link" data-ex="${esc(c.frage)}" title="${c.negativ ? "Dazu sagt der Text nichts – Test für die Ablehnung" : ""}">${esc(c.frage)}</button>`).join("") +
+                `<button type="button" class="chip chip--more" data-more>weniger</button>`
+              : `<button type="button" class="chip chip--more" data-more>+ ${rest.length} weitere Beispiele</button>`
+          }
+        </div>
+      </div>`;
+    }
+    root.addEventListener("click", (e) => {
+      if (e.target.closest("[data-more]")) {
+        showAllExamples = !showAllExamples;
+        renderThread();
+      }
+      const ex = e.target.closest("[data-ex]");
+      if (ex) ask(ex.dataset.ex);
+    });
+
+    function roundHtml(r, latest) {
+      const answer = r.antwort == null ? noLlmNote(r) : answerHtml(r);
+      return `<article class="chat-round" data-round="${esc(r.id)}">
+        <div class="chat-q"><span>${esc(r.frage)}</span></div>
+        <div class="chat-a">
+          ${r.pending ? `<div class="ask-answer__text is-streaming" data-stream>${r.streamText ? formatAnswer(r.streamText, null) : `<p class="meta-source">${esc(r.pending)}</p>`}</div>` : answer}
+          ${conceptLine(r)}
+          ${r.belege?.length ? `<details class="chat-ev" ${latest ? "open" : ""}><summary>Belege (${r.belege.length})</summary>${evidenceHtml(r)}</details>` : ""}
+          ${r.pending ? "" : feedbackHtml(r)}
+        </div>
+      </article>`;
+    }
+
+    // ---------- Fragen ----------
+    input.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" && !e.shiftKey) {
+        e.preventDefault();
+        $("[data-ask-form]", root).requestSubmit();
+      }
+    });
+    input.addEventListener("input", () => {
+      input.style.height = "auto";
+      input.style.height = Math.min(input.scrollHeight, 160) + "px";
+    });
     $("[data-ask-form]", root).addEventListener("submit", (e) => {
       e.preventDefault();
-      const q = $("#askQ", root).value.trim();
+      const q = input.value.trim();
       if (q) ask(q);
     });
 
-    async function ask(q, { silent = false } = {}) {
+    async function ask(q, { silent = false, neu = false } = {}) {
       if (busy && !silent) return null;
       busy = true;
-      history.replaceState(null, "", `#fragen?q=${encodeURIComponent(q)}${evalMode ? "&eval=1" : ""}`);
-      out.innerHTML = `<p class="meta-source">Suche Belege …</p>`;
-      let result = null;
+      $("[data-send]", root).disabled = true;
+      input.value = "";
+      input.style.height = "auto";
+      if (!current || neu) {
+        current = { id: newId(), titel: q.length > 60 ? q.slice(0, 57) + "…" : q, erstellt: new Date().toISOString(), geaendert: null, runden: [] };
+        chats.unshift(current);
+      }
+      const verlauf = current.runden.filter((r) => r.antwort).map((r) => ({ frage: r.frage, antwort: r.antwort, belege: r.belege.map((b) => b.sectionId) }));
+      const r = { id: newId(), frage: q, pending: "Suche Belege …", belege: [] };
+      current.runden.push(r);
+      current.geaendert = new Date().toISOString();
+      renderSide();
+      renderThread();
+      scrollToEnd();
       try {
-        const r = await engine.retrieve(q);
-        const answerBox = engine.ready ? `<section class="card ask-answer" data-answer><p class="meta-source">Antwort wird erzeugt …</p></section>` : noLlmNote(r);
-        out.innerHTML = answerBox + conceptLine(r) + evidenceHtml(r);
-        result = { frage: q, konzepte: r.concepts, belege: r.evidence.map((b) => ({ zitierform: b.zitierform, via: b.via })), semantisch: r.dense };
+        const res = await engine.retrieve(q, { verlauf });
+        Object.assign(r, {
+          konzepte: res.concepts,
+          modalitaet: res.modality,
+          semantisch: res.dense,
+          belege: res.evidence.map((b) => ({ sectionId: b.sectionId, zitierform: b.zitierform, via: b.via, wissen: !!b.wissen })),
+        });
         if (engine.ready) {
-          const box = $("[data-answer]", out);
-          const a = await engine.answer(q, r.evidence, (t) => (box.innerHTML = `<div class="ask-answer__text is-streaming">${formatAnswer(t, null)}</div>`));
-          box.innerHTML = answerHtml(a, r);
-          Object.assign(result, { modell: engine.modelId, antwort: a.text, ms: a.ms, urteil: a.check.urteil, ungueltig: a.check.ungueltig.map((z) => z.raw) });
+          r.pending = "Antwort wird erzeugt …";
+          renderThread();
+          const a = await engine.answer(q, res.evidence, (t) => {
+            r.streamText = t;
+            const el = $(`[data-round="${CSS.escape(r.id)}"] [data-stream]`, root);
+            if (el) el.innerHTML = formatAnswer(t, null);
+          }, { verlauf });
+          Object.assign(r, { antwort: a.text, ms: a.ms, modell: engine.modelId, urteil: a.check.urteil, gueltig: a.check.gueltig.map((z) => z.raw), ungueltig: a.check.ungueltig.map((z) => z.raw) });
         }
       } catch (e) {
-        out.innerHTML = `<p class="notice notice--warn" role="alert">Fehler: ${esc(e.message)}</p>`;
+        r.fehler = e.message;
       }
+      delete r.pending;
+      delete r.streamText;
+      saveChats(chats);
       busy = false;
-      return result;
+      $("[data-send]", root).disabled = false;
+      renderThread();
+      scrollToEnd();
+      return r;
     }
+    const scrollToEnd = () => thread.lastElementChild?.scrollIntoView({ block: "end", behavior: "smooth" });
 
+    // ---------- Rückmeldung / Wissensbeiträge ----------
+    root.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-fb]");
+      if (!b) return;
+      const round = current?.runden.find((x) => x.id === b.closest("[data-round]").dataset.round);
+      if (!round) return;
+      const kind = b.dataset.fb;
+      if (kind === "gut") {
+        round.feedback = round.feedback === "gut" ? null : "gut";
+        saveChats(chats);
+        renderThread();
+        return;
+      }
+      const box = b.closest(".chat-a").querySelector("[data-fb-form]");
+      box.hidden = false;
+      box.dataset.art = kind;
+      box.querySelector("[data-fb-title]").textContent = kind === "korrektur" ? "Was ist an der Antwort nicht korrekt?" : "Was wissen Sie dazu? (Hintergrund, Literatur, Hinweise)";
+      box.querySelector("textarea").focus();
+    });
+    root.addEventListener("submit", (e) => {
+      const form = e.target.closest("[data-fb-form]");
+      if (!form) return;
+      e.preventDefault();
+      const round = current?.runden.find((x) => x.id === form.closest("[data-round]").dataset.round);
+      const text = form.querySelector("textarea").value.trim();
+      if (!round || !text) return;
+      const quelle = form.querySelector("input").value.trim();
+      const via = e.submitter?.dataset.via || "pr";
+      window.open(via === "issue" ? issueUrl(round, form.dataset.art, text, quelle) : prUrl(round, form.dataset.art, text, quelle), "_blank", "noopener");
+      round.feedback = form.dataset.art;
+      saveChats(chats);
+      renderThread();
+    });
+
+    // ---------- Evaluation (#fragen?eval=1) ----------
     $("[data-eval]", root)?.addEventListener("click", async () => {
       const st = $("[data-eval-status]", root);
       const rows = [];
       const list = engine.cqs.filter((c) => c.im_pilot);
       for (const [i, c] of list.entries()) {
         st.textContent = `${i + 1}/${list.length}: ${c.frage}`;
-        const r = await ask(c.frage, { silent: true });
+        const r = await ask(c.frage, { silent: true, neu: true });
         if (r) rows.push({ id: c.id, erwartet: c.erwartet, negativ: c.negativ, kern: c.kern, ...r });
       }
       st.textContent = `Fertig: ${rows.length} Fragen.`;
@@ -293,28 +461,32 @@ export function renderAsk(ctx) {
 // ---------- Darstellung ----------
 
 function noLlmNote(r) {
-  return `<p class="notice">${r.evidence.length ? "Ohne geladenes Sprachmodell zeigt die Seite die passendsten Belege und Rechtssätze. " : ""}Für eine formulierte Antwort laden Sie oben ein Sprachmodell.${r.dense ? "" : " Tipp: Die semantische Suche verbessert die Trefferauswahl."}</p>`;
+  if (r.fehler) return `<p class="notice notice--warn">Fehler: ${esc(r.fehler)}</p>`;
+  return `<p class="chat-hint">Ohne geladenes Sprachmodell zeigt die Seite die passendsten Belege. Für eine formulierte Antwort oben „Modell einrichten“.</p>`;
 }
 
 function conceptLine(r) {
-  if (!r.concepts.length) return "";
-  const label = (id) => engine.R.matcher.byId.get(id)?.label || id;
-  return `<p class="ask-concepts"><span class="eyebrow">Erkannt im Graphen</span> ${r.concepts
+  if (!r.konzepte?.length) return "";
+  const label = (id) => engine.R?.matcher.byId.get(id)?.label || id;
+  return `<p class="ask-concepts"><span class="eyebrow">Im Graphen</span> ${r.konzepte
     .map((id) => `<a class="chip chip--link" href="#graph/${encodeURIComponent(id)}">${esc(label(id))}</a>`)
-    .join(" ")}${r.modality ? ` <span class="chip">Modalität: ${esc(MOD[r.modality])}</span>` : ""}</p>`;
+    .join(" ")}${r.modalitaet ? ` <span class="chip">${esc(MOD[r.modalitaet])}</span>` : ""}</p>`;
 }
 
 /** Antworttext: Zitate verlinken, ungültige markieren. */
-function formatAnswer(text, check) {
-  const bad = new Set((check?.ungueltig || []).map((z) => z.raw));
+function formatAnswer(text, r) {
+  const ok = new Set(r?.gueltig || []);
+  const bad = new Set(r?.ungueltig || []);
   const body = esc(text).replace(/\[([^\]\n]{3,80})\]/g, (m, inner) =>
     inner
       .split(/\s*;\s*/)
       .map((part) => {
-        const z = check?.gueltig.find((g) => g.raw === part);
-        if (z) {
-          const { articleId, section } = z.parsed;
-          return `<a class="cite" href="#article/${articleId}${section ? "?s=" + section : ""}">[${part}]</a>`;
+        const w = part.match(/^Wissen:\s*(.+)$/i);
+        if (w && ok.has(part)) return `<a class="cite cite--wissen" href="https://github.com/Datenflix007/SachsenspiegelLab/blob/main/knowledge.md" target="_blank" rel="noopener" title="Hintergrundwissen aus knowledge.md">[${part}]</a>`;
+        const z = part.match(/^(Ldr\.?\s?(?:Vorr\.?|(?:III|II|I)\s?\d+)|Lnr\.?\s?\d+)(?:,?\s?§\s?(\d+))?$/i);
+        if (z && ok.has(part)) {
+          const id = zitatToId(part);
+          return id ? `<a class="cite" href="#article/${id.articleId}${id.section ? "?s=" + id.section : ""}">[${part}]</a>` : `[${part}]`;
         }
         if (bad.has(part)) return `<span class="cite cite--bad" title="Dieses Zitat steht nicht in den gelieferten Belegen">[${part}]</span>`;
         return `[${part}]`;
@@ -326,34 +498,99 @@ function formatAnswer(text, check) {
     .map((para) => `<p>${para.replace(/\n/g, "<br>")}</p>`)
     .join("");
 }
+function zitatToId(s) {
+  const t = s.replace(/\s+/g, " ").trim();
+  const R = { I: "lr-i", II: "lr-ii", III: "lr-iii" };
+  let m = t.match(/^Ldr\.? ?(III|II|I) ?(\d{1,2})(?:,? ?§ ?(\d{1,2}))?$/i);
+  if (m) return { articleId: `${R[m[1].toUpperCase()]}-${m[2]}`, section: m[3] ? +m[3] : null };
+  m = t.match(/^Lnr\.? ?(\d{1,2})(?:,? ?§ ?(\d{1,2}))?$/i);
+  if (m) return { articleId: `lehnrecht-${m[1]}`, section: m[2] ? +m[2] : null };
+  if (/^Ldr\.? ?Vorr/i.test(t)) return { articleId: "lr-prolog", section: null };
+  return null;
+}
 
-function answerHtml(a, r) {
-  const c = a.check;
+function answerHtml(r) {
+  if (r.fehler) return `<p class="notice notice--warn">Fehler: ${esc(r.fehler)}</p>`;
   const verdict = {
-    ok: ["ok", "Alle Zitate stammen aus den gelieferten Belegen."],
-    ablehnung: ["neutral", "Das Modell hat in den Belegen keine Antwort gefunden."],
-    "teilweise-unbelegt": ["warn", "Einige Absätze enthalten kein Zitat – diese Teile sind nicht belegt."],
-    verworfen: ["bad", c.ungueltig.length ? `Antwort verworfen: ${c.ungueltig.length} Zitat(e) stehen nicht in den Belegen.` : "Antwort verworfen: keine Zitate."],
-  }[c.urteil];
-  const text = formatAnswer(a.text, c);
+    ok: ["ok", "Alle Zitate stammen aus den Belegen."],
+    ablehnung: ["neutral", "In den Belegen steht dazu nichts."],
+    "teilweise-unbelegt": ["warn", "Teile der Antwort sind ohne Zitat – nicht belegt."],
+    verworfen: ["bad", r.ungueltig?.length ? `Verworfen: ${r.ungueltig.length} Zitat(e) stehen nicht in den Belegen.` : "Verworfen: keine Zitate."],
+  }[r.urteil] || ["neutral", ""];
+  const text = formatAnswer(r.antwort, r);
   return `<div class="ask-verdict ask-verdict--${verdict[0]}">${esc(verdict[1])}</div>
-    ${c.urteil === "verworfen" ? `<details><summary>Verworfene Antwort trotzdem anzeigen</summary><div class="ask-answer__text">${text}</div></details>` : `<div class="ask-answer__text">${text}</div>`}
-    <p class="meta-source">Maschinell erzeugte Antwort (${esc(engine.modelId)}, ${(a.ms / 1000).toFixed(1)} s), nur aus den unten gezeigten Belegen. Kein Rechtsrat; bitte die Originalstellen prüfen.</p>`;
+    ${r.urteil === "verworfen" ? `<details><summary>Verworfene Antwort trotzdem anzeigen</summary><div class="ask-answer__text">${text}</div></details>` : `<div class="ask-answer__text">${text}</div>`}
+    <p class="chat-meta">${esc(String(r.modell || "").replace(/^ollama:/, ""))} · ${((r.ms || 0) / 1000).toFixed(1)} s</p>`;
+}
+
+function feedbackHtml(r) {
+  const ablehnung = r.urteil === "ablehnung" || (r.antwort || "").includes(ABLEHNUNG);
+  const done = r.feedback && r.feedback !== "gut" ? `<span class="meta-source">Vorschlag geöffnet – danke!</span>` : "";
+  return `<div class="chat-fb">
+      ${r.antwort ? `<button type="button" class="link-btn ${r.feedback === "gut" ? "is-on" : ""}" data-fb="gut" title="Antwort war hilfreich (nur lokal gespeichert)">👍 hilfreich</button>` : ""}
+      ${r.antwort && !ablehnung ? `<button type="button" class="link-btn" data-fb="korrektur">⚠ Angabe nicht korrekt</button>` : ""}
+      <button type="button" class="link-btn" data-fb="ergaenzung">${ablehnung ? "✎ Sie wissen etwas dazu? Wissen ergänzen" : "✎ Wissen ergänzen"}</button>
+      ${done}
+    </div>
+    <form class="chat-fb-form card" data-fb-form hidden>
+      <p class="eyebrow" data-fb-title></p>
+      <textarea class="field" rows="3" required placeholder="Ihr Hinweis in eigenen Worten"></textarea>
+      <input class="field" placeholder="Quelle (Literatur, Link, Fundstelle) – möglichst angeben" />
+      <div class="chat-fb-form__row">
+        <button type="submit" class="btn btn--primary btn--small" data-via="pr" title="Öffnet GitHub mit vorbereiteter Datei in knowledge/beitraege/ – daraus wird ein Pull Request">Als Vorschlag (Pull Request) einreichen</button>
+        <button type="submit" class="btn btn--small btn--ghost" data-via="issue">oder als Issue</button>
+      </div>
+      <p class="meta-source">Vorschläge werden geprüft und dann in knowledge.md bzw. in die Daten übernommen. Ein GitHub-Konto ist nötig.</p>
+    </form>`;
+}
+
+function beitragMd(r, art, text, quelle) {
+  const yaml = (s) => JSON.stringify(String(s || ""));
+  return `---
+art: ${art}
+frage: ${yaml(r.frage)}
+${art === "korrektur" ? `antwort_modell: ${yaml((r.antwort || "").slice(0, 1200))}\n` : ""}belege: [${(r.belege || []).map((b) => b.zitierform).join(", ")}]
+eingereicht: ${new Date().toISOString().slice(0, 10)}
+---
+
+${text}
+
+Quellen: ${quelle || "(keine Angabe)"}
+`;
+}
+function prUrl(r, art, text, quelle) {
+  const slug = r.frage.toLowerCase().replace(/ß/g, "ss").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40);
+  const file = `knowledge/beitraege/${new Date().toISOString().slice(0, 10)}-${art}-${slug || "beitrag"}.md`;
+  return `${REPO}/new/main?filename=${encodeURIComponent(file)}&value=${encodeURIComponent(beitragMd(r, art, text, quelle))}`;
+}
+function issueUrl(r, art, text, quelle) {
+  const title = `${art === "korrektur" ? "Korrektur" : "Wissensbeitrag"}: ${r.frage}`.slice(0, 120);
+  return `${REPO}/issues/new?title=${encodeURIComponent(title)}&labels=${encodeURIComponent("wissensbeitrag")}&body=${encodeURIComponent(beitragMd(r, art, text, quelle))}`;
 }
 
 function evidenceHtml(r) {
-  if (!r.evidence.length) return `<p class="notice">Keine passenden Belege gefunden.</p>`;
-  return `<h3 class="eyebrow" style="margin:22px 0 8px">Belege (${r.evidence.length})</h3><div class="ask-evidence">${r.evidence
+  return `<div class="ask-evidence">${r.belege
     .map((b) => {
-      const hit = engine.R.sectionIndex.get(b.sectionId);
+      if (b.wissen) {
+        const w = engine.R?.wissenIndex.get(b.sectionId);
+        if (!w) return "";
+        return `<article class="card ask-ev ask-ev--wissen">
+          <header class="ask-ev__head"><span class="ask-ev__cite">Wissen: ${esc(w.titel)}</span>
+            <span class="chip" title="knowledge.md – kein Sachsenspiegel-Text">Hintergrund</span>
+            <span class="badge ${/geprüft/i.test(w.status) ? "badge--verified" : "badge--draft"}">${esc(w.status)}</span></header>
+          <p class="ask-ev__trans">${esc(w.text)}</p>
+          ${w.quellen ? `<p class="meta-source">Quellen: ${esc(w.quellen)}</p>` : ""}
+        </article>`;
+      }
+      const hit = engine.R?.sectionIndex.get(b.sectionId);
+      if (!hit) return "";
       const { article: a, paragraph: p } = hit;
       const { articleId, section } = splitSectionId(p.id);
       return `<article class="card ask-ev">
         <header class="ask-ev__head">
           <a class="ask-ev__cite" href="#article/${articleId}?s=${section}">${esc(p.zitierform)}</a>
           <span class="ask-ev__title">${esc(a.titel_modern.text)}</span>
-          ${b.via !== "suche" ? `<span class="chip" title="vom Wissensgraphen ergänzt">${esc(b.via)}</span>` : ""}
-          <span class="badge badge--draft" title="Provenienz der Übersetzung und Rechtssätze">KI-Entwurf</span>
+          ${b.via !== "suche" ? `<span class="chip" title="vom Wissensgraphen bzw. aus dem Verlauf ergänzt">${esc(b.via)}</span>` : ""}
         </header>
         <p class="ask-ev__trans">${esc(p.uebersetzung_frei.text)}</p>
         ${p.rechtssaetze.length ? `<ul class="rs-list">${p.rechtssaetze.map(rsItem).join("")}</ul>` : ""}
@@ -368,3 +605,6 @@ export function rsItem(r) {
     r.bedingung ? ` <span class="rs__cond">Bedingung: ${esc(r.bedingung)}</span>` : ""
   }${r.ausnahme ? ` <span class="rs__exc">Ausnahme: ${esc(r.ausnahme)}</span>` : ""}</li>`;
 }
+
+void html;
+void $$;

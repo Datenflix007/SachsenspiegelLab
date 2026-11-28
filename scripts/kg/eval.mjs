@@ -35,7 +35,7 @@ const kg = JSON.parse(await readFile(p("build/kg.json"), "utf8"));
 const binBuf = await readFile(p("build/embeddings.bin"));
 const int8 = new Int8Array(binBuf.buffer, binBuf.byteOffset, binBuf.byteLength);
 const E = index.embedding;
-const R = createRetriever({ chunks: index.chunks, concepts: kg.concepts, articles: kg.articles, vectors: dequantize(int8, E.dim), dim: E.dim });
+const R = createRetriever({ chunks: index.chunks, concepts: kg.concepts, articles: kg.articles, wissen: kg.wissen || [], vectors: dequantize(int8, E.dim), dim: E.dim });
 
 const { pipeline, env } = await import("@huggingface/transformers");
 env.cacheDir = p(".cache/hf");
@@ -61,7 +61,7 @@ const rows = [];
 for (const cq of cqs) {
   const res = search(R, cq.frage, await qvec(cq.frage));
   const evidence = buildEvidence(R, res);
-  const articles = evidence.map((b) => splitSectionId(b.sectionId).articleId);
+  const articles = evidence.filter((b) => !b.wissen).map((b) => splitSectionId(b.sectionId).articleId);
   const want = cq.erwartet || [];
   const firstRank = want.length ? Math.min(...want.map((a) => articles.indexOf(a)).filter((x) => x >= 0)) : null;
   const row = {
@@ -76,7 +76,7 @@ for (const cq of cqs) {
   };
   if (LLM) {
     const { text, ms } = await ask(buildMessages(cq.frage, evidence));
-    const check = pruefeZitate(text, evidence.map((b) => b.sectionId));
+    const check = pruefeZitate(text, evidence.filter((b) => !b.wissen).map((b) => b.sectionId), { wissenTitel: evidence.filter((b) => b.wissen).map((b) => b.zitierform.replace(/^Wissen:\s*/, "")) });
     const zitierteArtikel = [...new Set(check.gueltig.map((z) => z.parsed.articleId))];
     row.antwort = text;
     row.ms = ms;
