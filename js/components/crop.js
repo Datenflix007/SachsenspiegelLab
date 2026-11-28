@@ -5,67 +5,22 @@
 // ist daher eine Näherung und wird in der Oberfläche so ausgewiesen.
 
 import { esc } from "../util.js";
-import { linesForPage } from "./viewer.js";
+import { linesForPage } from "./lines.js";
 
-/** Satzgrenzen als Zeichenbereiche [{start, end}] (end exklusiv, ohne folgendes Leerzeichen). */
-export function splitSentences(text, { strict = true } = {}) {
-  const out = [];
-  // Übertragung: Grenze nur vor Großbuchstaben/Anführung; Original: nach jedem Punkt.
-  const re = strict ? /[.!?]["“”»«]?(?=\s+[„"«»(A-ZÄÖÜ])/g : /[.!?]["“”»«*]?(?=\s+\S)/g;
-  let start = 0;
-  let m;
-  while ((m = re.exec(text))) {
-    const end = m.index + m[0].length;
-    // Abkürzungen wie „N.“ oder „z. B.“ nicht als Satzende werten
-    const word = text.slice(start, end).match(/(\S+)$/)?.[1] || "";
-    if (/^(?:[A-ZÄÖÜ]|z\.\s?B|bzw|vgl|Art|S|Bl|Nr|ca)\.$/.test(word)) continue;
-    if (end - start > 1) out.push({ start, end });
-    start = end;
-    while (start < text.length && /\s/.test(text[start])) start++;
-  }
-  if (start < text.length) out.push({ start, end: text.length });
-  return out;
-}
-
-/**
- * Ordnet jedem Satz der Übertragung einen Zeichenbereich im Original zu.
- * Gleiche Satzzahl → 1:1. Sonst anteilig nach Textmenge, an Satz- bzw. Wortgrenzen ausgerichtet.
- */
-export function alignSentences(trans, orig) {
-  const T = splitSentences(trans, { strict: true });
-  if (!T.length || !orig) return { exact: false, items: [] };
-  const O = splitSentences(orig, { strict: false });
-  if (O.length === T.length) return { exact: true, items: T.map((t, i) => ({ t, o: O[i] })) };
-  const tl = trans.length;
-  const ol = orig.length;
-  const bounds = O.map((s) => s.end);
-  const items = [];
-  let prev = 0;
-  T.forEach((t, i) => {
-    let end = ol;
-    if (i < T.length - 1) {
-      const target = (t.end / tl) * ol;
-      const near = bounds.filter((b) => b > prev + 3 && b < ol).sort((a, b) => Math.abs(a - target) - Math.abs(b - target))[0];
-      if (near != null && Math.abs(near - target) < ol * 0.12) end = near;
-      else {
-        // nächste Wortgrenze
-        let k = Math.max(prev + 1, Math.round(target));
-        while (k < ol && !/\s/.test(orig[k])) k++;
-        end = Math.min(k, ol);
-      }
-    }
-    if (end <= prev) end = Math.min(ol, prev + 1);
-    let start = prev;
-    while (start < end && /\s/.test(orig[start])) start++;
-    items.push({ t, o: { start, end } });
-    prev = end;
-  });
-  return { exact: false, items };
-}
+export { splitSentences, alignSentences } from "./sentences.js";
 
 /** Zeilen eines Paragraphen mit Rechteck (Seitenanteile) und Zeichenbereich, nach Seiten gruppiert. */
-export function sectionLines(data, t) {
+export function sectionLines(data, t, { auto = false } = {}) {
   const byPage = new Map();
+  // Kuratierte Markierungen (data/kuration → build-data → t.curation) haben Vorrang
+  if (!auto && t.curation?.marks?.length) {
+    for (const m of t.curation.marks) {
+      if (!byPage.has(m.page)) byPage.set(m.page, []);
+      byPage.get(m.page).push({ sectionId: t.sectionId, rect: m.rect, satz: m.satz, curated: true });
+    }
+    byPage.curated = t.curation.status;
+    return byPage;
+  }
   for (const n of new Set((t.textRegions || []).map((r) => r.pageNumber))) {
     const lines = linesForPage(data, n).filter((l) => l.sectionId === t.sectionId);
     if (lines.length) byPage.set(n, lines);
@@ -124,7 +79,7 @@ export function cropHtml(data, t, byPage) {
 }
 
 /** Gelbe Markierungen in die Ausschnitte eines Paragraphen zeichnen. */
-export function paintCropMarks(row, byPage, range) {
+export function paintCropMarks(row, byPage, range, satz = null) {
   for (const fig of row.querySelectorAll(".ms-crop")) {
     const g = fig.querySelector(".crop-marks");
     const n = Number(fig.dataset.page);
@@ -134,7 +89,9 @@ export function paintCropMarks(row, byPage, range) {
     const full = fig.querySelector(".crop-dim");
     const W = Number(full.getAttribute("width"));
     const H = Number(full.getAttribute("height"));
-    const rects = range ? rangeRects(reg, range.start, range.end) : [];
+    const rects = byPage.curated
+      ? satz == null ? [] : reg.filter((l) => l.satz === satz).map((l) => l.rect)
+      : range ? rangeRects(reg, range.start, range.end) : [];
     g.innerHTML = rects.map(([x, y, w, h]) => `<rect class="mk" x="${x * W}" y="${y * H - h * H * 0.15}" width="${w * W}" height="${h * H * 1.3}" rx="3"/>`).join("");
   }
 }

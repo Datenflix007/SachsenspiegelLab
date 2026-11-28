@@ -20,8 +20,11 @@ export async function loadData() {
   const entries = await Promise.all(Object.entries(FILES).map(async ([k, url]) => [k, await getJson(url)]));
   // Wissensgraph (optional): neue Felder für die Artikelansicht; fehlt er, bleibt alles wie bisher
   const kg = await getJson("build/kg.json").catch(() => null);
-  const raw = Object.fromEntries(entries);
+  return buildData(Object.fromEntries(entries), kg);
+}
 
+/** Indizes aus den Rohdaten (ohne fetch/DOM – auch im Build nutzbar). raw: Inhalt der FILES. */
+export function buildData(raw, kg = null) {
   const articles = raw.articles.articles;
   const books = raw.articles.books;
   const articleById = new Map(articles.map((a) => [a.id, a]));
