@@ -2,36 +2,61 @@
   "@context": "../context.jsonld",
   "id": "lr-i-19",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 19,
   "zitierform": "Ldr. I 19",
   "status": "ki-entwurf",
   "ueberschrift_original": null,
   "titel_modern": {
-    "text": "Schwäbisches Recht",
+    "text": "Schwäbisches Erb- und Prozessrecht",
     "provenienz": "ki-entwurf"
   },
   "beschreibung_modern": {
-    "text": "Der Sachsenspiegel berücksichtigt Stammesrechte innerhalb Sachsens.",
+    "text": "Der Schwabe erbt Heergewäte und Erbe auch über die siebente Verwandtschaftsstufe hinaus, soweit er Verwandtschaft von der Schwertseite oder eine frühere Forderung durch Vorfahren nachweisen kann. Schwaben schelten Urteile untereinander an den älteren Schwaben und die größere Zahl. Schwäbisches und sächsisches Recht unterscheiden sich nur beim Erben und Urteilschelten.",
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:heergewaete",
+      "begriff:erbe",
+      "begriff:sippe",
+      "begriff:urteilsschelte"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:schwabe",
+      "rolle:schwertmage"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-17",
+      "art": "inhaltlich",
+      "grund": "Schwaben erben nicht von der weiblichen Seite",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-18",
+      "art": "inhaltlich",
+      "grund": "Urteilsschelte der Sachsen",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-i-19-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. I 19 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "19",
         "zeile": 11,
@@ -49,22 +74,58 @@
       },
       "text_ocr": "De swaue nimpt wol herwede unde erue bouen der seueden sibbe also uere so he iumber ghereden can, dat eme de man uan swerthaluen to gheboren si, eder also uerre alse he tughen mach, dat en sin uoreuare ghenes uo^euaren eder ghenes uoreuare sines uoreuaren herwede uorderet hebbe uor gherichte eder ghenomen.",
       "text_original": {
-        "text": "De swaue nimpt wol herwede unde erue bouen der seueden sibbe also uere so he iumber ghereden can, dat eme de man uan swerthaluen to gheboren si, eder also uerre alse he tughen mach, dat en sin uoreuare ghenes uo^euaren eder ghenes uoreuare sines uoreuaren herwede uorderet hebbe uor gherichte eder ghenomen.",
-        "provenienz": "quelle"
+        "text": "De swaue nimpt wol herwede unde erue bouen der seueden sibbe also uere so he iumber ghereden can, dat eme de man uan swerthaluen to gheboren si, eder also uerre alse he tughen mach, dat en sin uoreuare ghenes uoreuaren eder ghenes uoreuare sines uoreuaren herwede uorderet hebbe uor gherichte eder ghenomen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uo^euaren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uoreuaren",
+          "beleg_druck": "Druckbild Lübben S. 19",
+          "hinweis": "„re“ kursiv (Besserung Lübbens); Lübben Fn. 2: Hs. uouaren."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Schwabe nimmt Heergewäte und Erbe auch über die siebente Verwandtschaftsstufe hinaus, so weit er immer nachweisen kann, dass ihm der Verstorbene von der Schwertseite her verwandt ist, oder so weit er bezeugen kann, dass einer seiner Vorfahren das Heergewäte jenes Vorfahren oder von dessen Vorfahren vor Gericht gefordert oder genommen hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-19-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Schwabe nimmt Heergewäte und Erbe auch über die siebente Sippe hinaus, soweit er nachweisen kann, dass er dem Verstorbenen von der Schwertseite verwandt ist oder dass seine Vorfahren dessen Heergewäte vor Gericht gefordert oder genommen haben.",
+          "adressat": "rolle:schwabe",
+          "modalitaet": "darf",
+          "handlung": "Heergewäte und Erbe über die siebente Verwandtschaftsstufe hinaus nehmen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "soweit er die Verwandtschaft von der Schwertseite oder frühere Forderungen nachweisen kann",
+          "ausnahme": null,
+          "wortlaut": "De swaue nimpt wol herwede unde erue bouen der seueden sibbe",
+          "beleg": "lr-i-19 § 1",
+          "begriffe": [
+            "begriff:heergewaete",
+            "begriff:erbe",
+            "begriff:sippe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-19-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. I 19 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "19",
         "zeile": 17,
@@ -82,15 +143,80 @@
       },
       "text_ocr": "De swauen scheidet wol ordel under eine suluen binnen swauescber art unde ted des an den elderen swauen, den moten se auer benomen, unde an de merren meninghe to eghten dinghe an de hogesten dinghstat. Suauesch recht unde sassisch ne twiet nicht wen an erue to nemende unde ordel to scheidende.",
       "text_original": {
-        "text": "De swauen scheidet wol ordel under eine suluen binnen swauescber art unde ted des an den elderen swauen, den moten se auer benomen, unde an de merren meninghe to eghten dinghe an de hogesten dinghstat. Suauesch recht unde sassisch ne twiet nicht wen an erue to nemende unde ordel to scheidende.",
-        "provenienz": "quelle"
+        "text": "De swauen scheldet wol ordel under eme suluen binnen swauescher art unde ted des an den elderen swauen, den moten se auer benomen, unde an de merren meninghe to eghten dinghe an de hogesten dinghstat. Suauesch recht unde sassisch ne twiet nicht wen an erue to nemende unde ordel to scheldende.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "De swauen scheidet wol ordel under eine suluen binnen swauescber",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "De swauen scheldet wol ordel under eme suluen binnen swauescher",
+          "beleg_druck": "Druckbild Lübben S. 19"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "unde sassisch ne",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 19",
+          "hinweis": "zweites „s“ kursiv (Besserung Lübbens); Lübben Fn. 3: Hs. sassich."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ordel to scheidende",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ordel to scheldende",
+          "beleg_druck": "Druckbild Lübben S. 19"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Die Schwaben schelten Urteile unter sich innerhalb schwäbischer Abstammung und ziehen sie an den älteren Schwaben, den sie aber benennen müssen, und an die größere Zahl, im echten Ding an der höchsten Dingstätte. Schwäbisches und sächsisches Recht unterscheiden sich nur beim Erben und beim Urteilschelten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-19-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Die Schwaben schelten Urteile unter sich und ziehen sie an den älteren Schwaben, den sie benennen müssen, und an die größere Zahl, im echten Ding an der höchsten Dingstätte.",
+          "adressat": "rolle:schwabe",
+          "modalitaet": "darf",
+          "handlung": "Urteile unter Schwaben an den älteren Schwaben und die größere Zahl ziehen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De swauen scheldet wol ordel under eme suluen binnen swauescher art",
+          "beleg": "lr-i-19 § 2",
+          "begriffe": [
+            "begriff:urteilsschelte"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-19-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Schwäbisches und sächsisches Recht unterscheiden sich nur beim Erben und beim Urteilschelten.",
+          "adressat": "rolle:schwabe",
+          "modalitaet": "ist",
+          "handlung": "nur beim Erben und Urteilschelten vom sächsischen Recht abweichen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Suauesch recht unde sassisch ne twiet nicht wen an erue to nemende unde ordel to scheldende",
+          "beleg": "lr-i-19 § 2",
+          "begriffe": [
+            "begriff:erbe",
+            "begriff:urteilsschelte"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

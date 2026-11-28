@@ -1,6 +1,6 @@
 {
-  "anzahl": 30,
-  "ok": 30,
+  "anzahl": 36,
+  "ok": 36,
   "abweichungen": 0,
   "ergebnisse": [
     {
@@ -230,9 +230,11 @@
       "frage": "Was vererbt eine Frau, die vor ihrem Mann stirbt?",
       "kategorie": "recht",
       "erwartet": [
+        "lr-i-20",
         "lr-i-31"
       ],
       "ergebnis": [
+        "lr-i-20",
         "lr-i-31"
       ],
       "status": "ok"
@@ -314,18 +316,26 @@
       "frage": "Welche Regeln gelten für Frauen (einschließlich Ehefrauen, Witwen und Jungfrauen)?",
       "kategorie": "graph",
       "erwartet": [
+        "lr-i-11",
+        "lr-i-17",
+        "lr-i-20",
         "lr-i-31",
         "lr-i-41",
         "lr-i-45",
         "lr-i-46",
-        "lr-i-47"
+        "lr-i-47",
+        "lr-i-5"
       ],
       "ergebnis": [
+        "lr-i-11",
+        "lr-i-17",
+        "lr-i-20",
         "lr-i-31",
         "lr-i-41",
         "lr-i-45",
         "lr-i-46",
-        "lr-i-47"
+        "lr-i-47",
+        "lr-i-5"
       ],
       "status": "ok"
     },
@@ -377,6 +387,78 @@
       "kategorie": "negativ",
       "erwartet": [],
       "ergebnis": [],
+      "status": "ok"
+    },
+    {
+      "id": "cq-33",
+      "frage": "Was darf ein Mann von ritterlicher Art seiner Frau als Morgengabe geben?",
+      "kategorie": "recht",
+      "erwartet": [
+        "lr-i-20"
+      ],
+      "ergebnis": [
+        "lr-i-20"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-34",
+      "frage": "Wer erbt, wenn ein Mann ohne Kinder stirbt und sein Vater schon tot ist?",
+      "kategorie": "recht",
+      "erwartet": [
+        "lr-i-17"
+      ],
+      "ergebnis": [
+        "lr-i-17"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-35",
+      "frage": "Welche Rechte behielten die Sachsen gegen den Willen Karls?",
+      "kategorie": "recht",
+      "erwartet": [
+        "lr-i-18"
+      ],
+      "ergebnis": [
+        "lr-i-18"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-36",
+      "frage": "Können Schwaben von der weiblichen Seite erben?",
+      "kategorie": "verbot",
+      "erwartet": [
+        "lr-i-17"
+      ],
+      "ergebnis": [
+        "lr-i-17"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-37",
+      "frage": "Was muss ein Vater seinen Kindern nach dem Tod der Mutter herausgeben?",
+      "kategorie": "pflicht",
+      "erwartet": [
+        "lr-i-11"
+      ],
+      "ergebnis": [
+        "lr-i-11"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-38",
+      "frage": "Muss ein Bruder den Schaden mittragen, wenn sein Bruder das gemeinsame Gut verspielt?",
+      "kategorie": "pflicht",
+      "erwartet": [
+        "lr-i-12"
+      ],
+      "ergebnis": [
+        "lr-i-12"
+      ],
       "status": "ok"
     }
   ]

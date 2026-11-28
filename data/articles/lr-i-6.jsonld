@@ -2,29 +2,52 @@
   "@context": "../context.jsonld",
   "id": "lr-i-6",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 6,
   "zitierform": "Ldr. I 6",
   "status": "ki-entwurf",
   "ueberschrift_original": null,
   "titel_modern": {
-    "text": "Nachlass und Haftung der Erben",
+    "text": "Umfang des Nachlasses, Haftung des Erben für Schulden des Erblassers und Beweis von Schulden",
     "provenienz": "ki-entwurf"
   },
   "beschreibung_modern": {
-    "text": "Die Erbenhaftung ist begrenzt und unterscheidet zwischen legitimen und illegitimen Schulden.",
+    "text": "Alles, was ein Mann hinterlässt, ist Erbe. Der Erbe muss die Schulden des Verstorbenen nur bis zum Wert der fahrenden Habe bezahlen und haftet nicht für Diebstahl, Raub oder Spielschulden, sondern nur für Schulden aus empfangenem Gegenwert oder Bürgschaft – und nur, wenn sie mit zweiundsiebzig Männern bewiesen werden. Wer etwas weiß, kann nicht mit Zeugen überführt werden, sondern muss bekennen oder schwören. Schulden gegenüber dem Verstorbenen sind an die Erben zu zahlen.",
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:erbe",
+      "begriff:nachlassschulden",
+      "begriff:fahrende-habe",
+      "begriff:zeugenbeweis",
+      "begriff:eid",
+      "begriff:buergschaft"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:erbe",
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-7",
+      "art": "inhaltlich",
+      "grund": "Bürgschaft und Gelöbnis",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-4",
+      "art": "inhaltlich",
+      "grund": "Wer vom Erbe ausgeschlossen ist",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-i-6-s1",
@@ -50,21 +73,55 @@
       "text_ocr": "Mit soweliken gode de man besterft, dat het allet erue.",
       "text_original": {
         "text": "Mit soweliken gode de man besterft, dat het allet erue.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "soweliken gode de man",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 14",
+          "hinweis": "„gode“ im Text vom Schreiber ausgelassen, zweimal nebeneinander übergeschrieben (Lübben Fn. 6); „de“: Hs. den (Fn. 7)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Mit welchem Gut auch immer ein Mann stirbt, es heißt alles Erbe.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-6-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Mit welchem Gut auch immer ein Mann stirbt, alles heißt Erbe.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "ist",
+          "handlung": "alles Hinterlassene als Erbe erhalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Mit soweliken gode de man besterft, dat het allet erue",
+          "beleg": "lr-i-6 § 1",
+          "begriffe": [
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-6-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. I 6 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "14",
         "zeile": 31,
@@ -82,22 +139,128 @@
       },
       "text_ocr": "De den dat erue nimpt, de sal dor recht de schult gelden also verre also dat erue wäret an varender haue. Dvue, rof nog dobelspil nis he nicht plichtich to geldenc noch nine schult wan de, der he wederstadinghe vntfenc eder borghe was worden; de schult schal de eine gelden, of he is gheinnert wirt alse recht is mit tuen vnde seuentich mannen, de alle schepenbare sin eder echteborne lüde,",
       "text_original": {
-        "text": "De den dat erue nimpt, de sal dor recht de schult gelden also verre also dat erue wäret an varender haue. Dvue, rof nog dobelspil nis he nicht plichtich to geldenc noch nine schult wan de, der he wederstadinghe vntfenc eder borghe was worden; de schult schal de eine gelden, of he is gheinnert wirt alse recht is mit tuen vnde seuentich mannen, de alle schepenbare sin eder echteborne lüde,",
-        "provenienz": "quelle"
+        "text": "De den dat erue nimpt, de sal dor recht de schult gelden also verre also dat erue waret an varender haue. Dvue, rof nog dobelspil nis he nicht plichtich to geldene noch nine schult wan de, der he wederstadinghe vntfenc eder borghe was worden; de schult schal de erue gelden, of he is gheinnert wirt alse recht is mit tuen vnde seuentich mannen, de alle schepenbare sin eder echteborne lude.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "De den dat erue",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 14–15",
+          "hinweis": "Lübben Fn. 8: Taf. Swe so"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wäret",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "waret",
+          "beleg_druck": "Druckbild Lübben S. 14–15"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "to geldenc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "to geldene",
+          "beleg_druck": "Druckbild Lübben S. 14–15"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "de schult schal de eine gelden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "de schult schal de erue gelden",
+          "beleg_druck": "Druckbild Lübben S. 14–15"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "echteborne lüde,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "echteborne lude.",
+          "beleg_druck": "Druckbild Lübben S. 14–15"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer das Erbe nimmt, soll von Rechts wegen die Schulden bezahlen, soweit das Erbe an fahrender Habe reicht. Für Diebstahl, Raub und Würfelspiel muss er nicht aufkommen, auch für keine andere Schuld als die, für die der Verstorbene einen Gegenwert empfangen hat oder für die er Bürge geworden war. Diese Schuld allein muss er bezahlen, wenn er ihrer nach Recht überführt wird, mit zweiundsiebzig Männern, die alle schöffenbar oder ehelich geboren sind.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-6-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer das Erbe nimmt, muss die Schulden des Verstorbenen bezahlen, soweit das Erbe an fahrender Habe reicht.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "muss",
+          "handlung": "die Schulden des Erblassers bis zum Wert der fahrenden Habe bezahlen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "nur soweit die fahrende Habe des Erbes reicht",
+          "ausnahme": null,
+          "wortlaut": "De den dat erue nimpt, de sal dor recht de schult gelden also verre also dat erue waret an varender haue",
+          "beleg": "lr-i-6 § 2",
+          "begriffe": [
+            "begriff:nachlassschulden",
+            "begriff:fahrende-habe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-6-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Für Diebstahl, Raub und Würfelspiel des Verstorbenen muss der Erbe nicht aufkommen.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "darf_nicht",
+          "handlung": "für Diebstahl, Raub und Würfelspiel des Erblassers haften müssen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Dvue, rof nog dobelspil nis he nicht plichtich to geldene",
+          "beleg": "lr-i-6 § 2",
+          "begriffe": [
+            "begriff:nachlassschulden"
+          ],
+          "provenienz": "ki-entwurf",
+          "hinweis": "„darf nicht“ hier im Sinne von „muss nicht“."
+        },
+        {
+          "id": "lr-i-6-s2-r3",
+          "typ": "Rechtssatz",
+          "satz": "Der Erbe muss nur Schulden bezahlen, für die der Verstorbene einen Gegenwert empfangen hat oder für die er Bürge geworden war, und nur, wenn er ihrer mit zweiundsiebzig schöffenbaren oder ehelich geborenen Männern überführt wird.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "muss",
+          "handlung": "nur Schulden aus empfangenem Gegenwert oder Bürgschaft bezahlen, wenn sie bewiesen sind",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn die Schuld mit 72 schöffenbaren oder ehelich geborenen Männern bewiesen wird",
+          "ausnahme": null,
+          "wortlaut": "de schult schal de erue gelden, of he is gheinnert wirt alse recht is mit tuen vnde seuentich mannen",
+          "beleg": "lr-i-6 § 2",
+          "begriffe": [
+            "begriff:nachlassschulden",
+            "begriff:buergschaft",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-6-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. I 6 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXVIII"
+      },
       "luebben": {
         "seite": "15",
         "zeile": 3,
@@ -115,22 +278,100 @@
       },
       "text_ocr": "Swat so auer en man wer, des scal men ene nicht innen mit tughe. Oft en man sines tuges wil afgan, vnd ene schuldeget to lautrechte eder to lenrechte vmme sine witsch ap, he sal bekennen vnde Lesten eder besaken vnde dare uore sweren.",
       "text_original": {
-        "text": "Swat so auer en man wer, des scal men ene nicht innen mit tughe. Oft en man sines tuges wil afgan, vnd ene schuldeget to lautrechte eder to lenrechte vmme sine witsch ap, he sal bekennen vnde Lesten eder besaken vnde dare uore sweren.",
-        "provenienz": "quelle"
+        "text": "Swat so auer en man wet, des scal men ene nicht innen mit tughe. Oft en man sines tuges wil afgan, vnd ene schuldeget to lantrechte eder to lenrechte vmme sine witschap, he sal bekennen vnde lesten eder besaken vnde dare uore sweren.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "en man wer, des",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "en man wet, des",
+          "beleg_druck": "Druckbild Lübben S. 15",
+          "hinweis": "Druck: „wet“ (weiß), nicht „wer“ – ändert den Sinn"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lautrechte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lantrechte",
+          "beleg_druck": "Druckbild Lübben S. 15"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "witsch ap",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "witschap",
+          "beleg_druck": "Druckbild Lübben S. 15"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vnde Lesten",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vnde lesten",
+          "beleg_druck": "Druckbild Lübben S. 15"
+        }
+      ],
       "uebersetzung_frei": {
-        "text": "Was jemand gewährleistet hat, dessen soll man ihn nicht mit Zeugen überführen. Will jemand seinem Zeugnis ausweichen und beschuldigt man ihn nach Landrecht oder Lehnrecht wegen dessen, was er weiß, so soll er bekennen und leisten oder leugnen und darauf schwören.",
-        "provenienz": "ki-entwurf"
+        "text": "Was jemand aber weiß, dessen soll man ihn nicht durch Zeugen überführen. Will sich jemand seinem Zeugnis entziehen und beschuldigt man ihn nach Landrecht oder Lehnrecht wegen seines Wissens, so soll er bekennen und leisten oder leugnen und darauf schwören.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Übersetzung an die Lesung „wet“ (weiß) im Druck angepasst; das OCR hatte „wer“."
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-6-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Was jemand weiß, dessen soll man ihn nicht durch Zeugen überführen.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "durch Zeugen überführt werden, was er weiß",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swat so auer en man wet, des scal men ene nicht innen mit tughe",
+          "beleg": "lr-i-6 § 3",
+          "begriffe": [
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-6-s3-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wird jemand nach Landrecht oder Lehnrecht wegen seines Wissens beschuldigt, so muss er bekennen und leisten oder leugnen und darauf schwören.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "bekennen und leisten oder leugnen und schwören",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er wegen seines Wissens beschuldigt wird",
+          "ausnahme": null,
+          "wortlaut": "he sal bekennen vnde lesten eder besaken vnde dare uore sweren",
+          "beleg": "lr-i-6 § 3",
+          "begriffe": [
+            "begriff:eid",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-6-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Ldr. I 6 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "15",
         "zeile": 7,
@@ -148,15 +389,90 @@
       },
       "text_ocr": "Men sal och den eruen gelden, dat men deine doden schuldick was. Der schult, de de man silnen schuldick is, der ne darf men ene nicht inneren, he sal er bekennen eder beseken.",
       "text_original": {
-        "text": "Men sal och den eruen gelden, dat men deine doden schuldick was. Der schult, de de man silnen schuldick is, der ne darf men ene nicht inneren, he sal er bekennen eder beseken.",
-        "provenienz": "quelle"
+        "text": "Men sal och den eruen gelden, dat men deme doden schuldich was. Der schult, de de man siluen schuldich is, der ne darf men ene nicht inneren, he sal er bekennen eder beseken.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "den eruen gelden",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 15",
+          "hinweis": "Lübben Fn. 1: Taf. deme"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deine doden schuldick",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deme doden schuldich",
+          "beleg_druck": "Druckbild Lübben S. 15",
+          "hinweis": "„deme“ kursiv (Besserung Lübbens); Fn. 2: fehlt Hs."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "silnen schuldick",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "siluen schuldich",
+          "beleg_druck": "Druckbild Lübben S. 15"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ene nicht inneren",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 15",
+          "hinweis": "Lübben Fn. 3: Hs. inueren"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Man soll den Erben auch bezahlen, was man dem Verstorbenen schuldete. Eine Schuld, die jemand selbst schuldet, braucht man ihm nicht durch Zeugen nachzuweisen; er soll sie bekennen oder leugnen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-6-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Was man dem Verstorbenen schuldete, muss man den Erben bezahlen.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "Schulden gegenüber dem Verstorbenen an dessen Erben bezahlen",
+          "objekt": null,
+          "objekt_rolle": "rolle:erbe",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Men sal och den eruen gelden, dat men deme doden schuldich was",
+          "beleg": "lr-i-6 § 4",
+          "begriffe": [
+            "begriff:erbe",
+            "begriff:nachlassschulden"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-6-s4-r2",
+          "typ": "Rechtssatz",
+          "satz": "Eine Schuld, die jemand selbst schuldet, braucht man ihm nicht durch Zeugen nachzuweisen; er muss sie bekennen oder leugnen.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "eigene Schulden bekennen oder leugnen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "he sal er bekennen eder beseken",
+          "beleg": "lr-i-6 § 4",
+          "begriffe": [
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

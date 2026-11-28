@@ -1,6 +1,6 @@
 # Competency Questions – Ergebnis
 
-30 von 30 CQs liefern genau die erwarteten Artikel (SPARQL auf build/graph.ttl, Oxigraph).
+36 von 36 CQs liefern genau die erwarteten Artikel (SPARQL auf build/graph.ttl, Oxigraph).
 
 | ID | Frage | erwartet | Ergebnis | Status |
 |---|---|---|---|---|
@@ -22,17 +22,23 @@
 | cq-16 | Verliert ein alter Mann Buße oder Wergeld, wenn er einen Vormund nimmt? | Ldr. I 42 | Ldr. I 42 | ok |
 | cq-17 | Woran erkennt man, ob jemand mündig ist, wenn sein Alter unbekannt ist? | Ldr. I 42 | Ldr. I 42 | ok |
 | cq-18 | Wer hat die Gewere am Gut der Ehefrau? | Ldr. I 31 | Ldr. I 31 | ok |
-| cq-19 | Was vererbt eine Frau, die vor ihrem Mann stirbt? | Ldr. I 31 | Ldr. I 31 | ok |
+| cq-19 | Was vererbt eine Frau, die vor ihrem Mann stirbt? | Ldr. I 20, Ldr. I 31 | Ldr. I 20, Ldr. I 31 | ok |
 | cq-20 | In welches Recht fällt eine Witwe nach dem Tod ihres Mannes zurück? | Ldr. I 45 | Ldr. I 45 | ok |
 | cq-21 | Welche Gerichte müssen die Pfleghaften besuchen? | Ldr. I 2 | Ldr. I 2 | ok |
 | cq-22 | Was muss der Bauermeister im Gericht anzeigen? | Ldr. I 2 | Ldr. I 2 | ok |
 | cq-23 | Wer hat den ersten Heerschild? | Ldr. I 3 | Ldr. I 3 | ok |
 | cq-24 | Wem hat Gott das weltliche Schwert gegeben? | Ldr. I 1 | Ldr. I 1 | ok |
 | cq-25 | Wer erbt zuerst, wenn mehrere Verwandte vorhanden sind? | Ldr. I 3 | Ldr. I 3 | ok |
-| cq-26 | Welche Regeln gelten für Frauen (einschließlich Ehefrauen, Witwen und Jungfrauen)? | Ldr. I 31, Ldr. I 41, Ldr. I 45, Ldr. I 46, Ldr. I 47 | Ldr. I 31, Ldr. I 41, Ldr. I 45, Ldr. I 46, Ldr. I 47 | ok |
+| cq-26 | Welche Regeln gelten für Frauen (einschließlich Ehefrauen, Witwen und Jungfrauen)? | Ldr. I 11, Ldr. I 17, Ldr. I 20, Ldr. I 31, Ldr. I 41, Ldr. I 45, Ldr. I 46, Ldr. I 47, Ldr. I 5 | Ldr. I 11, Ldr. I 17, Ldr. I 20, Ldr. I 31, Ldr. I 41, Ldr. I 45, Ldr. I 46, Ldr. I 47, Ldr. I 5 | ok |
 | cq-27 | Welche Artikel verweisen auf Ldr. I 45? | Ldr. I 31, Ldr. I 41, Ldr. I 42 | Ldr. I 31, Ldr. I 41, Ldr. I 42 | ok |
 | cq-28 | Darf eine Witwe wieder heiraten? | – | – | ok |
 | cq-29 | Welche Strafe steht auf Diebstahl? | – | – | nur Suche |
 | cq-30 | Was darf ein Mann seiner Frau als Morgengabe geben? | – | – | nur Suche |
 | cq-31 | Wie lange dauert der Mutterschutz? | – | – | ok |
 | cq-32 | Was regelt der Sachsenspiegel zum Buchdruck? | – | – | ok |
+| cq-33 | Was darf ein Mann von ritterlicher Art seiner Frau als Morgengabe geben? | Ldr. I 20 | Ldr. I 20 | ok |
+| cq-34 | Wer erbt, wenn ein Mann ohne Kinder stirbt und sein Vater schon tot ist? | Ldr. I 17 | Ldr. I 17 | ok |
+| cq-35 | Welche Rechte behielten die Sachsen gegen den Willen Karls? | Ldr. I 18 | Ldr. I 18 | ok |
+| cq-36 | Können Schwaben von der weiblichen Seite erben? | Ldr. I 17 | Ldr. I 17 | ok |
+| cq-37 | Was muss ein Vater seinen Kindern nach dem Tod der Mutter herausgeben? | Ldr. I 11 | Ldr. I 11 | ok |
+| cq-38 | Muss ein Bruder den Schaden mittragen, wenn sein Bruder das gemeinsame Gut verspielt? | Ldr. I 12 | Ldr. I 12 | ok |

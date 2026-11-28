@@ -2,36 +2,68 @@
   "@context": "../context.jsonld",
   "id": "lr-i-9",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 9,
   "zitierform": "Ldr. I 9",
   "status": "ki-entwurf",
   "ueberschrift_original": null,
   "titel_modern": {
-    "text": "Zusage von Eigen und Lehen; Auflassung",
+    "text": "Zusage von Eigen und Lehen, Pflicht zur Auflassung an die Erben des Erwerbers und Gewährschaft",
     "provenienz": "ki-entwurf"
   },
   "beschreibung_modern": {
-    "text": "Der Artikel zeigt die Verzahnung von Landrecht und Lehnrecht beim Gütererwerb.",
+    "text": "Stirbt der Erwerber, bevor eine vor Gericht zugesagte Übereignung vollzogen ist, muss sie seinen Erben geleistet oder das Gezahlte zurückgegeben werden; das gilt auch für fahrende Habe. Beim Verkauf eines Lehens muss der Veräußerer es dann den Lehnserben, sonst den rechten Erben des Käufers auflassen. Der Veräußerer muss den Erwerber in der Gewere vertreten, bis er aufgelassen hat; der Sohn des Veräußerers ist zur Auflassung nur verpflichtet, wenn er es selbst gelobt oder Bürgen gestellt hat.",
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:auflassung",
+      "begriff:eigen",
+      "begriff:lehen",
+      "begriff:fahrende-habe",
+      "begriff:gewere",
+      "begriff:gewaehrschaft",
+      "begriff:ebenbuertigkeit",
+      "begriff:buergschaft"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:veraeusserer",
+      "rolle:erwerber",
+      "rolle:erbe",
+      "rolle:lehnsherr",
+      "rolle:sohn"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-31",
+      "art": "inhaltlich",
+      "grund": "Gewere am Gut",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-7",
+      "art": "inhaltlich",
+      "grund": "Bürgschaft und Gelöbnis",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-i-9-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. I 9 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "III",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "15",
         "zeile": 27,
@@ -49,22 +81,92 @@
       },
       "text_ocr": "Swe auer den andren louet en eghen to geuende vor gherichte vnde gene sin suluer eder ander sin got dar up gift, sterft gene dan, er eme de gaue ghestediget werde, men sal dat sinen eruen lesten, also men genen solcle, ofte het den genen vulgulde. Dit sulue sal men ok don vmme iew^like uarende haue.",
       "text_original": {
-        "text": "Swe auer den andren louet en eghen to geuende vor gherichte vnde gene sin suluer eder ander sin got dar up gift, sterft gene dan, er eme de gaue ghestediget werde, men sal dat sinen eruen lesten, also men genen solcle, ofte het den genen vulgulde. Dit sulue sal men ok don vmme iew^like uarende haue.",
-        "provenienz": "quelle"
+        "text": "Swe auer den andren louet en eghen to geuende vor gherichte vnde gene sin suluer eder ander sin got dar up gift, sterft gene dan, er eme de gaue ghestediget werde, men sal dat sinen eruen lesten, also men genen solde, ofte het den genen vulgulde. Dit sulue sal men ok don vmme iewelike uarende haue.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vnde gene sin suluer",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 15",
+          "hinweis": "Lübben Fn. 9: Hs. ene; zwischen „vnde“ und „ene“ ist eine Rasur"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "genen solcle",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "genen solde",
+          "beleg_druck": "Druckbild Lübben S. 15"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "iew^like",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "iewelike",
+          "beleg_druck": "Druckbild Lübben S. 15",
+          "hinweis": "„e“ kursiv (Besserung Lübbens); Fn. 10: Hs. iewlike"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer einem anderen vor Gericht gelobt, ihm ein Eigen zu geben, und jener ihm dafür sein Silber oder anderes Gut gibt: Stirbt der Erwerber, bevor ihm die Gabe bestätigt wird, so soll man das Eigen seinen Erben leisten, wie man es ihm hätte leisten sollen, oder ihnen das Gezahlte vollständig zurückerstatten. Dasselbe soll man auch bei jeder fahrenden Habe tun.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-9-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Stirbt der Erwerber eines vor Gericht zugesagten Eigens, bevor ihm die Gabe bestätigt wird, so muss man das Eigen seinen Erben leisten oder ihnen das Gezahlte vollständig zurückgeben.",
+          "adressat": "rolle:veraeusserer",
+          "modalitaet": "muss",
+          "handlung": "den Erben des verstorbenen Erwerbers das zugesagte Eigen leisten oder das Gezahlte zurückgeben",
+          "objekt": null,
+          "objekt_rolle": "rolle:erbe",
+          "bedingung": "wenn der Erwerber vor der Bestätigung der Gabe stirbt",
+          "ausnahme": null,
+          "wortlaut": "men sal dat sinen eruen lesten, also men genen solde, ofte het den genen vulgulde",
+          "beleg": "lr-i-9 § 1",
+          "begriffe": [
+            "begriff:auflassung",
+            "begriff:eigen"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-9-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Dasselbe gilt für jede fahrende Habe.",
+          "adressat": "rolle:veraeusserer",
+          "modalitaet": "muss",
+          "handlung": "dasselbe bei fahrender Habe tun",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Dit sulue sal men ok don vmme iewelike uarende haue",
+          "beleg": "lr-i-9 § 1",
+          "begriffe": [
+            "begriff:fahrende-habe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-9-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. I 9 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "IIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "15",
         "zeile": 33,
@@ -83,22 +185,123 @@
       },
       "text_ocr": "Swe oc den andren sin got uordinghet unde louet it vm vp to latende vor sinen heren, also het irweruen kau, vnde ghelt it eme de gbene al cder en del uode sterft den de gene, det ghedinght lieft, er it eine ghelenet werde, de gene is dat pligtich to latende sinen leneruen, he si eme euenbordicli eder ne si. Vnde nis dar nin lenerue, be is dat pligtich to latende sinen rechten eruen, so we he si, also het genen latcn sohle, ofte het vnlgulde, eder he sal dat eme weder gheuen, dat cm dar up ghegcuen was.",
       "text_original": {
-        "text": "Swe oc den andren sin got uordinghet unde louet it vm vp to latende vor sinen heren, also het irweruen kau, vnde ghelt it eme de gbene al cder en del uode sterft den de gene, det ghedinght lieft, er it eine ghelenet werde, de gene is dat pligtich to latende sinen leneruen, he si eme euenbordicli eder ne si. Vnde nis dar nin lenerue, be is dat pligtich to latende sinen rechten eruen, so we he si, also het genen latcn sohle, ofte het vnlgulde, eder he sal dat eme weder gheuen, dat cm dar up ghegcuen was.",
-        "provenienz": "quelle"
+        "text": "Swe oc den andren sin got uordinghet unde louet it vm vp to latende vor sinen heren, also het irweruen kan, vnde ghelt it eme de ghene al eder en del unde sterft den de gene, det ghedinght heft, er it eme ghelenet werde, de gene is dat pligtich to latende sinen leneruen, he si eme euenbordich eder ne si. Vnde nis dar nin lenerue, he is dat pligtich to latende sinen rechten eruen, so we he si, also het genen laten solde, ofte het vulgulde, eder he sal dat eme weder gheuen, dat em dar up ghegeuen was.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "irweruen kau",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "irweruen kan",
+          "beleg_druck": "Druckbild Lübben S. 15–16"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "de gbene al cder en del uode sterft",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "de ghene al eder en del unde sterft",
+          "beleg_druck": "Druckbild Lübben S. 15–16"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghedinght lieft, er it eine ghelenet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghedinght heft, er it eme ghelenet",
+          "beleg_druck": "Druckbild Lübben S. 15–16"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "euenbordicli",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "euenbordich",
+          "beleg_druck": "Druckbild Lübben S. 15–16"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lenerue, be is",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lenerue, he is",
+          "beleg_druck": "Druckbild Lübben S. 15–16"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "genen latcn sohle, ofte het vnlgulde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "genen laten solde, ofte het vulgulde",
+          "beleg_druck": "Druckbild Lübben S. 15–16"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dat cm dar up ghegcuen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dat em dar up ghegeuen",
+          "beleg_druck": "Druckbild Lübben S. 15–16"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer einem anderen sein Gut verkauft und ihm verspricht, es ihm vor seinem Herrn aufzulassen, sobald er dessen Zustimmung erlangen kann, und jener ihm den Preis ganz oder teilweise bezahlt, und stirbt dann der Käufer, bevor ihm das Gut verliehen wird, so ist der Verkäufer verpflichtet, es den Lehnserben des Käufers aufzulassen, ob dieser ihm ebenbürtig ist oder nicht. Gibt es keinen Lehnserben, so muss er es den rechten Erben auflassen, wer immer sie sind, so wie er es dem Käufer hätte auflassen sollen, wenn dieser voll bezahlt hatte; andernfalls muss er zurückgeben, was ihm dafür gegeben wurde.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-9-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Stirbt der Käufer eines Lehens, bevor es ihm verliehen wird, so muss der Verkäufer es den Lehnserben des Käufers auflassen, ob sie ihm ebenbürtig sind oder nicht.",
+          "adressat": "rolle:veraeusserer",
+          "modalitaet": "muss",
+          "handlung": "das verkaufte Lehen den Lehnserben des verstorbenen Käufers auflassen",
+          "objekt": null,
+          "objekt_rolle": "rolle:erbe",
+          "bedingung": "wenn der Käufer ganz oder teilweise bezahlt hat und vor der Belehnung stirbt",
+          "ausnahme": null,
+          "wortlaut": "de gene is dat pligtich to latende sinen leneruen, he si eme euenbordich eder ne si",
+          "beleg": "lr-i-9 § 2",
+          "begriffe": [
+            "begriff:auflassung",
+            "begriff:lehen",
+            "begriff:ebenbuertigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-9-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Gibt es keinen Lehnserben, so muss er es den rechten Erben auflassen oder zurückgeben, was ihm dafür gegeben wurde.",
+          "adressat": "rolle:veraeusserer",
+          "modalitaet": "muss",
+          "handlung": "ohne Lehnserben den rechten Erben auflassen oder das Erhaltene zurückgeben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn kein Lehnserbe vorhanden ist",
+          "ausnahme": "sonst Rückgabe des Erhaltenen",
+          "wortlaut": "he is dat pligtich to latende sinen rechten eruen",
+          "beleg": "lr-i-9 § 2",
+          "begriffe": [
+            "begriff:auflassung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-9-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. I 9 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "V",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "16",
         "zeile": 7,
@@ -116,15 +319,54 @@
       },
       "text_ocr": "Dit snluc sal oc de here ton, of en man en goth keghen ene becosteghet, dat he eme lenen vnde ledich maken sal, vnde oft en man er der leninghe sterft.",
       "text_original": {
-        "text": "Dit snluc sal oc de here ton, of en man en goth keghen ene becosteghet, dat he eme lenen vnde ledich maken sal, vnde oft en man er der leninghe sterft.",
-        "provenienz": "quelle"
+        "text": "Dit sulue sal oc de here ton, of en man en goth keghen ene becosteghet, dat he eme lenen vnde ledich maken sal, vnde oft en man er der leninghe sterft.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Dit snluc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Dit sulue",
+          "beleg_druck": "Druckbild Lübben S. 16"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "der leninghe sterft",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 16",
+          "hinweis": "„sterft“ kursiv (Besserung Lübbens); Lübben Fn. 2 nicht ausgewertet"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Dasselbe soll auch der Herr tun, wenn ein Mann bei ihm Kosten für ein Gut aufgewendet hat, damit er es ihm verleihe und frei mache, und der Mann vor der Belehnung stirbt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-9-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Dasselbe muss der Herr tun, wenn ein Mann bei ihm Kosten dafür aufgewendet hat, dass er ihm ein Gut verleihe, und der Mann vor der Belehnung stirbt.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "dasselbe tun, wenn ein Mann bei ihm für die Verleihung Kosten aufgewendet hat und vorher stirbt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn der Mann vor der Belehnung stirbt",
+          "ausnahme": null,
+          "wortlaut": "Dit sulue sal oc de here ton",
+          "beleg": "lr-i-9 § 3",
+          "begriffe": [
+            "begriff:lehen",
+            "begriff:auflassung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-9-s4",
@@ -149,22 +391,97 @@
       },
       "text_ocr": "Louet auer de man, de 3y dat göth loten sal, dat he de leninghe genen irwerue, dot het vnde kundeghet het. genen mit ghetnghen, dat be dar na ride vnde dat vntfa, vnde weygert des gene ane regte not, sterft de here eder weygheret lies seder to lene vnde ne mag hes nicht irweruen als er, be is van em ledich des inridendes unde nicht des latendes, of it gbene dar na irweruen mach.",
       "text_original": {
-        "text": "Louet auer de man, de 3y dat göth loten sal, dat he de leninghe genen irwerue, dot het vnde kundeghet het. genen mit ghetnghen, dat be dar na ride vnde dat vntfa, vnde weygert des gene ane regte not, sterft de here eder weygheret lies seder to lene vnde ne mag hes nicht irweruen als er, be is van em ledich des inridendes unde nicht des latendes, of it gbene dar na irweruen mach.",
-        "provenienz": "quelle"
+        "text": "Louet auer de man, de dat göth laten sal, dat he de leninghe genen irwerue, dot het vnde kundeghet het genen mit ghetughen, dat he dar na ride vnde dat vntfa, vnde weygert des gene ane regte not, sterft de here eder weygheret hes seder to lene vnde ne mag hes nicht irweruen als er, he is van em ledich des inridendes unde nicht des latendes, of it ghene dar na irweruen mach.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "de 3y dat göth loten sal",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "de dat göth laten sal",
+          "beleg_druck": "Druckbild Lübben S. 16",
+          "hinweis": "„de“ und „laten“ kursiv (Besserungen Lübbens); „3)“ ist das Fußnotenzeichen"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "kundeghet het. genen mit ghetnghen, dat be dar",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "kundeghet het genen mit ghetughen, dat he dar",
+          "beleg_druck": "Druckbild Lübben S. 16"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "weygheret lies seder",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "weygheret hes seder",
+          "beleg_druck": "Druckbild Lübben S. 16"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "als er, be is van em",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "als er, he is van em",
+          "beleg_druck": "Druckbild Lübben S. 16"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "of it gbene dar",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "of it ghene dar",
+          "beleg_druck": "Druckbild Lübben S. 16"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Gelobt aber derjenige, der das Gut auflassen soll, dem Erwerber die Belehnung zu verschaffen, und tut er das und kündigt er ihm vor Zeugen an, dorthin zu reiten und das Gut zu empfangen, und unterlässt der Erwerber dies ohne echte Not, und stirbt dann der Herr oder verweigert er später die Verleihung und lässt sie sich nicht mehr wie zuvor erlangen, so ist der Veräußerer von der Pflicht zum Hinreiten frei, nicht aber von der Pflicht zur Auflassung, falls der Erwerber sie später erlangen kann.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-9-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Hat der Veräußerer dem Erwerber vor Zeugen angekündigt, zur Belehnung hinzureiten, und versäumt der Erwerber dies ohne echte Not, so ist der Veräußerer vom Hinreiten frei, nicht aber von der Auflassung, falls der Erwerber sie später erlangen kann.",
+          "adressat": "rolle:veraeusserer",
+          "modalitaet": "wird",
+          "handlung": "von der Pflicht zum Hinreiten frei, nicht aber von der Auflassung",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn der Erwerber ohne echte Not nicht mitkommt und der Herr stirbt oder die Verleihung verweigert",
+          "ausnahme": null,
+          "wortlaut": "he is van em ledich des inridendes unde nicht des latendes",
+          "beleg": "lr-i-9 § 4",
+          "begriffe": [
+            "begriff:auflassung",
+            "begriff:lehen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-9-s5",
       "typ": "Paragraph",
       "nr": 5,
       "zitierform": "Ldr. I 9 § 5",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "16",
         "zeile": 16,
@@ -182,22 +499,99 @@
       },
       "text_ocr": "Swc oc den andren göth an sine were let, er het vplate, he sal ene in der were vorstan, dewile het eme nicht vpgelaten nc heuet, swen he siner warschap bedarf. Wirt auer eme eder ghenen, den het göt laten sal, de were ghebroken mit rechte, he sal eme sin göd weder genen, dat eme dar vp gheuen was.",
       "text_original": {
-        "text": "Swc oc den andren göth an sine were let, er het vplate, he sal ene in der were vorstan, dewile het eme nicht vpgelaten nc heuet, swen he siner warschap bedarf. Wirt auer eme eder ghenen, den het göt laten sal, de were ghebroken mit rechte, he sal eme sin göd weder genen, dat eme dar vp gheuen was.",
-        "provenienz": "quelle"
+        "text": "Swe oc den andren göth an sine were let, er het vplate, he sal ene in der were vorstan, dewile het eme nicht vpgelaten ne heuet, swen he siner warschap bedarf. Wirt auer eme eder ghenen, den het göt laten sal, de were ghebroken mit rechte, he sal eme sin göd weder geuen, dat eme dar vp gheuen was.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Swc oc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Swe oc",
+          "beleg_druck": "Druckbild Lübben S. 16"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vpgelaten nc heuet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vpgelaten ne heuet",
+          "beleg_druck": "Druckbild Lübben S. 16"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "weder genen, dat eme",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "weder geuen, dat eme",
+          "beleg_druck": "Druckbild Lübben S. 16"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer einem anderen ein Gut in die Gewere übergibt, bevor er es auflässt, der muss ihn in dieser Gewere vertreten, solange er es ihm nicht aufgelassen hat, wenn jener seiner Gewährschaft bedarf. Wird aber ihm oder dem, dem er das Gut auflassen soll, die Gewere mit Recht gebrochen, so muss er ihm zurückgeben, was ihm dafür gegeben wurde.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-9-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer einem anderen ein Gut in die Gewere übergibt, bevor er es auflässt, muss ihn in der Gewere vertreten, solange er es nicht aufgelassen hat.",
+          "adressat": "rolle:veraeusserer",
+          "modalitaet": "muss",
+          "handlung": "den Erwerber bis zur Auflassung in der Gewere vertreten",
+          "objekt": null,
+          "objekt_rolle": "rolle:erwerber",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "he sal ene in der were vorstan, dewile het eme nicht vpgelaten ne heuet",
+          "beleg": "lr-i-9 § 5",
+          "begriffe": [
+            "begriff:gewere",
+            "begriff:gewaehrschaft",
+            "begriff:auflassung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-9-s5-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wird die Gewere mit Recht gebrochen, so muss er zurückgeben, was ihm dafür gegeben wurde.",
+          "adressat": "rolle:veraeusserer",
+          "modalitaet": "muss",
+          "handlung": "bei rechtmäßigem Bruch der Gewere das Erhaltene zurückgeben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn die Gewere mit Recht gebrochen wird",
+          "ausnahme": null,
+          "wortlaut": "he sal eme sin göd weder geuen, dat eme dar vp gheuen was",
+          "beleg": "lr-i-9 § 5",
+          "begriffe": [
+            "begriff:gewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-9-s6",
       "typ": "Paragraph",
       "nr": 6,
       "zitierform": "Ldr. I 9 § 6",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "16",
         "zeile": 22,
@@ -215,15 +609,46 @@
       },
       "text_ocr": "Streft auer de gene, det laten solde, sin sone nis it nicht pligtich to latende, he ne hebbet suluen ghelouet eder borghen vor gesät.",
       "text_original": {
-        "text": "Streft auer de gene, det laten solde, sin sone nis it nicht pligtich to latende, he ne hebbet suluen ghelouet eder borghen vor gesät.",
-        "provenienz": "quelle"
+        "text": "Streft auer de gene, det laten solde, sin sone nis it nicht pligtich to latende, he ne hebbet suluen ghelouet eder borghen vor gesat.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vor gesät",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vor gesat",
+          "beleg_druck": "Druckbild Lübben S. 16"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Stirbt aber derjenige, der auflassen sollte, so ist sein Sohn zur Auflassung nicht verpflichtet, es sei denn, er hat es selbst gelobt oder Bürgen dafür gestellt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-9-s6-r1",
+          "typ": "Rechtssatz",
+          "satz": "Stirbt der Veräußerer, so ist sein Sohn zur Auflassung nicht verpflichtet, es sei denn, er hat sie selbst gelobt oder Bürgen gestellt.",
+          "adressat": "rolle:sohn",
+          "modalitaet": "darf_nicht",
+          "handlung": "zur Auflassung verpflichtet sein, die sein verstorbener Vater schuldete",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn er selbst gelobt oder Bürgen gestellt hat",
+          "wortlaut": "sin sone nis it nicht pligtich to latende",
+          "beleg": "lr-i-9 § 6",
+          "begriffe": [
+            "begriff:auflassung",
+            "begriff:buergschaft"
+          ],
+          "provenienz": "ki-entwurf",
+          "hinweis": "„darf nicht“ hier im Sinne von „ist nicht verpflichtet“."
+        }
+      ]
     }
   ]
 }

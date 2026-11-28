@@ -2,36 +2,56 @@
   "@context": "../context.jsonld",
   "id": "lr-i-10",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 10,
   "zitierform": "Ldr. I 10",
   "status": "ki-entwurf",
   "ueberschrift_original": null,
   "titel_modern": {
-    "text": "Ausstattung des Sohnes",
+    "text": "Ausstattung des Sohnes mit Kleidern, Pferden und Harnisch und ihr Verbleib nach dem Tod des Vaters",
     "provenienz": "ki-entwurf"
   },
   "beschreibung_modern": {
-    "text": "Zweckgebundene Ausstattung zum Kriegs- und Hofdienst wird nicht auf das Erbe angerechnet.",
+    "text": "Gibt der Vater seinem Sohn Kleider, Rosse, Pferde und Harnisch zu einer Zeit, in der der Sohn sie braucht, so muss der Sohn sie nach dem Tod des Vaters weder mit den Brüdern teilen noch dem Herrn oder den Erben des Vaters zurückgeben – auch wenn er dem Vater nicht ebenbürtig und nicht abgeschichtet ist.",
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:ausstattung",
+      "begriff:erbe",
+      "begriff:ebenbuertigkeit"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:vater",
+      "rolle:sohn",
+      "rolle:erbe",
+      "rolle:lehnsherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-5",
+      "art": "inhaltlich",
+      "grund": "Abschichtung und Erbe der Söhne",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-i-10-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. I 10 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "16",
         "zeile": 24,
@@ -50,24 +70,81 @@
       },
       "text_ocr": "Gift de vader sinen sonen cledere, ors vnde perde l| vnde harnasch to der tid, also hes bedarf vnde he des nutten mach, vnd it de vader och gheuen mach, sterft sunt sin uader, he ne darf des nicht delen mit sinen broderen noch sines uader heren noch eruen weder gheuen, of he sinen uader nicht euenbordicli nis, alne si he uan sinen vader unchesceden mit sinen gode.",
       "text_original": {
-        "text": "Gift de vader sinen sonen cledere, ors vnde perde l| vnde harnasch to der tid, also hes bedarf vnde he des nutten mach, vnd it de vader och gheuen mach, sterft sunt sin uader, he ne darf des nicht delen mit sinen broderen noch sines uader heren noch eruen weder gheuen, of he sinen uader nicht euenbordicli nis, alne si he uan sinen vader unchesceden mit sinen gode.",
-        "provenienz": "quelle"
+        "text": "Gift de vader sinen sonen cledere, ors vnde perde vnde harnasch to der tid, also hes bedarf vnde he des nutten mach, vnd it de vader och gheuen mach, sterft sunt sin uader, he ne darf des nicht delen mit sinen broderen noch sines uader heren noch eruen weder gheuen, of he sinen uader nicht euenbordich nis, alne si he uan sinen vader unchesceden mit sinen gode.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "perde l| vnde",
-          "lesung": "perde vnde",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "l| ",
+          "provenienz": "ki-entwurf",
+          "art": "apparat",
+          "lesung": "",
+          "beleg_druck": "Druckbild Lübben S. 16",
+          "hinweis": "Rest der Blattangabe (f. 12b) der Oldenburger Hs."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "euenbordicli nis",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "euenbordich nis",
+          "beleg_druck": "Druckbild Lübben S. 16"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "alne si he",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 16",
+          "hinweis": "Lübben Fn. 4 nicht ausgewertet"
         }
       ],
       "uebersetzung_frei": {
         "text": "Gibt der Vater seinem Sohn Kleider, Rosse, Pferde und Harnisch zu einer Zeit, in der der Sohn sie braucht und nutzen kann, und darf der Vater sie auch geben, so muss der Sohn sie nach dem Tod des Vaters weder mit seinen Brüdern teilen noch dem Herrn oder den Erben des Vaters zurückgeben, auch wenn er seinem Vater nicht ebenbürtig ist und obwohl er mit seinem Gut vom Vater nicht abgeschichtet ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-10-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Hat der Vater seinem Sohn Kleider, Rosse, Pferde und Harnisch gegeben, als der Sohn sie brauchte und nutzen konnte, so muss der Sohn sie nach dem Tod des Vaters weder mit seinen Brüdern teilen noch dem Herrn oder den Erben des Vaters zurückgeben.",
+          "adressat": "rolle:sohn",
+          "modalitaet": "darf",
+          "handlung": "vom Vater erhaltene Kleider, Pferde und Harnisch behalten, ohne zu teilen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn der Vater sie zu einer Zeit gab, als der Sohn sie brauchte und nutzen konnte, und der Vater sie geben durfte",
+          "ausnahme": null,
+          "wortlaut": "he ne darf des nicht delen mit sinen broderen noch sines uader heren noch eruen weder gheuen",
+          "beleg": "lr-i-10 § 1",
+          "begriffe": [
+            "begriff:ausstattung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-10-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Das gilt auch, wenn der Sohn seinem Vater nicht ebenbürtig ist und nicht mit seinem Gut abgeschichtet ist.",
+          "adressat": "rolle:sohn",
+          "modalitaet": "ist",
+          "handlung": "auch ohne Ebenbürtigkeit und Abschichtung zum Behalten berechtigt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "of he sinen uader nicht euenbordich nis, alne si he uan sinen vader unchesceden mit sinen gode",
+          "beleg": "lr-i-10 § 1",
+          "begriffe": [
+            "begriff:ebenbuertigkeit",
+            "begriff:ausstattung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

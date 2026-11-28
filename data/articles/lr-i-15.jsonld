@@ -2,36 +2,56 @@
   "@context": "../context.jsonld",
   "id": "lr-i-15",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 15,
   "zitierform": "Ldr. I 15",
   "status": "ki-entwurf",
   "ueberschrift_original": null,
   "titel_modern": {
-    "text": "Geliehenes und anvertrautes Gut",
+    "text": "Geliehenes und anvertrautes Gut; Unschuldseid",
     "provenienz": "ki-entwurf"
   },
   "beschreibung_modern": {
-    "text": "Beweisregeln entscheiden über Herausgabeansprüche an anvertrautem Gut.",
+    "text": "Wer fahrende Habe verliehen, verpfändet oder in Verwahrung gegeben hat, kann sie selbdritt behaupten, wenn der Empfänger oder dessen Erbe sie abstreitet – außer dieser beweist rechtmäßigen Erwerb, Erbe oder rechte Gewere. Wer wegen einer Sache beschuldigt wird, die er nicht hat, befreit sich mit Unschuldseid; was man bei ihm nachweisen kann, muss er ohne Unschuldseid verantworten.",
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:fahrende-habe",
+      "begriff:gewere",
+      "begriff:zeugenbeweis",
+      "begriff:unschuldseid"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:veraeusserer",
+      "rolle:erwerber",
+      "rolle:erbe"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-18",
+      "art": "inhaltlich",
+      "grund": "Unschuldseid",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-i-15-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. I 15 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "18",
         "zeile": 2,
@@ -49,15 +69,114 @@
       },
       "text_ocr": "Swe den anderen sin van n de goth lent eder sat eder to haidende doth vmbe besched eder ane besched, willes eme de gbene dar na vorseken eder sin erue na sinen dode, desse is it nar to bebaldende sulfderde den gbene ene dar norc to swerende. Mach auer gbene, det in gheweren honet, sin intucht dar an gbetngben eder sin erue göd, eder heuet hes gheweren to rechte, he brecht eme sinen tuch, eme ne werde borst an sinen weren.",
       "text_original": {
-        "text": "Swe den anderen sin van n de goth lent eder sat eder to haidende doth vmbe besched eder ane besched, willes eme de gbene dar na vorseken eder sin erue na sinen dode, desse is it nar to bebaldende sulfderde den gbene ene dar norc to swerende. Mach auer gbene, det in gheweren honet, sin intucht dar an gbetngben eder sin erue göd, eder heuet hes gheweren to rechte, he brecht eme sinen tuch, eme ne werde borst an sinen weren.",
-        "provenienz": "quelle"
+        "text": "Swe den anderen sin varende goth lent eder sat eder to haldende doth vmbe besched eder ane besched, willes eme de ghene dar na vorseken eder sin erue na sinen dode, desse is it nar to behaldende sulfderde den ghene ene dar uore to swerende. Mach auer ghene, det in gheweren heuet, sin intucht dar an ghetughen eder sin erue göd, eder heuet hes gheweren to rechte, he brecht eme sinen tuch, eme ne werde borst an sinen weren.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sin van n de goth",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sin varende goth",
+          "beleg_druck": "Druckbild Lübben S. 18",
+          "hinweis": "Im Druck „varen- ‖ (f. 14) de goth“ (Blattwechsel der Hs.)."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "to haidende",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "to haldende",
+          "beleg_druck": "Druckbild Lübben S. 18"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "de gbene dar na",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "de ghene dar na",
+          "beleg_druck": "Druckbild Lübben S. 18"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nar to bebaldende sulfderde den gbene ene dar norc to",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nar to behaldende sulfderde den ghene ene dar uore to",
+          "beleg_druck": "Druckbild Lübben S. 18"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Mach auer gbene, det in gheweren honet, sin intucht dar an gbetngben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Mach auer ghene, det in gheweren heuet, sin intucht dar an ghetughen",
+          "beleg_druck": "Druckbild Lübben S. 18"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "an sinen weren",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 18",
+          "hinweis": "Lübben Fn. 1 (S. 18, nach „sinen“): Hs. siner."
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer einem anderen sein Gut leiht, verpfändet oder zur Verwahrung gibt, mit oder ohne Bedingung, und will jener oder nach dessen Tod sein Erbe es ihm später abstreiten, so ist der Geber näher daran, es selbdritt zu behaupten, als jener, es ihm abzuschwören. Kann aber derjenige, der es in seiner Gewere hat, seinen rechtmäßigen Erwerb daran bezeugen oder dass es ererbtes Gut ist, oder hat er es mit Recht in seiner Gewere, so bricht er das Zeugnis des anderen, sofern ihm an seiner Gewere nichts fehlt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-15-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer einem anderen fahrende Habe leiht, verpfändet oder zur Verwahrung gibt, ist näher daran, sie mit zwei Zeugen zu behaupten, als der andere, sie abzuschwören, wenn dieser oder sein Erbe sie abstreitet.",
+          "adressat": "rolle:veraeusserer",
+          "modalitaet": "darf",
+          "handlung": "verliehenes oder anvertrautes Gut selbdritt behaupten",
+          "objekt": "fahrende Habe",
+          "objekt_rolle": null,
+          "bedingung": "wenn der Empfänger oder nach dessen Tod sein Erbe das Gut abstreitet",
+          "ausnahme": null,
+          "wortlaut": "desse is it nar to behaldende sulfderde den ghene ene dar uore to swerende",
+          "beleg": "lr-i-15 § 1",
+          "begriffe": [
+            "begriff:fahrende-habe",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-15-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Kann der Besitzer seinen rechtmäßigen Erwerb, ererbtes Gut oder rechte Gewere nachweisen, bricht er das Zeugnis des anderen.",
+          "adressat": "rolle:erwerber",
+          "modalitaet": "darf",
+          "handlung": "das Zeugnis des Gebers durch Nachweis rechtmäßigen Erwerbs, Erbes oder rechter Gewere brechen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn ihm an seiner Gewere etwas fehlt",
+          "wortlaut": "he brecht eme sinen tuch, eme ne werde borst an sinen weren",
+          "beleg": "lr-i-15 § 1",
+          "begriffe": [
+            "begriff:gewere",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-15-s2",
@@ -83,15 +202,70 @@
       },
       "text_ocr": "Schuldeget men den man vmme dat, des he nicht ne heuet, des vntgeyt he mit siner vnschnlt. Wat men auer vnder eme bewisen mach, dar uore mot he an t worden ane unschult.",
       "text_original": {
-        "text": "Schuldeget men den man vmme dat, des he nicht ne heuet, des vntgeyt he mit siner vnschnlt. Wat men auer vnder eme bewisen mach, dar uore mot he an t worden ane unschult.",
-        "provenienz": "quelle"
+        "text": "Schuldeget men den man vmme dat, des he nicht ne heuet, des vntgeyt he mit siner vnschult. Wat men auer vnder eme bewisen mach, dar uore mot he antworden ane unschult.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vnschnlt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vnschult",
+          "beleg_druck": "Druckbild Lübben S. 18"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "an t worden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "antworden",
+          "beleg_druck": "Druckbild Lübben S. 18"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Beschuldigt man jemanden wegen einer Sache, die er nicht hat, so befreit er sich davon mit seinem Unschuldseid. Was man aber in seinem Besitz nachweisen kann, dafür muss er ohne Unschuldseid Rede und Antwort stehen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-15-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer wegen einer Sache beschuldigt wird, die er nicht hat, befreit sich davon mit seinem Unschuldseid.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "sich mit dem Unschuldseid befreien, wenn er die Sache nicht hat",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er die Sache nicht hat",
+          "ausnahme": null,
+          "wortlaut": "des vntgeyt he mit siner vnschult",
+          "beleg": "lr-i-15 § 2",
+          "begriffe": [
+            "begriff:unschuldseid"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-15-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Was man bei ihm nachweisen kann, dafür muss er ohne Unschuldseid Rede und Antwort stehen.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "für Nachweisbares ohne Unschuldseid antworten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn man ihm die Sache im Besitz nachweisen kann",
+          "ausnahme": null,
+          "wortlaut": "dar uore mot he antworden ane unschult",
+          "beleg": "lr-i-15 § 2",
+          "begriffe": [
+            "begriff:unschuldseid"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

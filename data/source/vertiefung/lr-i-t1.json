@@ -1,0 +1,757 @@
+{
+ "lr-i-4": {
+  "titel": "Ausschluss vom Erbe und vom Lehen wegen angeborener Gebrechen und Aussatz",
+  "beschreibung": "Wer mit bestimmten Gebrechen geboren ist (Altvile, Zwerge, Krüppelkinder), erbt weder Lehen noch Erbe; die Erben und nächsten Verwandten müssen ihn versorgen. Stumm, ohne Hände oder Füße oder blind Geborene erben nach Landrecht, aber nicht nach Lehnrecht. Aussätzige erben weder Lehen noch Erbe; wer etwas vor dem Gebrechen oder der Krankheit empfangen hat, verliert es aber nicht.",
+  "rollen": [
+   "gebrechliche",
+   "aussaetzige",
+   "erbe",
+   "kind"
+  ],
+  "begriffe": [
+   "gebrechen",
+   "erbe",
+   "lehen",
+   "lehnrecht"
+  ],
+  "querverweise": [
+   {
+    "ziel": "lr-i-6",
+    "art": "inhaltlich",
+    "grund": "Was zum Erbe gehört"
+   }
+  ],
+  "s": {
+   "1": [
+    {
+     "a": "gebrechliche",
+     "m": "darf_nicht",
+     "h": "Lehen oder Erbe erben",
+     "satz": "Auf Altvile, Zwerge und Krüppelkinder vererbt sich weder Lehen noch Erbe.",
+     "w": "Uppe altfile unde dwerghe ne irsterft noch len noch erue noch vppe cropelskint",
+     "bg": [
+      "gebrechen",
+      "erbe",
+      "lehen"
+     ],
+     "hw": "Die Bedeutung von „altfile“ ist umstritten."
+    },
+    {
+     "a": "erbe",
+     "m": "muss",
+     "h": "die vom Erbe ausgeschlossenen Gebrechlichen versorgen",
+     "satz": "Die Erben und nächsten Verwandten müssen die vom Erbe ausgeschlossenen Gebrechlichen in Pflege halten.",
+     "w": "Swe dan de eruen sint vnd ir neste maghe, de solen se halden mit plaghe",
+     "or": "gebrechliche",
+     "bg": [
+      "gebrechen"
+     ]
+    },
+    {
+     "a": "kind",
+     "m": "ist",
+     "h": "nach Landrecht erbfähig, nach Lehnrecht nicht, wenn stumm, ohne Hände oder Füße oder blind geboren",
+     "satz": "Ein stumm, ohne Hände, ohne Füße oder blind geborenes Kind ist nach Landrecht erbfähig, nicht aber nach Lehnrecht.",
+     "w": "Wirt och en kint stum gheborn oder handelos oder uotlos oder blint, dat is wol erue to lantrechte vnde nicht to lenrechte",
+     "b": "wenn es stumm, ohne Hände, ohne Füße oder blind geboren ist",
+     "bg": [
+      "gebrechen",
+      "erbe",
+      "lehnrecht"
+     ]
+    },
+    {
+     "a": "person",
+     "m": "darf_nicht",
+     "h": "ein vor dem Gebrechen empfangenes Lehen verlieren",
+     "satz": "Wer ein Lehen empfangen hat, bevor er so wurde, verliert es dadurch nicht.",
+     "w": "Heuet auer he len untfanghen, er he wurde aldus, dat ne verluset he nicht dar mede",
+     "b": "wenn das Lehen vor Eintritt des Gebrechens empfangen wurde",
+     "bg": [
+      "lehen",
+      "gebrechen"
+     ],
+     "hw": "„darf nicht“ hier im Sinne von „kann nicht verlieren“ (Bestandsschutz)."
+    },
+    {
+     "a": "aussaetzige",
+     "m": "darf_nicht",
+     "h": "Lehen oder Erbe erben",
+     "satz": "Auf einen Aussätzigen vererbt sich weder Lehen noch Erbe.",
+     "w": "Vppe den meselsuchten man ne irsterft noch len noch erue",
+     "x": "was er vor der Krankheit empfangen hat, verliert er nicht",
+     "bg": [
+      "gebrechen",
+      "erbe",
+      "lehen"
+     ]
+    },
+    {
+     "a": "aussaetzige",
+     "m": "ist",
+     "h": "behält, was er vor der Krankheit empfangen hat",
+     "satz": "Hat der Aussätzige Lehen oder Erbe vor der Krankheit empfangen und wird er erst danach krank, so verliert er es dadurch nicht.",
+     "w": "heuet het auer er der suke untfanchen vnde wirt he seder siec, he ne verluset it dar mede nicht",
+     "b": "wenn er es vor der Krankheit empfangen hat",
+     "bg": [
+      "gebrechen"
+     ]
+    }
+   ]
+  }
+ },
+ "lr-i-5": {
+  "titel": "Eintrittsrecht der Sohnessöhne, Gerade der unausgestatteten Tochter und Erbrecht des Priesters",
+  "beschreibung": "Söhne eines vor dem Vater verstorbenen, nicht abgeschichteten Sohnes erben an dessen Stelle vom Großvater, zusammen aber nur einen Anteil; Töchterkinder haben dieses Eintrittsrecht nicht. Die unausgestattete Tochter teilt die Gerade der Mutter nicht mit der ausgestatteten, wohl aber das Erbe. Ein geweihter Priester erbt wie eine Schwester an der Gerade und wie ein Bruder an Eigen und Erbe; aus seinem Nachlass nimmt man keine Gerade.",
+  "rollen": [
+   "enkel",
+   "sohn",
+   "tochter",
+   "priester",
+   "frau",
+   "erbe"
+  ],
+  "begriffe": [
+   "erbe",
+   "gerade",
+   "ausstattung",
+   "ebenbuertigkeit",
+   "eigen"
+  ],
+  "querverweise": [
+   {
+    "ziel": "lr-i-3",
+    "art": "inhaltlich",
+    "grund": "Verwandtschaftsgrade und Erbfolge"
+   },
+   {
+    "ziel": "lr-i-10",
+    "art": "inhaltlich",
+    "grund": "Ausstattung des Sohnes"
+   }
+  ],
+  "s": {
+   "1": [
+    {
+     "a": "enkel",
+     "m": "wird",
+     "h": "an Stelle des vorverstorbenen Vaters am Erbe des Großvaters teilhaben",
+     "satz": "Söhne eines vor dem Großvater verstorbenen, nicht abgeschichteten Sohnes nehmen am Erbe des Großvaters an Stelle ihres Vaters gleichen Teil wie ihre Onkel.",
+     "w": "sine sonen nemet dele in eres eldervader erue ghelik irme vedderen an ires vader stat",
+     "b": "wenn ihr Vater mit einer ebenbürtigen Frau verheiratet war und vor dem Großvater starb, ohne vom Erbe abgeschichtet zu sein",
+     "bg": [
+      "erbe",
+      "ebenbuertigkeit",
+      "ausstattung"
+     ]
+    },
+    {
+     "a": "enkel",
+     "m": "ist",
+     "h": "zusammen nur einen Kopfteil erhalten",
+     "satz": "Alle eintretenden Enkel zusammen erhalten nur den Anteil eines Mannes.",
+     "w": "Alle nemet se auer enes mannes del",
+     "bg": [
+      "erbe"
+     ]
+    },
+    {
+     "a": "enkel",
+     "m": "darf_nicht",
+     "h": "als Töchterkinder an Stelle der Mutter gleichen Teil erben",
+     "satz": "Kindern einer Tochter steht das Eintrittsrecht nicht zu: Sie nehmen am Erbe der Großeltern nicht den gleichen Teil wie die Tochter.",
+     "w": "Deses ne mach den dochter kinderen nicht gheschen",
+     "bg": [
+      "erbe"
+     ]
+    }
+   ],
+   "2": [
+    {
+     "a": "tochter",
+     "m": "darf_nicht",
+     "h": "die Gerade der Mutter mit der ausgestatteten Schwester teilen müssen",
+     "satz": "Die unausgestattete Tochter, die noch im Haus lebt, teilt die Gerade der Mutter nicht mit der bereits ausgestatteten Tochter.",
+     "w": "De dochter, de in dem hus is vmbestadet, ne delt san nicht ir moder rade mit der dochter de vthgheradet is",
+     "b": "wenn sie noch im Haus lebt und unausgestattet ist",
+     "bg": [
+      "gerade",
+      "ausstattung"
+     ]
+    },
+    {
+     "a": "tochter",
+     "m": "muss",
+     "h": "ererbtes Gut mit der ausgestatteten Schwester teilen",
+     "satz": "Was der unausgestatteten Tochter an Erbe zufällt, muss sie mit der ausgestatteten Schwester teilen.",
+     "w": "Swat se auer erues an irsterft, dat mot se mid ir delen",
+     "bg": [
+      "erbe",
+      "ausstattung"
+     ]
+    },
+    {
+     "a": "frau",
+     "m": "darf_nicht",
+     "h": "durch Unkeuschheit Recht und Erbe verlieren",
+     "satz": "Eine Frau kann durch Unkeuschheit ihre weibliche Ehre verletzen, verliert dadurch aber weder ihr Recht noch ihr Erbe.",
+     "w": "ir recht uerluset se dar mede nicht noch ir erue",
+     "bg": [
+      "erbe"
+     ],
+     "hw": "„darf nicht“ hier im Sinne von „verliert nicht“."
+    }
+   ],
+   "3": [
+    {
+     "a": "priester",
+     "m": "wird",
+     "h": "wie eine Schwester an der Gerade und wie ein Bruder an Eigen und Erbe erben",
+     "satz": "Der Priester nimmt gleichen Teil wie die Schwester an der Gerade der Mutter und gleichen Teil wie die Brüder an Eigen und Erbe.",
+     "w": "De pape nimpt liken del der suster in der moder rade vnde like dele den broderen an egene und an erue",
+     "bg": [
+      "gerade",
+      "eigen",
+      "erbe"
+     ]
+    },
+    {
+     "a": "priester",
+     "m": "ist",
+     "h": "nur als Priester anzusehen, wenn gelehrt, geweiht und geschoren",
+     "satz": "Als Priester gilt nur, wer gelehrt, zum Priester geweiht und wie ein Priester geschoren ist, bevor ihm die Gerade zufällt.",
+     "w": "Men ne mach ninen man seggen to enem papen, he ne si ghelert vnde ghewiet to eneme papen vnde ghescorn als en pape",
+     "b": "bevor ihm die Gerade zufällt",
+     "bg": [
+      "gerade"
+     ]
+    },
+    {
+     "a": "frau",
+     "m": "wird",
+     "h": "am Erbe gleichen Teil wie an der Gerade nehmen, wenn ihr einziger Bruder Priester ist",
+     "satz": "Hat eine Frau keinen anderen Bruder als einen Priester, so nimmt sie am Erbe den gleichen Teil wie an der Gerade.",
+     "w": "Swar auer de vrowe ninen broder ne heuet mer enen papen, se nimpt eme ghelike dele an erue als in der rade",
+     "b": "wenn ihr einziger Bruder ein Priester ist",
+     "bg": [
+      "erbe",
+      "gerade"
+     ]
+    },
+    {
+     "a": "erbe",
+     "m": "darf_nicht",
+     "h": "aus dem Nachlass eines Priesters Gerade nehmen",
+     "satz": "Aus dem Gut eines verstorbenen Priesters nimmt man keine Gerade, denn alles, was er hinterlässt, gilt als Erbe.",
+     "w": "Van des papen gode na sime dode ne nimpt men nine rade, want it het allet erue",
+     "or": "priester",
+     "bg": [
+      "gerade",
+      "erbe"
+     ]
+    },
+    {
+     "a": "tochter",
+     "m": "darf_nicht",
+     "h": "die Gerade der Mutter mit einem bepfründeten Priester teilen müssen",
+     "satz": "Die unausgestattete Schwester teilt die Gerade der Mutter nicht mit dem Priester, der Kirchen oder Pfründen hat.",
+     "w": "De vngeradede suster ne delt nicht ir moder rade mit deme papen, de kerken oder prouenden heuet",
+     "or": "priester",
+     "b": "wenn der Priester Kirchen oder Pfründen hat",
+     "bg": [
+      "gerade",
+      "ausstattung"
+     ]
+    }
+   ]
+  }
+ },
+ "lr-i-6": {
+  "titel": "Umfang des Nachlasses, Haftung des Erben für Schulden des Erblassers und Beweis von Schulden",
+  "beschreibung": "Alles, was ein Mann hinterlässt, ist Erbe. Der Erbe muss die Schulden des Verstorbenen nur bis zum Wert der fahrenden Habe bezahlen und haftet nicht für Diebstahl, Raub oder Spielschulden, sondern nur für Schulden aus empfangenem Gegenwert oder Bürgschaft – und nur, wenn sie mit zweiundsiebzig Männern bewiesen werden. Wer etwas weiß, kann nicht mit Zeugen überführt werden, sondern muss bekennen oder schwören. Schulden gegenüber dem Verstorbenen sind an die Erben zu zahlen.",
+  "rollen": [
+   "erbe",
+   "person"
+  ],
+  "begriffe": [
+   "erbe",
+   "nachlassschulden",
+   "fahrende-habe",
+   "zeugenbeweis",
+   "eid",
+   "buergschaft"
+  ],
+  "querverweise": [
+   {
+    "ziel": "lr-i-7",
+    "art": "inhaltlich",
+    "grund": "Bürgschaft und Gelöbnis"
+   },
+   {
+    "ziel": "lr-i-4",
+    "art": "inhaltlich",
+    "grund": "Wer vom Erbe ausgeschlossen ist"
+   }
+  ],
+  "uebersetzung": {
+   "3": "Was jemand aber weiß, dessen soll man ihn nicht durch Zeugen überführen. Will sich jemand seinem Zeugnis entziehen und beschuldigt man ihn nach Landrecht oder Lehnrecht wegen seines Wissens, so soll er bekennen und leisten oder leugnen und darauf schwören."
+  },
+  "uebersetzung_hinweis": {
+   "3": "Übersetzung an die Lesung „wet“ (weiß) im Druck angepasst; das OCR hatte „wer“."
+  },
+  "s": {
+   "1": [
+    {
+     "a": "erbe",
+     "m": "ist",
+     "h": "alles Hinterlassene als Erbe erhalten",
+     "satz": "Mit welchem Gut auch immer ein Mann stirbt, alles heißt Erbe.",
+     "w": "Mit soweliken gode de man besterft, dat het allet erue",
+     "bg": [
+      "erbe"
+     ]
+    }
+   ],
+   "2": [
+    {
+     "a": "erbe",
+     "m": "muss",
+     "h": "die Schulden des Erblassers bis zum Wert der fahrenden Habe bezahlen",
+     "satz": "Wer das Erbe nimmt, muss die Schulden des Verstorbenen bezahlen, soweit das Erbe an fahrender Habe reicht.",
+     "w": "De den dat erue nimpt, de sal dor recht de schult gelden also verre also dat erue waret an varender haue",
+     "b": "nur soweit die fahrende Habe des Erbes reicht",
+     "bg": [
+      "nachlassschulden",
+      "fahrende-habe"
+     ]
+    },
+    {
+     "a": "erbe",
+     "m": "darf_nicht",
+     "h": "für Diebstahl, Raub und Würfelspiel des Erblassers haften müssen",
+     "satz": "Für Diebstahl, Raub und Würfelspiel des Verstorbenen muss der Erbe nicht aufkommen.",
+     "w": "Dvue, rof nog dobelspil nis he nicht plichtich to geldene",
+     "bg": [
+      "nachlassschulden"
+     ],
+     "hw": "„darf nicht“ hier im Sinne von „muss nicht“."
+    },
+    {
+     "a": "erbe",
+     "m": "muss",
+     "h": "nur Schulden aus empfangenem Gegenwert oder Bürgschaft bezahlen, wenn sie bewiesen sind",
+     "satz": "Der Erbe muss nur Schulden bezahlen, für die der Verstorbene einen Gegenwert empfangen hat oder für die er Bürge geworden war, und nur, wenn er ihrer mit zweiundsiebzig schöffenbaren oder ehelich geborenen Männern überführt wird.",
+     "w": "de schult schal de erue gelden, of he is gheinnert wirt alse recht is mit tuen vnde seuentich mannen",
+     "b": "wenn die Schuld mit 72 schöffenbaren oder ehelich geborenen Männern bewiesen wird",
+     "bg": [
+      "nachlassschulden",
+      "buergschaft",
+      "zeugenbeweis"
+     ]
+    }
+   ],
+   "3": [
+    {
+     "a": "person",
+     "m": "darf_nicht",
+     "h": "durch Zeugen überführt werden, was er weiß",
+     "satz": "Was jemand weiß, dessen soll man ihn nicht durch Zeugen überführen.",
+     "w": "Swat so auer en man wet, des scal men ene nicht innen mit tughe",
+     "bg": [
+      "zeugenbeweis"
+     ]
+    },
+    {
+     "a": "person",
+     "m": "muss",
+     "h": "bekennen und leisten oder leugnen und schwören",
+     "satz": "Wird jemand nach Landrecht oder Lehnrecht wegen seines Wissens beschuldigt, so muss er bekennen und leisten oder leugnen und darauf schwören.",
+     "w": "he sal bekennen vnde lesten eder besaken vnde dare uore sweren",
+     "b": "wenn er wegen seines Wissens beschuldigt wird",
+     "bg": [
+      "eid",
+      "zeugenbeweis"
+     ]
+    }
+   ],
+   "4": [
+    {
+     "a": "person",
+     "m": "muss",
+     "h": "Schulden gegenüber dem Verstorbenen an dessen Erben bezahlen",
+     "satz": "Was man dem Verstorbenen schuldete, muss man den Erben bezahlen.",
+     "w": "Men sal och den eruen gelden, dat men deme doden schuldich was",
+     "or": "erbe",
+     "bg": [
+      "erbe",
+      "nachlassschulden"
+     ]
+    },
+    {
+     "a": "person",
+     "m": "muss",
+     "h": "eigene Schulden bekennen oder leugnen",
+     "satz": "Eine Schuld, die jemand selbst schuldet, braucht man ihm nicht durch Zeugen nachzuweisen; er muss sie bekennen oder leugnen.",
+     "w": "he sal er bekennen eder beseken",
+     "bg": [
+      "zeugenbeweis"
+     ]
+    }
+   ]
+  }
+ },
+ "lr-i-7": {
+  "titel": "Haftung aus Bürgschaft und Gelöbnis und ihr Beweis vor Gericht",
+  "beschreibung": "Wer etwas verbürgt oder gelobt, muss es erfüllen. Bestreitet er ein außergerichtliches Gelöbnis, kann er sich mit seinem Eid befreien; was er vor Gericht gelobt hat, beweist der Kläger mit zwei Männern und dem Richter als drittem Zeugen.",
+  "rollen": [
+   "buerge",
+   "person",
+   "klaeger",
+   "richter"
+  ],
+  "begriffe": [
+   "buergschaft",
+   "eid",
+   "zeugenbeweis"
+  ],
+  "querverweise": [
+   {
+    "ziel": "lr-i-8",
+    "art": "inhaltlich",
+    "grund": "Gerichtszeugnis mit fester Zeugenzahl"
+   }
+  ],
+  "s": {
+   "1": [
+    {
+     "a": "buerge",
+     "m": "muss",
+     "h": "Verbürgtes oder Gelobtes erfüllen",
+     "satz": "Wer etwas verbürgt oder gelobt, muss es bezahlen und einhalten, was er zugesagt hat.",
+     "w": "Swe so gicht borghet oder louet, de sal it gelden, vnde wat he doth, dat sal he stede halden",
+     "bg": [
+      "buergschaft"
+     ]
+    },
+    {
+     "a": "person",
+     "m": "darf",
+     "h": "sich von einem außergerichtlichen Gelöbnis mit seinem Eid befreien",
+     "satz": "Bestreitet jemand ein Gelöbnis, das er nicht vor Gericht abgegeben hat, so befreit er sich davon mit seinem Eid.",
+     "w": "dar na vntfort he it mit sinen ede, wat he vor gherichte nicht chelent ne heuet",
+     "b": "wenn das Gelöbnis nicht vor Gericht abgegeben wurde",
+     "bg": [
+      "eid",
+      "buergschaft"
+     ]
+    },
+    {
+     "a": "klaeger",
+     "m": "darf",
+     "h": "ein vor Gericht abgegebenes Gelöbnis mit zwei Männern und dem Richter beweisen",
+     "satz": "Was jemand vor Gericht zugesagt hat, beweist der Kläger mit zwei Männern, und der Richter ist der dritte Zeuge.",
+     "w": "des vortuget ene de sakewolde mit tuen mannen vnde de richtere sal de derde sin",
+     "b": "wenn das Gelöbnis vor Gericht abgegeben wurde",
+     "bg": [
+      "zeugenbeweis"
+     ]
+    }
+   ]
+  }
+ },
+ "lr-i-8": {
+  "titel": "Gerichtszeugnis des Richters selbsiebt, Stellung des Fronboten und Beweis von Sühne und Urfehde",
+  "beschreibung": "Übereignungen von Eigen und Gelöbnisse oder Urteile über Recht, Leib und Gesundheit bezeugt der Richter mit sechs Urteilsfindern (selbsiebt). Das Zeugnis des Fronboten zählt wie das von zwei Männern; er hat doppelte Buße. Sühne und Urfehde vor Gericht bezeugt man mit dem Richter und zwei Männern, außergerichtliche mit sieben Beteiligten.",
+  "rollen": [
+   "richter",
+   "fronbote",
+   "person"
+  ],
+  "begriffe": [
+   "zeugenbeweis",
+   "eigen",
+   "busse-wergeld",
+   "suehne-urfehde"
+  ],
+  "querverweise": [
+   {
+    "ziel": "lr-i-7",
+    "art": "inhaltlich",
+    "grund": "Beweis von Gelöbnissen vor Gericht"
+   },
+   {
+    "ziel": "lr-i-2",
+    "art": "inhaltlich",
+    "grund": "Wahl des Fronboten aus den Pfleghaften"
+   }
+  ],
+  "s": {
+   "1": [
+    {
+     "a": "richter",
+     "m": "muss",
+     "h": "Übereignungen und gerichtliche Gelöbnisse selbsiebt bezeugen",
+     "satz": "Wird Eigen übergeben oder will man nachweisen, was jemand vor Gericht über sein Recht, Leib oder Gesundheit gelobt hat oder was ihm abgesprochen wurde, so muss der Richter mit sechs Urteilsfindern Zeuge sein.",
+     "w": "des mot de richtere sul/ seuede soleker lude, de eme ordel vinden, getuch sin",
+     "bg": [
+      "zeugenbeweis",
+      "eigen"
+     ]
+    }
+   ],
+   "2": [
+    {
+     "a": "fronbote",
+     "m": "ist",
+     "h": "als Zeuge so viel wert wie zwei Männer",
+     "satz": "Das Zeugnis des Fronboten zählt wie das von zwei Männern, wo mit sieben Männern zu bezeugen ist.",
+     "w": "Des vronen boden getüch stat vor tue man",
+     "bg": [
+      "zeugenbeweis"
+     ]
+    },
+    {
+     "a": "fronbote",
+     "m": "ist",
+     "h": "doppelte Buße und Wergeld nach Geburt haben",
+     "satz": "Der Fronbote hat doppelte Buße und ein Wergeld nach seiner Geburt, seit er zum Fronboten gewählt ist.",
+     "w": "Sin bote is ok tueualt vnde sin weregelt na siner bort",
+     "b": "seit seiner Wahl zum Fronboten",
+     "bg": [
+      "busse-wergeld"
+     ]
+    }
+   ],
+   "3": [
+    {
+     "a": "person",
+     "m": "darf",
+     "h": "Sühne und Urfehde vor Gericht mit dem Richter und zwei Männern beweisen",
+     "satz": "Sühne und Urfehde, die vor Gericht geleistet wurden, bezeugt man mit dem Richter und zwei Männern.",
+     "w": "ghetughet men mit den richtere vnde tuen mannen",
+     "bg": [
+      "suehne-urfehde",
+      "zeugenbeweis"
+     ]
+    },
+    {
+     "a": "person",
+     "m": "muss",
+     "h": "außergerichtliche Sühne oder Urfehde selbsiebt beweisen",
+     "satz": "Geschah die Sühne oder Urfehde außerhalb des Gerichts, so muss er sie selbsiebt mit denen beweisen, die sie ausgehandelt haben.",
+     "w": "he sal it tugen sulf seuede",
+     "b": "wenn Sühne oder Urfehde außerhalb des Gerichts geschah",
+     "bg": [
+      "suehne-urfehde",
+      "zeugenbeweis"
+     ]
+    }
+   ]
+  }
+ },
+ "lr-i-9": {
+  "titel": "Zusage von Eigen und Lehen, Pflicht zur Auflassung an die Erben des Erwerbers und Gewährschaft",
+  "beschreibung": "Stirbt der Erwerber, bevor eine vor Gericht zugesagte Übereignung vollzogen ist, muss sie seinen Erben geleistet oder das Gezahlte zurückgegeben werden; das gilt auch für fahrende Habe. Beim Verkauf eines Lehens muss der Veräußerer es dann den Lehnserben, sonst den rechten Erben des Käufers auflassen. Der Veräußerer muss den Erwerber in der Gewere vertreten, bis er aufgelassen hat; der Sohn des Veräußerers ist zur Auflassung nur verpflichtet, wenn er es selbst gelobt oder Bürgen gestellt hat.",
+  "rollen": [
+   "veraeusserer",
+   "erwerber",
+   "erbe",
+   "lehnsherr",
+   "sohn"
+  ],
+  "begriffe": [
+   "auflassung",
+   "eigen",
+   "lehen",
+   "fahrende-habe",
+   "gewere",
+   "gewaehrschaft",
+   "ebenbuertigkeit",
+   "buergschaft"
+  ],
+  "querverweise": [
+   {
+    "ziel": "lr-i-31",
+    "art": "inhaltlich",
+    "grund": "Gewere am Gut"
+   },
+   {
+    "ziel": "lr-i-7",
+    "art": "inhaltlich",
+    "grund": "Bürgschaft und Gelöbnis"
+   }
+  ],
+  "s": {
+   "1": [
+    {
+     "a": "veraeusserer",
+     "m": "muss",
+     "h": "den Erben des verstorbenen Erwerbers das zugesagte Eigen leisten oder das Gezahlte zurückgeben",
+     "satz": "Stirbt der Erwerber eines vor Gericht zugesagten Eigens, bevor ihm die Gabe bestätigt wird, so muss man das Eigen seinen Erben leisten oder ihnen das Gezahlte vollständig zurückgeben.",
+     "w": "men sal dat sinen eruen lesten, also men genen solde, ofte het den genen vulgulde",
+     "or": "erbe",
+     "b": "wenn der Erwerber vor der Bestätigung der Gabe stirbt",
+     "bg": [
+      "auflassung",
+      "eigen"
+     ]
+    },
+    {
+     "a": "veraeusserer",
+     "m": "muss",
+     "h": "dasselbe bei fahrender Habe tun",
+     "satz": "Dasselbe gilt für jede fahrende Habe.",
+     "w": "Dit sulue sal men ok don vmme iewelike uarende haue",
+     "bg": [
+      "fahrende-habe"
+     ]
+    }
+   ],
+   "2": [
+    {
+     "a": "veraeusserer",
+     "m": "muss",
+     "h": "das verkaufte Lehen den Lehnserben des verstorbenen Käufers auflassen",
+     "satz": "Stirbt der Käufer eines Lehens, bevor es ihm verliehen wird, so muss der Verkäufer es den Lehnserben des Käufers auflassen, ob sie ihm ebenbürtig sind oder nicht.",
+     "w": "de gene is dat pligtich to latende sinen leneruen, he si eme euenbordich eder ne si",
+     "or": "erbe",
+     "b": "wenn der Käufer ganz oder teilweise bezahlt hat und vor der Belehnung stirbt",
+     "bg": [
+      "auflassung",
+      "lehen",
+      "ebenbuertigkeit"
+     ]
+    },
+    {
+     "a": "veraeusserer",
+     "m": "muss",
+     "h": "ohne Lehnserben den rechten Erben auflassen oder das Erhaltene zurückgeben",
+     "satz": "Gibt es keinen Lehnserben, so muss er es den rechten Erben auflassen oder zurückgeben, was ihm dafür gegeben wurde.",
+     "w": "he is dat pligtich to latende sinen rechten eruen",
+     "b": "wenn kein Lehnserbe vorhanden ist",
+     "x": "sonst Rückgabe des Erhaltenen",
+     "bg": [
+      "auflassung"
+     ]
+    }
+   ],
+   "3": [
+    {
+     "a": "lehnsherr",
+     "m": "muss",
+     "h": "dasselbe tun, wenn ein Mann bei ihm für die Verleihung Kosten aufgewendet hat und vorher stirbt",
+     "satz": "Dasselbe muss der Herr tun, wenn ein Mann bei ihm Kosten dafür aufgewendet hat, dass er ihm ein Gut verleihe, und der Mann vor der Belehnung stirbt.",
+     "w": "Dit sulue sal oc de here ton",
+     "b": "wenn der Mann vor der Belehnung stirbt",
+     "bg": [
+      "lehen",
+      "auflassung"
+     ]
+    }
+   ],
+   "4": [
+    {
+     "a": "veraeusserer",
+     "m": "wird",
+     "h": "von der Pflicht zum Hinreiten frei, nicht aber von der Auflassung",
+     "satz": "Hat der Veräußerer dem Erwerber vor Zeugen angekündigt, zur Belehnung hinzureiten, und versäumt der Erwerber dies ohne echte Not, so ist der Veräußerer vom Hinreiten frei, nicht aber von der Auflassung, falls der Erwerber sie später erlangen kann.",
+     "w": "he is van em ledich des inridendes unde nicht des latendes",
+     "b": "wenn der Erwerber ohne echte Not nicht mitkommt und der Herr stirbt oder die Verleihung verweigert",
+     "bg": [
+      "auflassung",
+      "lehen"
+     ]
+    }
+   ],
+   "5": [
+    {
+     "a": "veraeusserer",
+     "m": "muss",
+     "h": "den Erwerber bis zur Auflassung in der Gewere vertreten",
+     "satz": "Wer einem anderen ein Gut in die Gewere übergibt, bevor er es auflässt, muss ihn in der Gewere vertreten, solange er es nicht aufgelassen hat.",
+     "w": "he sal ene in der were vorstan, dewile het eme nicht vpgelaten ne heuet",
+     "or": "erwerber",
+     "bg": [
+      "gewere",
+      "gewaehrschaft",
+      "auflassung"
+     ]
+    },
+    {
+     "a": "veraeusserer",
+     "m": "muss",
+     "h": "bei rechtmäßigem Bruch der Gewere das Erhaltene zurückgeben",
+     "satz": "Wird die Gewere mit Recht gebrochen, so muss er zurückgeben, was ihm dafür gegeben wurde.",
+     "w": "he sal eme sin göd weder geuen, dat eme dar vp gheuen was",
+     "b": "wenn die Gewere mit Recht gebrochen wird",
+     "bg": [
+      "gewere"
+     ]
+    }
+   ],
+   "6": [
+    {
+     "a": "sohn",
+     "m": "darf_nicht",
+     "h": "zur Auflassung verpflichtet sein, die sein verstorbener Vater schuldete",
+     "satz": "Stirbt der Veräußerer, so ist sein Sohn zur Auflassung nicht verpflichtet, es sei denn, er hat sie selbst gelobt oder Bürgen gestellt.",
+     "w": "sin sone nis it nicht pligtich to latende",
+     "x": "wenn er selbst gelobt oder Bürgen gestellt hat",
+     "bg": [
+      "auflassung",
+      "buergschaft"
+     ],
+     "hw": "„darf nicht“ hier im Sinne von „ist nicht verpflichtet“."
+    }
+   ]
+  }
+ },
+ "lr-i-10": {
+  "titel": "Ausstattung des Sohnes mit Kleidern, Pferden und Harnisch und ihr Verbleib nach dem Tod des Vaters",
+  "beschreibung": "Gibt der Vater seinem Sohn Kleider, Rosse, Pferde und Harnisch zu einer Zeit, in der der Sohn sie braucht, so muss der Sohn sie nach dem Tod des Vaters weder mit den Brüdern teilen noch dem Herrn oder den Erben des Vaters zurückgeben – auch wenn er dem Vater nicht ebenbürtig und nicht abgeschichtet ist.",
+  "rollen": [
+   "vater",
+   "sohn",
+   "erbe",
+   "lehnsherr"
+  ],
+  "begriffe": [
+   "ausstattung",
+   "erbe",
+   "ebenbuertigkeit"
+  ],
+  "querverweise": [
+   {
+    "ziel": "lr-i-5",
+    "art": "inhaltlich",
+    "grund": "Abschichtung und Erbe der Söhne"
+   }
+  ],
+  "s": {
+   "1": [
+    {
+     "a": "sohn",
+     "m": "darf",
+     "h": "vom Vater erhaltene Kleider, Pferde und Harnisch behalten, ohne zu teilen",
+     "satz": "Hat der Vater seinem Sohn Kleider, Rosse, Pferde und Harnisch gegeben, als der Sohn sie brauchte und nutzen konnte, so muss der Sohn sie nach dem Tod des Vaters weder mit seinen Brüdern teilen noch dem Herrn oder den Erben des Vaters zurückgeben.",
+     "w": "he ne darf des nicht delen mit sinen broderen noch sines uader heren noch eruen weder gheuen",
+     "b": "wenn der Vater sie zu einer Zeit gab, als der Sohn sie brauchte und nutzen konnte, und der Vater sie geben durfte",
+     "bg": [
+      "ausstattung"
+     ]
+    },
+    {
+     "a": "sohn",
+     "m": "ist",
+     "h": "auch ohne Ebenbürtigkeit und Abschichtung zum Behalten berechtigt",
+     "satz": "Das gilt auch, wenn der Sohn seinem Vater nicht ebenbürtig ist und nicht mit seinem Gut abgeschichtet ist.",
+     "w": "of he sinen uader nicht euenbordich nis, alne si he uan sinen vader unchesceden mit sinen gode",
+     "bg": [
+      "ebenbuertigkeit",
+      "ausstattung"
+     ]
+    }
+   ]
+  }
+ }
+}

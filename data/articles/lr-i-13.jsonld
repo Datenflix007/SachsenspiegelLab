@@ -2,36 +2,66 @@
   "@context": "../context.jsonld",
   "id": "lr-i-13",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 13,
   "zitierform": "Ldr. I 13",
   "status": "ki-entwurf",
   "ueberschrift_original": null,
   "titel_modern": {
-    "text": "Ausgleichung abgesonderter Kinder",
+    "text": "Ausgleichung beim Erbe abgesonderter Kinder; Verzicht auf den Erbteil",
     "provenienz": "ki-entwurf"
   },
   "beschreibung_modern": {
-    "text": "Vorempfänge werden auf das Erbe angerechnet (Kollation).",
+    "text": "Kinder, die von den Eltern mit Gut abgesondert wurden, müssen dieses beim späteren Erbe unter Eid in die Teilung einbringen, soweit es fahrende Habe ist (ohne Gerade). Wer auf seinen Erbteil verzichtet hat, bleibt daran gebunden; ein vor Gericht erklärter Verzicht kann bewiesen werden. Der Bauermeister ist dafür tauglicher Zeuge.",
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:ausstattung",
+      "begriff:erbe",
+      "begriff:fahrende-habe",
+      "begriff:gerade",
+      "begriff:eid",
+      "begriff:zeugenbeweis"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:sohn",
+      "rolle:tochter",
+      "rolle:vater",
+      "rolle:mutter",
+      "rolle:bauermeister"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-5",
+      "art": "inhaltlich",
+      "grund": "Ausgestattete und unausgestattete Tochter",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-10",
+      "art": "inhaltlich",
+      "grund": "Abgesonderter Sohn",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-i-13-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. I 13 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "17",
         "zeile": 10,
@@ -49,22 +79,142 @@
       },
       "text_ocr": "Snnderet de uader eder de moder enen eren sonen eder ene ere docbter van in mit iren göde, se tuien sie mit der kost eder ne don, willet se na des vader eder na der moder dode an ir eruedel spreken, de brodere an der brodere eder de ungbemannede docbter an der vmbestadeden suster, se moten in de dele bringben mit eren ede al dat göd, dar se mede afgbesundergbßt wereu, oft it varende göd is, sunder rade. Is it auer andere göd, dat men bewisen macb, dar ne mogben se nicbt vore sweren.",
       "text_original": {
-        "text": "Snnderet de uader eder de moder enen eren sonen eder ene ere docbter van in mit iren göde, se tuien sie mit der kost eder ne don, willet se na des vader eder na der moder dode an ir eruedel spreken, de brodere an der brodere eder de ungbemannede docbter an der vmbestadeden suster, se moten in de dele bringben mit eren ede al dat göd, dar se mede afgbesundergbßt wereu, oft it varende göd is, sunder rade. Is it auer andere göd, dat men bewisen macb, dar ne mogben se nicbt vore sweren.",
-        "provenienz": "quelle"
+        "text": "Sunderet de uader eder de moder enen eren sonen eder ene ere dochter van in mit iren göde, se tuien sic mit der kost eder ne don, willet se na des vader eder na der moder dode an ir eruedel spreken, de brodere an der brodere eder de unghemannede dochter an der vmbestadeden suster, se moten in de dele bringhen mit eren ede al dat göd, dar se mede afghesunderghet weren, oft it varende göd is, sunder rade. Is it auer andere göd, dat men bewisen mach, dar ne moghen se nicht vore sweren.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Snnderet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Sunderet",
+          "beleg_druck": "Druckbild Lübben S. 17"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ene ere docbter",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ene ere dochter",
+          "beleg_druck": "Druckbild Lübben S. 17"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "se tuien sie mit",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "se tuien sic mit",
+          "beleg_druck": "Druckbild Lübben S. 17"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ungbemannede docbter",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unghemannede dochter",
+          "beleg_druck": "Druckbild Lübben S. 17"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bringben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bringhen",
+          "beleg_druck": "Druckbild Lübben S. 17"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "afgbesundergbßt wereu",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "afghesunderghet weren",
+          "beleg_druck": "Druckbild Lübben S. 17",
+          "hinweis": "„e“ in „afghesunderghet“ kursiv (Besserung Lübbens); Lübben Fn. 3: Hs. sunderght."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bewisen macb",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bewisen mach",
+          "beleg_druck": "Druckbild Lübben S. 17"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ne mogben se nicbt vore",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ne moghen se nicht vore",
+          "beleg_druck": "Druckbild Lübben S. 17"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Sondern Vater oder Mutter einen ihrer Söhne oder eine ihrer Töchter mit ihrem Gut von sich ab, ob sie sie dabei ausstatten oder nicht, und wollen diese nach dem Tod des Vaters oder der Mutter ihren Erbteil beanspruchen – Brüder gegenüber Brüdern oder die Tochter gegenüber der noch unausgestatteten Schwester –, so müssen sie unter Eid alles Gut in die Teilung einbringen, mit dem sie abgesondert wurden, soweit es fahrendes Gut ist, ausgenommen die Gerade. Handelt es sich um anderes Gut, das man nachweisen kann, so können sie sich davon nicht freischwören.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-13-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Abgesonderte Kinder, die nach dem Tod der Eltern ihren Erbteil fordern, müssen alles fahrende Gut, mit dem sie abgesondert wurden, unter Eid in die Teilung einbringen; die Gerade ist ausgenommen.",
+          "adressat": "rolle:kind",
+          "modalitaet": "muss",
+          "handlung": "das bei der Absonderung erhaltene fahrende Gut unter Eid in die Erbteilung einbringen",
+          "objekt": "bei der Absonderung erhaltenes Gut",
+          "objekt_rolle": null,
+          "bedingung": "wenn sie nach dem Tod von Vater oder Mutter ihren Erbteil beanspruchen",
+          "ausnahme": "ausgenommen die Gerade",
+          "wortlaut": "se moten in de dele bringhen mit eren ede al dat göd, dar se mede afghesunderghet weren, oft it varende göd is, sunder rade",
+          "beleg": "lr-i-13 § 1",
+          "begriffe": [
+            "begriff:ausstattung",
+            "begriff:erbe",
+            "begriff:fahrende-habe",
+            "begriff:gerade",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-13-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Über anderes Gut, das man nachweisen kann, können sie nicht schwören.",
+          "adressat": "rolle:kind",
+          "modalitaet": "darf_nicht",
+          "handlung": "über anderes, nachweisbares Gut schwören",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Is it auer andere göd, dat men bewisen mach, dar ne moghen se nicht vore sweren",
+          "beleg": "lr-i-13 § 1",
+          "begriffe": [
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-13-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. I 13 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "17",
         "zeile": 19,
@@ -83,15 +233,131 @@
       },
       "text_ocr": "Hadden se auer ire eruedelingbe dar an uorlouet, der solen se vnberen, se ne vntsekgent uppen biligben. Vorloueden se dat auer vor gberiebte, so mot men se bat des uortugen, den se des unscbuldicb moten werden. De burmester is wal ghetüch ouer den bur binnen sinen richte, de en riebtere is, vmme dusebedane sake.",
       "text_original": {
-        "text": "Hadden se auer ire eruedelingbe dar an uorlouet, der solen se vnberen, se ne vntsekgent uppen biligben. Vorloueden se dat auer vor gberiebte, so mot men se bat des uortugen, den se des unscbuldicb moten werden. De burmester is wal ghetüch ouer den bur binnen sinen richte, de en riebtere is, vmme dusebedane sake.",
-        "provenienz": "quelle"
+        "text": "Hadden se auer ire eruedelinghe dar an uorlouet, der solen se vnberen, se ne vntsekgent uppen hilighen. Vorloueden se dat auer vor gherichte, so mot men se bat des uortugen, den se des unschuldich moten werden. De burmester is wal ghetüch ouer den bur binnen sinen richte, de en richtere is, vmme duschedane sake.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eruedelingbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eruedelinghe",
+          "beleg_druck": "Druckbild Lübben S. 17"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uppen biligben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uppen hilighen",
+          "beleg_druck": "Druckbild Lübben S. 17"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vor gberiebte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vor gherichte",
+          "beleg_druck": "Druckbild Lübben S. 17"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "unscbuldicb",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unschuldich",
+          "beleg_druck": "Druckbild Lübben S. 17"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "is wal ghetüch",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 17",
+          "hinweis": "„wal“ kursiv; Lübben Fn. 4: ‚wal‘ fehlt im Text, steht aber in der Tafel."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "de en riebtere is, vmme dusebedane",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "de en richtere is, vmme duschedane",
+          "beleg_druck": "Druckbild Lübben S. 17"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Haben sie aber ihren Erbteil daran verzichtet, so müssen sie darauf verzichten, es sei denn, sie bestreiten das unter Eid auf die Heiligen. Haben sie den Verzicht vor Gericht erklärt, so kann man sie dessen eher überführen, als sie sich davon freischwören können. Der Bauermeister ist in solchen Sachen ein gültiger Zeuge über die Bauern innerhalb seines Gerichts, wo er Richter ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-13-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Haben sie auf ihren Erbteil verzichtet, müssen sie ihn entbehren, außer sie bestreiten den Verzicht mit Eid auf die Heiligen.",
+          "adressat": "rolle:kind",
+          "modalitaet": "muss",
+          "handlung": "auf den Erbteil verzichten, wenn es darauf verzichtet hat",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn sie verzichtet haben",
+          "ausnahme": "außer sie bestreiten es mit Eid",
+          "wortlaut": "Hadden se auer ire eruedelinghe dar an uorlouet, der solen se vnberen, se ne vntsekgent uppen hilighen",
+          "beleg": "lr-i-13 § 2",
+          "begriffe": [
+            "begriff:erbe",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-13-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Haben sie vor Gericht verzichtet, kann man sie dessen eher überführen, als sie sich davon freischwören können.",
+          "adressat": "rolle:kind",
+          "modalitaet": "wird",
+          "handlung": "eines vor Gericht erklärten Verzichts überführt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn der Verzicht vor Gericht erklärt wurde",
+          "ausnahme": null,
+          "wortlaut": "Vorloueden se dat auer vor gherichte, so mot men se bat des uortugen",
+          "beleg": "lr-i-13 § 2",
+          "begriffe": [
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-13-s2-r3",
+          "typ": "Rechtssatz",
+          "satz": "Der Bauermeister ist in solchen Sachen gültiger Zeuge über die Bauern in seinem Gericht, wo er Richter ist.",
+          "adressat": "rolle:bauermeister",
+          "modalitaet": "ist",
+          "handlung": "tauglicher Zeuge über die Bauern seines Gerichts",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "in seinem Gerichtsbezirk, wo er Richter ist",
+          "ausnahme": null,
+          "wortlaut": "De burmester is wal ghetüch ouer den bur binnen sinen richte",
+          "beleg": "lr-i-13 § 2",
+          "begriffe": [
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf",
+          "hinweis": "„wal“ fehlt nach Lübben im Text der Hs. und steht in der Tafel."
+        }
+      ]
     }
   ]
 }

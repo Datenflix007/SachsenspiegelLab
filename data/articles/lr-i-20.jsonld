@@ -2,36 +2,73 @@
   "@context": "../context.jsonld",
   "id": "lr-i-20",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 20,
   "zitierform": "Ldr. I 20",
   "status": "ki-entwurf",
   "ueberschrift_original": null,
   "titel_modern": {
-    "text": "Morgengabe und Rechte der Witwe",
+    "text": "Morgengabe; Rechte der Witwe an Gebäude, Gut, Gerade und Gewere",
     "provenienz": "ki-entwurf"
   },
   "beschreibung_modern": {
-    "text": "Die Morgengabe sichert die Ehefrau; ihr Umfang hängt vom Stand des Mannes ab.",
+    "text": "Ein Mann von ritterlicher Art darf seiner Frau am Morgen nach der Hochzeit ohne Zustimmung der Erben Knecht oder Magd, Zäune, Gebäude und Weidevieh als Morgengabe geben; andere nur das beste Pferd oder Vieh. Die Witwe muss Gebäude auf fremdem Grund binnen sechs Wochen nach dem Dreißigsten räumen. Bleibt sie ungeteilt mit den Kindern, behält sie ihr Recht; die Schwiegertochter geht der Mutter bei Morgengabe, Musteil und Gerade vor. Die Morgengabe behauptet die Frau mit Eid.",
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:morgengabe",
+      "begriff:musteil",
+      "begriff:gerade",
+      "begriff:gewere",
+      "begriff:eid",
+      "begriff:zeugenbeweis"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:ritterbuertiger",
+      "rolle:ehefrau",
+      "rolle:witwe",
+      "rolle:mutter",
+      "rolle:sohn",
+      "rolle:erbe"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-21",
+      "art": "inhaltlich",
+      "grund": "Leibzucht der Frau",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-22",
+      "art": "inhaltlich",
+      "grund": "Rechte der Witwe nach dem Tod des Mannes",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-24",
+      "art": "inhaltlich",
+      "grund": "Gerade",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-i-20-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. I 20 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "19",
         "zeile": 22,
@@ -50,21 +87,45 @@
       "text_ocr": "Na uornemet, wat iewelik man uan ridders art sinen wiue to morghengaue geuen moghe. Des morghens, alse he mit er to disghe gad uor etene, ane eruen lof, so magh he er gheuen enen kneght eder ene maget, de binnen eren iaren sin, tunete unde timmer unde ueltginghe ue.",
       "text_original": {
         "text": "Na uornemet, wat iewelik man uan ridders art sinen wiue to morghengaue geuen moghe. Des morghens, alse he mit er to disghe gad uor etene, ane eruen lof, so magh he er gheuen enen kneght eder ene maget, de binnen eren iaren sin, tunete unde timmer unde ueltginghe ue.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Nun hört, was jeder Mann von ritterlicher Art seiner Frau als Morgengabe geben darf. Am Morgen, wenn er mit ihr vor dem Essen zu Tisch geht, darf er ihr ohne Erlaubnis der Erben einen Knecht oder eine Magd geben, die noch unmündig sind, dazu Zäune, Gebäude und Weidevieh.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-20-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Ein Mann von ritterlicher Art darf seiner Frau am Morgen, wenn er mit ihr vor dem Essen zu Tisch geht, ohne Erlaubnis der Erben einen Knecht oder eine Magd, die noch unmündig sind, sowie Zäune, Gebäude und Weidevieh als Morgengabe geben.",
+          "adressat": "rolle:ritterbuertiger",
+          "modalitaet": "darf",
+          "handlung": "seiner Frau ohne Zustimmung der Erben eine Morgengabe geben",
+          "objekt": null,
+          "objekt_rolle": "rolle:ehefrau",
+          "bedingung": "am Morgen nach der Hochzeit",
+          "ausnahme": null,
+          "wortlaut": "ane eruen lof, so magh he er gheuen enen kneght eder ene maget, de binnen eren iaren sin, tunete unde timmer unde ueltginghe ue",
+          "beleg": "lr-i-20 § 1",
+          "begriffe": [
+            "begriff:morgengabe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-20-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. I 20 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "19",
         "zeile": 27,
@@ -83,22 +144,86 @@
       },
       "text_ocr": "Swar der urowen de stede night nis mit deme buwe alse ere man sterft, so sal se binnen ses weken na den drittegesten mit den buwe nprumen, so dat se de erden night ne wunde. Badet se dat auer to losende na der bure core ghenen, des de stede is, unde ne wil hes night, so mot se it wol grauen, wo se de erden wedder euene.",
       "text_original": {
-        "text": "Swar der urowen de stede night nis mit deme buwe alse ere man sterft, so sal se binnen ses weken na den drittegesten mit den buwe nprumen, so dat se de erden night ne wunde. Badet se dat auer to losende na der bure core ghenen, des de stede is, unde ne wil hes night, so mot se it wol grauen, wo se de erden wedder euene.",
-        "provenienz": "quelle"
+        "text": "Swar der urowen de stede night nis mit deme buwe alse ere man sterft, so sal se binnen ses weken na den drittegesten mit den buwe uprumen, so dat se de erden night ne wunde. Budet se dat auer to losende na der bure core ghenen, des de stede is, unde ne wil hes night, so mot se it wol grauen, wo se de erden wedder euene.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "de stede night nis mit deme buwe",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 19",
+          "hinweis": "Lübben Fn. 4: Taf. stat. – „mit deme buwe“ kursiv; Lübben Fn. 5: fehlt Hs."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mit den buwe nprumen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mit den buwe uprumen",
+          "beleg_druck": "Druckbild Lübben S. 19"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Badet se dat",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Budet se dat",
+          "beleg_druck": "Druckbild Lübben S. 19"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Gehört der Frau beim Tod ihres Mannes der Grund nicht, auf dem das Gebäude steht, so soll sie das Gebäude binnen sechs Wochen nach dem Dreißigsten entfernen, ohne die Erde aufzureißen. Bietet sie es aber dem Grundeigentümer zur Ablösung nach Schätzung der Bauern an und will er es nicht, so darf sie es ausgraben, sofern sie die Erde wieder einebnet.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-20-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Gehört der Frau beim Tod ihres Mannes der Grund nicht, muss sie die Gebäude binnen sechs Wochen nach dem Dreißigsten entfernen, ohne die Erde aufzureißen.",
+          "adressat": "rolle:witwe",
+          "modalitaet": "muss",
+          "handlung": "Gebäude auf fremdem Grund binnen sechs Wochen nach dem Dreißigsten räumen",
+          "objekt": "Gebäude",
+          "objekt_rolle": null,
+          "bedingung": "wenn ihr der Grund nicht gehört",
+          "ausnahme": null,
+          "wortlaut": "so sal se binnen ses weken na den drittegesten mit den buwe uprumen, so dat se de erden night ne wunde",
+          "beleg": "lr-i-20 § 2",
+          "begriffe": [],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-20-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Bietet sie dem Grundherrn die Gebäude nach Schätzung der Bauern zur Ablösung an und will er nicht, darf sie sie ausgraben, muss die Erde aber wieder einebnen.",
+          "adressat": "rolle:witwe",
+          "modalitaet": "darf",
+          "handlung": "die Gebäude ausgraben, wenn der Grundherr sie nicht ablösen will",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn der Grundherr die Ablösung ablehnt",
+          "ausnahme": null,
+          "wortlaut": "unde ne wil hes night, so mot se it wol grauen, wo se de erden wedder euene",
+          "beleg": "lr-i-20 § 2",
+          "begriffe": [],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-20-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. I 20 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "19",
         "zeile": 33,
@@ -116,22 +241,62 @@
       },
       "text_ocr": "Blift se auer mit den kindren eder mit des mannes eruen langhe wile eder corte unghetwiet mit eren gode, swen se sie den uan ene scheydet, se nimpt al ere recht in den gode dat dan is, alse set nemcn solde, do erc maL starf.",
       "text_original": {
-        "text": "Blift se auer mit den kindren eder mit des mannes eruen langhe wile eder corte unghetwiet mit eren gode, swen se sie den uan ene scheydet, se nimpt al ere recht in den gode dat dan is, alse set nemcn solde, do erc maL starf.",
-        "provenienz": "quelle"
+        "text": "Blift se auer mit den kindren eder mit des mannes eruen langhe wile eder corte unghetwiet mit eren gode, swen se sic den uan ene scheydet, se nimpt al ere recht in den gode dat dan is, alse set nemen solde, do ere man starf.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "swen se sie den",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "swen se sic den",
+          "beleg_druck": "Druckbild Lübben S. 19–20"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "alse set nemcn solde, do erc maL starf",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "alse set nemen solde, do ere man starf",
+          "beleg_druck": "Druckbild Lübben S. 19–20",
+          "hinweis": "„man“ am Zeilenende im Druck beschädigt, aber lesbar."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Bleibt sie mit den Kindern oder mit den Erben des Mannes längere oder kürzere Zeit ungeteilt in ihrem Gut, so nimmt sie, wenn sie sich dann von ihnen trennt, ihr ganzes Recht an dem dann vorhandenen Gut, so wie sie es beim Tod ihres Mannes hätte nehmen sollen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-20-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Bleibt sie mit den Kindern oder Erben des Mannes ungeteilt im Gut, nimmt sie bei der Trennung ihr ganzes Recht an dem dann vorhandenen Gut, wie sie es beim Tod des Mannes hätte nehmen sollen.",
+          "adressat": "rolle:witwe",
+          "modalitaet": "wird",
+          "handlung": "nach ungeteiltem Zusammenleben ihr volles Recht am dann vorhandenen Gut erhalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn sie längere oder kürzere Zeit ungeteilt mit Kindern oder Erben lebte",
+          "ausnahme": null,
+          "wortlaut": "se nimpt al ere recht in den gode dat dan is, alse set nemen solde, do ere man starf",
+          "beleg": "lr-i-20 § 3",
+          "begriffe": [],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-20-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Ldr. I 20 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "20",
         "zeile": 2,
@@ -149,22 +314,91 @@
       },
       "text_ocr": "Blift auer de wedewe na eres mannes dode mit eren kinderen in der kindere göde, dat ere nicht nie unghescheden uan den göde, unde neniet ir sone wif bi crci; liue, sterft ir sone, des sones wif nemet mit meren rechte eres mannes morgengane unde musdele nnde rade in eres mannes göde dan sin moder, ofte se eres mannes vnde eres snlues unbescinüdene were dar an tughen moghen.",
       "text_original": {
-        "text": "Blift auer de wedewe na eres mannes dode mit eren kinderen in der kindere göde, dat ere nicht nie unghescheden uan den göde, unde neniet ir sone wif bi crci; liue, sterft ir sone, des sones wif nemet mit meren rechte eres mannes morgengane unde musdele nnde rade in eres mannes göde dan sin moder, ofte se eres mannes vnde eres snlues unbescinüdene were dar an tughen moghen.",
-        "provenienz": "quelle"
+        "text": "Blift auer de wedewe na eres mannes dode mit eren kinderen in der kindere göde, dat ere nicht nis unghescheden uan den göde, unde nemet ir sone wif bi eren liue, sterft ir sone, des sones wif nemet mit meren rechte eres mannes morgengaue unde musdele unde rade in eres mannes göde dan sin moder, ofte se eres mannes vnde eres sulues unbeschuldene were dar an tughen moghen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dat ere nicht nie unghescheden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dat ere nicht nis unghescheden",
+          "beleg_druck": "Druckbild Lübben S. 20",
+          "hinweis": "Lübben Fn. 1: Hs. ungheschesche[den] (Silbe doppelt)."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "unde neniet ir sone wif bi crci; liue",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde nemet ir sone wif bi eren liue",
+          "beleg_druck": "Druckbild Lübben S. 20"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "morgengane unde musdele nnde rade",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "morgengaue unde musdele unde rade",
+          "beleg_druck": "Druckbild Lübben S. 20"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eres snlues unbescinüdene",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eres sulues unbeschuldene",
+          "beleg_druck": "Druckbild Lübben S. 20"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Bleibt aber die Witwe nach dem Tod ihres Mannes mit ihren Kindern im Gut der Kinder, ohne vom Gut abgeteilt zu sein, und nimmt ihr Sohn zu ihren Lebzeiten eine Frau und stirbt er dann, so nimmt die Frau des Sohnes mit besserem Recht als seine Mutter die Morgengabe ihres Mannes, das Musteil und die Gerade im Gut ihres Mannes, sofern sie die ungeteilte Gewere ihres Mannes und ihre eigene daran bezeugen kann.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-20-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Stirbt der Sohn einer Witwe, die ungeteilt mit den Kindern lebt, nimmt seine Frau die Morgengabe, das Musteil und die Gerade mit besserem Recht als seine Mutter, wenn sie die ungeteilte Gewere bezeugen kann.",
+          "adressat": "rolle:ehefrau",
+          "modalitaet": "wird",
+          "handlung": "als Schwiegertochter Morgengabe, Musteil und Gerade vor der Mutter des Mannes nehmen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn sie die ungeteilte Gewere ihres Mannes und ihre eigene bezeugen kann",
+          "ausnahme": null,
+          "wortlaut": "des sones wif nemet mit meren rechte eres mannes morgengaue unde musdele unde rade in eres mannes göde dan sin moder",
+          "beleg": "lr-i-20 § 4",
+          "begriffe": [
+            "begriff:morgengabe",
+            "begriff:musteil",
+            "begriff:gerade",
+            "begriff:gewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-20-s5",
       "typ": "Paragraph",
       "nr": 5,
       "zitierform": "Ldr. I 20 § 5",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "I",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "20",
         "zeile": 8,
@@ -182,15 +416,60 @@
       },
       "text_ocr": "Bcsterft auer de sone in der moder göde, so is de moder it nar to behaldencle mit tughen dan eres sones wedewe.",
       "text_original": {
-        "text": "Bcsterft auer de sone in der moder göde, so is de moder it nar to behaldencle mit tughen dan eres sones wedewe.",
-        "provenienz": "quelle"
+        "text": "Besterft auer de sone in der moder göde, so is de moder it nar to behaldende mit tughen dan eres sones wedewe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Bcsterft",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Besterft",
+          "beleg_druck": "Druckbild Lübben S. 20"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "behaldencle",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "behaldende",
+          "beleg_druck": "Druckbild Lübben S. 20"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Stirbt aber der Sohn im Gut der Mutter, so ist die Mutter näher daran, es mit Zeugen zu behalten, als die Witwe ihres Sohnes.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-20-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Stirbt der Sohn im Gut der Mutter, ist die Mutter näher daran, es mit Zeugen zu behalten, als die Witwe ihres Sohnes.",
+          "adressat": "rolle:mutter",
+          "modalitaet": "darf",
+          "handlung": "das Gut mit Zeugen vor der Witwe des Sohnes behaupten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn der Sohn im Gut der Mutter stirbt",
+          "ausnahme": null,
+          "wortlaut": "so is de moder it nar to behaldende mit tughen dan eres sones wedewe",
+          "beleg": "lr-i-20 § 5",
+          "begriffe": [
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-20-s6",
@@ -216,14 +495,37 @@
       "text_ocr": "Morghengaue bihalt dat wif uppen hilighen, de were auer mit tughen.",
       "text_original": {
         "text": "Morghengaue bihalt dat wif uppen hilighen, de were auer mit tughen.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Die Morgengabe behauptet die Frau mit Eid auf die Heiligen, die Gewere aber mit Zeugen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-20-s6-r1",
+          "typ": "Rechtssatz",
+          "satz": "Die Morgengabe behauptet die Frau mit Eid auf die Heiligen, die Gewere aber mit Zeugen.",
+          "adressat": "rolle:ehefrau",
+          "modalitaet": "darf",
+          "handlung": "die Morgengabe mit Eid, die Gewere mit Zeugen behaupten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Morghengaue bihalt dat wif uppen hilighen, de were auer mit tughen",
+          "beleg": "lr-i-20 § 6",
+          "begriffe": [
+            "begriff:morgengabe",
+            "begriff:eid",
+            "begriff:gewere",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-20-s7",
@@ -248,22 +550,73 @@
       },
       "text_ocr": "Dus behalt er niftele er rade na eren dode, ofte se er eren manne steift, bildeker dan des mannes moder. De moder is gast in des sones gheweren unde de sone in der moder.",
       "text_original": {
-        "text": "Dus behalt er niftele er rade na eren dode, ofte se er eren manne steift, bildeker dan des mannes moder. De moder is gast in des sones gheweren unde de sone in der moder.",
-        "provenienz": "quelle"
+        "text": "Dus behalt er niftele er rade na eren dode, ofte se er eren manne sterft, bildeker dan des mannes moder. De moder is gast in des sones gheweren unde de sone in der moder.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eren manne steift",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eren manne sterft",
+          "beleg_druck": "Druckbild Lübben S. 20"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Ebenso behält ihre Nichte ihre Gerade nach ihrem Tod, wenn sie vor ihrem Mann stirbt, mit besserem Recht als die Mutter des Mannes. Die Mutter ist Gast in der Gewere des Sohnes und der Sohn in der der Mutter.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-20-s7-r1",
+          "typ": "Rechtssatz",
+          "satz": "Stirbt eine Frau vor ihrem Mann, behält ihre Nichte ihre Gerade mit besserem Recht als die Mutter des Mannes.",
+          "adressat": "rolle:frau",
+          "modalitaet": "ist",
+          "handlung": "ihre Gerade an die Nichte vor der Mutter des Mannes fallen lassen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn die Frau vor ihrem Mann stirbt",
+          "ausnahme": null,
+          "wortlaut": "Dus behalt er niftele er rade na eren dode, ofte se er eren manne sterft, bildeker dan des mannes moder",
+          "beleg": "lr-i-20 § 7",
+          "begriffe": [
+            "begriff:gerade"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-20-s7-r2",
+          "typ": "Rechtssatz",
+          "satz": "Die Mutter ist Gast in der Gewere des Sohnes und der Sohn in der der Mutter.",
+          "adressat": "rolle:mutter",
+          "modalitaet": "ist",
+          "handlung": "Gast in der Gewere des Sohnes",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De moder is gast in des sones gheweren unde de sone in der moder",
+          "beleg": "lr-i-20 § 7",
+          "begriffe": [
+            "begriff:gewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-20-s8",
       "typ": "Paragraph",
       "nr": 8,
       "zitierform": "Ldr. I 20 § 8",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "II",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "20",
         "zeile": 14,
@@ -282,22 +635,65 @@
       },
       "text_ocr": "Alle de uan ridders art nicht ne sint, de ne moghen eren willen night gheuen to morgengaue den dat beste pert eder ve, dat se hebliet.",
       "text_original": {
-        "text": "Alle de uan ridders art nicht ne sint, de ne moghen eren willen night gheuen to morgengaue den dat beste pert eder ve, dat se hebliet.",
-        "provenienz": "quelle"
+        "text": "Alle de uan ridders art nicht ne sint, de ne moghen eren wiuen night gheuen to morgengaue den dat beste pert eder ve, dat se hebbet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eren willen night",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eren wiuen night",
+          "beleg_druck": "Druckbild Lübben S. 20",
+          "hinweis": "Im Druck eindeutig „wiuen“ (OCR las „willen“); vor „ne sint“ Blattwechsel „‖ (f. 17)“."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dat se hebliet.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dat se hebbet.",
+          "beleg_druck": "Druckbild Lübben S. 20"
+        }
+      ],
       "uebersetzung_frei": {
-        "text": "Alle, die nicht von ritterlicher Art sind, können als Morgengabe nur das beste Pferd oder Stück Vieh geben, das sie haben.",
-        "provenienz": "ki-entwurf"
+        "text": "Alle, die nicht von ritterlicher Art sind, können ihren Frauen als Morgengabe nur das beste Pferd oder Stück Vieh geben, das sie haben.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druck „eren wiuen“ (ihren Frauen); das OCR las „eren willen“."
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-20-s8-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer nicht von ritterlicher Art ist, kann seiner Frau als Morgengabe nur das beste Pferd oder Stück Vieh geben, das er hat.",
+          "adressat": "rolle:ehemann",
+          "modalitaet": "darf_nicht",
+          "handlung": "als Nicht-Ritterbürtiger mehr als das beste Pferd oder Vieh als Morgengabe geben",
+          "objekt": null,
+          "objekt_rolle": "rolle:ehefrau",
+          "bedingung": "wenn er nicht von ritterlicher Art ist",
+          "ausnahme": null,
+          "wortlaut": "de ne moghen eren wiuen night gheuen to morgengaue den dat beste pert eder ve",
+          "beleg": "lr-i-20 § 8",
+          "begriffe": [
+            "begriff:morgengabe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-20-s9",
       "typ": "Paragraph",
       "nr": 9,
       "zitierform": "Ldr. I 20 § 9",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "III",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "20",
         "zeile": 17,
@@ -316,14 +712,35 @@
       "text_ocr": "Morgengaue behalt en wif uppen hiligen ane tuch.",
       "text_original": {
         "text": "Morgengaue behalt en wif uppen hiligen ane tuch.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Die Morgengabe behauptet eine Frau mit Eid auf die Heiligen, ohne Zeugen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-20-s9-r1",
+          "typ": "Rechtssatz",
+          "satz": "Die Morgengabe behauptet eine Frau mit Eid auf die Heiligen, ohne Zeugen.",
+          "adressat": "rolle:ehefrau",
+          "modalitaet": "darf",
+          "handlung": "die Morgengabe mit Eid ohne Zeugen behaupten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Morgengaue behalt en wif uppen hiligen ane tuch",
+          "beleg": "lr-i-20 § 9",
+          "begriffe": [
+            "begriff:morgengabe",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

@@ -147,7 +147,7 @@
   kategorie: verfahren
   sparql: |
     SELECT DISTINCT ?artikel WHERE {
-      ?rs ssp:betrifftBegriff begriff:eid ; ssp:belegtIn/ssp:teilVon ?artikel .
+      ?rs ssp:betrifftBegriff begriff:eid ; ssp:objektRolle rolle:frau ; ssp:belegtIn/ssp:teilVon ?artikel .
     }
   erwartet: [lr-i-47]
   kern: [selbst]
@@ -170,7 +170,8 @@
   kategorie: pflicht
   sparql: |
     SELECT DISTINCT ?artikel WHERE {
-      ?rs ssp:betrifftBegriff begriff:gewaehrschaft ; ssp:modalitaet ssp:muss ; ssp:belegtIn/ssp:teilVon ?artikel .
+      ?rs ssp:betrifftBegriff begriff:gewaehrschaft ; ssp:modalitaet ssp:muss ; ssp:objektRolle rolle:frau ;
+          ssp:belegtIn/ssp:teilVon ?artikel .
     }
   erwartet: [lr-i-47]
   kern: [Vormund]
@@ -193,7 +194,7 @@
   kategorie: ausnahme
   sparql: |
     SELECT DISTINCT ?artikel WHERE {
-      ?rs ssp:betrifftBegriff begriff:busse-wergeld ; ssp:belegtIn/ssp:teilVon ?artikel .
+      ?rs ssp:betrifftBegriff begriff:busse-wergeld , begriff:vormundschaft ; ssp:belegtIn/ssp:teilVon ?artikel .
     }
   erwartet: [lr-i-42]
   kern: [sechzig]
@@ -229,7 +230,7 @@
     SELECT DISTINCT ?artikel WHERE {
       ?rs ssp:adressat rolle:ehefrau ; ssp:betrifftBegriff begriff:gerade ; ssp:belegtIn/ssp:teilVon ?artikel .
     }
-  erwartet: [lr-i-31]
+  erwartet: [lr-i-20, lr-i-31]  # I 20 § 7: Gerade an die Nichte
   kern: [Gerade]
   im_pilot: true
 
@@ -313,7 +314,7 @@
       ?rs ssp:adressat ?a ; ssp:belegtIn/ssp:teilVon ?artikel .
       ?a skos:broader* rolle:frau .
     }
-  erwartet: [lr-i-31, lr-i-41, lr-i-45, lr-i-46, lr-i-47]
+  erwartet: [lr-i-5, lr-i-11, lr-i-17, lr-i-20, lr-i-31, lr-i-41, lr-i-45, lr-i-46, lr-i-47]  # wächst mit jeder vertieften Tranche
   kern: [Vormund]
   im_pilot: true
 
@@ -382,4 +383,74 @@
     }
   erwartet: []
   kern: []
+  im_pilot: true
+
+# --- Tranche 2 (Ldr. I 11–20, vertieft) ---
+
+- id: cq-33
+  frage: "Was darf ein Mann von ritterlicher Art seiner Frau als Morgengabe geben?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:ritterbuertiger ; ssp:modalitaet ssp:darf ; ssp:betrifftBegriff begriff:morgengabe ;
+          ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-20]
+  kern: [Knecht, Magd, Zäune, Vieh]
+  im_pilot: true
+
+- id: cq-34
+  frage: "Wer erbt, wenn ein Mann ohne Kinder stirbt und sein Vater schon tot ist?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:mutter ; ssp:betrifftBegriff begriff:erbe ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-17]
+  kern: [Mutter, Bruder]
+  im_pilot: true
+
+- id: cq-35
+  frage: "Welche Rechte behielten die Sachsen gegen den Willen Karls?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:sachse ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-18]
+  kern: [Unschuld, Urteil]
+  im_pilot: true
+
+- id: cq-36
+  frage: "Können Schwaben von der weiblichen Seite erben?"
+  kategorie: verbot
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:schwabe ; ssp:modalitaet ssp:darf_nicht ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-17]
+  kern: [Missetat]
+  im_pilot: true
+
+- id: cq-37
+  frage: "Was muss ein Vater seinen Kindern nach dem Tod der Mutter herausgeben?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:vater ; ssp:modalitaet ssp:muss ; ssp:betrifftBegriff begriff:vormundschaft ;
+          ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-11]
+  kern: [Gut, Mutter]
+  im_pilot: true
+
+- id: cq-38
+  frage: "Muss ein Bruder den Schaden mittragen, wenn sein Bruder das gemeinsame Gut verspielt?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:gemeinschaftsgut ; ssp:modalitaet ssp:muss ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-12]
+  kern: [allein]
   im_pilot: true

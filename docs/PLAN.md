@@ -44,6 +44,26 @@ die ursprüngliche Analyse und Planung (Entscheidungen aus Abschnitt 9 siehe 0.2
   Qwen3 4B (2,26 GB, Denkmodus per `enable_thinking: false` aus), Ministral 3 3B (1,93 GB) und Qwen3 1.7B (0,97 GB) als
   leichte Variante. Temperatur 0,1, top_p 0,9, max. 400 Tokens.
 
+### 0.5 Stand nach dem Ausbau (2026-11-28, Auftrag „alle Artikel“)
+
+- **Basisstufe für alle 313 Artikel** (`stufe: "basis"`): OCR-Text unverändert, ältere Korrekturvorschläge nur als
+  „unsicher“, Übersetzung, Titel und Beschreibung (KI-Entwurf). Über „Fragen“ auffindbar (1070 Chunks, Recall 1,0 über die
+  Positiv-CQs). Die Artikelansicht zeigt bei Basisartikeln weiter den bisherigen Text.
+- **Vertiefung** (`stufe: "vertieft"`) in Tranchen. Ablauf je Tranche:
+  1. `python scripts/ocr/crop_sections.py <ids…>` – Ausschnitte je § aus dem Lübben-Druck (`.cache/ocr/`; Seitenbilder
+     aus dem PDF des Digitalisats, `.cache/luebben/lubben.pdf`), `… --fn <blätter…>` für die Fußnoten (Lesarten der Hs.),
+     `python scripts/ocr/sheet.py <präfix> 2600 <ausschnitte…>` setzt sie zu Prüftafeln zusammen
+  2. Prüfprotokoll `data/source/ocr-review/<tranche>.json` schreiben → `node scripts/ocr/apply-review.mjs <protokoll>`
+  3. neue Rollen/Begriffe `data/source/vertiefung/konzepte-<tranche>.json` → `node scripts/kg/add-concepts.mjs <liste>`
+  4. Rechtssätze, Titel, Beschreibung, Querverweise `data/source/vertiefung/<tranche>.json`
+     → `node scripts/kg/apply-vertiefung.mjs <spec>` (setzt „vertieft“ erst, wenn alle §§ am Druck geprüft sind; prüft Wortlaut-Anker)
+  5. `npm run build`, CQs ergänzen (zu weit gewordene SPARQL-Abfragen älterer CQs schärfen), `npm run check`, commit, push
+- Tranchen: **t1 = Ldr. I 4–10** (44 Rechtssätze), **t2 = Ldr. I 11–20** (48 Rechtssätze, 14 neue Konzepte, CQ 33–38).
+  Vertieft sind damit Ldr. I 1–20, 31, 41–47 (Pilot) – offen: I 21–30, 32–40, 48–71, Bücher II/III, Lehnrecht. Details in der lokalen `TODO.md`.
+- Antworten großer Modelle (gemma3:12b, Stil „erklärend“): Zitatprüfung toleriert Beugung bei Begriffszitaten; Begriffsverweise
+  ohne mitgelieferte Erklärung werden nur markiert. Ergebnis: 30 von 32 Antworten gültig belegt, alle Ablehnungen korrekt
+  (`docs/pilot/eval-gemma3-12b.md`).
+
 ### 0.4 Nächste Schritte (nach Freigabe)
 
 1. Prüfung der Pilotdaten durch den Projektinhaber (`geprüft` setzen; Liste der offenen Punkte im Bericht).
