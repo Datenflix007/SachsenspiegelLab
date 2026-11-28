@@ -223,3 +223,132 @@ Modi: **zusammenführen** (bei gleicher `id` gewinnt das neuere `updatedAt`) ode
 
 Wie Annotationen, aber nur lesbar und mit `label`/`title`. Derzeit: die sieben Heerschilde auf S. 16 (Bl. 4v)
 nach dem Tafelbild „Die Heerschilde in der Dresdner Bilderhandschrift“.
+
+---
+
+## Wissensgraph
+
+Ausgewertete Artikel liegen je Datei unter `data/articles/<id>.jsonld` und sind für ihre §§ die **Quelle der Wahrheit**:
+`build-data.mjs` übernimmt von dort Originaltext und Übersetzung in `transcriptions.json` (die Zeilenschätzung der übrigen §§
+bleibt unverändert). Ein Massenlauf ist bewusst nur mit `migrate-articles.mjs --alle` möglich.
+
+```
+data/articles/<id>.jsonld     Artikel (JSON-LD, Kontext data/context.jsonld)
+data/concepts.jsonld          Rollen und Rechtsbegriffe (SKOS), DRW-Links nur nach Abruf geprüft
+data/ontology.ttl             Klassen und Relationen (ssp:)
+data/shapes.ttl               SHACL-Shapes
+data/schema/*.schema.json     JSON-Schema (Draft 2020-12)
+data/cq.yaml                  Competency Questions (SPARQL + erwartete Artikel)
+data/source/luebben-hocr-index.json   Fundstellen bei Lübben (Seite, Zeile, Blatt) aus dem hOCR
+build/                        erzeugt: graph.ttl, graph.jsonld, kg.json, search-index.json, embeddings.bin, manifest.json
+```
+
+### Provenienz
+
+Jedes Deutungsfeld ist ein Objekt `{ "text": …, "provenienz": "quelle" | "ki-entwurf" | "geprüft", "geprueft_am"?: "YYYY-MM-DD", "hinweis"? }`;
+Listen (`rollen`, `begriffe`) tragen `{ "ids": […], "provenienz": … }`, Rechtssätze, OCR-Hinweise und Querverweise je Eintrag
+ein Feld `provenienz`. `status` des Artikels ist aggregiert (nur `geprüft`, wenn alle Felder `quelle` oder `geprüft` sind)
+und wird vom Validator nachgerechnet. **`geprüft` setzt nur der Projektinhaber.** Ändert sich ein geprüftes Feld, verlangt
+der Validator ein neues `geprueft_am`.
+
+### Artikel
+
+| Feld | Bedeutung |
+|---|---|
+| `id`, `buch`, `artikel` | Randzählung, wie Lübben sie druckt (= IDs der App) |
+| `zitierform` | `Ldr. I 45`, `Lnr. 26`, `Ldr. Vorr.` |
+| `titel_modern`, `beschreibung_modern` | juristisch formulierter Titel, 2–4 Sätze Beschreibung |
+| `rollen`, `begriffe` | Verweise auf `data/concepts.jsonld` (`rolle:witwe`, `begriff:gewere`) |
+| `querverweise[]` | `{ ziel, art: inhaltlich|parallel|ausdruecklich|gegensatz, grund, provenienz }` |
+| `paragraphen[]` | siehe unten |
+
+### Paragraph
+
+| Feld | Bedeutung |
+|---|---|
+| `id`, `nr`, `zitierform` | `lr-i-45-s1`, 1, `Ldr. I 45 § 1` |
+| `luebben` | `{ seite, zeile, bis_seite, bis_zeile, blatt, bild, methode }` – Zeile ohne Kolumnentitel; `bild` = Seite im Digitalisat |
+| `kapitel_oldenburg` | Kapitelzahl der Oldenburger Hs., die Lübben vor dem Abschnitt druckt |
+| `handschrift` | Seiten der Dresdner Hs. (geschätzt, wie bisher) |
+| `text_ocr` | Lübben-OCR nach rein technischer Bereinigung (Fußnotenzeichen, Silbentrennung) |
+| `text_original` | `text_ocr` + alle Hinweise `korrigiert`/`apparat` (der Validator rechnet das nach) |
+| `ocr_hinweise[]` | `{ art, ocr, lesung, beleg_druck, hinweis, provenienz }` |
+| `uebersetzung_frei` | freie Übertragung ins heutige Deutsch |
+| `rechtssaetze[]` | atomare Normen, siehe unten |
+
+`art` der OCR-Hinweise: `korrigiert` (eindeutiger Lesefehler, am Druckbild belegt), `unsicher` (nicht korrigiert, nur markiert),
+`apparat` (Kapitelzahl, Blattangabe oder Fußnotentext, der ins OCR geraten ist – entfernt), `fussnote` (Lübbens Lesarten der Hs.,
+Text unverändert), `zeichen` (z. B. OCR „ü“ = Druck „ů“).
+
+### Rechtssatz
+
+```json
+{ "id": "lr-i-45-s1-r4", "typ": "Rechtssatz",
+  "satz": "Nach dem Tod des Mannes muss der nächste ebenbürtige Schwertmage der Frau ihr Vormund sein, nicht der Schwertmage des Mannes.",
+  "adressat": "rolle:schwertmage", "modalitaet": "muss", "handlung": "Vormund der Witwe sein …",
+  "objekt": null, "objekt_rolle": "rolle:witwe",
+  "bedingung": "nach dem Tod des Ehemanns; …", "ausnahme": "nicht der Schwertmage des Mannes",
+  "wortlaut": "dor dat mot ir uoremunde sin ere neste euenbordighe swertmach, unde nicht eres mannes",
+  "beleg": "lr-i-45 § 1", "begriffe": ["begriff:vormundschaft", "begriff:ebenbuertigkeit"], "provenienz": "ki-entwurf" }
+```
+
+`modalitaet`: `darf` (Erlaubnis), `muss` (Pflicht), `darf_nicht` (Verbot/Nicht-Können), `ist` (Stellung), `wird` (Rechtsfolge).
+**`wortlaut` muss wörtlich in `text_original` des belegten § stehen** – sonst scheitert der Build.
+
+### RDF
+
+`build/graph.ttl` enthält zusätzlich abgeleitete Tripel: `ssp:teilVon` (§ → Artikel), `ssp:belegtIn` (Rechtssatz → §),
+`ssp:betrifftRolle`/`ssp:betrifftBegriff`, `ssp:verweistAuf`, Typen der Hilfsknoten (`ssp:Feld`, `ssp:Fundstelle` …).
+Beispiel-SPARQL siehe `data/cq.yaml`.
+
+### Suchindex (`build/search-index.json`, `build/embeddings.bin`)
+
+Ein Chunk je § und je Rechtssatz: `{ id, typ, sectionId, articleId, zitierform, text, tags, roles, modalitaet, lex }`.
+`text` wird mit `passage: ` eingebettet (Fragen mit `query: `), Modell und Quantisierung stehen in `manifest.json → embedding`;
+die Fragen-Seite nutzt **dasselbe** Modell. `embeddings.bin` = Int8 (`round(v·127)`), Zeile für Zeile in Chunk-Reihenfolge.
+
+---
+
+## Kuration der Handschriften-Markierungen (`data/kuration/<artikel-id>.json`)
+
+W3C-Web-Annotation-Seite (`"type": "AnnotationPage"`). Automatisch erzeugte Markierungen (aus `line-regions.json` +
+`textRegions` + Satzzuordnung) bleiben unverändert; die Datei überschreibt sie **je Paragraph**:
+
+```json
+{
+  "@context": ["http://www.w3.org/ns/anno.jsonld", { "ssl": "…/ontology#", … }],
+  "type": "AnnotationPage", "artikel": "lr-i-1",
+  "paragraphen": {
+    "lr-i-1-s1": { "kuratiert": true,
+                   "seiten": { "werte": [15], "status": "bestätigt", "bearbeiter": "…", "datum": "2026-11-28" },
+                   "textRegions": [
+                     { "pageNumber": 15, "line": 7, "from": 0, "to": 42 },
+                     { "pageNumber": 15, "line": 8, "from": 42, "to": 84 }
+                   ] }
+  },
+  "items": [{
+    "id": "auto:lr-i-1-s1:p15:s1:1", "type": "Annotation", "motivation": "identifying",
+    "target": { "type": "SpecificResource",
+                "source": { "id": "https://iiif.slub-dresden.de/iiif/2/272362328/canvas/PHYS_0015", "type": "Canvas" },
+                "selector": { "type": "FragmentSelector", "conformsTo": "http://www.w3.org/TR/media-frags/", "value": "xywh=534,182,336,25" } },
+    "bild": { "id": "<IIIF-Image-Service>", "width": 1000, "height": 1317 },
+    "artikel": "lr-i-1", "paragraph": "lr-i-1-s1", "seite": 15, "satz": 1, "satzText": "Dem Papst ist das geistliche …",
+    "provenienz": "kuratiert", "basiertAuf": "auto:lr-i-1-s1:p15:s1:1",
+    "creator": { "type": "Person", "name": "…" }, "modified": "…"
+  }]
+}
+```
+
+- Koordinaten in Pixeln der Bildressource in voller Auflösung (`info.json` width/height; bei der SLUB = Canvas-Maße).
+- `kuratiert: true` → `items` enthält die **vollständige** Markierungsmenge des Paragraphen (unveränderte mit
+  `provenienz: "automatisch"`); ohne Eintrag gelten die automatischen Markierungen.
+- `satz` = Index der Satzzuordnung Übertragung ↔ Original (`js/components/sentences.js`), `satzText` dient als Kontrolle.
+- `provenienz`: `automatisch` (Claude) → `kuratiert` (manuell) → `bestätigt`.
+- `textRegions` ist optional und überschreibt nur die automatische Zeichen-/Zeilenzuordnung des angegebenen
+  Paragraphen. Jeder Eintrag `{ pageNumber, line, from, to }` verweist auf eine erkannte Zeile und einen
+  exklusiven Zeichenbereich in `plainText`. Die Grenzen werden im lokalen Kurationseditor graphemweise bewegt;
+  sie müssen geordnet, überlappungsfrei und innerhalb des Editionstextes liegen. Diese visuelle Zuordnung ist
+  keine diplomatische Transkription der Dresdner Handschrift.
+- `build-data.mjs` übernimmt kuratierte Paragraphen als `transcriptions[].curation = { status, marks: [{ page, satz, rect }] }`
+  (rect in Seitenanteilen), `textRegions` als `transcriptions[].textRegions` mit
+  `textRegionsStatus: "kuratiert"` und bestätigte/korrigierte Seiten als `pages`/`pageMapping`.

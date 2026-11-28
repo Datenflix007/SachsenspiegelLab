@@ -1,0 +1,312 @@
+{
+  "@context": "../context.jsonld",
+  "id": "lr-i-34",
+  "typ": "Artikel",
+  "stufe": "vertieft",
+  "buch": "lr-i",
+  "artikel": 34,
+  "zitierform": "Ldr. I 34",
+  "status": "ki-entwurf",
+  "ueberschrift_original": null,
+  "titel_modern": {
+    "text": "Veräußerung von Eigen: Erbenzustimmung, Lehnsauftragung, Weigerung des Richters",
+    "provenienz": "ki-entwurf"
+  },
+  "beschreibung_modern": {
+    "text": "Ein Mann darf sein Eigen ohne Erlaubnis des Richters mit Zustimmung der Erben weggeben, wenn er eine halbe Hufe und eine Hofstätte behält. Gibt jemand sein Eigen weg und empfängt es als Lehen zurück, nützt das dem Herrn erst, wenn dieser es Jahr und Tag in lediger Gewere hatte. Verweigert der Richter die Auflassung zu Unrecht, kann sie vor dem König erfolgen, wenn er nach Sachsen kommt.",
+    "provenienz": "ki-entwurf"
+  },
+  "begriffe": {
+    "ids": [
+      "begriff:eigen",
+      "begriff:auflassung",
+      "begriff:lehen",
+      "begriff:gewere",
+      "begriff:zeugenbeweis"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "rollen": {
+    "ids": [
+      "rolle:mann",
+      "rolle:erbe",
+      "rolle:richter",
+      "rolle:lehnsherr",
+      "rolle:koenig",
+      "rolle:veraeusserer"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "querverweise": [
+    {
+      "ziel": "lr-i-52",
+      "art": "inhaltlich",
+      "grund": "Zustimmung der Erben zur Veräußerung",
+      "provenienz": "ki-entwurf"
+    }
+  ],
+  "paragraphen": [
+    {
+      "id": "lr-i-34-s1",
+      "typ": "Paragraph",
+      "nr": 1,
+      "zitierform": "Ldr. I 34 § 1",
+      "kapitel_oldenburg": {
+        "text": "II",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "24",
+        "zeile": 26,
+        "bis_seite": "24",
+        "bis_zeile": 29,
+        "blatt": 54,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n53/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          32
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Ane des richters orlof mot en man sin eghen wTol uorgheuen in eruengelof, erste hes behalde ene halue houe unde ene wort, dar men enen waghen uppe wenden moghe; dar af sal he den richtere sines rechtes pleghen.",
+      "text_original": {
+        "text": "Ane des richters orlof mot en man sin eghen wol uorgheuen in eruengelof, erste hes behalde ene halue houe unde ene wort, dar men enen waghen uppe wenden moghe; dar af sal he den richtere sines rechtes pleghen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sin eghen wTol",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sin eghen wol",
+          "beleg_druck": "Druckbild Lübben S. 24"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Ohne Erlaubnis des Richters darf ein Mann sein Eigen mit Zustimmung der Erben weggeben, sofern er eine halbe Hufe behält und eine Hofstätte, auf der man einen Wagen wenden kann; davon soll er dem Richter seine Rechte leisten.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-34-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Ohne Erlaubnis des Richters darf ein Mann sein Eigen mit Zustimmung der Erben weggeben, sofern er eine halbe Hufe und eine Hofstätte behält, auf der man einen Wagen wenden kann.",
+          "adressat": "rolle:veraeusserer",
+          "modalitaet": "darf",
+          "handlung": "sein Eigen ohne Erlaubnis des Richters mit Zustimmung der Erben weggeben",
+          "objekt": "Eigen",
+          "objekt_rolle": null,
+          "bedingung": "mit Zustimmung der Erben, wenn er eine halbe Hufe und eine Hofstätte behält",
+          "ausnahme": null,
+          "wortlaut": "Ane des richters orlof mot en man sin eghen wol uorgheuen in eruengelof",
+          "beleg": "lr-i-34 § 1",
+          "begriffe": [
+            "begriff:eigen",
+            "begriff:auflassung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-34-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Von dem Behaltenen soll er dem Richter seine Rechte leisten.",
+          "adressat": "rolle:veraeusserer",
+          "modalitaet": "muss",
+          "handlung": "dem Richter von dem Behaltenen seine Rechte leisten",
+          "objekt": null,
+          "objekt_rolle": "rolle:richter",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "dar af sal he den richtere sines rechtes pleghen",
+          "beleg": "lr-i-34 § 1",
+          "begriffe": [],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    },
+    {
+      "id": "lr-i-34-s2",
+      "typ": "Paragraph",
+      "nr": 2,
+      "zitierform": "Ldr. I 34 § 2",
+      "kapitel_oldenburg": {
+        "text": "III",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "24",
+        "zeile": 29,
+        "bis_seite": "24",
+        "bis_zeile": 34,
+        "blatt": 54,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n53/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          33
+        ],
+        "zuordnung": "claude-visual"
+      },
+      "text_ocr": "Swelich man sin eghen gift unde dat weder to lene eutfeyt, den herren ne helpt de gaue nicht, he ne behalde dat göth in ledichliken weren iar unde dach. Sint mach het sekerliken ghenen weder laten eder lenen, so dat be noch sin erue nin eghen dar an bereden ne magh.",
+      "text_original": {
+        "text": "Swelich man sin eghen gift unde dat weder to lene entfeyt, den herren ne helpt de gaue nicht, he ne behalde dat göth in ledichliken weren iar unde dach. Sint mach het sekerliken ghenen weder laten eder lenen, so dat he noch sin erue nin eghen dar an bereden ne magh.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "to lene eutfeyt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "to lene entfeyt",
+          "beleg_druck": "Druckbild Lübben S. 24"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "so dat be noch",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "so dat he noch",
+          "beleg_druck": "Druckbild Lübben S. 24"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Wer sein Eigen weggibt und es als Lehen zurückempfängt, dem Herrn nützt die Gabe nichts, solange er das Gut nicht Jahr und Tag in lediger Gewere gehabt hat. Danach kann er es ihm sicher zurück auflassen oder verleihen, so dass weder der Geber noch sein Erbe ein Eigen daran nachweisen kann.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-34-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Gibt jemand sein Eigen weg und empfängt es als Lehen zurück, nützt die Gabe dem Herrn nichts, solange er das Gut nicht Jahr und Tag in lediger Gewere hatte; danach kann er es sicher zurück auflassen oder verleihen.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf",
+          "handlung": "das ihm aufgetragene Eigen erst nach Jahr und Tag lediger Gewere sicher zurückverleihen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "nach Jahr und Tag in lediger Gewere",
+          "ausnahme": null,
+          "wortlaut": "den herren ne helpt de gaue nicht, he ne behalde dat göth in ledichliken weren iar unde dach",
+          "beleg": "lr-i-34 § 2",
+          "begriffe": [
+            "begriff:eigen",
+            "begriff:lehen",
+            "begriff:gewere",
+            "begriff:auflassung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    },
+    {
+      "id": "lr-i-34-s3",
+      "typ": "Paragraph",
+      "nr": 3,
+      "zitierform": "Ldr. I 34 § 3",
+      "kapitel_oldenburg": {
+        "text": "IIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "24",
+        "zeile": 34,
+        "bis_seite": "25",
+        "bis_zeile": 3,
+        "blatt": 54,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n53/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          33
+        ],
+        "zuordnung": "claude-visual"
+      },
+      "text_ocr": "Erret de richtere mit vnrechte, dat de man sin eghen nicht gheuen ne mot, alse de coningh c a a i k e e e i uppe sassesche art cumpt, uor eme mot liet wol gheuen, alse het uor deme richtere solde, erste men des tuch hebbe, dat des de richtere to unrechte weygLeret hebbe.",
+      "text_original": {
+        "text": "Erret de richtere mit vnrechte, dat de man sin eghen nicht gheuen ne mot, alse de coningh uppe sassesche art cumpt, uor eme mot het wol gheuen, alse het uor deme richtere solde, erste men des tuch hebbe, dat des de richtere to unrechte weygheret hebbe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "alse de coningh c a a i k e e e i uppe sassesche",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "alse de coningh uppe sassesche",
+          "beleg_druck": "Druckbild Lübben S. 24",
+          "hinweis": "Im Druck „sin eghen ‖ (f. 22b) nicht gheuen“; die Zeichenfolge im OCR stammt aus dem Seitenwechsel."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mot liet wol",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mot het wol",
+          "beleg_druck": "Druckbild Lübben S. 24"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "het uor deme richtere",
+          "provenienz": "ki-entwurf",
+          "art": "unsicher",
+          "lesung": "het uor deme richtere?",
+          "beleg_druck": "Druckbild Lübben S. 24",
+          "hinweis": "Im Druck steht „nor“ (beschädigte Type oder Druckfehler für „uor“)."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "weygLeret",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "weygheret",
+          "beleg_druck": "Druckbild Lübben S. 24"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Verwehrt der Richter einem Mann zu Unrecht, sein Eigen zu vergeben, so darf er es, wenn der König in das sächsische Land kommt, vor diesem vergeben, so wie er es vor dem Richter hätte tun sollen, sofern man Zeugnis dafür hat, dass der Richter es zu Unrecht verweigert hat.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-34-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Verwehrt der Richter einem Mann zu Unrecht, sein Eigen zu vergeben, darf er es vor dem König vergeben, wenn dieser nach Sachsen kommt, sofern bezeugt ist, dass der Richter es zu Unrecht verweigert hat.",
+          "adressat": "rolle:veraeusserer",
+          "modalitaet": "darf",
+          "handlung": "sein Eigen vor dem König vergeben, wenn der Richter es zu Unrecht verweigert hat",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn der König in sächsisches Land kommt und die unrechte Weigerung bezeugt ist",
+          "ausnahme": null,
+          "wortlaut": "uor eme mot het wol gheuen, alse het uor deme richtere solde",
+          "beleg": "lr-i-34 § 3",
+          "begriffe": [
+            "begriff:eigen",
+            "begriff:auflassung",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    }
+  ]
+}

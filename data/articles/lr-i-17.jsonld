@@ -1,0 +1,361 @@
+{
+  "@context": "../context.jsonld",
+  "id": "lr-i-17",
+  "typ": "Artikel",
+  "stufe": "vertieft",
+  "buch": "lr-i",
+  "artikel": 17,
+  "zitierform": "Ldr. I 17",
+  "status": "ki-entwurf",
+  "ueberschrift_original": null,
+  "titel_modern": {
+    "text": "Erbfolge: Eltern, Söhne vor Töchtern, Ganerben, Ebenbürtigkeit; Schwaben",
+    "provenienz": "ki-entwurf"
+  },
+  "beschreibung_modern": {
+    "text": "Stirbt ein Mann kinderlos, erbt sein Vater, sonst die Mutter vor dem Bruder. Das Erbe von Eltern und Geschwistern nimmt der Sohn vor der Tochter. Jenseits der Geschwister teilen gleich nahe Verwandte (Ganerben) gleich, Männer wie Frauen. Kinder von Sohn und Tochter gehen Eltern und Geschwistern vor. Nur Ebenbürtige erben. Schwaben erben nicht von der weiblichen Seite.",
+    "provenienz": "ki-entwurf"
+  },
+  "begriffe": {
+    "ids": [
+      "begriff:erbe",
+      "begriff:ganerben",
+      "begriff:ebenbuertigkeit",
+      "begriff:sippe"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "rollen": {
+    "ids": [
+      "rolle:vater",
+      "rolle:mutter",
+      "rolle:sohn",
+      "rolle:tochter",
+      "rolle:bruder",
+      "rolle:enkel",
+      "rolle:schwabe",
+      "rolle:erbe"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "querverweise": [
+    {
+      "ziel": "lr-i-3",
+      "art": "inhaltlich",
+      "grund": "Verwandtschaftsgrade",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-5",
+      "art": "inhaltlich",
+      "grund": "Eintrittsrecht der Enkel",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-18",
+      "art": "inhaltlich",
+      "grund": "Schwäbisches Recht wegen der Frauen",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-19",
+      "art": "inhaltlich",
+      "grund": "Erbrecht der Schwaben",
+      "provenienz": "ki-entwurf"
+    }
+  ],
+  "paragraphen": [
+    {
+      "id": "lr-i-17-s1",
+      "typ": "Paragraph",
+      "nr": 1,
+      "zitierform": "Ldr. I 17 § 1",
+      "kapitel_oldenburg": {
+        "text": "XX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXI, XXII"
+      },
+      "luebben": {
+        "seite": "18",
+        "zeile": 20,
+        "bis_seite": "18",
+        "bis_zeile": 32,
+        "blatt": 44,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n43/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          24
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Streft de man ane kint, sin uader nimpt sin erue; ne hebbet he c/es uader nicht, it nimpt sin moder mit beteren rechte dan sin broder. Vader unde moder, suster unde broder erue nimpt de sone unde nicht de dochter, it ne si, dat dar nin sone ne si, so nimpt it de dogter. Swen auer eu erue vorsusteret unde uorbroderet, alle de sie like na to der sibbe stippen raoghen, de nemet liken de! dar an, it si man eder wif; desse betet de sassen gan eruen. Doch nimpt sones unde dochter kint erue uor uader unde moder, uor broder vnde uor suster, dor dat it ne geyt nicht ut den bosmen, de wile de euenbordigbe sone dar is. Swe so den anderen euenbordich nicht nis, de ne mach sin erue nicht nemen.",
+      "text_original": {
+        "text": "Streft de man ane kint, sin uader nimpt sin erue; ne hebbet he des uader nicht, it nimpt sin moder mit beteren rechte dan sin broder. Vader unde moder, suster unde broder erue nimpt de sone unde nicht de dochter, it ne si, dat dar nin sone ne si, so nimpt it de dogter. Swen auer en erue vorsusteret unde uorbroderet, alle de sic like na to der sibbe stippen moghen, de nemet liken del dar an, it si man eder wif; desse hetet de sassen gan eruen. Doch nimpt sones unde dochter kint erue uor uader unde moder, uor broder vnde uor suster, dor dat it ne geyt nicht ut den bosmen, de wile de euenbordighe sone dar is. Swe so den anderen euenbordich nicht nis, de ne mach sin erue nicht nemen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "he c/es uader",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he des uader",
+          "beleg_druck": "Druckbild Lübben S. 18",
+          "hinweis": "„hebbet he d“ kursiv; Lübben Fn. 2: ‚hebbet he d‘ fehlt Hs.; zwischen ‚ne‘ und ‚es‘ ist eine Rasur."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Swen auer eu erue",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Swen auer en erue",
+          "beleg_druck": "Druckbild Lübben S. 18"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "alle de sie like na to der sibbe stippen raoghen, de nemet liken de! dar an",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "alle de sic like na to der sibbe stippen moghen, de nemet liken del dar an",
+          "beleg_druck": "Druckbild Lübben S. 18"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "desse betet de sassen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "desse hetet de sassen",
+          "beleg_druck": "Druckbild Lübben S. 18"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "erue uor uader",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 18",
+          "hinweis": "Lübben Fn. 3: Hs. uor der uader."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "euenbordigbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "euenbordighe",
+          "beleg_druck": "Druckbild Lübben S. 18",
+          "hinweis": "Im Druck „euenbordi- ‖ (f. 15) ghe“ (Blattwechsel der Hs.)."
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Stirbt ein Mann ohne Kind, so nimmt sein Vater sein Erbe; hat er keinen Vater mehr, so nimmt es seine Mutter mit besserem Recht als sein Bruder. Das Erbe von Vater und Mutter, Schwester und Bruder nimmt der Sohn und nicht die Tochter, es sei denn, es ist kein Sohn da; dann nimmt es die Tochter. Geht das Erbe aber über Brüder und Schwestern hinaus, so nehmen alle, die gleich nahe verwandt sind, den gleichen Teil, ob Mann oder Frau; diese nennen die Sachsen Ganerben. Doch nimmt das Kind des Sohnes oder der Tochter das Erbe vor Vater und Mutter, vor Bruder und Schwester, weil es nicht aus der direkten Linie herausgeht, solange ein ebenbürtiger Sohn da ist. Wer dem anderen nicht ebenbürtig ist, kann dessen Erbe nicht nehmen.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-17-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Stirbt ein Mann ohne Kind, nimmt sein Vater sein Erbe.",
+          "adressat": "rolle:vater",
+          "modalitaet": "wird",
+          "handlung": "das Erbe des kinderlos verstorbenen Sohnes nehmen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn der Verstorbene kein Kind hat",
+          "ausnahme": null,
+          "wortlaut": "Streft de man ane kint, sin uader nimpt sin erue",
+          "beleg": "lr-i-17 § 1",
+          "begriffe": [
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-17-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Lebt der Vater nicht mehr, nimmt die Mutter das Erbe mit besserem Recht als der Bruder des Verstorbenen.",
+          "adressat": "rolle:mutter",
+          "modalitaet": "wird",
+          "handlung": "das Erbe des kinderlosen Sohnes vor dessen Bruder nehmen, wenn kein Vater lebt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn der Vater nicht mehr lebt",
+          "ausnahme": null,
+          "wortlaut": "it nimpt sin moder mit beteren rechte dan sin broder",
+          "beleg": "lr-i-17 § 1",
+          "begriffe": [
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf",
+          "hinweis": "„hebbet he d(es)“ fehlt nach Lübben in der Hs. (Rasur)."
+        },
+        {
+          "id": "lr-i-17-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Das Erbe von Vater und Mutter, Schwester und Bruder nimmt der Sohn und nicht die Tochter, es sei denn, es ist kein Sohn da.",
+          "adressat": "rolle:sohn",
+          "modalitaet": "wird",
+          "handlung": "das Erbe von Eltern und Geschwistern vor der Tochter nehmen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "ist kein Sohn da, nimmt es die Tochter",
+          "wortlaut": "Vader unde moder, suster unde broder erue nimpt de sone unde nicht de dochter",
+          "beleg": "lr-i-17 § 1",
+          "begriffe": [
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-17-s1-r4",
+          "typ": "Rechtssatz",
+          "satz": "Geht das Erbe über Geschwister hinaus, nehmen alle gleich nahen Verwandten gleichen Teil, Mann wie Frau; diese nennen die Sachsen Ganerben.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "wird",
+          "handlung": "als gleich naher Verwandter jenseits der Geschwister gleichen Teil nehmen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn das Erbe über Brüder und Schwestern hinausgeht",
+          "ausnahme": null,
+          "wortlaut": "alle de sic like na to der sibbe stippen moghen, de nemet liken del dar an, it si man eder wif; desse hetet de sassen gan eruen",
+          "beleg": "lr-i-17 § 1",
+          "begriffe": [
+            "begriff:ganerben",
+            "begriff:sippe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-17-s1-r5",
+          "typ": "Rechtssatz",
+          "satz": "Kinder des Sohnes und der Tochter nehmen das Erbe vor Vater und Mutter, Bruder und Schwester des Verstorbenen.",
+          "adressat": "rolle:enkel",
+          "modalitaet": "wird",
+          "handlung": "vor Eltern und Geschwistern des Verstorbenen erben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Doch nimpt sones unde dochter kint erue uor uader unde moder, uor broder vnde uor suster",
+          "beleg": "lr-i-17 § 1",
+          "begriffe": [
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-17-s1-r6",
+          "typ": "Rechtssatz",
+          "satz": "Wer einem anderen nicht ebenbürtig ist, kann dessen Erbe nicht nehmen.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "das Erbe eines Nicht-Ebenbürtigen nehmen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe so den anderen euenbordich nicht nis, de ne mach sin erue nicht nemen",
+          "beleg": "lr-i-17 § 1",
+          "begriffe": [
+            "begriff:ebenbuertigkeit",
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    },
+    {
+      "id": "lr-i-17-s2",
+      "typ": "Paragraph",
+      "nr": 2,
+      "zitierform": "Ldr. I 17 § 2",
+      "kapitel_oldenburg": {
+        "text": "XXIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "18",
+        "zeile": 33,
+        "bis_seite": "18",
+        "bis_zeile": 35,
+        "blatt": 44,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n43/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          24
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "De swauc ne mach oc uan wifhaluen nin erue nemen, waute de wif in eren siechte al eruclos sint gbemaket doreb ire uoruaren missedat.",
+      "text_original": {
+        "text": "De swaue ne mach oc uan wifhaluen nin erue nemen, wante de wif in eren slechte al eruelos sint ghemaket dorch ire uoruaren missedat.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "De swauc ne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "De swaue ne",
+          "beleg_druck": "Druckbild Lübben S. 18"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "waute de wif in eren siechte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wante de wif in eren slechte",
+          "beleg_druck": "Druckbild Lübben S. 18"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbemaket doreb",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghemaket dorch",
+          "beleg_druck": "Druckbild Lübben S. 18"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "al eruclos sint",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "al eruelos sint",
+          "beleg_druck": "Druckbild Lübben S. 18"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Der Schwabe kann auch von der weiblichen Seite kein Erbe nehmen, weil die Frauen in seinem Geschlecht wegen der Missetat ihrer Vorfahren ganz erbunfähig gemacht worden sind.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-17-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Schwabe kann von der weiblichen Seite kein Erbe nehmen, weil die Frauen seines Geschlechts wegen der Missetat ihrer Vorfahren erblos gemacht wurden.",
+          "adressat": "rolle:schwabe",
+          "modalitaet": "darf_nicht",
+          "handlung": "von der weiblichen Seite erben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De swaue ne mach oc uan wifhaluen nin erue nemen",
+          "beleg": "lr-i-17 § 2",
+          "begriffe": [
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    }
+  ]
+}

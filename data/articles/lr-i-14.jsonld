@@ -1,0 +1,294 @@
+{
+  "@context": "../context.jsonld",
+  "id": "lr-i-14",
+  "typ": "Artikel",
+  "stufe": "vertieft",
+  "buch": "lr-i",
+  "artikel": 14,
+  "zitierform": "Ldr. I 14",
+  "status": "ki-entwurf",
+  "ueberschrift_original": null,
+  "titel_modern": {
+    "text": "Väterliches Lehen und Teilung unter Brüdern nach Landrecht",
+    "provenienz": "ki-entwurf"
+  },
+  "beschreibung_modern": {
+    "text": "Auch wenn der Herr nach Lehnrecht das Lehen nur einem Sohn verleiht, muss dieser nach Landrecht seine Brüder an der Teilung beteiligen. Ein mit einem Lehen abgesonderter Sohn darf es nach dem Tod des Vaters nicht vorweg behalten und zusätzlich gleich erben; die Brüder können ihn nach Landrecht zur rechten Teilung zwingen.",
+    "provenienz": "ki-entwurf"
+  },
+  "begriffe": {
+    "ids": [
+      "begriff:lehen",
+      "begriff:lehnrecht",
+      "begriff:erbe",
+      "begriff:ausstattung"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "rollen": {
+    "ids": [
+      "rolle:sohn",
+      "rolle:bruder",
+      "rolle:lehnsherr",
+      "rolle:vater"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "querverweise": [
+    {
+      "ziel": "lr-i-4",
+      "art": "inhaltlich",
+      "grund": "Lehen und Erbe",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-13",
+      "art": "inhaltlich",
+      "grund": "Ausgleichung abgesonderter Kinder",
+      "provenienz": "ki-entwurf"
+    }
+  ],
+  "paragraphen": [
+    {
+      "id": "lr-i-14-s1",
+      "typ": "Paragraph",
+      "nr": 1,
+      "zitierform": "Ldr. I 14 § 1",
+      "kapitel_oldenburg": {
+        "text": "XV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "17",
+        "zeile": 24,
+        "bis_seite": "17",
+        "bis_zeile": 27,
+        "blatt": 43,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n42/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          23
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Al si dat lenreebt, dat de here nigt ne lenet mer enen sonen sines uader len, it nis doch nin lantreebt, dat bet allene bebalde, be ne Stade sinen broderen, na den dat be is ingbeboret Q) an der dele.",
+      "text_original": {
+        "text": "Al si dat lenrecht, dat de here nigt ne lenet mer enen sonen sines uader len, it nis doch nin lantrecht, dat het allene behalde, he ne stade sinen broderen, na den dat he is ingheboret an der dele.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dat lenreebt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dat lenrecht",
+          "beleg_druck": "Druckbild Lübben S. 17"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ne lenet mer enen",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 17",
+          "hinweis": "„mer“ kursiv; Lübben Fn. 5: fehlt Hs."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nin lantreebt, dat bet allene bebalde, be ne Stade",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nin lantrecht, dat het allene behalde, he ne stade",
+          "beleg_druck": "Druckbild Lübben S. 17"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "na den dat be is ingbeboret Q) an",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "na den dat he is ingheboret an",
+          "beleg_druck": "Druckbild Lübben S. 17",
+          "hinweis": "„Q)“ ist das Fußnotenzeichen 6); Lübben Fn. 6: Wahrscheinlich ist ‚he‘ zu streichen, und so zu lesen: na den dat is in geboret."
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Auch wenn es Lehnrecht ist, dass der Herr das Lehen des Vaters nur einem Sohn verleiht, so ist es doch nicht Landrecht, dass dieser es allein behält; er muss vielmehr seine Brüder daran teilhaben lassen, soweit sie in die Teilung hineingeboren sind.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-14-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Auch wenn der Herr das Lehen des Vaters nach Lehnrecht nur einem Sohn verleiht, darf dieser es nach Landrecht nicht allein behalten, sondern muss die Brüder beteiligen, soweit sie in die Teilung hineingeboren sind.",
+          "adressat": "rolle:sohn",
+          "modalitaet": "muss",
+          "handlung": "die Brüder am väterlichen Lehen teilhaben lassen",
+          "objekt": "väterliches Lehen",
+          "objekt_rolle": "rolle:bruder",
+          "bedingung": "soweit die Brüder in die Teilung hineingeboren sind",
+          "ausnahme": null,
+          "wortlaut": "it nis doch nin lantrecht, dat het allene behalde, he ne stade sinen broderen",
+          "beleg": "lr-i-14 § 1",
+          "begriffe": [
+            "begriff:lehen",
+            "begriff:lehnrecht",
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf",
+          "hinweis": "Lübben (Fn. 6) hält „he“ in „na den dat he is ingheboret“ für zu streichen."
+        }
+      ]
+    },
+    {
+      "id": "lr-i-14-s2",
+      "typ": "Paragraph",
+      "nr": 2,
+      "zitierform": "Ldr. I 14 § 2",
+      "kapitel_oldenburg": {
+        "text": "XVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "17",
+        "zeile": 28,
+        "bis_seite": "17",
+        "bis_zeile": 33,
+        "blatt": 43,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n42/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          23
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Also nis och nin lantreebt, ofte de uader den sonen mit sinen lene uan eme sunderget vnd it eme dan uplet, dat he dat to uoren bebalde na sines uader dode unde in andren lene gheliken del neme sinen broderen; al ne kunnen se des eme nidu gheweygeren to lenrechte, it nis doch nin lantreebt vnde claget se oucr ene to lantrechte, se dwinghet ene dar vvol mid [,15,§.l. ordelen to rechter dele.",
+      "text_original": {
+        "text": "Also nis och nin lantrecht, ofte de uader den sonen mit sinen lene uan eme sunderget vnd it eme dan uplet, dat he dat to uoren behalde na sines uader dode unde in andren lene gheliken del neme sinen broderen; al ne kunnen se des eme nicht gheweygeren to lenrechte, it nis doch nin lantrecht vnde claget se ouer ene to lantrechte, se dwinghet ene dar wol mid ordelen to rechter dele.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nin lantreebt, ofte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nin lantrecht, ofte",
+          "beleg_druck": "Druckbild Lübben S. 17–18"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dat he dat to uoren bebalde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dat he dat to uoren behalde",
+          "beleg_druck": "Druckbild Lübben S. 17–18",
+          "hinweis": "zweites „dat“ kursiv; Lübben Fn. 7: fehlt Hs."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "al ne kunnen se",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 17–18",
+          "hinweis": "Lübben Fn. 8: ‚gunnen‘ steht im Text; über dem g steht ein k."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eme nidu gheweygeren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme nicht gheweygeren",
+          "beleg_druck": "Druckbild Lübben S. 17–18",
+          "hinweis": "„t“ in „nicht“ kursiv; Lübben Fn. 9: Hs. nich."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nin lantreebt vnde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nin lantrecht vnde",
+          "beleg_druck": "Druckbild Lübben S. 17–18"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "claget se oucr ene",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "claget se ouer ene",
+          "beleg_druck": "Druckbild Lübben S. 17–18"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dar vvol mid",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dar wol mid",
+          "beleg_druck": "Druckbild Lübben S. 17–18"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": " [,15,§.l.",
+          "provenienz": "ki-entwurf",
+          "art": "apparat",
+          "lesung": "",
+          "beleg_druck": "Druckbild Lübben S. 17–18",
+          "hinweis": "Randzählung „I, 15, §. 1.“ im OCR-Text"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Ebenso ist es nicht Landrecht, dass ein Sohn, den der Vater mit seinem Lehen von sich absondert und dem er es dann auflässt, dieses nach dem Tod des Vaters vorweg behält und am übrigen Lehen den gleichen Anteil wie seine Brüder nimmt. Auch wenn die Brüder ihm das nach Lehnrecht nicht verwehren können, so ist es doch nicht Landrecht; klagen sie gegen ihn nach Landrecht, so zwingen sie ihn mit Urteilen zur rechten Teilung.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-14-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Ein Sohn, den der Vater mit einem Lehen abgesondert hat, darf es nach Landrecht nicht vorweg behalten und am übrigen Lehen noch den gleichen Teil wie seine Brüder nehmen.",
+          "adressat": "rolle:sohn",
+          "modalitaet": "darf_nicht",
+          "handlung": "ein bei der Absonderung erhaltenes Lehen vorweg behalten und zusätzlich gleich erben",
+          "objekt": "Lehen",
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Also nis och nin lantrecht, ofte de uader den sonen mit sinen lene uan eme sunderget",
+          "beleg": "lr-i-14 § 2",
+          "begriffe": [
+            "begriff:lehen",
+            "begriff:ausstattung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-14-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Klagen die Brüder nach Landrecht, zwingen sie ihn mit Urteilen zur rechten Teilung, auch wenn sie es ihm nach Lehnrecht nicht verwehren können.",
+          "adressat": "rolle:bruder",
+          "modalitaet": "darf",
+          "handlung": "den Bruder nach Landrecht mit Urteilen zur rechten Teilung zwingen",
+          "objekt": null,
+          "objekt_rolle": "rolle:sohn",
+          "bedingung": "bei Klage nach Landrecht",
+          "ausnahme": null,
+          "wortlaut": "claget se ouer ene to lantrechte, se dwinghet ene dar wol mid ordelen to rechter dele",
+          "beleg": "lr-i-14 § 2",
+          "begriffe": [
+            "begriff:klage",
+            "begriff:lehnrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    }
+  ]
+}

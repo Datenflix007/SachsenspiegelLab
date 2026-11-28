@@ -1,0 +1,196 @@
+{
+  "@context": "../context.jsonld",
+  "id": "lr-i-36",
+  "typ": "Artikel",
+  "stufe": "vertieft",
+  "buch": "lr-i",
+  "artikel": 36,
+  "zitierform": "Ldr. I 36",
+  "status": "ki-entwurf",
+  "ueberschrift_original": null,
+  "titel_modern": {
+    "text": "Zu früh oder zu spät geborene Kinder",
+    "provenienz": "ki-entwurf"
+  },
+  "beschreibung_modern": {
+    "text": "Bekommt eine Frau in ihrer ersten Ehe ein lebensfähiges Kind vor der rechten Zeit, kann man es in seinem Recht anfechten, weil es zu früh geboren ist; ebenso ein nach dem Tod des Mannes nach Ablauf der rechten Zeit geborenes Kind, weil es zu spät geboren ist.",
+    "provenienz": "ki-entwurf"
+  },
+  "begriffe": {
+    "ids": [
+      "begriff:ehelichkeit",
+      "begriff:geburtsrecht"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "rollen": {
+    "ids": [
+      "rolle:kind",
+      "rolle:ehefrau",
+      "rolle:witwe"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "querverweise": [
+    {
+      "ziel": "lr-i-33",
+      "art": "inhaltlich",
+      "grund": "Nachgeborenes Kind",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-37",
+      "art": "inhaltlich",
+      "grund": "Eheliche Kinder",
+      "provenienz": "ki-entwurf"
+    }
+  ],
+  "paragraphen": [
+    {
+      "id": "lr-i-36-s1",
+      "typ": "Paragraph",
+      "nr": 1,
+      "zitierform": "Ldr. I 36 § 1",
+      "kapitel_oldenburg": {
+        "text": "VII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "25",
+        "zeile": 7,
+        "bis_seite": "25",
+        "bis_zeile": 10,
+        "blatt": 57,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n56/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          33
+        ],
+        "zuordnung": "claude-visual"
+      },
+      "text_ocr": "Swen dat wif erst nimpt man, wint se kint er ir rechter tid; dat dat kint leuen moghe, men magh it bescheiden an sinen rechte, want it to vro boren is.",
+      "text_original": {
+        "text": "Swen dat wif erst nimpt man, wint se kint er ir rechter tid, dat dat kint leuen moghe, men magh it beschelden an sinen rechte, want it to vro boren is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "rechter tid; dat dat",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "rechter tid, dat dat",
+          "beleg_druck": "Druckbild Lübben S. 24"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "magh it bescheiden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "magh it beschelden",
+          "beleg_druck": "Druckbild Lübben S. 24"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Wenn eine Frau zum ersten Mal einen Mann heiratet und vor der rechten Zeit ein Kind bekommt, und zwar so, dass das Kind lebensfähig ist, so kann man es in seinem Recht anfechten, weil es zu früh geboren ist.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-36-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Bekommt eine Frau in ihrer ersten Ehe vor der rechten Zeit ein lebensfähiges Kind, kann man es in seinem Recht anfechten, weil es zu früh geboren ist.",
+          "adressat": "rolle:kind",
+          "modalitaet": "wird",
+          "handlung": "in seinem Recht angefochten werden können, wenn es zu früh geboren ist",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn es vor der rechten Zeit nach der ersten Eheschließung geboren ist",
+          "ausnahme": null,
+          "wortlaut": "men magh it beschelden an sinen rechte, want it to vro boren is",
+          "beleg": "lr-i-36 § 1",
+          "begriffe": [
+            "begriff:ehelichkeit",
+            "begriff:geburtsrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    },
+    {
+      "id": "lr-i-36-s2",
+      "typ": "Paragraph",
+      "nr": 2,
+      "zitierform": "Ldr. I 36 § 2",
+      "kapitel_oldenburg": null,
+      "luebben": {
+        "seite": "25",
+        "zeile": 10,
+        "bis_seite": "25",
+        "bis_zeile": 12,
+        "blatt": 57,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n56/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          33
+        ],
+        "zuordnung": "claude-visual"
+      },
+      "text_ocr": "Wint se kint na eres mannes dode, £.2. na ir rechter tid, men mach it bescheiden, want it to spade is gheboren.",
+      "text_original": {
+        "text": "Wint se kint na eres mannes dode, na ir rechter tid, men mach it beschelden, want it to spade is gheboren.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": " £.2.",
+          "provenienz": "ki-entwurf",
+          "art": "apparat",
+          "lesung": "",
+          "beleg_druck": "Druckbild Lübben S. 24",
+          "hinweis": "Randzählung „§. 2.“ im OCR-Text"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mach it bescheiden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mach it beschelden",
+          "beleg_druck": "Druckbild Lübben S. 24"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Bekommt sie nach dem Tod ihres Mannes ein Kind nach Ablauf der rechten Zeit, so kann man es anfechten, weil es zu spät geboren ist.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-36-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Bekommt sie nach dem Tod ihres Mannes nach Ablauf der rechten Zeit ein Kind, kann man es anfechten, weil es zu spät geboren ist.",
+          "adressat": "rolle:kind",
+          "modalitaet": "wird",
+          "handlung": "angefochten werden können, wenn es nach dem Tod des Mannes zu spät geboren ist",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn es nach dem Tod des Mannes nach der rechten Zeit geboren ist",
+          "ausnahme": null,
+          "wortlaut": "men mach it beschelden, want it to spade is gheboren",
+          "beleg": "lr-i-36 § 2",
+          "begriffe": [
+            "begriff:ehelichkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    }
+  ]
+}

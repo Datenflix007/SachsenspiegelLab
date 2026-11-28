@@ -1,0 +1,176 @@
+{
+  "@context": "../context.jsonld",
+  "id": "lr-i-11",
+  "typ": "Artikel",
+  "stufe": "vertieft",
+  "buch": "lr-i",
+  "artikel": 11,
+  "zitierform": "Ldr. I 11",
+  "status": "ki-entwurf",
+  "ueberschrift_original": null,
+  "titel_modern": {
+    "text": "Herausgabe des Mutterguts durch den Vater als Vormund",
+    "provenienz": "ki-entwurf"
+  },
+  "beschreibung_modern": {
+    "text": "Ein Vater, der seine Kinder nach dem Tod der Mutter in Vormundschaft hält, muss ihnen beim Auseinandergehen das ganze Gut der Mutter herausgeben, außer es ging ohne seine Schuld verloren. Dasselbe gilt für die Stiefmutter und für jeden Vormund von Kindern.",
+    "provenienz": "ki-entwurf"
+  },
+  "begriffe": {
+    "ids": [
+      "begriff:vormundschaft"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "rollen": {
+    "ids": [
+      "rolle:vater",
+      "rolle:kind",
+      "rolle:vormund",
+      "rolle:muendel",
+      "rolle:ehefrau"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "querverweise": [
+    {
+      "ziel": "lr-i-23",
+      "art": "inhaltlich",
+      "grund": "Vormundschaft über Kinder",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-13",
+      "art": "inhaltlich",
+      "grund": "Auseinandersetzung zwischen Eltern und Kindern über Gut",
+      "provenienz": "ki-entwurf"
+    }
+  ],
+  "paragraphen": [
+    {
+      "id": "lr-i-11-s1",
+      "typ": "Paragraph",
+      "nr": 1,
+      "zitierform": "Ldr. I 11 § 1",
+      "kapitel_oldenburg": {
+        "text": "IX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: X"
+      },
+      "luebben": {
+        "seite": "16",
+        "zeile": 30,
+        "blatt": 42,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n41/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          22
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Halt oc de uader sine kindere in uoremnntschap na ir moder dode, swan se sie van eme schedet, he sal eme weder gheuen unde laten al ir moder göd, it ne si eme van unghelucke vnde ane sine schult gheloset. Dit sulue schal dat wif des uader kinderen don, oft ir uader sterft vnde iewelich man, de kindere uoremunt is.",
+      "text_original": {
+        "text": "Halt oc de uader sine kindere in uoremuntschap na ir moder dode, swan se sic van eme schedet, he sal eme weder gheuen unde laten al ir moder göd, it ne si eme van unghelucke vnde ane sine schult gheloset. Dit sulue schal dat wif des uader kinderen don, oft ir uader sterft vnde iewelich man, de kindere uoremunt is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Halt oc",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 16–17",
+          "hinweis": "Lübben Fn. 6: Hs. Valt."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uoremnntschap",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uoremuntschap",
+          "beleg_druck": "Druckbild Lübben S. 16–17"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "swan se sie van",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "swan se sic van",
+          "beleg_druck": "Druckbild Lübben S. 16–17"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Hält der Vater seine Kinder nach dem Tod ihrer Mutter in Vormundschaft, so muss er ihnen, wenn sie sich von ihm trennen, das ganze Gut ihrer Mutter zurückgeben und überlassen, es sei denn, es ist ihm durch Unglück und ohne seine Schuld verloren gegangen. Dasselbe muss die Frau den Kindern ihres Mannes tun, wenn deren Vater stirbt, und ebenso jeder, der Vormund von Kindern ist.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-11-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Hält ein Vater seine Kinder nach dem Tod ihrer Mutter in Vormundschaft, muss er ihnen, wenn sie sich von ihm trennen, das ganze Gut ihrer Mutter zurückgeben.",
+          "adressat": "rolle:vater",
+          "modalitaet": "muss",
+          "handlung": "den Kindern beim Auseinandergehen das ganze Gut ihrer Mutter herausgeben",
+          "objekt": "Gut der Mutter",
+          "objekt_rolle": "rolle:kind",
+          "bedingung": "wenn er die Kinder nach dem Tod der Mutter in Vormundschaft hatte und sie sich von ihm trennen",
+          "ausnahme": "außer das Gut ist ihm durch Unglück und ohne seine Schuld verloren gegangen",
+          "wortlaut": "he sal eme weder gheuen unde laten al ir moder göd",
+          "beleg": "lr-i-11 § 1",
+          "begriffe": [
+            "begriff:vormundschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-11-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Dasselbe muss die Frau gegenüber den Kindern ihres Mannes tun, wenn deren Vater stirbt.",
+          "adressat": "rolle:ehefrau",
+          "modalitaet": "muss",
+          "handlung": "den Kindern ihres Mannes deren Gut ebenso herausgeben",
+          "objekt": null,
+          "objekt_rolle": "rolle:kind",
+          "bedingung": "wenn der Vater der Kinder stirbt",
+          "ausnahme": null,
+          "wortlaut": "Dit sulue schal dat wif des uader kinderen don, oft ir uader sterft",
+          "beleg": "lr-i-11 § 1",
+          "begriffe": [
+            "begriff:vormundschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-11-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Dasselbe gilt für jeden, der Vormund von Kindern ist.",
+          "adressat": "rolle:vormund",
+          "modalitaet": "muss",
+          "handlung": "den Kindern ihr Gut beim Ende der Vormundschaft herausgeben",
+          "objekt": null,
+          "objekt_rolle": "rolle:muendel",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "vnde iewelich man, de kindere uoremunt is",
+          "beleg": "lr-i-11 § 1",
+          "begriffe": [
+            "begriff:vormundschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    }
+  ]
+}

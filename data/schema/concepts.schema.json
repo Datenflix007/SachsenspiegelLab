@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://datenflix007.github.io/SachsenspiegelLab/data/schema/concepts.schema.json",
+  "title": "SachsenspiegelLab – Rollen und Rechtsbegriffe (SKOS)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["@context", "konzepte"],
+  "properties": {
+    "@context": { "const": "context.jsonld" },
+    "_info": { "type": "string" },
+    "konzepte": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "typ", "schema", "label", "definition", "provenienz"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^(rolle|begriff):[a-z0-9-]+$" },
+          "typ": { "enum": ["Rolle", "Rechtsbegriff"] },
+          "schema": { "enum": ["ssp:Rollen", "ssp:Rechtsbegriffe"] },
+          "label": { "type": "string" },
+          "alt_labels": { "type": "array", "items": { "type": "string" } },
+          "formen_original": { "type": "array", "items": { "type": "string" } },
+          "definition": { "$ref": "article.schema.json#/$defs/feld" },
+          "broader": { "type": "array", "items": { "type": "string", "pattern": "^(rolle|begriff):[a-z0-9-]+$" } },
+          "related": { "type": "array", "items": { "type": "string", "pattern": "^(rolle|begriff):[a-z0-9-]+$" } },
+          "drw": { "type": ["string", "null"], "format": "uri" },
+          "provenienz": { "$ref": "article.schema.json#/$defs/provenienz" },
+          "hinweis": { "type": "string" }
+        }
+      }
+    }
+  }
+}

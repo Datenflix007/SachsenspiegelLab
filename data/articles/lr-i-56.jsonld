@@ -1,0 +1,149 @@
+{
+  "@context": "../context.jsonld",
+  "id": "lr-i-56",
+  "typ": "Artikel",
+  "stufe": "vertieft",
+  "buch": "lr-i",
+  "artikel": 56,
+  "zitierform": "Ldr. I 56",
+  "status": "ki-entwurf",
+  "ueberschrift_original": null,
+  "titel_modern": {
+    "text": "Das Gogericht ist kein Lehen",
+    "provenienz": "ki-entwurf"
+  },
+  "beschreibung_modern": {
+    "text": "Am Gogericht gibt es von Rechts wegen kein Lehen und keine Lehnsfolge, denn die Landleute wählen den Gografen frei. Verleiht es dennoch ein Herr, muss er seinem Mann und dessen Kindern Lehnrecht daran gewähren, außer die Landleute brechen es durch ihre Wahl.",
+    "provenienz": "ki-entwurf"
+  },
+  "begriffe": {
+    "ids": [
+      "begriff:gogericht",
+      "begriff:lehen",
+      "begriff:lehnrecht"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "rollen": {
+    "ids": [
+      "rolle:gograf",
+      "rolle:landsasse",
+      "rolle:lehnsherr"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "querverweise": [
+    {
+      "ziel": "lr-i-55",
+      "art": "inhaltlich",
+      "grund": "Wahl des Gografen",
+      "provenienz": "ki-entwurf"
+    }
+  ],
+  "paragraphen": [
+    {
+      "id": "lr-i-56-s1",
+      "typ": "Paragraph",
+      "nr": 1,
+      "zitierform": "Ldr. I 56 § 1",
+      "kapitel_oldenburg": {
+        "text": "XVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "30",
+        "zeile": 35,
+        "bis_seite": "31",
+        "bis_zeile": 5,
+        "blatt": 64,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n63/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          41
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "An goschap nis mit rechte nin lengöd noch nin uolghe, went it is der lantlude vrye core, dat se gogreuen kesen to ieweliker gan dat eder to beschedener tid. Lent se auer en herre, he sal da?- lenrechtes sinen manne unde sinen kinderen af pleghen, it ne breken en beyden de lantlude mit eren rechten core.",
+      "text_original": {
+        "text": "An goschap nis mit rechte nin lengöd noch nin uolghe, went it is der lantlude vrye core, dat se gogreuen kesen to ieweliker gan dat eder to beschedener tid. Lent se auer en herre, he sal dar lenrechtes sinen manne unde sinen kinderen af pleghen, it ne breken en beyden de lantlude mit eren rechten core.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "he sal da?- lenrechtes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he sal dar lenrechtes",
+          "beleg_druck": "Druckbild Lübben S. 28–29",
+          "hinweis": "„r“ in „dar“ und „es“ in „lenrechtes“ kursiv; Lübben Fn. 2: Hs. dat lantrecht; Fn. 1: Die Zahl XVIII. steht in der Tafel vor: Ne wirt etc."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "to ieweliker gan dat",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 28–29",
+          "hinweis": "Im Druck „ieweliker ‖ (f. 30) gan dat“ (Blattwechsel der Hs.)."
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Am Gogericht gibt es von Rechts wegen kein Lehngut und keine Lehnsfolge, denn es ist die freie Wahl der Landleute, einen Gografen für jede handhafte Tat oder für eine bestimmte Zeit zu wählen. Verleiht es aber ein Herr, so soll er seinem Mann und dessen Kindern daran Lehnrecht gewähren, es sei denn, die Landleute brechen es ihnen beiden durch ihre rechte Wahl.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-56-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Am Gogericht gibt es kein Lehngut und keine Lehnsfolge, denn es ist die freie Wahl der Landleute, einen Gografen für jede handhafte Tat oder für bestimmte Zeit zu wählen.",
+          "adressat": "rolle:landsasse",
+          "modalitaet": "darf",
+          "handlung": "den Gografen frei wählen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "it is der lantlude vrye core, dat se gogreuen kesen",
+          "beleg": "lr-i-56 § 1",
+          "begriffe": [
+            "begriff:gogericht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-56-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Verleiht es dennoch ein Herr, muss er seinem Mann und dessen Kindern Lehnrecht daran gewähren, außer die Landleute brechen es durch ihre rechte Wahl.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "bei Verleihung des Gogerichts dem Belehnten und seinen Kindern Lehnrecht gewähren",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn die Landleute es durch ihre Wahl brechen",
+          "wortlaut": "he sal dar lenrechtes sinen manne unde sinen kinderen af pleghen",
+          "beleg": "lr-i-56 § 1",
+          "begriffe": [
+            "begriff:lehnrecht",
+            "begriff:gogericht"
+          ],
+          "provenienz": "ki-entwurf",
+          "hinweis": "Lübben Fn. 2: Hs. dat lantrecht."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+ "_info": "Vertiefung Ldr. I 21–30 (Tranche 3; Art. 26 fehlt in der Hs.): Rechtssätze mit wörtlichem Anker im am Druck geprüften Text. KI-Entwurf. Format: scripts/kg/apply-vertiefung.mjs.",
+ "lr-i-21": {
+  "titel": "Leibzucht der Frau: Bestellung, Schutz und Verwirkung",
+  "beschreibung": "Frauen kann mit Zustimmung der Erben Eigen auf Lebenszeit (Leibzucht) gegeben werden, im Gericht, wo das Eigen liegt. Niemand kann ihnen die Leibzucht brechen, außer sie verwirken sie selbst, etwa durch Abholzen von Obstbäumen oder Vertreiben der zugehörigen Leute, und machen es nicht fristgerecht wieder gut. Auch bei rechtmäßiger Scheidung behält die Frau ihre Leibzucht.",
+  "rollen": ["frau", "ehefrau", "erbe", "ehemann"],
+  "begriffe": ["leibzucht", "eigen", "gewere", "auflassung"],
+  "querverweise": [
+   { "ziel": "lr-i-20", "art": "inhaltlich", "grund": "Morgengabe und Rechte der Witwe" },
+   { "ziel": "lr-i-31", "art": "inhaltlich", "grund": "Gut der Ehegatten" }
+  ],
+  "s": {
+   "1": [
+    { "a": "person", "m": "darf", "h": "Frauen mit Zustimmung der Erben Eigen auf Lebenszeit geben", "satz": "Man darf Frauen, wie jung sie auch sind, mit Zustimmung der Erben Eigen auf Lebenszeit geben, im Gericht, in dem das Eigen liegt.", "w": "Men mot ok wol vrowen eghen gheuen to eren liue, wo iunk se sin, mit eruen ghelof", "o": "Eigen", "or": "frau", "b": "mit Zustimmung der Erben, im Gericht, wo das Eigen liegt, an einer Stätte mit Königsbann", "bg": ["leibzucht", "eigen", "auflassung"] }
+   ],
+   "2": [
+    { "a": "erbe", "m": "darf_nicht", "h": "der Frau ihre Leibzucht brechen", "satz": "Die Leibzucht kann den Frauen niemand brechen, weder der nachgeborene Erbe noch ein anderer, an den das Gut fällt.", "w": "Liftucht ne kan den urowen nin man braken, neweder naboren erue noch niman uppe den dat göd besterft", "or": "frau", "x": "außer sie verwirkt sie selbst", "bg": ["leibzucht"] },
+    { "a": "frau", "m": "wird", "h": "die Leibzucht verlieren, wenn sie sie verwirkt und nicht fristgerecht wiedergutmacht", "satz": "Haut die Frau Obstbäume um, vertreibt sie zugehörige Leute oder lässt sie die Leibzucht sonst aus ihrer Gewere und macht es nach der Beschuldigung nicht in den rechten Fristen wieder gut, kann sie die Leibzucht verlieren.", "w": "se ne wederdot binnen eren rechten deghedincghen, also se dar vmme schuldighet wirt, dar mach se se mede vorlesen", "b": "wenn sie die Leibzucht verwirkt und nicht in den rechten Gerichtsfristen wiedergutmacht", "bg": ["leibzucht", "gewere"] },
+    { "a": "ehefrau", "m": "wird", "h": "ihre Leibzucht auch nach rechtmäßiger Scheidung behalten", "satz": "Wird ein Mann von seiner Frau mit Recht geschieden, behält sie dennoch die Leibzucht, die er ihr an seinem Eigen gegeben hat.", "w": "se behalt doch ere liftucht, de he er geuen heuet an sinen eghenen", "b": "bei rechtmäßiger Scheidung", "bg": ["leibzucht", "eigen"] }
+   ]
+  }
+ },
+ "lr-i-22": {
+  "titel": "Nachlassabwicklung: Dreißigster, Gesindelohn, Musteil und Heergewäte",
+  "beschreibung": "Der Erbe darf vor dem Dreißigsten zur Witwe ins Gut kommen, um Verluste zu verhüten; mit seinem Rat richtet die Frau Begräbnis und Dreißigsten aus. Aus dem Erbe wird zuerst das Gesinde entlohnt und bis zum Dreißigsten versorgt. Danach teilt die Frau mit den Erben das Musteil und gibt das Heergewäte heraus (Schwert, bestes Pferd, Harnisch, Heerpfühl); was sie nicht hat, verweigert sie mit Unschuldseid. Mehrere Berechtigte: der Älteste nimmt das Schwert vorweg.",
+  "rollen": ["erbe", "witwe", "gesinde", "schwertmage"],
+  "begriffe": ["dreissigster", "musteil", "heergewaete", "unschuldseid", "eid"],
+  "querverweise": [
+   { "ziel": "lr-i-20", "art": "inhaltlich", "grund": "Rechte der Witwe, Musteil" },
+   { "ziel": "lr-i-23", "art": "inhaltlich", "grund": "Heergewäte bei unmündigen Söhnen" },
+   { "ziel": "lr-i-27", "art": "inhaltlich", "grund": "Heergewäte an den nächsten Schwertmagen" }
+  ],
+  "uebersetzung_hinweis": { "2": "Lübben (Fn. 2) hält „vuldenen unde vul lon“ für richtiger als „wol denen unde wol lon“." },
+  "s": {
+   "1": [
+    { "a": "erbe", "m": "darf", "h": "vor dem Dreißigsten zur Witwe ins Gut kommen, um Verluste zu verhüten", "satz": "Der Erbe darf vor dem Dreißigsten zur Witwe ins Gut kommen, um darauf zu achten, dass nichts verloren geht, was ihn betrifft.", "w": "De erue mot wol uaren to der wedewen in dat god er den drittegesten", "b": "vor dem Dreißigsten", "bg": ["dreissigster"] },
+    { "a": "witwe", "m": "muss", "h": "Begräbnis und Dreißigsten mit dem Rat des Erben ausrichten", "satz": "Mit dem Rat des Erben soll die Frau das Begräbnis und den Dreißigsten ausrichten; sonst hat der Erbe bis zum Dreißigsten keine Gewalt.", "w": "Mit sinen rade sal ok de urowe begraft unde den drittegesten don", "bg": ["dreissigster"] }
+   ],
+   "2": [
+    { "a": "gesinde", "m": "wird", "h": "zuerst den verdienten Lohn aus dem Erbe und Unterhalt bis zum Dreißigsten erhalten", "satz": "Aus dem Erbe soll man zuerst dem Gesinde den bis zum Tod des Herrn verdienten Lohn geben und es bis zum Dreißigsten unterhalten, damit es sich eine neue Stelle suchen kann.", "w": "Van dem erue sal men erst den inghesinne gheuen ere uordenede lon", "bg": ["dreissigster"] },
+    { "a": "gesinde", "m": "darf_nicht", "h": "zu viel erhaltenen Lohn zurückgeben müssen", "satz": "Ist dem Gesinde zu viel Lohn gegeben worden, muss es ihn nicht zurückgeben.", "w": "Is eme to uele lones ghegheuen, des ne doruen se nicht weder gheuen", "hw": "„darf nicht“ hier im Sinne von „muss nicht“." },
+    { "a": "gesinde", "m": "darf", "h": "bestrittenen Lohn für ein Jahr oder ein halbes mit Eid behaupten", "satz": "Bestreitet man dem Gesinde seinen Lohn für ein Jahr oder ein halbes, kann es ihn mit Eid auf die Heiligen behaupten.", "w": "dat moten se wol uppen hilighen behalden", "bg": ["eid"] },
+    { "a": "erbe", "m": "ist", "h": "den Erben eines vorzeitig verstorbenen Knechts nur den verdienten Lohn schulden", "satz": "Stirbt der gedungene Knecht, bevor er den versprochenen Lohn verdient hat, schuldet man seinen Erben nur, was er bis zu seinem Tod verdient hatte.", "w": "men is sinen eruen nicht mer lones plichtich to gheuende den alse he uordenet hadde" }
+   ],
+   "3": [
+    { "a": "witwe", "m": "muss", "h": "mit den Erben die übrige Hofspeise als Musteil teilen", "satz": "Nach dem Dreißigsten muss die Frau mit den Erben alle Hofspeise, die auf den Höfen ihres Mannes übrig ist, als Musteil teilen.", "w": "Dar na mot de urowe ieghen den eruen müsdelen alle houede spise", "b": "nach dem Dreißigsten", "bg": ["musteil", "dreissigster"] }
+   ],
+   "4": [
+    { "a": "witwe", "m": "muss", "h": "das Heergewäte ihres Mannes herausgeben", "satz": "Die Frau soll als Heergewäte das Schwert ihres Mannes, das beste Ross gesattelt oder Pferd, den besten Harnisch und einen Heerpfühl (Bett, Kissen, Leintuch, Tischtuch, zwei Becken, Handtuch) herausgeben.", "w": "So sal de urowe to herwede gheuen eres mannes swert unde dat beste ors ghesadelet eder pert", "bg": ["heergewaete"] },
+    { "a": "witwe", "m": "darf", "h": "nicht vorhandene Stücke des Heergewätes mit Unschuldseid verweigern", "satz": "Hat die Frau einzelne dieser Dinge nicht, muss sie sie nicht geben, wenn sie für jede Forderung einzeln ihren Unschuldseid leistet.", "w": "des ne darf se nicht gheuen, ofte se ere vnschult dar to dot, dat ses nicht ne hebbe", "x": "was man ihr nachweisen kann, dagegen gibt es keinen Unschuldseid", "bg": ["heergewaete", "unschuldseid"] }
+   ],
+   "5": [
+    { "a": "schwertmage", "m": "darf", "h": "als Ältester mehrerer Berechtigter das Schwert vorweg nehmen", "satz": "Sind zwei oder drei Männer zu einem Heergewäte berechtigt, nimmt der älteste das Schwert vorweg; das Übrige teilen sie gleich.", "w": "de eldeste nimpt dat swert to uoren, dat andre delet se under sik like", "b": "wenn mehrere zu demselben Heergewäte berechtigt sind", "bg": ["heergewaete"] }
+   ]
+  }
+ },
+ "lr-i-23": {
+  "titel": "Heergewäte und Vormundschaft über unmündige Söhne; Rechenschaftspflicht des Vormunds",
+  "beschreibung": "Sind die Söhne unmündig, nimmt der älteste ebenbürtige Schwertmage das Heergewäte und ist ihr Vormund, bis sie mündig sind; dann muss er es samt ihrem Gut herausgeben. Der rechte Vormund vertritt auch ein nach Lehnrecht mündiges, aber unfähiges Kind. Dem Erben des Kindes schuldet der Vormund jährliche Rechenschaft, außer er ist selbst Erbe. Er ist auch Vormund der Witwe, bis sie heiratet, wenn er ihr ebenbürtig ist.",
+  "rollen": ["schwertmage", "vormund", "rechter-vormund", "sohn", "kind", "muendel", "erbe", "witwe", "lehnsherr"],
+  "begriffe": ["heergewaete", "vormundschaft", "muendigkeit", "ebenbuertigkeit", "buergschaft"],
+  "querverweise": [
+   { "ziel": "lr-i-11", "art": "inhaltlich", "grund": "Herausgabe des Kindesguts durch den Vormund" },
+   { "ziel": "lr-i-22", "art": "inhaltlich", "grund": "Heergewäte" },
+   { "ziel": "lr-i-42", "art": "inhaltlich", "grund": "Mündigkeit und Vormundschaft" },
+   { "ziel": "lr-i-45", "art": "inhaltlich", "grund": "Vormundschaft über Frauen" }
+  ],
+  "s": {
+   "1": [
+    { "a": "schwertmage", "m": "wird", "h": "das Heergewäte für unmündige Söhne nehmen und deren Vormund sein", "satz": "Sind die Söhne unmündig, nimmt ihr ältester ebenbürtiger Schwertmage das Heergewäte allein und ist insoweit ihr Vormund, bis sie mündig werden.", "w": "ir eldeste euenbordighe swertmach nimpt dat herwede al ene und is der kindere uormunt dar an", "or": "sohn", "b": "wenn die Söhne unmündig sind", "bg": ["heergewaete", "vormundschaft", "ebenbuertigkeit", "muendigkeit"] },
+    { "a": "schwertmage", "m": "muss", "h": "Heergewäte und Gut bei Mündigkeit der Söhne herausgeben", "satz": "Werden die Söhne mündig, muss er ihnen das Heergewäte und ihr ganzes Gut herausgeben, außer er weist nach, dass er es für ihren Bedarf verwendet hat oder es ihm ohne Schuld geraubt wurde.", "w": "so sal het eme weder gheuen, dar to al ir göd", "or": "sohn", "b": "wenn die Söhne mündig werden", "x": "außer er weist Verwendung für ihren Bedarf oder schuldlosen Verlust durch Raub nach", "bg": ["heergewaete", "vormundschaft"] }
+   ],
+   "2": [
+    { "a": "rechter-vormund", "m": "muss", "h": "ein nach Lehnrecht mündiges, aber unfähiges Kind vertreten und für es dem Herrn dienen", "satz": "Auch wenn ein Kind nach Lehnrecht mündig ist, soll sein rechter Vormund es in seinem Gut vertreten und an seiner Stelle dem Herrn dienen, solange es wegen Kindheit, Torheit oder körperlicher Schwäche nicht selbst für sich sorgen kann.", "w": "sin rechte uoremunde sal it doch in sinen gode vorstan to sinen bederue", "or": "kind", "b": "solange das Kind sich nicht selbst versorgen kann", "bg": ["vormundschaft", "muendigkeit", "lehen"] },
+    { "a": "vormund", "m": "muss", "h": "dem Erben des Kindes jährlich Rechenschaft und Sicherheit geben", "satz": "Dem Erben des Kindes muss der Vormund Jahr für Jahr über das Gut des Kindes Rechenschaft geben und Sicherheit leisten, dass er es nicht pflichtwidrig verbraucht.", "w": "den sal des kindes uoremunde bereden uan iare to iare des kindes godes", "or": "erbe", "x": "nicht, wenn der Vormund selbst Erbe ist", "bg": ["vormundschaft"] },
+    { "a": "vormund", "m": "darf_nicht", "h": "als Vormund und Erbe zugleich zur Rechenschaft oder Bürgenstellung verpflichtet werden", "satz": "Ist der Vormund zugleich Erbe, braucht er niemandem über das Gut des Kindes Rechenschaft zu geben noch Bürgen zu stellen.", "w": "dar ne darf he nemanne rekenen des kindes godes noch borghen setten", "b": "wenn er selbst Erbe ist", "bg": ["vormundschaft", "buergschaft"], "hw": "„darf nicht“ hier im Sinne von „muss nicht“." },
+    { "a": "vormund", "m": "ist", "h": "auch Vormund der Witwe, bis sie heiratet, wenn er ihr ebenbürtig ist", "satz": "Er ist auch Vormund der Witwe, bis sie einen Mann nimmt, wenn er ihr ebenbürtig ist.", "w": "He is ok der wedewen uoremunde, bet se man nimpt, ofte he er euenbordich is", "or": "witwe", "b": "wenn er ihr ebenbürtig ist", "bg": ["vormundschaft", "ebenbuertigkeit"] }
+   ]
+  }
+ },
+ "lr-i-24": {
+  "titel": "Morgengabe, Musteil und Gerade: was der Witwe zusteht",
+  "beschreibung": "Nach dem Heergewäte nimmt die Witwe ihre Morgengabe (Feldpferde, Rinder, Ziegen und Schweine auf der Weide, Zäune und Bauholz); Mastschweine gehören zum Musteil. Zur Gerade gehören u. a. Schafe, Gänse, Kisten, Bettzeug, Tücher, Becken, Leuchter, Frauenkleider, Schmuck, Psalter und Andachtsbücher sowie kleine Kleinode; ungeschnittenes Tuch und unverarbeitetes Gold und Silber nicht. Alles Übrige gehört zum Erbe.",
+  "rollen": ["witwe", "frau", "erbe"],
+  "begriffe": ["morgengabe", "musteil", "gerade", "erbe", "heergewaete"],
+  "querverweise": [
+   { "ziel": "lr-i-20", "art": "inhaltlich", "grund": "Morgengabe" },
+   { "ziel": "lr-i-22", "art": "inhaltlich", "grund": "Heergewäte und Musteil" },
+   { "ziel": "lr-i-27", "art": "inhaltlich", "grund": "Vererbung der Gerade" }
+  ],
+  "s": {
+   "1": [
+    { "a": "witwe", "m": "darf", "h": "nach dem Heergewäte ihre Morgengabe nehmen", "satz": "Nach dem Heergewäte nimmt die Frau ihre Morgengabe; dazu gehören alle Feldpferde, Rinder, Ziegen und Schweine, die mit dem Hirten gehen, Zäune und Bauholz.", "w": "Na den herwede sal dat wif nemen ere morgengaue, dar horet to alle ueltperde, rindere, tzeghen vnde swin", "bg": ["morgengabe", "heergewaete"] }
+   ],
+   "2": [
+    { "a": "witwe", "m": "ist", "h": "Mastschweine als Teil des Musteils erhalten", "satz": "Mastschweine gehören zum Musteil.", "w": "Mesteswin horet auer to der müsdele", "bg": ["musteil"] }
+   ],
+   "3": [
+    { "a": "witwe", "m": "darf", "h": "alles nehmen, was zur Gerade gehört", "satz": "Die Frau nimmt alles, was zur Gerade gehört: Schafe, Gänse, Kisten mit aufklappbarem Deckel, Garn, Betten, Kissen, Tücher, Becken, Leuchter, Leinen, Frauenkleider, Ringe, Armgold, Kopfschmuck, Psalter und Andachtsbücher, Sessel, Truhen, Teppiche, Wandbehänge und Kopfputz.", "w": "So nimpt se al dat to der rade hort", "bg": ["gerade"] },
+    { "a": "erbe", "m": "ist", "h": "alles über die genannten Geradestücke Hinausgehende erhalten", "satz": "Ungeschnittenes Tuch sowie unverarbeitetes Gold und Silber gehören nicht den Frauen; was über die genannten Dinge hinausgeht, gehört zum Erbe.", "w": "Wat bouen dit benomede dingh is, dat hort al to den erue", "bg": ["gerade", "erbe"] }
+   ],
+   "4": [
+    { "a": "erbe", "m": "darf", "h": "zu Lebzeiten des Mannes Verpfändetes auslösen", "satz": "Was davon zu Lebzeiten des verstorbenen Mannes verpfändet war, darf auslösen, wem es von Rechts wegen zusteht, wenn er will.", "w": "dat lose he, ofte he wille, den it to reghte horen sal" }
+   ]
+  }
+ },
+ "lr-i-25": {
+  "titel": "Priester, Mönche und Klostereintritt: Folgen für Erbe, Landrecht und Lehen",
+  "beschreibung": "Der Priester teilt mit den Brüdern, der Mönch nicht. Ein unmündig ins Kloster gegebenes Kind darf vor der Mündigkeit austreten und behält Land- und Lehnrecht. Wer mündig eintritt, verliert beide und seine Lehen werden frei, auch wenn er binnen eines Jahres austritt. Tritt er ohne Willen seiner Ehefrau ein und fordert sie ihn zurück, behält er das Landrecht, nicht aber das Lehen. Die fahrende Habe eines verstorbenen oder ins Kloster gegebenen Kindes geht an seine Erben.",
+  "rollen": ["priester", "moench", "kind", "mann", "ehefrau", "bruder", "erbe"],
+  "begriffe": ["erbe", "lehen", "lehnrecht", "heerschild", "muendigkeit", "fahrende-habe", "zeugenbeweis"],
+  "querverweise": [
+   { "ziel": "lr-i-5", "art": "inhaltlich", "grund": "Erbrecht des Priesters" },
+   { "ziel": "lr-i-3", "art": "inhaltlich", "grund": "Heerschild" }
+  ],
+  "s": {
+   "1": [
+    { "a": "priester", "m": "wird", "h": "mit den Brüdern teilen", "satz": "Der Priester teilt mit den Brüdern, der Mönch dagegen nicht.", "w": "De pape delt mit den brodere unde nicht mit den moneke", "bg": ["erbe"] },
+    { "a": "moench", "m": "darf_nicht", "h": "mit den Brüdern am Erbe teilen", "satz": "Der Mönch teilt nicht mit den Brüdern.", "w": "unde nicht mit den moneke", "bg": ["erbe"] }
+   ],
+   "2": [
+    { "a": "kind", "m": "darf", "h": "als unmündig ins Kloster Gegebenes vor der Mündigkeit austreten und Land- und Lehnrecht behalten", "satz": "Wird ein Kind unmündig ins Kloster gegeben, darf es vor seiner Mündigkeit austreten und behält Lehnrecht und Landrecht.", "w": "dat mot wol binnen sinen iaren utvaren unde behalt lenrecht unde lantrecht", "b": "wenn es unmündig ins Kloster gegeben wurde", "bg": ["muendigkeit", "lehnrecht"] }
+   ],
+   "3": [
+    { "a": "moench", "m": "wird", "h": "durch Klostereintritt als Mündiger Land- und Lehnrecht verlieren", "satz": "Tritt ein mündiger Mann ins Kloster ein, hat er sich des Landrechts und Lehnrechts begeben und seine Lehen werden frei, weil er den Heerschild aufgegeben hat – auch wenn er binnen eines Jahres wieder austritt.", "w": "he heuet sic uan lantrechte unde uan lenrechte gheleget unde sine len sin ledich", "b": "wenn das Zeugnis der Mönche oder von sieben Standesgenossen vorliegt", "bg": ["lehen", "lehnrecht", "heerschild", "zeugenbeweis"] }
+   ],
+   "4": [
+    { "a": "ehefrau", "m": "darf", "h": "den ohne ihren Willen eingetretenen Mann nach Sendrecht aus dem Kloster zurückfordern", "satz": "Ist ein Mann ohne den Willen seiner Ehefrau ins Kloster gegangen und fordert sie ihn nach Sendrecht zurück, behält er sein Landrecht, nicht aber sein Lehen.", "w": "vnde uorderet se ene to senetrechte ut den leuende, sin lantrecht heuet he behalden vnde nicht sin len", "or": "ehemann", "b": "wenn er ohne ihren Willen eingetreten ist", "bg": ["lehen"] },
+    { "a": "mann", "m": "darf", "h": "den Heerschild ohne Zustimmung der Ehefrau niederlegen", "satz": "Ein Mann darf seinen Heerschild auch ohne Zustimmung seiner Frau niederlegen.", "w": "en man mot wol sinen hereschilt neder legghen ane sines wiues ghelof", "bg": ["heerschild"] }
+   ],
+   "5": [
+    { "a": "person", "m": "muss", "h": "die fahrende Habe eines verstorbenen oder ins Kloster gegebenen Kindes an dessen Erben herausgeben", "satz": "Stirbt ein Kind oder wird es unmündig ins Kloster gegeben, muss der, der seine fahrende Habe hat, sie denen herausgeben, die sie nach seinem Tod erben würden.", "w": "swe sine varende haue under eme heuet, de sal se antworden den genen, uppe den se irsteruen moghte na sinen dode", "or": "erbe", "x": "außer sie ist mit dem Willen des Kindes verbraucht", "bg": ["fahrende-habe", "erbe"] }
+   ]
+  }
+ },
+ "lr-i-27": {
+  "titel": "Doppelte Erbfolge: Gerade und Erbe der Frau, Erbe und Heergewäte des Mannes",
+  "beschreibung": "Jede Frau vererbt zweierlei: die Gerade an die nächste Nichte von weiblicher Seite, das Erbe an den nächsten Verwandten. Der Mann von ritterlicher Art vererbt das Erbe an den nächsten ebenbürtigen Verwandten und das Heergewäte an den nächsten Schwertmagen. Wer nicht ritterbürtig ist, hinterlässt Erbe, aber kein Heergewäte.",
+  "rollen": ["frau", "ritterbuertiger", "schwertmage", "erbe"],
+  "begriffe": ["gerade", "erbe", "heergewaete", "ebenbuertigkeit", "heerschild", "sippe"],
+  "querverweise": [
+   { "ziel": "lr-i-17", "art": "inhaltlich", "grund": "Erbfolge der Verwandten" },
+   { "ziel": "lr-i-22", "art": "inhaltlich", "grund": "Heergewäte" },
+   { "ziel": "lr-i-24", "art": "inhaltlich", "grund": "Gerade" }
+  ],
+  "s": {
+   "1": [
+    { "a": "frau", "m": "ist", "h": "die Gerade an die nächste Nichte von weiblicher Seite vererben", "satz": "Jede Frau vererbt ihre Gerade an ihre nächste Nichte, die ihr von weiblicher Seite verwandt ist.", "w": "Iewelich wif erft twier weghene, ir rade an ir nesten nichten, de ere van wifhaluen tohoret", "bg": ["gerade", "sippe"] },
+    { "a": "frau", "m": "ist", "h": "das Erbe an den nächsten Verwandten vererben", "satz": "Das Erbe der Frau fällt an den nächsten Verwandten, sei es Frau oder Mann.", "w": "dat erue an den nesten, it si wif oder man", "bg": ["erbe"] }
+   ],
+   "2": [
+    { "a": "ritterbuertiger", "m": "ist", "h": "Erbe an den nächsten ebenbürtigen Verwandten und Heergewäte an den nächsten Schwertmagen vererben", "satz": "Jeder Mann von ritterlicher Art vererbt das Erbe an den nächsten ebenbürtigen Verwandten und das Heergewäte an den nächsten Schwertmagen.", "w": "dat erue in den nesten euenbordighen magh, swe de si, unde dat herwede in den nesten swertmagh", "bg": ["erbe", "heergewaete", "ebenbuertigkeit"] },
+    { "a": "mann", "m": "ist", "h": "als Nicht-Ritterbürtiger Erbe, aber kein Heergewäte hinterlassen", "satz": "Wer nicht von ritterlicher Art ist, mit dem endet der Heerschild; er hinterlässt Erbe, aber kein Heergewäte.", "w": "de let hinder eme erue to nemende, alse he sterft, unde nyn herwede", "b": "wenn er nicht von ritterlicher Art ist", "bg": ["heergewaete", "heerschild"] }
+   ]
+  }
+ },
+ "lr-i-28": {
+  "titel": "Erbloses Gut fällt nach Jahr und Tag an den Richter",
+  "beschreibung": "Fällt Heergewäte, Erbe oder Gerade erblos an, wird es nach dem Dreißigsten dem Richter oder Fronboten übergeben. Der Richter verwahrt es Jahr und Tag und nimmt es dann für sich, außer der Erbe ist gefangen oder im Dienst des Reiches oder Gottes außer Landes – dann muss er warten. Das gilt für fahrende Habe.",
+  "rollen": ["richter", "fronbote", "erbe"],
+  "begriffe": ["erbloses-gut", "dreissigster", "fahrende-habe", "heergewaete", "gerade", "erbe"],
+  "querverweise": [
+   { "ziel": "lr-i-27", "art": "inhaltlich", "grund": "Erbfolge bei Erbe, Gerade und Heergewäte" }
+  ],
+  "s": {
+   "1": [
+    { "a": "person", "m": "muss", "h": "erbloses Gut nach dem Dreißigsten dem Richter oder Fronboten übergeben", "satz": "Erbloses Heergewäte, Erbe oder Gerade muss man nach dem Dreißigsten dem Richter oder dem Fronboten übergeben, wenn er es fordert.", "w": "dat sal men antwerden den richtere eder des uronen boden, ofte het eschet, na den drittighesten", "or": "richter", "b": "wenn er es fordert, nach dem Dreißigsten", "bg": ["erbloses-gut", "dreissigster"] },
+    { "a": "richter", "m": "muss", "h": "erbloses Gut Jahr und Tag unverbraucht verwahren", "satz": "Der Richter muss es Jahr und Tag unverbraucht verwahren und abwarten, ob jemand es mit Recht beansprucht.", "w": "Dat sal de richtere halden iar unde dagh vnuordan", "bg": ["erbloses-gut"] },
+    { "a": "richter", "m": "darf", "h": "erbloses Gut nach Jahr und Tag für sich nehmen", "satz": "Danach wendet der Richter es zu seinem Nutzen.", "w": "Sunt keret de richtere in sine nut", "x": "außer der Erbe ist gefangen oder im Dienst des Reiches oder Gottes außer Landes; dann muss er bis zu dessen Rückkehr warten", "bg": ["erbloses-gut", "fahrende-habe"] }
+   ]
+  }
+ },
+ "lr-i-29": {
+  "titel": "Verschweigung von Eigen und Hufen",
+  "beschreibung": "Der Sachse verliert sein Recht an Eigen und Hufen durch Schweigen erst nach dreißig Jahren und Jahr und Tag. Das Reich und der Schwabe können ihr Erbe nie verschweigen, solange sie es bezeugen können.",
+  "rollen": ["sachse", "schwabe"],
+  "begriffe": ["verschweigung", "eigen", "erbe"],
+  "querverweise": [
+   { "ziel": "lr-i-19", "art": "inhaltlich", "grund": "Schwäbisches Erbrecht" }
+  ],
+  "s": {
+   "1": [
+    { "a": "sachse", "m": "wird", "h": "sein Recht an Eigen und Hufen nach dreißig Jahren und Jahr und Tag verschweigen", "satz": "An Eigen und Hufen kann der Sachse sein Recht binnen dreißig Jahren und Jahr und Tag durch Schweigen verlieren, nicht früher.", "w": "An eghene unde an höue magh sic de sasse uorswighen binnen drittigh iaren unde iar unde daghe und er nicht", "bg": ["verschweigung", "eigen"] },
+    { "a": "schwabe", "m": "darf_nicht", "h": "sein Erbe durch Schweigen verlieren", "satz": "Das Reich und der Schwabe können ihr Erbe niemals verschweigen, solange sie es bezeugen können.", "w": "Dat rike unde de swaue ne moghen sic nimmer uorswighen an eren erue, de wile se dat ghetughen moghen", "b": "solange sie es bezeugen können", "bg": ["verschweigung", "erbe"], "hw": "„darf nicht“ hier im Sinne von „kann nicht verlieren“." }
+   ]
+  }
+ },
+ "lr-i-30": {
+  "titel": "Erbrecht Zugezogener nach dem Recht des Landes",
+  "beschreibung": "Wer ins Land Sachsen zugezogen ist, empfängt Erbe nach dem Recht des Landes, nicht nach seinem eigenen, ob Bayer, Schwabe oder Franke.",
+  "rollen": ["zugezogener", "erbe"],
+  "begriffe": ["erbe"],
+  "querverweise": [
+   { "ziel": "lr-i-19", "art": "inhaltlich", "grund": "Schwäbisches Recht" }
+  ],
+  "s": {
+   "1": [
+    { "a": "zugezogener", "m": "wird", "h": "Erbe nach dem Recht des Landes Sachsen empfangen", "satz": "Jeder Zugezogene empfängt Erbe im Land Sachsen nach dem Recht des Landes, nicht nach seinem eigenen, sei er Bayer, Schwabe oder Franke.", "w": "Iewelich incomen man entfeyd erue in den lande to sassen na des landes rechte, nicht na des mannes", "bg": ["erbe"] }
+   ]
+  }
+ }
+}

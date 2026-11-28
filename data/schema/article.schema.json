@@ -1,0 +1,146 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://datenflix007.github.io/SachsenspiegelLab/data/schema/article.schema.json",
+  "title": "SachsenspiegelLab – Artikel (JSON-LD)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["@context", "id", "typ", "buch", "artikel", "zitierform", "status", "titel_modern", "beschreibung_modern", "begriffe", "rollen", "querverweise", "paragraphen"],
+  "properties": {
+    "@context": { "const": "../context.jsonld" },
+    "id": { "type": "string", "pattern": "^(lr-prolog|lr-(i|ii|iii)-[1-9][0-9]?|lehnrecht-[1-9][0-9]?)$" },
+    "typ": { "const": "Artikel" },
+    "stufe": { "enum": ["basis", "vertieft"], "description": "basis = Text/Übersetzung/Titel; vertieft = zusätzlich OCR am Druck, Rollen, Begriffe, Rechtssätze" },
+    "buch": { "enum": ["lr-i", "lr-ii", "lr-iii", "lehnrecht"] },
+    "artikel": { "type": "integer", "minimum": 0, "maximum": 99 },
+    "zitierform": { "type": "string", "pattern": "^(Ldr\\. (Vorr\\.|(I|II|III) [0-9]+)|Lnr\\. [0-9]+)$" },
+    "status": { "$ref": "#/$defs/provenienz" },
+    "ueberschrift_original": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/feld" }] },
+    "titel_modern": { "$ref": "#/$defs/feld" },
+    "beschreibung_modern": { "$ref": "#/$defs/feld" },
+    "begriffe": { "$ref": "#/$defs/konzeptliste", "properties": { "ids": { "items": { "pattern": "^begriff:[a-z0-9-]+$" } } } },
+    "rollen": { "$ref": "#/$defs/konzeptliste", "properties": { "ids": { "items": { "pattern": "^rolle:[a-z0-9-]+$" } } } },
+    "querverweise": { "type": "array", "items": { "$ref": "#/$defs/querverweis" } },
+    "paragraphen": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/paragraph" } },
+    "hinweis": { "type": "string" }
+  },
+  "$defs": {
+    "provenienz": { "enum": ["quelle", "ki-entwurf", "geprüft"] },
+    "feld": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text", "provenienz"],
+      "properties": {
+        "text": { "type": "string", "minLength": 1 },
+        "provenienz": { "$ref": "#/$defs/provenienz" },
+        "hinweis": { "type": "string" },
+        "geprueft_am": { "type": "string", "format": "date" }
+      }
+    },
+    "konzeptliste": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ids", "provenienz"],
+      "properties": {
+        "ids": { "type": "array", "uniqueItems": true, "items": { "type": "string" } },
+        "provenienz": { "$ref": "#/$defs/provenienz" },
+        "geprueft_am": { "type": "string", "format": "date" }
+      }
+    },
+    "querverweis": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ziel", "art", "grund", "provenienz"],
+      "properties": {
+        "ziel": { "type": "string", "pattern": "^(lr-prolog|lr-(i|ii|iii)-[0-9]+|lehnrecht-[0-9]+)(-s[0-9]+)?$" },
+        "art": { "enum": ["inhaltlich", "parallel", "ausdruecklich", "gegensatz"] },
+        "grund": { "type": "string", "minLength": 3 },
+        "provenienz": { "$ref": "#/$defs/provenienz" },
+        "geprueft_am": { "type": "string", "format": "date" }
+      }
+    },
+    "paragraph": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "typ", "nr", "zitierform", "luebben", "text_ocr", "text_original", "ocr_hinweise", "uebersetzung_frei", "rechtssaetze"],
+      "properties": {
+        "id": { "type": "string", "pattern": "-s[0-9]+$" },
+        "typ": { "const": "Paragraph" },
+        "nr": { "type": "integer", "minimum": 1 },
+        "zitierform": { "type": "string" },
+        "kapitel_oldenburg": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/feld" }] },
+        "luebben": {
+          "oneOf": [
+            { "type": "null" },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["seite", "zeile", "blatt", "bild", "methode"],
+              "properties": {
+                "seite": { "type": "string" },
+                "zeile": { "type": "integer", "minimum": 1 },
+                "bis_seite": { "type": "string" },
+                "bis_zeile": { "type": "integer", "minimum": 1 },
+                "blatt": { "type": "integer", "minimum": 1 },
+                "bild": { "type": "string", "format": "uri" },
+                "methode": { "enum": ["hocr-abgleich", "geprüft"] }
+              }
+            }
+          ]
+        },
+        "handschrift": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["seiten", "zuordnung"],
+          "properties": {
+            "seiten": { "type": "array", "items": { "type": "integer", "minimum": 1, "maximum": 196 } },
+            "zuordnung": { "type": "string" }
+          }
+        },
+        "text_ocr": { "type": "string", "minLength": 1 },
+        "text_original": { "$ref": "#/$defs/feld" },
+        "ocr_hinweise": { "type": "array", "items": { "$ref": "#/$defs/ocrHinweis" } },
+        "uebersetzung_frei": { "$ref": "#/$defs/feld" },
+        "rechtssaetze": { "type": "array", "items": { "$ref": "#/$defs/rechtssatz" } }
+      }
+    },
+    "ocrHinweis": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["typ", "art", "ocr", "provenienz"],
+      "properties": {
+        "typ": { "const": "OcrHinweis" },
+        "art": { "enum": ["korrigiert", "unsicher", "zeichen", "apparat", "fussnote"] },
+        "ocr": { "type": "string", "minLength": 1 },
+        "lesung": { "type": ["string", "null"] },
+        "beleg_druck": { "type": "string" },
+        "hinweis": { "type": "string" },
+        "provenienz": { "$ref": "#/$defs/provenienz" }
+      },
+      "if": { "properties": { "art": { "const": "korrigiert" } } },
+      "then": { "required": ["lesung", "beleg_druck"], "properties": { "lesung": { "type": "string", "minLength": 1 } } }
+    },
+    "rechtssatz": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "typ", "satz", "adressat", "modalitaet", "handlung", "wortlaut", "beleg", "provenienz"],
+      "properties": {
+        "id": { "type": "string", "pattern": "-s[0-9]+-r[0-9]+$" },
+        "typ": { "const": "Rechtssatz" },
+        "satz": { "type": "string", "minLength": 10 },
+        "adressat": { "type": "string", "pattern": "^rolle:[a-z0-9-]+$" },
+        "modalitaet": { "enum": ["darf", "muss", "darf_nicht", "ist", "wird"] },
+        "handlung": { "type": "string", "minLength": 2 },
+        "objekt": { "type": ["string", "null"] },
+        "objekt_rolle": { "type": ["string", "null"], "pattern": "^rolle:[a-z0-9-]+$" },
+        "bedingung": { "type": ["string", "null"] },
+        "ausnahme": { "type": ["string", "null"] },
+        "wortlaut": { "type": "string", "minLength": 8 },
+        "beleg": { "type": "string", "pattern": "^[a-z0-9-]+ § [0-9]+$" },
+        "begriffe": { "type": "array", "uniqueItems": true, "items": { "type": "string", "pattern": "^begriff:[a-z0-9-]+$" } },
+        "provenienz": { "$ref": "#/$defs/provenienz" },
+        "geprueft_am": { "type": "string", "format": "date" },
+        "hinweis": { "type": "string" }
+      }
+    }
+  }
+}

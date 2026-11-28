@@ -1,0 +1,137 @@
+{
+  "@context": "../context.jsonld",
+  "id": "lr-i-32",
+  "typ": "Artikel",
+  "stufe": "vertieft",
+  "buch": "lr-i",
+  "artikel": 32,
+  "zitierform": "Ldr. I 32",
+  "status": "ki-entwurf",
+  "ueberschrift_original": null,
+  "titel_modern": {
+    "text": "Leibzucht wird nicht zu Eigen",
+    "provenienz": "ki-entwurf"
+  },
+  "beschreibung_modern": {
+    "text": "Eine Frau kann ihre Leibzucht nicht als Eigen behalten oder vererben, solange bewiesen werden kann, dass sie ihr nur auf Lebenszeit gegeben ist. Behauptet sie fälschlich Eigentum und wird überführt, verliert sie Eigen und Leibzucht.",
+    "provenienz": "ki-entwurf"
+  },
+  "begriffe": {
+    "ids": [
+      "begriff:leibzucht",
+      "begriff:eigen",
+      "begriff:zeugenbeweis"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "rollen": {
+    "ids": [
+      "rolle:frau"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "querverweise": [
+    {
+      "ziel": "lr-i-21",
+      "art": "inhaltlich",
+      "grund": "Leibzucht der Frau",
+      "provenienz": "ki-entwurf"
+    }
+  ],
+  "paragraphen": [
+    {
+      "id": "lr-i-32-s1",
+      "typ": "Paragraph",
+      "nr": 1,
+      "zitierform": "Ldr. I 32 § 1",
+      "kapitel_oldenburg": {
+        "text": "XXX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "24",
+        "zeile": 10,
+        "bis_seite": "24",
+        "bis_zeile": 14,
+        "blatt": 54,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n53/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          32
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Nin wif ne mach oc to egene behalden ir liftucht noch ir erue na eren dode, de wile men dat tilgen inagh, dat it ir to eren liue gheuen su Spreket se, dat it ir eghen si, vnde wirt se dar af ghcwist mit rechte, se heuet beyde eghen unde liftucht uorlorn.",
+      "text_original": {
+        "text": "Nin wif ne mach oc to egene behalden ir liftucht noch ir erue na eren dode, de wile men dat tugen magh, dat it ir to eren liue gheuen si. Spreket se, dat it ir eghen si, vnde wirt se dar af ghewist mit rechte, se heuet beyde eghen unde liftucht uorlorn.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "men dat tilgen inagh, dat it ir to eren liue gheuen su Spreket",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "men dat tugen magh, dat it ir to eren liue gheuen si. Spreket",
+          "beleg_druck": "Druckbild Lübben S. 23–24"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dar af ghcwist",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dar af ghewist",
+          "beleg_druck": "Druckbild Lübben S. 23–24"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Keine Frau kann ihre Leibzucht oder ihr Erbe nach ihrem Tod als Eigen behalten, solange man beweisen kann, dass es ihr nur auf Lebenszeit gegeben ist. Behauptet sie, es sei ihr Eigen, und wird sie dessen mit Recht überführt, so hat sie beides verloren, Eigen und Leibzucht.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-32-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Keine Frau kann ihre Leibzucht oder ihr Erbe nach ihrem Tod als Eigen behalten, solange man beweisen kann, dass es ihr nur auf Lebenszeit gegeben ist.",
+          "adressat": "rolle:frau",
+          "modalitaet": "darf_nicht",
+          "handlung": "ihre Leibzucht als Eigen behalten oder vererben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "solange bewiesen werden kann, dass es nur auf Lebenszeit gegeben ist",
+          "ausnahme": null,
+          "wortlaut": "Nin wif ne mach oc to egene behalden ir liftucht noch ir erue na eren dode",
+          "beleg": "lr-i-32 § 1",
+          "begriffe": [
+            "begriff:leibzucht",
+            "begriff:eigen"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-32-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Behauptet sie, es sei ihr Eigen, und wird sie mit Recht überführt, verliert sie Eigen und Leibzucht.",
+          "adressat": "rolle:frau",
+          "modalitaet": "wird",
+          "handlung": "Eigen und Leibzucht verlieren, wenn sie fälschlich Eigentum behauptet",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn sie Eigentum behauptet und überführt wird",
+          "ausnahme": null,
+          "wortlaut": "se heuet beyde eghen unde liftucht uorlorn",
+          "beleg": "lr-i-32 § 1",
+          "begriffe": [
+            "begriff:leibzucht",
+            "begriff:eigen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    }
+  ]
+}

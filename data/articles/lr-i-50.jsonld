@@ -1,0 +1,195 @@
+{
+  "@context": "../context.jsonld",
+  "id": "lr-i-50",
+  "typ": "Artikel",
+  "stufe": "vertieft",
+  "buch": "lr-i",
+  "artikel": 50,
+  "zitierform": "Ldr. I 50",
+  "status": "ki-entwurf",
+  "ueberschrift_original": null,
+  "titel_modern": {
+    "text": "Gescheiterte Anklage als Friedensbrecher; Spielleute und Kämpen",
+    "provenienz": "ki-entwurf"
+  },
+  "beschreibung_modern": {
+    "text": "Wer einen anderen verwundet oder tötet und ihn dann als Friedensbrecher überführen will, ist selbst des Verbrechens überführt, wenn ihm das nicht gelingt. Spielleute und Uneheliche sind nicht Genossen von Räubern und Dieben, gegen die man Kämpen aufbieten könnte.",
+    "provenienz": "ki-entwurf"
+  },
+  "begriffe": {
+    "ids": [
+      "begriff:ungericht",
+      "begriff:klage",
+      "begriff:zweikampf"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "rollen": {
+    "ids": [
+      "rolle:klaeger",
+      "rolle:rechtloser",
+      "rolle:kaempe"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "querverweise": [
+    {
+      "ziel": "lr-i-38",
+      "art": "inhaltlich",
+      "grund": "Spielleute und Uneheliche sind rechtlos",
+      "provenienz": "ki-entwurf"
+    }
+  ],
+  "paragraphen": [
+    {
+      "id": "lr-i-50-s1",
+      "typ": "Paragraph",
+      "nr": 1,
+      "zitierform": "Ldr. I 50 § 1",
+      "kapitel_oldenburg": {
+        "text": "XXX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "28",
+        "zeile": 15,
+        "bis_seite": "28",
+        "bis_zeile": 18,
+        "blatt": 62,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n61/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          37
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Swe oc den andren wundet eder dodet unde ene uor gherichte uort unde ene to enen uredebrekere bereden wil, ne vuleumpt he des nicht, he is süluen uorwunnen des ungherichtes, des lie an eme ghedan heuet.",
+      "text_original": {
+        "text": "Swe oc den andren wundet eder dodet unde ene uor gherichte uort unde ene to enen uredebrekere bereden wil, ne vulcumpt he des nicht, he is süluen uorwunnen des ungherichtes, des he an eme ghedan heuet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ne vuleumpt he",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ne vulcumpt he",
+          "beleg_druck": "Druckbild Lübben S. 27"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "des lie an eme",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "des he an eme",
+          "beleg_druck": "Druckbild Lübben S. 27"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Wer einen anderen verwundet oder tötet, ihn vor Gericht bringt und ihn als Friedensbrecher überführen will, dem es aber nicht gelingt, der ist selbst des Verbrechens überführt, das er an jenem begangen hat.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-50-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer einen anderen verwundet oder tötet und ihn vor Gericht als Friedensbrecher überführen will, ist selbst des Verbrechens überführt, wenn ihm das nicht gelingt.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "wird",
+          "handlung": "selbst des Verbrechens überführt, wenn er den Verletzten nicht als Friedensbrecher überführt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn ihm der Beweis nicht gelingt",
+          "ausnahme": null,
+          "wortlaut": "ne vulcumpt he des nicht, he is süluen uorwunnen des ungherichtes",
+          "beleg": "lr-i-50 § 1",
+          "begriffe": [
+            "begriff:ungericht",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    },
+    {
+      "id": "lr-i-50-s2",
+      "typ": "Paragraph",
+      "nr": 2,
+      "zitierform": "Ldr. I 50 § 2",
+      "kapitel_oldenburg": {
+        "text": "XXXI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "28",
+        "zeile": 18,
+        "bis_seite": "28",
+        "bis_zeile": 21,
+        "blatt": 62,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n61/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          37
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Al si en man speleman eder vnechte gheboren, he nis doch roueres noch deues ghenot, alse men kempen up ene leden moghe. L",
+      "text_original": {
+        "text": "Al si en man speleman eder vnechte gheboren, he nis doch roueres noch deues ghenot, alse men kempen up ene leden moghe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "leden moghe. L",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "leden moghe.",
+          "beleg_druck": "Druckbild Lübben S. 27"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Auch wenn jemand Spielmann oder unehelich geboren ist, ist er doch nicht der Genosse von Räubern oder Dieben, so dass man Kämpen gegen ihn aufbieten könnte.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-50-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Auch ein Spielmann oder unehelich Geborener ist nicht Genosse von Räubern oder Dieben, sodass man Kämpen gegen ihn aufbieten könnte.",
+          "adressat": "rolle:rechtloser",
+          "modalitaet": "ist",
+          "handlung": "als Spielmann oder Unehelicher nicht Genosse von Räubern und Dieben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "he nis doch roueres noch deues ghenot, alse men kempen up ene leden moghe",
+          "beleg": "lr-i-50 § 2",
+          "begriffe": [
+            "begriff:zweikampf",
+            "begriff:rechtlosigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,467 @@
+{
+  "@context": "../context.jsonld",
+  "id": "lr-i-52",
+  "typ": "Artikel",
+  "stufe": "vertieft",
+  "buch": "lr-i",
+  "artikel": 52,
+  "zitierform": "Ldr. I 52",
+  "status": "ki-entwurf",
+  "ueberschrift_original": null,
+  "titel_modern": {
+    "text": "Verfügung über Eigen und fahrende Habe; Gaben in Krankheit",
+    "provenienz": "ki-entwurf"
+  },
+  "beschreibung_modern": {
+    "text": "Eigen und Leute darf niemand ohne Erbenzustimmung und echtes Ding weggeben; sonst ziehen die Erben es mit Urteil an sich. Fahrende Habe darf ein Mann ohne Erbenzustimmung vergeben, solange er gegürtet mit Schwert und Schild von einem Stein oder Stock einer Daumelle Höhe ohne Hilfe aufs Pferd kommt. Frau und Gesinde sind für Gaben des kranken Mannes nicht verantwortlich; die Frau haftet nur für das, was unter ihr verstorben ist.",
+    "provenienz": "ki-entwurf"
+  },
+  "begriffe": {
+    "ids": [
+      "begriff:verfuegung",
+      "begriff:eigen",
+      "begriff:fahrende-habe",
+      "begriff:echtes-ding",
+      "begriff:auflassung",
+      "begriff:gewere"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "rollen": {
+    "ids": [
+      "rolle:veraeusserer",
+      "rolle:erbe",
+      "rolle:dienstmann",
+      "rolle:ehefrau",
+      "rolle:gesinde"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "querverweise": [
+    {
+      "ziel": "lr-i-34",
+      "art": "inhaltlich",
+      "grund": "Veräußerung von Eigen",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-21",
+      "art": "inhaltlich",
+      "grund": "Leibzucht mit Erbenzustimmung",
+      "provenienz": "ki-entwurf"
+    }
+  ],
+  "paragraphen": [
+    {
+      "id": "lr-i-52-s1",
+      "typ": "Paragraph",
+      "nr": 1,
+      "zitierform": "Ldr. I 52 § 1",
+      "kapitel_oldenburg": {
+        "text": "V",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: VI"
+      },
+      "luebben": {
+        "seite": "29",
+        "zeile": 2,
+        "bis_seite": "29",
+        "bis_zeile": 7,
+        "blatt": 63,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n62/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          38
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Ane eruen ghelof uncle ane echte dinch ne mot nin man sin eghen noch sine lüde gheuen. Doch weslet wol de herren ere denestinan ane richte, ofte men de wederwesle bewisen imde betügben mach. Gift het weder recht an eruen ghelof, de erue vnderwim/es sie mid ordelen, also ofte he dot si, ghene det dar gaf, so hes nicht gheuen ne mochte.",
+      "text_original": {
+        "text": "Ane eruen ghelof unde ane echte dinch ne mot nin man sin eghen noch sine lüde gheuen. Doch weslet wol de herren ere denestman ane richte, ofte men de wederwesle bewisen unde betüghen mach. Gift het weder recht an eruen ghelof, de erue vnderwindes sic mid ordelen, also ofte he dot si, ghene det dar gaf, so hes nicht gheuen ne mochte.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghelof uncle ane echte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghelof unde ane echte",
+          "beleg_druck": "Druckbild Lübben S. 27"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ere denestinan ane richte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ere denestman ane richte",
+          "beleg_druck": "Druckbild Lübben S. 27"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bewisen imde betügben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bewisen unde betüghen",
+          "beleg_druck": "Druckbild Lübben S. 27"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "de erue vnderwim/es sie mid ordelen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "de erue vnderwindes sic mid ordelen",
+          "beleg_druck": "Druckbild Lübben S. 27",
+          "hinweis": "„d“ in „vnderwindes“ kursiv (Besserung Lübbens); Lübben Fn. 1: Hs. underwintes."
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Ohne Zustimmung der Erben und ohne echtes Ding darf niemand sein Eigen oder seine Leute weggeben. Doch tauschen die Herren ihre Dienstleute auch außerhalb des Gerichts, wenn man den Gegentausch nachweisen und bezeugen kann. Gibt jemand gegen das Recht ohne Zustimmung der Erben etwas weg, so bemächtigen sich die Erben des Gutes mit Urteilen, als wäre derjenige tot, der es gab, weil er es nicht geben durfte.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-52-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Ohne Zustimmung der Erben und ohne echtes Ding darf niemand sein Eigen oder seine Leute weggeben.",
+          "adressat": "rolle:veraeusserer",
+          "modalitaet": "darf_nicht",
+          "handlung": "Eigen oder Leute ohne Erbenzustimmung und echtes Ding weggeben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ane eruen ghelof unde ane echte dinch ne mot nin man sin eghen noch sine lüde gheuen",
+          "beleg": "lr-i-52 § 1",
+          "begriffe": [
+            "begriff:verfuegung",
+            "begriff:eigen",
+            "begriff:echtes-ding"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-52-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Doch tauschen die Herren ihre Dienstleute auch außerhalb des Gerichts, wenn man den Gegentausch beweisen und bezeugen kann.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf",
+          "handlung": "Dienstleute auch außerhalb des Gerichts tauschen",
+          "objekt": null,
+          "objekt_rolle": "rolle:dienstmann",
+          "bedingung": "wenn der Gegentausch bewiesen und bezeugt werden kann",
+          "ausnahme": null,
+          "wortlaut": "Doch weslet wol de herren ere denestman ane richte",
+          "beleg": "lr-i-52 § 1",
+          "begriffe": [],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-52-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Gibt jemand gegen das Recht ohne Erbenzustimmung etwas weg, ziehen die Erben es mit Urteilen an sich, als wäre der Geber tot.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "darf",
+          "handlung": "ohne Zustimmung Weggegebenes mit Urteil an sich ziehen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "de erue vnderwindes sic mid ordelen, also ofte he dot si",
+          "beleg": "lr-i-52 § 1",
+          "begriffe": [
+            "begriff:verfuegung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    },
+    {
+      "id": "lr-i-52-s2",
+      "typ": "Paragraph",
+      "nr": 2,
+      "zitierform": "Ldr. I 52 § 2",
+      "kapitel_oldenburg": {
+        "text": "VII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "29",
+        "zeile": 7,
+        "bis_seite": "29",
+        "bis_zeile": 14,
+        "blatt": 63,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n62/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          38,
+          39
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Alle uarende haue gift en man ane eruenghelof, dat he begort mid enen swerde uude mid enen Schilde up en ors comen mach uan enen stene eder stocke ener dumelen ho ane marines helpe, ersten men eme dat ors unde den stegherep halde. Also he desses nicht don ne mach ? so ne mach he gheuen noch laten noch lenen, dar het gheneme mede untfere, de des na sinen dode wardende is.",
+      "text_original": {
+        "text": "Alle uarende haue gift en man ane eruenghelof, dat he begort mid enen swerde unde mid enen schilde up en ors comen mach uan enen stene eder stocke ener dumelen ho ane mannes helpe, ersten men eme dat ors unde den stegherep halde. Also he desses nicht don ne mach, so ne mach he gheuen noch laten noch lenen, dar het gheneme mede untfere, de des na sinen dode wardende is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "swerde uude mid enen Schilde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "swerde unde mid enen schilde",
+          "beleg_druck": "Druckbild Lübben S. 27",
+          "hinweis": "Lübben Fn. 2: Hs. schilde und up."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ane marines helpe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ane mannes helpe",
+          "beleg_druck": "Druckbild Lübben S. 27"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dat ors unde den",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 27",
+          "hinweis": "Lübben Fn. 3: Hs. in."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nicht don ne mach ? so",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nicht don ne mach, so",
+          "beleg_druck": "Druckbild Lübben S. 27"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Alle fahrende Habe darf ein Mann ohne Zustimmung der Erben weggeben, solange er mit Schwert und Schild gegürtet von einem Stein oder Stock, eine Daumelle hoch, ohne fremde Hilfe auf ein Pferd steigen kann, wobei man ihm Pferd und Steigbügel halten darf. Kann er das nicht mehr, so darf er nichts mehr geben, auflassen oder verleihen, wodurch er es dem entzöge, der nach seinem Tod darauf wartet.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-52-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Alle fahrende Habe darf ein Mann ohne Erbenzustimmung vergeben, solange er mit Schwert und Schild gegürtet von einem Stein oder Stock einer Daumelle Höhe ohne fremde Hilfe aufs Pferd kommt.",
+          "adressat": "rolle:veraeusserer",
+          "modalitaet": "darf",
+          "handlung": "fahrende Habe ohne Erbenzustimmung vergeben, solange er gegürtet ohne Hilfe aufs Pferd kommt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "solange er die Reiterprobe bestehen kann",
+          "ausnahme": null,
+          "wortlaut": "Alle uarende haue gift en man ane eruenghelof, dat he begort mid enen swerde unde mid enen schilde up en ors comen mach",
+          "beleg": "lr-i-52 § 2",
+          "begriffe": [
+            "begriff:verfuegung",
+            "begriff:fahrende-habe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-52-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Kann er das nicht mehr, darf er nichts mehr geben, auflassen oder verleihen, wodurch er es dem entzöge, der nach seinem Tod darauf wartet.",
+          "adressat": "rolle:veraeusserer",
+          "modalitaet": "darf_nicht",
+          "handlung": "nach Verlust dieser Kraft noch zum Nachteil der Erben vergeben",
+          "objekt": null,
+          "objekt_rolle": "rolle:erbe",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "so ne mach he gheuen noch laten noch lenen",
+          "beleg": "lr-i-52 § 2",
+          "begriffe": [
+            "begriff:verfuegung",
+            "begriff:auflassung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    },
+    {
+      "id": "lr-i-52-s3",
+      "typ": "Paragraph",
+      "nr": 3,
+      "zitierform": "Ldr. I 52 § 3",
+      "kapitel_oldenburg": null,
+      "luebben": {
+        "seite": "29",
+        "zeile": 14,
+        "bis_seite": "29",
+        "bis_zeile": 17,
+        "blatt": 63,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n62/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          39
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Swat he auer gheuen ghenomen lieft mid vnrechte, dat mot he wol weder laten an ghenes were, dar ne mach he dan nine gaue an spreken, mer solek recht, also he er dar an hadde, er it eme ghenomen wurde.",
+      "text_original": {
+        "text": "Swat he auer ghenen ghenomen heft mid vnrechte, dat mot he wol weder laten an ghenes were, dar ne mach he dan nine gaue an spreken, mer solek recht, also he er dar an hadde, er it eme ghenomen wurde.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Swat he auer gheuen ghenomen lieft",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Swat he auer ghenen ghenomen heft",
+          "beleg_druck": "Druckbild Lübben S. 27"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dat mot he wol weder laten",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 27",
+          "hinweis": "Im Druck „weder ‖ (f. 28) laten“ (Blattwechsel der Hs.)."
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Was er aber jenem zu Unrecht genommen hat, das muss er in dessen Gewere zurücklassen; daran kann er dann keine Gabe geltend machen, sondern nur das Recht, das er vorher daran hatte, bevor es ihm genommen wurde.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druck „Swat he auer ghenen ghenomen heft“ (OCR „gheuen ghenomen lieft“): „jenem genommen“, nicht „gegeben oder genommen“. Der Satzsinn des zweiten Teils bleibt unsicher."
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-52-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Was er jenem zu Unrecht genommen hat, muss er in dessen Gewere zurücklassen; dann kann er daran keine Gabe geltend machen, nur sein früheres Recht.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "zu Unrecht Genommenes in die Gewere des anderen zurücklassen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "dat mot he wol weder laten an ghenes were",
+          "beleg": "lr-i-52 § 3",
+          "begriffe": [
+            "begriff:gewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    },
+    {
+      "id": "lr-i-52-s4",
+      "typ": "Paragraph",
+      "nr": 4,
+      "zitierform": "Ldr. I 52 § 4",
+      "kapitel_oldenburg": {
+        "text": "VIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: IX"
+      },
+      "luebben": {
+        "seite": "29",
+        "zeile": 18,
+        "bis_seite": "29",
+        "bis_zeile": 24,
+        "blatt": 63,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n62/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          39
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Swe in siner suke sine haue uorgift eder ut sat to der tid*), so hes nicht don mach, dat wif unde inghesinne ne sal niman dar umme schüldighen, wante se ne mosten des mannes gaue nicht weder spreken, se si recht eder unrecht. Gift men iemende mid unrechte icht, dat uordere me mit rechte uppe den, den it ghegheuen is. Dat wif ne antwordet uor nin des mannes god, mer uor dat, dat under ir bestoruen is.",
+      "text_original": {
+        "text": "Swe in siner suke sine haue uorgift eder ut sat to der tid, so hes nicht don mach, dat wif unde inghesinne ne sal niman dar umme schüldighen, wante se ne mosten des mannes gaue nicht weder spreken, se si recht eder unrecht. Gift men iemende mid unrechte icht, dat uordere me mit rechte uppe den, den it ghegheuen is. Dat wif ne antwordet uor nin des mannes god, mer uor dat, dat under ir bestoruen is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "to der tid*), so hes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "to der tid, so hes",
+          "beleg_druck": "Druckbild Lübben S. 27",
+          "hinweis": "„tid“ kursiv; Lübben Fn. 4: fehlt Hs."
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Wenn jemand in seiner Krankheit seine Habe weggibt oder verpfändet, zu einer Zeit, da er das nicht mehr tun darf, so soll man deswegen weder die Frau noch das Gesinde beschuldigen, denn sie durften der Gabe des Mannes nicht widersprechen, ob sie recht war oder unrecht. Gibt man jemandem zu Unrecht etwas, so fordere man es mit Recht von dem zurück, dem es gegeben wurde. Die Frau haftet für kein Gut des Mannes außer für das, was bei ihr hinterlassen wurde.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-52-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Gibt jemand in seiner Krankheit Habe weg, wenn er es nicht mehr darf, soll niemand Frau und Gesinde deswegen beschuldigen, denn sie durften der Gabe nicht widersprechen.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "Frau und Gesinde für Gaben des kranken Mannes beschuldigen",
+          "objekt": null,
+          "objekt_rolle": "rolle:ehefrau",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "dat wif unde inghesinne ne sal niman dar umme schüldighen",
+          "beleg": "lr-i-52 § 4",
+          "begriffe": [
+            "begriff:verfuegung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-52-s4-r2",
+          "typ": "Rechtssatz",
+          "satz": "Die Frau haftet für kein Gut des Mannes außer für das, was unter ihr verstorben (bei ihr hinterlassen) ist.",
+          "adressat": "rolle:ehefrau",
+          "modalitaet": "ist",
+          "handlung": "nur für das unter ihr verstorbene Gut haften",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Dat wif ne antwordet uor nin des mannes god, mer uor dat, dat under ir bestoruen is",
+          "beleg": "lr-i-52 § 4",
+          "begriffe": [],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    }
+  ]
+}

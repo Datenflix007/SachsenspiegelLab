@@ -1,0 +1,314 @@
+{
+  "@context": "../context.jsonld",
+  "id": "lr-i-47",
+  "typ": "Artikel",
+  "stufe": "vertieft",
+  "buch": "lr-i",
+  "artikel": 47,
+  "zitierform": "Ldr. I 47",
+  "status": "ki-entwurf",
+  "ueberschrift_original": null,
+  "titel_modern": {
+    "text": "Eid, Gewährschaft und Dauer der gerichtlichen Vormundschaft bei Frauen",
+    "provenienz": "ki-entwurf"
+  },
+  "beschreibung_modern": {
+    "text": "Eide müssen Frauen selbst leisten, nicht ihr Vormund. Der rechte Vormund gelobt, empfängt und leistet für sie die Gewähr. Ein vom Gericht bestellter Vormund gelobt und empfängt die Gewähr nur, haftet dafür nicht und ist nur zur Wahrheit verpflichtet; seine Vormundschaft dauert nur so lange wie die Gerichtssitzung.",
+    "provenienz": "ki-entwurf"
+  },
+  "begriffe": {
+    "ids": [
+      "begriff:eid",
+      "begriff:gewaehrschaft",
+      "begriff:vormundschaft"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "rollen": {
+    "ids": [
+      "rolle:frau",
+      "rolle:rechter-vormund",
+      "rolle:gerichtlicher-vormund",
+      "rolle:richter"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "querverweise": [
+    {
+      "ziel": "lr-i-43",
+      "art": "inhaltlich",
+      "grund": "Bestellung eines gerichtlichen Vormunds",
+      "provenienz": "ki-entwurf"
+    }
+  ],
+  "paragraphen": [
+    {
+      "id": "lr-i-47-s1",
+      "typ": "Paragraph",
+      "nr": 1,
+      "zitierform": "Ldr. I 47 § 1",
+      "kapitel_oldenburg": {
+        "text": "XXIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "27",
+        "zeile": 19,
+        "bis_seite": "27",
+        "bis_zeile": 22,
+        "blatt": 61,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n60/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          36
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Swar it den urowen to eden campt, de solen se suluen don unde nicht er uoremunde. Ir rechte uoremunde sal oc ghewere uor se louen, untfan unde lesten.",
+      "text_original": {
+        "text": "Swar it den urowen to eden cumpt, de solen se suluen don unde nicht er uoremunde. Ir rechte uoremunde sal oc ghewere uor se louen, untfan unde lesten.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "campt",
+          "lesung": "cumpt",
+          "beleg_druck": "Druckbild Lübben S. 27",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "fussnote",
+          "ocr": "de solen",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 27",
+          "hinweis": "Lübben Fn. 3 (laut OCR der Fußnote): Hs. den",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "fussnote",
+          "ocr": "suluen don",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 27",
+          "hinweis": "„suluen“ kursiv; Lübben Fn. 4 (laut OCR der Fußnote): fehlt Hs.; die anderen Hss. haben es",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Wenn es bei Frauen zu einem Eid kommt, sollen sie ihn selbst leisten und nicht ihr Vormund. Ihr rechter Vormund soll aber für sie Gewähr geloben, empfangen und leisten.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-47-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Kommt es bei Frauen zu einem Eid, müssen sie ihn selbst leisten und nicht ihr Vormund.",
+          "adressat": "rolle:frau",
+          "modalitaet": "muss",
+          "handlung": "Eide selbst leisten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swar it den urowen to eden cumpt, de solen se suluen don unde nicht er uoremunde",
+          "beleg": "lr-i-47 § 1",
+          "begriffe": [
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-47-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Der Vormund leistet den Eid nicht an Stelle der Frau.",
+          "adressat": "rolle:vormund",
+          "modalitaet": "darf_nicht",
+          "handlung": "für die Frau den Eid leisten",
+          "objekt": null,
+          "objekt_rolle": "rolle:frau",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "unde nicht er uoremunde",
+          "beleg": "lr-i-47 § 1",
+          "begriffe": [
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-47-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Der rechte Vormund soll für die Frau Gewähr geloben, empfangen und leisten.",
+          "adressat": "rolle:rechter-vormund",
+          "modalitaet": "muss",
+          "handlung": "für die Frau Gewähr geloben, empfangen und leisten",
+          "objekt": null,
+          "objekt_rolle": "rolle:frau",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ir rechte uoremunde sal oc ghewere uor se louen, untfan unde lesten",
+          "beleg": "lr-i-47 § 1",
+          "begriffe": [
+            "begriff:gewaehrschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    },
+    {
+      "id": "lr-i-47-s2",
+      "typ": "Paragraph",
+      "nr": 2,
+      "zitierform": "Ldr. I 47 § 2",
+      "kapitel_oldenburg": null,
+      "luebben": {
+        "seite": "27",
+        "zeile": 22,
+        "bis_seite": "27",
+        "bis_zeile": 27,
+        "blatt": 61,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n60/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          36
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "De uoremunde uan richtes baluen sal de ghewere vor se louen unde untfan, unde seder nine not dar vmme liden, men dat he der warheyt bekenne, alse hes uan richtes haluen gbeuraghet wirt; men sin uoremuntscap ne wäret nicht lenghere, wante alse dat richte wäret. To ieweliken dinghe mot de richtere wol sünderlikeu uoremünden gheuen.",
+      "text_original": {
+        "text": "De uoremunde uan richtes haluen sal de ghewere vor se louen unde untfan, unde seder nine not dar vmme liden, men dat he der warheyt bekenne, alse hes uan richtes haluen gheuraghet wirt; men sin uoremuntscap ne waret nicht lenghere, wante alse dat richte waret. To ieweliken dinghe mot de richtere wol sünderliken uoremünden gheuen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "baluen",
+          "lesung": "haluen",
+          "beleg_druck": "Druckbild Lübben S. 27",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "gbeuraghet",
+          "lesung": "gheuraghet",
+          "beleg_druck": "Druckbild Lübben S. 27",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "wäret",
+          "lesung": "waret",
+          "beleg_druck": "Druckbild Lübben S. 27",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "sünderlikeu",
+          "lesung": "sünderliken",
+          "beleg_druck": "Druckbild Lübben S. 27",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Der vom Gericht bestellte Vormund soll die Gewähr für sie geloben und empfangen und danach deswegen nichts zu befürchten haben, außer dass er die Wahrheit bekennen muss, wenn er von Gerichts wegen gefragt wird; seine Vormundschaft dauert aber nicht länger als die Gerichtssitzung. Zu jedem Gerichtstag darf der Richter einen eigenen Vormund bestellen.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-47-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der vom Gericht bestellte Vormund soll die Gewähr für die Frau geloben und empfangen.",
+          "adressat": "rolle:gerichtlicher-vormund",
+          "modalitaet": "muss",
+          "handlung": "für die Frau Gewähr geloben und empfangen",
+          "objekt": null,
+          "objekt_rolle": "rolle:frau",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De uoremunde uan richtes haluen sal de ghewere vor se louen unde untfan",
+          "beleg": "lr-i-47 § 2",
+          "begriffe": [
+            "begriff:gewaehrschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-47-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Der gerichtliche Vormund hat deswegen keine Haftung zu befürchten; er muss nur die Wahrheit bekennen, wenn das Gericht ihn fragt.",
+          "adressat": "rolle:gerichtlicher-vormund",
+          "modalitaet": "ist",
+          "handlung": "nicht haftbar für die Gewähr, nur zur Wahrheit verpflichtet",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "unde seder nine not dar vmme liden, men dat he der warheyt bekenne",
+          "beleg": "lr-i-47 § 2",
+          "begriffe": [
+            "begriff:gewaehrschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-47-s2-r3",
+          "typ": "Rechtssatz",
+          "satz": "Die Vormundschaft des gerichtlichen Vormunds dauert nicht länger als die Gerichtssitzung.",
+          "adressat": "rolle:gerichtlicher-vormund",
+          "modalitaet": "ist",
+          "handlung": "nur für die Dauer der Gerichtssitzung Vormund",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "men sin uoremuntscap ne waret nicht lenghere, wante alse dat richte waret",
+          "beleg": "lr-i-47 § 2",
+          "begriffe": [
+            "begriff:vormundschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-47-s2-r4",
+          "typ": "Rechtssatz",
+          "satz": "Zu jedem Gerichtstag darf der Richter einen eigenen Vormund bestellen.",
+          "adressat": "rolle:richter",
+          "modalitaet": "darf",
+          "handlung": "zu jedem Gerichtstag einen eigenen Vormund bestellen",
+          "objekt": null,
+          "objekt_rolle": "rolle:gerichtlicher-vormund",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "To ieweliken dinghe mot de richtere wol sünderliken uoremünden gheuen",
+          "beleg": "lr-i-47 § 2",
+          "begriffe": [
+            "begriff:vormundschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    }
+  ]
+}

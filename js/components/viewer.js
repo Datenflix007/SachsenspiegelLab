@@ -115,7 +115,7 @@ export function createViewer(host, opts = {}) {
     if (osd) osd.open(`${p.imageServiceUrl}/info.json`);
     else if (fallback) {
       fallback.img.alt = altText(p);
-      fallback.img.src = `${p.imageServiceUrl}/full/1000,/0/default.jpg`;
+      fallback.img.src = `${p.imageServiceUrl}/full/${Math.min(1600, p.width || 1000)},/0/default.jpg`;
     }
   }
 
@@ -132,12 +132,15 @@ export function createViewer(host, opts = {}) {
     // Textzeilen
     out += `<g class="tl-layer">`;
     for (const ln of layers.lines || []) {
-      const [x, y, w, h] = ln.rect;
-      const fs = Y(h) * 0.58;
+      const [textX, textY, textW, textH] = ln.rect;
+      // The frame is an observed manuscript row. The transcription itself can
+      // still occupy a subrange when two sections meet on that same row.
+      const [boxX, boxY, boxW, boxH] = ln.physicalRect || ln.rect;
+      const fs = Y(boxH) * 0.58;
       const hl = ln.sectionId === hlSection ? " is-hl" : "";
       out += `<g class="tl${hl}" data-sec="${esc(ln.sectionId)}" tabindex="-1"><title>${esc(ln.label || "")}</title>
-        <rect class="tl-bg" x="${X(x)}" y="${Y(y)}" width="${X(w)}" height="${Y(h)}" rx="${3 * unit()}"/>
-        ${ln.text ? `<text class="tl-text" x="${X(x) + 2 * unit()}" y="${Y(y) + Y(h) * 0.72}" font-size="${fs}" ${ln.text.length >= 28 || ln.partial ? `textLength="${Math.max(10, X(w) - 4 * unit())}" lengthAdjust="spacingAndGlyphs"` : ""}>${esc(ln.text)}</text>` : ""}
+        <rect class="tl-bg" x="${X(boxX)}" y="${Y(boxY)}" width="${X(boxW)}" height="${Y(boxH)}" rx="${3 * unit()}"/>
+        ${ln.text ? `<text class="tl-text" x="${X(textX) + 2 * unit()}" y="${Y(textY) + Y(textH) * 0.72}" font-size="${fs}" ${ln.text.length >= 28 || ln.partial ? `textLength="${Math.max(10, X(textW) - 4 * unit())}" lengthAdjust="spacingAndGlyphs"` : ""}>${esc(ln.text)}</text>` : ""}
       </g>`;
     }
     out += `</g><g class="mk-layer">${marksSvg()}</g><g class="sh-layer">`;
@@ -222,7 +225,15 @@ export function createViewer(host, opts = {}) {
     svg.querySelectorAll(".tl").forEach((n) => n.classList.toggle("is-hl", n.dataset.sec === id));
     if (focus) {
       const lines = (layers.lines || []).filter((l) => l.sectionId === id);
-      if (lines.length) fitTo(lines.flatMap((l) => [[l.rect[0], l.rect[1]], [l.rect[0] + l.rect[2], l.rect[1] + l.rect[3]]]), 0.35);
+      if (lines.length) {
+        fitTo(
+          lines.flatMap((l) => {
+            const [x, y, w, h] = l.physicalRect || l.rect;
+            return [[x, y], [x + w, y + h]];
+          }),
+          0.35
+        );
+      }
     }
   }
 
@@ -367,38 +378,5 @@ export function createViewer(host, opts = {}) {
   };
 }
 
-/** Textzeilen einer Seite aus den Transkriptionen bauen. */
-export function linesForPage(data, pageNumber) {
-  const regions = data.lineRegions?.[String(pageNumber)]?.lines || [];
-  const byLine = new Map();
-  for (const t of data.transcriptionsByPage.get(pageNumber) || []) {
-    const a = data.articleById.get(t.articleId);
-    for (const r of t.textRegions) {
-      if (r.pageNumber !== pageNumber || !regions[r.line]) continue;
-      if (!byLine.has(r.line)) byLine.set(r.line, []);
-      byLine.get(r.line).push({
-        sectionId: t.sectionId,
-        articleId: t.articleId,
-        text: t.plainText.slice(r.from, r.to).trim(),
-        from: r.from,
-        to: r.to,
-        label: `${a?.label || t.articleId} § ${t.section} (Zuordnung geschätzt)`,
-        order: (data.articleIndex.get(t.articleId) ?? 0) * 100 + t.section,
-      });
-    }
-  }
-  // Teilen sich mehrere §§ eine Zeile, wird die Zeile anteilig nach Textlänge aufgeteilt.
-  const out = [];
-  for (const [line, items] of byLine) {
-    items.sort((a, b) => a.order - b.order);
-    const [x, y, w, h] = regions[line];
-    const total = items.reduce((n, it) => n + Math.max(1, it.text.length), 0);
-    let cx = x;
-    for (const it of items) {
-      const iw = (w * Math.max(1, it.text.length)) / total;
-      out.push({ ...it, rect: [cx, y, iw, h], partial: items.length > 1 });
-      cx += iw;
-    }
-  }
-  return out;
-}
+// Zeilen je Seite: reine Funktion in lines.js (auch im Build genutzt)
+export { linesForPage } from "./lines.js";

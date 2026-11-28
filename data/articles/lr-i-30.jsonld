@@ -1,0 +1,116 @@
+{
+  "@context": "../context.jsonld",
+  "id": "lr-i-30",
+  "typ": "Artikel",
+  "stufe": "vertieft",
+  "buch": "lr-i",
+  "artikel": 30,
+  "zitierform": "Ldr. I 30",
+  "status": "ki-entwurf",
+  "ueberschrift_original": null,
+  "titel_modern": {
+    "text": "Erbrecht Zugezogener nach dem Recht des Landes",
+    "provenienz": "ki-entwurf"
+  },
+  "beschreibung_modern": {
+    "text": "Wer ins Land Sachsen zugezogen ist, empfängt Erbe nach dem Recht des Landes, nicht nach seinem eigenen, ob Bayer, Schwabe oder Franke.",
+    "provenienz": "ki-entwurf"
+  },
+  "begriffe": {
+    "ids": [
+      "begriff:erbe"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "rollen": {
+    "ids": [
+      "rolle:zugezogener",
+      "rolle:erbe"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "querverweise": [
+    {
+      "ziel": "lr-i-19",
+      "art": "inhaltlich",
+      "grund": "Schwäbisches Recht",
+      "provenienz": "ki-entwurf"
+    }
+  ],
+  "paragraphen": [
+    {
+      "id": "lr-i-30-s1",
+      "typ": "Paragraph",
+      "nr": 1,
+      "zitierform": "Ldr. I 30 § 1",
+      "kapitel_oldenburg": {
+        "text": "XXVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "23",
+        "zeile": 31,
+        "bis_seite": "23",
+        "bis_zeile": 33,
+        "blatt": 53,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n52/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          31
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "lewelich incomen man entfeyd erue in den lande to sassen na des Landes rechte, nicht na des mannes, he si beyer, swaue eder uranke.",
+      "text_original": {
+        "text": "Iewelich incomen man entfeyd erue in den lande to sassen na des landes rechte, nicht na des mannes, he si beyer, swaue eder uranke.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lewelich incomen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Iewelich incomen",
+          "beleg_druck": "Druckbild Lübben S. 23"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "na des Landes rechte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "na des landes rechte",
+          "beleg_druck": "Druckbild Lübben S. 23"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Jeder Zugezogene empfängt Erbe im Land Sachsen nach dem Recht des Landes und nicht nach dem seiner Person, sei er Bayer, Schwabe oder Franke.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-30-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Jeder Zugezogene empfängt Erbe im Land Sachsen nach dem Recht des Landes, nicht nach seinem eigenen, sei er Bayer, Schwabe oder Franke.",
+          "adressat": "rolle:zugezogener",
+          "modalitaet": "wird",
+          "handlung": "Erbe nach dem Recht des Landes Sachsen empfangen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Iewelich incomen man entfeyd erue in den lande to sassen na des landes rechte, nicht na des mannes",
+          "beleg": "lr-i-30 § 1",
+          "begriffe": [
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    }
+  ]
+}

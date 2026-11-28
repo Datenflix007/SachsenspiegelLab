@@ -1,0 +1,83 @@
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix ssp:  <https://datenflix007.github.io/SachsenspiegelLab/ontology#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+# SHACL-Shapes für den Gesamtgraphen (build/graph.ttl inkl. abgeleiteter Tripel
+# ssp:teilVon, ssp:belegtIn, ssp:betrifftRolle, ssp:betrifftBegriff, ssp:verweistAuf).
+
+ssp:ProvenienzShape a sh:NodeShape ;
+    sh:targetClass ssp:Feld ;
+    sh:property [ sh:path rdf:value ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ;
+                  sh:message "Feld ohne Text." ] ;
+    sh:property [ sh:path ssp:provenienz ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:in ( ssp:quelle ssp:ki-entwurf ssp:geprueft ) ;
+                  sh:message "Feld ohne gültige Provenienz." ] .
+
+ssp:ArtikelShape a sh:NodeShape ;
+    sh:targetClass ssp:Artikel ;
+    sh:property [ sh:path ssp:zitierform ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
+    sh:property [ sh:path ssp:artikelNr ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ] ;
+    sh:property [ sh:path ssp:status ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( ssp:quelle ssp:ki-entwurf ssp:geprueft ) ] ;
+    sh:property [ sh:path ssp:titelModern ; sh:minCount 1 ; sh:maxCount 1 ; sh:class ssp:Feld ] ;
+    sh:property [ sh:path ssp:beschreibungModern ; sh:minCount 1 ; sh:maxCount 1 ; sh:class ssp:Feld ] ;
+    sh:property [ sh:path ssp:hatParagraph ; sh:minCount 1 ; sh:class ssp:Paragraph ] ;
+    sh:property [ sh:path ssp:betrifftRolle ; sh:class ssp:Rolle ;
+                  sh:message "Artikel verweist auf eine Rolle, die in concepts.jsonld fehlt." ] ;
+    sh:property [ sh:path ssp:betrifftBegriff ; sh:class ssp:Rechtsbegriff ;
+                  sh:message "Artikel verweist auf einen Begriff, der in concepts.jsonld fehlt." ] ;
+    sh:property [ sh:path ssp:verweistAuf ; sh:class ssp:Artikel ; sh:severity sh:Warning ;
+                  sh:message "Querverweis auf einen (noch) nicht migrierten Artikel." ] .
+
+ssp:ParagraphShape a sh:NodeShape ;
+    sh:targetClass ssp:Paragraph ;
+    sh:property [ sh:path ssp:teilVon ; sh:minCount 1 ; sh:maxCount 1 ; sh:class ssp:Artikel ] ;
+    sh:property [ sh:path ssp:paragraphNr ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ] ;
+    sh:property [ sh:path ssp:zitierform ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ssp:textOcr ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
+    sh:property [ sh:path ssp:textOriginal ; sh:minCount 1 ; sh:maxCount 1 ; sh:class ssp:Feld ] ;
+    sh:property [ sh:path ssp:uebersetzungFrei ; sh:minCount 1 ; sh:maxCount 1 ; sh:class ssp:Feld ] ;
+    sh:property [ sh:path ssp:luebben ; sh:maxCount 1 ; sh:class ssp:Fundstelle ] .
+
+ssp:FundstelleShape a sh:NodeShape ;
+    sh:targetClass ssp:Fundstelle ;
+    sh:property [ sh:path ssp:luebbenSeite ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ssp:luebbenZeile ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 1 ] ;
+    sh:property [ sh:path ssp:digitalisat ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] .
+
+ssp:RechtssatzShape a sh:NodeShape ;
+    sh:targetClass ssp:Rechtssatz ;
+    sh:property [ sh:path ssp:belegtIn ; sh:minCount 1 ; sh:maxCount 1 ; sh:class ssp:Paragraph ;
+                  sh:message "Rechtssatz ohne (oder mit mehrdeutigem) Beleg-Paragraphen." ] ;
+    sh:property [ sh:path ssp:adressat ; sh:minCount 1 ; sh:maxCount 1 ; sh:class ssp:Rolle ;
+                  sh:message "Adressat fehlt oder ist keine bekannte Rolle." ] ;
+    sh:property [ sh:path ssp:objektRolle ; sh:maxCount 1 ; sh:class ssp:Rolle ] ;
+    sh:property [ sh:path ssp:modalitaet ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:in ( ssp:darf ssp:muss ssp:darf_nicht ssp:ist ssp:wird ) ] ;
+    sh:property [ sh:path ssp:handlung ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
+    sh:property [ sh:path ssp:satz ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
+    sh:property [ sh:path ssp:wortlaut ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 8 ] ;
+    sh:property [ sh:path ssp:beleg ; sh:minCount 1 ; sh:maxCount 1 ; sh:pattern "^[a-z0-9-]+ § [0-9]+$" ] ;
+    sh:property [ sh:path ssp:bedingung ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ssp:ausnahme ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ssp:betrifftBegriff ; sh:class ssp:Rechtsbegriff ] ;
+    sh:property [ sh:path ssp:provenienz ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( ssp:quelle ssp:ki-entwurf ssp:geprueft ) ] .
+
+ssp:OcrHinweisShape a sh:NodeShape ;
+    sh:targetClass ssp:OcrHinweis ;
+    sh:property [ sh:path ssp:ocrForm ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path ssp:art ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( "korrigiert" "unsicher" "zeichen" "apparat" "fussnote" ) ] ;
+    sh:property [ sh:path ssp:provenienz ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+ssp:KonzeptShape a sh:NodeShape ;
+    sh:targetClass ssp:Konzept ;
+    sh:property [ sh:path skos:prefLabel ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path skos:inScheme ; sh:minCount 1 ; sh:in ( ssp:Rollen ssp:Rechtsbegriffe ) ] ;
+    sh:property [ sh:path skos:definition ; sh:minCount 1 ; sh:maxCount 1 ; sh:class ssp:Feld ] ;
+    sh:property [ sh:path skos:broader ; sh:class ssp:Konzept ] .
+
+ssp:QuerverweisShape a sh:NodeShape ;
+    sh:targetClass ssp:Querverweis ;
+    sh:property [ sh:path ssp:ziel ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+    sh:property [ sh:path ssp:provenienz ; sh:minCount 1 ; sh:maxCount 1 ] .

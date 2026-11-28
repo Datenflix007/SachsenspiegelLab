@@ -1,0 +1,384 @@
+{
+  "@context": "../context.jsonld",
+  "id": "lr-i-38",
+  "typ": "Artikel",
+  "stufe": "vertieft",
+  "buch": "lr-i",
+  "artikel": 38,
+  "zitierform": "Ldr. I 38",
+  "status": "ki-entwurf",
+  "ueberschrift_original": null,
+  "titel_modern": {
+    "text": "Rechtlose und Geächtete",
+    "provenienz": "ki-entwurf"
+  },
+  "beschreibung_modern": {
+    "text": "Rechtlos sind Lohnkämpfer und ihre Kinder, Spielleute, unehelich Geborene, wer Diebstahl oder Raub durch Sühne beglichen hat und überführt ist, und wer Leib, Haut und Haar ausgelöst hat. Wer Jahr und Tag in der Reichsacht ist, wird rechtlos; Lehen fallen an den Herrn, Eigen an die königliche Gewalt, aus der die Erben es binnen Jahr und Tag lösen müssen. Der Geächtete kann sich aus der Acht lösen, sein Recht aber nur durch Tjost vor dem Heer des Kaisers zurückgewinnen, sein Gut nicht.",
+    "provenienz": "ki-entwurf"
+  },
+  "begriffe": {
+    "ids": [
+      "begriff:rechtlosigkeit",
+      "begriff:reichsacht",
+      "begriff:eigen",
+      "begriff:lehen",
+      "begriff:eid",
+      "begriff:ehelichkeit"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "rollen": {
+    "ids": [
+      "rolle:rechtloser",
+      "rolle:kaempe",
+      "rolle:erbe",
+      "rolle:lehnsherr",
+      "rolle:koenig",
+      "rolle:dienstmann"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "querverweise": [
+    {
+      "ziel": "lr-i-39",
+      "art": "inhaltlich",
+      "grund": "Beweis der Rechtlosen",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-16",
+      "art": "inhaltlich",
+      "grund": "Angeborenes Recht",
+      "provenienz": "ki-entwurf"
+    }
+  ],
+  "paragraphen": [
+    {
+      "id": "lr-i-38-s1",
+      "typ": "Paragraph",
+      "nr": 1,
+      "zitierform": "Ldr. I 38 § 1",
+      "kapitel_oldenburg": {
+        "text": "IX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "25",
+        "zeile": 14,
+        "bis_seite": "25",
+        "bis_zeile": 18,
+        "blatt": 57,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n56/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          33
+        ],
+        "zuordnung": "claude-visual"
+      },
+      "text_ocr": "Kempen unde ere kindere, spellude unde alle de unecht gheboren sin unde de düue eder rof sonet eder weder gheuet, unde ses uor richte vorwunnen werdet, eder de lif, hud unde har ledegLet, de sunt alle rechtlos.",
+      "text_original": {
+        "text": "Kempen unde ere kindere, spellude unde alle de unecht gheboren sin unde de düue eder rof sonet eder weder gheuet, unde ses uor richte vorwunnen werdet, eder de lif, hud unde har ledeghet, de sunt alle rechtlos.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "har ledegLet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "har ledeghet",
+          "beleg_druck": "Druckbild Lübben S. 24"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Lohnkämpfer und ihre Kinder, Spielleute und alle, die unehelich geboren sind, ferner die Diebstahl oder Raub durch Sühne oder Rückgabe beglichen haben und deswegen vor Gericht überführt worden sind, oder die Leib, Haut und Haar ausgelöst haben – sie alle sind rechtlos.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-38-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Lohnkämpfer und ihre Kinder, Spielleute, alle unehelich Geborenen, wer Diebstahl oder Raub durch Sühne oder Rückgabe beglichen hat und deswegen vor Gericht überführt ist, und wer Leib, Haut und Haar ausgelöst hat, sind alle rechtlos.",
+          "adressat": "rolle:rechtloser",
+          "modalitaet": "ist",
+          "handlung": "rechtlos sein: Kämpen, Spielleute, Uneheliche, überführte Diebe und Räuber",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Kempen unde ere kindere, spellude unde alle de unecht gheboren sin",
+          "beleg": "lr-i-38 § 1",
+          "begriffe": [
+            "begriff:rechtlosigkeit",
+            "begriff:ehelichkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    },
+    {
+      "id": "lr-i-38-s2",
+      "typ": "Paragraph",
+      "nr": 2,
+      "zitierform": "Ldr. I 38 § 2",
+      "kapitel_oldenburg": {
+        "text": "X",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XI"
+      },
+      "luebben": {
+        "seite": "25",
+        "zeile": 18,
+        "bis_seite": "25",
+        "bis_zeile": 27,
+        "blatt": 57,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n56/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          33,
+          34
+        ],
+        "zuordnung": "claude-visual"
+      },
+      "text_ocr": "De iar unde dach in des rikes achte sin, de delt men rechtlos unde uerdelt em eghen unde len, dat len den herren ledich, dat eghen in de conincliken walt. Ne tedet de emen r) nicht ut der conincliken walt binnen iare unde dage mit eren ede, se uerleset it mit sament gheneme, it ne beneme eme echte not, dat se nicht uore comen ne moghew; de not sal men auer bewisen, als en recht is. Denestmanne eghen ne mach in de conincliken walt nicht comen noch buten eres Leren walt, ofte se sie vor werket an eren rechte.",
+      "text_original": {
+        "text": "De iar unde dach in des rikes achte sin, de delt men rechtlos unde uerdelt em eghen unde len, dat len den herren ledich, dat eghen in de conincliken walt. Ne tedet de eruen nicht ut der conincliken walt binnen iare unde dage mit eren ede, se uerleset it mit sament gheneme, it ne beneme eme echte not, dat se nicht uore comen ne moghen; de not sal men auer bewisen, als en recht is. Denestmanne eghen ne mach in de conincliken walt nicht comen noch buten eres heren walt, ofte se sic vorwerket an eren rechte.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Ne tedet de emen r) nicht",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Ne tedet de eruen nicht",
+          "beleg_druck": "Druckbild Lübben S. 24",
+          "hinweis": "„n“ in „eruen“ kursiv (Besserung Lübbens); Lübben Fn. 1: Hs. erue."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mit sament gheneme",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 24",
+          "hinweis": "Lübben Fn. 2: Hs. ghenemente."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "comen ne moghew",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "comen ne moghen",
+          "beleg_druck": "Druckbild Lübben S. 24",
+          "hinweis": "„se“ und „n“ in „moghen“ kursiv; Lübben Fn. 3: Hs. he .. moghe, der Sing. wol veranlasst durch das vorhergehende eme, das Sing. u. Plur. (= ene) sein kann."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "buten eres Leren walt, ofte se sie vor werket",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "buten eres heren walt, ofte se sic vorwerket",
+          "beleg_druck": "Druckbild Lübben S. 24"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Wer Jahr und Tag in der Acht des Reiches ist, den erklärt man für rechtlos und spricht ihm Eigen und Lehen ab: das Lehen fällt dem Herrn heim, das Eigen der königlichen Gewalt. Holen die Erben es nicht binnen Jahr und Tag mit ihrem Eid aus der königlichen Gewalt, so verlieren sie es zusammen mit ihm, es sei denn, echte Not hat sie daran gehindert, vor Gericht zu erscheinen; die Not muss man aber, wie es Recht ist, nachweisen. Das Eigen von Dienstleuten kann nicht in die königliche Gewalt kommen und auch nicht aus der Gewalt ihres Herrn, wenn sie sich an ihrem Recht verwirken.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-38-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer Jahr und Tag in der Reichsacht ist, wird rechtlos; das Lehen fällt an den Herrn, das Eigen an die königliche Gewalt.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "nach Jahr und Tag in der Reichsacht rechtlos und verliert Eigen und Lehen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "nach Jahr und Tag in der Reichsacht",
+          "ausnahme": null,
+          "wortlaut": "De iar unde dach in des rikes achte sin, de delt men rechtlos unde uerdelt em eghen unde len",
+          "beleg": "lr-i-38 § 2",
+          "begriffe": [
+            "begriff:reichsacht",
+            "begriff:rechtlosigkeit",
+            "begriff:eigen",
+            "begriff:lehen"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-38-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Holen die Erben das Eigen nicht binnen Jahr und Tag mit ihrem Eid aus der königlichen Gewalt, verlieren sie es, außer echte Not hat sie gehindert, die sie nachweisen müssen.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "muss",
+          "handlung": "das Eigen binnen Jahr und Tag mit Eid aus der königlichen Gewalt lösen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn echte Not sie gehindert hat",
+          "wortlaut": "Ne tedet de eruen nicht ut der conincliken walt binnen iare unde dage mit eren ede, se uerleset it",
+          "beleg": "lr-i-38 § 2",
+          "begriffe": [
+            "begriff:reichsacht",
+            "begriff:eigen",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-38-s2-r3",
+          "typ": "Rechtssatz",
+          "satz": "Das Eigen von Dienstleuten kann nicht in die königliche Gewalt und nicht aus der Gewalt ihres Herrn kommen, wenn sie sich an ihrem Recht verwirken.",
+          "adressat": "rolle:dienstmann",
+          "modalitaet": "ist",
+          "handlung": "sein Eigen bei Verwirkung weder an die königliche Gewalt noch aus der Gewalt des Herrn verlieren",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Denestmanne eghen ne mach in de conincliken walt nicht comen noch buten eres heren walt",
+          "beleg": "lr-i-38 § 2",
+          "begriffe": [
+            "begriff:eigen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    },
+    {
+      "id": "lr-i-38-s3",
+      "typ": "Paragraph",
+      "nr": 3,
+      "zitierform": "Ldr. I 38 § 3",
+      "kapitel_oldenburg": null,
+      "luebben": {
+        "seite": "25",
+        "zeile": 27,
+        "blatt": 57,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n56/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          34
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Echte kindere mach de vnechte man seder mer nicht Winnen. Swe iar unde dach in des rikes achte is unde eme na der iartale echt unde recht uerdelt wirt, ut der achte mach he sie dan noch ten, so dat eme mit der achte niman sinen lif nemen ne mach. In sin recht ne can he auer nicht weder comen, he ne dyostere uor des keysers schare, dar he enen anderen coninch mit stride bestad; so wint he weder sin recht unde nicht sin göd, dat eme uerdelt is.",
+      "text_original": {
+        "text": "Echte kindere mach de vnechte man seder mer nicht winnen. Swe iar unde dach in des rikes achte is unde eme na der iartale echt unde recht uerdelt wirt, ut der achte mach he sic dan noch ten, so dat eme mit der achte niman sinen lif nemen ne mach. In sin recht ne can he auer nicht weder comen, he ne dyostere uor des keysers schare, dar he enen anderen coninch mit stride bestad; so wint he weder sin recht unde nicht sin göd, dat eme uerdelt is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "seder mer nicht Winnen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "seder mer nicht winnen",
+          "beleg_druck": "Druckbild Lübben S. 24–25",
+          "hinweis": "Im Druck „mer ‖ (f. 23b) nicht“ (Blattwechsel der Hs.)."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mach he sie dan noch ten",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mach he sic dan noch ten",
+          "beleg_druck": "Druckbild Lübben S. 24–25",
+          "hinweis": "„n“ in „dan“ kursiv; Lübben Fn. 4: Hs. da."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sinen lif nemen ne mach",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 24–25",
+          "hinweis": "Lübben Fn. 5: Hs. neman."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "schare, dar he enen",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 24–25",
+          "hinweis": "„dar“ kursiv; Lübben Fn. 6: Hs. de."
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Eheliche Kinder kann der rechtlose Mann danach nicht mehr bekommen. Wer Jahr und Tag in der Reichsacht ist und dem nach Ablauf dieser Frist Ehe und Recht abgesprochen werden, kann sich danach zwar noch aus der Acht lösen, so dass ihm wegen der Acht niemand das Leben nehmen darf. In sein Recht kann er aber nicht zurückkehren, es sei denn, er tjostiert vor dem Heer des Kaisers, wenn dieser einen anderen König im Kampf angreift; so gewinnt er sein Recht zurück, nicht aber sein Gut, das ihm abgesprochen wurde.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-38-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Eheliche Kinder kann der Rechtlose danach nicht mehr bekommen.",
+          "adressat": "rolle:rechtloser",
+          "modalitaet": "darf_nicht",
+          "handlung": "danach eheliche Kinder gewinnen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Echte kindere mach de vnechte man seder mer nicht winnen",
+          "beleg": "lr-i-38 § 3",
+          "begriffe": [
+            "begriff:rechtlosigkeit",
+            "begriff:ehelichkeit"
+          ],
+          "provenienz": "ki-entwurf",
+          "hinweis": "„vnechte man“ hier der rechtlos Gewordene; „darf nicht“ im Sinne von „kann nicht“."
+        },
+        {
+          "id": "lr-i-38-s3-r2",
+          "typ": "Rechtssatz",
+          "satz": "Der nach Jahr und Tag Geächtete kann sich aus der Acht lösen, sodass ihm niemand wegen der Acht das Leben nehmen darf; sein Recht gewinnt er nur zurück, wenn er vor dem Heer des Kaisers tjostiert, wenn dieser einen anderen König angreift – sein abgesprochenes Gut aber nicht.",
+          "adressat": "rolle:rechtloser",
+          "modalitaet": "darf",
+          "handlung": "sich aus der Acht lösen, sein Recht aber nur durch Tjost vor dem Heer des Kaisers zurückgewinnen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "so wint he weder sin recht unde nicht sin göd, dat eme uerdelt is",
+          "beleg": "lr-i-38 § 3",
+          "begriffe": [
+            "begriff:reichsacht",
+            "begriff:rechtlosigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    }
+  ]
+}

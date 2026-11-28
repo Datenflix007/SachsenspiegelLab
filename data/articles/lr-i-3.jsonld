@@ -1,0 +1,515 @@
+{
+  "@context": "../context.jsonld",
+  "id": "lr-i-3",
+  "typ": "Artikel",
+  "stufe": "vertieft",
+  "buch": "lr-i",
+  "artikel": 3,
+  "zitierform": "Ldr. I 3",
+  "status": "ki-entwurf",
+  "ueberschrift_original": null,
+  "titel_modern": {
+    "text": "Weltalter, Heerschildordnung und Berechnung der Verwandtschaftsgrade",
+    "provenienz": "ki-entwurf"
+  },
+  "beschreibung_modern": {
+    "text": "Der Artikel parallelisiert die sieben Weltalter mit den sieben Heerschilden der Lehnsordnung und mit sieben Gliedern der Sippe. Er zählt die Verwandtschaft am menschlichen Körper vom Haupt bis zum Nagel und bestimmt danach, wer zuerst erbt; die Erbberechtigung endet mit dem siebenten Glied.",
+    "provenienz": "ki-entwurf"
+  },
+  "begriffe": {
+    "ids": [
+      "begriff:heerschild",
+      "begriff:sippe",
+      "begriff:erbe",
+      "begriff:ebenbuertigkeit",
+      "begriff:lehnrecht"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "rollen": {
+    "ids": [
+      "rolle:koenig",
+      "rolle:geistliche",
+      "rolle:laienfuerst",
+      "rolle:freier-herr",
+      "rolle:schoeffenbarfreier",
+      "rolle:erbe"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "querverweise": [
+    {
+      "ziel": "lr-i-2",
+      "art": "inhaltlich",
+      "grund": "Stände der Freien (Schöffenbarfreie)",
+      "provenienz": "ki-entwurf"
+    }
+  ],
+  "paragraphen": [
+    {
+      "id": "lr-i-3-s1",
+      "typ": "Paragraph",
+      "nr": 1,
+      "zitierform": "Ldr. I 3 § 1",
+      "kapitel_oldenburg": {
+        "text": "XII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "12",
+        "zeile": 26,
+        "bis_seite": "12",
+        "bis_zeile": 32,
+        "blatt": 36,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n35/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          16
+        ],
+        "zuordnung": "claude-visual"
+      },
+      "text_ocr": "Origenes wissagede hir bevorn, dat ses werkle solden wesen, de wcrlt bi dusent iaren upgenomen, vnde in deme seueden solde sc togan. Nu is cundich uns van der hiligen scrift, dat an adamc de erste werlt began, in noe de andre, an abrabam de derde, an moysc de verde, an dauid de vifte, an godes bort de seste, in der seueden sin wi nu sunder wisse tal.",
+      "text_original": {
+        "text": "Origenes wissagede hir bevorn, dat ses werlde solden wesen, de werlt bi dusent iaren upgenomen, vnde in deme seueden solde se togan. Nu is cundich uns van der hiligen scrift, dat an adame de erste werlt began, in noe de andre, an abraham de derde, an moyse de verde, an dauid de vifte, an godes bort de seste, in der seueden sin wi nu sunder wisse tal.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "werkle",
+          "lesung": "werlde",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "wcrlt",
+          "lesung": "werlt",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "solde sc",
+          "lesung": "solde se",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "adamc",
+          "lesung": "adame",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "abrabam",
+          "lesung": "abraham",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "moysc",
+          "lesung": "moyse",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Origenes weissagte einst, es werde sechs Weltalter geben, jedes zu tausend Jahren gerechnet, und im siebenten solle die Welt vergehen. Aus der Heiligen Schrift wissen wir nun, dass mit Adam das erste Weltalter begann, mit Noah das zweite, mit Abraham das dritte, mit Mose das vierte, mit David das fünfte und mit Christi Geburt das sechste; im siebenten leben wir jetzt, ohne seine Dauer zu kennen.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": []
+    },
+    {
+      "id": "lr-i-3-s2",
+      "typ": "Paragraph",
+      "nr": 2,
+      "zitierform": "Ldr. I 3 § 2",
+      "kapitel_oldenburg": {
+        "text": "XIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "12",
+        "zeile": 35,
+        "bis_seite": "13",
+        "bis_zeile": 11,
+        "blatt": 36,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n35/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          16,
+          17
+        ],
+        "zuordnung": "claude-visual"
+      },
+      "text_ocr": "To der suluen wis sint de herescilde ut gelegct; der de conincg den ersten heuet, de bischope vnde de abbate unde de ebbediseben den andren, de leyen vorsten den derden, sint se der bischope man worden sin, de vrien heren den verden, de schepenbare lüde vnde de vrier heren man den viften; ere man voret den sesten. Alse de cristenheyt in der seueden werlt nine stedicheyt ne wet, wo lange se stan sole, also ne wet men och an deme seueden scilde, oft he lenreeht hebben moghe. De leyen vorsten hebbet auer den sesten seilt in den seueden bracht, sint se worden der biscope man, des er nicht ne was» Also de hercscilt in dem seueden tostat, also togeyt de sibbe an deme seueden.",
+      "text_original": {
+        "text": "To der suluen wis sint de herescilde ut geleget; der de conincg den ersten heuet, de bischope vnde de abbate unde de ebbedischen den andren, de leyen vorsten den derden, sint se der bischope man worden sin, de vrien heren den verden, de schepenbare lude vnde de vrier heren man den viften; ere man voret den sesten. Alse de cristenheyt in der seueden werlt nine stedicheyt ne wet, wo lange se stan sole, also ne wet men och an deme seueden scilde, oft he lenrecht hebben moghe. De leyen vorsten hebbet auer den sesten scilt in den seueden bracht, sint se worden der biscope man, des er nicht ne was. Also de herescilt in dem seueden tostat, also togeyt de sibbe an deme seueden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "gelegct",
+          "lesung": "geleget",
+          "beleg_druck": "Druckbild Lübben S. 12–13",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "ebbediseben",
+          "lesung": "ebbedischen",
+          "beleg_druck": "Druckbild Lübben S. 12–13",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "schepenbare lüde",
+          "lesung": "schepenbare lude",
+          "beleg_druck": "Druckbild Lübben S. 13",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "lenreeht",
+          "lesung": "lenrecht",
+          "beleg_druck": "Druckbild Lübben S. 13",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "seilt",
+          "lesung": "scilt",
+          "beleg_druck": "Druckbild Lübben S. 13",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "was» Also",
+          "lesung": "was. Also",
+          "beleg_druck": "Druckbild Lübben S. 13",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "hercscilt",
+          "lesung": "herescilt",
+          "beleg_druck": "Druckbild Lübben S. 13",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Auf dieselbe Weise sind die Heerschilde eingeteilt: Den ersten hat der König, die Bischöfe, Äbte und Äbtissinnen den zweiten, die Laienfürsten den dritten, seit sie Lehnsleute der Bischöfe geworden sind, die freien Herren den vierten, die schöffenbaren Leute und die Lehnsleute der freien Herren den fünften; deren Lehnsleute führen den sechsten. So wie die Christenheit im siebenten Weltalter nicht weiß, wie lange es dauern wird, so weiß man auch beim siebenten Schild nicht, ob er Lehnrecht haben kann. Die Laienfürsten haben aber den sechsten Schild in den siebenten gebracht, seit sie Lehnsleute der Bischöfe geworden sind, was früher nicht so war. So wie der Heerschild mit dem siebenten endet, so endet auch die Verwandtschaft mit dem siebenten Glied.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-3-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der König hat den ersten Heerschild.",
+          "adressat": "rolle:koenig",
+          "modalitaet": "ist",
+          "handlung": "Inhaber des ersten Heerschilds",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "der de conincg den ersten heuet",
+          "beleg": "lr-i-3 § 2",
+          "begriffe": [
+            "begriff:heerschild"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-3-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Bischöfe, Äbte und Äbtissinnen haben den zweiten Heerschild.",
+          "adressat": "rolle:geistliche",
+          "modalitaet": "ist",
+          "handlung": "Inhaber des zweiten Heerschilds",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "de bischope vnde de abbate unde de ebbedischen den andren",
+          "beleg": "lr-i-3 § 2",
+          "begriffe": [
+            "begriff:heerschild"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-3-s2-r3",
+          "typ": "Rechtssatz",
+          "satz": "Die Laienfürsten haben den dritten Heerschild, seit sie Lehnsleute der Bischöfe geworden sind.",
+          "adressat": "rolle:laienfuerst",
+          "modalitaet": "ist",
+          "handlung": "Inhaber des dritten Heerschilds",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "de leyen vorsten den derden, sint se der bischope man worden sin",
+          "beleg": "lr-i-3 § 2",
+          "begriffe": [
+            "begriff:heerschild"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-3-s2-r4",
+          "typ": "Rechtssatz",
+          "satz": "Die freien Herren haben den vierten Heerschild.",
+          "adressat": "rolle:freier-herr",
+          "modalitaet": "ist",
+          "handlung": "Inhaber des vierten Heerschilds",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "de vrien heren den verden",
+          "beleg": "lr-i-3 § 2",
+          "begriffe": [
+            "begriff:heerschild"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-3-s2-r5",
+          "typ": "Rechtssatz",
+          "satz": "Die schöffenbaren Leute und die Lehnsleute der freien Herren haben den fünften Heerschild; deren Lehnsleute den sechsten.",
+          "adressat": "rolle:schoeffenbarfreier",
+          "modalitaet": "ist",
+          "handlung": "Inhaber des fünften Heerschilds",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "de schepenbare lude vnde de vrier heren man den viften; ere man voret den sesten",
+          "beleg": "lr-i-3 § 2",
+          "begriffe": [
+            "begriff:heerschild"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    },
+    {
+      "id": "lr-i-3-s3",
+      "typ": "Paragraph",
+      "nr": 3,
+      "zitierform": "Ldr. I 3 § 3",
+      "kapitel_oldenburg": {
+        "text": "XIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XV, XVI"
+      },
+      "luebben": {
+        "seite": "13",
+        "zeile": 11,
+        "bis_seite": "13",
+        "bis_zeile": 34,
+        "blatt": 39,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n38/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          17
+        ],
+        "zuordnung": "claude-visual-estimate"
+      },
+      "text_ocr": "Nu merke wi, war de sibbe beginne vnde war se ende. An deme houede is besceden man vnde wif to stände, de elyke unde echdyke to samende comen sin. An des halses lede de kindere, de ane tweiünghe van vader vnde uan moder geboren sin. Is dar tweiunche an, de ne mögen an eneme lede nicht bestan unde stricket an en ander lith. Nemet och twe brodere twe sustere vnde de derde broder en vromede wif, ere kindere sint doch ghelike na ir iewelic des andren erue to nemende, of se euenbordich sin. Vnghetweyder brodere kint stat an deme lede, dar sculdere vnd arm to samene gat, also dot der suster kint. Dit is de erste sibbetale, de men to magen rekenet: broderkint vnde susterkint. In dem ellenboghen stat de anderen, in deme lede der hant de derde; in dem ersten lede des mitlesten vingeres de verde; in deme anderen lede de vifte; in deme derden lede de seste. In deme seueden stat en naghel vnde night en lid, dar vmme lent dar de sibbe vnde betet naghelmaghe. De thwischen deme naghele vnd deme houede sich to der sibbe ghestippen moghen an gheliker stat, de nemet dat erue ghelike. De sich naher to der sibbe ghestippen magh, de nimpt dat erue to uoren. De sibbe lent an dem seueden erue to nemende, allen dat de paues hebbe orleuet wif to nemende in der viften, wende de paues ne mach nyn recht setten, dar he vnse lantrecht oder lenreeht mede ergere*",
+      "text_original": {
+        "text": "Nu merke wi, war de sibbe beginne vnde war se ende. An deme houede is besceden man vnde wif to stande, de elyke unde echtlyke to samende comen sin. An des halses lede de kindere, de ane tweiünghe van vader vnde uan moder geboren sin. Is dar tweiunche an, de ne mogen an eneme lede nicht bestan unde stricket an en ander lith. Nemet och twe brodere twe sustere vnde de derde broder en vromede wif, ere kindere sint doch ghelike na ir iewelic des andren erue to nemende, of se euenbordich sin. Vnghetweyder brodere kint stat an deme lede, dar sculdere vnd arm to samene gat, also dot der suster kint. Dit is de erste sibbetale, de men to magen rekenet: broderkint vnde susterkint. In dem ellenboghen stat de anderen, in deme lede der hant de derde; in dem ersten lede des mitlesten vingeres de verde; in deme anderen lede de vifte; in deme derden lede de seste. In deme seueden stat en naghel vnde night en lid, dar vmme lent dar de sibbe vnde hetet naghelmaghe. De thwischen deme naghele vnd deme houede sich to der sibbe ghestippen moghen an gheliker stat, de nemet dat erue ghelike. De sich naher to der sibbe ghestippen magh, de nimpt dat erue to uoren. De sibbe lent an dem seueden erue to nemende, allen dat de paues hebbe orleuet wif to nemende in der viften, wende de paues ne mach nyn recht setten, dar he vnse lantrecht oder lenrecht mede ergere.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "echdyke",
+          "lesung": "echtlyke",
+          "beleg_druck": "Druckbild Lübben S. 13",
+          "hinweis": "t kursiv (Lübbens Besserung); Fußnote 2 nicht ausgewertet",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "to stände",
+          "lesung": "to stande",
+          "beleg_druck": "Druckbild Lübben S. 13",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "mögen",
+          "lesung": "mogen",
+          "beleg_druck": "Druckbild Lübben S. 13",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "betet",
+          "lesung": "hetet",
+          "beleg_druck": "Druckbild Lübben S. 13",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "lenreeht",
+          "lesung": "lenrecht",
+          "beleg_druck": "Druckbild Lübben S. 13",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "ergere*",
+          "lesung": "ergere.",
+          "beleg_druck": "Druckbild Lübben S. 13",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Nun wollen wir betrachten, wo die Verwandtschaft beginnt und wo sie endet. Im Haupt stehen Mann und Frau, die ehelich und rechtmäßig zusammengekommen sind; im Halsgelenk die Kinder, die ungeteilt von Vater und Mutter geboren sind. Ist aber eine Teilung dabei (Halbgeschwister), so können sie nicht im selben Glied stehen und rücken in ein anderes Glied. Nehmen zwei Brüder zwei Schwestern zur Frau und der dritte Bruder eine fremde Frau, so stehen ihre Kinder einander dennoch gleich nahe, um das Erbe des anderen zu nehmen, wenn sie ebenbürtig sind. Die Kinder vollbürtiger Brüder stehen in dem Glied, wo Schulter und Arm zusammenkommen, ebenso die Kinder der Schwestern. Das ist der erste Verwandtschaftsgrad, den man zu den Magen rechnet: Bruderkind und Schwesterkind. Im Ellenbogen steht der zweite, im Handgelenk der dritte, im ersten Glied des Mittelfingers der vierte, im zweiten Glied der fünfte, im dritten Glied der sechste. Im siebenten steht ein Nagel und kein Glied; darum endet dort die Verwandtschaft, und man nennt sie Nagelmagen. Wer zwischen dem Nagel und dem Haupt gleich nah zur Verwandtschaft gehört, nimmt das Erbe zu gleichen Teilen. Wer näher zur Verwandtschaft gehört, nimmt das Erbe vorweg. Die Erbberechtigung der Verwandtschaft endet mit dem siebenten Grad, obwohl der Papst erlaubt hat, im fünften eine Frau zu nehmen; denn der Papst kann kein Recht setzen, durch das er unser Landrecht oder Lehnrecht verschlechtert.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-3-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer gleich nah zur Sippe gehört, nimmt das Erbe zu gleichen Teilen.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "wird",
+          "handlung": "das Erbe zu gleichen Teilen nehmen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De thwischen deme naghele vnd deme houede sich to der sibbe ghestippen moghen an gheliker stat, de nemet dat erue ghelike",
+          "beleg": "lr-i-3 § 3",
+          "begriffe": [
+            "begriff:sippe",
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-3-s3-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wer näher zur Sippe gehört, nimmt das Erbe vor den anderen.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "wird",
+          "handlung": "das Erbe vorweg nehmen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De sich naher to der sibbe ghestippen magh, de nimpt dat erue to uoren",
+          "beleg": "lr-i-3 § 3",
+          "begriffe": [
+            "begriff:sippe",
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-3-s3-r3",
+          "typ": "Rechtssatz",
+          "satz": "Die Erbberechtigung der Sippe endet mit dem siebenten Glied, obwohl der Papst die Ehe im fünften erlaubt hat.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "darf_nicht",
+          "handlung": "über das siebente Glied hinaus erben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De sibbe lent an dem seueden erue to nemende",
+          "beleg": "lr-i-3 § 3",
+          "begriffe": [
+            "begriff:sippe",
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-3-s3-r4",
+          "typ": "Rechtssatz",
+          "satz": "Der Papst kann kein Recht setzen, durch das er das Landrecht oder Lehnrecht verschlechtert.",
+          "adressat": "rolle:papst",
+          "modalitaet": "darf_nicht",
+          "handlung": "Recht setzen, das Landrecht oder Lehnrecht verschlechtert",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "de paues ne mach nyn recht setten, dar he vnse lantrecht oder lenrecht mede ergere",
+          "beleg": "lr-i-3 § 3",
+          "begriffe": [
+            "begriff:lehnrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-3-s3-r5",
+          "typ": "Rechtssatz",
+          "satz": "Kinder von Brüdern, die Schwestern bzw. eine fremde Frau geheiratet haben, stehen einander zum Erbe gleich nahe, wenn sie ebenbürtig sind.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "ist",
+          "handlung": "im Erbe gleichgestellt, wenn ebenbürtig",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn sie ebenbürtig sind",
+          "ausnahme": null,
+          "wortlaut": "ere kindere sint doch ghelike na ir iewelic des andren erue to nemende, of se euenbordich sin",
+          "beleg": "lr-i-3 § 3",
+          "begriffe": [
+            "begriff:ebenbuertigkeit",
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    }
+  ]
+}

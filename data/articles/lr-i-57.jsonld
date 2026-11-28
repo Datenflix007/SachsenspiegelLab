@@ -1,0 +1,130 @@
+{
+  "@context": "../context.jsonld",
+  "id": "lr-i-57",
+  "typ": "Artikel",
+  "stufe": "vertieft",
+  "buch": "lr-i",
+  "artikel": 57,
+  "zitierform": "Ldr. I 57",
+  "status": "ki-entwurf",
+  "ueberschrift_original": null,
+  "titel_modern": {
+    "text": "Zuständigkeit des Gografen bei handhafter Tat",
+    "provenienz": "ki-entwurf"
+  },
+  "beschreibung_modern": {
+    "text": "Wird der Dieb oder Räuber nicht binnen Tag und Nacht überführt, hat der für die handhafte Tat gewählte Gograf kein Gericht mehr darüber; dann richtet der belehnte Richter.",
+    "provenienz": "ki-entwurf"
+  },
+  "begriffe": {
+    "ids": [
+      "begriff:handhafte-tat",
+      "begriff:gogericht"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "rollen": {
+    "ids": [
+      "rolle:gograf",
+      "rolle:richter"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "querverweise": [
+    {
+      "ziel": "lr-i-58",
+      "art": "inhaltlich",
+      "grund": "Belehnter Gograf",
+      "provenienz": "ki-entwurf"
+    }
+  ],
+  "paragraphen": [
+    {
+      "id": "lr-i-57-s1",
+      "typ": "Paragraph",
+      "nr": 1,
+      "zitierform": "Ldr. I 57 § 1",
+      "kapitel_oldenburg": null,
+      "luebben": {
+        "seite": "31",
+        "zeile": 5,
+        "bis_seite": "31",
+        "bis_zeile": 10,
+        "blatt": 65,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n64/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          41
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Ne wirt de def eder de rotiere binnen dach unde nacht nicht uerwunnen, so ne heuet de gogreue nin richte dar an, so sal it richten de beiende richtere. Dit is gheredet umme den gogreuen, den men küset to enen ungherichte in der hantbaften dat to richtende des süllien daghes.",
+      "text_original": {
+        "text": "Ne wirt de def eder de rouere binnen dach unde nacht nicht uerwunnen, so ne heuet de gogreue nin richte dar an, so sal it richten de belende richtere. Dit is gheredet umme den gogreuen, den men küset to enen ungherichte in der hanthaften dat to richtende des süluen daghes.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "de rotiere binnen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "de rouere binnen",
+          "beleg_druck": "Druckbild Lübben S. 29"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "de beiende richtere",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "de belende richtere",
+          "beleg_druck": "Druckbild Lübben S. 29"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "in der hantbaften dat to richtende des süllien daghes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "in der hanthaften dat to richtende des süluen daghes",
+          "beleg_druck": "Druckbild Lübben S. 29"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Wird der Dieb oder Räuber nicht binnen Tag und Nacht überführt, so hat der Gograf darüber keine Gerichtsgewalt; dann soll der belehnte Richter darüber richten. Dies gilt für den Gografen, den man für ein Verbrechen auf handhafter Tat wählt, um noch am selben Tag zu richten.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-57-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wird der Dieb oder Räuber nicht binnen Tag und Nacht überführt, hat der Gograf kein Gericht darüber; dann richtet der belehnte Richter.",
+          "adressat": "rolle:gograf",
+          "modalitaet": "ist",
+          "handlung": "nur binnen Tag und Nacht für die handhafte Tat zuständig",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ne wirt de def eder de rouere binnen dach unde nacht nicht uerwunnen, so ne heuet de gogreue nin richte dar an",
+          "beleg": "lr-i-57 § 1",
+          "begriffe": [
+            "begriff:handhafte-tat",
+            "begriff:gogericht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    }
+  ]
+}

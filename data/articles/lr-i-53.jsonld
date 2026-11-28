@@ -1,0 +1,441 @@
+{
+  "@context": "../context.jsonld",
+  "id": "lr-i-53",
+  "typ": "Artikel",
+  "stufe": "vertieft",
+  "buch": "lr-i",
+  "artikel": 53,
+  "zitierform": "Ldr. I 53",
+  "status": "ki-entwurf",
+  "ueberschrift_original": null,
+  "titel_modern": {
+    "text": "Gewette an den Richter; Pfändung durch den Fronboten",
+    "provenienz": "ki-entwurf"
+  },
+  "beschreibung_modern": {
+    "text": "Wer dem Gerüfte nicht folgt, seine Klage nicht durchführt, zum Ding nicht kommt, im Ding Unrecht tut oder eine zuerkannte Schuld nicht zahlt, schuldet dem Richter Gewette; bei jeder Bußsache steht dem Richter Gewette zu. Der abgewiesene Kläger bleibt ohne Buße und Gewette, solange er sich des Gutes nicht bemächtigt. Wer nicht zahlt, wird vom Fronboten gepfändet, aber nur auf Urteil. Für eine Sache zahlt man nicht zweimal Gewette, außer bei Friedens- und Bannbruch.",
+    "provenienz": "ki-entwurf"
+  },
+  "begriffe": {
+    "ids": [
+      "begriff:gewette",
+      "begriff:busse-wergeld",
+      "begriff:pfaendung",
+      "begriff:klage",
+      "begriff:gerichtspflicht"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "rollen": {
+    "ids": [
+      "rolle:richter",
+      "rolle:fronbote",
+      "rolle:klaeger"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "querverweise": [
+    {
+      "ziel": "lr-i-54",
+      "art": "inhaltlich",
+      "grund": "Pfändung durch den Grundherrn",
+      "provenienz": "ki-entwurf"
+    }
+  ],
+  "paragraphen": [
+    {
+      "id": "lr-i-53-s1",
+      "typ": "Paragraph",
+      "nr": 1,
+      "zitierform": "Ldr. I 53 § 1",
+      "kapitel_oldenburg": {
+        "text": "X",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "29",
+        "zeile": 25,
+        "bis_seite": "29",
+        "bis_zeile": 35,
+        "blatt": 63,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n62/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          39
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Swe so nicht ne uolget, alse men dat rüchte scriet eder sine claghe na rechte nicht vul ne uorderet, eder enen man to campe veyt, de eme mit rechte untgat eder to utghelegheden dinghe to tiden night ne cumpt, eder dat al uorsümet, eder ofte he under dinghe icht spreket eder (f 28 b) dot weder recht eder nicht ne gelt ghettmnnen schult binnen dinghe, vmme iewelike desse sake wedelet he den richtere unde um alle schult, dar de man sine böte mede wint, dar heuet de richtere sin ghewedde an. Doch weddet men dicke dor untucht, de men dot binnen dinghe, dar de claghere, noch uppe den de claghe gad, nine böte an ne winnet.",
+      "text_original": {
+        "text": "Swe so nicht ne uolget, alse men dat rüchte scriet eder sine claghe na rechte nicht vul ne uorderet, eder enen man to campe veyt, de eme mit rechte untgat eder to utghelegheden dinghe to tiden night ne cumpt, eder dat al uorsümet, eder ofte he under dinghe icht spreket eder dot weder recht eder nicht ne gelt ghewunnen schult binnen dinghe, vmme iewelike desse sake weddet he den richtere unde um alle schult, dar de man sine bote mede wint, dar heuet de richtere sin ghewedde an. Doch weddet men dicke dor untucht, de men dot binnen dinghe, dar de claghere, noch uppe den de claghe gad, nine bote an ne winnet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sine claghe na rechte nicht",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 27–28",
+          "hinweis": "„na rechte“ kursiv; Lübben Fn. 4: fehlt Hs."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eder (f 28 b) dot weder",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eder dot weder",
+          "beleg_druck": "Druckbild Lübben S. 27–28",
+          "hinweis": "Im Druck „eder ‖ (f 28b) dőt“ (Blattwechsel der Hs.)."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nicht ne gelt ghettmnnen schult",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nicht ne gelt ghewunnen schult",
+          "beleg_druck": "Druckbild Lübben S. 27–28",
+          "hinweis": "„w“ kursiv (Besserung Lübbens); Lübben Fn. 5: Hs. ghenunnen."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wedelet he den richtere",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "weddet he den richtere",
+          "beleg_druck": "Druckbild Lübben S. 27–28"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "de man sine böte mede",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "de man sine bote mede",
+          "beleg_druck": "Druckbild Lübben S. 27–28"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nine böte an ne winnet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nine bote an ne winnet",
+          "beleg_druck": "Druckbild Lübben S. 27–28"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Wer nicht folgt, wenn man das Gerüfte erhebt, oder seine Klage nicht nach Recht zu Ende führt, oder einen Mann zum Kampf ergreift, der ihm mit Recht entgeht, oder zu einem angesetzten Ding nicht rechtzeitig kommt oder es ganz versäumt, oder wer im Ding etwas gegen das Recht sagt oder tut, oder wer eine zuerkannte Schuld nicht innerhalb des Dings bezahlt: für jede dieser Sachen schuldet er dem Richter Gewette. Und bei jeder Schuld, für die der Verletzte seine Buße erhält, steht dem Richter sein Gewette zu. Oft aber schuldet man Gewette wegen ungebührlichen Verhaltens im Ding, wofür weder der Kläger noch der Beklagte eine Buße erhält.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-53-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer dem Gerüfte nicht folgt, seine Klage nicht zu Ende führt, zum Ding nicht kommt, im Ding Unrecht sagt oder tut oder eine zuerkannte Schuld nicht zahlt, schuldet für jede dieser Sachen dem Richter Gewette.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "dem Richter Gewette zahlen bei Nichtfolgen, Versäumnis oder Unrecht im Ding",
+          "objekt": null,
+          "objekt_rolle": "rolle:richter",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "vmme iewelike desse sake weddet he den richtere",
+          "beleg": "lr-i-53 § 1",
+          "begriffe": [
+            "begriff:gewette",
+            "begriff:gerichtspflicht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-53-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Bei jeder Schuld, für die der Verletzte Buße erhält, steht dem Richter sein Gewette zu.",
+          "adressat": "rolle:richter",
+          "modalitaet": "ist",
+          "handlung": "bei jeder Bußsache Anspruch auf Gewette haben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "dar heuet de richtere sin ghewedde an",
+          "beleg": "lr-i-53 § 1",
+          "begriffe": [
+            "begriff:gewette",
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    },
+    {
+      "id": "lr-i-53-s2",
+      "typ": "Paragraph",
+      "nr": 2,
+      "zitierform": "Ldr. I 53 § 2",
+      "kapitel_oldenburg": null,
+      "luebben": null,
+      "handschrift": {
+        "seiten": [
+          39
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Sprikt de man göd an, clnghot he dar up vnde wirt he dar mit rechte af ghewist, he blift es ane böte unde ane wedde, de wile hes sie nicht underwint.",
+      "text_original": {
+        "text": "Sprikt de man göd an, claghet he dar up vnde wirt he dar mit rechte af ghewist, he blift es ane bote unde ane wedde, de wile hes sic nicht underwint.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "clnghot he dar up",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "claghet he dar up",
+          "beleg_druck": "Druckbild Lübben S. 28"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ane böte unde ane wedde, de wile hes sie nicht",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ane bote unde ane wedde, de wile hes sic nicht",
+          "beleg_druck": "Druckbild Lübben S. 28"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Spricht jemand ein Gut an, klagt darauf und wird mit Recht abgewiesen, so bleibt er ohne Buße und ohne Gewette, solange er sich des Gutes nicht bemächtigt.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-53-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Spricht jemand ein Gut an und wird mit Recht abgewiesen, bleibt er ohne Buße und Gewette, solange er sich des Gutes nicht bemächtigt.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "wird",
+          "handlung": "nach Abweisung ohne Buße und Gewette bleiben, solange er sich des Gutes nicht bemächtigt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "he blift es ane bote unde ane wedde, de wile hes sic nicht underwint",
+          "beleg": "lr-i-53 § 2",
+          "begriffe": [
+            "begriff:gewette",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    },
+    {
+      "id": "lr-i-53-s3",
+      "typ": "Paragraph",
+      "nr": 3,
+      "zitierform": "Ldr. I 53 § 3",
+      "kapitel_oldenburg": {
+        "text": "XI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "30",
+        "zeile": 3,
+        "bis_seite": "30",
+        "bis_zeile": 7,
+        "blatt": 64,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n63/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          39,
+          40
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Swe wedde unde böte nicht ne gift to rechter tid, des vronen bode sal ene dar uore panden, unde sal to haut vtsetten eder uoreopen uor de schult. Nicht ne mot des nronen bode panden, he ne werde mid ordelen dar to wunnen.",
+      "text_original": {
+        "text": "Swe wedde unde böte nicht ne gift to rechter tid, des vronen bode sal ene dar uore panden, unde sal to hant vtsetten eder uorcopen uor de schult. Nicht ne mot des uronen bode panden, he ne werde mid ordelen dar to wunnen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "to haut vtsetten eder uoreopen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "to hant vtsetten eder uorcopen",
+          "beleg_druck": "Druckbild Lübben S. 28"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "des nronen bode",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "des uronen bode",
+          "beleg_druck": "Druckbild Lübben S. 28"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Wer Gewette und Buße nicht zur rechten Zeit zahlt, den soll der Fronbote dafür pfänden und das Pfand sogleich für die Schuld versetzen oder verkaufen. Der Fronbote darf aber nicht pfänden, ohne durch Urteil dazu ermächtigt zu sein.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-53-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer Gewette und Buße nicht zur rechten Zeit gibt, den soll der Fronbote pfänden und das Pfand für die Schuld versetzen oder verkaufen.",
+          "adressat": "rolle:fronbote",
+          "modalitaet": "muss",
+          "handlung": "säumige Schuldner von Gewette und Buße pfänden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "des vronen bode sal ene dar uore panden",
+          "beleg": "lr-i-53 § 3",
+          "begriffe": [
+            "begriff:pfaendung",
+            "begriff:gewette"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-53-s3-r2",
+          "typ": "Rechtssatz",
+          "satz": "Der Fronbote darf nicht pfänden, ohne durch Urteil dazu ermächtigt zu sein.",
+          "adressat": "rolle:fronbote",
+          "modalitaet": "darf_nicht",
+          "handlung": "ohne Urteil pfänden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Nicht ne mot des uronen bode panden, he ne werde mid ordelen dar to wunnen",
+          "beleg": "lr-i-53 § 3",
+          "begriffe": [
+            "begriff:pfaendung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    },
+    {
+      "id": "lr-i-53-s4",
+      "typ": "Paragraph",
+      "nr": 4,
+      "zitierform": "Ldr. I 53 § 4",
+      "kapitel_oldenburg": {
+        "text": "XII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "30",
+        "zeile": 7,
+        "bis_seite": "30",
+        "bis_zeile": 10,
+        "blatt": 64,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n63/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          40
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Nin man ne weddet vm ene Bake twye, he ne breke den urede unde schulde des bannes an euer dat, de mot wedden to gestliken rechte vnde to wertliken unde gift eme böte, den he gheseret heuet.",
+      "text_original": {
+        "text": "Nin man ne weddet vm ene sake twye, he ne breke den urede unde schulde des bannes an ener dat, de mot wedden to gestliken rechte vnde to wertliken unde gift eme bote, den he gheseret heuet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vm ene Bake twye",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vm ene sake twye",
+          "beleg_druck": "Druckbild Lübben S. 28"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "an euer dat",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "an ener dat",
+          "beleg_druck": "Druckbild Lübben S. 28",
+          "hinweis": "Im Druck „dat ‖ (f. 29)“ (Blattwechsel der Hs.)."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gift eme böte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gift eme bote",
+          "beleg_druck": "Druckbild Lübben S. 28"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Niemand schuldet für eine Sache zweimal Gewette, es sei denn, er bricht den Frieden und verletzt außerdem den Bann; der muss nach geistlichem und nach weltlichem Recht Gewette zahlen und dem Buße leisten, den er verletzt hat.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-53-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Niemand zahlt für eine Sache zweimal Gewette, außer er bricht den Frieden und verletzt zugleich den Bann; dann zahlt er nach geistlichem und weltlichem Recht und Buße an den Verletzten.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "für eine Sache zweimal Gewette zahlen müssen, außer bei Friedens- und Bannbruch",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "bei Friedensbruch mit Bannbruch",
+          "wortlaut": "Nin man ne weddet vm ene sake twye",
+          "beleg": "lr-i-53 § 4",
+          "begriffe": [
+            "begriff:gewette"
+          ],
+          "provenienz": "ki-entwurf",
+          "hinweis": "„darf nicht“ im Sinne von „muss nicht“."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "@context": "../context.jsonld",
+  "id": "lr-i-4",
+  "typ": "Artikel",
+  "stufe": "vertieft",
+  "buch": "lr-i",
+  "artikel": 4,
+  "zitierform": "Ldr. I 4",
+  "status": "ki-entwurf",
+  "ueberschrift_original": null,
+  "titel_modern": {
+    "text": "Ausschluss vom Erbe und vom Lehen wegen angeborener Gebrechen und Aussatz",
+    "provenienz": "ki-entwurf"
+  },
+  "beschreibung_modern": {
+    "text": "Wer mit bestimmten Gebrechen geboren ist (Altvile, Zwerge, Krüppelkinder), erbt weder Lehen noch Erbe; die Erben und nächsten Verwandten müssen ihn versorgen. Stumm, ohne Hände oder Füße oder blind Geborene erben nach Landrecht, aber nicht nach Lehnrecht. Aussätzige erben weder Lehen noch Erbe; wer etwas vor dem Gebrechen oder der Krankheit empfangen hat, verliert es aber nicht.",
+    "provenienz": "ki-entwurf"
+  },
+  "begriffe": {
+    "ids": [
+      "begriff:gebrechen",
+      "begriff:erbe",
+      "begriff:lehen",
+      "begriff:lehnrecht"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "rollen": {
+    "ids": [
+      "rolle:gebrechliche",
+      "rolle:aussaetzige",
+      "rolle:erbe",
+      "rolle:kind"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "querverweise": [
+    {
+      "ziel": "lr-i-6",
+      "art": "inhaltlich",
+      "grund": "Was zum Erbe gehört",
+      "provenienz": "ki-entwurf"
+    }
+  ],
+  "paragraphen": [
+    {
+      "id": "lr-i-4-s1",
+      "typ": "Paragraph",
+      "nr": 1,
+      "zitierform": "Ldr. I 4 § 1",
+      "kapitel_oldenburg": {
+        "text": "XVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XVIII, XIX"
+      },
+      "luebben": {
+        "seite": "13",
+        "zeile": 35,
+        "bis_seite": "14",
+        "bis_zeile": 7,
+        "blatt": 39,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n38/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          18
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Uppe altflle unde dwerghe ne irsterft noch len noch erue noch vppe cropelskint. Swe dan de eruen sint vnd ir neste magfae, de solcn sc halden mit plaghe. Wirt och 011 kint stum ghcborn oder handelos oder uotlos oder blint, dat is wol erue to lantrcchtc vnde nicht to lenrcchte. Heuet auer he Ion untfanghen, er lie wurde aldus, dat nc verlaset he nicht dar mede. Vppe den meselsaehten man ne irsterft noch len noch erue, heuet het auer er der snke uratfanchen vnde wirt he seder siec? he ne verluset it dar mede nicht.",
+      "text_original": {
+        "text": "Uppe altfile unde dwerghe ne irsterft noch len noch erue noch vppe cropelskint. Swe dan de eruen sint vnd ir neste maghe, de solen se halden mit plaghe. Wirt och en kint stum gheborn oder handelos oder uotlos oder blint, dat is wol erue to lantrechte vnde nicht to lenrechte. Heuet auer he len untfanghen, er he wurde aldus, dat ne verluset he nicht dar mede. Vppe den meselsuchten man ne irsterft noch len noch erue, heuet het auer er der suke untfanchen vnde wirt he seder siec, he ne verluset it dar mede nicht.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "altflle",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "altfile",
+          "beleg_druck": "Druckbild Lübben S. 13–14"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "magfae, de solcn sc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "maghe, de solen se",
+          "beleg_druck": "Druckbild Lübben S. 13–14"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "och 011 kint",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "och en kint",
+          "beleg_druck": "Druckbild Lübben S. 13–14"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghcborn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheborn",
+          "beleg_druck": "Druckbild Lübben S. 13–14"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lantrcchtc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lantrechte",
+          "beleg_druck": "Druckbild Lübben S. 13–14"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lenrcchte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lenrechte",
+          "beleg_druck": "Druckbild Lübben S. 13–14"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "he Ion untfanghen, er lie wurde aldus, dat nc verlaset",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he len untfanghen, er he wurde aldus, dat ne verluset",
+          "beleg_druck": "Druckbild Lübben S. 13–14"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nicht dar mede",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 13–14",
+          "hinweis": "„a“ in „dar“ kursiv (Besserung Lübbens); Lübben Fn. 1: Hs. der"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "meselsaehten",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "meselsuchten",
+          "beleg_druck": "Druckbild Lübben S. 13–14",
+          "hinweis": "Lübben Fn. 2: Taf. meselsuchtighen"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "der snke uratfanchen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "der suke untfanchen",
+          "beleg_druck": "Druckbild Lübben S. 13–14",
+          "hinweis": "„n“ in „untfanchen“ kursiv; Lübben Fn. 3: Hs. utf."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "seder siec?",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "seder siec,",
+          "beleg_druck": "Druckbild Lübben S. 13–14"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Auf Altvile (die Deutung des Wortes ist umstritten, vermutlich Missgebildete) und Zwerge vererbt sich weder Lehen noch Erbe, ebenso wenig auf Krüppelkinder. Wer dann ihre Erben und nächsten Verwandten sind, die sollen sie mit Pflege versorgen. Wird ein Kind stumm geboren oder ohne Hände, ohne Füße oder blind, so ist es nach Landrecht erbfähig, nicht aber nach Lehnrecht. Hat es das Lehen jedoch empfangen, bevor es so wurde, so verliert es dieses dadurch nicht. Auf einen Aussätzigen vererbt sich weder Lehen noch Erbe; hat er es aber vor der Krankheit empfangen und wird er erst danach krank, so verliert er es dadurch nicht.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-4-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Auf Altvile, Zwerge und Krüppelkinder vererbt sich weder Lehen noch Erbe.",
+          "adressat": "rolle:gebrechliche",
+          "modalitaet": "darf_nicht",
+          "handlung": "Lehen oder Erbe erben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Uppe altfile unde dwerghe ne irsterft noch len noch erue noch vppe cropelskint",
+          "beleg": "lr-i-4 § 1",
+          "begriffe": [
+            "begriff:gebrechen",
+            "begriff:erbe",
+            "begriff:lehen"
+          ],
+          "provenienz": "ki-entwurf",
+          "hinweis": "Die Bedeutung von „altfile“ ist umstritten."
+        },
+        {
+          "id": "lr-i-4-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Die Erben und nächsten Verwandten müssen die vom Erbe ausgeschlossenen Gebrechlichen in Pflege halten.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "muss",
+          "handlung": "die vom Erbe ausgeschlossenen Gebrechlichen versorgen",
+          "objekt": null,
+          "objekt_rolle": "rolle:gebrechliche",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe dan de eruen sint vnd ir neste maghe, de solen se halden mit plaghe",
+          "beleg": "lr-i-4 § 1",
+          "begriffe": [
+            "begriff:gebrechen"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-4-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Ein stumm, ohne Hände, ohne Füße oder blind geborenes Kind ist nach Landrecht erbfähig, nicht aber nach Lehnrecht.",
+          "adressat": "rolle:kind",
+          "modalitaet": "ist",
+          "handlung": "nach Landrecht erbfähig, nach Lehnrecht nicht, wenn stumm, ohne Hände oder Füße oder blind geboren",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn es stumm, ohne Hände, ohne Füße oder blind geboren ist",
+          "ausnahme": null,
+          "wortlaut": "Wirt och en kint stum gheborn oder handelos oder uotlos oder blint, dat is wol erue to lantrechte vnde nicht to lenrechte",
+          "beleg": "lr-i-4 § 1",
+          "begriffe": [
+            "begriff:gebrechen",
+            "begriff:erbe",
+            "begriff:lehnrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-4-s1-r4",
+          "typ": "Rechtssatz",
+          "satz": "Wer ein Lehen empfangen hat, bevor er so wurde, verliert es dadurch nicht.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "ein vor dem Gebrechen empfangenes Lehen verlieren",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn das Lehen vor Eintritt des Gebrechens empfangen wurde",
+          "ausnahme": null,
+          "wortlaut": "Heuet auer he len untfanghen, er he wurde aldus, dat ne verluset he nicht dar mede",
+          "beleg": "lr-i-4 § 1",
+          "begriffe": [
+            "begriff:lehen",
+            "begriff:gebrechen"
+          ],
+          "provenienz": "ki-entwurf",
+          "hinweis": "„darf nicht“ hier im Sinne von „kann nicht verlieren“ (Bestandsschutz)."
+        },
+        {
+          "id": "lr-i-4-s1-r5",
+          "typ": "Rechtssatz",
+          "satz": "Auf einen Aussätzigen vererbt sich weder Lehen noch Erbe.",
+          "adressat": "rolle:aussaetzige",
+          "modalitaet": "darf_nicht",
+          "handlung": "Lehen oder Erbe erben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "was er vor der Krankheit empfangen hat, verliert er nicht",
+          "wortlaut": "Vppe den meselsuchten man ne irsterft noch len noch erue",
+          "beleg": "lr-i-4 § 1",
+          "begriffe": [
+            "begriff:gebrechen",
+            "begriff:erbe",
+            "begriff:lehen"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-4-s1-r6",
+          "typ": "Rechtssatz",
+          "satz": "Hat der Aussätzige Lehen oder Erbe vor der Krankheit empfangen und wird er erst danach krank, so verliert er es dadurch nicht.",
+          "adressat": "rolle:aussaetzige",
+          "modalitaet": "ist",
+          "handlung": "behält, was er vor der Krankheit empfangen hat",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er es vor der Krankheit empfangen hat",
+          "ausnahme": null,
+          "wortlaut": "heuet het auer er der suke untfanchen vnde wirt he seder siec, he ne verluset it dar mede nicht",
+          "beleg": "lr-i-4 § 1",
+          "begriffe": [
+            "begriff:gebrechen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    }
+  ]
+}

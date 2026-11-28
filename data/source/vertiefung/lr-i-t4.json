@@ -1,0 +1,157 @@
+{
+ "_info": "Vertiefung Ldr. I 32–40 (Tranche 4): Rechtssätze mit wörtlichem Anker im am Druck geprüften Text. KI-Entwurf. Format: scripts/kg/apply-vertiefung.mjs.",
+ "lr-i-32": {
+  "titel": "Leibzucht wird nicht zu Eigen",
+  "beschreibung": "Eine Frau kann ihre Leibzucht nicht als Eigen behalten oder vererben, solange bewiesen werden kann, dass sie ihr nur auf Lebenszeit gegeben ist. Behauptet sie fälschlich Eigentum und wird überführt, verliert sie Eigen und Leibzucht.",
+  "rollen": ["frau"],
+  "begriffe": ["leibzucht", "eigen", "zeugenbeweis"],
+  "querverweise": [
+   { "ziel": "lr-i-21", "art": "inhaltlich", "grund": "Leibzucht der Frau" }
+  ],
+  "s": {
+   "1": [
+    { "a": "frau", "m": "darf_nicht", "h": "ihre Leibzucht als Eigen behalten oder vererben", "satz": "Keine Frau kann ihre Leibzucht oder ihr Erbe nach ihrem Tod als Eigen behalten, solange man beweisen kann, dass es ihr nur auf Lebenszeit gegeben ist.", "w": "Nin wif ne mach oc to egene behalden ir liftucht noch ir erue na eren dode", "b": "solange bewiesen werden kann, dass es nur auf Lebenszeit gegeben ist", "bg": ["leibzucht", "eigen"] },
+    { "a": "frau", "m": "wird", "h": "Eigen und Leibzucht verlieren, wenn sie fälschlich Eigentum behauptet", "satz": "Behauptet sie, es sei ihr Eigen, und wird sie mit Recht überführt, verliert sie Eigen und Leibzucht.", "w": "se heuet beyde eghen unde liftucht uorlorn", "b": "wenn sie Eigentum behauptet und überführt wird", "bg": ["leibzucht", "eigen"] }
+   ]
+  }
+ },
+ "lr-i-33": {
+  "titel": "Das nach dem Tod des Vaters geborene Kind",
+  "beschreibung": "Zeigt sich eine Witwe beim Begräbnis oder Dreißigsten schwanger und wird das Kind lebend geboren – bezeugt von vier Männern, die es gehört haben, und zwei Frauen, die bei der Geburt halfen –, erbt das Kind den Vater. Stirbt es danach, erbt die ebenbürtige Mutter; die Lehen des Vaters werden dem Herrn frei. Wer das öffentlich zur Kirche gebrachte Kind sieht und hört, ist tauglicher Zeuge für sein Leben.",
+  "rollen": ["witwe", "kind", "mutter", "lehnsherr"],
+  "begriffe": ["schwangerschaft", "erbe", "lehen", "zeugenbeweis", "ebenbuertigkeit", "dreissigster"],
+  "querverweise": [
+   { "ziel": "lr-i-36", "art": "inhaltlich", "grund": "Zu spät geborene Kinder" },
+   { "ziel": "lr-i-17", "art": "inhaltlich", "grund": "Erbfolge der Mutter" }
+  ],
+  "s": {
+   "1": [
+    { "a": "kind", "m": "wird", "h": "als nachgeborenes, lebend geborenes Kind das Erbe des Vaters erhalten", "satz": "Wird das nach dem Tod des Vaters geborene Kind lebend geboren und hat die Frau dafür das Zeugnis von vier Männern, die es gehört haben, und zwei Frauen, die bei der Geburt halfen, erhält das Kind das Erbe des Vaters.", "w": "dat kint behalt des vader erue", "b": "wenn sich die Frau beim Begräbnis oder Dreißigsten schwanger zeigte und die Lebendgeburt bezeugt ist", "bg": ["schwangerschaft", "erbe", "zeugenbeweis"] },
+    { "a": "mutter", "m": "wird", "h": "das nachgeborene Kind beerben, wenn sie ihm ebenbürtig ist", "satz": "Stirbt das Kind danach, vererbt es auf die Mutter, wenn sie ihm ebenbürtig ist.", "w": "unde sterft it dar na, it erft uppe de moder, ofte se eme euenbordich is", "b": "wenn sie ihm ebenbürtig ist", "bg": ["erbe", "ebenbuertigkeit"] },
+    { "a": "lehnsherr", "m": "wird", "h": "die Lehen des Vaters frei erhalten, wenn das nachgeborene Kind gelebt hat", "satz": "Weil das Kind nach dem Tod des Vaters gelebt hat, bricht es alle Anwartschaften am Lehen des Vaters, und die Lehen werden dem Herrn frei, wenn das Kind vorgezeigt und als lebensfähig befunden wird.", "w": "so werdet de len den heren ledich", "b": "wenn das Kind vorgezeigt und als lebensfähig groß befunden wird", "bg": ["lehen"] },
+    { "a": "person", "m": "darf", "h": "als Zeuge für das Leben des Kindes auftreten, wenn er es in der Kirche gesehen und gehört hat", "satz": "Wird das Kind öffentlich zur Kirche gebracht, kann jeder, der es sieht und hört, Zeuge für sein Leben sein.", "w": "Wirt it auer to der kerken bracht openbare, we it süt unde hort, de mot sines liues wol tuch sin", "b": "wenn das Kind öffentlich zur Kirche gebracht wurde", "bg": ["zeugenbeweis"] }
+   ]
+  }
+ },
+ "lr-i-34": {
+  "titel": "Veräußerung von Eigen: Erbenzustimmung, Lehnsauftragung, Weigerung des Richters",
+  "beschreibung": "Ein Mann darf sein Eigen ohne Erlaubnis des Richters mit Zustimmung der Erben weggeben, wenn er eine halbe Hufe und eine Hofstätte behält. Gibt jemand sein Eigen weg und empfängt es als Lehen zurück, nützt das dem Herrn erst, wenn dieser es Jahr und Tag in lediger Gewere hatte. Verweigert der Richter die Auflassung zu Unrecht, kann sie vor dem König erfolgen, wenn er nach Sachsen kommt.",
+  "rollen": ["mann", "erbe", "richter", "lehnsherr", "koenig", "veraeusserer"],
+  "begriffe": ["eigen", "auflassung", "lehen", "gewere", "zeugenbeweis"],
+  "querverweise": [
+   { "ziel": "lr-i-52", "art": "inhaltlich", "grund": "Zustimmung der Erben zur Veräußerung" }
+  ],
+  "s": {
+   "1": [
+    { "a": "veraeusserer", "m": "darf", "h": "sein Eigen ohne Erlaubnis des Richters mit Zustimmung der Erben weggeben", "satz": "Ohne Erlaubnis des Richters darf ein Mann sein Eigen mit Zustimmung der Erben weggeben, sofern er eine halbe Hufe und eine Hofstätte behält, auf der man einen Wagen wenden kann.", "w": "Ane des richters orlof mot en man sin eghen wol uorgheuen in eruengelof", "o": "Eigen", "b": "mit Zustimmung der Erben, wenn er eine halbe Hufe und eine Hofstätte behält", "bg": ["eigen", "auflassung"] },
+    { "a": "veraeusserer", "m": "muss", "h": "dem Richter von dem Behaltenen seine Rechte leisten", "satz": "Von dem Behaltenen soll er dem Richter seine Rechte leisten.", "w": "dar af sal he den richtere sines rechtes pleghen", "or": "richter" }
+   ],
+   "2": [
+    { "a": "lehnsherr", "m": "darf", "h": "das ihm aufgetragene Eigen erst nach Jahr und Tag lediger Gewere sicher zurückverleihen", "satz": "Gibt jemand sein Eigen weg und empfängt es als Lehen zurück, nützt die Gabe dem Herrn nichts, solange er das Gut nicht Jahr und Tag in lediger Gewere hatte; danach kann er es sicher zurück auflassen oder verleihen.", "w": "den herren ne helpt de gaue nicht, he ne behalde dat göth in ledichliken weren iar unde dach", "b": "nach Jahr und Tag in lediger Gewere", "bg": ["eigen", "lehen", "gewere", "auflassung"] }
+   ],
+   "3": [
+    { "a": "veraeusserer", "m": "darf", "h": "sein Eigen vor dem König vergeben, wenn der Richter es zu Unrecht verweigert hat", "satz": "Verwehrt der Richter einem Mann zu Unrecht, sein Eigen zu vergeben, darf er es vor dem König vergeben, wenn dieser nach Sachsen kommt, sofern bezeugt ist, dass der Richter es zu Unrecht verweigert hat.", "w": "uor eme mot het wol gheuen, alse het uor deme richtere solde", "b": "wenn der König in sächsisches Land kommt und die unrechte Weigerung bezeugt ist", "bg": ["eigen", "auflassung", "zeugenbeweis"] }
+   ]
+  }
+ },
+ "lr-i-35": {
+  "titel": "Schatzfund und Silberabbau",
+  "beschreibung": "Ein Schatz, der tiefer vergraben ist, als der Pflug reicht, gehört der königlichen Gewalt. Silber darf niemand auf fremdem Grund ohne Willen des Grundherrn abbauen; erlaubt dieser es, steht ihm die Vogtei darüber zu.",
+  "rollen": ["koenig", "person"],
+  "begriffe": ["schatzregal"],
+  "querverweise": [],
+  "s": {
+   "1": [
+    { "a": "koenig", "m": "ist", "h": "Schätze erhalten, die tiefer liegen, als der Pflug geht", "satz": "Jeder Schatz, der tiefer in der Erde vergraben ist, als ein Pflug reicht, gehört der königlichen Gewalt.", "w": "Al schat under der erden begrauen deper den en ploch geyt, de hort to der conincliken walt", "bg": ["schatzregal"] }
+   ],
+   "2": [
+    { "a": "person", "m": "darf_nicht", "h": "auf fremdem Grund ohne Willen des Grundherrn Silber brechen", "satz": "Silber darf niemand auf dem Grund eines anderen ohne dessen Willen abbauen; gibt dieser die Erlaubnis, steht ihm die Vogtei darüber zu.", "w": "Süluer ne mot nin man breken up enes anderen mannes gode ane des willen des de stede is", "x": "mit Erlaubnis des Grundherrn; dann hat dieser die Vogtei", "bg": ["schatzregal"] }
+   ]
+  }
+ },
+ "lr-i-36": {
+  "titel": "Zu früh oder zu spät geborene Kinder",
+  "beschreibung": "Bekommt eine Frau in ihrer ersten Ehe ein lebensfähiges Kind vor der rechten Zeit, kann man es in seinem Recht anfechten, weil es zu früh geboren ist; ebenso ein nach dem Tod des Mannes nach Ablauf der rechten Zeit geborenes Kind, weil es zu spät geboren ist.",
+  "rollen": ["kind", "ehefrau", "witwe"],
+  "begriffe": ["ehelichkeit", "geburtsrecht"],
+  "querverweise": [
+   { "ziel": "lr-i-33", "art": "inhaltlich", "grund": "Nachgeborenes Kind" },
+   { "ziel": "lr-i-37", "art": "inhaltlich", "grund": "Eheliche Kinder" }
+  ],
+  "s": {
+   "1": [
+    { "a": "kind", "m": "wird", "h": "in seinem Recht angefochten werden können, wenn es zu früh geboren ist", "satz": "Bekommt eine Frau in ihrer ersten Ehe vor der rechten Zeit ein lebensfähiges Kind, kann man es in seinem Recht anfechten, weil es zu früh geboren ist.", "w": "men magh it beschelden an sinen rechte, want it to vro boren is", "b": "wenn es vor der rechten Zeit nach der ersten Eheschließung geboren ist", "bg": ["ehelichkeit", "geburtsrecht"] }
+   ],
+   "2": [
+    { "a": "kind", "m": "wird", "h": "angefochten werden können, wenn es nach dem Tod des Mannes zu spät geboren ist", "satz": "Bekommt sie nach dem Tod ihres Mannes nach Ablauf der rechten Zeit ein Kind, kann man es anfechten, weil es zu spät geboren ist.", "w": "men mach it beschelden, want it to spade is gheboren", "b": "wenn es nach dem Tod des Mannes nach der rechten Zeit geboren ist", "bg": ["ehelichkeit"] }
+   ]
+  }
+ },
+ "lr-i-37": {
+  "titel": "Keine ehelichen Kinder aus einer Ehe nach Ehebruch oder Notzucht",
+  "beschreibung": "Wer öffentlich mit der Frau eines anderen Ehebruch begeht oder eine Frau oder Jungfrau vergewaltigt und sie danach heiratet, gewinnt mit ihr niemals eheliche Kinder.",
+  "rollen": ["mann", "ehefrau", "maget"],
+  "begriffe": ["ehelichkeit"],
+  "querverweise": [
+   { "ziel": "lr-i-36", "art": "inhaltlich", "grund": "Anfechtung der Ehelichkeit" }
+  ],
+  "s": {
+   "1": [
+    { "a": "mann", "m": "darf_nicht", "h": "mit einer Frau, mit der er Ehebruch beging oder die er vergewaltigte, eheliche Kinder gewinnen", "satz": "Wer öffentlich mit der Frau eines anderen Ehebruch begeht oder eine Frau oder Jungfrau vergewaltigt und sie danach heiratet, bekommt mit ihr niemals eheliche Kinder.", "w": "nimpt he se dar na to echte, echte kint ne wint he nimber bi er", "b": "wenn er sie nach dem öffentlichen Ehebruch oder der Notzucht heiratet", "bg": ["ehelichkeit"], "hw": "„darf nicht“ hier im Sinne von „kann nicht“." }
+   ]
+  }
+ },
+ "lr-i-38": {
+  "titel": "Rechtlose und Geächtete",
+  "beschreibung": "Rechtlos sind Lohnkämpfer und ihre Kinder, Spielleute, unehelich Geborene, wer Diebstahl oder Raub durch Sühne beglichen hat und überführt ist, und wer Leib, Haut und Haar ausgelöst hat. Wer Jahr und Tag in der Reichsacht ist, wird rechtlos; Lehen fallen an den Herrn, Eigen an die königliche Gewalt, aus der die Erben es binnen Jahr und Tag lösen müssen. Der Geächtete kann sich aus der Acht lösen, sein Recht aber nur durch Tjost vor dem Heer des Kaisers zurückgewinnen, sein Gut nicht.",
+  "rollen": ["rechtloser", "kaempe", "erbe", "lehnsherr", "koenig", "dienstmann"],
+  "begriffe": ["rechtlosigkeit", "reichsacht", "eigen", "lehen", "eid", "ehelichkeit"],
+  "querverweise": [
+   { "ziel": "lr-i-39", "art": "inhaltlich", "grund": "Beweis der Rechtlosen" },
+   { "ziel": "lr-i-16", "art": "inhaltlich", "grund": "Angeborenes Recht" }
+  ],
+  "s": {
+   "1": [
+    { "a": "rechtloser", "m": "ist", "h": "rechtlos sein: Kämpen, Spielleute, Uneheliche, überführte Diebe und Räuber", "satz": "Lohnkämpfer und ihre Kinder, Spielleute, alle unehelich Geborenen, wer Diebstahl oder Raub durch Sühne oder Rückgabe beglichen hat und deswegen vor Gericht überführt ist, und wer Leib, Haut und Haar ausgelöst hat, sind alle rechtlos.", "w": "Kempen unde ere kindere, spellude unde alle de unecht gheboren sin", "bg": ["rechtlosigkeit", "ehelichkeit"] }
+   ],
+   "2": [
+    { "a": "person", "m": "wird", "h": "nach Jahr und Tag in der Reichsacht rechtlos und verliert Eigen und Lehen", "satz": "Wer Jahr und Tag in der Reichsacht ist, wird rechtlos; das Lehen fällt an den Herrn, das Eigen an die königliche Gewalt.", "w": "De iar unde dach in des rikes achte sin, de delt men rechtlos unde uerdelt em eghen unde len", "b": "nach Jahr und Tag in der Reichsacht", "bg": ["reichsacht", "rechtlosigkeit", "eigen", "lehen"] },
+    { "a": "erbe", "m": "muss", "h": "das Eigen binnen Jahr und Tag mit Eid aus der königlichen Gewalt lösen", "satz": "Holen die Erben das Eigen nicht binnen Jahr und Tag mit ihrem Eid aus der königlichen Gewalt, verlieren sie es, außer echte Not hat sie gehindert, die sie nachweisen müssen.", "w": "Ne tedet de eruen nicht ut der conincliken walt binnen iare unde dage mit eren ede, se uerleset it", "x": "wenn echte Not sie gehindert hat", "bg": ["reichsacht", "eigen", "eid"] },
+    { "a": "dienstmann", "m": "ist", "h": "sein Eigen bei Verwirkung weder an die königliche Gewalt noch aus der Gewalt des Herrn verlieren", "satz": "Das Eigen von Dienstleuten kann nicht in die königliche Gewalt und nicht aus der Gewalt ihres Herrn kommen, wenn sie sich an ihrem Recht verwirken.", "w": "Denestmanne eghen ne mach in de conincliken walt nicht comen noch buten eres heren walt", "bg": ["eigen"] }
+   ],
+   "3": [
+    { "a": "rechtloser", "m": "darf_nicht", "h": "danach eheliche Kinder gewinnen", "satz": "Eheliche Kinder kann der Rechtlose danach nicht mehr bekommen.", "w": "Echte kindere mach de vnechte man seder mer nicht winnen", "bg": ["rechtlosigkeit", "ehelichkeit"], "hw": "„vnechte man“ hier der rechtlos Gewordene; „darf nicht“ im Sinne von „kann nicht“." },
+    { "a": "rechtloser", "m": "darf", "h": "sich aus der Acht lösen, sein Recht aber nur durch Tjost vor dem Heer des Kaisers zurückgewinnen", "satz": "Der nach Jahr und Tag Geächtete kann sich aus der Acht lösen, sodass ihm niemand wegen der Acht das Leben nehmen darf; sein Recht gewinnt er nur zurück, wenn er vor dem Heer des Kaisers tjostiert, wenn dieser einen anderen König angreift – sein abgesprochenes Gut aber nicht.", "w": "so wint he weder sin recht unde nicht sin göd, dat eme uerdelt is", "bg": ["reichsacht", "rechtlosigkeit"] }
+   ]
+  }
+ },
+ "lr-i-39": {
+  "titel": "Rechtlose können sich nicht mit Eid reinigen – Wahl des Gottesurteils",
+  "beschreibung": "Wer sein Recht durch Raub oder Diebstahl verloren hat und erneut beschuldigt wird, kann sich nicht mit Eid reinigen. Er hat die Wahl zwischen drei Proben: glühendes Eisen tragen, bis zum Ellenbogen in einen siedenden Kessel greifen oder sich gegen einen Kämpen verteidigen.",
+  "rollen": ["rechtloser", "kaempe"],
+  "begriffe": ["rechtlosigkeit", "gottesurteil", "eid", "unschuldseid", "zweikampf"],
+  "querverweise": [
+   { "ziel": "lr-i-38", "art": "inhaltlich", "grund": "Wer rechtlos ist" }
+  ],
+  "s": {
+   "1": [
+    { "a": "rechtloser", "m": "darf_nicht", "h": "sich bei erneuter Beschuldigung wegen Diebstahl oder Raub mit Eid reinigen", "satz": "Wer sein Recht durch Raub oder Diebstahl verloren hat, kann sich bei erneuter Beschuldigung nicht mit seinem Eid freischwören.", "w": "se ne moghen mit eren ede nicht unschuldich werden", "b": "bei erneuter Beschuldigung wegen Diebstahl oder Raub", "bg": ["rechtlosigkeit", "unschuldseid"] },
+    { "a": "rechtloser", "m": "darf", "h": "zwischen Eisenprobe, Kesselfang und Zweikampf wählen", "satz": "Er hat drei Möglichkeiten zur Wahl: das glühende Eisen tragen, bis zum Ellenbogen in einen siedenden Kessel greifen oder sich gegen einen Kämpen verteidigen.", "w": "Se hebbet drier core: dat gloyende isern to dregende", "bg": ["gottesurteil", "zweikampf"] }
+   ]
+  }
+ },
+ "lr-i-40": {
+  "titel": "Treulosigkeit und Heerflucht",
+  "beschreibung": "Wer der Treulosigkeit überführt wird oder aus dem Reichsdienst geflohen ist, verliert Ehre und Lehnrecht, nicht aber das Leben.",
+  "rollen": ["person"],
+  "begriffe": ["lehnrecht", "rechtlosigkeit"],
+  "querverweise": [
+   { "ziel": "lr-i-38", "art": "inhaltlich", "grund": "Verlust des Rechts" }
+  ],
+  "s": {
+   "1": [
+    { "a": "person", "m": "wird", "h": "bei Treulosigkeit oder Heerflucht Ehre und Lehnrecht, nicht aber das Leben verlieren", "satz": "Wer als treulos überführt wird oder aus dem Heeresdienst des Reiches geflohen ist, dem spricht man Ehre und Lehnrecht ab, nicht aber das Leben.", "w": "den uerdelt men sine ere unde sin lenrecht unde nicht sin lif", "b": "wenn er der Treulosigkeit oder Heerflucht überführt ist", "bg": ["lehnrecht", "rechtlosigkeit"] }
+   ]
+  }
+ }
+}

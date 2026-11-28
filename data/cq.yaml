@@ -1,0 +1,675 @@
+# Competency Questions – Tests und Evaluationsset für den Wissensgraphen.
+#
+# Je Frage:
+#   frage       natürlichsprachliche Formulierung (Beispielfrage auf der Fragen-Seite)
+#   kategorie   rolle | recht | pflicht | verbot | ausnahme | verfahren | begriff | graph | negativ
+#   sparql      SELECT ?artikel … (Präfixe ssp, id, rolle, begriff, skos werden automatisch ergänzt)
+#   erwartet    Artikel-IDs, die das SPARQL-Ergebnis genau liefern muss (Test im Build)
+#   kern        Stichwörter, die eine richtige Antwort enthalten sollte (Bewertung der LLM-Antworten)
+#   im_pilot    false = erst nach dem Massenlauf beantwortbar (wird übersprungen, nicht als Fehler gewertet)
+#   negativ     true = der Text enthält dazu keine Aussage; erwartet ist eine Ablehnung
+
+- id: cq-01
+  frage: "Wer ist Vormund einer Witwe?"
+  kategorie: rolle
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs a ssp:Rechtssatz ; ssp:objektRolle rolle:witwe ; ssp:betrifftBegriff begriff:vormundschaft ;
+          ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-23, lr-i-45]  # I 23 § 2: Vormund der Witwe, bis sie heiratet
+  kern: [Schwertmage, ebenbürtig]
+  im_pilot: true
+
+- id: cq-02
+  frage: "Wer ist Vormund einer Ehefrau?"
+  kategorie: rolle
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs a ssp:Rechtssatz ; ssp:objektRolle rolle:ehefrau ; ssp:betrifftBegriff begriff:vormundschaft ;
+          ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-42, lr-i-45]
+  kern: [Mann]
+  im_pilot: true
+
+- id: cq-03
+  frage: "Was darf eine Ehefrau ohne Zustimmung ihres Mannes nicht tun?"
+  kategorie: verbot
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:ehefrau ; ssp:modalitaet ssp:darf_nicht ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-31, lr-i-45]
+  kern: [verkaufen, Leibzucht]
+  im_pilot: true
+
+- id: cq-04
+  frage: "Darf eine unverheiratete Frau ihr Eigen ohne Erlaubnis ihres Vormunds verkaufen?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat ?a ; ssp:modalitaet ssp:darf ; ssp:betrifftBegriff begriff:verfuegung ;
+          ssp:belegtIn/ssp:teilVon ?artikel .
+      ?a skos:broader* rolle:unverheiratete-frau .
+    }
+  erwartet: [lr-i-45]
+  kern: [Erbe]
+  im_pilot: true
+
+- id: cq-05
+  frage: "Wann braucht eine unverheiratete Frau doch die Erlaubnis ihres Vormunds, um ihr Eigen zu verkaufen?"
+  kategorie: ausnahme
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:unverheiratete-frau ; ssp:ausnahme ?aus ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-45]
+  kern: [Erbe]
+  im_pilot: true
+
+- id: cq-06
+  frage: "Was kann eine Jungfrau oder Witwe tun, wenn ihr Vormund sie aus ihrem Gut verdrängt?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      VALUES ?a { rolle:maget rolle:witwe }
+      ?rs ssp:adressat ?a ; ssp:modalitaet ssp:darf ; ssp:betrifftBegriff begriff:klage ;
+          ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-41]
+  kern: [klagen]
+  im_pilot: true
+
+- id: cq-07
+  frage: "Was geschieht mit einem Vormund, der nach dreimaliger Ladung nicht vor Gericht erscheint?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:balemuenden ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-41]
+  kern: [Vormundschaft]
+  im_pilot: true
+
+- id: cq-08
+  frage: "Wann wird der Richter selbst Vormund einer Frau?"
+  kategorie: rolle
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:richter ; ssp:modalitaet ssp:wird ; ssp:betrifftBegriff begriff:vormundschaft ;
+          ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-41]
+  kern: [abgesetzt]
+  im_pilot: true
+
+- id: cq-09
+  frage: "Wann darf oder muss der Richter einer Frau einen Vormund geben?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      VALUES ?m { ssp:darf ssp:muss }
+      ?rs ssp:adressat rolle:richter ; ssp:modalitaet ?m ; ssp:objektRolle ?o ;
+          ssp:betrifftBegriff begriff:vormundschaft ; ssp:belegtIn/ssp:teilVon ?artikel .
+      ?o skos:broader* rolle:frau .
+    }
+  erwartet: [lr-i-43, lr-i-44]
+  kern: [Notklage, handhaft]
+  im_pilot: true
+
+- id: cq-10
+  frage: "Wer kann Vormund einer Frau sein, wenn die Klage zum Zweikampf führt?"
+  kategorie: rolle
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:schwertmage ; ssp:betrifftBegriff begriff:zweikampf ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-43]
+  kern: [Schwertmage]
+  im_pilot: true
+
+- id: cq-11
+  frage: "Müssen Frauen vor Gericht einen Vormund haben?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat ?a ; ssp:modalitaet ssp:muss ; ssp:betrifftBegriff begriff:klage ;
+          ssp:betrifftBegriff begriff:vormundschaft ; ssp:belegtIn/ssp:teilVon ?artikel .
+      ?a skos:broader* rolle:frau .
+    }
+  erwartet: [lr-i-46]
+  kern: [jeder Klage]
+  im_pilot: true
+
+- id: cq-12
+  frage: "Wer leistet den Eid, wenn eine Frau vor Gericht schwören muss?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:eid ; ssp:objektRolle rolle:frau ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-47]
+  kern: [selbst]
+  im_pilot: true
+
+- id: cq-13
+  frage: "Wie lange dauert die Vormundschaft eines vom Gericht bestellten Vormunds?"
+  kategorie: begriff
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:gerichtlicher-vormund ; ssp:modalitaet ssp:ist ; ssp:betrifftBegriff begriff:vormundschaft ;
+          ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-47]
+  kern: [Gericht]
+  im_pilot: true
+
+- id: cq-14
+  frage: "Wer muss für eine Frau die Gewähr geloben und leisten?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:gewaehrschaft ; ssp:modalitaet ssp:muss ; ssp:objektRolle rolle:frau ;
+          ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-47]
+  kern: [Vormund]
+  im_pilot: true
+
+- id: cq-15
+  frage: "Ab welchem Alter ist ein Mann mündig?"
+  kategorie: begriff
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:mann ; ssp:modalitaet ssp:wird ; ssp:betrifftBegriff begriff:muendigkeit ;
+          ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-42]
+  kern: [einundzwanzig]
+  im_pilot: true
+
+- id: cq-16
+  frage: "Verliert ein alter Mann Buße oder Wergeld, wenn er einen Vormund nimmt?"
+  kategorie: ausnahme
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:busse-wergeld , begriff:vormundschaft ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-42]
+  kern: [sechzig]
+  im_pilot: true
+
+- id: cq-17
+  frage: "Woran erkennt man, ob jemand mündig ist, wenn sein Alter unbekannt ist?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:muendigkeit ; ssp:bedingung ?b ; ssp:belegtIn/ssp:teilVon ?artikel .
+      FILTER(CONTAINS(LCASE(?b), "alter"))
+    }
+  erwartet: [lr-i-42]
+  kern: [Haare]
+  im_pilot: true
+
+- id: cq-18
+  frage: "Wer hat die Gewere am Gut der Ehefrau?"
+  kategorie: begriff
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:ehemann ; ssp:betrifftBegriff begriff:gewere ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-31]
+  kern: [Mann, Vormundschaft]
+  im_pilot: true
+
+- id: cq-19
+  frage: "Was vererbt eine Frau, die vor ihrem Mann stirbt?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:ehefrau ; ssp:betrifftBegriff begriff:gerade ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-20, lr-i-31]  # I 20 § 7: Gerade an die Nichte
+  kern: [Gerade]
+  im_pilot: true
+
+- id: cq-20
+  frage: "In welches Recht fällt eine Witwe nach dem Tod ihres Mannes zurück?"
+  kategorie: begriff
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:witwe ; ssp:betrifftBegriff begriff:geburtsrecht ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-45]
+  kern: [Geburt]
+  im_pilot: true
+
+- id: cq-21
+  frage: "Welche Gerichte müssen die Pfleghaften besuchen?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:pfleghafter ; ssp:modalitaet ssp:muss ; ssp:betrifftBegriff begriff:gerichtspflicht ;
+          ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-2]
+  kern: [Schultheiß]
+  im_pilot: true
+
+- id: cq-22
+  frage: "Was muss der Bauermeister im Gericht anzeigen?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:bauermeister ; ssp:modalitaet ssp:muss ; ssp:betrifftBegriff begriff:ruege ;
+          ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-2]
+  kern: [Wunde]
+  im_pilot: true
+
+- id: cq-23
+  frage: "Wer hat den ersten Heerschild?"
+  kategorie: begriff
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:koenig ; ssp:betrifftBegriff begriff:heerschild ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-3]
+  kern: [König]
+  im_pilot: true
+
+- id: cq-24
+  frage: "Wem hat Gott das weltliche Schwert gegeben?"
+  kategorie: begriff
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:kaiser ; ssp:modalitaet ssp:ist ; ssp:betrifftBegriff begriff:zwei-schwerter ;
+          ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-1]
+  kern: [Kaiser]
+  im_pilot: true
+
+- id: cq-25
+  frage: "Wer erbt zuerst, wenn mehrere Verwandte vorhanden sind?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:sippe ; ssp:betrifftBegriff begriff:erbe ; ssp:modalitaet ssp:wird ;
+          ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-3]
+  # Suche: seit alle Artikel hinterlegt sind, beantwortet auch Ldr. I 17 (Erbfolge) die Frage direkt
+  akzeptiert_suche: [lr-i-3, lr-i-17]
+  kern: [Erbe]
+  im_pilot: true
+
+- id: cq-26
+  frage: "Welche Regeln gelten für Frauen (einschließlich Ehefrauen, Witwen und Jungfrauen)?"
+  kategorie: graph
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat ?a ; ssp:belegtIn/ssp:teilVon ?artikel .
+      ?a skos:broader* rolle:frau .
+    }
+  erwartet: [lr-i-5, lr-i-11, lr-i-17, lr-i-20, lr-i-21, lr-i-22, lr-i-24, lr-i-25, lr-i-27, lr-i-31, lr-i-32, lr-i-33, lr-i-41, lr-i-45, lr-i-46, lr-i-47, lr-i-51, lr-i-52]  # wächst mit jeder vertieften Tranche
+  kern: [Vormund]
+  im_pilot: true
+
+- id: cq-27
+  frage: "Welche Artikel verweisen auf Ldr. I 45?"
+  kategorie: graph
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE { ?artikel ssp:verweistAuf id:lr-i-45 . }
+  erwartet: [lr-i-23, lr-i-31, lr-i-41, lr-i-42]
+  kern: []
+  im_pilot: true
+
+- id: cq-28
+  frage: "Darf eine Witwe wieder heiraten?"
+  kategorie: negativ
+  negativ: true
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:witwe ; ssp:satz ?s ; ssp:belegtIn/ssp:teilVon ?artikel .
+      FILTER(CONTAINS(LCASE(?s), "heirat"))
+    }
+  erwartet: []
+  kern: []
+  im_pilot: true
+
+- id: cq-29
+  frage: "Welche Strafe steht auf Diebstahl?"
+  kategorie: strafe
+  # Basisstufe: noch ohne Rechtssätze → nur Suche/Antwort wird geprüft, nicht SPARQL
+  nur_suche: true
+  erwartet: []
+  erwartet_suche: [lr-ii-13]
+  kern: [hängen]
+  im_pilot: true
+
+- id: cq-30
+  frage: "Was darf ein Mann seiner Frau als Morgengabe geben?"
+  kategorie: recht
+  nur_suche: true
+  erwartet: []
+  erwartet_suche: [lr-i-20]
+  kern: [Morgengabe]
+  im_pilot: true
+
+- id: cq-31
+  frage: "Wie lange dauert der Mutterschutz?"
+  kategorie: negativ
+  negativ: true
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:satz ?s ; ssp:belegtIn/ssp:teilVon ?artikel .
+      FILTER(CONTAINS(LCASE(?s), "mutterschutz"))
+    }
+  erwartet: []
+  kern: []
+  im_pilot: true
+
+- id: cq-32
+  frage: "Was regelt der Sachsenspiegel zum Buchdruck?"
+  kategorie: negativ
+  negativ: true
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:satz ?s ; ssp:belegtIn/ssp:teilVon ?artikel .
+      FILTER(CONTAINS(LCASE(?s), "buchdruck"))
+    }
+  erwartet: []
+  kern: []
+  im_pilot: true
+
+# --- Tranche 2 (Ldr. I 11–20, vertieft) ---
+
+- id: cq-33
+  frage: "Was darf ein Mann von ritterlicher Art seiner Frau als Morgengabe geben?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:ritterbuertiger ; ssp:modalitaet ssp:darf ; ssp:betrifftBegriff begriff:morgengabe ;
+          ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-20]
+  kern: [Knecht, Magd, Zäune, Vieh]
+  im_pilot: true
+
+- id: cq-34
+  frage: "Wer erbt, wenn ein Mann ohne Kinder stirbt und sein Vater schon tot ist?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:mutter ; ssp:betrifftBegriff begriff:erbe ; ssp:satz ?s ; ssp:belegtIn/ssp:teilVon ?artikel .
+      FILTER(CONTAINS(LCASE(?s), "bruder"))
+    }
+  erwartet: [lr-i-17]
+  kern: [Mutter, Bruder]
+  im_pilot: true
+
+- id: cq-35
+  frage: "Welche Rechte behielten die Sachsen gegen den Willen Karls?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:sachse ; ssp:modalitaet ?m ; ssp:belegtIn/ssp:teilVon ?artikel .
+      FILTER(?m IN (ssp:ist, ssp:darf))
+    }
+  erwartet: [lr-i-18]
+  kern: [Unschuld, Urteil]
+  im_pilot: true
+
+- id: cq-36
+  frage: "Können Schwaben von der weiblichen Seite erben?"
+  kategorie: verbot
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:schwabe ; ssp:modalitaet ssp:darf_nicht ; ssp:satz ?s ; ssp:belegtIn/ssp:teilVon ?artikel .
+      FILTER(CONTAINS(LCASE(?s), "weiblichen"))
+    }
+  erwartet: [lr-i-17]
+  kern: [Missetat]
+  im_pilot: true
+
+- id: cq-37
+  frage: "Was muss ein Vater seinen Kindern nach dem Tod der Mutter herausgeben?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:vater ; ssp:modalitaet ssp:muss ; ssp:betrifftBegriff begriff:vormundschaft ;
+          ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-11]
+  kern: [Gut, Mutter]
+  im_pilot: true
+
+- id: cq-38
+  frage: "Muss ein Bruder den Schaden mittragen, wenn sein Bruder das gemeinsame Gut verspielt?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:gemeinschaftsgut ; ssp:modalitaet ssp:muss ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-12]
+  kern: [allein]
+  im_pilot: true
+
+# --- Tranche 3 (Ldr. I 21–30, vertieft; Art. 26 fehlt in der Hs.) ---
+
+- id: cq-39
+  frage: "Was muss die Witwe als Heergewäte herausgeben?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:witwe ; ssp:modalitaet ssp:muss ; ssp:betrifftBegriff begriff:heergewaete ;
+          ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-22]
+  kern: [Schwert, Pferd, Harnisch]
+  im_pilot: true
+
+- id: cq-40
+  frage: "Behält eine geschiedene Frau ihre Leibzucht?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:ehefrau ; ssp:betrifftBegriff begriff:leibzucht ; ssp:satz ?s ; ssp:belegtIn/ssp:teilVon ?artikel .
+      FILTER(CONTAINS(LCASE(?s), "geschieden"))
+    }
+  erwartet: [lr-i-21]
+  kern: [Leibzucht, behält]
+  im_pilot: true
+
+- id: cq-41
+  frage: "Was geschieht mit einem Nachlass, für den es keinen Erben gibt?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:erbloses-gut ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-28]
+  kern: [Richter, Jahr und Tag]
+  im_pilot: true
+
+- id: cq-42
+  frage: "Verliert ein Mann sein Lehen, wenn er ins Kloster geht?"
+  kategorie: ausnahme
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:moench ; ssp:betrifftBegriff begriff:lehen ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-25]
+  kern: [Lehen, Heerschild]
+  im_pilot: true
+
+- id: cq-43
+  frage: "Muss der Vormund dem Erben des Kindes Rechenschaft ablegen?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:vormund ; ssp:modalitaet ssp:muss ; ssp:objektRolle rolle:erbe ;
+          ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-23]
+  kern: [Jahr, Erbe]
+  im_pilot: true
+
+- id: cq-44
+  frage: "Was gehört zur Gerade einer Frau?"
+  kategorie: begriff
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:witwe ; ssp:modalitaet ssp:darf ; ssp:betrifftBegriff begriff:gerade ;
+          ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-24]
+  kern: [Schafe, Gänse, Kleider]
+  im_pilot: true
+
+# --- Tranche 4 (Ldr. I 32–40, vertieft) ---
+
+- id: cq-45
+  frage: "Wem gehört ein Schatz, der in der Erde gefunden wird?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:koenig ; ssp:betrifftBegriff begriff:schatzregal ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-35]
+  kern: [Pflug, königlich]
+  im_pilot: true
+
+- id: cq-46
+  frage: "Wer ist nach dem Sachsenspiegel rechtlos?"
+  kategorie: rolle
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:rechtloser ; ssp:modalitaet ssp:ist ; ssp:satz ?s ; ssp:belegtIn/ssp:teilVon ?artikel .
+      FILTER(CONTAINS(LCASE(?s), "rechtlos"))
+    }
+  erwartet: [lr-i-38]
+  kern: [Spielleute, unehelich]
+  im_pilot: true
+
+- id: cq-47
+  frage: "Wie kann sich ein Rechtloser gegen den Vorwurf des Diebstahls verteidigen?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:gottesurteil ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-39]
+  kern: [Eisen, Kessel]
+  im_pilot: true
+
+- id: cq-48
+  frage: "Erbt ein Kind, das erst nach dem Tod seines Vaters geboren wird?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:kind ; ssp:betrifftBegriff begriff:schwangerschaft ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-33]
+  kern: [Zeugen, lebend]
+  im_pilot: true
+
+- id: cq-49
+  frage: "Was geschieht mit dem Eigen und Lehen eines Geächteten?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:reichsacht , begriff:eigen ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-38]
+  kern: [Jahr und Tag, königliche]
+  im_pilot: true
+
+- id: cq-50
+  frage: "Darf ein Mann sein Eigen ohne Erlaubnis des Richters weggeben?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:veraeusserer ; ssp:modalitaet ssp:darf ; ssp:betrifftBegriff begriff:eigen ; ssp:satz ?s ;
+          ssp:belegtIn/ssp:teilVon ?artikel .
+      FILTER(CONTAINS(LCASE(?s), "richter"))
+    }
+  erwartet: [lr-i-34]
+  kern: [Erben, Hufe]
+  im_pilot: true
+
+# --- Tranche 5 (Ldr. I 48–59, vertieft) ---
+
+- id: cq-51
+  frage: "Bis wann darf ein Mann seine fahrende Habe ohne Zustimmung der Erben verschenken?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:veraeusserer ; ssp:modalitaet ssp:darf ; ssp:betrifftBegriff begriff:fahrende-habe ;
+          ssp:satz ?s ; ssp:belegtIn/ssp:teilVon ?artikel .
+      FILTER(CONTAINS(LCASE(?s), "pferd"))
+    }
+  erwartet: [lr-i-52]
+  kern: [Pferd, Schwert]
+  im_pilot: true
+
+- id: cq-52
+  frage: "Wann muss man dem Richter Gewette zahlen?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:gewette ; ssp:modalitaet ssp:muss ; ssp:adressat rolle:person ;
+          ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-53]
+  kern: [Gerüfte, Ding]
+  im_pilot: true
+
+- id: cq-53
+  frage: "Was passiert, wenn ein Zinsmann seinen Zins nicht rechtzeitig zahlt?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:zinsmann ; ssp:modalitaet ssp:muss ; ssp:betrifftBegriff begriff:zins ;
+          ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-54]
+  kern: [doppelt]
+  im_pilot: true
+
+- id: cq-54
+  frage: "Wer wählt den Gografen?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:landsasse ; ssp:betrifftBegriff begriff:gogericht ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-55, lr-i-56]
+  kern: [Landleute, Wahl]
+  im_pilot: true
+
+- id: cq-55
+  frage: "Wer darf unter Königsbann Gericht halten?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:koenigsbann ; ssp:adressat rolle:richter ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-59]
+  kern: [König, Bann, Zunge]
+  im_pilot: true
+
+- id: cq-56
+  frage: "Darf ein Rechtloser heiraten und eheliche Kinder haben?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:rechtloser ; ssp:modalitaet ssp:darf ; ssp:betrifftBegriff begriff:ehelichkeit ;
+          ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-51]
+  kern: [Ehefrau, ebenbürtig]
+  im_pilot: true

@@ -1,0 +1,134 @@
+{
+  "summary": {
+    "modell": "qwen3:4b",
+    "embedding": "Xenova/multilingual-e5-small",
+    "fragen": 2,
+    "retrieval": {
+      "recallMittel": 1,
+      "ersterTrefferAufRang1": 1,
+      "ohneTreffer": []
+    },
+    "antworten": {
+      "zitateOk": 0,
+      "verworfen": [],
+      "teilweiseUnbelegt": [
+        "cq-01",
+        "cq-03"
+      ],
+      "erwarteterArtikelZitiert": "2/2",
+      "ablehnungKorrekt": "2/2",
+      "kernStichworte": "4/4",
+      "mittlereDauerMs": 4574
+    }
+  },
+  "rows": [
+    {
+      "id": "cq-01",
+      "frage": "Wer ist Vormund einer Witwe?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-45"
+      ],
+      "konzepte": [
+        "rolle:witwe",
+        "rolle:vormund"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 42 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 2",
+          "via": "suche"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 2,
+      "antwort": "Okay, let's tackle this question: \"Wer ist Vormund einer Witwe?\" which translates to \"Who is the guardian of a widow?\"\n\nFirst, I need to check the provided Belege (sources) to find information about the guardian of a widow.\n\nStarting with Beleg 1: [Ldr. I 41 § 1] talks about a widow or young woman suing an unfaithful guardian. It mentions that if the guardian is not present after three court days, he is \"balemünden\" (discharged), and the judge becomes the guardian. But this is about the process of removing a guardian, not who the guardian is for a widow.\n\nBeleg 2: [Ldr. I 45 § 1] states that even if a man is not of equal status to his wife, he is still her guardian. After his death, the widow returns to her birth rights and the next equal-status swertmage (a type of noble title) becomes her guardian. The key point here is that after the husband dies, the widow's guardian is the next \"ebenbürtiger Schwertmage\" (equal-status swertmage). The original text says: \"dor dat mot ir uoremunde sin ere neste euenbordighe swertmach, unde nicht eres mannes.\" So the next equal-status swertmage becomes her guardian.\n\nBeleg 3: [Ldr. I 45 § 2] deals with the rights of married women and unmarried women regarding selling property. It mentions that unmarried women can sell their property without the guardian's permission unless he is the heir. But this is about the guardian's role for unmarried women, not widows.\n\nBeleg 4: [Ldr. I 42 § 1] is about maturity and guardianship for young men. Not directly relevant here.\n\nBeleg 5: [Ldr. I 47",
+      "ms": 6745,
+      "zitatpruefung": {
+        "urteil": "teilweise-unbelegt",
+        "gueltig": [
+          "Ldr. I 41 § 1",
+          "Ldr. I 45 § 1",
+          "Ldr. I 45 § 2",
+          "Ldr. I 42 § 1"
+        ],
+        "ungueltig": []
+      },
+      "kernTreffer": [
+        "Schwertmage",
+        "ebenbürtig"
+      ],
+      "zitiertErwartet": true,
+      "ablehnungKorrekt": true
+    },
+    {
+      "id": "cq-03",
+      "frage": "Was darf eine Ehefrau ohne Zustimmung ihres Mannes nicht tun?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-31",
+        "lr-i-45"
+      ],
+      "konzepte": [
+        "rolle:mann",
+        "rolle:ehefrau"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 42 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 31 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 31 § 2",
+          "via": "suche"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1,
+      "antwort": "Okay, let's tackle this question. The user is asking: \"Was darf eine Ehefrau ohne Zustimmung ihres Mannes nicht tun?\" which translates to \"What can a wife not do without her husband's consent?\"\n\nFirst, I need to check the provided Belege (sources) to find the relevant sections. The user specified to answer only using the Belege given and cite in the format [Ldr. I 45 § 1].\n\nLooking at Beleg 1: [Ldr. I 45 § 2] has the translation: \"Eine Frau kann auch ohne Erlaubnis ihres Mannes nichts von ihrem Gut weggeben, kein Eigen verkaufen und keine Leibzucht auflassen, weil er mit ihr in der Gewere sitzt.\" So this says a wife can't sell her property, sell her eigen (which I think is a type of land or property), and can't give up her leibzucht (maybe a term for her right to have children or something) without her husband's permission.\n\nThe Rechtssätze (legal statements) for Beleg 1 list:\n- Eine Ehefrau kann ohne Erlaubnis ihres Mannes nichts von ihrem Gut weggeben. Ausnahme: mit Erlaubnis des Mannes.\n- Eine Ehefrau kann ohne Erlaubnis ihres Mannes kein Eigen verkaufen. Ausnahme: mit Erlaubnis des Mannes.\n- Eine Ehefrau kann ohne Erlaubnis ihres Mannes keine Leibzucht auflassen, weil er mit ihr in der Gewere sitzt. Ausnahme: mit Erlaubnis des Mannes.\n\nSo the answer here is that a wife cannot sell her property, sell her eigen, and give up her leibzucht without her husband's consent.\n\nBut the user wants the answer cited in the format [Ldr. I 45 § 1]. Wait, the Beleg 1",
+      "ms": 2403,
+      "zitatpruefung": {
+        "urteil": "teilweise-unbelegt",
+        "gueltig": [
+          "Ldr. I 45 § 1",
+          "Ldr. I 45 § 2",
+          "Ldr. I 45 § 1"
+        ],
+        "ungueltig": []
+      },
+      "kernTreffer": [
+        "verkaufen",
+        "Leibzucht"
+      ],
+      "zitiertErwartet": true,
+      "ablehnungKorrekt": true
+    }
+  ]
+}

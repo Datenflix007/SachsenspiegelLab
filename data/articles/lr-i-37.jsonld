@@ -1,0 +1,111 @@
+{
+  "@context": "../context.jsonld",
+  "id": "lr-i-37",
+  "typ": "Artikel",
+  "stufe": "vertieft",
+  "buch": "lr-i",
+  "artikel": 37,
+  "zitierform": "Ldr. I 37",
+  "status": "ki-entwurf",
+  "ueberschrift_original": null,
+  "titel_modern": {
+    "text": "Keine ehelichen Kinder aus einer Ehe nach Ehebruch oder Notzucht",
+    "provenienz": "ki-entwurf"
+  },
+  "beschreibung_modern": {
+    "text": "Wer öffentlich mit der Frau eines anderen Ehebruch begeht oder eine Frau oder Jungfrau vergewaltigt und sie danach heiratet, gewinnt mit ihr niemals eheliche Kinder.",
+    "provenienz": "ki-entwurf"
+  },
+  "begriffe": {
+    "ids": [
+      "begriff:ehelichkeit"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "rollen": {
+    "ids": [
+      "rolle:mann",
+      "rolle:ehefrau",
+      "rolle:maget"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "querverweise": [
+    {
+      "ziel": "lr-i-36",
+      "art": "inhaltlich",
+      "grund": "Anfechtung der Ehelichkeit",
+      "provenienz": "ki-entwurf"
+    }
+  ],
+  "paragraphen": [
+    {
+      "id": "lr-i-37-s1",
+      "typ": "Paragraph",
+      "nr": 1,
+      "zitierform": "Ldr. I 37 § 1",
+      "kapitel_oldenburg": {
+        "text": "VIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "25",
+        "zeile": 12,
+        "bis_seite": "25",
+        "bis_zeile": 14,
+        "blatt": 57,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n56/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          33
+        ],
+        "zuordnung": "claude-visual"
+      },
+      "text_ocr": "Swe so enes mannes wif behoret openbare eder wif eder maghet nodeghet, nimpt he se dar na to echte, echte kint ne wint he nimber bi er.",
+      "text_original": {
+        "text": "Swe so enes mannes wif behoret openbare eder wif eder maghet nodeghet, nimpt he se dar na to echte, echte kint ne wint he nimber bi er.",
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "se dar na to echte",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 24",
+          "hinweis": "Im Druck „to ‖ (f. 23) echte“ (Blattwechsel der Hs.)."
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Wer öffentlich mit der Frau eines anderen Mannes Ehebruch begeht oder eine Frau oder Jungfrau vergewaltigt und sie danach zur Ehe nimmt, bekommt mit ihr niemals eheliche Kinder.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-37-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer öffentlich mit der Frau eines anderen Ehebruch begeht oder eine Frau oder Jungfrau vergewaltigt und sie danach heiratet, bekommt mit ihr niemals eheliche Kinder.",
+          "adressat": "rolle:mann",
+          "modalitaet": "darf_nicht",
+          "handlung": "mit einer Frau, mit der er Ehebruch beging oder die er vergewaltigte, eheliche Kinder gewinnen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er sie nach dem öffentlichen Ehebruch oder der Notzucht heiratet",
+          "ausnahme": null,
+          "wortlaut": "nimpt he se dar na to echte, echte kint ne wint he nimber bi er",
+          "beleg": "lr-i-37 § 1",
+          "begriffe": [
+            "begriff:ehelichkeit"
+          ],
+          "provenienz": "ki-entwurf",
+          "hinweis": "„darf nicht“ hier im Sinne von „kann nicht“."
+        }
+      ]
+    }
+  ]
+}

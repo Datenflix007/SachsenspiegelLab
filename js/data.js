@@ -8,6 +8,7 @@ const FILES = {
   synonyms: "data/synonyms.json",
   projectAnnotations: "data/project-annotations.json",
   lineRegions: "data/line-regions.json",
+  lineRegionOverrides: "data/line-region-overrides.json",
 };
 
 async function getJson(url) {
@@ -16,10 +17,31 @@ async function getJson(url) {
   return res.json();
 }
 
+/** Apply source-controlled manual corrections without rewriting the detector output. */
+function withLineRegionOverrides(base, overrides) {
+  const pages = Object.fromEntries(
+    Object.entries(base || {}).map(([pageNumber, page]) => [pageNumber, { ...page, lines: [...(page.lines || [])] }])
+  );
+  for (const [pageNumber, patch] of Object.entries(overrides?.pages || {})) {
+    const page = pages[pageNumber];
+    if (!page || !patch?.lines) continue;
+    for (const [lineNumber, rect] of Object.entries(patch.lines)) {
+      const index = Number(lineNumber);
+      if (Number.isInteger(index) && index >= 0 && Array.isArray(rect) && rect.length === 4 && rect.every(Number.isFinite)) page.lines[index] = rect;
+    }
+  }
+  return pages;
+}
+
 export async function loadData() {
   const entries = await Promise.all(Object.entries(FILES).map(async ([k, url]) => [k, await getJson(url)]));
-  const raw = Object.fromEntries(entries);
+  // Wissensgraph (optional): neue Felder für die Artikelansicht; fehlt er, bleibt alles wie bisher
+  const kg = await getJson("build/kg.json").catch(() => null);
+  return buildData(Object.fromEntries(entries), kg);
+}
 
+/** Indizes aus den Rohdaten (ohne fetch/DOM – auch im Build nutzbar). raw: Inhalt der FILES. */
+export function buildData(raw, kg = null) {
   const articles = raw.articles.articles;
   const books = raw.articles.books;
   const articleById = new Map(articles.map((a) => [a.id, a]));
@@ -55,6 +77,7 @@ export async function loadData() {
   }
 
   const synonymGroups = raw.synonyms.groups.map((g) => g.map((w) => w.toLowerCase()));
+  const lineRegions = withLineRegionOverrides(raw.lineRegions.pages || {}, raw.lineRegionOverrides);
 
   return {
     meta: { pagesTitle: raw.pages.title, attribution: raw.pages.attribution, license: raw.pages.license, structures: raw.pages.structures, counts: raw.articles.counts },
@@ -65,7 +88,7 @@ export async function loadData() {
     transcriptions,
     transcriptionsByPage,
     sectionById,
-    lineRegions: raw.lineRegions.pages || {},
+    lineRegions,
     sectionsByArticle,
     pages,
     pageByNumber,
@@ -73,6 +96,7 @@ export async function loadData() {
     themes: raw.themes.themes,
     synonymGroups,
     projectAnnotations: raw.projectAnnotations.annotations || [],
+    kg: kg ? { articles: kg.articles, conceptById: new Map(kg.concepts.map((c) => [c.id, c])) } : null,
   };
 }
 

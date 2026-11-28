@@ -1,0 +1,60 @@
+name: Wissensgraph prüfen
+
+# Bei jeder Änderung an Daten, Skripten oder dem Suchkern:
+#   1. alle Artikel gegen JSON-Schema, Zusatzregeln und SHACL validieren (bricht bei Fehlern ab)
+#   2. Graph, Suchindex und Embeddings neu bauen und mit dem committeten build/ vergleichen
+#   3. alle Competency Questions per SPARQL ausführen
+#   4. Unit-Tests
+# build/ wird im Repository mitgeführt (die Seite läuft ohne Build-Server). Ist es veraltet,
+# scheitert der Lauf mit dem Hinweis, lokal `npm run build:kg` auszuführen und zu committen.
+
+on:
+  push:
+    paths: ["data/**", "knowledge.md", "scripts/**", "js/kg/**", "js/curate/**", "build/**", "package.json", "package-lock.json", ".github/workflows/knowledge-graph.yml"]
+  pull_request:
+    paths: ["data/**", "knowledge.md", "scripts/**", "js/kg/**", "js/curate/**", "build/**", "package.json", "package-lock.json", ".github/workflows/knowledge-graph.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Embedding-Modell zwischenspeichern
+        uses: actions/cache@v4
+        with:
+          path: .cache/hf
+          key: hf-multilingual-e5-small-q8-v1
+
+      - name: 1 · Validieren (JSON-Schema, Regeln, SHACL)
+        run: npm run validate
+        env:
+          # geprüfte Felder werden gegen den Stand vor der Änderung verglichen
+          BASE_REF: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.base_ref) || 'HEAD~1' }}
+
+      - name: 2 · build/ aktuell? (Graph, Index, Embeddings, Manifest)
+        run: node scripts/kg/build.mjs --check
+
+      - name: 3 · Competency Questions (SPARQL)
+        run: npm run cq
+
+      - name: 4 · Unit-Tests
+        run: npm test
+
+      - name: Bericht
+        if: always()
+        run: |
+          [ -f build/cq-report.md ] && cat build/cq-report.md >> "$GITHUB_STEP_SUMMARY" || true

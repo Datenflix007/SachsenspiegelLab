@@ -1,0 +1,336 @@
+{
+  "@context": "../context.jsonld",
+  "id": "lr-i-8",
+  "typ": "Artikel",
+  "stufe": "vertieft",
+  "buch": "lr-i",
+  "artikel": 8,
+  "zitierform": "Ldr. I 8",
+  "status": "ki-entwurf",
+  "ueberschrift_original": null,
+  "titel_modern": {
+    "text": "Gerichtszeugnis des Richters selbsiebt, Stellung des Fronboten und Beweis von Sühne und Urfehde",
+    "provenienz": "ki-entwurf"
+  },
+  "beschreibung_modern": {
+    "text": "Übereignungen von Eigen und Gelöbnisse oder Urteile über Recht, Leib und Gesundheit bezeugt der Richter mit sechs Urteilsfindern (selbsiebt). Das Zeugnis des Fronboten zählt wie das von zwei Männern; er hat doppelte Buße. Sühne und Urfehde vor Gericht bezeugt man mit dem Richter und zwei Männern, außergerichtliche mit sieben Beteiligten.",
+    "provenienz": "ki-entwurf"
+  },
+  "begriffe": {
+    "ids": [
+      "begriff:zeugenbeweis",
+      "begriff:eigen",
+      "begriff:busse-wergeld",
+      "begriff:suehne-urfehde"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "rollen": {
+    "ids": [
+      "rolle:richter",
+      "rolle:fronbote",
+      "rolle:person"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "querverweise": [
+    {
+      "ziel": "lr-i-7",
+      "art": "inhaltlich",
+      "grund": "Beweis von Gelöbnissen vor Gericht",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-2",
+      "art": "inhaltlich",
+      "grund": "Wahl des Fronboten aus den Pfleghaften",
+      "provenienz": "ki-entwurf"
+    }
+  ],
+  "paragraphen": [
+    {
+      "id": "lr-i-8-s1",
+      "typ": "Paragraph",
+      "nr": 1,
+      "zitierform": "Ldr. I 8 § 1",
+      "kapitel_oldenburg": {
+        "text": "I",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "15",
+        "zeile": 16,
+        "bis_seite": "15",
+        "bis_zeile": 20,
+        "blatt": 41,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n40/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          20
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Swar men auer eghen gift eder sat eder enen manne tughen wil an sin recht, an sin lif eder an sine sunt, dat de man vor richte vorlouet hehbe eder eme vordelt si, des mot de lichtere sul/ seuede soleker lüde, de eme ordel vinden, getuch sin.",
+      "text_original": {
+        "text": "Swar men auer eghen gift eder sat eder enen manne tughen wil an sin recht, an sin lif eder an sine sunt, dat de man vor richte vorlouet hebbe eder eme vordelt si, des mot de richtere sul/ seuede soleker lude, de eme ordel vinden, getuch sin.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vorlouet hehbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vorlouet hebbe",
+          "beleg_druck": "Druckbild Lübben S. 15"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "de lichtere sul/",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "de richtere sul/",
+          "beleg_druck": "Druckbild Lübben S. 15",
+          "hinweis": "Lübben Fn. 7: Hs. sul."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "soleker lüde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "soleker lude",
+          "beleg_druck": "Druckbild Lübben S. 15"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Wenn man Eigen übergibt oder auflässt oder einem Mann nachweisen will, dass er vor Gericht etwas über sein Recht, sein Leben oder seine Gesundheit gelobt habe oder dass es ihm abgesprochen worden sei, dann muss der Richter selbsiebt, das heißt mit sechs der Leute, die ihm das Urteil finden, Zeuge sein.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-8-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wird Eigen übergeben oder will man nachweisen, was jemand vor Gericht über sein Recht, Leib oder Gesundheit gelobt hat oder was ihm abgesprochen wurde, so muss der Richter mit sechs Urteilsfindern Zeuge sein.",
+          "adressat": "rolle:richter",
+          "modalitaet": "muss",
+          "handlung": "Übereignungen und gerichtliche Gelöbnisse selbsiebt bezeugen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "des mot de richtere sul/ seuede soleker lude, de eme ordel vinden, getuch sin",
+          "beleg": "lr-i-8 § 1",
+          "begriffe": [
+            "begriff:zeugenbeweis",
+            "begriff:eigen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    },
+    {
+      "id": "lr-i-8-s2",
+      "typ": "Paragraph",
+      "nr": 2,
+      "zitierform": "Ldr. I 8 § 2",
+      "kapitel_oldenburg": null,
+      "luebben": {
+        "seite": "15",
+        "zeile": 20,
+        "bis_seite": "15",
+        "bis_zeile": 24,
+        "blatt": 41,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n40/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          20
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Des vronen boden getüch stat vor tue man, oft men des bedarf, dar men mit seuen mannen tughen sal. Sin böte is ok tueualt vnde sin weregelt na siner bort, sint der tid, dat he to vronen boden ghecoren is.",
+      "text_original": {
+        "text": "Des vronen boden getüch stat vor tue man, oft men des bedarf, dar men mit seuen mannen tughen sal. Sin bote is ok tueualt vnde sin weregelt na siner bort, sint der tid, dat he to vronen boden ghecoren is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "getüch stat",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 15",
+          "hinweis": "Lübben Fn. 8: Hs. to tughe"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Sin böte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Sin bote",
+          "beleg_druck": "Druckbild Lübben S. 15"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Das Zeugnis des Fronboten gilt so viel wie das von zwei Männern, wenn man dessen bedarf, wo mit sieben Männern zu bezeugen ist. Seine Buße ist auch doppelt und sein Wergeld richtet sich nach seiner Geburt, und zwar von dem Zeitpunkt an, an dem er zum Fronboten gewählt wurde.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-8-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Das Zeugnis des Fronboten zählt wie das von zwei Männern, wo mit sieben Männern zu bezeugen ist.",
+          "adressat": "rolle:fronbote",
+          "modalitaet": "ist",
+          "handlung": "als Zeuge so viel wert wie zwei Männer",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Des vronen boden getüch stat vor tue man",
+          "beleg": "lr-i-8 § 2",
+          "begriffe": [
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-8-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Der Fronbote hat doppelte Buße und ein Wergeld nach seiner Geburt, seit er zum Fronboten gewählt ist.",
+          "adressat": "rolle:fronbote",
+          "modalitaet": "ist",
+          "handlung": "doppelte Buße und Wergeld nach Geburt haben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "seit seiner Wahl zum Fronboten",
+          "ausnahme": null,
+          "wortlaut": "Sin bote is ok tueualt vnde sin weregelt na siner bort",
+          "beleg": "lr-i-8 § 2",
+          "begriffe": [
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    },
+    {
+      "id": "lr-i-8-s3",
+      "typ": "Paragraph",
+      "nr": 3,
+      "zitierform": "Ldr. I 8 § 3",
+      "kapitel_oldenburg": {
+        "text": "II",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "15",
+        "zeile": 24,
+        "bis_seite": "15",
+        "bis_zeile": 27,
+        "blatt": 41,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n40/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          20
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Sone vnde orueyde, de de man vor gherichte tot, ghetughet men mit den richtere vnde tuen mannen* Gheschiit it auer ane gherichte, he sal it tilgen sulf seuede, de deme manne de sone eder de orueyde decle.",
+      "text_original": {
+        "text": "Sone vnde orueyde, de de man vor gherichte tot, ghetughet men mit den richtere vnde tuen mannen. Gheschüt it auer ane gherichte, he sal it tugen sulf seuede, de deme manne de sone eder de orueyde dede.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mannen* Gheschiit",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mannen. Gheschüt",
+          "beleg_druck": "Druckbild Lübben S. 15",
+          "hinweis": "Druck: „Gheschůt“ (ů = u mit übergesetztem o)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sal it tilgen sulf",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sal it tugen sulf",
+          "beleg_druck": "Druckbild Lübben S. 15"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "orueyde decle",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "orueyde dede",
+          "beleg_druck": "Druckbild Lübben S. 15"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Sühne und Urfehde, die jemand vor Gericht leistet, bezeugt man mit dem Richter und zwei Männern. Geschieht es aber außerhalb des Gerichts, so soll er es selbsiebt beweisen, mit denen, die mit dem Mann die Sühne oder Urfehde ausgehandelt haben.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-8-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Sühne und Urfehde, die vor Gericht geleistet wurden, bezeugt man mit dem Richter und zwei Männern.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "Sühne und Urfehde vor Gericht mit dem Richter und zwei Männern beweisen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "ghetughet men mit den richtere vnde tuen mannen",
+          "beleg": "lr-i-8 § 3",
+          "begriffe": [
+            "begriff:suehne-urfehde",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-8-s3-r2",
+          "typ": "Rechtssatz",
+          "satz": "Geschah die Sühne oder Urfehde außerhalb des Gerichts, so muss er sie selbsiebt mit denen beweisen, die sie ausgehandelt haben.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "außergerichtliche Sühne oder Urfehde selbsiebt beweisen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn Sühne oder Urfehde außerhalb des Gerichts geschah",
+          "ausnahme": null,
+          "wortlaut": "he sal it tugen sulf seuede",
+          "beleg": "lr-i-8 § 3",
+          "begriffe": [
+            "begriff:suehne-urfehde",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    }
+  ]
+}

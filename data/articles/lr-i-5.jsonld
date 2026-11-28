@@ -1,0 +1,491 @@
+{
+  "@context": "../context.jsonld",
+  "id": "lr-i-5",
+  "typ": "Artikel",
+  "stufe": "vertieft",
+  "buch": "lr-i",
+  "artikel": 5,
+  "zitierform": "Ldr. I 5",
+  "status": "ki-entwurf",
+  "ueberschrift_original": null,
+  "titel_modern": {
+    "text": "Eintrittsrecht der Sohnessöhne, Gerade der unausgestatteten Tochter und Erbrecht des Priesters",
+    "provenienz": "ki-entwurf"
+  },
+  "beschreibung_modern": {
+    "text": "Söhne eines vor dem Vater verstorbenen, nicht abgeschichteten Sohnes erben an dessen Stelle vom Großvater, zusammen aber nur einen Anteil; Töchterkinder haben dieses Eintrittsrecht nicht. Die unausgestattete Tochter teilt die Gerade der Mutter nicht mit der ausgestatteten, wohl aber das Erbe. Ein geweihter Priester erbt wie eine Schwester an der Gerade und wie ein Bruder an Eigen und Erbe; aus seinem Nachlass nimmt man keine Gerade.",
+    "provenienz": "ki-entwurf"
+  },
+  "begriffe": {
+    "ids": [
+      "begriff:erbe",
+      "begriff:gerade",
+      "begriff:ausstattung",
+      "begriff:ebenbuertigkeit",
+      "begriff:eigen"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "rollen": {
+    "ids": [
+      "rolle:enkel",
+      "rolle:sohn",
+      "rolle:tochter",
+      "rolle:priester",
+      "rolle:frau",
+      "rolle:erbe"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "querverweise": [
+    {
+      "ziel": "lr-i-3",
+      "art": "inhaltlich",
+      "grund": "Verwandtschaftsgrade und Erbfolge",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-10",
+      "art": "inhaltlich",
+      "grund": "Ausstattung des Sohnes",
+      "provenienz": "ki-entwurf"
+    }
+  ],
+  "paragraphen": [
+    {
+      "id": "lr-i-5-s1",
+      "typ": "Paragraph",
+      "nr": 1,
+      "zitierform": "Ldr. I 5 § 1",
+      "kapitel_oldenburg": {
+        "text": "XX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "14",
+        "zeile": 8,
+        "bis_seite": "14",
+        "bis_zeile": 15,
+        "blatt": 40,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n39/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          18
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Nimpt de sone wif bi des vader line, de eine euenbordich is, vnde wint he sonen bi ere vnde steift he dama er sinen vadere vmbedeleth van den erue, sine sonen nemet dele in eres eldervader eine ghelik irme vedclercn an ires vader stat. Alle nemet se auer enes mannes del. Deses ne mach den dochter kinderen mvht gheschen, dat sc likc dele nemen der dochter in des elderuader oder der elderrnoder erue.",
+      "text_original": {
+        "text": "Nimpt de sone wif bi des vader liue, de eme euenbordich is, vnde wint he sonen bi ere vnde sterft he darna er sinen vadere vmbedeleth van den erue, sine sonen nemet dele in eres eldervader erue ghelik irme vedderen an ires vader stat. Alle nemet se auer enes mannes del. Deses ne mach den dochter kinderen nicht gheschen, dat se like dele nemen der dochter in des elderuader oder der eldermoder erue.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vader line, de eine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vader liue, de eme",
+          "beleg_druck": "Druckbild Lübben S. 14"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "steift he dama",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sterft he darna",
+          "beleg_druck": "Druckbild Lübben S. 14"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eldervader eine ghelik irme vedclercn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eldervader erue ghelik irme vedderen",
+          "beleg_druck": "Druckbild Lübben S. 14"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mvht gheschen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nicht gheschen",
+          "beleg_druck": "Druckbild Lübben S. 14",
+          "hinweis": "„t“ kursiv (Besserung Lübbens); Lübben Fn. 4: Hs. nich"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dat sc likc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dat se like",
+          "beleg_druck": "Druckbild Lübben S. 14"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "elderrnoder",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eldermoder",
+          "beleg_druck": "Druckbild Lübben S. 14"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Nimmt der Sohn zu Lebzeiten des Vaters eine ihm ebenbürtige Frau, zeugt er mit ihr Söhne und stirbt er vor seinem Vater, ohne vom Erbe abgefunden zu sein, so nehmen seine Söhne am Erbe ihres Großvaters an Stelle ihres Vaters den gleichen Teil wie ihre Onkel. Alle zusammen erhalten sie aber nur den Anteil eines Mannes. Den Kindern einer Tochter steht das nicht zu: Sie nehmen am Erbe des Großvaters oder der Großmutter nicht den gleichen Teil wie die Tochter.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-5-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Söhne eines vor dem Großvater verstorbenen, nicht abgeschichteten Sohnes nehmen am Erbe des Großvaters an Stelle ihres Vaters gleichen Teil wie ihre Onkel.",
+          "adressat": "rolle:enkel",
+          "modalitaet": "wird",
+          "handlung": "an Stelle des vorverstorbenen Vaters am Erbe des Großvaters teilhaben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn ihr Vater mit einer ebenbürtigen Frau verheiratet war und vor dem Großvater starb, ohne vom Erbe abgeschichtet zu sein",
+          "ausnahme": null,
+          "wortlaut": "sine sonen nemet dele in eres eldervader erue ghelik irme vedderen an ires vader stat",
+          "beleg": "lr-i-5 § 1",
+          "begriffe": [
+            "begriff:erbe",
+            "begriff:ebenbuertigkeit",
+            "begriff:ausstattung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-5-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Alle eintretenden Enkel zusammen erhalten nur den Anteil eines Mannes.",
+          "adressat": "rolle:enkel",
+          "modalitaet": "ist",
+          "handlung": "zusammen nur einen Kopfteil erhalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Alle nemet se auer enes mannes del",
+          "beleg": "lr-i-5 § 1",
+          "begriffe": [
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-5-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Kindern einer Tochter steht das Eintrittsrecht nicht zu: Sie nehmen am Erbe der Großeltern nicht den gleichen Teil wie die Tochter.",
+          "adressat": "rolle:enkel",
+          "modalitaet": "darf_nicht",
+          "handlung": "als Töchterkinder an Stelle der Mutter gleichen Teil erben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Deses ne mach den dochter kinderen nicht gheschen",
+          "beleg": "lr-i-5 § 1",
+          "begriffe": [
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    },
+    {
+      "id": "lr-i-5-s2",
+      "typ": "Paragraph",
+      "nr": 2,
+      "zitierform": "Ldr. I 5 § 2",
+      "kapitel_oldenburg": {
+        "text": "XXI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXII"
+      },
+      "luebben": {
+        "seite": "14",
+        "zeile": 15,
+        "bis_seite": "14",
+        "bis_zeile": 19,
+        "blatt": 40,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n39/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          18
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "De dochter, de in dem hus is vmbestadet, ne delt san nicht ir moder rade mit der dochter de vtbgheradet is. Swat se auer erues an irsterft, dat mot se mid ir delen. Wif mach mit uneusheyt ires liues ir wifliken ere krenken, ir recht uerluset se dar mede nicht noch ir erue.",
+      "text_original": {
+        "text": "De dochter, de in dem hus is vmbestadet, ne delt san nicht ir moder rade mit der dochter de vthgheradet is. Swat se auer erues an irsterft, dat mot se mid ir delen. Wif mach mit uncusheyt ires liues ir wifliken ere krenken, ir recht uerluset se dar mede nicht noch ir erue.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vtbgheradet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vthgheradet",
+          "beleg_druck": "Druckbild Lübben S. 14"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uneusheyt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uncusheyt",
+          "beleg_druck": "Druckbild Lübben S. 14"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Die unverheiratete Tochter, die noch im Haus lebt, teilt die Gerade ihrer Mutter nicht mit der bereits ausgestatteten Tochter. Was ihr aber an Erbe zufällt, das muss sie mit ihr teilen. Eine Frau kann durch Unkeuschheit ihre weibliche Ehre verletzen; ihr Recht und ihr Erbe verliert sie dadurch nicht.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-5-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Die unausgestattete Tochter, die noch im Haus lebt, teilt die Gerade der Mutter nicht mit der bereits ausgestatteten Tochter.",
+          "adressat": "rolle:tochter",
+          "modalitaet": "darf_nicht",
+          "handlung": "die Gerade der Mutter mit der ausgestatteten Schwester teilen müssen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn sie noch im Haus lebt und unausgestattet ist",
+          "ausnahme": null,
+          "wortlaut": "De dochter, de in dem hus is vmbestadet, ne delt san nicht ir moder rade mit der dochter de vthgheradet is",
+          "beleg": "lr-i-5 § 2",
+          "begriffe": [
+            "begriff:gerade",
+            "begriff:ausstattung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-5-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Was der unausgestatteten Tochter an Erbe zufällt, muss sie mit der ausgestatteten Schwester teilen.",
+          "adressat": "rolle:tochter",
+          "modalitaet": "muss",
+          "handlung": "ererbtes Gut mit der ausgestatteten Schwester teilen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swat se auer erues an irsterft, dat mot se mid ir delen",
+          "beleg": "lr-i-5 § 2",
+          "begriffe": [
+            "begriff:erbe",
+            "begriff:ausstattung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-5-s2-r3",
+          "typ": "Rechtssatz",
+          "satz": "Eine Frau kann durch Unkeuschheit ihre weibliche Ehre verletzen, verliert dadurch aber weder ihr Recht noch ihr Erbe.",
+          "adressat": "rolle:frau",
+          "modalitaet": "darf_nicht",
+          "handlung": "durch Unkeuschheit Recht und Erbe verlieren",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "ir recht uerluset se dar mede nicht noch ir erue",
+          "beleg": "lr-i-5 § 2",
+          "begriffe": [
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf",
+          "hinweis": "„darf nicht“ hier im Sinne von „verliert nicht“."
+        }
+      ]
+    },
+    {
+      "id": "lr-i-5-s3",
+      "typ": "Paragraph",
+      "nr": 3,
+      "zitierform": "Ldr. I 5 § 3",
+      "kapitel_oldenburg": {
+        "text": "XXIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXIIII, XXV"
+      },
+      "luebben": {
+        "seite": "14",
+        "zeile": 20,
+        "bis_seite": "14",
+        "bis_zeile": 29,
+        "blatt": 40,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n39/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          18,
+          19
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "De pape nimpt liken del der suster in der moder rade vnde like dele den broderen an egene und an erue. Men ne mach ninen man seggen to enem papen, he ne si ghelert vnde ghewiet to eneme papen vnde gliescom als en pape, er de rade an ene irsterue. Swar auer de vrowe ninen broder ne heuet mer enen papen, se nimpt eine ghelike dele an erue als in der rade. Van des papen gode na sime dode ne nimpt men nine rade, want it het allet erue, wat vnder eine besterft. De vngeradede suster nc delt nicht ir moder rade mit deme papen, de kerken oder prouenden heuet.",
+      "text_original": {
+        "text": "De pape nimpt liken del der suster in der moder rade vnde like dele den broderen an egene und an erue. Men ne mach ninen man seggen to enem papen, he ne si ghelert vnde ghewiet to eneme papen vnde ghescorn als en pape, er de rade an ene irsterue. Swar auer de vrowe ninen broder ne heuet mer enen papen, se nimpt eme ghelike dele an erue als in der rade. Van des papen gode na sime dode ne nimpt men nine rade, want it het allet erue, wat vnder eme besterft. De vngeradede suster ne delt nicht ir moder rade mit deme papen, de kerken oder prouenden heuet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "he ne si ghelert",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 14",
+          "hinweis": "Lübben Fn. 5: Hs. se"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gliescom",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghescorn",
+          "beleg_druck": "Druckbild Lübben S. 14"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "se nimpt eine ghelike",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "se nimpt eme ghelike",
+          "beleg_druck": "Druckbild Lübben S. 14"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vnder eine besterft",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vnder eme besterft",
+          "beleg_druck": "Druckbild Lübben S. 14"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "suster nc delt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "suster ne delt",
+          "beleg_druck": "Druckbild Lübben S. 14"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Der Priester nimmt den gleichen Teil wie die Schwester an der Gerade der Mutter und den gleichen Teil wie die Brüder an Eigen und Erbe. Man kann aber niemanden als Priester ansehen, der nicht gelehrt, zum Priester geweiht und wie ein Priester geschoren ist, bevor ihm die Gerade zufällt. Hat die Frau keinen Bruder außer einem Priester, so nimmt sie am Erbe den gleichen Teil wie an der Gerade. Aus dem Gut eines Priesters nimmt man nach seinem Tod keine Gerade, denn alles, was er hinterlässt, gilt als Erbe. Die unausgestattete Schwester teilt die Gerade ihrer Mutter nicht mit dem Priester, der Kirchen oder Pfründen hat.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-5-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Priester nimmt gleichen Teil wie die Schwester an der Gerade der Mutter und gleichen Teil wie die Brüder an Eigen und Erbe.",
+          "adressat": "rolle:priester",
+          "modalitaet": "wird",
+          "handlung": "wie eine Schwester an der Gerade und wie ein Bruder an Eigen und Erbe erben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De pape nimpt liken del der suster in der moder rade vnde like dele den broderen an egene und an erue",
+          "beleg": "lr-i-5 § 3",
+          "begriffe": [
+            "begriff:gerade",
+            "begriff:eigen",
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-5-s3-r2",
+          "typ": "Rechtssatz",
+          "satz": "Als Priester gilt nur, wer gelehrt, zum Priester geweiht und wie ein Priester geschoren ist, bevor ihm die Gerade zufällt.",
+          "adressat": "rolle:priester",
+          "modalitaet": "ist",
+          "handlung": "nur als Priester anzusehen, wenn gelehrt, geweiht und geschoren",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "bevor ihm die Gerade zufällt",
+          "ausnahme": null,
+          "wortlaut": "Men ne mach ninen man seggen to enem papen, he ne si ghelert vnde ghewiet to eneme papen vnde ghescorn als en pape",
+          "beleg": "lr-i-5 § 3",
+          "begriffe": [
+            "begriff:gerade"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-5-s3-r3",
+          "typ": "Rechtssatz",
+          "satz": "Hat eine Frau keinen anderen Bruder als einen Priester, so nimmt sie am Erbe den gleichen Teil wie an der Gerade.",
+          "adressat": "rolle:frau",
+          "modalitaet": "wird",
+          "handlung": "am Erbe gleichen Teil wie an der Gerade nehmen, wenn ihr einziger Bruder Priester ist",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn ihr einziger Bruder ein Priester ist",
+          "ausnahme": null,
+          "wortlaut": "Swar auer de vrowe ninen broder ne heuet mer enen papen, se nimpt eme ghelike dele an erue als in der rade",
+          "beleg": "lr-i-5 § 3",
+          "begriffe": [
+            "begriff:erbe",
+            "begriff:gerade"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-5-s3-r4",
+          "typ": "Rechtssatz",
+          "satz": "Aus dem Gut eines verstorbenen Priesters nimmt man keine Gerade, denn alles, was er hinterlässt, gilt als Erbe.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "darf_nicht",
+          "handlung": "aus dem Nachlass eines Priesters Gerade nehmen",
+          "objekt": null,
+          "objekt_rolle": "rolle:priester",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Van des papen gode na sime dode ne nimpt men nine rade, want it het allet erue",
+          "beleg": "lr-i-5 § 3",
+          "begriffe": [
+            "begriff:gerade",
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-5-s3-r5",
+          "typ": "Rechtssatz",
+          "satz": "Die unausgestattete Schwester teilt die Gerade der Mutter nicht mit dem Priester, der Kirchen oder Pfründen hat.",
+          "adressat": "rolle:tochter",
+          "modalitaet": "darf_nicht",
+          "handlung": "die Gerade der Mutter mit einem bepfründeten Priester teilen müssen",
+          "objekt": null,
+          "objekt_rolle": "rolle:priester",
+          "bedingung": "wenn der Priester Kirchen oder Pfründen hat",
+          "ausnahme": null,
+          "wortlaut": "De vngeradede suster ne delt nicht ir moder rade mit deme papen, de kerken oder prouenden heuet",
+          "beleg": "lr-i-5 § 3",
+          "begriffe": [
+            "begriff:gerade",
+            "begriff:ausstattung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    }
+  ]
+}

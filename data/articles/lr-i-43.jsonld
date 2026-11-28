@@ -1,0 +1,217 @@
+{
+  "@context": "../context.jsonld",
+  "id": "lr-i-43",
+  "typ": "Artikel",
+  "stufe": "vertieft",
+  "buch": "lr-i",
+  "artikel": 43,
+  "zitierform": "Ldr. I 43",
+  "status": "ki-entwurf",
+  "ueberschrift_original": null,
+  "titel_modern": {
+    "text": "Gerichtlich bestellter Vormund für Frauen bei Notklage und handhafter Tat; Schwertmage bei Kampfklage",
+    "provenienz": "ki-entwurf"
+  },
+  "beschreibung_modern": {
+    "text": "Bei einer dringenden Klage ohne Zweikampf und bei handhafter Tat darf der Richter Frauen einen Vormund geben, wenn ihr rechter Vormund nicht zur Hand ist. Geht die Klage zum Kampf, kann jeder ebenbürtige Schwertmage der Frau ihr Vormund sein.",
+    "provenienz": "ki-entwurf"
+  },
+  "begriffe": {
+    "ids": [
+      "begriff:vormundschaft",
+      "begriff:notklage",
+      "begriff:handhafte-tat",
+      "begriff:zweikampf",
+      "begriff:ebenbuertigkeit"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "rollen": {
+    "ids": [
+      "rolle:richter",
+      "rolle:frau",
+      "rolle:gerichtlicher-vormund",
+      "rolle:rechter-vormund",
+      "rolle:schwertmage"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "querverweise": [
+    {
+      "ziel": "lr-i-47",
+      "art": "inhaltlich",
+      "grund": "Befugnisse und Dauer des gerichtlichen Vormunds",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-46",
+      "art": "inhaltlich",
+      "grund": "Frauen brauchen in jeder Klage einen Vormund",
+      "provenienz": "ki-entwurf"
+    }
+  ],
+  "paragraphen": [
+    {
+      "id": "lr-i-43-s1",
+      "typ": "Paragraph",
+      "nr": 1,
+      "zitierform": "Ldr. I 43 § 1",
+      "kapitel_oldenburg": {
+        "text": "XIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "26",
+        "zeile": 31,
+        "bis_seite": "27",
+        "bis_zeile": 2,
+        "blatt": 58,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n57/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          35
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "An notnüuftigher claghe. dar se nicht to campe ne gat, mot wol de richtere den urowen uoremünden gheuen und in aller hanthaftigher dat, dar se eres iterum. Hs. se. Iis. entwcldighes. Hs, böde, ßhlt H>. Das,136' ist vom Corrector über der Linie neben geschrieben. 1,4-1 CS. rechten uoremünden nicht ne hebbet to bant. Gat auer de clagbe to campe wart, so mot oc wol ere uoremunde sin iewelik ere euenbordigbe swertmagb.",
+      "text_original": {
+        "text": "An notnüftigher claghe, dar se nicht to campe ne gat, mot wol de richtere den urowen uoremunden gheuen und in aller hanthaftigher dat, dar se eres rechten uoremünden nicht ne hebbet to hant. Gat auer de claghe to campe wart, so mot oc wol ere uoremunde sin iewelik ere euenbordighe swertmagh.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "notnüuftigher",
+          "lesung": "notnüftigher",
+          "beleg_druck": "Druckbild Lübben S. 26",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "claghe. dar",
+          "lesung": "claghe, dar",
+          "beleg_druck": "Druckbild Lübben S. 26",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "uoremünden gheuen",
+          "lesung": "uoremunden gheuen",
+          "beleg_druck": "Druckbild Lübben S. 26",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "apparat",
+          "ocr": "iterum. Hs. se. Iis. entwcldighes. Hs, böde, ßhlt H>. Das,136' ist vom Corrector über der Linie neben geschrieben. 1,4-1 CS. ",
+          "lesung": "",
+          "beleg_druck": "Druckbild Lübben S. 26",
+          "hinweis": "Fußnotentext von S. 26 und Randzählung, vom OCR in den Text gezogen",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "clagbe",
+          "lesung": "claghe",
+          "beleg_druck": "Druckbild Lübben S. 27",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "bant",
+          "lesung": "hant",
+          "beleg_druck": "Druckbild Lübben S. 27",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "euenbordigbe",
+          "lesung": "euenbordighe",
+          "beleg_druck": "Druckbild Lübben S. 27",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "swertmagb",
+          "lesung": "swertmagh",
+          "beleg_druck": "Druckbild Lübben S. 27",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "fussnote",
+          "ocr": "auer de",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 27",
+          "hinweis": "„auer“ teils kursiv; Lübben Fn. 1 (laut OCR der Fußnote): Hs. ouer",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Bei einer Notklage, die nicht zum Kampf führt, darf der Richter den Frauen Vormünder geben, ebenso bei jeder handhaften Tat, wenn sie ihre rechten Vormünder nicht zur Hand haben. Führt die Klage aber zum Kampf, so darf jeder ihrer ebenbürtigen Schwertmagen ihr Vormund sein.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-43-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Bei einer Notklage, die nicht zum Kampf führt, und bei jeder handhaften Tat darf der Richter den Frauen Vormünder geben, wenn sie ihren rechten Vormund nicht zur Hand haben.",
+          "adressat": "rolle:richter",
+          "modalitaet": "darf",
+          "handlung": "Frauen einen Vormund geben",
+          "objekt": null,
+          "objekt_rolle": "rolle:frau",
+          "bedingung": "bei Notklage ohne Zweikampf oder bei handhafter Tat, wenn der rechte Vormund nicht zur Hand ist",
+          "ausnahme": null,
+          "wortlaut": "mot wol de richtere den urowen uoremunden gheuen",
+          "beleg": "lr-i-43 § 1",
+          "begriffe": [
+            "begriff:notklage",
+            "begriff:handhafte-tat",
+            "begriff:vormundschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-43-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Geht die Klage zum Kampf, darf jeder ebenbürtige Schwertmage der Frau ihr Vormund sein.",
+          "adressat": "rolle:schwertmage",
+          "modalitaet": "darf",
+          "handlung": "Vormund der Frau bei Kampfklage sein",
+          "objekt": null,
+          "objekt_rolle": "rolle:frau",
+          "bedingung": "wenn die Klage zum Zweikampf geht; er muss ihr ebenbürtig sein",
+          "ausnahme": null,
+          "wortlaut": "so mot oc wol ere uoremunde sin iewelik ere euenbordighe swertmagh",
+          "beleg": "lr-i-43 § 1",
+          "begriffe": [
+            "begriff:zweikampf",
+            "begriff:ebenbuertigkeit",
+            "begriff:vormundschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    }
+  ]
+}

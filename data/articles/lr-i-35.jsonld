@@ -1,0 +1,175 @@
+{
+  "@context": "../context.jsonld",
+  "id": "lr-i-35",
+  "typ": "Artikel",
+  "stufe": "vertieft",
+  "buch": "lr-i",
+  "artikel": 35,
+  "zitierform": "Ldr. I 35",
+  "status": "ki-entwurf",
+  "ueberschrift_original": null,
+  "titel_modern": {
+    "text": "Schatzfund und Silberabbau",
+    "provenienz": "ki-entwurf"
+  },
+  "beschreibung_modern": {
+    "text": "Ein Schatz, der tiefer vergraben ist, als der Pflug reicht, gehört der königlichen Gewalt. Silber darf niemand auf fremdem Grund ohne Willen des Grundherrn abbauen; erlaubt dieser es, steht ihm die Vogtei darüber zu.",
+    "provenienz": "ki-entwurf"
+  },
+  "begriffe": {
+    "ids": [
+      "begriff:schatzregal"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "rollen": {
+    "ids": [
+      "rolle:koenig",
+      "rolle:person"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "querverweise": [],
+  "paragraphen": [
+    {
+      "id": "lr-i-35-s1",
+      "typ": "Paragraph",
+      "nr": 1,
+      "zitierform": "Ldr. I 35 § 1",
+      "kapitel_oldenburg": {
+        "text": "V",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "25",
+        "zeile": 3,
+        "bis_seite": "25",
+        "bis_zeile": 5,
+        "blatt": 57,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n56/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          33
+        ],
+        "zuordnung": "claude-visual"
+      },
+      "text_ocr": "Al schat under der erden begrauen deper den en ploch geyt, de bort to der conincliken walt.",
+      "text_original": {
+        "text": "Al schat under der erden begrauen deper den en ploch geyt, de hort to der conincliken walt.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "de bort to der",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "de hort to der",
+          "beleg_druck": "Druckbild Lübben S. 24"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Jeder Schatz, der tiefer in der Erde vergraben liegt, als ein Pflug reicht, gehört der königlichen Gewalt.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-35-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Jeder Schatz, der tiefer in der Erde vergraben ist, als ein Pflug reicht, gehört der königlichen Gewalt.",
+          "adressat": "rolle:koenig",
+          "modalitaet": "ist",
+          "handlung": "Schätze erhalten, die tiefer liegen, als der Pflug geht",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Al schat under der erden begrauen deper den en ploch geyt, de hort to der conincliken walt",
+          "beleg": "lr-i-35 § 1",
+          "begriffe": [
+            "begriff:schatzregal"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    },
+    {
+      "id": "lr-i-35-s2",
+      "typ": "Paragraph",
+      "nr": 2,
+      "zitierform": "Ldr. I 35 § 2",
+      "kapitel_oldenburg": {
+        "text": "VI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "25",
+        "zeile": 5,
+        "bis_seite": "25",
+        "bis_zeile": 7,
+        "blatt": 57,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n56/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          33
+        ],
+        "zuordnung": "claude-visual"
+      },
+      "text_ocr": "Süluer ne mot nin man breken up enes anderen mannes gode ane des willen des de stede is; gift au er hes orlof, de uoghedye is sin dar ouer.",
+      "text_original": {
+        "text": "Süluer ne mot nin man breken up enes anderen mannes gode ane des willen des de stede is; gift auer hes orlof, de uoghedye is sin dar ouer.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gift au er hes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gift auer hes",
+          "beleg_druck": "Druckbild Lübben S. 24"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Silber darf niemand auf dem Grund eines anderen ohne den Willen dessen abbauen, dem der Grund gehört; gibt dieser aber die Erlaubnis, so steht ihm die Vogtei darüber zu.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-35-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Silber darf niemand auf dem Grund eines anderen ohne dessen Willen abbauen; gibt dieser die Erlaubnis, steht ihm die Vogtei darüber zu.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "auf fremdem Grund ohne Willen des Grundherrn Silber brechen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "mit Erlaubnis des Grundherrn; dann hat dieser die Vogtei",
+          "wortlaut": "Süluer ne mot nin man breken up enes anderen mannes gode ane des willen des de stede is",
+          "beleg": "lr-i-35 § 2",
+          "begriffe": [
+            "begriff:schatzregal"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    }
+  ]
+}

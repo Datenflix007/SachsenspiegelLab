@@ -1,0 +1,185 @@
+{
+  "@context": "../context.jsonld",
+  "id": "lr-i-7",
+  "typ": "Artikel",
+  "stufe": "vertieft",
+  "buch": "lr-i",
+  "artikel": 7,
+  "zitierform": "Ldr. I 7",
+  "status": "ki-entwurf",
+  "ueberschrift_original": null,
+  "titel_modern": {
+    "text": "Haftung aus Bürgschaft und Gelöbnis und ihr Beweis vor Gericht",
+    "provenienz": "ki-entwurf"
+  },
+  "beschreibung_modern": {
+    "text": "Wer etwas verbürgt oder gelobt, muss es erfüllen. Bestreitet er ein außergerichtliches Gelöbnis, kann er sich mit seinem Eid befreien; was er vor Gericht gelobt hat, beweist der Kläger mit zwei Männern und dem Richter als drittem Zeugen.",
+    "provenienz": "ki-entwurf"
+  },
+  "begriffe": {
+    "ids": [
+      "begriff:buergschaft",
+      "begriff:eid",
+      "begriff:zeugenbeweis"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "rollen": {
+    "ids": [
+      "rolle:buerge",
+      "rolle:person",
+      "rolle:klaeger",
+      "rolle:richter"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "querverweise": [
+    {
+      "ziel": "lr-i-8",
+      "art": "inhaltlich",
+      "grund": "Gerichtszeugnis mit fester Zeugenzahl",
+      "provenienz": "ki-entwurf"
+    }
+  ],
+  "paragraphen": [
+    {
+      "id": "lr-i-7-s1",
+      "typ": "Paragraph",
+      "nr": 1,
+      "zitierform": "Ldr. I 7 § 1",
+      "kapitel_oldenburg": {
+        "text": "XXX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "15",
+        "zeile": 11,
+        "bis_seite": "15",
+        "bis_zeile": 16,
+        "blatt": 41,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n40/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          19,
+          20
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Swe so gicht borghet oder louet, de sal it gelden, vnde wat he doth, dat sal he stede halden. Wil he auer des vorseken, dar na vntfort he it mit sinen ede, wat he vor gheriehte nicht chelent ne heuet. Wat he auer vor gherichte tot, des vortuget ene de sakewolde mit tuen mannen vnde de ricbtere sal de derde sin.",
+      "text_original": {
+        "text": "Swe so gicht borghet oder louet, de sal it gelden, vnde wat he doth, dat sal he stede halden. Wil he auer des vorseken, dar na vntfort he it mit sinen ede, wat he vor gherichte nicht chelent ne heuet. Wat he auer vor gherichte tot, des vortuget ene de sakewolde mit tuen mannen vnde de richtere sal de derde sin.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Swe so gicht",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 15",
+          "hinweis": "Lübben Fn. 4: Taf. icht"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vntfort he it mit sinen ede",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 15",
+          "hinweis": "Lübben Fn. 5: Hs. min"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vor gheriehte nicht chelent",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vor gherichte nicht chelent",
+          "beleg_druck": "Druckbild Lübben S. 15"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Wat he auer vor gherichte tot",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 15",
+          "hinweis": "Lübben Fn. 6: Hs. wat se auer he"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "de ricbtere",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "de richtere",
+          "beleg_druck": "Druckbild Lübben S. 15"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Wer etwas verbürgt oder gelobt, der soll es bezahlen, und was er zusagt, das soll er einhalten. Will er es aber leugnen, so befreit er sich mit seinem Eid von dem, was er nicht vor Gericht gelobt hat. Was er aber vor Gericht zugesagt hat, dessen überführt ihn der Kläger mit zwei Männern, und der Richter ist der dritte Zeuge.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-7-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer etwas verbürgt oder gelobt, muss es bezahlen und einhalten, was er zugesagt hat.",
+          "adressat": "rolle:buerge",
+          "modalitaet": "muss",
+          "handlung": "Verbürgtes oder Gelobtes erfüllen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe so gicht borghet oder louet, de sal it gelden, vnde wat he doth, dat sal he stede halden",
+          "beleg": "lr-i-7 § 1",
+          "begriffe": [
+            "begriff:buergschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-7-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Bestreitet jemand ein Gelöbnis, das er nicht vor Gericht abgegeben hat, so befreit er sich davon mit seinem Eid.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "sich von einem außergerichtlichen Gelöbnis mit seinem Eid befreien",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn das Gelöbnis nicht vor Gericht abgegeben wurde",
+          "ausnahme": null,
+          "wortlaut": "dar na vntfort he it mit sinen ede, wat he vor gherichte nicht chelent ne heuet",
+          "beleg": "lr-i-7 § 1",
+          "begriffe": [
+            "begriff:eid",
+            "begriff:buergschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-7-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Was jemand vor Gericht zugesagt hat, beweist der Kläger mit zwei Männern, und der Richter ist der dritte Zeuge.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "darf",
+          "handlung": "ein vor Gericht abgegebenes Gelöbnis mit zwei Männern und dem Richter beweisen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn das Gelöbnis vor Gericht abgegeben wurde",
+          "ausnahme": null,
+          "wortlaut": "des vortuget ene de sakewolde mit tuen mannen vnde de richtere sal de derde sin",
+          "beleg": "lr-i-7 § 1",
+          "begriffe": [
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    }
+  ]
+}

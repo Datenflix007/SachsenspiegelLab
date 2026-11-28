@@ -1,0 +1,615 @@
+{
+  "@context": "../context.jsonld",
+  "id": "lr-i-22",
+  "typ": "Artikel",
+  "stufe": "vertieft",
+  "buch": "lr-i",
+  "artikel": 22,
+  "zitierform": "Ldr. I 22",
+  "status": "ki-entwurf",
+  "ueberschrift_original": null,
+  "titel_modern": {
+    "text": "Nachlassabwicklung: Dreißigster, Gesindelohn, Musteil und Heergewäte",
+    "provenienz": "ki-entwurf"
+  },
+  "beschreibung_modern": {
+    "text": "Der Erbe darf vor dem Dreißigsten zur Witwe ins Gut kommen, um Verluste zu verhüten; mit seinem Rat richtet die Frau Begräbnis und Dreißigsten aus. Aus dem Erbe wird zuerst das Gesinde entlohnt und bis zum Dreißigsten versorgt. Danach teilt die Frau mit den Erben das Musteil und gibt das Heergewäte heraus (Schwert, bestes Pferd, Harnisch, Heerpfühl); was sie nicht hat, verweigert sie mit Unschuldseid. Mehrere Berechtigte: der Älteste nimmt das Schwert vorweg.",
+    "provenienz": "ki-entwurf"
+  },
+  "begriffe": {
+    "ids": [
+      "begriff:dreissigster",
+      "begriff:musteil",
+      "begriff:heergewaete",
+      "begriff:unschuldseid",
+      "begriff:eid"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "rollen": {
+    "ids": [
+      "rolle:erbe",
+      "rolle:witwe",
+      "rolle:gesinde",
+      "rolle:schwertmage"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "querverweise": [
+    {
+      "ziel": "lr-i-20",
+      "art": "inhaltlich",
+      "grund": "Rechte der Witwe, Musteil",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-23",
+      "art": "inhaltlich",
+      "grund": "Heergewäte bei unmündigen Söhnen",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-27",
+      "art": "inhaltlich",
+      "grund": "Heergewäte an den nächsten Schwertmagen",
+      "provenienz": "ki-entwurf"
+    }
+  ],
+  "paragraphen": [
+    {
+      "id": "lr-i-22-s1",
+      "typ": "Paragraph",
+      "nr": 1,
+      "zitierform": "Ldr. I 22 § 1",
+      "kapitel_oldenburg": {
+        "text": "VI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "20",
+        "zeile": 29,
+        "bis_seite": "20",
+        "bis_zeile": 34,
+        "blatt": 48,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n47/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          27
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "De erue mot wol uaren to der wedewen in dat god er den drittegesten, up dat he beware, dat des nicht uorloren werde, des ene angheroret. Mit sinen rade sal ok de urowe begraft unde den drittegesten don, anders ne sal he nine walt hebben bet in den drittegesten.",
+      "text_original": {
+        "text": "De erue mot wol uaren to der wedewen in dat god er den drittegesten, up dat he beware, dat des nicht uorloren werde, des ene angheroret. Mit sinen rade sal ok de urowe begraft unde den drittegesten don, anders ne sal he nine walt hebben bet in den drittegesten.",
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [],
+      "uebersetzung_frei": {
+        "text": "Der Erbe darf vor dem Dreißigsten zu der Witwe auf das Gut kommen, um darauf zu achten, dass nichts verloren geht, was ihn betrifft. Mit seinem Rat soll die Frau auch das Begräbnis und den Dreißigsten ausrichten; sonst soll er bis zum Dreißigsten keine Gewalt haben.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-22-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Erbe darf vor dem Dreißigsten zur Witwe ins Gut kommen, um darauf zu achten, dass nichts verloren geht, was ihn betrifft.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "darf",
+          "handlung": "vor dem Dreißigsten zur Witwe ins Gut kommen, um Verluste zu verhüten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "vor dem Dreißigsten",
+          "ausnahme": null,
+          "wortlaut": "De erue mot wol uaren to der wedewen in dat god er den drittegesten",
+          "beleg": "lr-i-22 § 1",
+          "begriffe": [
+            "begriff:dreissigster"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-22-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Mit dem Rat des Erben soll die Frau das Begräbnis und den Dreißigsten ausrichten; sonst hat der Erbe bis zum Dreißigsten keine Gewalt.",
+          "adressat": "rolle:witwe",
+          "modalitaet": "muss",
+          "handlung": "Begräbnis und Dreißigsten mit dem Rat des Erben ausrichten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Mit sinen rade sal ok de urowe begraft unde den drittegesten don",
+          "beleg": "lr-i-22 § 1",
+          "begriffe": [
+            "begriff:dreissigster"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    },
+    {
+      "id": "lr-i-22-s2",
+      "typ": "Paragraph",
+      "nr": 2,
+      "zitierform": "Ldr. I 22 § 2",
+      "kapitel_oldenburg": {
+        "text": "VII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: VIII"
+      },
+      "luebben": {
+        "seite": "20",
+        "zeile": 34,
+        "bis_seite": "21",
+        "bis_zeile": 10,
+        "blatt": 48,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n47/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          27,
+          28
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Van dem erue sal men erst den inghesinne gheuen ere uordenede Ion, als« um toboret bet in de tit, do ere here starf, vnde men sal se halden bet to dem drittegesten, dat se sie mögen besteden; wil auer de erue, se scbolen wol denen unde wol Ion untfan. Is eme to uele lones ghegheuen, des ne dornen se niebt weder gbenen. Beseket men em eres lones uan enen iare eder uan enen bahren, dat moten se wol uppen hilighen bekalden. Swe vppe gbenade denet, de mot den ernen gbenade manen. Streft ok de gemedede man, er he sin Ion uordene, dat eme gbelouet was, I (f* men is sinen eruen niebt mer lones plichtich to gbeuende den alse be uordenet badde und eme borede to der tit, do he starf.",
+      "text_original": {
+        "text": "Van dem erue sal men erst den inghesinne gheuen ere uordenede lon, alse um toboret bet in de tit, do ere here starf, vnde men sal se halden bet to dem drittegesten, dat se sic mogen besteden; wil auer de erue, se scholen wol denen unde wol lon untfan. Is eme to uele lones ghegheuen, des ne doruen se nicht weder gheuen. Beseket men em eres lones uan enen iare eder uan enen haluen, dat moten se wol uppen hilighen behalden. Swe vppe ghenade denet, de mot den eruen ghenade manen. Streft ok de gemedede man, er he sin lon uordene, dat eme ghelouet was, men is sinen eruen nicht mer lones plichtich to gheuende den alse he uordenet hadde und eme borede to der tit, do he starf.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ere uordenede Ion, als« um",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ere uordenede lon, alse um",
+          "beleg_druck": "Druckbild Lübben S. 20–21",
+          "hinweis": "„se“ in „alse“ kursiv (Besserung Lübbens); Lübben Fn. 4: Hs. al."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tit, do ere here",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 20–21",
+          "hinweis": "Lübben Fn. 1 (S. 21): Hs. do do."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dat se sie mögen besteden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dat se sic mogen besteden",
+          "beleg_druck": "Druckbild Lübben S. 20–21"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "se scbolen wol denen unde wol Ion untfan",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "se scholen wol denen unde wol lon untfan",
+          "beleg_druck": "Druckbild Lübben S. 20–21",
+          "hinweis": "Lübben Fn. 2: Richtiger ‚vuldenen unde vul lon‘."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "des ne dornen se niebt weder gbenen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "des ne doruen se nicht weder gheuen",
+          "beleg_druck": "Druckbild Lübben S. 20–21"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uan enen bahren, dat moten se wol uppen hilighen bekalden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uan enen haluen, dat moten se wol uppen hilighen behalden",
+          "beleg_druck": "Druckbild Lübben S. 20–21"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Swe vppe gbenade denet, de mot den ernen gbenade manen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Swe vppe ghenade denet, de mot den eruen ghenade manen",
+          "beleg_druck": "Druckbild Lübben S. 20–21"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "er he sin Ion uordene, dat eme gbelouet was, I (f* men is sinen eruen niebt mer",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "er he sin lon uordene, dat eme ghelouet was, men is sinen eruen nicht mer",
+          "beleg_druck": "Druckbild Lübben S. 20–21",
+          "hinweis": "Im Druck „was, ‖ (f. 18) men is“ (Blattwechsel der Hs.)."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "to gbeuende den alse be uordenet badde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "to gheuende den alse he uordenet hadde",
+          "beleg_druck": "Druckbild Lübben S. 20–21"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Aus dem Erbe soll man zuerst dem Gesinde den verdienten Lohn geben, so wie er ihnen bis zum Tod ihres Herrn zusteht, und man soll sie bis zum Dreißigsten unterhalten, damit sie sich eine neue Stelle suchen können; will der Erbe es aber, so sollen sie weiter dienen und Lohn erhalten. Ist ihnen zu viel Lohn gegeben worden, so müssen sie ihn nicht zurückgeben. Bestreitet man ihnen ihren Lohn für ein Jahr oder ein halbes Jahr, so können sie ihn mit Eid auf die Heiligen behaupten. Wer auf Gnade dient, muss den Erben um Gnade bitten. Stirbt der gedungene Knecht, bevor er seinen versprochenen Lohn verdient hat, so schuldet man seinen Erben nicht mehr Lohn, als er verdient hatte und ihm bis zu seinem Tod zustand.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Lübben (Fn. 2) hält „vuldenen unde vul lon“ für richtiger als „wol denen unde wol lon“."
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-22-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Aus dem Erbe soll man zuerst dem Gesinde den bis zum Tod des Herrn verdienten Lohn geben und es bis zum Dreißigsten unterhalten, damit es sich eine neue Stelle suchen kann.",
+          "adressat": "rolle:gesinde",
+          "modalitaet": "wird",
+          "handlung": "zuerst den verdienten Lohn aus dem Erbe und Unterhalt bis zum Dreißigsten erhalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Van dem erue sal men erst den inghesinne gheuen ere uordenede lon",
+          "beleg": "lr-i-22 § 2",
+          "begriffe": [
+            "begriff:dreissigster"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-22-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Ist dem Gesinde zu viel Lohn gegeben worden, muss es ihn nicht zurückgeben.",
+          "adressat": "rolle:gesinde",
+          "modalitaet": "darf_nicht",
+          "handlung": "zu viel erhaltenen Lohn zurückgeben müssen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Is eme to uele lones ghegheuen, des ne doruen se nicht weder gheuen",
+          "beleg": "lr-i-22 § 2",
+          "begriffe": [],
+          "provenienz": "ki-entwurf",
+          "hinweis": "„darf nicht“ hier im Sinne von „muss nicht“."
+        },
+        {
+          "id": "lr-i-22-s2-r3",
+          "typ": "Rechtssatz",
+          "satz": "Bestreitet man dem Gesinde seinen Lohn für ein Jahr oder ein halbes, kann es ihn mit Eid auf die Heiligen behaupten.",
+          "adressat": "rolle:gesinde",
+          "modalitaet": "darf",
+          "handlung": "bestrittenen Lohn für ein Jahr oder ein halbes mit Eid behaupten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "dat moten se wol uppen hilighen behalden",
+          "beleg": "lr-i-22 § 2",
+          "begriffe": [
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-22-s2-r4",
+          "typ": "Rechtssatz",
+          "satz": "Stirbt der gedungene Knecht, bevor er den versprochenen Lohn verdient hat, schuldet man seinen Erben nur, was er bis zu seinem Tod verdient hatte.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "ist",
+          "handlung": "den Erben eines vorzeitig verstorbenen Knechts nur den verdienten Lohn schulden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "men is sinen eruen nicht mer lones plichtich to gheuende den alse he uordenet hadde",
+          "beleg": "lr-i-22 § 2",
+          "begriffe": [],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    },
+    {
+      "id": "lr-i-22-s3",
+      "typ": "Paragraph",
+      "nr": 3,
+      "zitierform": "Ldr. I 22 § 3",
+      "kapitel_oldenburg": {
+        "text": "X",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "21",
+        "zeile": 11,
+        "bis_seite": "21",
+        "bis_zeile": 14,
+        "blatt": 51,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n50/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          28
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Dar na mot de urowe iegben den enien müsdelen alle bouede spise, de na den drittegesten ouerblef in iewelken boue eres mannes, eder war de wtts binnen sinen weren.",
+      "text_original": {
+        "text": "Dar na mot de urowe ieghen den eruen müsdelen alle houede spise, de na den drittegesten ouerblef in iewelken houe eres mannes, eder war de was binnen sinen weren.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "iegben den enien müsdelen alle bouede spise",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ieghen den eruen müsdelen alle houede spise",
+          "beleg_druck": "Druckbild Lübben S. 21",
+          "hinweis": "Lübben Fn. 3 (nach „alle“): Hs. alhe."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "in iewelken boue eres mannes, eder war de wtts binnen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "in iewelken houe eres mannes, eder war de was binnen",
+          "beleg_druck": "Druckbild Lübben S. 21"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Danach muss die Frau mit den Erben alle Hofspeise als Musteil teilen, die nach dem Dreißigsten auf jedem Hof ihres Mannes übrig geblieben ist oder wo sie sich sonst innerhalb seiner Gewere befand.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-22-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Nach dem Dreißigsten muss die Frau mit den Erben alle Hofspeise, die auf den Höfen ihres Mannes übrig ist, als Musteil teilen.",
+          "adressat": "rolle:witwe",
+          "modalitaet": "muss",
+          "handlung": "mit den Erben die übrige Hofspeise als Musteil teilen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "nach dem Dreißigsten",
+          "ausnahme": null,
+          "wortlaut": "Dar na mot de urowe ieghen den eruen müsdelen alle houede spise",
+          "beleg": "lr-i-22 § 3",
+          "begriffe": [
+            "begriff:musteil",
+            "begriff:dreissigster"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    },
+    {
+      "id": "lr-i-22-s4",
+      "typ": "Paragraph",
+      "nr": 4,
+      "zitierform": "Ldr. I 22 § 4",
+      "kapitel_oldenburg": {
+        "text": "XI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "21",
+        "zeile": 14,
+        "bis_seite": "21",
+        "bis_zeile": 24,
+        "blatt": 51,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n50/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          28
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "So sal de urowe to berwede gheuen eres mannes swert unde dat beste ors gbesadelet eder pert, dat beste harnascb, dat be badde to enes mannes liue, do he starf an sinen gheweren, enen herepole, dat is en bedde, en küssen, en lilaken, en discblaken, twe beckene unde enen dwelen. Dit is en gbemene herwede to gbeuende unde recht, allen ne settet dar de lüde mer to, dat dar to nicht ne bort Swes dat wif nicht ne heuet deser dinghe, des ne darf se nicht gheuen, ofte se ere vnschult dar to dot, dat ses nicht ne hebbe, vor iewelike schult sunderliken. Swat men auer dar bewisen mach, dar ne mach man noch wif nine unschult uore don.",
+      "text_original": {
+        "text": "So sal de urowe to herwede gheuen eres mannes swert unde dat beste ors ghesadelet eder pert, dat beste harnasch, dat he hadde to enes mannes liue, do he starf an sinen gheweren, enen herepole, dat is en bedde, en kussen, en lilaken, en dischlaken, twe beckene unde enen dwelen. Dit is en ghemene herwede to gheuende unde recht, allen ne settet dar de lude mer to, dat dar to nicht ne hort. Swes dat wif nicht ne heuet deser dinghe, des ne darf se nicht gheuen, ofte se ere vnschult dar to dot, dat ses nicht ne hebbe, vor iewelike schult sunderliken. Swat men auer dar bewisen mach, dar ne mach man noch wif nine unschult uore don.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "to berwede gheuen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "to herwede gheuen",
+          "beleg_druck": "Druckbild Lübben S. 21"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ors gbesadelet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ors ghesadelet",
+          "beleg_druck": "Druckbild Lübben S. 21"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dat beste harnascb, dat be badde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dat beste harnasch, dat he hadde",
+          "beleg_druck": "Druckbild Lübben S. 21"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "en küssen, en lilaken, en discblaken",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "en kussen, en lilaken, en dischlaken",
+          "beleg_druck": "Druckbild Lübben S. 21"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "en gbemene herwede to gbeuende",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "en ghemene herwede to gheuende",
+          "beleg_druck": "Druckbild Lübben S. 21"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "de lüde mer to, dat dar to nicht ne bort Swes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "de lude mer to, dat dar to nicht ne hort. Swes",
+          "beleg_druck": "Druckbild Lübben S. 21"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "des ne darf se nicht gheuen",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 21",
+          "hinweis": "Im Druck „se ‖ (f. 18b) nicht“ (Blattwechsel der Hs.)."
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Dann soll die Frau als Heergewäte das Schwert ihres Mannes herausgeben, das beste Ross gesattelt oder das beste Pferd, den besten Harnisch, den er für seinen Leib hatte, als er in seiner Gewere starb, und einen Heerpfühl, das heißt ein Bett, ein Kissen, ein Leintuch, ein Tischtuch, zwei Becken und ein Handtuch. Das ist ein gewöhnliches Heergewäte, das zu geben Recht ist, auch wenn die Leute mehr hinzurechnen, was nicht dazugehört. Hat die Frau einige dieser Dinge nicht, so braucht sie sie nicht zu geben, wenn sie für jede Forderung einzeln ihren Unschuldseid leistet, dass sie es nicht habe. Was man aber nachweisen kann, dagegen kann weder Mann noch Frau einen Unschuldseid leisten.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-22-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Die Frau soll als Heergewäte das Schwert ihres Mannes, das beste Ross gesattelt oder Pferd, den besten Harnisch und einen Heerpfühl (Bett, Kissen, Leintuch, Tischtuch, zwei Becken, Handtuch) herausgeben.",
+          "adressat": "rolle:witwe",
+          "modalitaet": "muss",
+          "handlung": "das Heergewäte ihres Mannes herausgeben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "So sal de urowe to herwede gheuen eres mannes swert unde dat beste ors ghesadelet eder pert",
+          "beleg": "lr-i-22 § 4",
+          "begriffe": [
+            "begriff:heergewaete"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-22-s4-r2",
+          "typ": "Rechtssatz",
+          "satz": "Hat die Frau einzelne dieser Dinge nicht, muss sie sie nicht geben, wenn sie für jede Forderung einzeln ihren Unschuldseid leistet.",
+          "adressat": "rolle:witwe",
+          "modalitaet": "darf",
+          "handlung": "nicht vorhandene Stücke des Heergewätes mit Unschuldseid verweigern",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "was man ihr nachweisen kann, dagegen gibt es keinen Unschuldseid",
+          "wortlaut": "des ne darf se nicht gheuen, ofte se ere vnschult dar to dot, dat ses nicht ne hebbe",
+          "beleg": "lr-i-22 § 4",
+          "begriffe": [
+            "begriff:heergewaete",
+            "begriff:unschuldseid"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    },
+    {
+      "id": "lr-i-22-s5",
+      "typ": "Paragraph",
+      "nr": 5,
+      "zitierform": "Ldr. I 22 § 5",
+      "kapitel_oldenburg": {
+        "text": "XII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "21",
+        "zeile": 24,
+        "bis_seite": "21",
+        "bis_zeile": 26,
+        "blatt": 51,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n50/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          28
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Swar * twe man eder die gheboren sin to enen 4J berwede, de elcleste nimpt dat swert to uoren, dat andre delet se under sik like*",
+      "text_original": {
+        "text": "Swar twe man eder dre gheboren sin to enen herwede, de eldeste nimpt dat swert to uoren, dat andre delet se under sik like.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Swar * twe man eder die gheboren sin to enen 4J berwede, de elcleste",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Swar twe man eder dre gheboren sin to enen herwede, de eldeste",
+          "beleg_druck": "Druckbild Lübben S. 21",
+          "hinweis": "Lübben Fn. 4 (nach „enen“): Hs. ener."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "under sik like*",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "under sik like.",
+          "beleg_druck": "Druckbild Lübben S. 21"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Sind zwei oder drei Männer gemeinsam zu einem Heergewäte berechtigt, so nimmt der älteste das Schwert vorweg; das Übrige teilen sie gleichmäßig unter sich.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-22-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Sind zwei oder drei Männer zu einem Heergewäte berechtigt, nimmt der älteste das Schwert vorweg; das Übrige teilen sie gleich.",
+          "adressat": "rolle:schwertmage",
+          "modalitaet": "darf",
+          "handlung": "als Ältester mehrerer Berechtigter das Schwert vorweg nehmen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn mehrere zu demselben Heergewäte berechtigt sind",
+          "ausnahme": null,
+          "wortlaut": "de eldeste nimpt dat swert to uoren, dat andre delet se under sik like",
+          "beleg": "lr-i-22 § 5",
+          "begriffe": [
+            "begriff:heergewaete"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    }
+  ]
+}

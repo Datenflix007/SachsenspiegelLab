@@ -1,0 +1,118 @@
+{
+  "@context": "../context.jsonld",
+  "id": "lr-i-49",
+  "typ": "Artikel",
+  "stufe": "vertieft",
+  "buch": "lr-i",
+  "artikel": 49,
+  "zitierform": "Ldr. I 49",
+  "status": "ki-entwurf",
+  "ueberschrift_original": null,
+  "titel_modern": {
+    "text": "Aufschub des Kampfes für einen Verwundeten",
+    "provenienz": "ki-entwurf"
+  },
+  "beschreibung_modern": {
+    "text": "Fordert ein Verwundeter den Täter zum Kampf, kann ihn aber wegen Schwäche nicht ausfechten und hat keinen Vormund, der für ihn ficht, so erhält er Aufschub, bis er selbst kämpfen kann.",
+    "provenienz": "ki-entwurf"
+  },
+  "begriffe": {
+    "ids": [
+      "begriff:zweikampf",
+      "begriff:klage"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "rollen": {
+    "ids": [
+      "rolle:klaeger",
+      "rolle:vormund"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "querverweise": [
+    {
+      "ziel": "lr-i-48",
+      "art": "inhaltlich",
+      "grund": "Kampf durch Vormund",
+      "provenienz": "ki-entwurf"
+    }
+  ],
+  "paragraphen": [
+    {
+      "id": "lr-i-49-s1",
+      "typ": "Paragraph",
+      "nr": 1,
+      "zitierform": "Ldr. I 49 § 1",
+      "kapitel_oldenburg": {
+        "text": "XIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "28",
+        "zeile": 10,
+        "bis_seite": "28",
+        "bis_zeile": 15,
+        "blatt": 62,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n61/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          37
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Sprekt en ghewundet man de to kampe an, de ene ghewundet heuet, unde ne mach he uan uncracht des liues den den j| camp nicht vulbringhen, unde ne heuet he ninen uoremunt, de it uor eme don wille, men sal eme deghedinghen bet an de tid, dat he süluen camp vulbringhen moghe.",
+      "text_original": {
+        "text": "Sprekt en ghewundet man de to kampe an, de ene ghewundet heuet, unde ne mach he uan uncracht des liues den den camp nicht vulbringhen, unde ne heuet he ninen uoremunt, de it uor eme don wille, men sal eme deghedinghen bet an de tid, dat he süluen camp vulbringhen moghe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "den den j| camp",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "den den camp",
+          "beleg_druck": "Druckbild Lübben S. 27",
+          "hinweis": "Im Druck „den den ‖ (f. 26b) camp“ (Blattwechsel der Hs.); Kapitelzahl im Druck „XIX.“ (zwischen XXVIII und XXX, wohl für XXIX)."
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Fordert ein Verwundeter denjenigen zum Kampf, der ihn verwundet hat, und kann er den Kampf wegen körperlicher Schwäche nicht ausfechten und hat er keinen Vormund, der es für ihn tun will, so soll man ihm einen Termin setzen, bis er den Kampf selbst ausfechten kann.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-49-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Kann ein Verwundeter, der den Täter zum Kampf gefordert hat, den Kampf wegen Schwäche nicht ausfechten und hat keinen Vormund, soll man ihm Aufschub geben, bis er selbst kämpfen kann.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "wird",
+          "handlung": "als Verwundeter Aufschub für den Kampf erhalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er wegen Schwäche nicht kämpfen kann und keinen Vormund hat",
+          "ausnahme": null,
+          "wortlaut": "men sal eme deghedinghen bet an de tid, dat he süluen camp vulbringhen moghe",
+          "beleg": "lr-i-49 § 1",
+          "begriffe": [
+            "begriff:zweikampf"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    }
+  ]
+}

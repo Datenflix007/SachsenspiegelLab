@@ -7,6 +7,7 @@ import { altText } from "../components/viewer.js";
 import { pageLabel } from "../data.js";
 import { makeMatcher, highlightAll } from "../search.js";
 import { alignSentences, sectionLines, cropHtml, paintCropMarks } from "../components/crop.js";
+import { curationPageHash, kurationStatus } from "../curate/gate.js";
 
 /** Editionstext mit Satz-Spans (Bereiche aus der Satzzuordnung), Lücken bleiben schlichter Text. */
 function origWithSentences(text, items, fmt) {
@@ -29,7 +30,35 @@ const METHOD_LABEL = {
   "claude-visual-estimate": "am Bild abgeglichen/geschätzt (Claude), noch nicht bestätigt",
   "manifest-structure": "aus der Gliederung des IIIF-Manifests",
   "estimate-text-length": "geschätzt nach Textmenge – unverifiziert",
+  "estimate-lines": "nach erkannten Zeilen geschätzt – unverifiziert",
+  kuratiert: "manuell kuratiert",
+  "bestätigt": "manuell bestätigt",
 };
+
+function cropMappingNote(t, byPage, align) {
+  if (byPage.curated) {
+    return html`Markierungen <span class="badge badge--verified">${byPage.curated === "bestätigt" ? "bestätigt" : "manuell kuratiert"}</span>`;
+  }
+  if (t.textRegionsStatus === "kuratiert") {
+    return html`Zeichengrenzen der Edition manuell kuratiert${align.exact ? "; Sätze nach Satzgrenzen zugeordnet" : "; Satzmarkierung anteilig geschätzt"}`;
+  }
+  return html`Abschnitt eingegrenzt, ${align.exact ? "Sätze nach Satzgrenzen zugeordnet" : "Satzmarkierung anteilig geschätzt"} – unverifiziert`;
+}
+
+/** Source-controlled notes complement, but never replace, a visitor's local notes. */
+function projectAnnotationBlock(data, sectionId) {
+  const notes = data.projectAnnotations.filter((a) => a.target?.type === "section" && a.target.sectionId === sectionId);
+  if (!notes.length) return "";
+  return html`<div class="notes notes--project" aria-label="Projekt-Anmerkungen">
+    ${notes.map(
+      (a) => html`<article class="note note--project">
+        ${a.title ? html`<b>${a.title}</b>` : ""}
+        <div class="note__text">${a.text || ""}</div>
+        <div class="note__foot"><span class="note__tag">Projekt-Anmerkung</span>${(a.tags || []).map((tag) => html`<span class="note__tag">#${tag}</span>`)}</div>
+      </article>`
+    )}
+  </div>`;
+}
 
 export function renderArticle(ctx, id, params) {
   const { data } = ctx;
@@ -50,6 +79,9 @@ export function renderArticle(ctx, id, params) {
   const rowInfo = new Map();
 
   const isVerifiedMeta = a.metaStatus === "verified";
+  // Wissensgraph-Daten (data/articles/<id>.jsonld → build/kg.json), falls der Artikel schon migriert ist
+  const kgA = data.kg?.articles?.[id] || null;
+  const kgPar = new Map((kgA?.paragraphen || []).map((p) => [p.id, p]));
   const head = html`<header class="art-head">
     <div class="art-head__crumbs">
       <button type="button" class="btn btn--small reader__toc-toggle" data-toc-toggle aria-controls="readerToc" aria-expanded="false">☰ Verzeichnis</button>
@@ -73,6 +105,7 @@ export function renderArticle(ctx, id, params) {
         <p class="meta-source">${isVerifiedMeta ? "Titel, Kernpunkte und Bedeutung: aus den Tafelbildern übernommen (geprüft)." : "Titel, Kernpunkte und Bedeutung: Entwurf, noch nicht geprüft."}${a.keywords.length ? ` Schlagworte: ${a.keywords.join(", ")}.` : ""}</p>`
       : ""}
     ${a.note ? html`<p class="notice" style="margin-top:12px">${a.note}</p>` : ""}
+    ${kgA ? kgHead(kgA, data.kg) : ""}
   </header>`;
 
   const pagesHtml = a.pages.length
@@ -83,6 +116,7 @@ export function renderArticle(ctx, id, params) {
   const tools = html`<div class="art-tools">
     ${pagesHtml}
     ${method ? html`<span class="meta-source" style="margin:0">Seitenzuordnung: ${METHOD_LABEL[method] || method}</span>` : ""}
+    <span class="kur-slot" data-kur-slot></span>
   </div>`;
 
   const tabs = html`<div class="mobile-tabs" role="tablist" aria-label="Spalten">
@@ -124,7 +158,7 @@ export function renderArticle(ctx, id, params) {
                 </div>
                 ${crops
                   ? html`<div class="ms-crops">${raw(crops)}</div>
-                      <p class="crop-note">Ausschnitt der Dresdner Bilderhandschrift · Abschnitt eingegrenzt, ${align.exact ? "Sätze nach Satzgrenzen zugeordnet" : "Satzmarkierung anteilig geschätzt"} – unverifiziert</p>
+                      <p class="crop-note">Ausschnitt der Dresdner Bilderhandschrift · ${cropMappingNote(t, byPage, align)}</p>
                       <details class="src-details"${matcher ? " open" : ""}>
                         <summary>Editionstext (Lübben 1879)</summary>
                         <div class="src-text" lang="nds">${srcHtml}</div>
@@ -133,14 +167,18 @@ export function renderArticle(ctx, id, params) {
                 <div class="sec-meta">
                   ${t.basis === "manuscript-reading" ? html`<span class="chip">Lesung aus der Handschrift</span>` : html`<span class="chip" title="${t.sourceNote}">Edition ${t.edition}</span>`}
                   ${t.ocr === "raw" ? html`<span class="chip" title="Automatisch bereinigter OCR-Text; Lesefehler möglich">OCR</span>` : t.ocr === "corrected" ? html`<span class="chip" title="OCR-Fehler berichtigt">OCR berichtigt</span>` : html`<span class="chip" title="OCR, Apparatreste entfernt">OCR bereinigt</span>`}
+                  ${kgPar.get(t.sectionId)?.luebben ? luebbenChip(kgPar.get(t.sectionId)) : ""}
                 </div>
+                ${kgPar.has(t.sectionId) ? ocrHints(kgPar.get(t.sectionId)) : ""}
               </div>
               <div class="sec-cell sec-cell--trans">
                 <div class="sec-num"><span>${secLabel(a, t.section)} · Übertragung</span></div>
                 <div class="trans-text">${transHtml}</div>
+                ${kgPar.has(t.sectionId) ? kgSection(kgPar.get(t.sectionId), data.kg) : ""}
               </div>
               <div class="sec-cell sec-cell--notes">
                 <div class="sec-num"><span>${secLabel(a, t.section)} · Annotationen</span></div>
+                ${projectAnnotationBlock(data, t.sectionId)}
                 ${noteBlock({ type: "section", articleId: a.id, sectionId: t.sectionId, pageNumber: t.pageNumber || undefined, canvasId: t.canvasId || undefined })}
               </div>
             </section>`;
@@ -185,6 +223,27 @@ export function renderArticle(ctx, id, params) {
     const reader = $(".reader", root);
     $("h1", root)?.setAttribute("id", "artTitle");
 
+    // Der Handschriften-Viewer ist der einzige Einstieg für die Projekt-Kuration.
+    // Die Artikelansicht leitet nur in den bereits auf den Paragraphen fokussierten Viewer weiter.
+    kurationStatus().then((st) => {
+      if (!st || !root.contains(reader)) return;
+      const slot = $("[data-kur-slot]", root);
+      const openViewer = () => {
+        const requested = params.get("s");
+        const section = sections.find((t) => t.sectionId === requested || String(t.section) === requested) || sections.find((t) => t.pageNumber || t.pages?.length);
+        const page = section?.pageNumber || section?.pages?.[0] || a.pages[0]?.pageNumber;
+        if (section && page) location.hash = curationPageHash(page, section.sectionId);
+      };
+      slot.innerHTML = `<button type="button" class="btn btn--small" data-kur-viewer title="Zeichengrenzen, Bildmarkierungen und Seitenzuordnung im Handschriften-Viewer kuratieren">✎ Im Handschriften-Viewer kuratieren</button>`;
+      root.addEventListener(
+        "click",
+        (e) => {
+          if (e.target.closest("[data-kur-viewer]")) openViewer();
+        },
+        true
+      );
+    });
+
     // Verzeichnis: aktuellen Eintrag sichtbar machen, Filter, Mobil-Schublade
     const cur = $(`[data-toc-id="${a.id}"]`, root);
     cur?.scrollIntoView({ block: "center" });
@@ -225,7 +284,7 @@ export function renderArticle(ctx, id, params) {
       const info = rowInfo.get(row.dataset.sid);
       if (!info) return;
       const it = i == null ? null : info.align.items[i];
-      paintCropMarks(row, info.byPage, it ? it.o : null);
+      paintCropMarks(row, info.byPage, it ? it.o : null, it ? i : null);
       $$(".sent", row).forEach((s) => s.classList.toggle("is-on", !!it && Number(s.dataset.sent) === i));
       $$(".osent", row).forEach((s) => s.classList.toggle("is-on", !!it && Number(s.dataset.osent) === i));
       $$(".sent", row).forEach((s) => s.classList.toggle("is-pinned", !!pinned && pinned.sid === row.dataset.sid && Number(s.dataset.sent) === pinned.i));
@@ -318,6 +377,85 @@ export function renderArticle(ctx, id, params) {
   }
 
   return { html: view, mount, title: `${a.label}${a.title && a.status !== "missing" ? " – " + a.title : ""}` };
+}
+
+// ---------- Wissensgraph-Felder ----------
+
+const PROV = { quelle: ["plain", "Quelle"], "ki-entwurf": ["draft", "KI-Entwurf"], "geprüft": ["verified", "geprüft"] };
+const provBadge = (prov) => {
+  const [cls, label] = PROV[prov] || ["plain", prov];
+  return html`<span class="badge badge--${cls}" title="Provenienz: ${label}">${label}</span>`;
+};
+const MOD = { darf: "darf", muss: "muss", darf_nicht: "darf nicht", ist: "ist", wird: "wird" };
+const conceptChip = (kg, cid) => html`<a class="chip chip--link" href="#graph/${encodeURIComponent(cid)}" title="${kg.conceptById.get(cid)?.definition?.text || ""}">${kg.conceptById.get(cid)?.label || cid}</a>`;
+
+function kgHead(k, kg) {
+  return html`<section class="kg-head" aria-label="Wissensgraph">
+    <div class="kg-head__title">
+      <span class="eyebrow">Moderner Titel ${provBadge(k.titel_modern.provenienz)}</span>
+      <p class="kg-head__h">${k.titel_modern.text}</p>
+      <p class="kg-head__desc">${k.beschreibung_modern.text} ${provBadge(k.beschreibung_modern.provenienz)}</p>
+    </div>
+    ${k.stufe === "basis"
+      ? html`<p class="meta-source">Basisstufe: Text, Übertragung und Beschreibung sind hinterlegt und über „Fragen“ auffindbar. Rollen, Begriffe, Rechtssätze und die Prüfung des Originaltexts am Druck folgen bei der Vertiefung.</p>`
+      : ""}
+    <div class="kg-head__chips">
+      ${k.rollen.ids.length ? html`<div><span class="eyebrow">Rollen</span> ${k.rollen.ids.map((r) => conceptChip(kg, r))}</div>` : ""}
+      ${k.begriffe.ids.length ? html`<div><span class="eyebrow">Begriffe</span> ${k.begriffe.ids.map((b) => conceptChip(kg, b))}</div>` : ""}
+      ${k.querverweise.length
+        ? html`<div><span class="eyebrow">Querverweise</span> ${k.querverweise.map((q) => html`<a class="chip chip--link" href="#article/${q.ziel.replace(/-s(\d+)$/, "?s=$1")}" title="${q.grund}">${zitierLabel(q.ziel)}</a>`)}</div>`
+        : ""}
+    </div>
+    <p class="meta-source">Status: ${provBadge(k.status)} · Zitierform ${k.zitierform} · Daten: <a href="data/articles/${k.id}.jsonld">${k.id}.jsonld</a> · <a href="#fragen">Fragen stellen</a></p>
+  </section>`;
+}
+
+function zitierLabel(id) {
+  const m = id.match(/^(lr-(i|ii|iii)|lehnrecht)-(\d+)(?:-s(\d+))?$/);
+  if (!m) return id;
+  const base = m[1] === "lehnrecht" ? `Lnr. ${m[3]}` : `Ldr. ${m[2].toUpperCase()} ${m[3]}`;
+  return m[4] ? `${base} § ${m[4]}` : base;
+}
+
+function luebbenChip(p) {
+  const l = p.luebben;
+  return html`<a class="chip chip--link" href="${l.bild}" target="_blank" rel="noopener" title="Seite im Digitalisat der Edition Lübben (archive.org) öffnen; Zeile ohne Kolumnentitel gezählt">Lübben S. ${l.seite}, Z. ${l.zeile} ↗</a>`;
+}
+
+function ocrHints(p) {
+  const hs = p.ocr_hinweise;
+  if (!hs.length && !p.kapitel_oldenburg) return "";
+  const kind = { korrigiert: "korrigiert", unsicher: "unsicher", zeichen: "Zeichen", apparat: "entfernt", fussnote: "Fußnote" };
+  const korr = hs.filter((h) => h.art === "korrigiert").length;
+  return html`<details class="kg-ocr">
+    <summary>Text am Druck geprüft: ${korr} Korrektur${korr === 1 ? "" : "en"}, ${hs.length - korr} weitere Hinweise ${provBadge(p.text_original.provenienz)}</summary>
+    ${p.kapitel_oldenburg ? html`<p class="meta-source">Kapitelzahl der Oldenburger Hs.: <b>${p.kapitel_oldenburg.text}</b>${p.kapitel_oldenburg.hinweis ? ` – ${p.kapitel_oldenburg.hinweis}` : ""}</p>` : ""}
+    <ul>
+      ${hs.map(
+        (h) => html`<li><span class="chip">${kind[h.art] || h.art}</span> <code>${h.ocr}</code>${h.lesung ? html` → <code>${h.lesung}</code>` : h.art === "apparat" ? " (entfernt)" : ""}${h.hinweis ? html` <span class="meta-source">${h.hinweis}</span>` : ""}${h.beleg_druck ? html` <span class="meta-source">· ${h.beleg_druck}</span>` : ""}</li>`
+      )}
+    </ul>
+    <details><summary class="meta-source">OCR-Rohtext anzeigen</summary><div class="src-text" lang="nds">${p.text_ocr}</div></details>
+  </details>`;
+}
+
+function kgSection(p, kg) {
+  const label = (cid) => kg.conceptById.get(cid)?.label || cid;
+  return html`${p.uebersetzung_frei.hinweis ? html`<p class="meta-source">⚠ ${p.uebersetzung_frei.hinweis}</p>` : ""}
+    <details class="kg-rs" ${p.rechtssaetze.length ? "" : "hidden"}>
+      <summary>Rechtssätze (${p.rechtssaetze.length}) ${provBadge(p.rechtssaetze[0]?.provenienz || "ki-entwurf")}</summary>
+      <ul class="rs-list">
+        ${p.rechtssaetze.map(
+          (r) => html`<li class="rs" data-rs="${r.id}" title="Wortlaut: ${r.wortlaut}">
+            <span class="rs__mod rs__mod--${r.modalitaet}">${MOD[r.modalitaet]}</span>
+            <a href="#graph/${encodeURIComponent(r.adressat)}">${label(r.adressat)}</a>: ${r.handlung}${r.objekt_rolle ? html` → <a href="#graph/${encodeURIComponent(r.objekt_rolle)}">${label(r.objekt_rolle)}</a>` : ""}
+            ${r.bedingung ? html`<span class="rs__cond">Bedingung: ${r.bedingung}</span>` : ""}
+            ${r.ausnahme ? html`<span class="rs__exc">Ausnahme: ${r.ausnahme}</span>` : ""}
+            <span class="rs__wl" lang="nds">„${r.wortlaut}“</span>
+          </li>`
+        )}
+      </ul>
+    </details>`;
 }
 
 export { altText };

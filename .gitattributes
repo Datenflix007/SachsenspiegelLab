@@ -1,0 +1,13 @@
+# erzeugte Dateien mit LF (Prüfsummen im Manifest)
+build/** text eol=lf
+# Binärdaten des Suchindex nie umwandeln (muss nach der build/-Regel stehen)
+*.bin binary
+
+# Startskripte
+start.sh text eol=lf
+start.cmd text eol=crlf
+start.ps1 text eol=crlf
+
+# Download-Skripte
+*.bat text eol=crlf
+downloads/*.sh text eol=lf

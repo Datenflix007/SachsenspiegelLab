@@ -1,0 +1,2435 @@
+{
+  "summary": {
+    "modell": null,
+    "embedding": "Xenova/multilingual-e5-small",
+    "fragen": 38,
+    "retrieval": {
+      "recallMittel": 1,
+      "ersterTrefferAufRang1": 30,
+      "ohneTreffer": []
+    }
+  },
+  "rows": [
+    {
+      "id": "cq-01",
+      "frage": "Wer ist Vormund einer Witwe?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-45"
+      ],
+      "konzepte": [
+        "rolle:witwe",
+        "rolle:vormund"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 44 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 43 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 46 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 1",
+          "via": "gleiche Rolle"
+        },
+        {
+          "zitierform": "Begriff: Witwe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Vormund",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Jungfrau (Maget)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Klage",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 3
+    },
+    {
+      "id": "cq-02",
+      "frage": "Wer ist Vormund einer Ehefrau?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-42",
+        "lr-i-45"
+      ],
+      "konzepte": [
+        "rolle:ehefrau",
+        "rolle:vormund"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 42 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 44 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Ehefrau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Vormund",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Ehemann",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Vormundschaft",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Ebenbürtigkeit",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Recht der Geburt (Stand)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Witwe",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-03",
+      "frage": "Was darf eine Ehefrau ohne Zustimmung ihres Mannes nicht tun?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-31",
+        "lr-i-45"
+      ],
+      "konzepte": [
+        "rolle:mann",
+        "rolle:ehefrau"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 20 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 31 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 31 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 11 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 21 § 1",
+          "via": "querverweis von Ldr. I 20"
+        },
+        {
+          "zitierform": "Begriff: Mann",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Ehefrau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Mann von ritterlicher Art",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 2
+    },
+    {
+      "id": "cq-04",
+      "frage": "Darf eine unverheiratete Frau ihr Eigen ohne Erlaubnis ihres Vormunds verkaufen?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-45"
+      ],
+      "konzepte": [
+        "rolle:frau",
+        "rolle:unverheiratete-frau",
+        "rolle:vormund",
+        "begriff:eigen",
+        "begriff:verfuegung",
+        "rolle:veraeusserer"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 44 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 9 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 9 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 9 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Frau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Unverheiratete Frau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Vormund",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Eigen",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-05",
+      "frage": "Wann braucht eine unverheiratete Frau doch die Erlaubnis ihres Vormunds, um ihr Eigen zu verkaufen?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-45"
+      ],
+      "konzepte": [
+        "rolle:frau",
+        "rolle:unverheiratete-frau",
+        "rolle:vormund",
+        "begriff:eigen",
+        "begriff:verfuegung",
+        "rolle:veraeusserer"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 44 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 9 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 9 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 9 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Frau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Unverheiratete Frau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Vormund",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Eigen",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-06",
+      "frage": "Was kann eine Jungfrau oder Witwe tun, wenn ihr Vormund sie aus ihrem Gut verdrängt?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-41"
+      ],
+      "konzepte": [
+        "rolle:maget",
+        "rolle:witwe",
+        "rolle:vormund"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 44 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 46 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 11 § 1",
+          "via": "gleiche Rolle"
+        },
+        {
+          "zitierform": "Begriff: Jungfrau (Maget)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Witwe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Vormund",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Klage",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-07",
+      "frage": "Was geschieht mit einem Vormund, der nach dreimaliger Ladung nicht vor Gericht erscheint?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-41"
+      ],
+      "konzepte": [
+        "rolle:vormund",
+        "begriff:ladung"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 67 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 63 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 44 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 42 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 46 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Vormund",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Ladung vor Gericht",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Jungfrau (Maget)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Klage",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Eigen",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehen",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Leibzucht",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Witwe",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-08",
+      "frage": "Wann wird der Richter selbst Vormund einer Frau?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-41"
+      ],
+      "konzepte": [
+        "rolle:frau",
+        "rolle:vormund",
+        "rolle:richter"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 43 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 44 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 46 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "querverweis von Ldr. I 41"
+        },
+        {
+          "zitierform": "Begriff: Frau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Vormund",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Richter",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Jungfrau (Maget)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Klage",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-09",
+      "frage": "Wann darf oder muss der Richter einer Frau einen Vormund geben?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-43",
+        "lr-i-44"
+      ],
+      "konzepte": [
+        "rolle:frau",
+        "rolle:vormund",
+        "rolle:richter"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 43 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 44 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 46 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "gleiche Rolle"
+        },
+        {
+          "zitierform": "Begriff: Frau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Vormund",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Richter",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Notklage",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Handhafte Tat",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-10",
+      "frage": "Wer kann Vormund einer Frau sein, wenn die Klage zum Zweikampf führt?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-43"
+      ],
+      "konzepte": [
+        "rolle:frau",
+        "rolle:vormund",
+        "begriff:klage",
+        "rolle:klaeger"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 43 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 42 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 42 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 46 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 44 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 1",
+          "via": "querverweis von Ldr. I 43"
+        },
+        {
+          "zitierform": "Begriff: Frau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Vormund",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Klage",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Kläger",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-11",
+      "frage": "Müssen Frauen vor Gericht einen Vormund haben?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-46"
+      ],
+      "konzepte": [
+        "rolle:frau",
+        "rolle:vormund"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 46 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 44 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 43 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "gleiche Rolle"
+        },
+        {
+          "zitierform": "Begriff: Frau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Vormund",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Vormundschaft",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Klage",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-12",
+      "frage": "Wer leistet den Eid, wenn eine Frau vor Gericht schwören muss?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-47"
+      ],
+      "konzepte": [
+        "rolle:frau",
+        "begriff:eid"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 47 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 9",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 6",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 11 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 7 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 43 § 1",
+          "via": "querverweis von Ldr. I 47"
+        },
+        {
+          "zitierform": "Ldr. I 21 § 1",
+          "via": "querverweis von Ldr. I 20"
+        },
+        {
+          "zitierform": "Ldr. I 22 § 4",
+          "via": "querverweis von Ldr. I 20"
+        },
+        {
+          "zitierform": "Begriff: Frau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Eid",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Vormund",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Rechter (natürlicher) Vormund",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-13",
+      "frage": "Wie lange dauert die Vormundschaft eines vom Gericht bestellten Vormunds?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-47"
+      ],
+      "konzepte": [
+        "rolle:vormund",
+        "rolle:gerichtlicher-vormund",
+        "begriff:vormundschaft"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 47 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 44 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 43 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 42 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Vormund",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Vom Gericht bestellter Vormund",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Vormundschaft",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Frau",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-14",
+      "frage": "Wer muss für eine Frau die Gewähr geloben und leisten?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-47"
+      ],
+      "konzepte": [
+        "rolle:frau",
+        "begriff:gewaehrschaft"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 47 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 15 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 9 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 9 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 85 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 43 § 1",
+          "via": "querverweis von Ldr. I 47"
+        },
+        {
+          "zitierform": "Ldr. I 46 § 1",
+          "via": "gleiche Rolle"
+        },
+        {
+          "zitierform": "Begriff: Frau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gewähr (Gewährschaft)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Eid",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Vormund",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-15",
+      "frage": "Ab welchem Alter ist ein Mann mündig?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-42"
+      ],
+      "konzepte": [
+        "rolle:mann",
+        "begriff:muendigkeit"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 42 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 42 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 2 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 6 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 65 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 19 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "querverweis von Ldr. I 42"
+        },
+        {
+          "zitierform": "Begriff: Mann",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Mündigkeit (zu seinen Tagen kommen)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Vormundschaft",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Klage",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Buße und Wergeld",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-16",
+      "frage": "Verliert ein alter Mann Buße oder Wergeld, wenn er einen Vormund nimmt?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-42"
+      ],
+      "konzepte": [
+        "rolle:mann",
+        "rolle:vormund",
+        "begriff:muendigkeit",
+        "begriff:busse-wergeld"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 42 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 42 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 8 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 44 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Mann",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Vormund",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Mündigkeit (zu seinen Tagen kommen)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Buße und Wergeld",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-17",
+      "frage": "Woran erkennt man, ob jemand mündig ist, wenn sein Alter unbekannt ist?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-42"
+      ],
+      "konzepte": [
+        "begriff:muendigkeit"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 42 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 42 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 2 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 19 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 29 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 42 § 6",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "querverweis von Ldr. I 42"
+        },
+        {
+          "zitierform": "Begriff: Mündigkeit (zu seinen Tagen kommen)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Mann",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Vormundschaft",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Klage",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Buße und Wergeld",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Kind / Minderjähriger",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-18",
+      "frage": "Wer hat die Gewere am Gut der Ehefrau?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-31"
+      ],
+      "konzepte": [
+        "rolle:ehefrau",
+        "begriff:gewere"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 31 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 31 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 6",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 7",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "querverweis von Ldr. I 31"
+        },
+        {
+          "zitierform": "Begriff: Ehefrau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gewere",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Ehemann",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Fahrende Habe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gerade",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-19",
+      "frage": "Was vererbt eine Frau, die vor ihrem Mann stirbt?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-20",
+        "lr-i-31"
+      ],
+      "konzepte": [
+        "rolle:mann",
+        "rolle:frau",
+        "rolle:ehemann",
+        "rolle:ehefrau"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 31 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 7",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 11 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 31 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Mann",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Frau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Ehemann",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Ehefrau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gewere",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Fahrende Habe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gerade",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Eigen",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-20",
+      "frage": "In welches Recht fällt eine Witwe nach dem Tod ihres Mannes zurück?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-45"
+      ],
+      "konzepte": [
+        "rolle:mann",
+        "rolle:witwe"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 7",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Mann",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Witwe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Ehemann",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Ehefrau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Vormundschaft",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Ebenbürtigkeit",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Recht der Geburt (Stand)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Schwertmage",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-21",
+      "frage": "Welche Gerichte müssen die Pfleghaften besuchen?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-2"
+      ],
+      "konzepte": [
+        "rolle:pfleghafter"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 2 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 2 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 2 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 2 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 45 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 79 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Pfleghafter",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gerichtspflicht (Dingpflicht)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Eigen",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Fronbote",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Christ (jeder christliche Mann)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Mündigkeit (zu seinen Tagen kommen)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Schöffenbarfreier",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Stände der Freien",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-22",
+      "frage": "Was muss der Bauermeister im Gericht anzeigen?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-2"
+      ],
+      "konzepte": [
+        "rolle:bauermeister",
+        "begriff:ruege"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 2 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 13 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 2 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 2 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 2 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 86 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Bauermeister",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Rüge (Anzeige von Vergehen)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Landsasse",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gerichtspflicht (Dingpflicht)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Ungericht (Straftat)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Kind / Minderjähriger",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Erbe (Nachlass)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Eid",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-23",
+      "frage": "Wer hat den ersten Heerschild?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-3"
+      ],
+      "konzepte": [
+        "begriff:heerschild"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 3 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 3 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 3 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 1 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 54 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 69 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Heerschild",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: König",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Geistliche (Bischöfe, Äbte, Äbtissinnen)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Laienfürst",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Freier Herr",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-24",
+      "frage": "Wem hat Gott das weltliche Schwert gegeben?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-1"
+      ],
+      "konzepte": [],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 1 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 63 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 44 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 67 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 2 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Papst",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Zwei-Schwerter-Lehre",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Kaiser",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Geistliche (Bischöfe, Äbte, Äbtissinnen)",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-25",
+      "frage": "Wer erbt zuerst, wenn mehrere Verwandte vorhanden sind?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-3"
+      ],
+      "konzepte": [],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 9 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 17 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 76 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 27 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 4 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 19 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Veräußerer (Verkäufer)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Erbe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Auflassung",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehen",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 2
+    },
+    {
+      "id": "cq-26",
+      "frage": "Welche Regeln gelten für Frauen (einschließlich Ehefrauen, Witwen und Jungfrauen)?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-5",
+        "lr-i-11",
+        "lr-i-17",
+        "lr-i-20",
+        "lr-i-31",
+        "lr-i-41",
+        "lr-i-45",
+        "lr-i-46",
+        "lr-i-47"
+      ],
+      "konzepte": [
+        "rolle:frau",
+        "rolle:ehefrau",
+        "rolle:maget",
+        "rolle:witwe"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 44 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 46 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Frau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Ehefrau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Jungfrau (Maget)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Witwe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Verfügung über Gut",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gewere",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Eigen",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 0.4444444444444444,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-27",
+      "frage": "Welche Artikel verweisen auf Ldr. I 45?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-31",
+        "lr-i-41",
+        "lr-i-42"
+      ],
+      "konzepte": [],
+      "belege": [
+        {
+          "zitierform": "Wissen: Aufbau: Landrecht und Lehnrecht",
+          "via": "wissen"
+        },
+        {
+          "zitierform": "Wissen: Kirchliche Kritik",
+          "via": "wissen"
+        },
+        {
+          "zitierform": "Ldr. III 44 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 46 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 40 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "suche"
+        }
+      ],
+      "treffer": 0,
+      "ersterTrefferRang": null
+    },
+    {
+      "id": "cq-28",
+      "frage": "Darf eine Witwe wieder heiraten?",
+      "negativ": true,
+      "erwartet": [],
+      "konzepte": [
+        "rolle:witwe"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 31 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 44 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Witwe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Jungfrau (Maget)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Vormund",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Klage",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Eigen",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehen",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Leibzucht",
+          "via": "begriff"
+        }
+      ],
+      "treffer": null,
+      "ersterTrefferRang": null
+    },
+    {
+      "id": "cq-29",
+      "frage": "Welche Strafe steht auf Diebstahl?",
+      "negativ": false,
+      "erwartet": [
+        "lr-ii-13"
+      ],
+      "konzepte": [],
+      "belege": [
+        {
+          "zitierform": "Ldr. II 13 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 6 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 39 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 13 § 6",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 13 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 22 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 7 § 1",
+          "via": "querverweis von Ldr. I 6"
+        },
+        {
+          "zitierform": "Ldr. I 4 § 1",
+          "via": "querverweis von Ldr. I 6"
+        },
+        {
+          "zitierform": "Begriff: Erbe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Nachlassschulden (Erbenhaftung)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Fahrende Habe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Bürgschaft und Gelöbnis",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Zeugenbeweis (Gerichtszeugnis)",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-30",
+      "frage": "Was darf ein Mann seiner Frau als Morgengabe geben?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-20"
+      ],
+      "konzepte": [
+        "rolle:mann",
+        "rolle:frau",
+        "rolle:ehemann",
+        "rolle:ehefrau",
+        "begriff:morgengabe"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 20 § 8",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 9",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 6",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 7",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 21 § 1",
+          "via": "querverweis von Ldr. I 20"
+        },
+        {
+          "zitierform": "Ldr. I 22 § 4",
+          "via": "querverweis von Ldr. I 20"
+        },
+        {
+          "zitierform": "Ldr. I 24 § 1",
+          "via": "querverweis von Ldr. I 20"
+        },
+        {
+          "zitierform": "Begriff: Mann",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Frau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Ehemann",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Ehefrau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Morgengabe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Mann von ritterlicher Art",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Eid",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-31",
+      "frage": "Wie lange dauert der Mutterschutz?",
+      "negativ": true,
+      "erwartet": [],
+      "konzepte": [],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 47 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 75 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 68 § 13",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 42 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 42 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 43 § 1",
+          "via": "querverweis von Ldr. I 47"
+        },
+        {
+          "zitierform": "Begriff: Vom Gericht bestellter Vormund",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Frau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gewähr (Gewährschaft)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Vormundschaft",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Richter",
+          "via": "begriff"
+        }
+      ],
+      "treffer": null,
+      "ersterTrefferRang": null
+    },
+    {
+      "id": "cq-32",
+      "frage": "Was regelt der Sachsenspiegel zum Buchdruck?",
+      "negativ": true,
+      "erwartet": [],
+      "konzepte": [],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 18 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 18 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 18 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 61 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 66 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 70 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 17 § 1",
+          "via": "querverweis von Ldr. I 18"
+        },
+        {
+          "zitierform": "Ldr. I 19 § 2",
+          "via": "querverweis von Ldr. I 18"
+        },
+        {
+          "zitierform": "Begriff: Sachse",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Urteilsschelte",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gerichtlicher Zweikampf",
+          "via": "begriff"
+        }
+      ],
+      "treffer": null,
+      "ersterTrefferRang": null
+    },
+    {
+      "id": "cq-33",
+      "frage": "Was darf ein Mann von ritterlicher Art seiner Frau als Morgengabe geben?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-20"
+      ],
+      "konzepte": [
+        "rolle:mann",
+        "rolle:frau",
+        "rolle:ehemann",
+        "rolle:ehefrau",
+        "rolle:ritterbuertiger",
+        "begriff:morgengabe"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 20 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 8",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 9",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 6",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 7",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 21 § 1",
+          "via": "querverweis von Ldr. I 20"
+        },
+        {
+          "zitierform": "Ldr. I 22 § 4",
+          "via": "querverweis von Ldr. I 20"
+        },
+        {
+          "zitierform": "Ldr. I 24 § 1",
+          "via": "querverweis von Ldr. I 20"
+        },
+        {
+          "zitierform": "Begriff: Mann",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Frau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Ehemann",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Ehefrau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Mann von ritterlicher Art",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Morgengabe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Musteil",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gerade",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-34",
+      "frage": "Wer erbt, wenn ein Mann ohne Kinder stirbt und sein Vater schon tot ist?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-17"
+      ],
+      "konzepte": [
+        "rolle:mann",
+        "rolle:vater"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 17 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 11 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 13 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 10 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 10 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Mann",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Vater",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Erbe (Nachlass)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Mutter",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Sohn",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Erbe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Ganerben",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Sippe (Verwandtschaftsgrade)",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-35",
+      "frage": "Welche Rechte behielten die Sachsen gegen den Willen Karls?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-18"
+      ],
+      "konzepte": [
+        "rolle:sachse"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 18 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 18 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 18 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. Vorr. § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 53 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 73 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 17 § 1",
+          "via": "querverweis von Ldr. I 18"
+        },
+        {
+          "zitierform": "Begriff: Sachse",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Urteilsschelte",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gerichtlicher Zweikampf",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Unschuldseid",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-36",
+      "frage": "Können Schwaben von der weiblichen Seite erben?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-17"
+      ],
+      "konzepte": [
+        "rolle:erbe",
+        "begriff:erbe",
+        "rolle:schwabe"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 17 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 19 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 19 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 17 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 5 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 27 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Erbe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Erbe (Nachlass)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Schwabe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Heergewäte",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Sippe (Verwandtschaftsgrade)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Urteilsschelte",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-37",
+      "frage": "Was muss ein Vater seinen Kindern nach dem Tod der Mutter herausgeben?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-11"
+      ],
+      "konzepte": [
+        "rolle:vater",
+        "rolle:mutter"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 11 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 17 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 13 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 10 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 7",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Vater",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Mutter",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Kind / Minderjähriger",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Vormundschaft",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-38",
+      "frage": "Muss ein Bruder den Schaden mittragen, wenn sein Bruder das gemeinsame Gut verspielt?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-12"
+      ],
+      "konzepte": [
+        "rolle:bruder",
+        "begriff:gemeinschaftsgut"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 12 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 32 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 32 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 14 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 14 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 8 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 13 § 1",
+          "via": "querverweis von Ldr. I 12"
+        },
+        {
+          "zitierform": "Begriff: Bruder",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gemeinsames Gut",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Ehemann",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    }
+  ]
+}

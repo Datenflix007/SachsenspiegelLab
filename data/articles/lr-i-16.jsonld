@@ -1,0 +1,257 @@
+{
+  "@context": "../context.jsonld",
+  "id": "lr-i-16",
+  "typ": "Artikel",
+  "stufe": "vertieft",
+  "buch": "lr-i",
+  "artikel": 16,
+  "zitierform": "Ldr. I 16",
+  "status": "ki-entwurf",
+  "ueberschrift_original": null,
+  "titel_modern": {
+    "text": "Angeborenes Recht, Freilassung und Stand der Kinder",
+    "provenienz": "ki-entwurf"
+  },
+  "beschreibung_modern": {
+    "text": "Niemand kann ein anderes Recht als das angeborene erwerben; wer sein Recht vor Gericht verleugnet und ein anderes nicht beweisen kann, verliert beide. Der freigelassene Eigenmann erhält das Recht freier Landsassen. Ein freies, eheliches Kind folgt dem Recht des Vaters; ist ein Elternteil unfrei, behält das Kind das Recht, in das es geboren ist.",
+    "provenienz": "ki-entwurf"
+  },
+  "begriffe": {
+    "ids": [
+      "begriff:geburtsrecht",
+      "begriff:freilassung",
+      "begriff:freiheit-stand"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "rollen": {
+    "ids": [
+      "rolle:person",
+      "rolle:eigenmann",
+      "rolle:kind",
+      "rolle:landsasse"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "querverweise": [
+    {
+      "ziel": "lr-i-3",
+      "art": "inhaltlich",
+      "grund": "Heerschild und Stand",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-iii-73",
+      "art": "inhaltlich",
+      "grund": "Stand der Kinder aus ungleichen Ehen",
+      "provenienz": "ki-entwurf"
+    }
+  ],
+  "paragraphen": [
+    {
+      "id": "lr-i-16-s1",
+      "typ": "Paragraph",
+      "nr": 1,
+      "zitierform": "Ldr. I 16 § 1",
+      "kapitel_oldenburg": {
+        "text": "XVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "18",
+        "zeile": 13,
+        "bis_seite": "18",
+        "bis_zeile": 17,
+        "blatt": 44,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n43/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          24
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Nin man ne mach irweruen ander recht den als eme an gheboren is. Versm at auer he sin recht uor gherichte vnde segbet he eme ander recht to, des he nicht vulcomen ne can, he verluset beyde |; sunder de egene man, den men vry latet, de behalt vrier lantzeten recht.",
+      "text_original": {
+        "text": "Nin man ne mach irweruen ander recht den als eme an gheboren is. Versmat auer he sin recht uor gherichte vnde seghet he eme ander recht to, des he nicht vulcomen ne can, he verluset beyde; sunder de egene man, den men vry latet, de behalt vrier lantzeten recht.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Versm at",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Versmat",
+          "beleg_druck": "Druckbild Lübben S. 18"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "segbet he",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "seghet he",
+          "beleg_druck": "Druckbild Lübben S. 18"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": " |",
+          "provenienz": "ki-entwurf",
+          "art": "apparat",
+          "lesung": "",
+          "beleg_druck": "Druckbild Lübben S. 18",
+          "hinweis": "Blattwechselzeichen „‖ (f. 14b)“ im OCR-Text"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Niemand kann ein anderes Recht erwerben als das, das ihm angeboren ist. Verleugnet er aber sein Recht vor Gericht und schreibt sich ein anderes zu, das er nicht beweisen kann, so verliert er beide. Ausgenommen ist der Eigenmann, den man freilässt: Er erhält das Recht freier Landsassen.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-16-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Niemand kann ein anderes Recht erwerben als das, das ihm angeboren ist.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "ein anderes Recht erwerben als das angeborene",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Nin man ne mach irweruen ander recht den als eme an gheboren is",
+          "beleg": "lr-i-16 § 1",
+          "begriffe": [
+            "begriff:geburtsrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-16-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Verleugnet jemand sein Recht vor Gericht und beansprucht ein anderes, das er nicht beweisen kann, verliert er beide.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "beide Rechte verlieren, wenn er sein Recht verleugnet und ein anderes nicht beweisen kann",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er sein Recht vor Gericht verleugnet und das andere nicht nachweisen kann",
+          "ausnahme": null,
+          "wortlaut": "he verluset beyde",
+          "beleg": "lr-i-16 § 1",
+          "begriffe": [
+            "begriff:geburtsrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-16-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Ausgenommen ist der Eigenmann, den man freilässt: Er erhält das Recht freier Landsassen.",
+          "adressat": "rolle:eigenmann",
+          "modalitaet": "wird",
+          "handlung": "durch Freilassung das Recht freier Landsassen erhalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "sunder de egene man, den men vry latet, de behalt vrier lantzeten recht",
+          "beleg": "lr-i-16 § 1",
+          "begriffe": [
+            "begriff:freilassung",
+            "begriff:freiheit-stand"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    },
+    {
+      "id": "lr-i-16-s2",
+      "typ": "Paragraph",
+      "nr": 2,
+      "zitierform": "Ldr. I 16 § 2",
+      "kapitel_oldenburg": {
+        "text": "XIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "18",
+        "zeile": 18,
+        "bis_seite": "18",
+        "bis_zeile": 20,
+        "blatt": 44,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n43/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          24
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Swar dat kint is vry und echte, dar behalt it sines uader recht. Is auer de uader eder de moder denestwif, dat kint bebalt sodan recht, als it an gheboren is.",
+      "text_original": {
+        "text": "Swar dat kint is vry und echte, dar behalt it sines uader recht. Is auer de uader eder de moder denestwif, dat kint behalt sodan recht, als it an gheboren is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bebalt sodan",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "behalt sodan",
+          "beleg_druck": "Druckbild Lübben S. 18"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Ist das Kind frei und ehelich, so erhält es das Recht seines Vaters. Ist aber der Vater ein Dienstmann oder die Mutter eine Dienstfrau, so behält das Kind das Recht, in das es hineingeboren ist.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-16-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Ist das Kind frei und ehelich, erhält es das Recht seines Vaters.",
+          "adressat": "rolle:kind",
+          "modalitaet": "wird",
+          "handlung": "das Recht des Vaters erhalten, wenn es frei und ehelich ist",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn das Kind frei und ehelich ist",
+          "ausnahme": null,
+          "wortlaut": "Swar dat kint is vry und echte, dar behalt it sines uader recht",
+          "beleg": "lr-i-16 § 2",
+          "begriffe": [
+            "begriff:geburtsrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-16-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Ist der Vater oder die Mutter unfrei, behält das Kind das Recht, in das es hineingeboren ist.",
+          "adressat": "rolle:kind",
+          "modalitaet": "wird",
+          "handlung": "das Recht behalten, in das es geboren ist, wenn ein Elternteil unfrei ist",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn Vater oder Mutter Dienstleute sind",
+          "ausnahme": null,
+          "wortlaut": "dat kint behalt sodan recht, als it an gheboren is",
+          "beleg": "lr-i-16 § 2",
+          "begriffe": [
+            "begriff:geburtsrecht",
+            "begriff:freiheit-stand"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    }
+  ]
+}

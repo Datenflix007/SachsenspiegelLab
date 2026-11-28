@@ -1,0 +1,32 @@
+{
+  "name": "sachsenspiegellab",
+  "private": true,
+  "type": "module",
+  "description": "Build- und Prüfwerkzeuge für SachsenspiegelLab (die Seite selbst braucht keinen Build)",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "locate": "node scripts/locate-luebben.mjs",
+    "migrate": "node scripts/migrate-articles.mjs",
+    "validate": "node scripts/kg/validate.mjs && node scripts/validate-kuration.mjs",
+    "build:data": "node scripts/build-data.mjs",
+    "build:pages": "node scripts/build-page-index.mjs",
+    "build:kg": "node scripts/kg/build.mjs",
+    "cq": "node scripts/kg/run-cq.mjs",
+    "test": "node --test scripts/tests/*.test.mjs",
+    "build": "npm run validate && npm run build:data && npm run build:kg && npm run cq",
+    "check": "npm run validate && npm run build:kg -- --check && npm run cq && npm test",
+    "dev": "node scripts/dev-server.mjs"
+  },
+  "devDependencies": {
+    "@huggingface/transformers": "4.3.2",
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1",
+    "js-yaml": "5.5.0",
+    "jsonld": "9.0.0",
+    "n3": "2.13.12",
+    "oxigraph": "0.5.13",
+    "rdf-validate-shacl": "0.7.0"
+  }
+}

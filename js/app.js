@@ -9,6 +9,8 @@
 //   #search?q=…&mode=regex        Volltextsuche
 //   #context[/<schaubild>]        Schaubilder
 //   #notes                        eigene Annotationen, Export/Import
+//   #fragen?q=…                   Fragen an den Sachsenspiegel (WebLLM, Belege)
+//   #graph[/<konzept>]            Wissensgraph: Rollen, Begriffe, Rechtssätze
 
 import { loadData } from "./data.js";
 import { buildIndex } from "./search.js";
@@ -22,6 +24,8 @@ import { renderGallery, renderPage, resolvePage } from "./views/manuscript.js";
 import { renderSearch } from "./views/search.js";
 import { renderContext } from "./views/context.js";
 import { renderNotes } from "./views/notes.js";
+import { renderAsk } from "./views/ask.js";
+import { renderGraph } from "./views/graph.js";
 
 const main = document.getElementById("main");
 let cleanup = null;
@@ -65,6 +69,10 @@ function route() {
       return { view: renderContext(ctx, arg), nav: "context" };
     case "notes":
       return { view: renderNotes(ctx), nav: "notes" };
+    case "fragen":
+      return { view: renderAsk(ctx), nav: "fragen" };
+    case "graph":
+      return { view: renderGraph(ctx, arg), nav: "fragen" };
     default:
       // Kurzformen: #lr-i-2  → Artikel
       if (ctx.data.articleById.has(name)) {
