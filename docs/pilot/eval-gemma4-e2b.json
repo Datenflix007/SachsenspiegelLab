@@ -1,0 +1,1551 @@
+{
+  "summary": {
+    "modell": "gemma4:e2b",
+    "embedding": "Xenova/multilingual-e5-small",
+    "fragen": 30,
+    "retrieval": {
+      "recallMittel": 0.968,
+      "ersterTrefferAufRang1": 19,
+      "ohneTreffer": []
+    },
+    "antworten": {
+      "zitateOk": 30,
+      "verworfen": [],
+      "teilweiseUnbelegt": [],
+      "erwarteterArtikelZitiert": "25/27",
+      "ablehnungKorrekt": "28/30",
+      "kernStichworte": "28/30",
+      "mittlereDauerMs": 775
+    }
+  },
+  "rows": [
+    {
+      "id": "cq-01",
+      "frage": "Wer ist Vormund einer Witwe?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-45"
+      ],
+      "konzepte": [
+        "rolle:witwe",
+        "rolle:vormund"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 42 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 2",
+          "via": "suche"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 2,
+      "antwort": "[Ldr. I 45 § 1] besagt, dass wenn ein Mann stirbt, die Frau von seinem Recht frei ist und das Recht ihrer Geburt behält. In diesem Fall muss ihr nächster ebenbürtiger Schwertmage ihr Vormund sein, nicht der Schwertmage des Mannes.",
+      "ms": 11495,
+      "zitatpruefung": {
+        "urteil": "ok",
+        "gueltig": [
+          "Ldr. I 45 § 1"
+        ],
+        "ungueltig": []
+      },
+      "kernTreffer": [
+        "Schwertmage",
+        "ebenbürtig"
+      ],
+      "zitiertErwartet": true,
+      "ablehnungKorrekt": true
+    },
+    {
+      "id": "cq-02",
+      "frage": "Wer ist Vormund einer Ehefrau?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-42",
+        "lr-i-45"
+      ],
+      "konzepte": [
+        "rolle:ehefrau",
+        "rolle:vormund"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 42 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 31 § 1",
+          "via": "suche"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1,
+      "antwort": "Die Vormundschaft einer Ehefrau kann durch den Ehemann bestehen, da er ihr Vormund ist und sie seine Standesgenossin ist [Ldr. I 45 § 1]. Wenn der Mann stirbt, muss ihr nächster ebenbürtiger Schwertmage ihr Vormund sein, nicht der des Mannes, es sei denn, es ist der Schwertmage des Mannes [Ldr. I 45 § 1].",
+      "ms": 520,
+      "zitatpruefung": {
+        "urteil": "ok",
+        "gueltig": [
+          "Ldr. I 45 § 1",
+          "Ldr. I 45 § 1"
+        ],
+        "ungueltig": []
+      },
+      "kernTreffer": [
+        "Mann"
+      ],
+      "zitiertErwartet": true,
+      "ablehnungKorrekt": true
+    },
+    {
+      "id": "cq-03",
+      "frage": "Was darf eine Ehefrau ohne Zustimmung ihres Mannes nicht tun?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-31",
+        "lr-i-45"
+      ],
+      "konzepte": [
+        "rolle:mann",
+        "rolle:ehefrau"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 42 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 31 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 31 § 2",
+          "via": "suche"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1,
+      "antwort": "Eine Ehefrau kann ohne Erlaubnis ihres Mannes nichts von ihrem Gut weggeben [Ldr. I 45 § 2]. Sie kann auch ohne Erlaubnis ihres Mannes kein Eigen verkaufen [Ldr. I 45 § 2]. Zudem kann sie ohne Erlaubnis ihres Mannes keine Leibzucht auflassen, weil er mit ihr in der Gewere sitzt [Ldr. I 45 § 2].",
+      "ms": 430,
+      "zitatpruefung": {
+        "urteil": "ok",
+        "gueltig": [
+          "Ldr. I 45 § 2",
+          "Ldr. I 45 § 2",
+          "Ldr. I 45 § 2"
+        ],
+        "ungueltig": []
+      },
+      "kernTreffer": [
+        "verkaufen",
+        "Leibzucht"
+      ],
+      "zitiertErwartet": true,
+      "ablehnungKorrekt": true
+    },
+    {
+      "id": "cq-04",
+      "frage": "Darf eine unverheiratete Frau ihr Eigen ohne Erlaubnis ihres Vormunds verkaufen?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-45"
+      ],
+      "konzepte": [
+        "rolle:frau",
+        "rolle:unverheiratete-frau",
+        "rolle:vormund",
+        "begriff:eigen",
+        "begriff:verfuegung"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 31 § 2",
+          "via": "querverweis von Ldr. I 45"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1,
+      "antwort": "Jungfrauen und unverheiratete Frauen verkaufen ihr Eigen ohne Erlaubnis ihres Vormunds, es sei denn, dieser ist Erbe daran [Ldr. I 45 § 2]. Eine Ausnahme besteht, wenn der Vormund Erbe an dem Eigen ist [Ldr. I 45 § 2]. Wenn der Vormund Erbe am Eigen ist, braucht die unverheiratete Frau für den Verkauf seine Erlaubnis [Ldr. I 45 § 2].",
+      "ms": 481,
+      "zitatpruefung": {
+        "urteil": "ok",
+        "gueltig": [
+          "Ldr. I 45 § 2",
+          "Ldr. I 45 § 2",
+          "Ldr. I 45 § 2"
+        ],
+        "ungueltig": []
+      },
+      "kernTreffer": [
+        "Erbe"
+      ],
+      "zitiertErwartet": true,
+      "ablehnungKorrekt": true
+    },
+    {
+      "id": "cq-05",
+      "frage": "Wann braucht eine unverheiratete Frau doch die Erlaubnis ihres Vormunds, um ihr Eigen zu verkaufen?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-45"
+      ],
+      "konzepte": [
+        "rolle:frau",
+        "rolle:unverheiratete-frau",
+        "rolle:vormund",
+        "begriff:eigen",
+        "begriff:verfuegung"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 42 § 1",
+          "via": "suche"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1,
+      "antwort": "Jungfrauen und unverheiratete Frauen verkaufen ihr Eigen ohne Erlaubnis ihres Vormunds, es sei denn, er ist Erbe daran [Ldr. I 45 § 2]. Die Ausnahme ist, wenn der Vormund Erbe an dem Eigen ist [Ldr. I 45 § 2]. Wenn der Vormund Erbe am Eigen ist, braucht die unverheiratete Frau für den Verkauf seine Erlaubnis [Ldr. I 45 § 2].",
+      "ms": 466,
+      "zitatpruefung": {
+        "urteil": "ok",
+        "gueltig": [
+          "Ldr. I 45 § 2",
+          "Ldr. I 45 § 2",
+          "Ldr. I 45 § 2"
+        ],
+        "ungueltig": []
+      },
+      "kernTreffer": [
+        "Erbe"
+      ],
+      "zitiertErwartet": true,
+      "ablehnungKorrekt": true
+    },
+    {
+      "id": "cq-06",
+      "frage": "Was kann eine Jungfrau oder Witwe tun, wenn ihr Vormund sie aus ihrem Gut verdrängt?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-41"
+      ],
+      "konzepte": [
+        "rolle:maget",
+        "rolle:witwe",
+        "rolle:vormund"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 42 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 44 § 1",
+          "via": "suche"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1,
+      "antwort": "Eine Jungfrau oder Witwe kann nach Landrecht gegen ihren Vormund klagen, wenn dieser sie aus ihrem Eigen, ihrem Lehen oder ihrer Leibzucht verdrängt hat [Ldr. I 41 § 1]. Wenn der beklagte Vormund nach Ladung zu drei Gerichtstagen nicht erscheint, soll ihm jede Vormundschaft abgesprochen werden [Ldr. I 41 § 1]. Nach der Absetzung des Vormunds setzt der Richter die Frau von Gerichts wegen wieder in das Gut ein, aus dem sie verdrängt worden war [Ldr. I 41 § 1]. Zudem soll das Gericht ihr für diese Klage einen Vormund geben, wenn der Vormund ihr Gut nimmt oder es um Eigen geht, das ihr Mann ihr als Ersatz oder auf Lebenszeit gegeben hat [Ldr. I 44 § 1].",
+      "ms": 719,
+      "zitatpruefung": {
+        "urteil": "ok",
+        "gueltig": [
+          "Ldr. I 41 § 1",
+          "Ldr. I 41 § 1",
+          "Ldr. I 41 § 1",
+          "Ldr. I 44 § 1"
+        ],
+        "ungueltig": []
+      },
+      "kernTreffer": [
+        "klagen"
+      ],
+      "zitiertErwartet": true,
+      "ablehnungKorrekt": true
+    },
+    {
+      "id": "cq-07",
+      "frage": "Was geschieht mit einem Vormund, der nach dreimaliger Ladung nicht vor Gericht erscheint?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-41"
+      ],
+      "konzepte": [
+        "rolle:vormund",
+        "begriff:ladung"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 42 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "suche"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1,
+      "antwort": "Wenn der beklagte Vormund nach Ladung zu drei Gerichtstagen auch am dritten Tag nicht erscheint, so soll ihm jede Vormundschaft abgesprochen werden [Ldr. I 41 § 1]. Nach der Absetzung des Vormunds ist der Richter Vormund der Frau [Ldr. I 41 § 1].",
+      "ms": 430,
+      "zitatpruefung": {
+        "urteil": "ok",
+        "gueltig": [
+          "Ldr. I 41 § 1",
+          "Ldr. I 41 § 1"
+        ],
+        "ungueltig": []
+      },
+      "kernTreffer": [
+        "Vormundschaft"
+      ],
+      "zitiertErwartet": true,
+      "ablehnungKorrekt": true
+    },
+    {
+      "id": "cq-08",
+      "frage": "Wann wird der Richter selbst Vormund einer Frau?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-41"
+      ],
+      "konzepte": [
+        "rolle:frau",
+        "rolle:vormund",
+        "rolle:richter"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 43 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 44 § 1",
+          "via": "querverweis von Ldr. I 41"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1,
+      "antwort": "Der Richter wird Vormund der Frau, wenn eine Jungfrau oder Witwe nach Landrecht gegen ihren Vormund klagt und dieser nach Ladung zu drei Gerichtstagen nicht erscheint, sodass ihm jede Vormundschaft abgesprochen wird [Ldr. I 41 § 1]. Nach der Absetzung des Vormunds ist der Richter Vormund der Frau [Ldr. I 41 § 1]. Bei einer Klage der Frau gegen ihren eigenen Vormund, weil dieser ihr Gut nimmt oder wenn es um Eigen geht, das ihr Mann ihr als Ersatz oder auf Lebenszeit gegeben hat, soll das Gericht ihr für diese Klage einen Vormund geben [Ldr. I 44 § 1].",
+      "ms": 614,
+      "zitatpruefung": {
+        "urteil": "ok",
+        "gueltig": [
+          "Ldr. I 41 § 1",
+          "Ldr. I 41 § 1",
+          "Ldr. I 44 § 1"
+        ],
+        "ungueltig": []
+      },
+      "kernTreffer": [],
+      "zitiertErwartet": true,
+      "ablehnungKorrekt": true
+    },
+    {
+      "id": "cq-09",
+      "frage": "Wann darf oder muss der Richter einer Frau einen Vormund geben?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-43",
+        "lr-i-44"
+      ],
+      "konzepte": [
+        "rolle:frau",
+        "rolle:vormund",
+        "rolle:richter"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 43 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 44 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "querverweis von Ldr. I 41"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 4,
+      "antwort": "Der Richter darf den Frauen Vormünder geben bei einer Notklage, die nicht zum Kampf führt, oder bei jeder handhaften Tat, wenn die Frau ihren rechten Vormund nicht zur Hand hat [Ldr. I 43 § 1]. Ebenso soll das Gericht einen Vormund geben, wenn eine Jungfrau oder Witwe nach Landrecht gegen ihren Vormund klagt, weil dieser ihr Gut nimmt oder wenn es um Eigen geht, das ihr Mann ihr als Ersatz oder zu lebenslanger Nutzung gegeben hat [Ldr. I 44 § 1]. Bei einer Klage der Jungfrau oder Witwe gegen ihren Vormund, wenn dieser sie aus ihrem Eigen, Lehen oder ihrer Leibzucht verdrängt hat, wird er zu drei Gerichtstagen geladen [Ldr. I 41 § 1].",
+      "ms": 655,
+      "zitatpruefung": {
+        "urteil": "ok",
+        "gueltig": [
+          "Ldr. I 43 § 1",
+          "Ldr. I 44 § 1",
+          "Ldr. I 41 § 1"
+        ],
+        "ungueltig": []
+      },
+      "kernTreffer": [
+        "Notklage",
+        "handhaft"
+      ],
+      "zitiertErwartet": true,
+      "ablehnungKorrekt": true
+    },
+    {
+      "id": "cq-10",
+      "frage": "Wer kann Vormund einer Frau sein, wenn die Klage zum Zweikampf führt?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-43"
+      ],
+      "konzepte": [
+        "rolle:frau",
+        "rolle:vormund",
+        "begriff:klage"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 43 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 42 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 44 § 1",
+          "via": "querverweis von Ldr. I 41"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 3,
+      "antwort": "Wenn die Klage zum Kampf führt, darf jeder ihrer ebenbürtigen Schwertmagen der Frau ihr Vormund sein [Ldr. I 43 § 1].",
+      "ms": 319,
+      "zitatpruefung": {
+        "urteil": "ok",
+        "gueltig": [
+          "Ldr. I 43 § 1"
+        ],
+        "ungueltig": []
+      },
+      "kernTreffer": [
+        "Schwertmage"
+      ],
+      "zitiertErwartet": true,
+      "ablehnungKorrekt": true
+    },
+    {
+      "id": "cq-11",
+      "frage": "Müssen Frauen vor Gericht einen Vormund haben?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-46"
+      ],
+      "konzepte": [
+        "rolle:frau",
+        "rolle:vormund"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 46 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 42 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 44 § 1",
+          "via": "querverweis von Ldr. I 41"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 4,
+      "antwort": "Jungfrauen und Frauen müssen in jeder Klage einen Vormünder haben, weil man sie dessen, was sie vor Gericht sagen oder tun, nicht überführen kann [Ldr. I 46 § 1]. Auch eine Jungfrau muss in jeder Klage einen Vormund haben [Ldr. I 46 § 1].",
+      "ms": 394,
+      "zitatpruefung": {
+        "urteil": "ok",
+        "gueltig": [
+          "Ldr. I 46 § 1",
+          "Ldr. I 46 § 1"
+        ],
+        "ungueltig": []
+      },
+      "kernTreffer": [
+        "jeder Klage"
+      ],
+      "zitiertErwartet": true,
+      "ablehnungKorrekt": true
+    },
+    {
+      "id": "cq-12",
+      "frage": "Wer leistet den Eid, wenn eine Frau vor Gericht schwören muss?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-47"
+      ],
+      "konzepte": [
+        "rolle:frau",
+        "begriff:eid"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 47 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 43 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 46 § 1",
+          "via": "suche"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1,
+      "antwort": "Wenn es bei Frauen zu einem Eid kommt, müssen sie diesen selbst leisten und nicht ihr Vormund [Ldr. I 47 § 1]. Der Vormund leistet den Eid nicht an Stelle der Frau [Ldr. I 47 § 1].",
+      "ms": 300,
+      "zitatpruefung": {
+        "urteil": "ok",
+        "gueltig": [
+          "Ldr. I 47 § 1",
+          "Ldr. I 47 § 1"
+        ],
+        "ungueltig": []
+      },
+      "kernTreffer": [
+        "selbst"
+      ],
+      "zitiertErwartet": true,
+      "ablehnungKorrekt": true
+    },
+    {
+      "id": "cq-13",
+      "frage": "Wie lange dauert die Vormundschaft eines vom Gericht bestellten Vormunds?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-47"
+      ],
+      "konzepte": [
+        "rolle:vormund",
+        "rolle:gerichtlicher-vormund",
+        "begriff:vormundschaft"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 47 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 42 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 1",
+          "via": "suche"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1,
+      "antwort": "Die Vormundschaft des vom Gericht bestellten Vormunds dauert nicht länger als die Gerichtssitzung [Ldr. I 47 § 2]. Zu jedem Gerichtstag darf der Richter einen eigenen Vormund bestellen [Ldr. I 47 § 2].",
+      "ms": 343,
+      "zitatpruefung": {
+        "urteil": "ok",
+        "gueltig": [
+          "Ldr. I 47 § 2",
+          "Ldr. I 47 § 2"
+        ],
+        "ungueltig": []
+      },
+      "kernTreffer": [
+        "Gericht"
+      ],
+      "zitiertErwartet": true,
+      "ablehnungKorrekt": true
+    },
+    {
+      "id": "cq-14",
+      "frage": "Wer muss für eine Frau die Gewähr geloben und leisten?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-47"
+      ],
+      "konzepte": [
+        "rolle:frau",
+        "begriff:gewaehrschaft"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 47 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 43 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 46 § 1",
+          "via": "suche"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1,
+      "antwort": "Wenn es bei Frauen zu einem Eid kommt, soll die Frau diesen selbst leisten und nicht ihr Vormund [Ldr. I 47 § 1]. Der rechte Vormund soll jedoch für sie Gewähr geloben, empfangen und leisten [Ldr. I 47 § 1]. Der vom Gericht bestellte Vormund soll die Gewähr für die Frau geloben und empfangen [Ldr. I 47 § 2].",
+      "ms": 306,
+      "zitatpruefung": {
+        "urteil": "ok",
+        "gueltig": [
+          "Ldr. I 47 § 1",
+          "Ldr. I 47 § 1",
+          "Ldr. I 47 § 2"
+        ],
+        "ungueltig": []
+      },
+      "kernTreffer": [
+        "Vormund"
+      ],
+      "zitiertErwartet": true,
+      "ablehnungKorrekt": true
+    },
+    {
+      "id": "cq-15",
+      "frage": "Ab welchem Alter ist ein Mann mündig?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-42"
+      ],
+      "konzepte": [
+        "rolle:mann",
+        "begriff:muendigkeit"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 42 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 2 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 42 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "suche"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1,
+      "antwort": "Mit einundzwanzig Jahren ist der Mann zu seinen Tagen gekommen [Ldr. I 42 § 1]. Mit über sechzig Jahren ist der Mann über seine Tage hinaus und darf einen Vormund haben, ohne dadurch seine Buße oder sein Wergeld zu mindern [Ldr. I 42 § 1].",
+      "ms": 364,
+      "zitatpruefung": {
+        "urteil": "ok",
+        "gueltig": [
+          "Ldr. I 42 § 1",
+          "Ldr. I 42 § 1"
+        ],
+        "ungueltig": []
+      },
+      "kernTreffer": [
+        "einundzwanzig"
+      ],
+      "zitiertErwartet": true,
+      "ablehnungKorrekt": true
+    },
+    {
+      "id": "cq-16",
+      "frage": "Verliert ein alter Mann Buße oder Wergeld, wenn er einen Vormund nimmt?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-42"
+      ],
+      "konzepte": [
+        "rolle:mann",
+        "rolle:vormund",
+        "begriff:muendigkeit",
+        "begriff:busse-wergeld"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 42 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 2",
+          "via": "suche"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1,
+      "antwort": "[Ldr. I 42 § 1] besagt, dass ein Mann, der über sechzig Jahre alt ist, einen Vormund haben darf, ohne dadurch seine Buße oder sein Wergeld zu mindern.",
+      "ms": 363,
+      "zitatpruefung": {
+        "urteil": "ok",
+        "gueltig": [
+          "Ldr. I 42 § 1"
+        ],
+        "ungueltig": []
+      },
+      "kernTreffer": [
+        "sechzig"
+      ],
+      "zitiertErwartet": true,
+      "ablehnungKorrekt": true
+    },
+    {
+      "id": "cq-17",
+      "frage": "Woran erkennt man, ob jemand mündig ist, wenn sein Alter unbekannt ist?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-42"
+      ],
+      "konzepte": [
+        "begriff:muendigkeit"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 42 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 2 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 42 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 2 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 2 § 2",
+          "via": "suche"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1,
+      "antwort": "Wenn das Alter eines Menschen unbekannt ist, gilt er als mündig, wenn er Haare am Bart, an der Scham und unter jedem Arm hat [Ldr. I 42 § 1].",
+      "ms": 331,
+      "zitatpruefung": {
+        "urteil": "ok",
+        "gueltig": [
+          "Ldr. I 42 § 1"
+        ],
+        "ungueltig": []
+      },
+      "kernTreffer": [
+        "Haare"
+      ],
+      "zitiertErwartet": true,
+      "ablehnungKorrekt": true
+    },
+    {
+      "id": "cq-18",
+      "frage": "Wer hat die Gewere am Gut der Ehefrau?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-31"
+      ],
+      "konzepte": [
+        "rolle:ehefrau",
+        "begriff:gewere"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 31 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 31 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 43 § 1",
+          "via": "querverweis von Ldr. I 45"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 2,
+      "antwort": "[Ldr. I 31 § 2] besagt, dass der Mann mit der Heirat das ganze Gut der Frau zu rechter Vormundschaft in seine Gewere nimmt. [Ldr. I 31 § 2] stellt außerdem fest, dass der Mann am Gut seiner Frau keine andere Gewere erlangen kann als die, die er zu Beginn mit ihr zur Vormundschaft empfangen hat.",
+      "ms": 458,
+      "zitatpruefung": {
+        "urteil": "ok",
+        "gueltig": [
+          "Ldr. I 31 § 2",
+          "Ldr. I 31 § 2"
+        ],
+        "ungueltig": []
+      },
+      "kernTreffer": [
+        "Mann",
+        "Vormundschaft"
+      ],
+      "zitiertErwartet": true,
+      "ablehnungKorrekt": true
+    },
+    {
+      "id": "cq-19",
+      "frage": "Was vererbt eine Frau, die vor ihrem Mann stirbt?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-31"
+      ],
+      "konzepte": [
+        "rolle:mann",
+        "rolle:frau",
+        "rolle:ehemann",
+        "rolle:ehefrau"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 31 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 31 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 42 § 1",
+          "via": "suche"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 2,
+      "antwort": "Stirbt die Frau vor dem Mann, so vererbt sie keine fahrende Habe, sondern nur Gerade und Eigen, wenn sie solches hat, an ihre Nächsten [Ldr. I 31 § 1]. Keine Frau kann vom Gut ihres Mannes ohne seinen Willen etwas so weggeben, dass er es von Rechts wegen hinnehmen müsste [Ldr. I 31 § 1].",
+      "ms": 398,
+      "zitatpruefung": {
+        "urteil": "ok",
+        "gueltig": [
+          "Ldr. I 31 § 1",
+          "Ldr. I 31 § 1"
+        ],
+        "ungueltig": []
+      },
+      "kernTreffer": [
+        "Gerade"
+      ],
+      "zitiertErwartet": true,
+      "ablehnungKorrekt": true
+    },
+    {
+      "id": "cq-20",
+      "frage": "In welches Recht fällt eine Witwe nach dem Tod ihres Mannes zurück?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-45"
+      ],
+      "konzepte": [
+        "rolle:mann",
+        "rolle:witwe"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 42 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 44 § 1",
+          "via": "suche"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1,
+      "antwort": "Stirbt der Mann, ist die Frau von seinem Recht frei und erhält wieder das Recht ihrer Geburt [Ldr. I 45 § 1]. Nach dem Tod des Mannes muss der nächste ebenbürtige Schwertmage der Frau ihr Vormund sein, nicht der Schwertmage des Mannes [Ldr. I 45 § 1].",
+      "ms": 382,
+      "zitatpruefung": {
+        "urteil": "ok",
+        "gueltig": [
+          "Ldr. I 45 § 1",
+          "Ldr. I 45 § 1"
+        ],
+        "ungueltig": []
+      },
+      "kernTreffer": [
+        "Geburt"
+      ],
+      "zitiertErwartet": true,
+      "ablehnungKorrekt": true
+    },
+    {
+      "id": "cq-21",
+      "frage": "Welche Gerichte müssen die Pfleghaften besuchen?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-2"
+      ],
+      "konzepte": [
+        "rolle:pfleghafter"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 2 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 2 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 2 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 2 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 2",
+          "via": "suche"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1,
+      "antwort": "Die Pfleghaften sind verpflichtet, von ihrem Eigen aus alle sechs Wochen das Ding des Schultheißen zu besuchen [Ldr. I 2 § 3]. Aus den Pfleghaften darf man einen Fronboten wählen, wenn der Fronbote stirbt [Ldr. I 2 § 3].",
+      "ms": 334,
+      "zitatpruefung": {
+        "urteil": "ok",
+        "gueltig": [
+          "Ldr. I 2 § 3",
+          "Ldr. I 2 § 3"
+        ],
+        "ungueltig": []
+      },
+      "kernTreffer": [
+        "Schultheiß"
+      ],
+      "zitiertErwartet": true,
+      "ablehnungKorrekt": true
+    },
+    {
+      "id": "cq-22",
+      "frage": "Was muss der Bauermeister im Gericht anzeigen?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-2"
+      ],
+      "konzepte": [
+        "rolle:bauermeister",
+        "begriff:ruege"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 2 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 2 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 2 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1,
+      "antwort": "Der Bauermeister muss im Gografending und in jedem Vogtding folgende Dinge anzeigen: [Ldr. I 2 § 4]. Dazu gehören Gerüfte, blutende Wunden, gezückte Schwerter zum Schaden eines anderen, die einem ein anderer zugefügt hat, gezückte Schwerter zum Schaden eines anderen, wer nicht zum Ding kommt, obwohl er dazu verpflichtet ist, und jedes Verbrechen, das an Leib oder Hand geht, sofern es nicht schon durch Klage vor Gericht gebracht ist [Ldr. I 2 § 4]. Anderes braucht er nicht anzuzeigen [Ldr. I 2 § 4].",
+      "ms": 500,
+      "zitatpruefung": {
+        "urteil": "ok",
+        "gueltig": [
+          "Ldr. I 2 § 4",
+          "Ldr. I 2 § 4",
+          "Ldr. I 2 § 4"
+        ],
+        "ungueltig": []
+      },
+      "kernTreffer": [
+        "Wunde"
+      ],
+      "zitiertErwartet": true,
+      "ablehnungKorrekt": true
+    },
+    {
+      "id": "cq-23",
+      "frage": "Wer hat den ersten Heerschild?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-3"
+      ],
+      "konzepte": [
+        "begriff:heerschild"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 3 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 3 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 3 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 1 § 1",
+          "via": "suche"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1,
+      "antwort": "[Ldr. I 3 § 2] besagt, dass der König den ersten Heerschild hat.",
+      "ms": 290,
+      "zitatpruefung": {
+        "urteil": "ok",
+        "gueltig": [
+          "Ldr. I 3 § 2"
+        ],
+        "ungueltig": []
+      },
+      "kernTreffer": [
+        "König"
+      ],
+      "zitiertErwartet": true,
+      "ablehnungKorrekt": true
+    },
+    {
+      "id": "cq-24",
+      "frage": "Wem hat Gott das weltliche Schwert gegeben?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-1"
+      ],
+      "konzepte": [],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 1 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 2 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 2 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 3 § 2",
+          "via": "suche"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1,
+      "antwort": "[Ldr. I 1 § 1] besagt, dass dem Kaiser das weltliche Schwert gegeben ist.",
+      "ms": 273,
+      "zitatpruefung": {
+        "urteil": "ok",
+        "gueltig": [
+          "Ldr. I 1 § 1"
+        ],
+        "ungueltig": []
+      },
+      "kernTreffer": [
+        "Kaiser"
+      ],
+      "zitiertErwartet": true,
+      "ablehnungKorrekt": true
+    },
+    {
+      "id": "cq-25",
+      "frage": "Wer erbt zuerst, wenn mehrere Verwandte vorhanden sind?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-3"
+      ],
+      "konzepte": [],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 31 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 3 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 3 § 2",
+          "via": "suche"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 2,
+      "antwort": "Dazu enthält der Sachsenspiegel-Text hier keine Aussage.",
+      "ms": 261,
+      "zitatpruefung": {
+        "urteil": "ablehnung",
+        "gueltig": [],
+        "ungueltig": []
+      },
+      "kernTreffer": [],
+      "zitiertErwartet": false,
+      "ablehnungKorrekt": false
+    },
+    {
+      "id": "cq-26",
+      "frage": "Welche Regeln gelten für Frauen (einschließlich Ehefrauen, Witwen und Jungfrauen)?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-31",
+        "lr-i-41",
+        "lr-i-45",
+        "lr-i-46",
+        "lr-i-47"
+      ],
+      "konzepte": [
+        "rolle:frau",
+        "rolle:ehefrau",
+        "rolle:maget",
+        "rolle:witwe"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 31 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 31 § 2",
+          "via": "querverweis von Ldr. I 45"
+        }
+      ],
+      "treffer": 0.8,
+      "ersterTrefferRang": 1,
+      "antwort": "Die Regeln für Frauen variieren je nach ihrem Status und der jeweiligen Situation. Eine Ehefrau kann ohne Erlaubnis ihres Mannes nichts von ihrem Gut weggeben, kein Eigen verkaufen und keine Leibzucht auflassen, da er mit ihr in der Gewere sitzt [Ldr. I 45 § 2]. Jungfrauen und unverheiratete Frauen verkaufen ihr Eigen ohne Erlaubnis ihres Vormunds, es sei denn, dieser ist Erbe daran [Ldr. I 45 § 2]. Wenn ein Mann eine Frau nimmt, nimmt er ihr ganzes Gut zu rechter Vormundschaft in seine Gewere [Ldr. I 31 § 2]. Wenn ein Mann stirbt, ist die Frau von seinem Recht frei und erhält wieder das Recht ihrer Geburt [Ldr. I 45 § 1]. Nach dem Tod des Mannes muss der nächste ebenbürtige Schwertmage der Frau ihr Vormund sein, nicht der des Mannes [Ldr. I 45 § 1].",
+      "ms": 748,
+      "zitatpruefung": {
+        "urteil": "ok",
+        "gueltig": [
+          "Ldr. I 45 § 2",
+          "Ldr. I 45 § 2",
+          "Ldr. I 31 § 2",
+          "Ldr. I 45 § 1",
+          "Ldr. I 45 § 1"
+        ],
+        "ungueltig": []
+      },
+      "kernTreffer": [
+        "Vormund"
+      ],
+      "zitiertErwartet": true,
+      "ablehnungKorrekt": true
+    },
+    {
+      "id": "cq-27",
+      "frage": "Welche Artikel verweisen auf Ldr. I 45?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-31",
+        "lr-i-41",
+        "lr-i-42"
+      ],
+      "konzepte": [],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 3 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 3 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 42 § 1",
+          "via": "suche"
+        }
+      ],
+      "treffer": 0.3333333333333333,
+      "ersterTrefferRang": 3,
+      "antwort": "Dazu enthält der Sachsenspiegel-Text hier keine Aussage.",
+      "ms": 269,
+      "zitatpruefung": {
+        "urteil": "ablehnung",
+        "gueltig": [],
+        "ungueltig": []
+      },
+      "kernTreffer": [],
+      "zitiertErwartet": false,
+      "ablehnungKorrekt": false
+    },
+    {
+      "id": "cq-28",
+      "frage": "Darf eine Witwe wieder heiraten?",
+      "negativ": true,
+      "erwartet": [],
+      "konzepte": [
+        "rolle:witwe"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 44 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 31 § 2",
+          "via": "querverweis von Ldr. I 45"
+        }
+      ],
+      "treffer": null,
+      "ersterTrefferRang": null,
+      "antwort": "Dazu enthält der Sachsenspiegel-Text hier keine Aussage.",
+      "ms": 271,
+      "zitatpruefung": {
+        "urteil": "ablehnung",
+        "gueltig": [],
+        "ungueltig": []
+      },
+      "kernTreffer": [],
+      "zitiertErwartet": null,
+      "ablehnungKorrekt": true
+    },
+    {
+      "id": "cq-29",
+      "frage": "Welche Strafe steht auf Diebstahl?",
+      "negativ": true,
+      "erwartet": [],
+      "konzepte": [],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 3 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        }
+      ],
+      "treffer": null,
+      "ersterTrefferRang": null,
+      "antwort": "Dazu enthält der Sachsenspiegel-Text hier keine Aussage.",
+      "ms": 274,
+      "zitatpruefung": {
+        "urteil": "ablehnung",
+        "gueltig": [],
+        "ungueltig": []
+      },
+      "kernTreffer": [],
+      "zitiertErwartet": null,
+      "ablehnungKorrekt": true
+    },
+    {
+      "id": "cq-30",
+      "frage": "Wie viel Morgengabe erhält eine Ehefrau?",
+      "negativ": true,
+      "erwartet": [],
+      "konzepte": [
+        "rolle:ehefrau"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 31 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 31 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 43 § 1",
+          "via": "querverweis von Ldr. I 45"
+        }
+      ],
+      "treffer": null,
+      "ersterTrefferRang": null,
+      "antwort": "Dazu enthält der Sachsenspiegel-Text hier keine Aussage.",
+      "ms": 260,
+      "zitatpruefung": {
+        "urteil": "ablehnung",
+        "gueltig": [],
+        "ungueltig": []
+      },
+      "kernTreffer": [],
+      "zitiertErwartet": null,
+      "ablehnungKorrekt": true
+    }
+  ]
+}
