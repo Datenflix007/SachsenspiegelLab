@@ -18,6 +18,8 @@ async function getJson(url) {
 
 export async function loadData() {
   const entries = await Promise.all(Object.entries(FILES).map(async ([k, url]) => [k, await getJson(url)]));
+  // Wissensgraph (optional): neue Felder für die Artikelansicht; fehlt er, bleibt alles wie bisher
+  const kg = await getJson("build/kg.json").catch(() => null);
   const raw = Object.fromEntries(entries);
 
   const articles = raw.articles.articles;
@@ -73,6 +75,7 @@ export async function loadData() {
     themes: raw.themes.themes,
     synonymGroups,
     projectAnnotations: raw.projectAnnotations.annotations || [],
+    kg: kg ? { articles: kg.articles, conceptById: new Map(kg.concepts.map((c) => [c.id, c])) } : null,
   };
 }
 

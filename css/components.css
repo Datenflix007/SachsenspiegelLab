@@ -467,3 +467,75 @@ dialog.modal .row { display: flex; gap: 8px; justify-content: flex-end; flex-wra
 .osent:hover, .osent.is-on { background: rgba(250, 204, 21, .26); cursor: pointer; }
 [data-theme="light"] .sent.is-on, [data-theme="light"] .sent:hover { background: rgba(250, 204, 21, .45); }
 .ov-svg .mk { mix-blend-mode: normal; fill: rgba(250, 204, 21, .55); stroke: #ca8a04; stroke-width: 2.5; }
+
+/* =========================================================
+   Wissensgraph: Artikelansicht, Fragen, Graph erkunden
+   ========================================================= */
+.badge--plain { color: var(--muted); }
+
+/* Artikelkopf: moderner Titel, Rollen, Begriffe */
+.kg-head { margin-top: 16px; padding: 14px 16px; border: 1px solid var(--line); border-left: 3px solid var(--accent-2); border-radius: var(--radius-s); background: var(--surface-2); display: grid; gap: 10px; }
+.kg-head__h { margin: 4px 0 2px; font-weight: 600; color: var(--heading); }
+.kg-head__desc { margin: 0; color: var(--text-2); font-size: .94rem; }
+.kg-head__chips { display: grid; gap: 6px; }
+.kg-head__chips .eyebrow { margin-right: 6px; }
+.kg-head .meta-source { margin: 0; }
+
+/* OCR-Hinweise und Rechtssätze je § */
+.kg-ocr, .kg-rs { margin-top: 10px; font-size: .86rem; }
+.kg-ocr summary, .kg-rs summary { cursor: pointer; color: var(--text-2); }
+.kg-ocr ul { margin: 6px 0; padding-left: 18px; display: grid; gap: 3px; }
+.kg-ocr code { font-family: var(--font-source); font-size: 1rem; }
+.rs-list { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 6px; }
+.rs { padding: 6px 8px; border-radius: var(--radius-s); background: var(--surface-3); line-height: 1.45; }
+.rs__mod { display: inline-block; min-width: 5.2em; padding: 0 6px; margin-right: 4px; border-radius: 6px; font-size: .74rem; font-weight: 700; text-align: center; border: 1px solid currentColor; }
+.rs__mod--darf { color: var(--ok); }
+.rs__mod--muss { color: var(--accent); }
+.rs__mod--darf_nicht { color: var(--bad); }
+.rs__mod--ist, .rs__mod--wird { color: var(--accent-2); }
+.rs__cond, .rs__exc { display: block; font-size: .84rem; color: var(--text-2); }
+.rs__exc { color: var(--warn); }
+.rs__wl { display: block; font-family: var(--font-source); font-size: .95rem; color: var(--muted); }
+.rs__cite { font-weight: 600; }
+.rs__role { font-size: .78rem; color: var(--muted); }
+
+/* Fragen */
+.ask-model__row { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; }
+.ask-model__row label { display: grid; gap: 4px; font-size: .84rem; color: var(--text-2); }
+.ask-model__row select { min-width: 280px; }
+.ask-semantic { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 10px; }
+.ask-progress { display: flex; gap: 10px; align-items: center; margin-top: 10px; font-size: .84rem; color: var(--text-2); }
+.ask-progress progress { flex: 0 0 240px; height: 10px; accent-color: var(--accent); }
+.ask-status { margin: 0 0 10px; }
+.ok-dot, .warn-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--ok); margin-right: 4px; }
+.warn-dot { background: var(--warn); }
+.ask-form { margin-top: 18px; }
+.ask-examples { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 10px 0 18px; }
+.ask-examples .chip { cursor: pointer; font: inherit; font-size: .82rem; }
+.ask-concepts { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.ask-answer { border-left: 3px solid var(--accent); }
+.ask-answer__text p { margin: 0 0 8px; line-height: 1.6; }
+.ask-answer__text.is-streaming::after { content: "▍"; color: var(--accent); }
+.ask-verdict { font-size: .86rem; font-weight: 600; margin-bottom: 8px; }
+.ask-verdict--ok { color: var(--ok); }
+.ask-verdict--warn { color: var(--warn); }
+.ask-verdict--bad { color: var(--bad); }
+.ask-verdict--neutral { color: var(--text-2); }
+.cite { font-weight: 600; white-space: nowrap; }
+.cite--bad { color: var(--bad); text-decoration: line-through; }
+.ask-evidence { display: grid; gap: 12px; }
+.ask-ev__head { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 6px; }
+.ask-ev__cite { font-weight: 700; }
+.ask-ev__title { color: var(--text-2); font-size: .9rem; }
+.ask-ev__trans { margin: 0 0 6px; }
+.ask-ev__orig { margin-top: 8px; padding: 8px 10px; border-radius: var(--radius-s); background: var(--source-bg); color: var(--source-text); font-size: .98rem; }
+
+/* Graph erkunden */
+.graph-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+.graph-list { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 18px; font-size: .92rem; }
+.graph-list li { break-inside: avoid; padding: 2px 0; }
+.graph-meta { display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; font-size: .9rem; }
+.graph-meta dt { color: var(--muted); }
+.graph-meta dd { margin: 0; }
+.graph-group { margin-top: 16px; }
+.btn[hidden], .chip[hidden], .kg-rs[hidden] { display: none !important; }
