@@ -1,0 +1,91 @@
+// Unit-Tests für die gemeinsamen Bausteine (node --test scripts/tests/)
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
+import N3 from "n3";
+import SHACLValidator from "rdf-validate-shacl";
+import { zitierform, parseZitat, pruefeZitate, extractZitate } from "../../js/kg/cite.js";
+import { applyHints, p } from "../kg/lib.mjs";
+import { tokens, detectConcepts, detectModality, buildConceptMatcher, conceptWeights, createRetriever, search, buildEvidence } from "../../js/kg/retrieve.js";
+import { buildStore } from "../kg/graph.mjs";
+
+test("Zitierform ↔ Zitat", () => {
+  assert.equal(zitierform("lr-i-45", 1), "Ldr. I 45 § 1");
+  assert.equal(zitierform("lr-iii-91"), "Ldr. III 91");
+  assert.equal(zitierform("lehnrecht-26", 2), "Lnr. 26 § 2");
+  assert.equal(zitierform("lr-prolog"), "Ldr. Vorr.");
+  assert.deepEqual(parseZitat("Ldr. I 45 § 1"), { articleId: "lr-i-45", section: 1 });
+  assert.deepEqual(parseZitat("Ldr I 45, §1"), { articleId: "lr-i-45", section: 1 });
+  assert.deepEqual(parseZitat("Ldr. II 63"), { articleId: "lr-ii-63", section: null });
+  assert.deepEqual(parseZitat("Lnr. 26 § 3"), { articleId: "lehnrecht-26", section: 3 });
+  assert.equal(parseZitat("Art. 45"), null);
+});
+
+test("Zitatprüfung: gültig, erfunden, Ablehnung, unbelegt", () => {
+  const belege = ["lr-i-45-s1", "lr-i-45-s2", "lr-i-41-s1"];
+  assert.equal(pruefeZitate("Der nächste Schwertmage ist Vormund [Ldr. I 45 § 1].", belege).urteil, "ok");
+  assert.equal(pruefeZitate("Siehe [Ldr. I 45 § 1; Ldr. I 41 § 1].", belege).urteil, "ok");
+  const erfunden = pruefeZitate("Die Witwe darf heiraten [Ldr. II 20 § 1].", belege);
+  assert.equal(erfunden.urteil, "verworfen");
+  assert.equal(erfunden.ungueltig[0].grund, "nicht im Belegpaket");
+  assert.equal(pruefeZitate("Ohne jedes Zitat behauptet.", belege).urteil, "verworfen");
+  assert.equal(pruefeZitate("Dazu enthält der Sachsenspiegel-Text hier keine Aussage.", belege).urteil, "ablehnung");
+  const teil = pruefeZitate("Belegt [Ldr. I 45 § 2].\n\nDieser zweite Absatz enthält eine längere Behauptung ohne jeden Beleg.", belege);
+  assert.equal(teil.urteil, "teilweise-unbelegt");
+  // Artikelzitat ohne § ist gültig, wenn ein § des Artikels im Belegpaket liegt
+  assert.equal(pruefeZitate("Vgl. [Ldr. I 45].", belege).urteil, "ok");
+  assert.equal(extractZitate("[Ldr. I 45 § 1] und [Unsinn]").length, 2);
+});
+
+test("OCR-Hinweise: nur korrigiert/apparat ändern den Text", () => {
+  const hints = [
+    { art: "korrigiert", ocr: "steift", lesung: "sterft" },
+    { art: "apparat", ocr: "(L 25 b) ", lesung: "" },
+    { art: "fussnote", ocr: "Sint si", lesung: null },
+    { art: "zeichen", ocr: "ü", lesung: null },
+  ];
+  assert.equal(applyHints("Swen he steift, (L 25 b) Sint si uoremünde", hints), "Swen he sterft, Sint si uoremünde");
+});
+
+test("Konzepte und Modalität erkennen", async () => {
+  const kg = JSON.parse(await readFile(p("build/kg.json"), "utf8"));
+  const m = buildConceptMatcher(kg.concepts);
+  assert.deepEqual(detectConcepts(m, "Wer ist Vormund einer Witwe?").sort(), ["rolle:vormund", "rolle:witwe"]);
+  assert.ok(detectConcepts(m, "Was darf eine Ehefrau ohne Zustimmung ihres Mannes nicht tun?").includes("rolle:ehefrau"));
+  assert.ok(!detectConcepts(m, "Müssen Frauen vor Gericht einen Vormund haben?").includes("rolle:richter"), "„Gericht“ darf nicht den Richter auslösen");
+  // Oberbegriffe erben Gewicht: Regeln für Frauen gelten auch für Witwen
+  const w = conceptWeights(m, ["rolle:witwe"]);
+  assert.ok(w.get("rolle:unverheiratete-frau") > 0 && w.get("rolle:frau") > 0);
+  assert.equal(detectModality("Was darf eine Ehefrau ohne Zustimmung ihres Mannes nicht tun?"), "darf_nicht");
+  assert.equal(detectModality("Müssen Frauen einen Vormund haben?"), "muss");
+  assert.equal(detectModality("Darf eine Jungfrau ihr Eigen verkaufen?"), "darf");
+  assert.deepEqual(tokens("Vormundes Witwen"), ["vormund", "witw"]);
+});
+
+test("Suche ohne Embedding findet die Kernstelle (lexikal + Graph)", async () => {
+  const kg = JSON.parse(await readFile(p("build/kg.json"), "utf8"));
+  const idx = JSON.parse(await readFile(p("build/search-index.json"), "utf8"));
+  const R = createRetriever({ chunks: idx.chunks, concepts: kg.concepts, articles: kg.articles });
+  const res = search(R, "Wer ist Vormund einer Witwe?", null);
+  const ev = buildEvidence(R, res);
+  assert.ok(ev.some((b) => b.sectionId === "lr-i-45-s1"), "Ldr. I 45 § 1 muss unter den Belegen sein");
+  assert.ok(ev.every((b) => b.text.startsWith(`[${b.zitierform}]`)), "jeder Beleg beginnt mit seiner Zitierform");
+  assert.ok(ev.reduce((s, b) => s + b.text.length, 0) <= 7600);
+});
+
+test("SHACL erkennt einen Rechtssatz ohne Adressat", async () => {
+  const { store } = await buildStore({ withOntology: false });
+  const SSP = "https://datenflix007.github.io/SachsenspiegelLab/ontology#";
+  const rs = store.getSubjects(N3.DataFactory.namedNode("http://www.w3.org/1999/02/22-rdf-syntax-ns#type"), N3.DataFactory.namedNode(SSP + "Rechtssatz"), null)[0];
+  for (const q of store.getQuads(rs, N3.DataFactory.namedNode(SSP + "adressat"), null, null)) store.removeQuad(q);
+  const shapes = new N3.Store(new N3.Parser().parse(await readFile(p("data/shapes.ttl"), "utf8")));
+  const report = await new SHACLValidator(shapes).validate(store);
+  assert.equal(report.conforms, false);
+  assert.ok(report.results.some((r) => r.path?.value === SSP + "adressat"));
+});
+
+test("Jeder Rechtssatz ist am Originaltext verankert", async () => {
+  const kg = JSON.parse(await readFile(p("build/kg.json"), "utf8"));
+  for (const a of Object.values(kg.articles))
+    for (const par of a.paragraphen) for (const r of par.rechtssaetze) assert.ok(par.text_original.text.includes(r.wortlaut), `${r.id}: Wortlaut fehlt im Text`);
+});

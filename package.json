@@ -13,7 +13,7 @@
     "build:data": "node scripts/build-data.mjs",
     "build:kg": "node scripts/kg/build.mjs",
     "cq": "node scripts/kg/run-cq.mjs",
-    "test": "node --test scripts/tests/",
+    "test": "node --test scripts/tests/*.test.mjs",
     "build": "npm run validate && npm run build:data && npm run build:kg && npm run cq",
     "check": "npm run validate && npm run build:kg -- --check && npm run cq && npm test"
   },
