@@ -1,0 +1,375 @@
+{
+  "@context": "../context.jsonld",
+  "id": "lr-i-42",
+  "typ": "Artikel",
+  "buch": "lr-i",
+  "artikel": 42,
+  "zitierform": "Ldr. I 42",
+  "status": "ki-entwurf",
+  "ueberschrift_original": null,
+  "titel_modern": {
+    "text": "Mündigkeit, Altersvormundschaft und Vormundschaft des jungen Ehemanns",
+    "provenienz": "ki-entwurf"
+  },
+  "beschreibung_modern": {
+    "text": "Ein Mann kann vor und nach seinen Tagen einen Vormund haben, muss es aber nicht. Mit einundzwanzig Jahren kommt er zu seinen Tagen, mit sechzig ist er darüber hinaus; ein Altersvormund mindert weder Buße noch Wergeld. Ist das Alter unbekannt, entscheidet die Körperbehaarung. Kommt ein Kind zu seinen Jahren, kann es Vormund seiner Frau sein.",
+    "provenienz": "ki-entwurf"
+  },
+  "begriffe": {
+    "ids": [
+      "begriff:muendigkeit",
+      "begriff:vormundschaft",
+      "begriff:busse-wergeld",
+      "begriff:zweikampf",
+      "begriff:klage"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "rollen": {
+    "ids": [
+      "rolle:mann",
+      "rolle:kind",
+      "rolle:vormund",
+      "rolle:ehefrau",
+      "rolle:muendel"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "querverweise": [
+    {
+      "ziel": "lr-i-45",
+      "art": "inhaltlich",
+      "grund": "Ehemann als Vormund der Ehefrau",
+      "provenienz": "ki-entwurf"
+    }
+  ],
+  "paragraphen": [
+    {
+      "id": "lr-i-42-s1",
+      "typ": "Paragraph",
+      "nr": 1,
+      "zitierform": "Ldr. I 42 § 1",
+      "kapitel_oldenburg": {
+        "text": "XVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XVII"
+      },
+      "luebben": {
+        "seite": "26",
+        "zeile": 16,
+        "bis_seite": "26",
+        "bis_zeile": 27,
+        "blatt": 58,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n57/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          35
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Er sinen daghen unde na sinen daghen mot de man wol uoremünden hebben, of lies bedarf, vnde wol unberen, of be wil. Swe sines uoremünden to haut nicht ne heuet, de sal ene bringhen to den nesten daghe, de vt gheleghet wirt uan gberiebtes balue vmmc sine claghe. Ouer en unde twintigh iar po is de man to sinen daghen comen. Ouer sestieh iar so is he bouen sine daghe comen \\, alse he uoremünden hebben sal, oft he wil, vnde ne krenket darmede sine bo/e nicht noch sin wevegelt. Swelikes alder men nicht ne wet, heuet he har an barde unde dar nedene unde under ieweder arme, so sal men weten, dat he to sinen daghen ghecomen is.",
+      "text_original": {
+        "text": "Er sinen daghen unde na sinen daghen mot de man wol uoremünden hebben, of hes bedarf, vnde wol unberen, of he wil. Swe sines uoremünden to hant nicht ne heuet, de sal ene bringhen to den nesten daghe, de vt gheleghet wirt uan gherichtes halue vmme sine claghe. Ouer en unde twintigh iar so is de man to sinen daghen comen. Ouer sestich iar so is he bouen sine daghe comen, alse he uoremünden hebben sal, oft he wil, vnde ne krenket darmede sine böte nicht noch sin weregelt. Swelikes alder men nicht ne wet, heuet he har an barde unde dar nedene unde under ieweder arme, so sal men weten, dat he to sinen daghen ghecomen is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "of lies bedarf",
+          "lesung": "of hes bedarf",
+          "beleg_druck": "Druckbild Lübben S. 26",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "of be wil",
+          "lesung": "of he wil",
+          "beleg_druck": "Druckbild Lübben S. 26",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "to haut",
+          "lesung": "to hant",
+          "beleg_druck": "Druckbild Lübben S. 26",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "gberiebtes balue",
+          "lesung": "gherichtes halue",
+          "beleg_druck": "Druckbild Lübben S. 26",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "vmmc",
+          "lesung": "vmme",
+          "beleg_druck": "Druckbild Lübben S. 26",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "iar po is",
+          "lesung": "iar so is",
+          "beleg_druck": "Druckbild Lübben S. 26",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "sestieh",
+          "lesung": "sestich",
+          "beleg_druck": "Druckbild Lübben S. 26",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "comen \\, alse",
+          "lesung": "comen, alse",
+          "beleg_druck": "Druckbild Lübben S. 26",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "bo/e",
+          "lesung": "böte",
+          "beleg_druck": "Druckbild Lübben S. 26",
+          "hinweis": "t kursiv (Lübbens Besserung); Fn. 5: Hs. böde",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "wevegelt",
+          "lesung": "weregelt",
+          "beleg_druck": "Druckbild Lübben S. 26",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Vor Erreichen seiner Tage und danach darf ein Mann einen Vormund haben, wenn er einen braucht, und darf auch darauf verzichten, wenn er will. Wer seinen Vormund nicht zur Hand hat, soll ihn zum nächsten Termin mitbringen, den das Gericht für seine Klage ansetzt. Mit einundzwanzig Jahren ist der Mann zu seinen Tagen gekommen. Mit sechzig Jahren ist er über seine Tage hinaus, so dass er einen Vormund haben darf, wenn er will; dadurch mindert er weder seine Buße noch sein Wergeld. Kennt man das Alter eines Menschen nicht, so soll man, wenn er Haare am Bart, an der Scham und unter jedem Arm hat, davon ausgehen, dass er zu seinen Tagen gekommen ist.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-42-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Vor und nach seinen Tagen darf ein Mann einen Vormund haben, wenn er ihn braucht, und darauf verzichten, wenn er will.",
+          "adressat": "rolle:mann",
+          "modalitaet": "darf",
+          "handlung": "einen Vormund haben oder darauf verzichten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "vor Erreichen oder nach Überschreiten seiner Tage",
+          "ausnahme": null,
+          "wortlaut": "Er sinen daghen unde na sinen daghen mot de man wol uoremünden hebben, of hes bedarf, vnde wol unberen, of he wil",
+          "beleg": "lr-i-42 § 1",
+          "begriffe": [
+            "begriff:vormundschaft",
+            "begriff:muendigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-42-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wer seinen Vormund nicht zur Hand hat, soll ihn zum nächsten Termin mitbringen, den das Gericht für seine Klage ansetzt.",
+          "adressat": "rolle:mann",
+          "modalitaet": "muss",
+          "handlung": "den Vormund zum nächsten Gerichtstermin mitbringen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er seinen Vormund nicht zur Hand hat",
+          "ausnahme": null,
+          "wortlaut": "Swe sines uoremünden to hant nicht ne heuet, de sal ene bringhen to den nesten daghe",
+          "beleg": "lr-i-42 § 1",
+          "begriffe": [
+            "begriff:klage",
+            "begriff:vormundschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-42-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Mit über einundzwanzig Jahren ist der Mann zu seinen Tagen gekommen.",
+          "adressat": "rolle:mann",
+          "modalitaet": "wird",
+          "handlung": "mit einundzwanzig Jahren mündig",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ouer en unde twintigh iar so is de man to sinen daghen comen",
+          "beleg": "lr-i-42 § 1",
+          "begriffe": [
+            "begriff:muendigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-42-s1-r4",
+          "typ": "Rechtssatz",
+          "satz": "Mit über sechzig Jahren ist der Mann über seine Tage hinaus und darf einen Vormund haben, ohne dadurch seine Buße oder sein Wergeld zu mindern.",
+          "adressat": "rolle:mann",
+          "modalitaet": "darf",
+          "handlung": "über sechzig Jahren einen Vormund haben, ohne Buße und Wergeld zu mindern",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "über sechzig Jahre alt",
+          "ausnahme": null,
+          "wortlaut": "Ouer sestich iar so is he bouen sine daghe comen",
+          "beleg": "lr-i-42 § 1",
+          "begriffe": [
+            "begriff:muendigkeit",
+            "begriff:busse-wergeld",
+            "begriff:vormundschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-42-s1-r5",
+          "typ": "Rechtssatz",
+          "satz": "Ist das Alter unbekannt, gilt als mündig, wer Haare am Bart, an der Scham und unter jedem Arm hat.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "bei Körperbehaarung als mündig angesehen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn sein Alter unbekannt ist",
+          "ausnahme": null,
+          "wortlaut": "Swelikes alder men nicht ne wet, heuet he har an barde",
+          "beleg": "lr-i-42 § 1",
+          "begriffe": [
+            "begriff:muendigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    },
+    {
+      "id": "lr-i-42-s2",
+      "typ": "Paragraph",
+      "nr": 2,
+      "zitierform": "Ldr. I 42 § 2",
+      "kapitel_oldenburg": {
+        "text": "XVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "26",
+        "zeile": 27,
+        "bis_seite": "26",
+        "bis_zeile": 31,
+        "blatt": 58,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n57/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          35
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Swen dat kint to sinen iaren cumpt, so mot it wol sines wiues voremunt sin vnde dar to wes he sal, ofte he wil, unde dan to campe wart, alne si it binnen sinen daghen; wente alse he sie süluen mot uorstan, also mot be sine mündelin uorstan.",
+      "text_original": {
+        "text": "Swen dat kint to sinen iaren cumpt, so mot it wol sines wiues voremunt sin vnde dar to wes he sal, ofte he wil, unde dan to campe wart, alne si it binnen sinen daghen; wente alse he sic süluen mot uorstan, also mot he sine mündelin uorstan.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "sie süluen",
+          "lesung": "sic süluen",
+          "beleg_druck": "Druckbild Lübben S. 26",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "mot be sine",
+          "lesung": "mot he sine",
+          "beleg_druck": "Druckbild Lübben S. 26",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "fussnote",
+          "ocr": "sines wiues",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 26",
+          "hinweis": "„wiues“ kursiv; Lübben Fn. 6: fehlt Hs.",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "fussnote",
+          "ocr": "alne si it",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 26",
+          "hinweis": "Lübben Fn. 7: Das ‚ne‘ ist vom Corrector über der Linie neben ‚al‘ geschrieben",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Wenn das Kind zu seinen Jahren kommt, darf es Vormund seiner Frau sein und auch über das, was es betreuen soll, wenn es will, und dann auch im Kampf, auch wenn es seine vollen Tage noch nicht erreicht hat; denn so wie es sich selbst vertreten darf, so darf es auch seine Mündel vertreten.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Die Wendung „vnde dar to wes he sal“ ist unsicher übertragen; „wiues“ fehlt laut Lübben in der Hs."
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-42-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Kommt das Kind zu seinen Jahren, darf es Vormund seiner Frau sein und, wenn es will, auch im Zweikampf auftreten, selbst wenn es seine Tage noch nicht erreicht hat; denn wer sich selbst vertreten kann, kann auch seine Mündel vertreten.",
+          "adressat": "rolle:kind",
+          "modalitaet": "darf",
+          "handlung": "Vormund seiner Frau und seiner Mündel sein, auch im Kampf",
+          "objekt": null,
+          "objekt_rolle": "rolle:ehefrau",
+          "bedingung": "sobald es zu seinen Jahren kommt (auch vor seinen vollen Tagen)",
+          "ausnahme": null,
+          "wortlaut": "Swen dat kint to sinen iaren cumpt, so mot it wol sines wiues voremunt sin",
+          "beleg": "lr-i-42 § 2",
+          "begriffe": [
+            "begriff:vormundschaft",
+            "begriff:muendigkeit",
+            "begriff:zweikampf"
+          ],
+          "provenienz": "ki-entwurf",
+          "hinweis": "„wiues“ ist bei Lübben kursiv (fehlt in der Hs.); „vnde dar to wes he sal“ ist in der Übertragung unsicher."
+        }
+      ]
+    }
+  ]
+}

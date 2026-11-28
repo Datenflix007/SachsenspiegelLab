@@ -1,0 +1,375 @@
+{
+  "@context": "../context.jsonld",
+  "id": "lr-i-45",
+  "typ": "Artikel",
+  "buch": "lr-i",
+  "artikel": 45,
+  "zitierform": "Ldr. I 45",
+  "status": "ki-entwurf",
+  "ueberschrift_original": null,
+  "titel_modern": {
+    "text": "Vormundschaft des Ehemanns über die Frau, Rückfall der Witwe in das Recht ihrer Geburt und Verfügungsverbote der Ehefrau",
+    "provenienz": "ki-entwurf"
+  },
+  "beschreibung_modern": {
+    "text": "Der Ehemann ist Vormund seiner Frau, auch wenn er ihr nicht ebenbürtig ist; sie tritt mit der Ehe in sein Recht. Stirbt er, fällt sie in das Recht ihrer Geburt zurück, und ihr Vormund wird ihr nächster ebenbürtiger Schwertmage, nicht der des Mannes. Ohne Erlaubnis des Mannes kann die Ehefrau kein Gut weggeben, kein Eigen verkaufen und keine Leibzucht auflassen; Jungfrauen und unverheiratete Frauen dürfen ihr Eigen dagegen ohne ihren Vormund verkaufen.",
+    "provenienz": "ki-entwurf"
+  },
+  "begriffe": {
+    "ids": [
+      "begriff:vormundschaft",
+      "begriff:ebenbuertigkeit",
+      "begriff:geburtsrecht",
+      "begriff:gewere",
+      "begriff:verfuegung",
+      "begriff:eigen",
+      "begriff:leibzucht"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "rollen": {
+    "ids": [
+      "rolle:ehemann",
+      "rolle:ehefrau",
+      "rolle:witwe",
+      "rolle:schwertmage",
+      "rolle:vormund",
+      "rolle:maget",
+      "rolle:unverheiratete-frau",
+      "rolle:erbe"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "querverweise": [
+    {
+      "ziel": "lr-i-31",
+      "art": "inhaltlich",
+      "grund": "Gewere des Mannes am Gut der Frau",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-43",
+      "art": "inhaltlich",
+      "grund": "Ebenbürtiger Schwertmage als Vormund der Frau",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-41",
+      "art": "inhaltlich",
+      "grund": "Schutz der Witwe gegen den Vormund",
+      "provenienz": "ki-entwurf"
+    }
+  ],
+  "paragraphen": [
+    {
+      "id": "lr-i-45-s1",
+      "typ": "Paragraph",
+      "nr": 1,
+      "zitierform": "Ldr. I 45 § 1",
+      "kapitel_oldenburg": {
+        "text": "XXI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "27",
+        "zeile": 7,
+        "bis_seite": "27",
+        "bis_zeile": 12,
+        "blatt": 61,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n60/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          36
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Alne si en man sinen wiue nicht euenborclich, he is doch ere uoremunde unde se is sin ghenotinne unde tred in sin recht, alse se an sin bedde gat. Swen auer he steift, so is se ledich uan sinen rechte unde bebalt recht na erer bort; dor dat mot ir uoremunde sin ere neste euenbordigbe swertmacb, unde nicht eres mannes.",
+      "text_original": {
+        "text": "Alne si en man sinen wiue nicht euenbordich, he is doch ere uoremunde unde se is sin ghenotinne unde tred in sin recht, alse se an sin bedde gat. Swen auer he sterft, so is se ledich uan sinen rechte unde behalt recht na erer bort; dor dat mot ir uoremunde sin ere neste euenbordighe swertmach, unde nicht eres mannes.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "euenborclich",
+          "lesung": "euenbordich",
+          "beleg_druck": "Druckbild Lübben S. 27",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "steift",
+          "lesung": "sterft",
+          "beleg_druck": "Druckbild Lübben S. 27",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "bebalt",
+          "lesung": "behalt",
+          "beleg_druck": "Druckbild Lübben S. 27",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "euenbordigbe",
+          "lesung": "euenbordighe",
+          "beleg_druck": "Druckbild Lübben S. 27",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "swertmacb",
+          "lesung": "swertmach",
+          "beleg_druck": "Druckbild Lübben S. 27",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Auch wenn ein Mann seiner Frau nicht ebenbürtig ist, ist er doch ihr Vormund, und sie ist seine Standesgenossin und tritt in sein Recht ein, sobald sie in sein Bett geht. Wenn er aber stirbt, ist sie von seinem Recht frei und erhält wieder das Recht ihrer Geburt; deshalb muss ihr Vormund ihr nächster ebenbürtiger Schwertmage sein und nicht der ihres Mannes.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-45-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Auch wenn ein Mann seiner Frau nicht ebenbürtig ist, ist er doch ihr Vormund.",
+          "adressat": "rolle:ehemann",
+          "modalitaet": "ist",
+          "handlung": "Vormund seiner Ehefrau, auch wenn er ihr nicht ebenbürtig ist",
+          "objekt": null,
+          "objekt_rolle": "rolle:ehefrau",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Alne si en man sinen wiue nicht euenbordich, he is doch ere uoremunde",
+          "beleg": "lr-i-45 § 1",
+          "begriffe": [
+            "begriff:vormundschaft",
+            "begriff:ebenbuertigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-45-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Die Frau wird mit der Ehe Standesgenossin ihres Mannes und tritt in sein Recht, sobald sie in sein Bett geht.",
+          "adressat": "rolle:ehefrau",
+          "modalitaet": "wird",
+          "handlung": "Standesgenossin des Mannes und tritt in sein Recht",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "sobald sie in sein Bett geht (Vollzug der Ehe)",
+          "ausnahme": null,
+          "wortlaut": "se is sin ghenotinne unde tred in sin recht, alse se an sin bedde gat",
+          "beleg": "lr-i-45 § 1",
+          "begriffe": [
+            "begriff:geburtsrecht",
+            "begriff:ebenbuertigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-45-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Stirbt der Mann, ist die Frau von seinem Recht frei und behält das Recht ihrer Geburt.",
+          "adressat": "rolle:witwe",
+          "modalitaet": "wird",
+          "handlung": "frei vom Recht des Mannes und behält das Recht ihrer Geburt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "nach dem Tod des Ehemanns",
+          "ausnahme": null,
+          "wortlaut": "Swen auer he sterft, so is se ledich uan sinen rechte unde behalt recht na erer bort",
+          "beleg": "lr-i-45 § 1",
+          "begriffe": [
+            "begriff:geburtsrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-45-s1-r4",
+          "typ": "Rechtssatz",
+          "satz": "Nach dem Tod des Mannes muss der nächste ebenbürtige Schwertmage der Frau ihr Vormund sein, nicht der Schwertmage des Mannes.",
+          "adressat": "rolle:schwertmage",
+          "modalitaet": "muss",
+          "handlung": "Vormund der Witwe sein (der nächste ebenbürtige Schwertmage der Frau)",
+          "objekt": null,
+          "objekt_rolle": "rolle:witwe",
+          "bedingung": "nach dem Tod des Ehemanns; der nächste und ebenbürtige Schwertmage der Frau",
+          "ausnahme": "nicht der Schwertmage des Mannes",
+          "wortlaut": "dor dat mot ir uoremunde sin ere neste euenbordighe swertmach, unde nicht eres mannes",
+          "beleg": "lr-i-45 § 1",
+          "begriffe": [
+            "begriff:vormundschaft",
+            "begriff:ebenbuertigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    },
+    {
+      "id": "lr-i-45-s2",
+      "typ": "Paragraph",
+      "nr": 2,
+      "zitierform": "Ldr. I 45 § 2",
+      "kapitel_oldenburg": {
+        "text": "XXII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "27",
+        "zeile": 12,
+        "bis_seite": "27",
+        "bis_zeile": 16,
+        "blatt": 61,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n60/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          36
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "En wif ne mach oc ane eres mannes ghelof nicht eres gödes uergheuen noch eghen uercopen noch liftucht uplaten, clor dat he mit ir in der were sit. Meghede auer unde vnghemannede wif uercopet er eghen ane eres voremundes ghelof, he ne si dar erue to.",
+      "text_original": {
+        "text": "En wif ne mach oc ane eres mannes ghelof nicht eres gödes uergheuen noch eghen uercopen noch liftucht uplaten, dor dat he mit ir in der were sit. Meghede auer unde vnghemannede wif uercopet er eghen ane eres voremundes ghelof, he ne si dar erue to.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "clor",
+          "lesung": "dor",
+          "beleg_druck": "Druckbild Lübben S. 27",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Eine Frau kann auch ohne Erlaubnis ihres Mannes nichts von ihrem Gut weggeben, kein Eigen verkaufen und keine Leibzucht auflassen, weil er mit ihr in der Gewere sitzt. Jungfrauen und unverheiratete Frauen dagegen verkaufen ihr Eigen ohne Erlaubnis ihres Vormunds, es sei denn, er ist Erbe daran.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-45-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Eine Ehefrau kann ohne Erlaubnis ihres Mannes nichts von ihrem Gut weggeben.",
+          "adressat": "rolle:ehefrau",
+          "modalitaet": "darf_nicht",
+          "handlung": "ohne Erlaubnis des Mannes ihr Gut weggeben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "mit Erlaubnis des Mannes",
+          "wortlaut": "En wif ne mach oc ane eres mannes ghelof nicht eres gödes uergheuen",
+          "beleg": "lr-i-45 § 2",
+          "begriffe": [
+            "begriff:verfuegung",
+            "begriff:gewere"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-45-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Eine Ehefrau kann ohne Erlaubnis ihres Mannes kein Eigen verkaufen.",
+          "adressat": "rolle:ehefrau",
+          "modalitaet": "darf_nicht",
+          "handlung": "ohne Erlaubnis des Mannes Eigen verkaufen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "mit Erlaubnis des Mannes",
+          "wortlaut": "noch eghen uercopen",
+          "beleg": "lr-i-45 § 2",
+          "begriffe": [
+            "begriff:verfuegung",
+            "begriff:eigen"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-45-s2-r3",
+          "typ": "Rechtssatz",
+          "satz": "Eine Ehefrau kann ohne Erlaubnis ihres Mannes keine Leibzucht auflassen, weil er mit ihr in der Gewere sitzt.",
+          "adressat": "rolle:ehefrau",
+          "modalitaet": "darf_nicht",
+          "handlung": "ohne Erlaubnis des Mannes Leibzucht auflassen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "mit Erlaubnis des Mannes",
+          "wortlaut": "noch liftucht uplaten, dor dat he mit ir in der were sit",
+          "beleg": "lr-i-45 § 2",
+          "begriffe": [
+            "begriff:verfuegung",
+            "begriff:leibzucht",
+            "begriff:gewere"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-45-s2-r4",
+          "typ": "Rechtssatz",
+          "satz": "Jungfrauen und unverheiratete Frauen verkaufen ihr Eigen ohne Erlaubnis ihres Vormunds, außer wenn dieser Erbe daran ist.",
+          "adressat": "rolle:unverheiratete-frau",
+          "modalitaet": "darf",
+          "handlung": "ihr Eigen ohne Erlaubnis des Vormunds verkaufen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "nicht, wenn der Vormund Erbe an dem Eigen ist",
+          "wortlaut": "Meghede auer unde vnghemannede wif uercopet er eghen ane eres voremundes ghelof",
+          "beleg": "lr-i-45 § 2",
+          "begriffe": [
+            "begriff:verfuegung",
+            "begriff:eigen",
+            "begriff:vormundschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-45-s2-r5",
+          "typ": "Rechtssatz",
+          "satz": "Ist der Vormund Erbe am Eigen, braucht die unverheiratete Frau für den Verkauf seine Erlaubnis.",
+          "adressat": "rolle:vormund",
+          "modalitaet": "darf",
+          "handlung": "dem Verkauf des Eigens widersprechen, wenn er Erbe daran ist",
+          "objekt": null,
+          "objekt_rolle": "rolle:unverheiratete-frau",
+          "bedingung": "wenn er Erbe an dem Eigen ist",
+          "ausnahme": null,
+          "wortlaut": "he ne si dar erue to",
+          "beleg": "lr-i-45 § 2",
+          "begriffe": [
+            "begriff:verfuegung",
+            "begriff:eigen",
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf",
+          "hinweis": "Als Umkehrschluss aus der Ausnahme formuliert."
+        }
+      ]
+    }
+  ]
+}

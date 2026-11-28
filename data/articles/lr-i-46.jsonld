@@ -1,0 +1,160 @@
+{
+  "@context": "../context.jsonld",
+  "id": "lr-i-46",
+  "typ": "Artikel",
+  "buch": "lr-i",
+  "artikel": 46,
+  "zitierform": "Ldr. I 46",
+  "status": "ki-entwurf",
+  "ueberschrift_original": null,
+  "titel_modern": {
+    "text": "Vormundzwang für Jungfrauen und Frauen in jeder Klage",
+    "provenienz": "ki-entwurf"
+  },
+  "beschreibung_modern": {
+    "text": "Jungfrauen und Frauen müssen in jeder Klage einen Vormund haben. Begründet wird das damit, dass man sie dessen, was sie vor Gericht sagen oder tun, nicht überführen kann.",
+    "provenienz": "ki-entwurf"
+  },
+  "begriffe": {
+    "ids": [
+      "begriff:vormundschaft",
+      "begriff:klage"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "rollen": {
+    "ids": [
+      "rolle:maget",
+      "rolle:frau",
+      "rolle:vormund"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "querverweise": [
+    {
+      "ziel": "lr-i-43",
+      "art": "inhaltlich",
+      "grund": "Wer Frauen vor Gericht als Vormund dient",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-47",
+      "art": "inhaltlich",
+      "grund": "Was die Frau trotz Vormund selbst tun muss (Eid)",
+      "provenienz": "ki-entwurf"
+    }
+  ],
+  "paragraphen": [
+    {
+      "id": "lr-i-46-s1",
+      "typ": "Paragraph",
+      "nr": 1,
+      "zitierform": "Ldr. I 46 § 1",
+      "kapitel_oldenburg": {
+        "text": "XXIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "27",
+        "zeile": 17,
+        "bis_seite": "27",
+        "bis_zeile": 19,
+        "blatt": 61,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n60/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          36
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Magbet unde wif moten uoremünden hebben an iewelker clagbe, wenten men se nicht uertughen (L 25 b) mach, des se uor richte spreket eder dot.",
+      "text_original": {
+        "text": "Maghet unde wif moten uoremünden hebben an iewelker claghe, wenten men se nicht uertughen mach, des se uor richte spreket eder dot.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "Magbet",
+          "lesung": "Maghet",
+          "beleg_druck": "Druckbild Lübben S. 27",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "clagbe",
+          "lesung": "claghe",
+          "beleg_druck": "Druckbild Lübben S. 27",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "apparat",
+          "ocr": "(L 25 b) ",
+          "lesung": "",
+          "beleg_druck": "Druckbild Lübben S. 27",
+          "hinweis": "Blattangabe der Oldenburger Hs. (f. 25b) im Druck, nicht Teil des Wortlauts",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Jungfrauen und Frauen müssen in jeder Klage Vormünder haben, weil man sie dessen, was sie vor Gericht sagen oder tun, nicht überführen kann.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-46-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Jungfrauen und Frauen müssen in jeder Klage Vormünder haben, weil man sie dessen, was sie vor Gericht sagen oder tun, nicht überführen kann.",
+          "adressat": "rolle:frau",
+          "modalitaet": "muss",
+          "handlung": "in jeder Klage einen Vormund haben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Maghet unde wif moten uoremünden hebben an iewelker claghe",
+          "beleg": "lr-i-46 § 1",
+          "begriffe": [
+            "begriff:vormundschaft",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-46-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Auch eine Jungfrau muss in jeder Klage einen Vormund haben.",
+          "adressat": "rolle:maget",
+          "modalitaet": "muss",
+          "handlung": "in jeder Klage einen Vormund haben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Maghet unde wif moten uoremünden hebben an iewelker claghe",
+          "beleg": "lr-i-46 § 1",
+          "begriffe": [
+            "begriff:vormundschaft",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    }
+  ]
+}

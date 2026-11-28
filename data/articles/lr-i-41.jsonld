@@ -1,0 +1,283 @@
+{
+  "@context": "../context.jsonld",
+  "id": "lr-i-41",
+  "typ": "Artikel",
+  "buch": "lr-i",
+  "artikel": 41,
+  "zitierform": "Ldr. I 41",
+  "status": "ki-entwurf",
+  "ueberschrift_original": null,
+  "titel_modern": {
+    "text": "Klage der Jungfrau oder Witwe gegen den ungetreuen Vormund und dessen Absetzung",
+    "provenienz": "ki-entwurf"
+  },
+  "beschreibung_modern": {
+    "text": "Verdrängt ein Vormund eine Jungfrau oder Witwe aus ihrem Eigen, Lehen oder ihrer Leibzucht, kann sie gegen ihn klagen. Erscheint er nach Ladung zu drei Gerichtstagen nicht, wird ihm jede Vormundschaft abgesprochen („balemünden“). Dann wird der Richter Vormund der Frau und setzt sie wieder in ihr Gut ein.",
+    "provenienz": "ki-entwurf"
+  },
+  "begriffe": {
+    "ids": [
+      "begriff:vormundschaft",
+      "begriff:balemuenden",
+      "begriff:klage",
+      "begriff:ladung",
+      "begriff:eigen",
+      "begriff:lehen",
+      "begriff:leibzucht",
+      "begriff:gewere"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "rollen": {
+    "ids": [
+      "rolle:maget",
+      "rolle:witwe",
+      "rolle:vormund",
+      "rolle:richter"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "querverweise": [
+    {
+      "ziel": "lr-i-44",
+      "art": "parallel",
+      "grund": "Klage der Jungfrau oder Witwe gegen den eigenen Vormund; gerichtlicher Vormund für diese Klage",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-45",
+      "art": "inhaltlich",
+      "grund": "Wer Vormund der Witwe ist",
+      "provenienz": "ki-entwurf"
+    }
+  ],
+  "paragraphen": [
+    {
+      "id": "lr-i-41-s1",
+      "typ": "Paragraph",
+      "nr": 1,
+      "zitierform": "Ldr. I 41 § 1",
+      "kapitel_oldenburg": {
+        "text": "XV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "26",
+        "zeile": 8,
+        "bis_seite": "26",
+        "bis_zeile": 15,
+        "blatt": 58,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n57/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          34,
+          35
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Claghet magbet eder Avedcwe to lantrechte oner eren noreinünde, dat lie se initvveldeghe ebenes eder lencs eder liftuebt unde wirt he dor dat uore ladet to dren dinghen vnde ne cumpt he nicht uore des dridden daghes rechtes to pleghende, men sal ene balemünden, dat is, men sal ene verdelen alle uoremuntsebap. Sint si de richtere der urowen uoremunt unde weldegbe se uan riehtes baluen eres gödes, des se entweldighed 1 was.",
+      "text_original": {
+        "text": "Claghet maghet eder wedewe to lantrechte ouer eren uoremünde, dat he se untweldeghe egenes eder lenes eder liftucht unde wirt he dor dat uore ladet to dren dinghen vnde ne cumpt he nicht uore des dridden daghes rechtes to pleghende, men sal ene balemünden, dat is, men sal ene verdelen alle uoremuntschap. Sint si de richtere der urowen uoremunt unde weldeghe se uan richtes haluen eres gödes, des se entweldighet was.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "Avedcwe",
+          "lesung": "wedewe",
+          "beleg_druck": "Druckbild Lübben S. 26",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "magbet",
+          "lesung": "maghet",
+          "beleg_druck": "Druckbild Lübben S. 26",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "oner eren noreinünde",
+          "lesung": "ouer eren uoremünde",
+          "beleg_druck": "Druckbild Lübben S. 26",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "dat lie se initvveldeghe ebenes eder lencs eder liftuebt",
+          "lesung": "dat he se untweldeghe egenes eder lenes eder liftucht",
+          "beleg_druck": "Druckbild Lübben S. 26",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "uoremuntsebap",
+          "lesung": "uoremuntschap",
+          "beleg_druck": "Druckbild Lübben S. 26",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "weldegbe",
+          "lesung": "weldeghe",
+          "beleg_druck": "Druckbild Lübben S. 26",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "riehtes baluen",
+          "lesung": "richtes haluen",
+          "beleg_druck": "Druckbild Lübben S. 26",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "entweldighed 1 was",
+          "lesung": "entweldighet was",
+          "beleg_druck": "Druckbild Lübben S. 26",
+          "hinweis": "t kursiv (Lübbens Besserung); Fn. 4: Hs. entweldighes",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "fussnote",
+          "ocr": "Sint si",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 26",
+          "hinweis": "Lübben Fn. 3: Hs. se",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Klagt eine Jungfrau oder eine Witwe nach Landrecht gegen ihren Vormund, dass er sie aus ihrem Eigen, ihrem Lehen oder ihrer Leibzucht verdrängt habe, und wird er deswegen zu drei Gerichtstagen geladen und erscheint er nicht spätestens am dritten Tag, um sich zu verantworten, so soll man ihn „balemünden“, das heißt: man soll ihm jede Vormundschaft absprechen. Dann ist der Richter Vormund der Frau und setzt sie von Gerichts wegen wieder in die Gewere des Gutes ein, aus der sie verdrängt worden war.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-41-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Eine Jungfrau oder Witwe kann nach Landrecht gegen ihren Vormund klagen, wenn er sie aus ihrem Eigen, Lehen oder ihrer Leibzucht verdrängt.",
+          "adressat": "rolle:maget",
+          "modalitaet": "darf",
+          "handlung": "gegen den eigenen Vormund klagen, der sie aus ihrem Gut verdrängt",
+          "objekt": null,
+          "objekt_rolle": "rolle:vormund",
+          "bedingung": "wenn der Vormund sie aus Eigen, Lehen oder Leibzucht verdrängt",
+          "ausnahme": null,
+          "wortlaut": "Claghet maghet eder wedewe to lantrechte ouer eren uoremünde",
+          "beleg": "lr-i-41 § 1",
+          "begriffe": [
+            "begriff:klage",
+            "begriff:eigen",
+            "begriff:lehen",
+            "begriff:leibzucht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-41-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Auch eine Witwe kann gegen ihren Vormund klagen, wenn er sie aus ihrem Eigen, Lehen oder ihrer Leibzucht verdrängt.",
+          "adressat": "rolle:witwe",
+          "modalitaet": "darf",
+          "handlung": "gegen den eigenen Vormund klagen, der sie aus ihrem Gut verdrängt",
+          "objekt": null,
+          "objekt_rolle": "rolle:vormund",
+          "bedingung": "wenn der Vormund sie aus Eigen, Lehen oder Leibzucht verdrängt",
+          "ausnahme": null,
+          "wortlaut": "Claghet maghet eder wedewe to lantrechte ouer eren uoremünde",
+          "beleg": "lr-i-41 § 1",
+          "begriffe": [
+            "begriff:klage",
+            "begriff:leibzucht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-41-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Erscheint der beklagte Vormund nach Ladung zu drei Gerichtstagen auch am dritten nicht, so wird ihm jede Vormundschaft abgesprochen.",
+          "adressat": "rolle:vormund",
+          "modalitaet": "wird",
+          "handlung": "jeder Vormundschaft entsetzt (balemünden)",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er zu drei Gerichtstagen geladen wird und bis zum dritten nicht erscheint",
+          "ausnahme": null,
+          "wortlaut": "men sal ene balemünden, dat is, men sal ene verdelen alle uoremuntschap",
+          "beleg": "lr-i-41 § 1",
+          "begriffe": [
+            "begriff:balemuenden",
+            "begriff:ladung",
+            "begriff:vormundschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-41-s1-r4",
+          "typ": "Rechtssatz",
+          "satz": "Nach der Absetzung des Vormunds ist der Richter Vormund der Frau.",
+          "adressat": "rolle:richter",
+          "modalitaet": "wird",
+          "handlung": "Vormund der Frau",
+          "objekt": null,
+          "objekt_rolle": "rolle:frau",
+          "bedingung": "nachdem der bisherige Vormund abgesetzt (balemündet) ist",
+          "ausnahme": null,
+          "wortlaut": "Sint si de richtere der urowen uoremunt",
+          "beleg": "lr-i-41 § 1",
+          "begriffe": [
+            "begriff:vormundschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-41-s1-r5",
+          "typ": "Rechtssatz",
+          "satz": "Der Richter setzt die Frau von Gerichts wegen wieder in das Gut ein, aus dem sie verdrängt war.",
+          "adressat": "rolle:richter",
+          "modalitaet": "muss",
+          "handlung": "die Frau wieder in die Gewere ihres Gutes einsetzen",
+          "objekt": null,
+          "objekt_rolle": "rolle:frau",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "weldeghe se uan richtes haluen eres gödes, des se entweldighet was",
+          "beleg": "lr-i-41 § 1",
+          "begriffe": [
+            "begriff:gewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    }
+  ]
+}

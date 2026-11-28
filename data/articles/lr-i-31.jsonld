@@ -1,0 +1,400 @@
+{
+  "@context": "../context.jsonld",
+  "id": "lr-i-31",
+  "typ": "Artikel",
+  "buch": "lr-i",
+  "artikel": 31,
+  "zitierform": "Ldr. I 31",
+  "status": "ki-entwurf",
+  "ueberschrift_original": null,
+  "titel_modern": {
+    "text": "Eheliches Güterrecht: Gewere des Mannes am Frauengut und Verfügungsgrenzen der Ehefrau",
+    "provenienz": "ki-entwurf"
+  },
+  "beschreibung_modern": {
+    "text": "Mann und Frau haben zu Lebzeiten kein geteiltes Gut. Mit der Heirat nimmt der Mann das gesamte Gut der Frau zu rechter Vormundschaft in seine Gewere. Deshalb kann die Frau ihm nichts schenken, was ihren Erben entzogen würde, und vom Gut des Mannes ohne seinen Willen nichts wirksam weggeben.",
+    "provenienz": "ki-entwurf"
+  },
+  "begriffe": {
+    "ids": [
+      "begriff:gewere",
+      "begriff:vormundschaft",
+      "begriff:verfuegung",
+      "begriff:fahrende-habe",
+      "begriff:gerade",
+      "begriff:eigen",
+      "begriff:erbe"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "rollen": {
+    "ids": [
+      "rolle:ehemann",
+      "rolle:ehefrau",
+      "rolle:erbe"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "querverweise": [
+    {
+      "ziel": "lr-i-45",
+      "art": "inhaltlich",
+      "grund": "Verfügungsverbot der Ehefrau ohne Erlaubnis des Mannes; Mann sitzt mit ihr in der Gewere",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-44",
+      "art": "inhaltlich",
+      "grund": "Gut, das der Mann der Frau als Leibzucht gibt",
+      "provenienz": "ki-entwurf"
+    }
+  ],
+  "paragraphen": [
+    {
+      "id": "lr-i-31-s1",
+      "typ": "Paragraph",
+      "nr": 1,
+      "zitierform": "Ldr. I 31 § 1",
+      "kapitel_oldenburg": {
+        "text": "XXVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXVIII"
+      },
+      "luebben": {
+        "seite": "23",
+        "zeile": 33,
+        "bis_seite": "24",
+        "bis_zeile": 2,
+        "blatt": 53,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n52/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          31
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Man unde wif ne hebbet nin tvviet göd to eren litte» Sterft auer dat wif bi des mannes litte, se ne erft nine uarende haue men rade unde eghen, oft sei heft, in den oesten. Nin wif ne mach oc eres mannes gödes nicht uorgheuen ane eres mannes willen, dat he dor recht liden dorne.",
+      "text_original": {
+        "text": "Man unde wif ne hebbet nin twiet göd to eren liue. Sterft auer dat wif bi des mannes liue, se ne erft nine uarende haue men rade unde eghen, oft set heft, in den nesten. Nin wif ne mach oc eres mannes gödes nicht uorgheuen ane eres mannes willen, dat he dor recht liden dorue.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "tvviet",
+          "lesung": "twiet",
+          "beleg_druck": "Druckbild Lübben S. 23–24",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "litte»",
+          "lesung": "liue.",
+          "beleg_druck": "Druckbild Lübben S. 23–24",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "litte,",
+          "lesung": "liue,",
+          "beleg_druck": "Druckbild Lübben S. 23–24",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "oft sei heft",
+          "lesung": "oft set heft",
+          "beleg_druck": "Druckbild Lübben S. 23–24",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "in den oesten",
+          "lesung": "in den nesten",
+          "beleg_druck": "Druckbild Lübben S. 23–24",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "dorne",
+          "lesung": "dorue",
+          "beleg_druck": "Druckbild Lübben S. 23–24",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "fussnote",
+          "ocr": "in den",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 24",
+          "hinweis": "Lübben Fn. 1 (S. 24): Hs. des",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Mann und Frau haben zu ihren Lebzeiten kein geteiltes Gut. Stirbt aber die Frau zu Lebzeiten des Mannes, so vererbt sie keine fahrende Habe, sondern nur Gerade und Eigen, wenn sie solches hat, an ihre Nächsten. Keine Frau kann vom Gut ihres Mannes ohne seinen Willen etwas so weggeben, dass er es von Rechts wegen hinnehmen müsste.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-31-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Mann und Frau haben zu ihren Lebzeiten kein geteiltes Gut.",
+          "adressat": "rolle:ehemann",
+          "modalitaet": "ist",
+          "handlung": "kein geteiltes Gut mit der Ehefrau haben",
+          "objekt": null,
+          "objekt_rolle": "rolle:ehefrau",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Man unde wif ne hebbet nin twiet göd to eren liue",
+          "beleg": "lr-i-31 § 1",
+          "begriffe": [
+            "begriff:gewere"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-31-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Stirbt die Frau vor dem Mann, so vererbt sie keine fahrende Habe, sondern nur Gerade und Eigen an ihre nächsten Verwandten.",
+          "adressat": "rolle:ehefrau",
+          "modalitaet": "wird",
+          "handlung": "nur Gerade und Eigen an ihre Nächsten vererben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn die Frau zu Lebzeiten des Mannes stirbt",
+          "ausnahme": null,
+          "wortlaut": "se ne erft nine uarende haue men rade unde eghen",
+          "beleg": "lr-i-31 § 1",
+          "begriffe": [
+            "begriff:fahrende-habe",
+            "begriff:gerade",
+            "begriff:eigen",
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-31-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Keine Frau kann vom Gut ihres Mannes ohne seinen Willen etwas so weggeben, dass er es rechtlich hinnehmen müsste.",
+          "adressat": "rolle:ehefrau",
+          "modalitaet": "darf_nicht",
+          "handlung": "vom Gut des Mannes ohne seinen Willen etwas weggeben",
+          "objekt": "Gut des Ehemanns",
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "mit dem Willen des Mannes",
+          "wortlaut": "Nin wif ne mach oc eres mannes gödes nicht uorgheuen ane eres mannes willen",
+          "beleg": "lr-i-31 § 1",
+          "begriffe": [
+            "begriff:verfuegung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    },
+    {
+      "id": "lr-i-31-s2",
+      "typ": "Paragraph",
+      "nr": 2,
+      "zitierform": "Ldr. I 31 § 2",
+      "kapitel_oldenburg": {
+        "text": "XXIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "24",
+        "zeile": 3,
+        "bis_seite": "24",
+        "bis_zeile": 10,
+        "blatt": 54,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n53/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          31,
+          32
+        ],
+        "zuordnung": "estimate-lines"
+      },
+      "text_ocr": "Swen en man wif nimpt, so nimpt he an sine were al ir göd to rechter uoremuntscap; dor dat ne mach nin wif eren mannen gheuen nine gatie an eren egbenen noch an narender haue, dat se dat eren rechten eruen mede untfere na eren dode, wantc de man ne can an sines wiues göde nine andere were Winnen, wen also he ton ersten mit er in uoremuntscap entferac.",
+      "text_original": {
+        "text": "Swen en man wif nimpt, so nimpt he an sine were al ir göd to rechter uoremuntscap; dor dat ne mach nin wif eren mannen gheuen nine gaue an eren eghenen noch an uarender haue, dat se dat eren rechten eruen mede untfere na eren dode, wante de man ne can an sines wiues göde nine andere were winnen, wen also he ton ersten mit er in uoremuntscap entfenc.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "gatie",
+          "lesung": "gaue",
+          "beleg_druck": "Druckbild Lübben S. 24",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "egbenen",
+          "lesung": "eghenen",
+          "beleg_druck": "Druckbild Lübben S. 24",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "narender",
+          "lesung": "uarender",
+          "beleg_druck": "Druckbild Lübben S. 24",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "wantc",
+          "lesung": "wante",
+          "beleg_druck": "Druckbild Lübben S. 24",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "Winnen",
+          "lesung": "winnen",
+          "beleg_druck": "Druckbild Lübben S. 24",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "fussnote",
+          "ocr": "entferac",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 24",
+          "hinweis": "Lübben Fn. 4: Hs. entfec",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "entferac",
+          "lesung": "entfenc",
+          "beleg_druck": "Druckbild Lübben S. 24",
+          "hinweis": "n kursiv (Lübbens Besserung)",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "fussnote",
+          "ocr": "dor dat ne mach",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 24",
+          "hinweis": "Lübben Fn. 2: Hs. dor dat he ne",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "fussnote",
+          "ocr": "untfere",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 24",
+          "hinweis": "Lübben Fn. 3: Hs. untferen",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Wenn ein Mann eine Frau nimmt, so nimmt er ihr ganzes Gut zu rechter Vormundschaft in seine Gewere; darum kann keine Frau ihrem Mann eine Gabe an ihrem Eigen oder an fahrender Habe machen, durch die sie es nach ihrem Tod ihren rechten Erben entzöge; denn der Mann kann am Gut seiner Frau keine andere Gewere erlangen als die, die er zu Beginn mit ihr zur Vormundschaft empfangen hat.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-31-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Mit der Heirat nimmt der Mann das ganze Gut der Frau zu rechter Vormundschaft in seine Gewere.",
+          "adressat": "rolle:ehemann",
+          "modalitaet": "wird",
+          "handlung": "das ganze Gut der Frau zu rechter Vormundschaft in seine Gewere nehmen",
+          "objekt": "das Gut der Ehefrau",
+          "objekt_rolle": null,
+          "bedingung": "mit der Eheschließung",
+          "ausnahme": null,
+          "wortlaut": "Swen en man wif nimpt, so nimpt he an sine were al ir göd to rechter uoremuntscap",
+          "beleg": "lr-i-31 § 2",
+          "begriffe": [
+            "begriff:gewere",
+            "begriff:vormundschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-31-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Die Frau kann ihrem Mann keine Gabe aus ihrem Eigen oder ihrer fahrenden Habe machen, durch die sie es nach ihrem Tod ihren rechten Erben entzöge.",
+          "adressat": "rolle:ehefrau",
+          "modalitaet": "darf_nicht",
+          "handlung": "dem Mann Eigen oder fahrende Habe schenken, die ihren Erben entzogen würde",
+          "objekt": null,
+          "objekt_rolle": "rolle:ehemann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "ne mach nin wif eren mannen gheuen nine gaue an eren eghenen noch an uarender haue",
+          "beleg": "lr-i-31 § 2",
+          "begriffe": [
+            "begriff:verfuegung",
+            "begriff:eigen",
+            "begriff:fahrende-habe",
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-31-s2-r3",
+          "typ": "Rechtssatz",
+          "satz": "Der Mann kann am Gut seiner Frau keine andere Gewere erlangen als die, die er bei der Heirat zur Vormundschaft empfangen hat.",
+          "adressat": "rolle:ehemann",
+          "modalitaet": "darf_nicht",
+          "handlung": "am Gut der Frau eine andere Gewere erwerben als die vormundschaftliche",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "de man ne can an sines wiues göde nine andere were winnen",
+          "beleg": "lr-i-31 § 2",
+          "begriffe": [
+            "begriff:gewere",
+            "begriff:vormundschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    }
+  ]
+}

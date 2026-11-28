@@ -1,0 +1,841 @@
+{
+  "@context": "../context.jsonld",
+  "id": "lr-i-2",
+  "typ": "Artikel",
+  "buch": "lr-i",
+  "artikel": 2,
+  "zitierform": "Ldr. I 2",
+  "status": "ki-entwurf",
+  "ueberschrift_original": null,
+  "titel_modern": {
+    "text": "Gerichtspflicht der Christen und die drei Stände der Freien",
+    "provenienz": "ki-entwurf"
+  },
+  "beschreibung_modern": {
+    "text": "Jeder mündige Christ muss dreimal im Jahr das Sendgericht seines Bistums besuchen. Der Artikel unterscheidet drei Arten der Freiheit (Schöffenbarfreie, Pfleghafte, Landsassen) und ordnet ihnen je ein geistliches und ein weltliches Gericht mit festen Fristen zu. Der Bauermeister muss bestimmte Vergehen im Gericht rügen.",
+    "provenienz": "ki-entwurf"
+  },
+  "begriffe": {
+    "ids": [
+      "begriff:gerichtspflicht",
+      "begriff:freiheit-stand",
+      "begriff:eigen",
+      "begriff:ruege",
+      "begriff:ungericht",
+      "begriff:muendigkeit"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "rollen": {
+    "ids": [
+      "rolle:christ",
+      "rolle:schoeffenbarfreier",
+      "rolle:pfleghafter",
+      "rolle:landsasse",
+      "rolle:bauermeister",
+      "rolle:fronbote",
+      "rolle:richter",
+      "rolle:koenig"
+    ],
+    "provenienz": "ki-entwurf"
+  },
+  "querverweise": [
+    {
+      "ziel": "lr-i-3",
+      "art": "inhaltlich",
+      "grund": "Ständeordnung: Schöffenbarfreie im fünften Heerschild",
+      "provenienz": "ki-entwurf"
+    }
+  ],
+  "paragraphen": [
+    {
+      "id": "lr-i-2-s1",
+      "typ": "Paragraph",
+      "nr": 1,
+      "zitierform": "Ldr. I 2 § 1",
+      "kapitel_oldenburg": {
+        "text": "VII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: VIII"
+      },
+      "luebben": {
+        "seite": "12",
+        "zeile": 3,
+        "bis_seite": "12",
+        "bis_zeile": 8,
+        "blatt": 36,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n35/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          15
+        ],
+        "zuordnung": "claude-visual"
+      },
+      "text_ocr": "Icwelieli kerstene man is plichtich drye senet to sokendc in deine iare, eint bc to sinen dagen comen is, binnen dem bisebepdome, dar he innc gkeseten is. Vriheyt de is drier bände: VIII. ßcbepenbarc lade, de der bisebepe sened soken scolen, plecbaften der domproueste, lanteeten der ereepresterc.",
+      "text_original": {
+        "text": "Iewelich kerstene man is plichtich drye senet to sokende in deme iare, sint he to sinen dagen comen is, binnen dem bischepdome, dar he inne gheseten is. Vriheyt de is drier hande: schepenbare lude, de der bischepe sened soken scolen, plechaften der domproueste, lantceten der erceprestere.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "Icwelieli",
+          "lesung": "Iewelich",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "sokendc",
+          "lesung": "sokende",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "deine iare",
+          "lesung": "deme iare",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "eint bc",
+          "lesung": "sint he",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "bisebepdome",
+          "lesung": "bischepdome",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "innc gkeseten",
+          "lesung": "inne gheseten",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "bände",
+          "lesung": "hande",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "apparat",
+          "ocr": "VIII. ",
+          "lesung": "",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "hinweis": "Kapitelzahl der Oldenburger Hs. im Text, nicht Teil des Wortlauts",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "ßcbepenbarc lade",
+          "lesung": "schepenbare lude",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "bisebepe",
+          "lesung": "bischepe",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "plecbaften",
+          "lesung": "plechaften",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "lanteeten",
+          "lesung": "lantceten",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "ereepresterc",
+          "lesung": "erceprestere",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Jeder Christ ist verpflichtet, dreimal im Jahr das Sendgericht aufzusuchen, sobald er mündig geworden ist, und zwar in dem Bistum, in dem er ansässig ist. Freiheit aber gibt es in dreierlei Art: die schöffenbaren Leute, die das Send des Bischofs besuchen sollen; die Pfleghaften das der Dompröpste; die Landsassen das der Erzpriester.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-2-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Jeder christliche Mann muss dreimal im Jahr das Sendgericht des Bistums besuchen, in dem er ansässig ist, sobald er zu seinen Tagen gekommen ist.",
+          "adressat": "rolle:christ",
+          "modalitaet": "muss",
+          "handlung": "dreimal im Jahr das Sendgericht besuchen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "sobald er zu seinen Tagen (mündig) gekommen ist; im Bistum, in dem er ansässig ist",
+          "ausnahme": null,
+          "wortlaut": "Iewelich kerstene man is plichtich drye senet to sokende in deme iare",
+          "beleg": "lr-i-2 § 1",
+          "begriffe": [
+            "begriff:gerichtspflicht",
+            "begriff:muendigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-2-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Die schöffenbaren Leute sollen das Send des Bischofs besuchen.",
+          "adressat": "rolle:schoeffenbarfreier",
+          "modalitaet": "muss",
+          "handlung": "das Send des Bischofs besuchen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "schepenbare lude, de der bischepe sened soken scolen",
+          "beleg": "lr-i-2 § 1",
+          "begriffe": [
+            "begriff:gerichtspflicht",
+            "begriff:freiheit-stand"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-2-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Die Pfleghaften besuchen das Send der Dompröpste.",
+          "adressat": "rolle:pfleghafter",
+          "modalitaet": "muss",
+          "handlung": "das Send der Dompröpste besuchen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "plechaften der domproueste",
+          "beleg": "lr-i-2 § 1",
+          "begriffe": [
+            "begriff:gerichtspflicht",
+            "begriff:freiheit-stand"
+          ],
+          "provenienz": "ki-entwurf",
+          "hinweis": "Das Verb „soken scolen“ steht nur beim ersten Glied und gilt sinngemäß fort."
+        },
+        {
+          "id": "lr-i-2-s1-r4",
+          "typ": "Rechtssatz",
+          "satz": "Die Landsassen besuchen das Send der Erzpriester.",
+          "adressat": "rolle:landsasse",
+          "modalitaet": "muss",
+          "handlung": "das Send der Erzpriester besuchen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "lantceten der erceprestere",
+          "beleg": "lr-i-2 § 1",
+          "begriffe": [
+            "begriff:gerichtspflicht",
+            "begriff:freiheit-stand"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    },
+    {
+      "id": "lr-i-2-s2",
+      "typ": "Paragraph",
+      "nr": 2,
+      "zitierform": "Ldr. I 2 § 2",
+      "kapitel_oldenburg": null,
+      "luebben": {
+        "seite": "12",
+        "zeile": 8,
+        "bis_seite": "12",
+        "bis_zeile": 15,
+        "blatt": 36,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n35/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          15
+        ],
+        "zuordnung": "claude-visual"
+      },
+      "text_ocr": "Tho geliker wis scolen sc werldlicb rigte soken-, IX. de schepenen des gretien dinc oucr agten weken vnder conineges banne. Legbet men auer en dinc ut vmme vngeriebte uan deme ecliten dinege oner verteynaebt, dat Scholen sc soken bi pliebt, vp dat nngerichte gberecht werde. Hir mede hebbet sc uoruanegen ir eghen iegben den rigterc, dat it alles dineges nan eme ledich is.",
+      "text_original": {
+        "text": "Tho geliker wis scolen se werldlich rigte soken; de schepenen des greuen dinc ouer agten weken vnder conincges banne. Leghet men auer en dinc ut vmme vngerichte uan deme echten dincge ouer verteynacht, dat scholen se soken bi plicht, vp dat ungerichte gherecht werde. Hir mede hebbet se uoruancgen ir eghen ieghen den rigtere, dat it alles dincges uan eme ledich is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "scolen sc werldlicb",
+          "lesung": "scolen se werldlich",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "soken-,",
+          "lesung": "soken;",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "apparat",
+          "ocr": " IX.",
+          "lesung": "",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "hinweis": "Kapitelzahl der Oldenburger Hs. im Text",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "gretien",
+          "lesung": "greuen",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "oucr",
+          "lesung": "ouer",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "conineges",
+          "lesung": "conincges",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "Legbet",
+          "lesung": "Leghet",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "vngeriebte",
+          "lesung": "vngerichte",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "ecliten",
+          "lesung": "echten",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "dinege",
+          "lesung": "dincge",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "oner verteynaebt",
+          "lesung": "ouer verteynacht",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "Scholen sc",
+          "lesung": "scholen se",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "pliebt",
+          "lesung": "plicht",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "nngerichte gberecht",
+          "lesung": "ungerichte gherecht",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "hebbet sc",
+          "lesung": "hebbet se",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "uoruanegen",
+          "lesung": "uoruancgen",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "iegben",
+          "lesung": "ieghen",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "rigterc",
+          "lesung": "rigtere",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "nan eme",
+          "lesung": "uan eme",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "fussnote",
+          "ocr": "geliker",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "hinweis": "Lübben Fn. 1: Hs. ieweliker",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "In gleicher Weise sollen sie das weltliche Gericht besuchen: Die Schöffen besuchen das Grafending alle achtzehn Wochen unter Königsbann. Setzt man aber wegen eines Verbrechens vierzehn Nächte nach dem echten Ding ein weiteres Ding an, so müssen sie auch dieses pflichtgemäß besuchen, damit das Unrecht gerichtet wird. Damit haben sie ihr Eigen gegenüber dem Richter abgegolten, so dass es von jeder weiteren Dingpflicht ihm gegenüber frei ist.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-2-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Die Schöffen müssen das Ding des Grafen alle achtzehn Wochen unter Königsbann besuchen.",
+          "adressat": "rolle:schoeffenbarfreier",
+          "modalitaet": "muss",
+          "handlung": "das Grafending alle achtzehn Wochen unter Königsbann besuchen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "de schepenen des greuen dinc ouer agten weken vnder conincges banne",
+          "beleg": "lr-i-2 § 2",
+          "begriffe": [
+            "begriff:gerichtspflicht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-2-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wird wegen eines Ungerichts vierzehn Nächte nach dem echten Ding ein weiteres Ding angesetzt, müssen die Schöffen auch dieses besuchen, damit das Ungericht gerichtet wird.",
+          "adressat": "rolle:schoeffenbarfreier",
+          "modalitaet": "muss",
+          "handlung": "auch ein wegen Ungericht angesetztes zusätzliches Ding besuchen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn wegen eines Ungerichts vierzehn Nächte nach dem echten Ding ein Ding angesetzt wird",
+          "ausnahme": null,
+          "wortlaut": "dat scholen se soken bi plicht, vp dat ungerichte gherecht werde",
+          "beleg": "lr-i-2 § 2",
+          "begriffe": [
+            "begriff:gerichtspflicht",
+            "begriff:ungericht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-2-s2-r3",
+          "typ": "Rechtssatz",
+          "satz": "Durch diesen Gerichtsbesuch ist das Eigen der Schöffen gegenüber dem Richter von jeder weiteren Dingpflicht frei.",
+          "adressat": "rolle:schoeffenbarfreier",
+          "modalitaet": "wird",
+          "handlung": "von weiterer Dingpflicht gegenüber dem Richter frei",
+          "objekt": "ihr Eigen",
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Hir mede hebbet se uoruancgen ir eghen ieghen den rigtere, dat it alles dincges uan eme ledich is",
+          "beleg": "lr-i-2 § 2",
+          "begriffe": [
+            "begriff:eigen",
+            "begriff:gerichtspflicht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    },
+    {
+      "id": "lr-i-2-s3",
+      "typ": "Paragraph",
+      "nr": 3,
+      "zitierform": "Ldr. I 2 § 3",
+      "kapitel_oldenburg": {
+        "text": "X",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "12",
+        "zeile": 15,
+        "bis_seite": "12",
+        "bis_zeile": 18,
+        "blatt": 36,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n35/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          15,
+          16
+        ],
+        "zuordnung": "claude-visual"
+      },
+      "text_ocr": "De plecbaften sint plichtich des scbulteten dinc to sokende oner ses weken van ernen eghene, vnder den mot men wol kesen enen vronen boden, oftc de vronen bode steift.",
+      "text_original": {
+        "text": "De plechaften sint plichtich des schulteten dinc to sokende ouer ses weken van ernen eghene, vnder den mot men wol kesen enen vronen boden, ofte de vronen bode sterft.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "plecbaften",
+          "lesung": "plechaften",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "scbulteten",
+          "lesung": "schulteten",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "oner ses",
+          "lesung": "ouer ses",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "oftc",
+          "lesung": "ofte",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "steift",
+          "lesung": "sterft",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "fussnote",
+          "ocr": "vronen bode",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "hinweis": "„de“ vor „vronen bode“ kursiv; Lübben Fn. 2: de fehlt Hs. Oder ist ‚des‘ zu ergänzen nach I, 28; I, 62, 9.?",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Die Pfleghaften sind verpflichtet, von ihrem Eigen aus alle sechs Wochen das Ding des Schultheißen zu besuchen; aus ihrer Mitte darf man einen Fronboten wählen, wenn der Fronbote stirbt.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-2-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Die Pfleghaften müssen von ihrem Eigen aus alle sechs Wochen das Ding des Schultheißen besuchen.",
+          "adressat": "rolle:pfleghafter",
+          "modalitaet": "muss",
+          "handlung": "alle sechs Wochen das Ding des Schultheißen besuchen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "von ihrem Eigen aus",
+          "ausnahme": null,
+          "wortlaut": "De plechaften sint plichtich des schulteten dinc to sokende ouer ses weken",
+          "beleg": "lr-i-2 § 3",
+          "begriffe": [
+            "begriff:gerichtspflicht",
+            "begriff:eigen"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-2-s3-r2",
+          "typ": "Rechtssatz",
+          "satz": "Aus den Pfleghaften darf man einen Fronboten wählen, wenn der Fronbote stirbt.",
+          "adressat": "rolle:pfleghafter",
+          "modalitaet": "darf",
+          "handlung": "zum Fronboten gewählt werden",
+          "objekt": null,
+          "objekt_rolle": "rolle:fronbote",
+          "bedingung": "wenn der bisherige Fronbote stirbt",
+          "ausnahme": null,
+          "wortlaut": "vnder den mot men wol kesen enen vronen boden, ofte de vronen bode sterft",
+          "beleg": "lr-i-2 § 3",
+          "begriffe": [],
+          "provenienz": "ki-entwurf"
+        }
+      ]
+    },
+    {
+      "id": "lr-i-2-s4",
+      "typ": "Paragraph",
+      "nr": 4,
+      "zitierform": "Ldr. I 2 § 4",
+      "kapitel_oldenburg": {
+        "text": "XI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
+      "luebben": {
+        "seite": "12",
+        "zeile": 18,
+        "bis_seite": "12",
+        "bis_zeile": 26,
+        "blatt": 36,
+        "bild": "https://archive.org/details/dersachsenspiege00lbbe/page/n35/mode/1up",
+        "methode": "hocr-abgleich"
+      },
+      "handschrift": {
+        "seiten": [
+          16
+        ],
+        "zuordnung": "claude-visual"
+      },
+      "text_ocr": "De lanceten, de nin eghen ne hebbet in deme lande, scolen eres gogrenen dinc soken ouer ses weken. Dar nnde in iewelikeme uogetdinghe scal iewelich burmester wrogen dat ruebt vnde minsche blodende wunde de eme en andere man beuet ghethan, vnde ghetogene swert up encs anderen mannes scaden vnde de to dinghe nicht ne comet, de dar plichtich sint to comende, vnd al vngheriebte, dat in den lif oder in de haut gat, oft it mit claghe vor gherichte nicht begrepen nis; anders ne darf he nicht wroghen.",
+      "text_original": {
+        "text": "De lanceten, de nin eghen ne hebbet in deme lande, scolen eres gogreuen dinc soken ouer ses weken. Dar unde in iewelikeme uogetdinghe scal iewelich burmester wrogen dat rucht vnde minsche blodende wunde de eme en andere man heuet ghethan, vnde ghetogene swert up enes anderen mannes scaden vnde de to dinghe nicht ne comet, de dar plichtich sint to comende, vnd al vngherichte, dat in den lif oder in de hant gat, oft it mit claghe vor gherichte nicht begrepen nis; anders ne darf he nicht wroghen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
+      },
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "gogrenen",
+          "lesung": "gogreuen",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "nnde",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "ruebt",
+          "lesung": "rucht",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "beuet ghethan",
+          "lesung": "heuet ghethan",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "encs",
+          "lesung": "enes",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "vngheriebte",
+          "lesung": "vngherichte",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "korrigiert",
+          "ocr": "haut gat",
+          "lesung": "hant gat",
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "fussnote",
+          "ocr": "lanceten",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "hinweis": "Lübben Fn. 3: Taf. lantcetenen",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "fussnote",
+          "ocr": "in iewelikeme",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "hinweis": "Lübben Fn. 4 zu „unde“: Hs. vnder",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "fussnote",
+          "ocr": "blodende wunde",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "hinweis": "Lübben Fn. 5: Wahrscheinlich ist nur der n-Strich über ‚minsche‘ und ‚wunde‘ vergessen",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "fussnote",
+          "ocr": "darf he nicht",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 12",
+          "hinweis": "„he“ kursiv; Lübben Fn. 6: fehlt Hs.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
+      "uebersetzung_frei": {
+        "text": "Die Landsassen, die im Land kein Eigen haben, sollen alle sechs Wochen das Ding ihres Gografen besuchen. Dort und in jedem Vogtding soll jeder Bauermeister anzeigen: das Gerüfte, blutende Wunden, die einem ein anderer zugefügt hat, gezückte Schwerter zum Schaden eines anderen, wer nicht zum Ding kommt, obwohl er dazu verpflichtet ist, und jedes Verbrechen, das an Leib oder Hand geht, sofern es nicht schon durch Klage vor Gericht gebracht ist. Anderes braucht er nicht anzuzeigen.",
+        "provenienz": "ki-entwurf"
+      },
+      "rechtssaetze": [
+        {
+          "id": "lr-i-2-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Die Landsassen, die kein Eigen im Land haben, sollen alle sechs Wochen das Ding ihres Gografen besuchen.",
+          "adressat": "rolle:landsasse",
+          "modalitaet": "muss",
+          "handlung": "alle sechs Wochen das Ding des Gografen besuchen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn sie kein Eigen im Land haben",
+          "ausnahme": null,
+          "wortlaut": "scolen eres gogreuen dinc soken ouer ses weken",
+          "beleg": "lr-i-2 § 4",
+          "begriffe": [
+            "begriff:gerichtspflicht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-2-s4-r2",
+          "typ": "Rechtssatz",
+          "satz": "Der Bauermeister muss im Gografending und in jedem Vogtding das Gerüfte, blutende Wunden, gezückte Schwerter zum Schaden eines anderen, das Ausbleiben Dingpflichtiger und jedes Ungericht an Leib oder Hand anzeigen.",
+          "adressat": "rolle:bauermeister",
+          "modalitaet": "muss",
+          "handlung": "Gerüfte, blutende Wunden, gezückte Schwerter, Dingversäumnis und Ungericht rügen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "nicht, wenn die Tat schon durch Klage vor Gericht gebracht ist",
+          "wortlaut": "scal iewelich burmester wrogen dat rucht",
+          "beleg": "lr-i-2 § 4",
+          "begriffe": [
+            "begriff:ruege",
+            "begriff:ungericht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-2-s4-r3",
+          "typ": "Rechtssatz",
+          "satz": "Anderes als das Aufgezählte braucht der Bauermeister nicht anzuzeigen.",
+          "adressat": "rolle:bauermeister",
+          "modalitaet": "darf_nicht",
+          "handlung": "anderes rügen müssen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "anders ne darf he nicht wroghen",
+          "beleg": "lr-i-2 § 4",
+          "begriffe": [
+            "begriff:ruege"
+          ],
+          "provenienz": "ki-entwurf",
+          "hinweis": "„he“ ist bei Lübben kursiv (fehlt in der Hs.)."
+        }
+      ]
+    }
+  ]
+}
