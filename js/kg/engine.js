@@ -160,14 +160,14 @@ export class QaEngine {
   /**
    * Alternative zu WebLLM: ein lokal laufendes Ollama (http://localhost:11434). Braucht kein WebGPU.
    * Von einer anderen Herkunft aus (z. B. GitHub Pages) muss Ollama mit OLLAMA_ORIGINS gestartet sein
-   * (das Startskript start.ps1/start.sh erledigt das).
+   * (das Startskript aus downloads/ bzw. start.ps1/start.sh erledigt das).
    */
   async connectOllama(model, host = OLLAMA_DEFAULT) {
     let res;
     try {
       res = await fetch(`${host}/api/tags`);
     } catch {
-      throw new Error(`Ollama unter ${host} nicht erreichbar (läuft es? Bei Aufruf von GitHub Pages muss OLLAMA_ORIGINS gesetzt sein – Startskript nutzen).`);
+      throw new Error(`Ollama unter ${host} nicht erreichbar (läuft es? Am einfachsten mit dem Startskript oben starten; es gibt diese Seite in Ollama frei).`);
     }
     if (!res.ok) throw new Error(`Ollama antwortet mit HTTP ${res.status}`);
     const names = ((await res.json()).models || []).map((m) => m.name);

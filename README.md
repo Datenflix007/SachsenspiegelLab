@@ -6,9 +6,15 @@ und **eigene Annotationen** nebeneinander, dazu alle 196 Seiten der **Dresdner B
 
 Unterseite von [datenflix007.github.io](https://datenflix007.github.io/), rein statisch (HTML/CSS/JS, ES-Module), ohne Build-Server.
 
-## Schnellstart: Fragen stellen
+## Schnellstart: Fragen mit lokalem Sprachmodell
 
-**Windows:** `start.cmd` doppelklicken. **macOS/Linux:** `./start.sh`.
+**Ohne Repository:** Auf der Seite „Fragen“ → Einstellungen das Startskript herunterladen –
+[Windows (.bat)](downloads/sachsenspiegel-lokal-windows.bat) per Doppelklick,
+[macOS/Linux (.sh)](downloads/sachsenspiegel-lokal.sh) mit `bash ~/Downloads/sachsenspiegel-lokal.sh`.
+Es installiert bei Bedarf Ollama und das Modell (klein `gemma4:e2b` oder groß für ≥ 12 GB Grafikspeicher),
+gibt die GitHub Page in Ollama frei (`OLLAMA_ORIGINS`) und öffnet „Fragen“ bereits verbunden.
+
+**Mit geklontem Repository (Entwicklung):** `start.cmd` doppelklicken bzw. `./start.sh`.
 
 Das Skript
 1. prüft, ob [Ollama](https://ollama.com) installiert ist, und bietet sonst die Installation an (winget bzw. brew/Installationsskript),

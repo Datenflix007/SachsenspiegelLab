@@ -67,7 +67,8 @@ export function renderAsk(ctx) {
               <input class="field" data-ollama-model value="${ollamaModel}" size="14" spellcheck="false" aria-label="Ollama-Modell" />
               <button type="button" class="btn btn--small" data-connect-ollama>Verbinden</button>
             </div>
-            <p class="meta-source" data-ollama-status>Kein WebGPU nötig; am einfachsten über <code>start.cmd</code> bzw. <code>start.sh</code>.</p>
+            <p class="meta-source" data-ollama-status>Kein WebGPU nötig. Ollama läuft auf Ihrem Rechner; das Startskript installiert und startet alles.</p>
+            ${downloadBox()}
             <h3 class="eyebrow" style="margin-top:12px">Suche</h3>
             <button type="button" class="btn btn--small" data-load-emb>Semantische Suche aktivieren (ca. 120 MB)</button>
             <p class="meta-source" data-emb-status>Ohne sie sucht die Seite nach Wörtern und Begriffen.</p>
@@ -456,6 +457,29 @@ export function renderAsk(ctx) {
   }
 
   return { html: view, mount, title: "Fragen" };
+}
+
+// ---------- Startskript zum Herunterladen ----------
+
+function detectOs() {
+  const p = (navigator.userAgentData?.platform || navigator.platform || navigator.userAgent || "").toLowerCase();
+  if (p.includes("win")) return "windows";
+  if (p.includes("mac") || p.includes("iphone") || p.includes("ipad")) return "macos";
+  return "linux";
+}
+function downloadBox() {
+  const os = detectOs();
+  const items = [
+    { os: "windows", label: "Windows", file: "downloads/sachsenspiegel-lokal-windows.bat", hinweis: "Herunterladen und doppelklicken. Windows warnt evtl. („Computer wurde geschützt“) → „Weitere Informationen“ → „Trotzdem ausführen“." },
+    { os: "macos", label: "macOS", file: "downloads/sachsenspiegel-lokal.sh", hinweis: "Herunterladen, Terminal öffnen und eingeben: bash ~/Downloads/sachsenspiegel-lokal.sh" },
+    { os: "linux", label: "Linux", file: "downloads/sachsenspiegel-lokal.sh", hinweis: "Herunterladen und im Terminal ausführen: bash ~/Downloads/sachsenspiegel-lokal.sh" },
+  ];
+  const mine = items.find((i) => i.os === os);
+  return html`<div class="dl-box">
+    <a class="btn btn--small btn--primary" href="${mine.file}" download>⬇ Startskript für ${mine.label}</a>
+    ${items.filter((i) => i.os !== os).map((i) => html` <a class="dl-alt" href="${i.file}" download>${i.label}</a>`)}
+    <p class="meta-source">${mine.hinweis} Das Skript installiert bei Bedarf Ollama und das Sprachmodell (Auswahl klein/groß), gibt diese Seite in Ollama frei und öffnet sie wieder – danach hier „Verbinden“.</p>
+  </div>`;
 }
 
 // ---------- Darstellung ----------
