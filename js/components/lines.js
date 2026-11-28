@@ -20,7 +20,8 @@ export function linesForPage(data, pageNumber) {
       });
     }
   }
-  // Teilen sich mehrere §§ eine Zeile, wird die Zeile anteilig nach Textlänge aufgeteilt.
+  // Teilen sich mehrere §§ eine Zeile, bleibt physicalRect immer die gemessene
+  // Handschriftenzeile. rect teilt nur den sichtbaren Editionstext nach Textlänge.
   const out = [];
   for (const [line, items] of byLine) {
     items.sort((a, b) => a.order - b.order);
@@ -29,7 +30,7 @@ export function linesForPage(data, pageNumber) {
     let cx = x;
     for (const it of items) {
       const iw = (w * Math.max(1, it.text.length)) / total;
-      out.push({ ...it, rect: [cx, y, iw, h], partial: items.length > 1 });
+      out.push({ ...it, rect: [cx, y, iw, h], physicalRect: [x, y, w, h], partial: items.length > 1 });
       cx += iw;
     }
   }

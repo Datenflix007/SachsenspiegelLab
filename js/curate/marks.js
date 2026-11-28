@@ -81,7 +81,7 @@ export function autoMarks(data, t) {
       });
     };
     if (sents.length) sents.forEach((s) => rangeRects(ls, s.o.start, s.o.end).forEach((r, k) => push(r, s.index, k)));
-    else ls.forEach((l, k) => push(l.rect, null, k));
+    else ls.forEach((l, k) => push(l.physicalRect || l.rect, null, k));
   }
   return out;
 }

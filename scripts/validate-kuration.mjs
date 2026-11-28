@@ -14,7 +14,7 @@ import { validateFile } from "../js/curate/marks.js";
 
 const ROOT = resolve(fileURLToPath(import.meta.url), "../..");
 const read = async (f) => JSON.parse(await readFile(join(ROOT, f), "utf8"));
-const F = { articles: "data/articles.json", transcriptions: "data/transcriptions.json", pages: "data/manuscript-pages.json", themes: "data/themes.json", synonyms: "data/synonyms.json", projectAnnotations: "data/project-annotations.json", lineRegions: "data/line-regions.json" };
+const F = { articles: "data/articles.json", transcriptions: "data/transcriptions.json", pages: "data/manuscript-pages.json", themes: "data/themes.json", synonyms: "data/synonyms.json", projectAnnotations: "data/project-annotations.json", lineRegions: "data/line-regions.json", lineRegionOverrides: "data/line-region-overrides.json" };
 const raw = {};
 for (const [k, f] of Object.entries(F)) raw[k] = await read(f);
 const data = buildData(raw);

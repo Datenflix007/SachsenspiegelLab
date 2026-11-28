@@ -8,12 +8,29 @@ const FILES = {
   synonyms: "data/synonyms.json",
   projectAnnotations: "data/project-annotations.json",
   lineRegions: "data/line-regions.json",
+  lineRegionOverrides: "data/line-region-overrides.json",
 };
 
 async function getJson(url) {
   const res = await fetch(url, { cache: "no-cache" });
   if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
   return res.json();
+}
+
+/** Apply source-controlled manual corrections without rewriting the detector output. */
+function withLineRegionOverrides(base, overrides) {
+  const pages = Object.fromEntries(
+    Object.entries(base || {}).map(([pageNumber, page]) => [pageNumber, { ...page, lines: [...(page.lines || [])] }])
+  );
+  for (const [pageNumber, patch] of Object.entries(overrides?.pages || {})) {
+    const page = pages[pageNumber];
+    if (!page || !patch?.lines) continue;
+    for (const [lineNumber, rect] of Object.entries(patch.lines)) {
+      const index = Number(lineNumber);
+      if (Number.isInteger(index) && index >= 0 && Array.isArray(rect) && rect.length === 4 && rect.every(Number.isFinite)) page.lines[index] = rect;
+    }
+  }
+  return pages;
 }
 
 export async function loadData() {
@@ -60,6 +77,7 @@ export function buildData(raw, kg = null) {
   }
 
   const synonymGroups = raw.synonyms.groups.map((g) => g.map((w) => w.toLowerCase()));
+  const lineRegions = withLineRegionOverrides(raw.lineRegions.pages || {}, raw.lineRegionOverrides);
 
   return {
     meta: { pagesTitle: raw.pages.title, attribution: raw.pages.attribution, license: raw.pages.license, structures: raw.pages.structures, counts: raw.articles.counts },
@@ -70,7 +88,7 @@ export function buildData(raw, kg = null) {
     transcriptions,
     transcriptionsByPage,
     sectionById,
-    lineRegions: raw.lineRegions.pages || {},
+    lineRegions,
     sectionsByArticle,
     pages,
     pageByNumber,

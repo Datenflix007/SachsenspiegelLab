@@ -45,6 +45,21 @@ function cropMappingNote(t, byPage, align) {
   return html`Abschnitt eingegrenzt, ${align.exact ? "Sätze nach Satzgrenzen zugeordnet" : "Satzmarkierung anteilig geschätzt"} – unverifiziert`;
 }
 
+/** Source-controlled notes complement, but never replace, a visitor's local notes. */
+function projectAnnotationBlock(data, sectionId) {
+  const notes = data.projectAnnotations.filter((a) => a.target?.type === "section" && a.target.sectionId === sectionId);
+  if (!notes.length) return "";
+  return html`<div class="notes notes--project" aria-label="Projekt-Anmerkungen">
+    ${notes.map(
+      (a) => html`<article class="note note--project">
+        ${a.title ? html`<b>${a.title}</b>` : ""}
+        <div class="note__text">${a.text || ""}</div>
+        <div class="note__foot"><span class="note__tag">Projekt-Anmerkung</span>${(a.tags || []).map((tag) => html`<span class="note__tag">#${tag}</span>`)}</div>
+      </article>`
+    )}
+  </div>`;
+}
+
 export function renderArticle(ctx, id, params) {
   const { data } = ctx;
   const a = data.articleById.get(id);
@@ -163,6 +178,7 @@ export function renderArticle(ctx, id, params) {
               </div>
               <div class="sec-cell sec-cell--notes">
                 <div class="sec-num"><span>${secLabel(a, t.section)} · Annotationen</span></div>
+                ${projectAnnotationBlock(data, t.sectionId)}
                 ${noteBlock({ type: "section", articleId: a.id, sectionId: t.sectionId, pageNumber: t.pageNumber || undefined, canvasId: t.canvasId || undefined })}
               </div>
             </section>`;

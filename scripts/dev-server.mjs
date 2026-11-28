@@ -41,7 +41,7 @@ export function git(args, cwd = ROOT) {
 }
 
 async function appData() {
-  const F = { articles: "data/articles.json", transcriptions: "data/transcriptions.json", pages: "data/manuscript-pages.json", themes: "data/themes.json", synonyms: "data/synonyms.json", projectAnnotations: "data/project-annotations.json", lineRegions: "data/line-regions.json" };
+  const F = { articles: "data/articles.json", transcriptions: "data/transcriptions.json", pages: "data/manuscript-pages.json", themes: "data/themes.json", synonyms: "data/synonyms.json", projectAnnotations: "data/project-annotations.json", lineRegions: "data/line-regions.json", lineRegionOverrides: "data/line-region-overrides.json" };
   const raw = {};
   for (const [k, f] of Object.entries(F)) raw[k] = JSON.parse(await readFile(join(ROOT, f), "utf8"));
   return buildData(raw);

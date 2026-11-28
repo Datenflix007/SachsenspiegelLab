@@ -7,13 +7,15 @@ import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildData } from "../../js/data.js";
 import { toHtml } from "../../js/util.js";
+import { linesForPage } from "../../js/components/lines.js";
 import { renderPage } from "../../js/views/manuscript.js";
+import { renderArticle } from "../../js/views/article.js";
 import { autoMarks, toAnnotation, fromAnnotation, parseFragment, fragment, diffMarks, validateFile, emptyFile, effectiveMarks, sentencesOf } from "../../js/curate/marks.js";
 import { curationPageHash } from "../../js/curate/gate.js";
 import { commitKuration, git } from "../dev-server.mjs";
 
 const ROOT = resolve(fileURLToPath(import.meta.url), "../../..");
-const F = { articles: "data/articles.json", transcriptions: "data/transcriptions.json", pages: "data/manuscript-pages.json", themes: "data/themes.json", synonyms: "data/synonyms.json", projectAnnotations: "data/project-annotations.json", lineRegions: "data/line-regions.json" };
+const F = { articles: "data/articles.json", transcriptions: "data/transcriptions.json", pages: "data/manuscript-pages.json", themes: "data/themes.json", synonyms: "data/synonyms.json", projectAnnotations: "data/project-annotations.json", lineRegions: "data/line-regions.json", lineRegionOverrides: "data/line-region-overrides.json" };
 const raw = {};
 for (const [k, f] of Object.entries(F)) raw[k] = JSON.parse(await readFile(join(ROOT, f), "utf8"));
 const data = buildData(raw);
@@ -27,6 +29,12 @@ test("Seiten-Viewer enthält den gemeinsamen Kurationsplatz und trennt eigene An
   const markup = toHtml(renderPage({ data, params: new URLSearchParams("s=lr-i-21-s1&kuration=1") }, 27).html);
   assert.match(markup, /data-kuration-slot/);
   assert.match(markup, /Eigene Annotationen/);
+});
+
+test("Projekt-Anmerkungen erscheinen neben den lokalen Abschnittsnotizen", () => {
+  const markup = toHtml(renderArticle({ data }, "lr-i-1", new URLSearchParams()).html);
+  assert.match(markup, /Edition und Handschrift getrennt lesen/);
+  assert.match(markup, /Projekt-Anmerkung/);
 });
 
 test("automatische Markierungen für Ldr. I 1 (Bl. 4r): Bildpixel, je Satz, im Bild", () => {
@@ -55,6 +63,30 @@ test("Web Annotation hin und zurück, FragmentSelector xywh", () => {
   assert.deepEqual([back.x, back.y, back.w, back.h, back.satz, back.page], [m.x, m.y, m.w, m.h, m.satz, m.page]);
   assert.deepEqual(parseFragment("xywh=pixel:1,2,3,4"), { x: 1, y: 2, w: 3, h: 4 });
   assert.equal(parseFragment("xywh=percent:1,2,3,4"), null);
+});
+
+test("LR I 1 uses manually aligned physical manuscript rows", () => {
+  const line = data.lineRegions["15"].lines[0];
+  assert.deepEqual(line, [0.64632, 0.088333, 0.221424, 0.022201]);
+  const page = data.pageByNumber.get(15);
+  const marks = autoMarks(data, t).filter((m) => m.page === 15 && m.y === Math.round(line[1] * page.height));
+  assert.ok(marks.length > 0);
+  assert.ok(marks.every((m) => m.x === Math.round(line[0] * page.width) && m.w === Math.round(line[2] * page.width) && m.h === Math.round(line[3] * page.height)));
+});
+
+test("shared manuscript rows are never split into image boxes", () => {
+  const line = data.lineRegions["15"].lines[21];
+  const shared = linesForPage(data, 15).filter((l) => l.sectionId.startsWith("lr-i-2-") && l.physicalRect[1] === line[1]);
+  assert.equal(shared.length, 2);
+  assert.ok(shared.every((l) => l.partial));
+  assert.ok(shared.every((l) => l.physicalRect[0] === line[0] && l.physicalRect[2] === line[2]));
+
+  const page = data.pageByNumber.get(15);
+  const marks = ["lr-i-2-s1", "lr-i-2-s2"].flatMap((sid) =>
+    autoMarks(data, data.sectionById.get(sid)).filter((m) => m.page === 15 && m.y === Math.round(line[1] * page.height))
+  );
+  assert.ok(marks.length >= 2);
+  assert.ok(marks.every((m) => m.x === Math.round(line[0] * page.width) && m.w === Math.round(line[2] * page.width)));
 });
 
 test("Diff: geändert, neu, gelöscht", () => {

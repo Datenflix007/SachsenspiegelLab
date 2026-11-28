@@ -133,34 +133,15 @@ export async function openEditor({ data, articleId, page, sectionId = null, stat
     if (direction < 0) return [...offsets].reverse().find((x) => x < at) ?? 0;
     return offsets.find((x) => x > at) ?? text.length;
   };
-  const sourceRegionsFor = (t) => state.paras[t.sectionId]?.textRegions || t.textRegions || [];
   function textRegionRect(sid, index) {
     const target = textRegionsOf(sid)[index];
     if (!target) return null;
     const page = data.lineRegions?.[String(target.pageNumber)];
     const line = page?.lines?.[target.line];
     if (!line) return null;
-    const fragments = [];
-    for (const t of data.transcriptionsByPage.get(target.pageNumber) || []) {
-      sourceRegionsFor(t).forEach((r, regionIndex) => {
-        if (r.pageNumber !== target.pageNumber || r.line !== target.line) return;
-        const text = t.plainText.slice(r.from, r.to).trim();
-        fragments.push({ sectionId: t.sectionId, regionIndex, length: Math.max(1, text.length), order: (data.articleIndex.get(t.articleId) ?? 0) * 100 + t.section });
-      });
-    }
-    if (!fragments.some((f) => f.sectionId === sid && f.regionIndex === index)) {
-      const t = secById.get(sid);
-      fragments.push({ sectionId: sid, regionIndex: index, length: Math.max(1, t?.plainText.slice(target.from, target.to).trim().length || 0), order: (data.articleIndex.get(t?.articleId) ?? 0) * 100 + (t?.section || 0) });
-    }
-    fragments.sort((a, b) => a.order - b.order || a.regionIndex - b.regionIndex);
-    const total = fragments.reduce((sum, fragment) => sum + fragment.length, 0);
-    let x = line[0];
-    for (const fragment of fragments) {
-      const w = (line[2] * fragment.length) / total;
-      if (fragment.sectionId === sid && fragment.regionIndex === index) return [x, line[1], w, line[3]];
-      x += w;
-    }
-    return null;
+    // The drawing bounds are measured from the manuscript. Character counts in
+    // a modern edition cannot determine a horizontal position in handwriting.
+    return line;
   }
   function nudgeTextBoundary(sid, index, edge, delta) {
     const t = secById.get(sid);
