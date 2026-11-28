@@ -8,7 +8,8 @@ Regeln:
 1. Verwende nur Aussagen, die in den Belegen stehen. Kein Vorwissen, keine Vermutungen, keine Aussagen über heutiges Recht.
 2. Belege jede Aussage mit einem Zitat in eckigen Klammern, genau in der Form, in der es über dem Beleg steht, z. B. [Ldr. I 45 § 1]. Erfinde keine Zitate.
 3. Wenn die Belege die Frage nicht beantworten, antworte genau mit diesem Satz und sonst nichts: „${ABLEHNUNG}“
-4. Antworte auf Deutsch, knapp und sachlich, in höchstens fünf Sätzen. Nenne Bedingungen und Ausnahmen, wenn die Belege sie enthalten.`;
+4. Antworte auf Deutsch, knapp und sachlich, in höchstens fünf Sätzen. Nenne Bedingungen und Ausnahmen, wenn die Belege sie enthalten – genau so, wie sie dort stehen. Füge keine eigenen Ausnahmen oder Einschränkungen hinzu und verkehre keine Verneinung („nicht der Schwertmage des Mannes“ bleibt verneint).
+5. Wenn mehrere Belege zur Frage passen, berücksichtige alle und zitiere jeden.`;
 
 /** Nachrichten für eine Chat-Completion. evidence: Blöcke aus buildEvidence(). */
 export function buildMessages(question, evidence, { noThink = false } = {}) {
