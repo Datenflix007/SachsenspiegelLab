@@ -48,5 +48,26 @@ export async function loadConcepts() {
   return readJson("data/concepts.jsonld");
 }
 
+/** knowledge.md → [{ id, titel, status, quellen, text }]; je „## Titel“ ein zitierfähiger Abschnitt. */
+export function parseKnowledge(md) {
+  const out = [];
+  for (const part of md.replace(/\r/g, "").split(/^## /m).slice(1)) {
+    const [head, ...rest] = part.split("\n");
+    const titel = head.trim();
+    const body = rest.join("\n").trim();
+    const st = body.match(/^Status:\s*([^·\n]+?)\s*(?:·\s*Quellen:\s*(.+))?$/m);
+    const text = body.replace(/^Status:.*$/m, "").replace(/\s+/g, " ").trim();
+    const slug = titel
+      .toLowerCase()
+      .replace(/ß/g, "ss")
+      .normalize("NFD")
+      .replace(/[̀-ͯ]/g, "")
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-|-$/g, "");
+    out.push({ id: `wissen-${slug}`, titel, status: st?.[1]?.trim() || "KI-Entwurf", quellen: st?.[2]?.trim() || "", text });
+  }
+  return out;
+}
+
 /** Normalisierung für Wortlaut-Vergleiche (Leerraum). */
 export const normWs = (s) => s.replace(/\s+/g, " ").trim();

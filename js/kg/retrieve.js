@@ -162,19 +162,20 @@ const rankOf = (scores) => {
 };
 
 // ---------------- Index ----------------
-export function createRetriever({ chunks, concepts, articles, vectors = null, dim = 0 }) {
+export function createRetriever({ chunks, concepts, articles, wissen = [], vectors = null, dim = 0 }) {
   const matcher = buildConceptMatcher(concepts);
   const bm = buildBm25(chunks.map((c) => c.lex));
   const sectionIndex = new Map();
   for (const a of Object.values(articles)) for (const p of a.paragraphen) sectionIndex.set(p.id, { article: a, paragraph: p });
-  return { chunks, concepts, articles, vectors, dim, matcher, bm, sectionIndex };
+  const wissenIndex = new Map(wissen.map((w) => [w.id, w]));
+  return { chunks, concepts, articles, wissenIndex, vectors, dim, matcher, bm, sectionIndex };
 }
 
 /**
  * Suche. qvec: normierter Frage-Vektor (oder null → nur lexikal + Graph).
  * Rückgabe: { concepts, sections:[{sectionId, score, via, chunks:[…]}], ranking:[…] }
  */
-export function search(R, question, qvec, { topSections = 5, expand = 3, rrfK = 60, weights = { dense: 1, bm25: 0.8, graph: 1 } } = {}) {
+export function search(R, question, qvec, { topSections = 5, expand = 3, maxWissen = 2, rrfK = 60, weights = { dense: 1, bm25: 0.8, graph: 1 } } = {}) {
   const n = R.chunks.length;
   const detected = detectConcepts(R.matcher, question);
   const cw = conceptWeights(R.matcher, detected);
@@ -212,8 +213,22 @@ export function search(R, question, qvec, { topSections = 5, expand = 3, rrfK = 
     e.chunks.push({ ...c, score: fused[i], dense: dense ? dense[i] : null, bm25: lex[i], graph: graph[i] });
     bySec.set(c.sectionId, e);
   }
-  const secs = [...bySec.values()].map((e) => ({ ...e, score: e.best + 0.3 * e.rest, via: "suche" })).sort((a, b) => b.score - a.score);
-  const primary = secs.slice(0, topSections);
+  // Hintergrundwissen (knowledge.md) nur bei wörtlichem Bezug zur Frage und höchstens maxWissen Abschnitte
+  const isWissen = (e) => e.chunks[0].typ === "wissen";
+  const secs = [...bySec.values()]
+    .filter((e) => !isWissen(e) || e.chunks.some((c) => c.bm25 > 0))
+    .map((e) => ({ ...e, score: e.best + 0.3 * e.rest, via: isWissen(e) ? "wissen" : "suche" }))
+    .sort((a, b) => b.score - a.score);
+  const primary = [];
+  let nW = 0;
+  for (const e of secs) {
+    if (primary.length >= topSections) break;
+    if (isWissen(e)) {
+      if (nW >= maxWissen) continue;
+      nW++;
+    }
+    primary.push(e);
+  }
   const chosen = new Set(primary.map((s) => s.sectionId));
 
   // Graph-Erweiterung 1: Querverweise der beiden besten Artikel
@@ -232,7 +247,7 @@ export function search(R, question, qvec, { topSections = 5, expand = 3, rrfK = 
   // Graph-Erweiterung 2: Rechtssätze mit genau der erkannten Rolle als Adressat/Objekt
   for (const s of secs) {
     if (extra.length >= expand) break;
-    if (chosen.has(s.sectionId)) continue;
+    if (chosen.has(s.sectionId) || s.via === "wissen") continue;
     if (s.chunks.some((c) => c.typ === "rechtssatz" && (c.roles || []).some((r) => detected.includes(r)))) {
       extra.push({ ...s, via: "gleiche Rolle" });
       chosen.add(s.sectionId);
@@ -249,6 +264,15 @@ export function buildEvidence(R, result, { maxChars = 7600 } = {}) {
   const blocks = [];
   let used = 0;
   for (const s of result.sections) {
+    const w = R.wissenIndex?.get(s.sectionId);
+    if (w) {
+      const block = `[Wissen: ${w.titel}] – Hintergrundwissen aus knowledge.md (${w.status}), KEIN Sachsenspiegel-Text
+${w.text}`;
+      if (used + block.length > maxChars && blocks.length) continue;
+      used += block.length;
+      blocks.push({ sectionId: w.id, zitierform: `Wissen: ${w.titel}`, via: "wissen", wissen: true, text: block });
+      continue;
+    }
     const hit = R.sectionIndex.get(s.sectionId);
     if (!hit) continue;
     const { article: a, paragraph: p } = hit;

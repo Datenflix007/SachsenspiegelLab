@@ -21,7 +21,7 @@ import { createHash } from "node:crypto";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import * as yaml from "js-yaml";
-import { p, readJson } from "./lib.mjs";
+import { p, readJson, parseKnowledge } from "./lib.mjs";
 import { buildStore, toTurtle, loadContext } from "./graph.mjs";
 
 export const EMBEDDING = {
@@ -64,10 +64,13 @@ async function main() {
   await put("graph.jsonld", JSON.stringify({ "@context": ctx, "@graph": [...docs, ...conceptsDoc.konzepte] }, null, 1) + "\n");
 
   // --- App-Daten ---
+  // Hintergrundwissen aus knowledge.md (je „## Titel“ ein zitierfähiger Abschnitt)
+  const wissen = parseKnowledge(await readFile(p("knowledge.md"), "utf8"));
   const kg = {
     version: INDEX_VERSION,
     articles: Object.fromEntries(docs.map((d) => [d.id, d])),
     concepts: concepts.konzepte,
+    wissen,
   };
   await put("kg.json", JSON.stringify(kg) + "\n");
 
@@ -80,6 +83,9 @@ async function main() {
 
   // --- Chunks ---
   const chunks = [];
+  for (const w of wissen) {
+    chunks.push({ id: w.id, typ: "wissen", sectionId: w.id, articleId: null, zitierform: `Wissen: ${w.titel}`, text: `${w.titel}. ${w.text}`, tags: [], roles: [], lex: `${w.titel} ${w.text}` });
+  }
   for (const d of docs) {
     for (const par of d.paragraphen) {
       const artTags = [...d.rollen.ids, ...d.begriffe.ids];
@@ -142,7 +148,7 @@ async function main() {
 
   // --- Manifest (ohne Zeitstempel, damit der Build reproduzierbar bleibt) ---
   const nRs = docs.reduce((n, d) => n + d.paragraphen.reduce((m, x) => m + x.rechtssaetze.length, 0), 0);
-  const inputs = sha(JSON.stringify(docs) + JSON.stringify(concepts) + (await readFile(p("data/ontology.ttl"), "utf8")));
+  const inputs = sha(JSON.stringify(docs) + JSON.stringify(concepts) + JSON.stringify(wissen) + (await readFile(p("data/ontology.ttl"), "utf8")));
   const manifest = {
     name: "SachsenspiegelLab – Wissensgraph",
     version: `${INDEX_VERSION}.${inputs.slice(0, 12)}`,

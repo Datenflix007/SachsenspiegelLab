@@ -30,6 +30,8 @@ export function splitSectionId(sid) {
  */
 export function parseZitat(s) {
   const t = s.replace(/\s+/g, " ").trim();
+  const w = t.match(/^Wissen:\s*(.+)$/i);
+  if (w) return { wissen: w[1].trim() };
   let m = t.match(/^Ldr\.? ?Vorr\.?(?:,? ?§ ?(\d+))?$/i);
   if (m) return { articleId: "lr-prolog", section: m[1] ? Number(m[1]) : null };
   m = t.match(/^Ldr\.? ?(III|II|I) ?(\d{1,2})(?:,? ?§ ?(\d{1,2}))?$/i);
@@ -55,15 +57,21 @@ export function extractZitate(answer) {
  * belegIds: Set der Paragraph-IDs (z. B. "lr-i-45-s1") im Belegpaket.
  * Ein Zitat ohne § gilt, wenn mindestens ein § dieses Artikels im Belegpaket liegt.
  */
-export function pruefeZitate(answer, belegIds) {
+export function pruefeZitate(answer, belegIds, { wissenTitel = [] } = {}) {
   const ids = new Set(belegIds);
   const articles = new Set([...ids].map((x) => splitSectionId(x).articleId));
+  const wt = new Set(wissenTitel.map((x) => x.toLowerCase()));
   const zitate = extractZitate(answer);
   const gueltig = [];
   const ungueltig = [];
   for (const z of zitate) {
     if (!z.parsed) {
       ungueltig.push({ ...z, grund: "Format nicht erkannt" });
+      continue;
+    }
+    if (z.parsed.wissen) {
+      if (wt.has(z.parsed.wissen.toLowerCase())) gueltig.push({ ...z, sectionId: null });
+      else ungueltig.push({ ...z, grund: "nicht im Belegpaket" });
       continue;
     }
     const sid = z.parsed.section ? `${z.parsed.articleId}-s${z.parsed.section}` : null;

@@ -10,9 +10,9 @@ name: Wissensgraph prüfen
 
 on:
   push:
-    paths: ["data/**", "scripts/**", "js/kg/**", "build/**", "package.json", "package-lock.json", ".github/workflows/knowledge-graph.yml"]
+    paths: ["data/**", "knowledge.md", "scripts/**", "js/kg/**", "js/curate/**", "build/**", "package.json", "package-lock.json", ".github/workflows/knowledge-graph.yml"]
   pull_request:
-    paths: ["data/**", "scripts/**", "js/kg/**", "build/**", "package.json", "package-lock.json", ".github/workflows/knowledge-graph.yml"]
+    paths: ["data/**", "knowledge.md", "scripts/**", "js/kg/**", "js/curate/**", "build/**", "package.json", "package-lock.json", ".github/workflows/knowledge-graph.yml"]
   workflow_dispatch:
 
 permissions:
