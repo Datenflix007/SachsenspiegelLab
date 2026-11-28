@@ -6,6 +6,28 @@ und **eigene Annotationen** nebeneinander, dazu alle 196 Seiten der **Dresdner B
 
 Unterseite von [datenflix007.github.io](https://datenflix007.github.io/), rein statisch (HTML/CSS/JS, ES-Module), ohne Build-Server.
 
+## Schnellstart: Fragen stellen
+
+**Windows:** `start.cmd` doppelklicken. **macOS/Linux:** `./start.sh`.
+
+Das Skript
+1. prüft, ob [Ollama](https://ollama.com) installiert ist, und bietet sonst die Installation an (winget bzw. brew/Installationsskript),
+2. startet Ollama mit Freigabe für die Webseite (`OLLAMA_ORIGINS`: localhost und datenflix007.github.io),
+3. lädt einmalig das Sprachmodell `gemma4:e2b` (ca. 4,6 GB), falls es fehlt,
+4. startet einen lokalen Webserver (Python, sonst Node, sonst ein eingebauter PowerShell-Server) und
+5. öffnet `#fragen` im Browser, bereits mit Ollama verbunden.
+
+| Aufruf | Wirkung |
+|---|---|
+| `start.cmd` / `./start.sh` | diese Arbeitskopie unter http://localhost:8000 |
+| `start.cmd -Ziel github` / `./start.sh --github` | die GitHub Page öffnen und dort das lokale Ollama nutzen (Browser fragt ggf. nach Zugriff aufs lokale Netzwerk) |
+| `start.cmd -Modell ministral-3:3b` / `--modell …` | anderes Ollama-Modell |
+| `start.cmd -OhneOllama` / `--ohne-ollama` | kein Ollama; die Seite lädt das Modell per WebLLM direkt im Browser (WebGPU nötig) |
+| `start.cmd -Port 8080 -KeinBrowser` | anderer Port, Browser nicht öffnen |
+
+Ohne Skript geht es auch so: Seite über einen Webserver öffnen, unter „Fragen“ entweder ein WebLLM-Modell laden
+oder „Mit lokalem Ollama verbinden“ wählen.
+
 ## Funktionen
 
 - **Übersicht** – Themenkarten (Landrecht/Lehnrecht) mit konkreten Artikelintervallen und ein Gesamtverzeichnis

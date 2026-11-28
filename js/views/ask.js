@@ -5,7 +5,7 @@
 // Ohne WebGPU oder ohne geladenes Modell: Trefferliste mit Rechtssätzen.
 
 import { html, esc, $, download, storage } from "../util.js";
-import { engine, MODELS, webgpuInfo, modelBytes } from "../kg/engine.js";
+import { engine, MODELS, webgpuInfo, modelBytes, OLLAMA_MODEL } from "../kg/engine.js";
 import { splitSectionId } from "../kg/cite.js";
 import { ABLEHNUNG } from "../kg/prompt.js";
 
@@ -15,6 +15,8 @@ const gb = (bytes) => (bytes / 1e9).toLocaleString("de-DE", { maximumFractionDig
 
 export function renderAsk(ctx) {
   const evalMode = ctx.params.get("eval") === "1";
+  const wantOllama = ctx.params.get("backend") === "ollama";
+  const ollamaModel = ctx.params.get("model") || storage.get("ssl.ollamaModel", OLLAMA_MODEL);
   const q0 = ctx.params.get("q") || "";
   const savedModel = storage.get("ssl.llmModel", MODELS[0].id);
 
@@ -41,6 +43,13 @@ export function renderAsk(ctx) {
       <div class="ask-semantic">
         <button type="button" class="btn btn--small" data-load-emb>Semantische Suche aktivieren (ca. 120 MB)</button>
         <span class="meta-source" data-emb-status>Ohne sie sucht die Seite nur nach Wörtern und Begriffen.</span>
+      </div>
+      <div class="ask-ollama">
+        <span class="eyebrow">oder lokal über Ollama</span>
+        <label class="visually-hidden" for="ollamaModel">Ollama-Modell</label>
+        <input id="ollamaModel" class="field" data-ollama-model value="${ollamaModel}" size="14" spellcheck="false" />
+        <button type="button" class="btn btn--small" data-connect-ollama>Mit lokalem Ollama verbinden</button>
+        <span class="meta-source" data-ollama-status>Kein WebGPU nötig. Am einfachsten mit dem Startskript <code>start.cmd</code> (Windows) bzw. <code>start.sh</code>.</span>
       </div>
       <div class="ask-progress" data-progress hidden>
         <progress max="1" value="0"></progress>
@@ -132,7 +141,7 @@ export function renderAsk(ctx) {
       .then(() => {
         renderExamples();
         if (engine.embedder) markEmbReady();
-        if (q0) ask(q0);
+        if (q0 && !wantOllama) ask(q0);
       })
       .catch((e) => (out.innerHTML = `<p class="notice notice--warn" role="alert">Der Wissensgraph konnte nicht geladen werden (${esc(e.message)}).</p>`));
     webgpuInfo().then((g) => {
@@ -186,6 +195,31 @@ export function renderAsk(ctx) {
       hideProgress();
       refreshModelInfo();
     });
+    async function connectOllama() {
+      const st = $("[data-ollama-status]", root);
+      const model = $("[data-ollama-model]", root).value.trim() || OLLAMA_MODEL;
+      st.textContent = "Verbinde …";
+      try {
+        await engine.connectOllama(model);
+        storage.set("ssl.ollamaModel", model);
+        st.textContent = `Verbunden: ${engine.ollama.model} (Ollama, lokal).`;
+        gpuEl.innerHTML = `<span class="ok-dot"></span> Antworten kommen vom lokalen Ollama: <b>${esc(engine.ollama.model)}</b>.`;
+        if (!engine.embedder) {
+          await engine.loadEmbedder((p) => showProgress(p.total ? p.loaded / p.total : null, p.text));
+          markEmbReady();
+          hideProgress();
+        }
+        refreshModelInfo();
+        return true;
+      } catch (e) {
+        st.textContent = e.message;
+        return false;
+      }
+    }
+    $("[data-connect-ollama]", root).addEventListener("click", connectOllama);
+    if (wantOllama && !engine.ollama) engine.loadIndex().then(connectOllama).then((ok) => ok && q0 && ask(q0));
+    else if (engine.ollama) $("[data-ollama-status]", root).textContent = `Verbunden: ${engine.ollama.model} (Ollama, lokal).`;
+
     btnClear.addEventListener("click", async () => {
       const m = MODELS.find((x) => x.id === sel.value);
       await engine.clearCache(gpu.f16 === false ? m.alt : m.id);
@@ -219,10 +253,10 @@ export function renderAsk(ctx) {
       let result = null;
       try {
         const r = await engine.retrieve(q);
-        const answerBox = engine.llm ? `<section class="card ask-answer" data-answer><p class="meta-source">Antwort wird erzeugt …</p></section>` : noLlmNote(r);
+        const answerBox = engine.ready ? `<section class="card ask-answer" data-answer><p class="meta-source">Antwort wird erzeugt …</p></section>` : noLlmNote(r);
         out.innerHTML = answerBox + conceptLine(r) + evidenceHtml(r);
         result = { frage: q, konzepte: r.concepts, belege: r.evidence.map((b) => ({ zitierform: b.zitierform, via: b.via })), semantisch: r.dense };
-        if (engine.llm) {
+        if (engine.ready) {
           const box = $("[data-answer]", out);
           const a = await engine.answer(q, r.evidence, (t) => (box.innerHTML = `<div class="ask-answer__text is-streaming">${formatAnswer(t, null)}</div>`));
           box.innerHTML = answerHtml(a, r);

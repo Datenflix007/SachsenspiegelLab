@@ -9,6 +9,8 @@ import { pruefeZitate } from "./cite.js";
 export const TRANSFORMERS_URL = "https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.3.2";
 export const WEBLLM_URL = "https://esm.run/@mlc-ai/web-llm@0.2.89";
 const HF = "https://huggingface.co/mlc-ai";
+export const OLLAMA_DEFAULT = "http://localhost:11434";
+export const OLLAMA_MODEL = "gemma4:e2b"; // im Pilot bestes Modell (siehe docs/pilot/BERICHT.md)
 
 /**
  * Wählbare Sprachmodelle (WebLLM 0.2.89). size = gemessene Downloadgröße der Gewichte (GB),
@@ -107,6 +109,7 @@ export class QaEngine {
     if (this.llm && this.modelId === modelId) return;
     const webllm = await import(WEBLLM_URL);
     if (this.llm) await this.llm.unload?.();
+    this.ollama = null;
     const worker = new Worker(new URL("./llm-worker.js", import.meta.url), { type: "module" });
     this.llm = await webllm.CreateWebWorkerMLCEngine(worker, modelId, {
       initProgressCallback: (r) => onProgress?.({ progress: r.progress, text: r.text }),
@@ -137,8 +140,66 @@ export class QaEngine {
     return { ...res, evidence, dense: !!qvec };
   }
 
+  /**
+   * Alternative zu WebLLM: ein lokal laufendes Ollama (http://localhost:11434). Braucht kein WebGPU.
+   * Von einer anderen Herkunft aus (z. B. GitHub Pages) muss Ollama mit OLLAMA_ORIGINS gestartet sein
+   * (das Startskript start.ps1/start.sh erledigt das).
+   */
+  async connectOllama(model, host = OLLAMA_DEFAULT) {
+    let res;
+    try {
+      res = await fetch(`${host}/api/tags`);
+    } catch {
+      throw new Error(`Ollama unter ${host} nicht erreichbar (läuft es? Bei Aufruf von GitHub Pages muss OLLAMA_ORIGINS gesetzt sein – Startskript nutzen).`);
+    }
+    if (!res.ok) throw new Error(`Ollama antwortet mit HTTP ${res.status}`);
+    const names = ((await res.json()).models || []).map((m) => m.name);
+    const hit = names.find((n) => n === model || n === `${model}:latest`);
+    if (!hit) throw new Error(`Modell „${model}“ ist in Ollama nicht installiert (vorhanden: ${names.join(", ") || "keine"}). Installieren mit: ollama pull ${model}`);
+    this.ollama = { host, model: hit };
+    this.llm = null;
+    this.modelId = `ollama:${hit}`;
+  }
+
+  async answerOllama(messages, onToken) {
+    const res = await fetch(`${this.ollama.host}/api/chat`, {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ model: this.ollama.model, messages, stream: true, think: false, options: { temperature: 0.1, top_p: 0.9, num_predict: 400, num_ctx: 4096 } }),
+    });
+    if (!res.ok || !res.body) throw new Error(`Ollama: HTTP ${res.status}`);
+    const reader = res.body.getReader();
+    const dec = new TextDecoder();
+    let buf = "";
+    let text = "";
+    for (;;) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      buf += dec.decode(value, { stream: true });
+      let nl;
+      while ((nl = buf.indexOf("\n")) >= 0) {
+        const line = buf.slice(0, nl).trim();
+        buf = buf.slice(nl + 1);
+        if (!line) continue;
+        const j = JSON.parse(line);
+        text += j.message?.content || "";
+        onToken?.(cleanAnswer(text));
+      }
+    }
+    return text;
+  }
+
+  get ready() {
+    return !!(this.llm || this.ollama);
+  }
+
   /** Antwort erzeugen; onToken erhält den bisherigen Text. */
   async answer(question, evidence, onToken) {
+    if (this.ollama && !this.llm) {
+      const t0 = performance.now();
+      const clean = cleanAnswer(await this.answerOllama(buildMessages(question, evidence), onToken));
+      return { text: clean, ms: Math.round(performance.now() - t0), check: pruefeZitate(clean, evidence.map((b) => b.sectionId)) };
+    }
     if (!this.llm) throw new Error("Kein Sprachmodell geladen.");
     const m = MODELS.find((x) => x.id === this.modelId || x.alt === this.modelId);
     const messages = buildMessages(question, evidence, { noThink: !!m?.thinking });
