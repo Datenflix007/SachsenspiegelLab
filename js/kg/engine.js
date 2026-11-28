@@ -15,10 +15,10 @@ const HF = "https://huggingface.co/mlc-ai";
  * wird zur Laufzeit aus der Modell-Konfiguration nachgeprüft.
  */
 export const MODELS = [
-  { id: "gemma-4-E2B-it-q4f16_1-MLC", label: "Gemma 4 E2B (empfohlen)", size: 2.8, vram: 3.4, f16: true, alt: "gemma-4-E2B-it-q4f32_1-MLC", note: "beste Zitierdisziplin im Test; gutes Deutsch" },
-  { id: "Qwen3-4B-q4f16_1-MLC", label: "Qwen3 4B", size: 2.26, vram: 3.4, f16: true, alt: "Qwen3-4B-q4f32_1-MLC", thinking: true, note: "stark, Denkmodus wird abgeschaltet" },
-  { id: "Ministral-3-3B-Instruct-2512-BF16-q4f16_1-MLC", label: "Ministral 3 3B", size: 1.93, vram: 2.9, f16: true, alt: "Ministral-3-3B-Instruct-2512-BF16-q4f32_1-MLC", note: "europäische Sprachen" },
-  { id: "Qwen3-1.7B-q4f16_1-MLC", label: "Qwen3 1.7B (leicht)", size: 0.97, vram: 2.0, f16: true, alt: "Qwen3-1.7B-q4f32_1-MLC", thinking: true, note: "für schwächere Grafikkarten; ungenauer" },
+  { id: "gemma-4-E2B-it-q4f16_1-MLC", label: "Gemma 4 E2B (empfohlen)", size: 2.8, vram: 3.4, f16: true, alt: "gemma-4-E2B-it-q4f32_1-MLC", note: "im Pilottest 30/30 Antworten korrekt zitiert, alle Negativfragen abgelehnt; gutes Deutsch" },
+  { id: "Qwen3-4B-q4f16_1-MLC", label: "Qwen3 4B", size: 2.26, vram: 3.4, f16: true, alt: "Qwen3-4B-q4f32_1-MLC", thinking: true, note: "im Pilot nicht im Browser getestet; Denkmodus wird abgeschaltet" },
+  { id: "Ministral-3-3B-Instruct-2512-BF16-q4f16_1-MLC", label: "Ministral 3 3B", size: 1.93, vram: 2.9, f16: true, alt: "Ministral-3-3B-Instruct-2512-BF16-q4f32_1-MLC", note: "kleiner; im Pilottest zitierte es in 5 von 30 Antworten außerhalb der Belege (verworfen)" },
+  { id: "Qwen3-1.7B-q4f16_1-MLC", label: "Qwen3 1.7B (leicht)", size: 0.97, vram: 2.0, f16: true, alt: "Qwen3-1.7B-q4f32_1-MLC", thinking: true, note: "für schwächere Grafikkarten; im Pilot nicht getestet, vermutlich ungenauer" },
 ];
 
 const once = (fn) => {
