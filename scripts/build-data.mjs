@@ -64,6 +64,8 @@ async function main() {
   for (const f of await readdir(p("data/articles")).catch(() => [])) {
     if (!f.endsWith(".jsonld")) continue;
     const doc = await readJson(`data/articles/${f}`);
+    // Basisstufe: Originaltext ist noch nicht am Druck geprüft → Ansicht behält den bisherigen Text
+    if (doc.stufe === "basis") continue;
     for (const par of doc.paragraphen) kgSections.set(`${doc.id}#${par.nr}`, par);
   }
 

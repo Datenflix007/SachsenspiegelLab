@@ -154,7 +154,17 @@ if (!errors.length) {
 }
 
 console.log(`Geprüft: ${articles.length} Artikel, ${concepts.konzepte.length} Konzepte${shaclInfo}`);
-if (warnings.length) console.log(`\nWarnungen (${warnings.length}):\n  ` + [...new Set(warnings)].join("\n  "));
+if (warnings.length) {
+  // gleichartige Warnungen zusammenfassen (z. B. viele Basisartikel ohne Fundstelle)
+  const groups = new Map();
+  for (const w of new Set(warnings)) {
+    const k = w.replace(/^.*?(?:§ \d+|jsonld): /, "").replace(/„[^“]*“/g, "„…“").replace(/\d+/g, "#");
+    if (!groups.has(k)) groups.set(k, []);
+    groups.get(k).push(w);
+  }
+  const lines = [...groups.values()].map((ws) => (ws.length > 3 ? `${ws[0]}  (+ ${ws.length - 1} gleichartige)` : ws.join("\n  ")));
+  console.log(`\nWarnungen (${warnings.length}):\n  ` + lines.join("\n  "));
+}
 if (errors.length) {
   console.error(`\nFEHLER (${errors.length}):\n  ` + errors.join("\n  "));
   process.exit(1);

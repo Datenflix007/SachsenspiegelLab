@@ -32,5 +32,7 @@
 | cq-26 | Welche Regeln gelten für Frauen (einschließlich Ehefrauen, Witwen und Jungfrauen)? | Ldr. I 31, Ldr. I 41, Ldr. I 45, Ldr. I 46, Ldr. I 47 | Ldr. I 31, Ldr. I 41, Ldr. I 45, Ldr. I 46, Ldr. I 47 | ok |
 | cq-27 | Welche Artikel verweisen auf Ldr. I 45? | Ldr. I 31, Ldr. I 41, Ldr. I 42 | Ldr. I 31, Ldr. I 41, Ldr. I 42 | ok |
 | cq-28 | Darf eine Witwe wieder heiraten? | – | – | ok |
-| cq-29 | Welche Strafe steht auf Diebstahl? | – | – | ok |
-| cq-30 | Wie viel Morgengabe erhält eine Ehefrau? | – | – | ok |
+| cq-29 | Welche Strafe steht auf Diebstahl? | – | – | nur Suche |
+| cq-30 | Was darf ein Mann seiner Frau als Morgengabe geben? | – | – | nur Suche |
+| cq-31 | Wie lange dauert der Mutterschutz? | – | – | ok |
+| cq-32 | Was regelt der Sachsenspiegel zum Buchdruck? | – | – | ok |

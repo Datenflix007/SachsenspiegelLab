@@ -9,6 +9,7 @@
     "@context": { "const": "../context.jsonld" },
     "id": { "type": "string", "pattern": "^(lr-prolog|lr-(i|ii|iii)-[1-9][0-9]?|lehnrecht-[1-9][0-9]?)$" },
     "typ": { "const": "Artikel" },
+    "stufe": { "enum": ["basis", "vertieft"], "description": "basis = Text/Übersetzung/Titel; vertieft = zusätzlich OCR am Druck, Rollen, Begriffe, Rechtssätze" },
     "buch": { "enum": ["lr-i", "lr-ii", "lr-iii", "lehnrecht"] },
     "artikel": { "type": "integer", "minimum": 0, "maximum": 99 },
     "zitierform": { "type": "string", "pattern": "^(Ldr\\. (Vorr\\.|(I|II|III) [0-9]+)|Lnr\\. [0-9]+)$" },

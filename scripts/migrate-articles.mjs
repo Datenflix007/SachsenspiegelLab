@@ -9,6 +9,9 @@
  *   data/transcriptions.json            → Seiten der Dresdner Hs. (geschätzt)
  *   data/content/*.json                 → Übersetzung, Titel/Bedeutung als Ausgangspunkt (ki-entwurf)
  *
+ * Ergebnis ist die Stufe „basis“ (Text, Übersetzung, Titel/Beschreibung; noch ohne Rollen, Begriffe, Rechtssätze und
+ * ohne OCR-Prüfung am Druck). Die Vertiefung setzt "stufe": "vertieft".
+ *
  * Sicherheitsregeln:
  *   - Vorhandene Dateien werden NIE überschrieben (Abbruch mit Hinweis).
  *   - Nur ausdrücklich genannte IDs werden migriert. Ein Massenlauf braucht --alle.
@@ -60,14 +63,16 @@ async function main() {
       const key = `${id}#${s.section}`;
       const text_ocr = ocrBaseText(s.text);
       const corr = corrections[key];
+      // Ältere Korrekturen aus corrections.json sind nicht am Druck geprüft (teils nachweislich falsch):
+      // nur als „unsicher“ vermerken, den Text NICHT ändern. Korrigiert wird erst bei der OCR-Prüfung am Druckbild.
       const ocr_hinweise = (corr?.replace || [])
         .filter(([a]) => text_ocr.includes(a))
         .map(([a, b]) => ({
           typ: "OcrHinweis",
-          art: /^[\sIVXLC.,;:]*$/.test(a.replace(/[a-zäöü]/g, "")) && !b.trim() ? "apparat" : "korrigiert",
+          art: "unsicher",
           ocr: a,
           lesung: b,
-          beleg_druck: "Kandidat aus corrections.json – am Druckbild zu prüfen",
+          hinweis: "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
           provenienz: "ki-entwurf",
         }));
       const text = applyHints(text_ocr, ocr_hinweise);
@@ -80,11 +85,11 @@ async function main() {
         zitierform: zitierform(id, s.section),
         kapitel_oldenburg: null,
         luebben: l
-          ? { seite: String(l.seite), zeile: l.zeile, bis_seite: String(l.bis_seite), bis_zeile: l.bis_zeile, blatt: l.blatt, bild: l.bild, methode: "hocr-abgleich" }
+          ? { seite: String(l.seite), zeile: l.zeile, ...(l.bis_seite && l.bis_zeile ? { bis_seite: String(l.bis_seite), bis_zeile: l.bis_zeile } : {}), blatt: l.blatt, bild: l.bild, methode: "hocr-abgleich" }
           : null,
         handschrift: { seiten: t?.pages || [], zuordnung: t?.pageMapping || "unbekannt" },
         text_ocr,
-        text_original: { text, provenienz: ocr_hinweise.length ? "ki-entwurf" : "quelle" },
+        text_original: { text, provenienz: ocr_hinweise.some((h) => h.art === "korrigiert" || h.art === "apparat") ? "ki-entwurf" : "quelle" },
         ocr_hinweise,
         uebersetzung_frei: { text: c.sections?.[String(s.section)] || "(fehlt)", provenienz: "ki-entwurf" },
         rechtssaetze: [],
@@ -94,13 +99,14 @@ async function main() {
       "@context": "../context.jsonld",
       id,
       typ: "Artikel",
+      stufe: "basis",
       buch: book,
       artikel: art,
       zitierform: zitierform(id),
       status: "ki-entwurf",
       ueberschrift_original: null,
       titel_modern: { text: c.title || "(fehlt)", provenienz: "ki-entwurf" },
-      beschreibung_modern: { text: c.significance || "(fehlt)", provenienz: "ki-entwurf" },
+      beschreibung_modern: { text: c.significance || (c.keyPoints || []).join("; ") || "(fehlt)", provenienz: "ki-entwurf" },
       begriffe: { ids: [], provenienz: "ki-entwurf" },
       rollen: { ids: [], provenienz: "ki-entwurf" },
       querverweise: [],

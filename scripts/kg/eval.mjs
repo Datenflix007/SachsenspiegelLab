@@ -62,8 +62,8 @@ for (const cq of cqs) {
   const res = search(R, cq.frage, await qvec(cq.frage));
   const evidence = buildEvidence(R, res);
   const articles = evidence.filter((b) => !b.wissen && !b.begriff).map((b) => splitSectionId(b.sectionId).articleId);
-  const want = cq.erwartet || [];
-  const firstRank = want.length ? Math.min(...want.map((a) => articles.indexOf(a)).filter((x) => x >= 0)) : null;
+  const want = cq.erwartet_suche || cq.erwartet || [];
+  const firstRank = want.length ? Math.min(...(cq.akzeptiert_suche || want).map((a) => articles.indexOf(a)).filter((x) => x >= 0)) : null;
   const row = {
     id: cq.id,
     frage: cq.frage,
@@ -71,7 +71,8 @@ for (const cq of cqs) {
     erwartet: want,
     konzepte: res.concepts,
     belege: evidence.map((b) => ({ zitierform: b.zitierform, via: b.via })),
-    treffer: want.length ? want.filter((a) => articles.includes(a)).length / want.length : null,
+    // akzeptiert_suche: eine der genannten Stellen genügt
+    treffer: cq.akzeptiert_suche ? (cq.akzeptiert_suche.some((a) => articles.includes(a)) ? 1 : 0) : want.length ? want.filter((a) => articles.includes(a)).length / want.length : null,
     ersterTrefferRang: Number.isFinite(firstRank) ? firstRank + 1 : null,
   };
   if (LLM) {
@@ -82,14 +83,15 @@ for (const cq of cqs) {
     row.ms = ms;
     row.zitatpruefung = { urteil: check.urteil, gueltig: check.gueltig.map((z) => z.raw), ungueltig: check.ungueltig.map((z) => `${z.raw} (${z.grund})`) };
     row.kernTreffer = (cq.kern || []).filter((k) => text.toLowerCase().includes(k.toLowerCase()));
-    row.zitiertErwartet = want.length ? want.some((a) => zitierteArtikel.includes(a)) : null;
+    row.zitiertErwartet = want.length ? (cq.akzeptiert_suche || want).some((a) => zitierteArtikel.includes(a)) : null;
     row.ablehnungKorrekt = cq.negativ ? check.ablehnung && !check.gueltig.length : !check.ablehnung;
   }
   rows.push(row);
   console.log(`${row.id} Treffer=${row.treffer ?? "–"} Rang=${row.ersterTrefferRang ?? "–"}${LLM ? ` · ${row.zitatpruefung.urteil} · Kern ${row.kernTreffer.length}/${(cq.kern || []).length} · ${row.ms} ms` : ""}`);
 }
 
-const pos = rows.filter((r) => !r.negativ);
+// Graph-Fragen (cq-26/27) beantwortet SPARQL bzw. #graph, nicht die Textsuche
+const pos = rows.filter((r) => !r.negativ && !["graph"].includes(cqs.find((c) => c.id === r.id)?.kategorie));
 const summary = {
   modell: LLM || null,
   embedding: E.model,

@@ -396,9 +396,12 @@ function kgHead(k, kg) {
       <p class="kg-head__h">${k.titel_modern.text}</p>
       <p class="kg-head__desc">${k.beschreibung_modern.text} ${provBadge(k.beschreibung_modern.provenienz)}</p>
     </div>
+    ${k.stufe === "basis"
+      ? html`<p class="meta-source">Basisstufe: Text, Übertragung und Beschreibung sind hinterlegt und über „Fragen“ auffindbar. Rollen, Begriffe, Rechtssätze und die Prüfung des Originaltexts am Druck folgen bei der Vertiefung.</p>`
+      : ""}
     <div class="kg-head__chips">
-      <div><span class="eyebrow">Rollen</span> ${k.rollen.ids.map((r) => conceptChip(kg, r))}</div>
-      <div><span class="eyebrow">Begriffe</span> ${k.begriffe.ids.map((b) => conceptChip(kg, b))}</div>
+      ${k.rollen.ids.length ? html`<div><span class="eyebrow">Rollen</span> ${k.rollen.ids.map((r) => conceptChip(kg, r))}</div>` : ""}
+      ${k.begriffe.ids.length ? html`<div><span class="eyebrow">Begriffe</span> ${k.begriffe.ids.map((b) => conceptChip(kg, b))}</div>` : ""}
       ${k.querverweise.length
         ? html`<div><span class="eyebrow">Querverweise</span> ${k.querverweise.map((q) => html`<a class="chip chip--link" href="#article/${q.ziel.replace(/-s(\d+)$/, "?s=$1")}" title="${q.grund}">${zitierLabel(q.ziel)}</a>`)}</div>`
         : ""}

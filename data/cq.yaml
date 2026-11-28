@@ -300,7 +300,9 @@
           ssp:belegtIn/ssp:teilVon ?artikel .
     }
   erwartet: [lr-i-3]
-  kern: [näher]
+  # Suche: seit alle Artikel hinterlegt sind, beantwortet auch Ldr. I 17 (Erbfolge) die Frage direkt
+  akzeptiert_suche: [lr-i-3, lr-i-17]
+  kern: [Erbe]
   im_pilot: true
 
 - id: cq-26
@@ -339,25 +341,44 @@
 
 - id: cq-29
   frage: "Welche Strafe steht auf Diebstahl?"
+  kategorie: strafe
+  # Basisstufe: noch ohne Rechtssätze → nur Suche/Antwort wird geprüft, nicht SPARQL
+  nur_suche: true
+  erwartet: []
+  erwartet_suche: [lr-ii-13]
+  kern: [hängen]
+  im_pilot: true
+
+- id: cq-30
+  frage: "Was darf ein Mann seiner Frau als Morgengabe geben?"
+  kategorie: recht
+  nur_suche: true
+  erwartet: []
+  erwartet_suche: [lr-i-20]
+  kern: [Morgengabe]
+  im_pilot: true
+
+- id: cq-31
+  frage: "Wie lange dauert der Mutterschutz?"
   kategorie: negativ
   negativ: true
   sparql: |
     SELECT DISTINCT ?artikel WHERE {
       ?rs ssp:satz ?s ; ssp:belegtIn/ssp:teilVon ?artikel .
-      FILTER(CONTAINS(LCASE(?s), "dieb"))
+      FILTER(CONTAINS(LCASE(?s), "mutterschutz"))
     }
   erwartet: []
   kern: []
   im_pilot: true
 
-- id: cq-30
-  frage: "Wie viel Morgengabe erhält eine Ehefrau?"
+- id: cq-32
+  frage: "Was regelt der Sachsenspiegel zum Buchdruck?"
   kategorie: negativ
   negativ: true
   sparql: |
     SELECT DISTINCT ?artikel WHERE {
       ?rs ssp:satz ?s ; ssp:belegtIn/ssp:teilVon ?artikel .
-      FILTER(CONTAINS(LCASE(?s), "morgengabe"))
+      FILTER(CONTAINS(LCASE(?s), "buchdruck"))
     }
   erwartet: []
   kern: []

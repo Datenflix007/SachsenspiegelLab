@@ -78,7 +78,7 @@ async function main() {
   const cqs = yaml.load(await readFile(p("data/cq.yaml"), "utf8"));
   await put(
     "cq-questions.json",
-    JSON.stringify(cqs.map(({ id, frage, kategorie, erwartet, kern, negativ, im_pilot }) => ({ id, frage, kategorie, erwartet, kern, negativ: !!negativ, im_pilot: im_pilot !== false }))) + "\n"
+    JSON.stringify(cqs.map(({ id, frage, kategorie, erwartet, erwartet_suche, kern, negativ, im_pilot }) => ({ id, frage, kategorie, erwartet: erwartet_suche || erwartet, kern, negativ: !!negativ, im_pilot: im_pilot !== false }))) + "\n"
   );
 
   // --- Chunks ---

@@ -97,6 +97,9 @@ export function detectConcepts(matcher, question) {
   return ids.filter((id) => !(["rolle:person"].includes(id) && ids.length > 1));
 }
 
+// sehr allgemeine Rollen: treffen fast jeden Rechtssatz und sollen das Ranking nicht dominieren
+const GENERISCH = new Set(["rolle:person", "rolle:mann", "rolle:frau"]);
+
 /**
  * Gewichte je Konzept: gefunden = 1, verwandte Konzepte (skos:related, z. B. Vormund ↔ Vormundschaft) = 0.8,
  * Oberbegriffe (Regeln für „Frau“ gelten auch für die Witwe) = 0.6, 0.36 …
@@ -109,7 +112,7 @@ export function conceptWeights(matcher, ids) {
     for (const b of matcher.byId.get(id)?.broader || []) if (b !== "rolle:person") up(b, weight * 0.6, depth + 1);
   };
   for (const id of ids) {
-    up(id, 1, 0);
+    up(id, GENERISCH.has(id) ? 0.4 : 1, 0);
     for (const r of matcher.byId.get(id)?.related || []) up(r, 0.8, 1);
   }
   return w;
@@ -175,7 +178,7 @@ export function createRetriever({ chunks, concepts, articles, wissen = [], vecto
  * Suche. qvec: normierter Frage-Vektor (oder null → nur lexikal + Graph).
  * Rückgabe: { concepts, sections:[{sectionId, score, via, chunks:[…]}], ranking:[…] }
  */
-export function search(R, question, qvec, { topSections = 5, expand = 3, maxWissen = 2, rrfK = 60, weights = { dense: 1, bm25: 0.8, graph: 1 } } = {}) {
+export function search(R, question, qvec, { topSections = 6, expand = 3, maxWissen = 2, rrfK = 60, weights = { dense: 1, bm25: 0.8, graph: 1, selten: 1 } } = {}) {
   const n = R.chunks.length;
   const detected = detectConcepts(R.matcher, question);
   const cw = conceptWeights(R.matcher, detected);
@@ -202,6 +205,18 @@ export function search(R, question, qvec, { topSections = 5, expand = 3, maxWiss
   const fused = new Float32Array(n);
   for (const [name, r] of Object.entries(ranks)) for (const [i, k] of r) fused[i] += (weights[name] ?? 1) / (rrfK + k + 1);
 
+  // Seltene Fachwörter der Frage (in < 2 % der Chunks, z. B. „Morgengabe“, „Diebstahl“) wörtlich im Chunk:
+  // eigener Bonus, damit ein klarer Worttreffer nicht von Chunks mit drei mittelmäßigen Signalen verdrängt wird.
+  const rare = [...new Set(tokens(question))].filter((t) => {
+    const n = R.bm.df.get(t) || 0;
+    return n > 0 && n / R.bm.N < 0.02;
+  });
+  if (rare.length) {
+    R.chunks.forEach((c, i) => {
+      const hits = rare.filter((t) => R.bm.tfs[i].has(t)).length;
+      if (hits) fused[i] += ((weights.selten ?? 1) * hits) / (rrfK + 1);
+    });
+  }
   const order = [...fused.keys()].filter((i) => fused[i] > 0).sort((a, b) => fused[b] - fused[a]);
   // Aggregation je Paragraph: bester Chunk + 30 % der weiteren
   const bySec = new Map();
@@ -209,7 +224,7 @@ export function search(R, question, qvec, { topSections = 5, expand = 3, maxWiss
     const c = R.chunks[i];
     const e = bySec.get(c.sectionId) || { sectionId: c.sectionId, best: 0, rest: 0, chunks: [] };
     if (!e.chunks.length) e.best = fused[i];
-    else e.rest += fused[i];
+    else if ((e.n = (e.n || 0) + 1) <= 1) e.rest += fused[i]; // nur der zweitbeste Chunk zählt mit (sonst gewinnen §§ mit vielen Rechtssätzen)
     e.chunks.push({ ...c, score: fused[i], dense: dense ? dense[i] : null, bm25: lex[i], graph: graph[i] });
     bySec.set(c.sectionId, e);
   }

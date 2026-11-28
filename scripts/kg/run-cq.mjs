@@ -24,8 +24,8 @@ store.load(await readFile(p("build/graph.ttl"), "utf8"), { format: "text/turtle"
 const results = [];
 let failed = 0;
 for (const cq of cqs) {
-  if (cq.im_pilot === false) {
-    results.push({ id: cq.id, frage: cq.frage, status: "übersprungen" });
+  if (cq.im_pilot === false || cq.nur_suche) {
+    results.push({ id: cq.id, frage: cq.frage, status: cq.nur_suche ? "nur Suche" : "übersprungen" });
     continue;
   }
   let got = [];
@@ -49,7 +49,7 @@ const zit = (id) => {
     return id;
   }
 };
-const report = { anzahl: results.length, ok: results.filter((r) => r.status === "ok").length, abweichungen: failed, ergebnisse: results };
+const report = { anzahl: results.filter((r) => r.status === "ok" || r.status === "abweichung").length, ok: results.filter((r) => r.status === "ok").length, abweichungen: failed, ergebnisse: results };
 await writeFile(p("build/cq-report.json"), JSON.stringify(report, null, 2) + "\n");
 const md = [
   "# Competency Questions – Ergebnis",
@@ -63,6 +63,6 @@ const md = [
 ].join("\n");
 await writeFile(p("build/cq-report.md"), md);
 
-for (const r of results) console.log(`${r.status === "ok" ? "✓" : r.status === "übersprungen" ? "·" : "✗"} ${r.id} ${r.frage}${r.status === "abweichung" ? `  erwartet ${JSON.stringify(r.erwartet)}, erhalten ${JSON.stringify(r.ergebnis)}${r.fehler ? " – " + r.fehler : ""}` : ""}`);
+for (const r of results) console.log(`${r.status === "ok" ? "✓" : r.status === "abweichung" ? "✗" : "·"} ${r.id} ${r.frage}${r.status === "abweichung" ? `  erwartet ${JSON.stringify(r.erwartet)}, erhalten ${JSON.stringify(r.ergebnis)}${r.fehler ? " – " + r.fehler : ""}` : ""}`);
 console.log(`\n${report.ok}/${report.anzahl} ok`);
 if (failed) process.exit(1);
