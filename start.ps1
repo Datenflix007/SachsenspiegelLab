@@ -15,6 +15,9 @@
   lokal  (Standard) – diese Arbeitskopie über http://localhost:<Port>
   github – die veröffentlichte Seite https://datenflix007.github.io/SachsenspiegelLab/
 
+.PARAMETER Kuration
+  Startet den Dev-Server mit Kurationsmodus (Node nötig) und öffnet Ldr. I 1 im Kurationsmodus.
+
 .PARAMETER KeinBrowser
   Browser nicht automatisch öffnen (nur Adresse anzeigen).
 
@@ -30,6 +33,7 @@ param(
   [int]$Port = 8000,
   [switch]$OhneOllama,
   [switch]$KeinBrowser,
+  [switch]$Kuration,
   [string]$Frage = ""
 )
 
@@ -124,7 +128,18 @@ try {
   $query = if ($OhneOllama) { "" } else { "?backend=ollama&model=$([uri]::EscapeDataString($Modell))" }
   if ($Frage) { $query += $(if ($query) { "&" } else { "?" }) + "q=$([uri]::EscapeDataString($Frage))" }
 
-  if ($Ziel -eq "github") {
+  if ($Kuration) {
+    $node = Get-Command node -ErrorAction SilentlyContinue
+    if (-not $node) { throw "Für den Kurationsmodus wird Node.js benötigt (https://nodejs.org)." }
+    Write-Step "Dev-Server mit Kurationsmodus auf Port $Port"
+    $startedServer = Start-Process -FilePath $node.Source -ArgumentList "scripts/dev-server.mjs", "$Port" -WorkingDirectory $Root -WindowStyle Hidden -PassThru
+    Start-Sleep -Milliseconds 800
+    $url = "http://localhost:$Port/#article/lr-i-1?kuration=1"
+    Write-Step "Öffne $url"
+    if (-not $KeinBrowser) { Start-Process $url }
+    Write-Host "`nLäuft. Enter beendet den Dev-Server$(if ($startedOllama) { ' und Ollama' })." -ForegroundColor White
+    Read-Host | Out-Null
+  } elseif ($Ziel -eq "github") {
     $url = "$GithubUrl#fragen$query"
     Write-Step "Öffne die GitHub Page"
     Write-Host "    $url"

@@ -28,6 +28,33 @@ Das Skript
 Ohne Skript geht es auch so: Seite über einen Webserver öffnen, unter „Fragen“ entweder ein WebLLM-Modell laden
 oder „Mit lokalem Ollama verbinden“ wählen.
 
+## Kurationsmodus (nur lokal)
+
+Die Markierungen im Handschriften-Ausschnitt (Zeilen/Sätze) und die Seitenzuordnung lassen sich lokal mit der Maus
+korrigieren:
+
+```bash
+npm run dev            # oder: start.cmd -Kuration   → http://localhost:8000/#article/lr-i-1?kuration=1
+```
+
+In der Artikelansicht „✎ Kurieren“ einschalten und am Ausschnitt „✎ Markierungen bearbeiten“ wählen. Im Editor:
+Markierung anklicken (Shift = mehrere), ziehen = verschieben, Anfasser = Größe, Pfeiltasten 1 px (Shift 10 px),
+Alt+Pfeile = Größe, „▭ Neu“ zeichnen, Entf löschen, Teilen/Verbinden, Satz per Dropdown oder Klick in der Satzliste
+zuordnen (Hover koppelt Markierung ↔ Satz in Original und Übertragung), Strg+Z/Strg+Y, „Vorher/Nachher“ (alte
+Position rot gestrichelt), Mausrad = Zoom, Ziehen auf freier Fläche = Bild verschieben, Seitenzuordnung bestätigen oder
+ändern. Zwischenstände bleiben im Browser (localStorage) erhalten.
+
+„Kurationsvorschlag speichern“ schreibt `data/kuration/<artikel-id>.json` (W3C Web Annotation, `FragmentSelector`
+`xywh=…` in Pixeln der IIIF-Bildressource in voller Auflösung, Provenienz je Markierung: automatisch (Claude) →
+kuratiert (manuell) → bestätigt, mit Bearbeiter aus `git config user.name` und Datum), zeigt den Diff und aktualisiert
+die Artikeldaten (`build-data`). „Committen“ führt `git add`/`git commit` aus – auf `main`/`master` zuerst auf einem
+neuen Branch `kuration/<datum>` – und **pusht nie**.
+
+Der Schreib-Endpunkt existiert nur im Dev-Server (`scripts/dev-server.mjs`, lauscht nur auf 127.0.0.1, prüft Host und
+Origin). Auf GitHub Pages fehlt er; der Editor wird dort nicht geladen, und der Schalter erscheint nicht. Kuratierte
+Markierungen erscheinen öffentlich mit dem Badge „manuell kuratiert“ bzw. „bestätigt“ statt „unverifiziert“.
+`npm run validate` prüft die Kurationsdateien (Bildgrenzen, existierende Paragraphen und Sätze, Canvas, Provenienz).
+
 ## Funktionen
 
 - **Übersicht** – Themenkarten (Landrecht/Lehnrecht) mit konkreten Artikelintervallen und ein Gesamtverzeichnis

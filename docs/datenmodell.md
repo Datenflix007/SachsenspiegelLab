@@ -306,3 +306,39 @@ Beispiel-SPARQL siehe `data/cq.yaml`.
 Ein Chunk je § und je Rechtssatz: `{ id, typ, sectionId, articleId, zitierform, text, tags, roles, modalitaet, lex }`.
 `text` wird mit `passage: ` eingebettet (Fragen mit `query: `), Modell und Quantisierung stehen in `manifest.json → embedding`;
 die Fragen-Seite nutzt **dasselbe** Modell. `embeddings.bin` = Int8 (`round(v·127)`), Zeile für Zeile in Chunk-Reihenfolge.
+
+---
+
+## Kuration der Handschriften-Markierungen (`data/kuration/<artikel-id>.json`)
+
+W3C-Web-Annotation-Seite (`"type": "AnnotationPage"`). Automatisch erzeugte Markierungen (aus `line-regions.json` +
+`textRegions` + Satzzuordnung) bleiben unverändert; die Datei überschreibt sie **je Paragraph**:
+
+```json
+{
+  "@context": ["http://www.w3.org/ns/anno.jsonld", { "ssl": "…/ontology#", … }],
+  "type": "AnnotationPage", "artikel": "lr-i-1",
+  "paragraphen": {
+    "lr-i-1-s1": { "kuratiert": true,
+                   "seiten": { "werte": [15], "status": "bestätigt", "bearbeiter": "…", "datum": "2026-11-28" } }
+  },
+  "items": [{
+    "id": "auto:lr-i-1-s1:p15:s1:1", "type": "Annotation", "motivation": "identifying",
+    "target": { "type": "SpecificResource",
+                "source": { "id": "https://iiif.slub-dresden.de/iiif/2/272362328/canvas/PHYS_0015", "type": "Canvas" },
+                "selector": { "type": "FragmentSelector", "conformsTo": "http://www.w3.org/TR/media-frags/", "value": "xywh=534,182,336,25" } },
+    "bild": { "id": "<IIIF-Image-Service>", "width": 1000, "height": 1317 },
+    "artikel": "lr-i-1", "paragraph": "lr-i-1-s1", "seite": 15, "satz": 1, "satzText": "Dem Papst ist das geistliche …",
+    "provenienz": "kuratiert", "basiertAuf": "auto:lr-i-1-s1:p15:s1:1",
+    "creator": { "type": "Person", "name": "…" }, "modified": "…"
+  }]
+}
+```
+
+- Koordinaten in Pixeln der Bildressource in voller Auflösung (`info.json` width/height; bei der SLUB = Canvas-Maße).
+- `kuratiert: true` → `items` enthält die **vollständige** Markierungsmenge des Paragraphen (unveränderte mit
+  `provenienz: "automatisch"`); ohne Eintrag gelten die automatischen Markierungen.
+- `satz` = Index der Satzzuordnung Übertragung ↔ Original (`js/components/sentences.js`), `satzText` dient als Kontrolle.
+- `provenienz`: `automatisch` (Claude) → `kuratiert` (manuell) → `bestätigt`.
+- `build-data.mjs` übernimmt kuratierte Paragraphen als `transcriptions[].curation = { status, marks: [{ page, satz, rect }] }`
+  (rect in Seitenanteilen) und bestätigte/korrigierte Seiten als `pages`/`pageMapping`.

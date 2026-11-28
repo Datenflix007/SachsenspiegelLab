@@ -189,7 +189,8 @@ export function validateFile(file, data) {
   const ids = new Set();
   for (const a of file?.items || []) {
     const m = fromAnnotation(a);
-    const w = `${m.id}`;
+    const w = m.id || "(Annotation ohne id)";
+    if (!m.id) fehler.push(`${w}: id fehlt`);
     if (ids.has(m.id)) fehler.push(`${w}: doppelte ID`);
     ids.add(m.id);
     if (a.type !== "Annotation") fehler.push(`${w}: type muss Annotation sein`);
