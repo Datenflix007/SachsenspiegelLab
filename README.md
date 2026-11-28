@@ -24,6 +24,17 @@ Unterseite von [datenflix007.github.io](https://datenflix007.github.io/), rein s
   („Forschungsdeutung, nicht Wortlaut Eikes“, „heuristisch“, „rekonstruiert“).
 - **Suche** – Volltext über Original, Übertragung, Titel, Kernpunkte, Schlagworte und Synonyme;
   **Regex-Modus**, Synonymgruppen (Gewere ↔ Besitz …), Toleranz für Schreibvarianten (u/v/w, i/j/y, c/k, gh/g, th/t …).
+- **Fragen** (`#fragen`) – Fragen in heutigem Deutsch, z. B. „Wer ist Vormund einer Witwe?“. Die Antwort entsteht
+  vollständig im Browser: Embedding der Frage (transformers.js, `multilingual-e5-small`), Suche nach Bedeutung, Wörtern
+  und im Wissensgraphen, Ergänzung über Querverweise und Rollen, dann ein lokales Sprachmodell (WebLLM/WebGPU,
+  Standard: Gemma 4 E2B), das **nur** aus den gelieferten Belegen antworten und jede Aussage mit `[Ldr. I 45 § 1]`
+  zitieren darf. Eine Nachkontrolle verwirft Antworten mit Zitaten außerhalb der Belege. Ohne WebGPU: Belege und
+  Rechtssätze als Trefferliste. Pilot: Ldr. I 1–3, 31, 41–47.
+- **Graph erkunden** (`#graph`) – Rolle oder Rechtsbegriff wählen (Witwe, Vormund, Gewere …) → alle Rechtssätze dazu,
+  nach Modalität (muss, darf, darf nicht, ist, wird) gruppiert, optional mit Unterrollen.
+- **Wissensgraph in der Artikelansicht** – für ausgewertete Artikel: moderner Titel und Beschreibung, Rollen, Begriffe,
+  Querverweise, je § die atomaren Rechtssätze mit Wortlaut-Anker, die am Druckbild geprüften OCR-Korrekturen und die
+  Fundstelle bei Lübben (Seite/Zeile, Link ins Digitalisat). Jedes Feld zeigt seine Provenienz (Quelle, KI-Entwurf, geprüft).
 - **Notizen** – Annotationen je §, Artikel oder Seite mit Tags, automatisch im `localStorage`;
   Export/Import als JSON (Zusammenführen oder Ersetzen).
 - Dunkles Design passend zur Hauptseite, umschaltbar auf ein helles „Pergament“-Theme; mobil mit Tabs
@@ -42,6 +53,9 @@ Unterseite von [datenflix007.github.io](https://datenflix007.github.io/), rein s
 | `#theme/erbrecht` | Themenfeld |
 | `#context/heck` | Schaubild |
 | `#notes` | eigene Annotationen |
+| `#fragen?q=Wer ist Vormund einer Witwe?` | Frage stellen |
+| `#fragen?eval=1` | Evaluationsmodus: alle Competency Questions, Export als JSON |
+| `#graph/rolle:witwe` | Rechtssätze zu einer Rolle (`?unter=0` ohne Unterrollen) |
 
 ## Bearbeitungsstand
 
@@ -80,6 +94,25 @@ Neue Bücher freischalten: Anker in `data/source/luebben-anchors.json` ergänzen
 `data/content/` anlegen, in `scripts/build-data.mjs` `released: true` setzen und die Skripte erneut ausführen.
 Das Datenmodell beschreibt [`docs/datenmodell.md`](docs/datenmodell.md).
 
+### Wissensgraph (Pilot)
+
+Quelle der Wahrheit für ausgewertete Artikel sind `data/articles/<id>.jsonld` (Schema, Ontologie und Provenienz:
+[`docs/datenmodell.md`](docs/datenmodell.md#wissensgraph), Plan und Stand: [`docs/PLAN.md`](docs/PLAN.md)).
+
+```bash
+npm ci                                   # einmalig (Node ≥ 20)
+npm run validate                         # JSON-Schema, Wortlaut-Anker, OCR-Hinweise, SHACL
+npm run build:data                       # articles.json / transcriptions.json (Artikelansicht)
+npm run build:kg                         # build/: Graph (TTL, JSON-LD), Suchindex, Embeddings, Manifest
+npm run cq                               # Competency Questions per SPARQL → build/cq-report.md
+npm test                                 # Unit-Tests
+node scripts/kg/eval.mjs [--llm gemma4:e2b]   # Retrieval-/Antwort-Evaluation (Antworten über lokales Ollama)
+node scripts/migrate-articles.mjs lr-i-48     # weiteren Artikel ins neue Schema übernehmen (überschreibt nie)
+```
+
+`build/` wird mitcommittet; die GitHub Action `knowledge-graph.yml` prüft bei jeder Datenänderung Validierung,
+Aktualität von `build/`, alle CQs und die Tests.
+
 ## Struktur
 
 ```
@@ -90,7 +123,9 @@ js/data.js · search.js · util.js
 js/views/             home · article · manuscript · search · context · notes
 js/components/        viewer (OpenSeadragon/IIIF) · notes · toc
 js/annotations/       store (localStorage, Export/Import)
-data/                 JSON-Daten (siehe docs/datenmodell.md)
+js/kg/                Fragen-Kette: retrieve (Suche), prompt, cite (Zitatprüfung), engine (WebLLM, transformers.js)
+data/                 JSON-Daten (siehe docs/datenmodell.md); data/articles/*.jsonld = Wissensgraph
+build/                vorgebauter Graph, Suchindex, Embeddings, Manifest (erzeugt, committet)
 scripts/              Build-Skripte (Node)
 reference/tafelbilder Vorlagen (Tafelbilder)
 ```

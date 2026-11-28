@@ -1,9 +1,55 @@
 # PLAN – SachsenspiegelLab als fragebeantwortender Wissensgraph
 
-Stand: 2026-11-28 · Phase: **Schritt 0 (Analyse) abgeschlossen – wartet auf Freigabe**
+Stand: 2026-11-28 · Phase: **Schritte 1–5 für den Pilot umgesetzt – Stopp vor dem Massenlauf**
+(Branch `feature/wissensgraph`; Bericht: [`docs/pilot/BERICHT.md`](pilot/BERICHT.md))
 
-Dieses Dokument wird laufend fortgeschrieben. Abschnitt 9 enthält die offenen Entscheidungen, die vor Schritt 1
-geklärt sein müssen.
+Dieses Dokument wird laufend fortgeschrieben. Abschnitt 0 fasst den Umsetzungsstand zusammen; die Abschnitte 1–9 sind
+die ursprüngliche Analyse und Planung (Entscheidungen aus Abschnitt 9 siehe 0.2).
+
+---
+
+## 0. Umsetzungsstand
+
+### 0.1 Erledigt
+
+| Schritt | Ergebnis |
+|---|---|
+| 1 Datenschema | `data/articles/*.jsonld` (11 Pilotartikel, 20 §§, 66 Rechtssätze), `data/concepts.jsonld` (57 Rollen/Begriffe, 17 DRW-Links nach Abruf), `ontology.ttl`, `context.jsonld`, JSON-Schema, SHACL |
+| Fundstellen | `scripts/locate-luebben.mjs`: Seite/Zeile/Blatt bei Lübben aus dem hOCR für 967 von 996 §§ |
+| OCR | 20 Pilot-§§ am Druckbild Lübben gegengelesen: 128 Korrekturen, 4 entfernte Apparatreste, 17 Fußnoten-Lesarten, 13 Zeichenhinweise, je mit Beleg; ältere Korrekturen, die dem Druck widersprachen, verworfen |
+| 2 Competency Questions | `data/cq.yaml`: 30 CQs (27 positiv, 3 negativ) mit SPARQL und erwarteten Artikeln – 30/30 |
+| 3 Build-Pipeline | `scripts/kg/*`: validate, build (graph.ttl/.jsonld, Index, Embeddings, Manifest), run-cq, eval; GitHub Action `knowledge-graph.yml` |
+| 4 Frontend | Artikelansicht erweitert; neue Seiten `#fragen` (WebLLM, Zitatprüfung, Fallback) und `#graph` |
+| 5 Pilot | Evaluation: Retrieval (Recall 0,97), Antworten mit Ollama-Stellvertretern und im Browser (WebLLM) – siehe Bericht |
+
+### 0.2 Entscheidungen (aus Abschnitt 9, ohne Gegenrede als Standard übernommen)
+
+1. **Zählung**: Randzählung, wie Lübben sie druckt (= bisherige IDs); Kapitelzahl der Oldenburger Hs. als `kapitel_oldenburg`.
+2. **Korrekturen**: `text_ocr` unverändert; `text_original` nur mit am Druckbild eindeutig belegten Korrekturen, jede als
+   `ocr_hinweis`; Lübbens Fußnoten (Lesarten der Hs.) als `fussnote`-Hinweise.
+3. **Pilot**: Ldr. I 1–3, 31, 41–47 (I 48/49 nicht).
+4. **`build/` wird committet**; die Action prüft Aktualität (Embeddings mit Toleranz), statt selbst zu committen.
+5. **Branch** `feature/wissensgraph`.
+6. **Modellvergleich** durchgeführt (siehe 0.3).
+
+### 0.3 Modellwahl
+
+- **Embedding**: `Xenova/multilingual-e5-small` (q8, 384 Dim.) – im Build (Node) und im Browser identisch über
+  transformers.js 4.3.2. Eingebettet wird heutiges Deutsch (Übersetzung, Rechtssatz, Titel); Mittelniederdeutsch erreicht
+  die Suche über BM25 und die `formen_original` der Konzepte. Recall über die 27 Positiv-CQs: 0,97.
+- **Sprachmodell (WebLLM 0.2.89)**: Standard **Gemma 4 E2B** (`gemma-4-E2B-it-q4f16_1-MLC`, 2,80 GB Download;
+  ohne `shader-f16` automatisch die q4f32-Variante). Begründung: Im Test mit demselben Prompt hielt die Gemma-4-E2B-Familie
+  die Zitierregeln in 30/30 Fällen ein, lehnte alle Negativfragen korrekt ab und schreibt gutes Deutsch; das
+  Ollama-`qwen3:4b` gab dagegen trotz abgeschaltetem Denkmodus seine Überlegungen auf Englisch aus. Wählbar bleiben
+  Qwen3 4B (2,26 GB, Denkmodus per `enable_thinking: false` aus), Ministral 3 3B (1,93 GB) und Qwen3 1.7B (0,97 GB) als
+  leichte Variante. Temperatur 0,1, top_p 0,9, max. 400 Tokens.
+
+### 0.4 Nächste Schritte (nach Freigabe)
+
+1. Prüfung der Pilotdaten durch den Projektinhaber (`geprüft` setzen; Liste der offenen Punkte im Bericht).
+2. Massenlauf in Tranchen (je ca. 20 Artikel: Migration → OCR am Druck → Rechtssätze → CQs ergänzen → Evaluation).
+3. Fehlende Fundstellen (29 §§ in umgestellten Bereichen) von Hand verorten.
+4. Schritt 6 (Desktop-Variante) – erst später.
 
 ---
 
