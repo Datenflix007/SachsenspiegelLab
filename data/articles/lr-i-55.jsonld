@@ -2,36 +2,60 @@
   "@context": "../context.jsonld",
   "id": "lr-i-55",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 55,
   "zitierform": "Ldr. I 55",
   "status": "ki-entwurf",
   "ueberschrift_original": null,
   "titel_modern": {
-    "text": "Wahl der Richter; Gograf bei handhafter Tat",
+    "text": "Weltliches Gericht beruht auf Wahl; Gograf bei handhafter Tat",
     "provenienz": "ki-entwurf"
   },
   "beschreibung_modern": {
-    "text": "Der Satz von der Wahl als Ursprung aller Gerichtsbarkeit ist eine Kernaussage zur Legitimation von Gerichtsgewalt.",
+    "text": "Alle weltliche Gerichtsbarkeit beruht auf Wahl; kein eingesetzter Mann kann Richter sein, nur ein gewählter oder belehnter. Bei handhafter Tat von Diebstahl oder Raub können mindestens drei Dörfer einen Gografen wählen, wenn der belehnte Richter nicht erreichbar ist.",
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:handhafte-tat",
+      "begriff:gogericht"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:richter",
+      "rolle:gograf",
+      "rolle:landsasse"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-56",
+      "art": "inhaltlich",
+      "grund": "Gogericht kein Lehen",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-57",
+      "art": "inhaltlich",
+      "grund": "Zuständigkeit des Gografen",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-i-55-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. I 55 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "30",
         "zeile": 27,
@@ -50,15 +74,42 @@
       },
       "text_ocr": "Al werldlich richte heuet bigbin uan coro; dor dat ne mach nin ghesat man richtere sin noch nin man, he ne si ghecoren eder belent richtere.",
       "text_original": {
-        "text": "Al werldlich richte heuet bigbin uan coro; dor dat ne mach nin ghesat man richtere sin noch nin man, he ne si ghecoren eder belent richtere.",
-        "provenienz": "quelle"
+        "text": "Al werldlich richte heuet bighin uan core; dor dat ne mach nin ghesat man richtere sin noch nin man, he ne si ghecoren eder belent richtere.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "heuet bigbin uan coro",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "heuet bighin uan core",
+          "beleg_druck": "Druckbild Lübben S. 28"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Alle weltliche Gerichtsbarkeit hat ihren Ursprung in der Wahl; deshalb kann kein eingesetzter Mann Richter sein und auch sonst niemand, der nicht gewählter oder belehnter Richter ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-55-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Alle weltliche Gerichtsbarkeit beruht auf Wahl; deshalb kann kein eingesetzter Mann Richter sein, nur ein gewählter oder belehnter.",
+          "adressat": "rolle:richter",
+          "modalitaet": "ist",
+          "handlung": "nur durch Wahl oder Belehnung Richter",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Al werldlich richte heuet bighin uan core",
+          "beleg": "lr-i-55 § 1",
+          "begriffe": [],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-55-s2",
@@ -83,16 +134,26 @@
       },
       "text_ocr": "Beieghenet auer en hanthafte dat uan düue eder uan roue, dar de man mede begrepen wert, dar mot men umme wol kesen enen gogreuen, to minnesten uan dven dorpen 2\\ de gan da^ to richtend«, ofte se des belendes richteres nicht Ij56. ne moghen hebben.",
       "text_original": {
-        "text": "Beieghenet auer en hanthafte dat uan düue eder uan roue, dar de man mede begrepen wert, dar mot men umme wol kesen enen gogreuen, to minnesten uan dven dorpen 2\\ de gan da^ to richtend«, ofte se des belendes richteres nicht Ij56. ne moghen hebben.",
-        "provenienz": "quelle"
+        "text": "Beieghenet auer en hanthafte dat uan düue eder uan roue, dar de man mede begrepen wert, dar mot men umme wol kesen enen gogreuen, to minnesten uan dren dorpen, de gan dat to richtende, ofte se des belendes richteres nicht ne moghen hebben.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": " Ij56.",
-          "lesung": "",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
+          "ocr": "uan dven dorpen 2\\ de gan da^ to richtend«, ofte se des belendes richteres nicht Ij56. ne moghen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uan dren dorpen, de gan dat to richtende, ofte se des belendes richteres nicht ne moghen",
+          "beleg_druck": "Druckbild Lübben S. 28",
+          "hinweis": "„r“ in „dren“, „n“ in „dorpen“, „t“ in „dat“ und „nde“ in „richtende“ kursiv (Besserungen Lübbens); Fn. 2: Hs. den dorpe; Fn. 3: Hs. de gan dar ton richte. Der glossierte Oldenb. Codex hat: uan dren dorpen, de dar tho richte ghat."
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
           "provenienz": "ki-entwurf"
         }
       ],
@@ -100,7 +161,27 @@
         "text": "Kommt es aber zu einer handhaften Tat von Diebstahl oder Raub, bei der der Täter ergriffen wird, so darf man dafür einen Gografen wählen, und zwar mindestens aus drei Dörfern, die sich zum Richten versammeln, wenn sie den belehnten Richter nicht bekommen können.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-55-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Bei handhafter Tat von Diebstahl oder Raub darf man einen Gografen wählen, mindestens aus drei Dörfern, wenn der belehnte Richter nicht zu erreichen ist.",
+          "adressat": "rolle:landsasse",
+          "modalitaet": "darf",
+          "handlung": "bei handhafter Tat aus mindestens drei Dörfern einen Gografen wählen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn der belehnte Richter nicht zu erreichen ist",
+          "ausnahme": null,
+          "wortlaut": "dar mot men umme wol kesen enen gogreuen, to minnesten uan dren dorpen",
+          "beleg": "lr-i-55 § 2",
+          "begriffe": [
+            "begriff:handhafte-tat",
+            "begriff:gogericht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

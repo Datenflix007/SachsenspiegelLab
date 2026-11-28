@@ -2,29 +2,47 @@
   "@context": "../context.jsonld",
   "id": "lr-i-59",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 59,
   "zitierform": "Ldr. I 59",
   "status": "ki-entwurf",
   "ueberschrift_original": null,
   "titel_modern": {
-    "text": "Königsbann und echtes Ding",
+    "text": "Königsbann, echtes Ding und Schultheiß",
     "provenienz": "ki-entwurf"
   },
   "beschreibung_modern": {
-    "text": "Der Königsbann bindet die Hochgerichtsbarkeit an den König.",
+    "text": "Der Richter darf in seinem Bezirk überall richten, über Eigen aber nur an der rechten Dingstätte unter Königsbann. Unter Königsbann darf nur richten, wer den Bann vom König empfangen hat; beim Tod des Königs muss er ihn nicht neu empfangen; in einer Vogtei gibt es nur einen Bann. Wer ohne Bann unter Königsbann richtet, verwirkt seine Zunge. Der Graf hält das echte Ding nur mit seinem Schultheißen, den er zuerst nach dem Urteil fragt.",
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:koenigsbann",
+      "begriff:echtes-ding",
+      "begriff:eigen",
+      "begriff:klage"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:richter",
+      "rolle:graf",
+      "rolle:schultheiss",
+      "rolle:koenig",
+      "rolle:vorsprecher"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-58",
+      "art": "inhaltlich",
+      "grund": "Grafengericht",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-i-59-s1",
@@ -50,22 +68,103 @@
       },
       "text_ocr": "Alle claghe unde al ungherichte mot de richtere wol richten in sinen richte, war he is, ane ofte men up eghen claghet. Des ne mach de richtere nicht richten wan to rechter dincgestede vnde under coninghes banne. Bi coninges banne ne mot nin man dinghen, he ne hebbe den ban uan den coninghe untfanghen. Swe den ban enes untfeid, he ne darf ene anderwarue nicht untfan, ofte de coninch steift. Binnen ener uoghedie ne mach nin coninghes ban sin ane en. Swe bi coninghes banne dincget, de den ban nicht untfanghen ne heuet, de sal wedden sine tunghen.",
       "text_original": {
-        "text": "Alle claghe unde al ungherichte mot de richtere wol richten in sinen richte, war he is, ane ofte men up eghen claghet. Des ne mach de richtere nicht richten wan to rechter dincgestede vnde under coninghes banne. Bi coninges banne ne mot nin man dinghen, he ne hebbe den ban uan den coninghe untfanghen. Swe den ban enes untfeid, he ne darf ene anderwarue nicht untfan, ofte de coninch steift. Binnen ener uoghedie ne mach nin coninghes ban sin ane en. Swe bi coninghes banne dincget, de den ban nicht untfanghen ne heuet, de sal wedden sine tunghen.",
-        "provenienz": "quelle"
+        "text": "Alle claghe unde al ungherichte mot de richtere wol richten in sinen richte, war he is, ane ofte men up eghen claghet. Des ne mach de richtere nicht richten wan to rechter dincgestede vnde under coninghes banne. Bi coninges banne ne mot nin man dinghen, he ne hebbe den ban uan den coninghe untfanghen. Swe den ban enes untfeid, he ne darf ene anderwarue nicht untfan, ofte de coninch sterft. Binnen ener uoghedie ne mach nin coninghes ban sin ane en. Swe bi coninghes banne dincget, de den ban nicht untfanghen ne heuet, de sal wedden sine tunghen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ane ofte men up eghen",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 29",
+          "hinweis": "Im Druck „ofte ‖ (f. 30b) men“ (Blattwechsel der Hs.)."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ofte de coninch steift",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ofte de coninch sterft",
+          "beleg_druck": "Druckbild Lübben S. 29"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Alle Klagen und alle Verbrechen darf der Richter in seinem Gerichtsbezirk richten, wo immer er sich befindet, außer wenn um Eigen geklagt wird. Darüber kann der Richter nur an der rechten Dingstätte und unter Königsbann richten. Unter Königsbann darf niemand Gericht halten, der den Bann nicht vom König empfangen hat. Wer den Bann einmal empfangen hat, braucht ihn nicht erneut zu empfangen, wenn der König stirbt. Innerhalb einer Vogtei kann es nur einen Königsbann geben. Wer unter Königsbann Gericht hält, ohne den Bann empfangen zu haben, soll seine Zunge verwirken.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-59-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Alle Klagen und Verbrechen darf der Richter in seinem Gerichtsbezirk richten, wo er ist, außer bei Klagen um Eigen; darüber nur an der rechten Dingstätte und unter Königsbann.",
+          "adressat": "rolle:richter",
+          "modalitaet": "darf",
+          "handlung": "in seinem Bezirk überall richten, über Eigen aber nur an der Dingstätte unter Königsbann",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "Klagen um Eigen nur an der rechten Dingstätte unter Königsbann",
+          "wortlaut": "Alle claghe unde al ungherichte mot de richtere wol richten in sinen richte, war he is, ane ofte men up eghen claghet",
+          "beleg": "lr-i-59 § 1",
+          "begriffe": [
+            "begriff:koenigsbann",
+            "begriff:echtes-ding",
+            "begriff:eigen"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-59-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Unter Königsbann darf niemand Gericht halten, der den Bann nicht vom König empfangen hat; wer es dennoch tut, verwirkt seine Zunge.",
+          "adressat": "rolle:richter",
+          "modalitaet": "darf_nicht",
+          "handlung": "ohne vom König empfangenen Bann unter Königsbann richten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Bi coninges banne ne mot nin man dinghen, he ne hebbe den ban uan den coninghe untfanghen",
+          "beleg": "lr-i-59 § 1",
+          "begriffe": [
+            "begriff:koenigsbann"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-59-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Wer den Bann einmal empfangen hat, braucht ihn nicht erneut zu empfangen, wenn der König stirbt.",
+          "adressat": "rolle:richter",
+          "modalitaet": "darf_nicht",
+          "handlung": "den Bann nach dem Tod des Königs erneut empfangen müssen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe den ban enes untfeid, he ne darf ene anderwarue nicht untfan, ofte de coninch sterft",
+          "beleg": "lr-i-59 § 1",
+          "begriffe": [
+            "begriff:koenigsbann"
+          ],
+          "provenienz": "ki-entwurf",
+          "hinweis": "„darf nicht“ im Sinne von „muss nicht“."
+        }
+      ]
     },
     {
       "id": "lr-i-59-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. I 59 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "31",
         "zeile": 27,
@@ -83,15 +182,115 @@
       },
       "text_ocr": "It ne mach nin greue, de bi coninghes banne dinghet, echt dinch hebben ane sinen schulteten, uor den he sie to rechte beden sal. Dor dat sal he den schulteten des ersten ordels uraghen, of it dineghetid si, dar na, ofte he uorbeden mote dingslete unde unlüst. Also eme dat ghevunden wirt, so claghe manlik mit uorespraken, dat eme wTerre, dor dat he sie nicht ne uorsume.",
       "text_original": {
-        "text": "It ne mach nin greue, de bi coninghes banne dinghet, echt dinch hebben ane sinen schulteten, uor den he sie to rechte beden sal. Dor dat sal he den schulteten des ersten ordels uraghen, of it dineghetid si, dar na, ofte he uorbeden mote dingslete unde unlüst. Also eme dat ghevunden wirt, so claghe manlik mit uorespraken, dat eme wTerre, dor dat he sie nicht ne uorsume.",
-        "provenienz": "quelle"
+        "text": "It ne mach nin greue, de bi coninghes banne dinghet, echt dinch hebben ane sinen schulteten, uor den he sic to rechte beden sal. Dor dat sal he den schulteten des ersten ordels uraghen, of it dincghetid si, dar na, ofte he uorbeden mote dingslete unde unlüst. Also eme dat ghevunden wirt, so claghe manlik mit uorespraken, dat eme werre, dor dat he sic nicht ne uorsume.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "It ne mach nin greue",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 29",
+          "hinweis": "Lübben Fn. 4: Die Initiale I fehlt."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uor den he sie to rechte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uor den he sic to rechte",
+          "beleg_druck": "Druckbild Lübben S. 29"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "of it dineghetid si",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "of it dincghetid si",
+          "beleg_druck": "Druckbild Lübben S. 29"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dat eme wTerre, dor dat he sie nicht",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dat eme werre, dor dat he sic nicht",
+          "beleg_druck": "Druckbild Lübben S. 29",
+          "hinweis": "Im Druck „uorespraken ‖ (f. 31)“ (Blattwechsel der Hs.)."
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Kein Graf, der unter Königsbann Gericht hält, kann ein echtes Ding ohne seinen Schultheißen abhalten, vor dem er selbst sich zu Recht stellen muss. Deshalb soll er den Schultheißen zuerst um das Urteil fragen, ob es Dingzeit sei, und danach, ob er Störung und Unruhe im Ding verbieten dürfe. Wenn ihm das als Urteil gefunden ist, soll jeder durch seinen Vorsprecher klagen, was ihm fehlt, damit er sein Recht nicht versäumt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-59-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Kein Graf, der unter Königsbann richtet, kann echtes Ding ohne seinen Schultheißen halten, vor dem er selbst sich zu Recht stellen muss.",
+          "adressat": "rolle:graf",
+          "modalitaet": "darf_nicht",
+          "handlung": "ohne seinen Schultheißen ein echtes Ding halten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "It ne mach nin greue, de bi coninghes banne dinghet, echt dinch hebben ane sinen schulteten",
+          "beleg": "lr-i-59 § 2",
+          "begriffe": [
+            "begriff:echtes-ding",
+            "begriff:koenigsbann"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-59-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Deshalb soll er den Schultheißen zuerst um das Urteil fragen, ob Dingzeit sei, und danach, ob er Störung und Unruhe verbieten dürfe.",
+          "adressat": "rolle:graf",
+          "modalitaet": "muss",
+          "handlung": "den Schultheißen zuerst nach Dingzeit und Dingfrieden fragen",
+          "objekt": null,
+          "objekt_rolle": "rolle:schultheiss",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "sal he den schulteten des ersten ordels uraghen, of it dincghetid si",
+          "beleg": "lr-i-59 § 2",
+          "begriffe": [
+            "begriff:echtes-ding"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-59-s2-r3",
+          "typ": "Rechtssatz",
+          "satz": "Ist das Urteil gefunden, klagt jeder mit seinem Vorsprecher, was ihm fehlt, damit er sein Recht nicht versäumt.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "darf",
+          "handlung": "mit Vorsprecher klagen, was ihm fehlt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "so claghe manlik mit uorespraken, dat eme werre",
+          "beleg": "lr-i-59 § 2",
+          "begriffe": [
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

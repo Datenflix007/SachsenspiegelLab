@@ -2,29 +2,44 @@
   "@context": "../context.jsonld",
   "id": "lr-i-58",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 58,
   "zitierform": "Ldr. I 58",
   "status": "ki-entwurf",
   "ueberschrift_original": null,
   "titel_modern": {
-    "text": "Belehnter Gograf; höhere Richter",
+    "text": "Belehnter Gograf; Vorrang höherer Richter",
     "provenienz": "ki-entwurf"
   },
   "beschreibung_modern": {
-    "text": "Gerichtshierarchie: Die Anwesenheit des höheren Richters verdrängt den niederen.",
+    "text": "Den auf längere Zeit gewählten Gografen belehnt der Graf oder Markgraf; er kann auch übernächtige Verbrechen richten (Satz fehlt nach Lübben in der Hs.). Kommt der Graf in das Gogericht, ruht dieses; ebenso ruht das Grafengericht, wenn der König kommt, außer die Klage richtet sich gegen den König.",
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:gogericht",
+      "begriff:ungericht"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:gograf",
+      "rolle:graf",
+      "rolle:koenig",
+      "rolle:richter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-57",
+      "art": "inhaltlich",
+      "grund": "Gograf bei handhafter Tat",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-i-58-s1",
@@ -49,22 +64,83 @@
       },
       "text_ocr": "Swen men auer kuset to langer tid, den sal de greue eder de marJcgreue belenen; uor deine gift men achte *, de mot oh ivol ouernachtich ungherichte richten. Swenne de greue com et to des gogreuen dinghe, so sal des gogreuen dingh neder sin gheleghet",
       "text_original": {
-        "text": "Swen men auer kuset to langer tid, den sal de greue eder de marJcgreue belenen; uor deine gift men achte *, de mot oh ivol ouernachtich ungherichte richten. Swenne de greue com et to des gogreuen dinghe, so sal des gogreuen dingh neder sin gheleghet",
-        "provenienz": "quelle"
+        "text": "Swen men auer kuset to langer tid, den sal de greue eder de markgreue belenen; uor deme gift men achte; de mot ok wol ouernachtich ungherichte richten. Swenne de greue comet to des gogreuen dinghe, so sal des gogreuen dingh neder sin gheleghet",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "de marJcgreue belenen; uor deine gift men achte *, de mot oh ivol",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "de markgreue belenen; uor deme gift men achte; de mot ok wol",
+          "beleg_druck": "Druckbild Lübben S. 29",
+          "hinweis": "Der Satz „Swen men auer kuset … richten“ ist kursiv; Lübben Fn. 3: fehlt Hs. Nach dem glossierten Codex."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "de greue com et to",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "de greue comet to",
+          "beleg_druck": "Druckbild Lübben S. 29"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wen man aber auf längere Zeit wählt, den soll der Graf oder der Markgraf belehnen; vor ihm wird auch die Acht erwirkt, und er darf auch übernächtige Verbrechen richten. Wenn der Graf zum Ding des Gografen kommt, so soll das Ding des Gografen ruhen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-58-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wen man auf längere Zeit wählt, den soll der Graf oder Markgraf belehnen; vor ihm erwirkt man die Acht, und er darf auch übernächtige Verbrechen richten.",
+          "adressat": "rolle:graf",
+          "modalitaet": "muss",
+          "handlung": "den auf längere Zeit gewählten Gografen belehnen",
+          "objekt": null,
+          "objekt_rolle": "rolle:gograf",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "den sal de greue eder de markgreue belenen",
+          "beleg": "lr-i-58 § 1",
+          "begriffe": [
+            "begriff:gogericht"
+          ],
+          "provenienz": "ki-entwurf",
+          "hinweis": "Satz kursiv: fehlt nach Lübben (Fn. 3) in der Hs., ergänzt nach dem glossierten Codex."
+        },
+        {
+          "id": "lr-i-58-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Kommt der Graf zum Ding des Gografen, soll das Ding des Gografen ruhen.",
+          "adressat": "rolle:gograf",
+          "modalitaet": "ist",
+          "handlung": "sein Ding ruhen lassen, wenn der Graf kommt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "so sal des gogreuen dingh neder sin gheleghet",
+          "beleg": "lr-i-58 § 1",
+          "begriffe": [
+            "begriff:gogericht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-58-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. I 58 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "31",
         "zeile": 14,
@@ -82,15 +158,42 @@
       },
       "text_ocr": "Also is des greuen, wanne de coningh in sine grafschaf cuinpt, dar se beyde antwerdes sin. Also is iewelikes richteres, dar de coningh to antwerde is, de claghe ne ga dan uppe den coningh.",
       "text_original": {
-        "text": "Also is des greuen, wanne de coningh in sine grafschaf cuinpt, dar se beyde antwerdes sin. Also is iewelikes richteres, dar de coningh to antwerde is, de claghe ne ga dan uppe den coningh.",
-        "provenienz": "quelle"
+        "text": "Also is des greuen, wanne de coningh in sine grafschaf cumpt, dar se beyde antwerdes sin. Also is iewelikes richteres, dar de coningh to antwerde is, de claghe ne ga dan uppe den coningh.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "grafschaf cuinpt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "grafschaf cumpt",
+          "beleg_druck": "Druckbild Lübben S. 29"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Ebenso verhält es sich mit dem Grafen, wenn der König in seine Grafschaft kommt und beide anwesend sind. So ist es bei jedem Richter, wo der König anwesend ist, es sei denn, die Klage richtet sich gegen den König selbst.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-58-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Ebenso ruht das Gericht des Grafen und jedes Richters, wenn der König anwesend ist, außer die Klage richtet sich gegen den König.",
+          "adressat": "rolle:richter",
+          "modalitaet": "ist",
+          "handlung": "sein Gericht ruhen lassen, wenn der König anwesend ist",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn die Klage sich gegen den König richtet",
+          "wortlaut": "Also is iewelikes richteres, dar de coningh to antwerde is, de claghe ne ga dan uppe den coningh",
+          "beleg": "lr-i-58 § 2",
+          "begriffe": [],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

@@ -2,36 +2,54 @@
   "@context": "../context.jsonld",
   "id": "lr-i-54",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 54,
   "zitierform": "Ldr. I 54",
   "status": "ki-entwurf",
   "ueberschrift_original": null,
   "titel_modern": {
-    "text": "Zinsleute und Grundherr",
+    "text": "Zinsleute und Grundherr: Zins, Pfändung, Nutzung",
     "provenienz": "ki-entwurf"
   },
   "beschreibung_modern": {
-    "text": "Grundherrschaftliche Abhängigkeit wird rechtlich begrenzt und geregelt.",
+    "text": "Ein Zinsmann muss keine Pfändung über seinen Jahreszins hinaus dulden. Säumiger Zins verdoppelt sich täglich, wenn der Herr ihn mit Urteil im Haus des Zinsmanns einfordert. Den Zins und Zehnten beweist der Herr eher, als der Zinsmann bestreitet; Zahlung muss der Zinsmann selbdritt beweisen. Der Herr darf auf seinem Gut ohne Richter pfänden. Der Zinsmann darf ohne Erlaubnis keine Gruben graben, kein Holz hauen oder roden, außer auf Erbzinsgut.",
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:zins",
+      "begriff:pfaendung",
+      "begriff:zeugenbeweis"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:zinsmann",
+      "rolle:lehnsherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-53",
+      "art": "inhaltlich",
+      "grund": "Pfändung durch den Fronboten",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-i-54-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. I 54 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "30",
         "zeile": 10,
@@ -50,14 +68,36 @@
       "text_ocr": "It ne sal nin tinsman uor sinen herren pant dulden bouen sinen tins, den he iarlikes ghenen sal.",
       "text_original": {
         "text": "It ne sal nin tinsman uor sinen herren pant dulden bouen sinen tins, den he iarlikes ghenen sal.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Kein Zinsmann muss für seinen Herrn eine Pfändung über den Zins hinaus dulden, den er jährlich zu zahlen hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-54-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Kein Zinsmann muss für seinen Herrn eine Pfändung über den jährlichen Zins hinaus dulden.",
+          "adressat": "rolle:zinsmann",
+          "modalitaet": "darf_nicht",
+          "handlung": "für den Herrn Pfändung über den Jahreszins hinaus dulden müssen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "It ne sal nin tinsman uor sinen herren pant dulden bouen sinen tins",
+          "beleg": "lr-i-54 § 1",
+          "begriffe": [
+            "begriff:zins",
+            "begriff:pfaendung"
+          ],
+          "provenienz": "ki-entwurf",
+          "hinweis": "„darf nicht“ im Sinne von „muss nicht“."
+        }
+      ]
     },
     {
       "id": "lr-i-54-s2",
@@ -82,22 +122,90 @@
       },
       "text_ocr": "Swe sinen tins to rechten daghen nicht ne gift, to twen gelden sal he ene gheuen des anderen daglies, und alle daghe also, de wile he ene under cm heuet, erste* eme de herre mit rechten ordelen uolghe, vnde ene to sinen hus esche, wente de man nis nicht plichtich sinen tins buten sinen hus to gheuende.",
       "text_original": {
-        "text": "Swe sinen tins to rechten daghen nicht ne gift, to twen gelden sal he ene gheuen des anderen daglies, und alle daghe also, de wile he ene under cm heuet, erste* eme de herre mit rechten ordelen uolghe, vnde ene to sinen hus esche, wente de man nis nicht plichtich sinen tins buten sinen hus to gheuende.",
-        "provenienz": "quelle"
+        "text": "Swe sinen tins to rechten daghen nicht ne gift, to twen gelden sal he ene gheuen des anderen daghes, und alle daghe also, de wile he ene under em heuet, erste eme de herre mit rechten ordelen uolghe, vnde ene to sinen hus esche, wente de man nis nicht plichtich sinen tins buten sinen hus to gheuende.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "des anderen daglies",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "des anderen daghes",
+          "beleg_druck": "Druckbild Lübben S. 28"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "under cm heuet, erste*",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "under em heuet, erste",
+          "beleg_druck": "Druckbild Lübben S. 28"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vnde ene to sinen hus",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 28",
+          "hinweis": "„ene“ kursiv; Lübben Fn. 1: fehlt Hs."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer seinen Zins nicht an den rechten Tagen zahlt, soll ihn am folgenden Tag doppelt zahlen, und so an jedem weiteren Tag, solange er ihn zurückhält, sofern der Herr ihm mit rechten Urteilen nachgeht und ihn in seinem Haus einfordert; denn der Mann ist nicht verpflichtet, seinen Zins außerhalb seines Hauses zu zahlen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-54-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer seinen Zins nicht an den rechten Tagen zahlt, muss ihn am nächsten Tag doppelt zahlen und so jeden Tag weiter, wenn der Herr ihm mit Urteil nachgeht und ihn in seinem Haus einfordert.",
+          "adressat": "rolle:zinsmann",
+          "modalitaet": "muss",
+          "handlung": "säumigen Zins täglich doppelt zahlen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn der Herr mit Urteil nachgeht und den Zins im Haus des Zinsmanns fordert",
+          "ausnahme": null,
+          "wortlaut": "to twen gelden sal he ene gheuen des anderen daghes",
+          "beleg": "lr-i-54 § 2",
+          "begriffe": [
+            "begriff:zins"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-54-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Der Zinsmann ist nicht verpflichtet, seinen Zins außerhalb seines Hauses zu geben.",
+          "adressat": "rolle:zinsmann",
+          "modalitaet": "darf_nicht",
+          "handlung": "zur Zahlung des Zinses außerhalb seines Hauses verpflichtet werden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "de man nis nicht plichtich sinen tins buten sinen hus to gheuende",
+          "beleg": "lr-i-54 § 2",
+          "begriffe": [
+            "begriff:zins"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-54-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. I 54 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "30",
         "zeile": 17,
@@ -115,22 +223,83 @@
       },
       "text_ocr": "Tins mot de herre eder sin bode, det lant bestadet, bet behalden dan es de man uerseken moghe, unde tegheden dat sulue an den göde, dar de man uppe sid. Segnet auer de man, he hebbe it uirghulden, dat mot he vulbringhen sulf dridde, det saghen unde horden, dat he uorgulden hebbe, ofte mes eme uerseken wille.",
       "text_original": {
-        "text": "Tins mot de herre eder sin bode, det lant bestadet, bet behalden dan es de man uerseken moghe, unde tegheden dat sulue an den göde, dar de man uppe sid. Segnet auer de man, he hebbe it uirghulden, dat mot he vulbringhen sulf dridde, det saghen unde horden, dat he uorgulden hebbe, ofte mes eme uerseken wille.",
-        "provenienz": "quelle"
+        "text": "Tins mot de herre eder sin bode, det lant bestadet, bet behalden dan es de man uerseken moghe, unde tegheden dat sulue an den göde, dar de man uppe sid. Seghet auer de man, he hebbe it uirghulden, dat mot he vulbringhen sulf dridde, det saghen unde horden, dat he uorgulden hebbe, ofte mes eme uerseken wille.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Segnet auer de man",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Seghet auer de man",
+          "beleg_druck": "Druckbild Lübben S. 28"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Den Zins kann der Herr oder sein Bote, der das Land verpachtet, eher beweisen, als der Mann ihn bestreiten kann; ebenso den Zehnten von dem Gut, auf dem der Mann sitzt. Behauptet der Mann aber, er habe ihn bezahlt, so muss er das selbdritt beweisen, mit Leuten, die gesehen und gehört haben, dass er bezahlt hat, wenn man es ihm bestreiten will.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-54-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Den Zins und den Zehnten kann der Herr oder sein Bote eher beweisen, als der Zinsmann ihn bestreiten kann.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf",
+          "handlung": "Zins und Zehnten eher beweisen, als der Zinsmann bestreiten kann",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Tins mot de herre eder sin bode, det lant bestadet, bet behalden dan es de man uerseken moghe",
+          "beleg": "lr-i-54 § 3",
+          "begriffe": [
+            "begriff:zins",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-54-s3-r2",
+          "typ": "Rechtssatz",
+          "satz": "Behauptet der Zinsmann, er habe gezahlt, muss er das selbdritt mit Leuten beweisen, die es gesehen und gehört haben.",
+          "adressat": "rolle:zinsmann",
+          "modalitaet": "muss",
+          "handlung": "behauptete Zahlung selbdritt beweisen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "dat mot he vulbringhen sulf dridde, det saghen unde horden",
+          "beleg": "lr-i-54 § 3",
+          "begriffe": [
+            "begriff:zeugenbeweis",
+            "begriff:zins"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-54-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Ldr. I 54 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "30",
         "zeile": 23,
@@ -148,22 +317,71 @@
       },
       "text_ocr": "De herre mot wol panden nppe sine göde vmme sin gelt, dat men eme uan sinen gode ghelouet, aue des lichteres orlof.",
       "text_original": {
-        "text": "De herre mot wol panden nppe sine göde vmme sin gelt, dat men eme uan sinen gode ghelouet, aue des lichteres orlof.",
-        "provenienz": "quelle"
+        "text": "De herre mot wol panden uppe sine göde vmme sin gelt, dat men eme uan sinen gode ghelouet, ane des richteres orlof.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "panden nppe sine göde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "panden uppe sine göde",
+          "beleg_druck": "Druckbild Lübben S. 28"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "aue des lichteres orlof",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ane des richteres orlof",
+          "beleg_druck": "Druckbild Lübben S. 28"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Herr darf auf seinem Gut wegen des Geldes, das man ihm aus seinem Gut versprochen hat, ohne Erlaubnis des Richters pfänden.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-54-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Herr darf auf seinem Gut wegen des ihm daraus versprochenen Geldes ohne Erlaubnis des Richters pfänden.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf",
+          "handlung": "auf seinem Gut ohne Erlaubnis des Richters pfänden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De herre mot wol panden uppe sine göde vmme sin gelt",
+          "beleg": "lr-i-54 § 4",
+          "begriffe": [
+            "begriff:pfaendung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-54-s5",
       "typ": "Paragraph",
       "nr": 5,
       "zitierform": "Ldr. I 54 § 5",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "30",
         "zeile": 25,
@@ -181,15 +399,52 @@
       },
       "text_ocr": "Nin tinsman ne mot och stengroiie noch lemgroue grauen ane sines herren orlof, des tinsman he is; noch holt howen noch roden uppe tinsgöde, it ne si sin eruetinsgöd.",
       "text_original": {
-        "text": "Nin tinsman ne mot och stengroiie noch lemgroue grauen ane sines herren orlof, des tinsman he is; noch holt howen noch roden uppe tinsgöde, it ne si sin eruetinsgöd.",
-        "provenienz": "quelle"
+        "text": "Nin tinsman ne mot och stengroue noch lemgroue grauen ane sines herren orlof, des tinsman he is; noch holt howen noch roden uppe tinsgöde, it ne si sin eruetinsgöd.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "stengroiie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "stengroue",
+          "beleg_druck": "Druckbild Lübben S. 28"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Kein Zinsmann darf ohne Erlaubnis des Herrn, dessen Zinsmann er ist, Stein- oder Lehmgruben graben, noch auf dem Zinsgut Holz hauen oder roden, es sei denn, es ist sein Erbzinsgut.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-54-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Kein Zinsmann darf ohne Erlaubnis des Herrn Stein- oder Lehmgruben graben, Holz hauen oder auf Zinsgut roden, außer es ist sein Erbzinsgut.",
+          "adressat": "rolle:zinsmann",
+          "modalitaet": "darf_nicht",
+          "handlung": "ohne Erlaubnis Gruben graben, Holz hauen oder roden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "auf eigenem Erbzinsgut",
+          "wortlaut": "Nin tinsman ne mot och stengroue noch lemgroue grauen ane sines herren orlof",
+          "beleg": "lr-i-54 § 5",
+          "begriffe": [
+            "begriff:zins"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

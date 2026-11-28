@@ -1,0 +1,915 @@
+{
+ "_info": "Vertiefung Ldr. I 48–59 (Tranche 5): Rechtssätze mit wörtlichem Anker im am Druck geprüften Text. KI-Entwurf. Format: scripts/kg/apply-vertiefung.mjs.",
+ "lr-i-48": {
+  "titel": "Kein Vormund für Rechtlose; Lahme vor Gericht und im Kampf; Kämpen",
+  "beschreibung": "Unehelich Geborene und Rechtlose können in Klage und Kampf keinen Vormund haben. Lahme klagen und antworten ohne Vormund, außer im Kampf: dann ficht ihr ebenbürtiger Schwertmage oder ein anderer, auch ein gedungener. Wer sich mit Kämpen verteidigt, kann auch mit Kämpen überführt werden; einen unbescholtenen Mann aber nicht.",
+  "rollen": [
+   "rechtloser",
+   "gebrechliche",
+   "schwertmage",
+   "vormund",
+   "kaempe"
+  ],
+  "begriffe": [
+   "vormundschaft",
+   "zweikampf",
+   "klage",
+   "rechtlosigkeit"
+  ],
+  "querverweise": [
+   {
+    "ziel": "lr-i-38",
+    "art": "inhaltlich",
+    "grund": "Wer rechtlos ist"
+   },
+   {
+    "ziel": "lr-i-49",
+    "art": "inhaltlich",
+    "grund": "Kampf durch Vormund"
+   }
+  ],
+  "s": {
+   "1": [
+    {
+     "a": "rechtloser",
+     "m": "darf_nicht",
+     "h": "in Klage und Kampf einen Vormund haben",
+     "satz": "Alle, die unehelich geboren sind oder sich rechtlos gemacht haben, können in ihren Klagen und im Kampf keinen Vormund haben.",
+     "w": "de ne moghen ninen uoremünden hebben an eren claghen unde an eren campe",
+     "bg": [
+      "vormundschaft",
+      "rechtlosigkeit",
+      "zweikampf"
+     ]
+    }
+   ],
+   "2": [
+    {
+     "a": "gebrechliche",
+     "m": "muss",
+     "h": "als Lahmer ohne Vormund klagen und antworten, außer im Kampf",
+     "satz": "Lahme sollen ohne Vormund antworten und klagen, außer die Klage führt zum Kampf; dann ist ihr ebenbürtiger Schwertmage ihr Vormund, wenn er es tun will.",
+     "w": "Lame lüde solen antworden unde claghen ane uoremünden, it ne si dat de claghe to campe ga",
+     "x": "wenn die Klage zum Kampf führt",
+     "bg": [
+      "vormundschaft",
+      "klage",
+      "zweikampf"
+     ]
+    },
+    {
+     "a": "gebrechliche",
+     "m": "darf",
+     "h": "als Lahmer einen willigen oder gedungenen Kämpfer zum Vormund nehmen",
+     "satz": "Bekommt der Lahme im Kampf seinen rechten Vormund nicht, darf er nehmen, wer es für ihn tun will oder wen er für Geld dingen kann.",
+     "w": "he wint to uoremünden, so wet uor eme don wil, eder swen he mit penninghen ghemeden magh",
+     "b": "wenn er seinen rechten Vormund nicht bekommen kann",
+     "bg": [
+      "vormundschaft",
+      "zweikampf"
+     ]
+    }
+   ],
+   "3": [
+    {
+     "a": "person",
+     "m": "darf",
+     "h": "einen, der sich mit Kämpen verteidigt, ebenfalls mit Kämpen überführen",
+     "satz": "Verteidigt sich jemand mit Kämpen, darf ihn der Gegner ebenfalls mit Kämpen überführen, auch wenn er ihn zuerst nicht so gefordert hat.",
+     "w": "Weret auer he sic mit kempen, ghene magh ene wol bereden mit kempen",
+     "bg": [
+      "zweikampf"
+     ]
+    },
+    {
+     "a": "person",
+     "m": "darf_nicht",
+     "h": "einen unbescholtenen Mann mit Kämpen an seinem Recht überführen",
+     "satz": "Mit Kämpen kann man einen unbescholtenen Mann aber nicht an seinem Recht überführen.",
+     "w": "Mit kempen ne mach auer he enen unbeschuldenen man an sinen rechte nicht bereden",
+     "bg": [
+      "zweikampf"
+     ]
+    }
+   ]
+  }
+ },
+ "lr-i-49": {
+  "titel": "Aufschub des Kampfes für einen Verwundeten",
+  "beschreibung": "Fordert ein Verwundeter den Täter zum Kampf, kann ihn aber wegen Schwäche nicht ausfechten und hat keinen Vormund, der für ihn ficht, so erhält er Aufschub, bis er selbst kämpfen kann.",
+  "rollen": [
+   "klaeger",
+   "vormund"
+  ],
+  "begriffe": [
+   "zweikampf",
+   "klage"
+  ],
+  "querverweise": [
+   {
+    "ziel": "lr-i-48",
+    "art": "inhaltlich",
+    "grund": "Kampf durch Vormund"
+   }
+  ],
+  "s": {
+   "1": [
+    {
+     "a": "klaeger",
+     "m": "wird",
+     "h": "als Verwundeter Aufschub für den Kampf erhalten",
+     "satz": "Kann ein Verwundeter, der den Täter zum Kampf gefordert hat, den Kampf wegen Schwäche nicht ausfechten und hat keinen Vormund, soll man ihm Aufschub geben, bis er selbst kämpfen kann.",
+     "w": "men sal eme deghedinghen bet an de tid, dat he süluen camp vulbringhen moghe",
+     "b": "wenn er wegen Schwäche nicht kämpfen kann und keinen Vormund hat",
+     "bg": [
+      "zweikampf"
+     ]
+    }
+   ]
+  }
+ },
+ "lr-i-50": {
+  "titel": "Gescheiterte Anklage als Friedensbrecher; Spielleute und Kämpen",
+  "beschreibung": "Wer einen anderen verwundet oder tötet und ihn dann als Friedensbrecher überführen will, ist selbst des Verbrechens überführt, wenn ihm das nicht gelingt. Spielleute und Uneheliche sind nicht Genossen von Räubern und Dieben, gegen die man Kämpen aufbieten könnte.",
+  "rollen": [
+   "klaeger",
+   "rechtloser",
+   "kaempe"
+  ],
+  "begriffe": [
+   "ungericht",
+   "klage",
+   "zweikampf"
+  ],
+  "querverweise": [
+   {
+    "ziel": "lr-i-38",
+    "art": "inhaltlich",
+    "grund": "Spielleute und Uneheliche sind rechtlos"
+   }
+  ],
+  "s": {
+   "1": [
+    {
+     "a": "klaeger",
+     "m": "wird",
+     "h": "selbst des Verbrechens überführt, wenn er den Verletzten nicht als Friedensbrecher überführt",
+     "satz": "Wer einen anderen verwundet oder tötet und ihn vor Gericht als Friedensbrecher überführen will, ist selbst des Verbrechens überführt, wenn ihm das nicht gelingt.",
+     "w": "ne vulcumpt he des nicht, he is süluen uorwunnen des ungherichtes",
+     "b": "wenn ihm der Beweis nicht gelingt",
+     "bg": [
+      "ungericht",
+      "klage"
+     ]
+    }
+   ],
+   "2": [
+    {
+     "a": "rechtloser",
+     "m": "ist",
+     "h": "als Spielmann oder Unehelicher nicht Genosse von Räubern und Dieben",
+     "satz": "Auch ein Spielmann oder unehelich Geborener ist nicht Genosse von Räubern oder Dieben, sodass man Kämpen gegen ihn aufbieten könnte.",
+     "w": "he nis doch roueres noch deues ghenot, alse men kempen up ene leden moghe",
+     "bg": [
+      "zweikampf",
+      "rechtlosigkeit"
+     ]
+    }
+   ]
+  }
+ },
+ "lr-i-51": {
+  "titel": "Rechtlose sind ehefähig; Kebskinder; Ahnenprobe und Kampf unter Schöffenbarfreien",
+  "beschreibung": "Mancher Rechtlose ist ehefähig und kann ebenbürtige Kinder gewinnen, die ihn und die Mutter beerben. Eheliche erben nicht von Unehelichen. Eine Frau kann eheliche, adlige, unfreie und Kebskinder gewinnen. Wer von vier Ahnen und Eltern her unbescholten ist, kann an seiner Geburt nicht angefochten werden. Ein Schöffenbarfreier muss beim Kampfgruß seine vier Ahnen und sein Hantgemal benennen.",
+  "rollen": [
+   "rechtloser",
+   "kind",
+   "frau",
+   "schoeffenbarfreier"
+  ],
+  "begriffe": [
+   "rechtlosigkeit",
+   "ehelichkeit",
+   "ebenbuertigkeit",
+   "erbe",
+   "hantgemal",
+   "zweikampf",
+   "busse-wergeld"
+  ],
+  "querverweise": [
+   {
+    "ziel": "lr-i-38",
+    "art": "inhaltlich",
+    "grund": "Rechtlose"
+   },
+   {
+    "ziel": "lr-i-16",
+    "art": "inhaltlich",
+    "grund": "Angeborenes Recht"
+   }
+  ],
+  "s": {
+   "1": [
+    {
+     "a": "rechtloser",
+     "m": "darf",
+     "h": "eine Ehefrau nehmen und ebenbürtige Kinder gewinnen",
+     "satz": "Mancher ist rechtlos, aber nicht ehelos: Der rechtlose Mann darf eine Ehefrau nehmen und mit ihr Kinder gewinnen, die ihm ebenbürtig sind und ihn und ihre Mutter beerben.",
+     "w": "de rechtelose man mot wol elich wif nemen vnde kindere bi ir winnen, de eme euenbordich sin",
+     "bg": [
+      "rechtlosigkeit",
+      "ehelichkeit",
+      "ebenbuertigkeit"
+     ]
+    },
+    {
+     "a": "person",
+     "m": "darf_nicht",
+     "h": "als Ehelicher das Erbe eines Unehelichen nehmen",
+     "satz": "Ein ehelicher Mann oder eine eheliche Frau nimmt das Erbe eines unehelichen Mannes nicht.",
+     "w": "Echte man noch eghte wif ne nimpt oc vnechtes mannes erue nicht",
+     "bg": [
+      "ehelichkeit",
+      "erbe"
+     ]
+    }
+   ],
+   "2": [
+    {
+     "a": "frau",
+     "m": "ist",
+     "h": "eheliche, adlige, unfreie und Kebskinder gewinnen können",
+     "satz": "Eine Frau kann eheliche Kinder, Adelskinder, unfreie Kinder und Kebskinder gewinnen; ist sie Kebse, kann sie danach einen Ehemann nehmen und mit ihm Kinder gewinnen.",
+     "w": "En wif mach winnen echte kint, adel kint, eghen kint unde keueskint",
+     "bg": [
+      "ehelichkeit"
+     ]
+    }
+   ],
+   "3": [
+    {
+     "a": "person",
+     "m": "darf_nicht",
+     "h": "einen von vier Ahnen und Eltern her Unbescholtenen an seiner Geburt anfechten",
+     "satz": "Wer von seinen vier Ahnen und von Vater und Mutter her unbescholten ist, den kann niemand an seiner Geburt anfechten, außer er hat sein Recht verwirkt.",
+     "w": "den ne kan nin man beschelden an siner bort, he ne hebbe sin recht uorwracht",
+     "x": "wenn er sein Recht verwirkt hat",
+     "bg": [
+      "geburtsrecht",
+      "ehelichkeit"
+     ]
+    }
+   ],
+   "4": [
+    {
+     "a": "schoeffenbarfreier",
+     "m": "muss",
+     "h": "beim Kampfgruß seine vier Ahnen und sein Hantgemal benennen",
+     "satz": "Fordert ein schöffenbarer Freier einen Standesgenossen zum Kampf, muss er seine vier Ahnen und sein Hantgemal kennen und benennen; sonst verweigert der andere den Kampf mit Recht.",
+     "w": "de bedarf wol to wetende sine uer ane unde sin hantghemal unde de to benomende",
+     "bg": [
+      "hantgemal",
+      "zweikampf"
+     ]
+    }
+   ],
+   "5": [
+    {
+     "a": "person",
+     "m": "muss",
+     "h": "einen mit Kampf Ergriffenen, der mit Recht entgeht, gegen Buße freilassen",
+     "satz": "Wer sich eines anderen mit Kampf bemächtigt und dieser ihm mit Recht entgeht, muss ihn gegen Buße freilassen.",
+     "w": "he mot ene mid bote laten",
+     "bg": [
+      "zweikampf",
+      "busse-wergeld"
+     ]
+    }
+   ]
+  }
+ },
+ "lr-i-52": {
+  "titel": "Verfügung über Eigen und fahrende Habe; Gaben in Krankheit",
+  "beschreibung": "Eigen und Leute darf niemand ohne Erbenzustimmung und echtes Ding weggeben; sonst ziehen die Erben es mit Urteil an sich. Fahrende Habe darf ein Mann ohne Erbenzustimmung vergeben, solange er gegürtet mit Schwert und Schild von einem Stein oder Stock einer Daumelle Höhe ohne Hilfe aufs Pferd kommt. Frau und Gesinde sind für Gaben des kranken Mannes nicht verantwortlich; die Frau haftet nur für das, was unter ihr verstorben ist.",
+  "rollen": [
+   "veraeusserer",
+   "erbe",
+   "dienstmann",
+   "ehefrau",
+   "gesinde"
+  ],
+  "begriffe": [
+   "verfuegung",
+   "eigen",
+   "fahrende-habe",
+   "echtes-ding",
+   "auflassung",
+   "gewere"
+  ],
+  "querverweise": [
+   {
+    "ziel": "lr-i-34",
+    "art": "inhaltlich",
+    "grund": "Veräußerung von Eigen"
+   },
+   {
+    "ziel": "lr-i-21",
+    "art": "inhaltlich",
+    "grund": "Leibzucht mit Erbenzustimmung"
+   }
+  ],
+  "uebersetzung": {
+   "3": "Was er aber jenem zu Unrecht genommen hat, das muss er in dessen Gewere zurücklassen; daran kann er dann keine Gabe geltend machen, sondern nur das Recht, das er vorher daran hatte, bevor es ihm genommen wurde."
+  },
+  "uebersetzung_hinweis": {
+   "3": "Am Druck „Swat he auer ghenen ghenomen heft“ (OCR „gheuen ghenomen lieft“): „jenem genommen“, nicht „gegeben oder genommen“. Der Satzsinn des zweiten Teils bleibt unsicher."
+  },
+  "s": {
+   "1": [
+    {
+     "a": "veraeusserer",
+     "m": "darf_nicht",
+     "h": "Eigen oder Leute ohne Erbenzustimmung und echtes Ding weggeben",
+     "satz": "Ohne Zustimmung der Erben und ohne echtes Ding darf niemand sein Eigen oder seine Leute weggeben.",
+     "w": "Ane eruen ghelof unde ane echte dinch ne mot nin man sin eghen noch sine lüde gheuen",
+     "bg": [
+      "verfuegung",
+      "eigen",
+      "echtes-ding"
+     ]
+    },
+    {
+     "a": "lehnsherr",
+     "m": "darf",
+     "h": "Dienstleute auch außerhalb des Gerichts tauschen",
+     "satz": "Doch tauschen die Herren ihre Dienstleute auch außerhalb des Gerichts, wenn man den Gegentausch beweisen und bezeugen kann.",
+     "w": "Doch weslet wol de herren ere denestman ane richte",
+     "or": "dienstmann",
+     "b": "wenn der Gegentausch bewiesen und bezeugt werden kann"
+    },
+    {
+     "a": "erbe",
+     "m": "darf",
+     "h": "ohne Zustimmung Weggegebenes mit Urteil an sich ziehen",
+     "satz": "Gibt jemand gegen das Recht ohne Erbenzustimmung etwas weg, ziehen die Erben es mit Urteilen an sich, als wäre der Geber tot.",
+     "w": "de erue vnderwindes sic mid ordelen, also ofte he dot si",
+     "bg": [
+      "verfuegung"
+     ]
+    }
+   ],
+   "2": [
+    {
+     "a": "veraeusserer",
+     "m": "darf",
+     "h": "fahrende Habe ohne Erbenzustimmung vergeben, solange er gegürtet ohne Hilfe aufs Pferd kommt",
+     "satz": "Alle fahrende Habe darf ein Mann ohne Erbenzustimmung vergeben, solange er mit Schwert und Schild gegürtet von einem Stein oder Stock einer Daumelle Höhe ohne fremde Hilfe aufs Pferd kommt.",
+     "w": "Alle uarende haue gift en man ane eruenghelof, dat he begort mid enen swerde unde mid enen schilde up en ors comen mach",
+     "b": "solange er die Reiterprobe bestehen kann",
+     "bg": [
+      "verfuegung",
+      "fahrende-habe"
+     ]
+    },
+    {
+     "a": "veraeusserer",
+     "m": "darf_nicht",
+     "h": "nach Verlust dieser Kraft noch zum Nachteil der Erben vergeben",
+     "satz": "Kann er das nicht mehr, darf er nichts mehr geben, auflassen oder verleihen, wodurch er es dem entzöge, der nach seinem Tod darauf wartet.",
+     "w": "so ne mach he gheuen noch laten noch lenen",
+     "or": "erbe",
+     "bg": [
+      "verfuegung",
+      "auflassung"
+     ]
+    }
+   ],
+   "3": [
+    {
+     "a": "person",
+     "m": "muss",
+     "h": "zu Unrecht Genommenes in die Gewere des anderen zurücklassen",
+     "satz": "Was er jenem zu Unrecht genommen hat, muss er in dessen Gewere zurücklassen; dann kann er daran keine Gabe geltend machen, nur sein früheres Recht.",
+     "w": "dat mot he wol weder laten an ghenes were",
+     "bg": [
+      "gewere"
+     ]
+    }
+   ],
+   "4": [
+    {
+     "a": "person",
+     "m": "darf_nicht",
+     "h": "Frau und Gesinde für Gaben des kranken Mannes beschuldigen",
+     "satz": "Gibt jemand in seiner Krankheit Habe weg, wenn er es nicht mehr darf, soll niemand Frau und Gesinde deswegen beschuldigen, denn sie durften der Gabe nicht widersprechen.",
+     "w": "dat wif unde inghesinne ne sal niman dar umme schüldighen",
+     "bg": [
+      "verfuegung"
+     ],
+     "or": "ehefrau"
+    },
+    {
+     "a": "ehefrau",
+     "m": "ist",
+     "h": "nur für das unter ihr verstorbene Gut haften",
+     "satz": "Die Frau haftet für kein Gut des Mannes außer für das, was unter ihr verstorben (bei ihr hinterlassen) ist.",
+     "w": "Dat wif ne antwordet uor nin des mannes god, mer uor dat, dat under ir bestoruen is"
+    }
+   ]
+  }
+ },
+ "lr-i-53": {
+  "titel": "Gewette an den Richter; Pfändung durch den Fronboten",
+  "beschreibung": "Wer dem Gerüfte nicht folgt, seine Klage nicht durchführt, zum Ding nicht kommt, im Ding Unrecht tut oder eine zuerkannte Schuld nicht zahlt, schuldet dem Richter Gewette; bei jeder Bußsache steht dem Richter Gewette zu. Der abgewiesene Kläger bleibt ohne Buße und Gewette, solange er sich des Gutes nicht bemächtigt. Wer nicht zahlt, wird vom Fronboten gepfändet, aber nur auf Urteil. Für eine Sache zahlt man nicht zweimal Gewette, außer bei Friedens- und Bannbruch.",
+  "rollen": [
+   "richter",
+   "fronbote",
+   "klaeger"
+  ],
+  "begriffe": [
+   "gewette",
+   "busse-wergeld",
+   "pfaendung",
+   "klage",
+   "gerichtspflicht"
+  ],
+  "querverweise": [
+   {
+    "ziel": "lr-i-54",
+    "art": "inhaltlich",
+    "grund": "Pfändung durch den Grundherrn"
+   }
+  ],
+  "s": {
+   "1": [
+    {
+     "a": "person",
+     "m": "muss",
+     "h": "dem Richter Gewette zahlen bei Nichtfolgen, Versäumnis oder Unrecht im Ding",
+     "satz": "Wer dem Gerüfte nicht folgt, seine Klage nicht zu Ende führt, zum Ding nicht kommt, im Ding Unrecht sagt oder tut oder eine zuerkannte Schuld nicht zahlt, schuldet für jede dieser Sachen dem Richter Gewette.",
+     "w": "vmme iewelike desse sake weddet he den richtere",
+     "or": "richter",
+     "bg": [
+      "gewette",
+      "gerichtspflicht"
+     ]
+    },
+    {
+     "a": "richter",
+     "m": "ist",
+     "h": "bei jeder Bußsache Anspruch auf Gewette haben",
+     "satz": "Bei jeder Schuld, für die der Verletzte Buße erhält, steht dem Richter sein Gewette zu.",
+     "w": "dar heuet de richtere sin ghewedde an",
+     "bg": [
+      "gewette",
+      "busse-wergeld"
+     ]
+    }
+   ],
+   "2": [
+    {
+     "a": "klaeger",
+     "m": "wird",
+     "h": "nach Abweisung ohne Buße und Gewette bleiben, solange er sich des Gutes nicht bemächtigt",
+     "satz": "Spricht jemand ein Gut an und wird mit Recht abgewiesen, bleibt er ohne Buße und Gewette, solange er sich des Gutes nicht bemächtigt.",
+     "w": "he blift es ane bote unde ane wedde, de wile hes sic nicht underwint",
+     "bg": [
+      "gewette",
+      "klage"
+     ]
+    }
+   ],
+   "3": [
+    {
+     "a": "fronbote",
+     "m": "muss",
+     "h": "säumige Schuldner von Gewette und Buße pfänden",
+     "satz": "Wer Gewette und Buße nicht zur rechten Zeit gibt, den soll der Fronbote pfänden und das Pfand für die Schuld versetzen oder verkaufen.",
+     "w": "des vronen bode sal ene dar uore panden",
+     "bg": [
+      "pfaendung",
+      "gewette"
+     ]
+    },
+    {
+     "a": "fronbote",
+     "m": "darf_nicht",
+     "h": "ohne Urteil pfänden",
+     "satz": "Der Fronbote darf nicht pfänden, ohne durch Urteil dazu ermächtigt zu sein.",
+     "w": "Nicht ne mot des uronen bode panden, he ne werde mid ordelen dar to wunnen",
+     "bg": [
+      "pfaendung"
+     ]
+    }
+   ],
+   "4": [
+    {
+     "a": "person",
+     "m": "darf_nicht",
+     "h": "für eine Sache zweimal Gewette zahlen müssen, außer bei Friedens- und Bannbruch",
+     "satz": "Niemand zahlt für eine Sache zweimal Gewette, außer er bricht den Frieden und verletzt zugleich den Bann; dann zahlt er nach geistlichem und weltlichem Recht und Buße an den Verletzten.",
+     "w": "Nin man ne weddet vm ene sake twye",
+     "x": "bei Friedensbruch mit Bannbruch",
+     "bg": [
+      "gewette"
+     ],
+     "hw": "„darf nicht“ im Sinne von „muss nicht“."
+    }
+   ]
+  }
+ },
+ "lr-i-54": {
+  "titel": "Zinsleute und Grundherr: Zins, Pfändung, Nutzung",
+  "beschreibung": "Ein Zinsmann muss keine Pfändung über seinen Jahreszins hinaus dulden. Säumiger Zins verdoppelt sich täglich, wenn der Herr ihn mit Urteil im Haus des Zinsmanns einfordert. Den Zins und Zehnten beweist der Herr eher, als der Zinsmann bestreitet; Zahlung muss der Zinsmann selbdritt beweisen. Der Herr darf auf seinem Gut ohne Richter pfänden. Der Zinsmann darf ohne Erlaubnis keine Gruben graben, kein Holz hauen oder roden, außer auf Erbzinsgut.",
+  "rollen": [
+   "zinsmann",
+   "lehnsherr"
+  ],
+  "begriffe": [
+   "zins",
+   "pfaendung",
+   "zeugenbeweis"
+  ],
+  "querverweise": [
+   {
+    "ziel": "lr-i-53",
+    "art": "inhaltlich",
+    "grund": "Pfändung durch den Fronboten"
+   }
+  ],
+  "s": {
+   "1": [
+    {
+     "a": "zinsmann",
+     "m": "darf_nicht",
+     "h": "für den Herrn Pfändung über den Jahreszins hinaus dulden müssen",
+     "satz": "Kein Zinsmann muss für seinen Herrn eine Pfändung über den jährlichen Zins hinaus dulden.",
+     "w": "It ne sal nin tinsman uor sinen herren pant dulden bouen sinen tins",
+     "bg": [
+      "zins",
+      "pfaendung"
+     ],
+     "hw": "„darf nicht“ im Sinne von „muss nicht“."
+    }
+   ],
+   "2": [
+    {
+     "a": "zinsmann",
+     "m": "muss",
+     "h": "säumigen Zins täglich doppelt zahlen",
+     "satz": "Wer seinen Zins nicht an den rechten Tagen zahlt, muss ihn am nächsten Tag doppelt zahlen und so jeden Tag weiter, wenn der Herr ihm mit Urteil nachgeht und ihn in seinem Haus einfordert.",
+     "w": "to twen gelden sal he ene gheuen des anderen daghes",
+     "b": "wenn der Herr mit Urteil nachgeht und den Zins im Haus des Zinsmanns fordert",
+     "bg": [
+      "zins"
+     ]
+    },
+    {
+     "a": "zinsmann",
+     "m": "darf_nicht",
+     "h": "zur Zahlung des Zinses außerhalb seines Hauses verpflichtet werden",
+     "satz": "Der Zinsmann ist nicht verpflichtet, seinen Zins außerhalb seines Hauses zu geben.",
+     "w": "de man nis nicht plichtich sinen tins buten sinen hus to gheuende",
+     "bg": [
+      "zins"
+     ]
+    }
+   ],
+   "3": [
+    {
+     "a": "lehnsherr",
+     "m": "darf",
+     "h": "Zins und Zehnten eher beweisen, als der Zinsmann bestreiten kann",
+     "satz": "Den Zins und den Zehnten kann der Herr oder sein Bote eher beweisen, als der Zinsmann ihn bestreiten kann.",
+     "w": "Tins mot de herre eder sin bode, det lant bestadet, bet behalden dan es de man uerseken moghe",
+     "bg": [
+      "zins",
+      "zeugenbeweis"
+     ]
+    },
+    {
+     "a": "zinsmann",
+     "m": "muss",
+     "h": "behauptete Zahlung selbdritt beweisen",
+     "satz": "Behauptet der Zinsmann, er habe gezahlt, muss er das selbdritt mit Leuten beweisen, die es gesehen und gehört haben.",
+     "w": "dat mot he vulbringhen sulf dridde, det saghen unde horden",
+     "bg": [
+      "zeugenbeweis",
+      "zins"
+     ]
+    }
+   ],
+   "4": [
+    {
+     "a": "lehnsherr",
+     "m": "darf",
+     "h": "auf seinem Gut ohne Erlaubnis des Richters pfänden",
+     "satz": "Der Herr darf auf seinem Gut wegen des ihm daraus versprochenen Geldes ohne Erlaubnis des Richters pfänden.",
+     "w": "De herre mot wol panden uppe sine göde vmme sin gelt",
+     "bg": [
+      "pfaendung"
+     ]
+    }
+   ],
+   "5": [
+    {
+     "a": "zinsmann",
+     "m": "darf_nicht",
+     "h": "ohne Erlaubnis Gruben graben, Holz hauen oder roden",
+     "satz": "Kein Zinsmann darf ohne Erlaubnis des Herrn Stein- oder Lehmgruben graben, Holz hauen oder auf Zinsgut roden, außer es ist sein Erbzinsgut.",
+     "w": "Nin tinsman ne mot och stengroue noch lemgroue grauen ane sines herren orlof",
+     "x": "auf eigenem Erbzinsgut",
+     "bg": [
+      "zins"
+     ]
+    }
+   ]
+  }
+ },
+ "lr-i-55": {
+  "titel": "Weltliches Gericht beruht auf Wahl; Gograf bei handhafter Tat",
+  "beschreibung": "Alle weltliche Gerichtsbarkeit beruht auf Wahl; kein eingesetzter Mann kann Richter sein, nur ein gewählter oder belehnter. Bei handhafter Tat von Diebstahl oder Raub können mindestens drei Dörfer einen Gografen wählen, wenn der belehnte Richter nicht erreichbar ist.",
+  "rollen": [
+   "richter",
+   "gograf",
+   "landsasse"
+  ],
+  "begriffe": [
+   "handhafte-tat",
+   "gogericht"
+  ],
+  "querverweise": [
+   {
+    "ziel": "lr-i-56",
+    "art": "inhaltlich",
+    "grund": "Gogericht kein Lehen"
+   },
+   {
+    "ziel": "lr-i-57",
+    "art": "inhaltlich",
+    "grund": "Zuständigkeit des Gografen"
+   }
+  ],
+  "s": {
+   "1": [
+    {
+     "a": "richter",
+     "m": "ist",
+     "h": "nur durch Wahl oder Belehnung Richter",
+     "satz": "Alle weltliche Gerichtsbarkeit beruht auf Wahl; deshalb kann kein eingesetzter Mann Richter sein, nur ein gewählter oder belehnter.",
+     "w": "Al werldlich richte heuet bighin uan core",
+     "bg": []
+    }
+   ],
+   "2": [
+    {
+     "a": "landsasse",
+     "m": "darf",
+     "h": "bei handhafter Tat aus mindestens drei Dörfern einen Gografen wählen",
+     "satz": "Bei handhafter Tat von Diebstahl oder Raub darf man einen Gografen wählen, mindestens aus drei Dörfern, wenn der belehnte Richter nicht zu erreichen ist.",
+     "w": "dar mot men umme wol kesen enen gogreuen, to minnesten uan dren dorpen",
+     "b": "wenn der belehnte Richter nicht zu erreichen ist",
+     "bg": [
+      "handhafte-tat",
+      "gogericht"
+     ]
+    }
+   ]
+  }
+ },
+ "lr-i-56": {
+  "titel": "Das Gogericht ist kein Lehen",
+  "beschreibung": "Am Gogericht gibt es von Rechts wegen kein Lehen und keine Lehnsfolge, denn die Landleute wählen den Gografen frei. Verleiht es dennoch ein Herr, muss er seinem Mann und dessen Kindern Lehnrecht daran gewähren, außer die Landleute brechen es durch ihre Wahl.",
+  "rollen": [
+   "gograf",
+   "landsasse",
+   "lehnsherr"
+  ],
+  "begriffe": [
+   "gogericht",
+   "lehen",
+   "lehnrecht"
+  ],
+  "querverweise": [
+   {
+    "ziel": "lr-i-55",
+    "art": "inhaltlich",
+    "grund": "Wahl des Gografen"
+   }
+  ],
+  "s": {
+   "1": [
+    {
+     "a": "landsasse",
+     "m": "darf",
+     "h": "den Gografen frei wählen",
+     "satz": "Am Gogericht gibt es kein Lehngut und keine Lehnsfolge, denn es ist die freie Wahl der Landleute, einen Gografen für jede handhafte Tat oder für bestimmte Zeit zu wählen.",
+     "w": "it is der lantlude vrye core, dat se gogreuen kesen",
+     "bg": [
+      "gogericht"
+     ]
+    },
+    {
+     "a": "lehnsherr",
+     "m": "muss",
+     "h": "bei Verleihung des Gogerichts dem Belehnten und seinen Kindern Lehnrecht gewähren",
+     "satz": "Verleiht es dennoch ein Herr, muss er seinem Mann und dessen Kindern Lehnrecht daran gewähren, außer die Landleute brechen es durch ihre rechte Wahl.",
+     "w": "he sal dar lenrechtes sinen manne unde sinen kinderen af pleghen",
+     "x": "wenn die Landleute es durch ihre Wahl brechen",
+     "bg": [
+      "lehnrecht",
+      "gogericht"
+     ],
+     "hw": "Lübben Fn. 2: Hs. dat lantrecht."
+    }
+   ]
+  }
+ },
+ "lr-i-57": {
+  "titel": "Zuständigkeit des Gografen bei handhafter Tat",
+  "beschreibung": "Wird der Dieb oder Räuber nicht binnen Tag und Nacht überführt, hat der für die handhafte Tat gewählte Gograf kein Gericht mehr darüber; dann richtet der belehnte Richter.",
+  "rollen": [
+   "gograf",
+   "richter"
+  ],
+  "begriffe": [
+   "handhafte-tat",
+   "gogericht"
+  ],
+  "querverweise": [
+   {
+    "ziel": "lr-i-58",
+    "art": "inhaltlich",
+    "grund": "Belehnter Gograf"
+   }
+  ],
+  "s": {
+   "1": [
+    {
+     "a": "gograf",
+     "m": "ist",
+     "h": "nur binnen Tag und Nacht für die handhafte Tat zuständig",
+     "satz": "Wird der Dieb oder Räuber nicht binnen Tag und Nacht überführt, hat der Gograf kein Gericht darüber; dann richtet der belehnte Richter.",
+     "w": "Ne wirt de def eder de rouere binnen dach unde nacht nicht uerwunnen, so ne heuet de gogreue nin richte dar an",
+     "bg": [
+      "handhafte-tat",
+      "gogericht"
+     ]
+    }
+   ]
+  }
+ },
+ "lr-i-58": {
+  "titel": "Belehnter Gograf; Vorrang höherer Richter",
+  "beschreibung": "Den auf längere Zeit gewählten Gografen belehnt der Graf oder Markgraf; er kann auch übernächtige Verbrechen richten (Satz fehlt nach Lübben in der Hs.). Kommt der Graf in das Gogericht, ruht dieses; ebenso ruht das Grafengericht, wenn der König kommt, außer die Klage richtet sich gegen den König.",
+  "rollen": [
+   "gograf",
+   "graf",
+   "koenig",
+   "richter"
+  ],
+  "begriffe": [
+   "gogericht",
+   "ungericht"
+  ],
+  "querverweise": [
+   {
+    "ziel": "lr-i-57",
+    "art": "inhaltlich",
+    "grund": "Gograf bei handhafter Tat"
+   }
+  ],
+  "s": {
+   "1": [
+    {
+     "a": "graf",
+     "m": "muss",
+     "h": "den auf längere Zeit gewählten Gografen belehnen",
+     "satz": "Wen man auf längere Zeit wählt, den soll der Graf oder Markgraf belehnen; vor ihm erwirkt man die Acht, und er darf auch übernächtige Verbrechen richten.",
+     "w": "den sal de greue eder de markgreue belenen",
+     "or": "gograf",
+     "bg": [
+      "gogericht"
+     ],
+     "hw": "Satz kursiv: fehlt nach Lübben (Fn. 3) in der Hs., ergänzt nach dem glossierten Codex."
+    },
+    {
+     "a": "gograf",
+     "m": "ist",
+     "h": "sein Ding ruhen lassen, wenn der Graf kommt",
+     "satz": "Kommt der Graf zum Ding des Gografen, soll das Ding des Gografen ruhen.",
+     "w": "so sal des gogreuen dingh neder sin gheleghet",
+     "bg": [
+      "gogericht"
+     ]
+    }
+   ],
+   "2": [
+    {
+     "a": "richter",
+     "m": "ist",
+     "h": "sein Gericht ruhen lassen, wenn der König anwesend ist",
+     "satz": "Ebenso ruht das Gericht des Grafen und jedes Richters, wenn der König anwesend ist, außer die Klage richtet sich gegen den König.",
+     "w": "Also is iewelikes richteres, dar de coningh to antwerde is, de claghe ne ga dan uppe den coningh",
+     "x": "wenn die Klage sich gegen den König richtet"
+    }
+   ]
+  }
+ },
+ "lr-i-59": {
+  "titel": "Königsbann, echtes Ding und Schultheiß",
+  "beschreibung": "Der Richter darf in seinem Bezirk überall richten, über Eigen aber nur an der rechten Dingstätte unter Königsbann. Unter Königsbann darf nur richten, wer den Bann vom König empfangen hat; beim Tod des Königs muss er ihn nicht neu empfangen; in einer Vogtei gibt es nur einen Bann. Wer ohne Bann unter Königsbann richtet, verwirkt seine Zunge. Der Graf hält das echte Ding nur mit seinem Schultheißen, den er zuerst nach dem Urteil fragt.",
+  "rollen": [
+   "richter",
+   "graf",
+   "schultheiss",
+   "koenig",
+   "vorsprecher"
+  ],
+  "begriffe": [
+   "koenigsbann",
+   "echtes-ding",
+   "eigen",
+   "klage"
+  ],
+  "querverweise": [
+   {
+    "ziel": "lr-i-58",
+    "art": "inhaltlich",
+    "grund": "Grafengericht"
+   }
+  ],
+  "s": {
+   "1": [
+    {
+     "a": "richter",
+     "m": "darf",
+     "h": "in seinem Bezirk überall richten, über Eigen aber nur an der Dingstätte unter Königsbann",
+     "satz": "Alle Klagen und Verbrechen darf der Richter in seinem Gerichtsbezirk richten, wo er ist, außer bei Klagen um Eigen; darüber nur an der rechten Dingstätte und unter Königsbann.",
+     "w": "Alle claghe unde al ungherichte mot de richtere wol richten in sinen richte, war he is, ane ofte men up eghen claghet",
+     "x": "Klagen um Eigen nur an der rechten Dingstätte unter Königsbann",
+     "bg": [
+      "koenigsbann",
+      "echtes-ding",
+      "eigen"
+     ]
+    },
+    {
+     "a": "richter",
+     "m": "darf_nicht",
+     "h": "ohne vom König empfangenen Bann unter Königsbann richten",
+     "satz": "Unter Königsbann darf niemand Gericht halten, der den Bann nicht vom König empfangen hat; wer es dennoch tut, verwirkt seine Zunge.",
+     "w": "Bi coninges banne ne mot nin man dinghen, he ne hebbe den ban uan den coninghe untfanghen",
+     "bg": [
+      "koenigsbann"
+     ]
+    },
+    {
+     "a": "richter",
+     "m": "darf_nicht",
+     "h": "den Bann nach dem Tod des Königs erneut empfangen müssen",
+     "satz": "Wer den Bann einmal empfangen hat, braucht ihn nicht erneut zu empfangen, wenn der König stirbt.",
+     "w": "Swe den ban enes untfeid, he ne darf ene anderwarue nicht untfan, ofte de coninch sterft",
+     "bg": [
+      "koenigsbann"
+     ],
+     "hw": "„darf nicht“ im Sinne von „muss nicht“."
+    }
+   ],
+   "2": [
+    {
+     "a": "graf",
+     "m": "darf_nicht",
+     "h": "ohne seinen Schultheißen ein echtes Ding halten",
+     "satz": "Kein Graf, der unter Königsbann richtet, kann echtes Ding ohne seinen Schultheißen halten, vor dem er selbst sich zu Recht stellen muss.",
+     "w": "It ne mach nin greue, de bi coninghes banne dinghet, echt dinch hebben ane sinen schulteten",
+     "bg": [
+      "echtes-ding",
+      "koenigsbann"
+     ]
+    },
+    {
+     "a": "graf",
+     "m": "muss",
+     "h": "den Schultheißen zuerst nach Dingzeit und Dingfrieden fragen",
+     "satz": "Deshalb soll er den Schultheißen zuerst um das Urteil fragen, ob Dingzeit sei, und danach, ob er Störung und Unruhe verbieten dürfe.",
+     "w": "sal he den schulteten des ersten ordels uraghen, of it dincghetid si",
+     "or": "schultheiss",
+     "bg": [
+      "echtes-ding"
+     ]
+    },
+    {
+     "a": "klaeger",
+     "m": "darf",
+     "h": "mit Vorsprecher klagen, was ihm fehlt",
+     "satz": "Ist das Urteil gefunden, klagt jeder mit seinem Vorsprecher, was ihm fehlt, damit er sein Recht nicht versäumt.",
+     "w": "so claghe manlik mit uorespraken, dat eme werre",
+     "bg": [
+      "klage"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -25562,36 +25562,64 @@
   {
    "id": "lr-i-48",
    "typ": "Artikel",
-   "stufe": "basis",
+   "stufe": "vertieft",
    "buch": "lr-i",
    "artikel": 48,
    "zitierform": "Ldr. I 48",
    "status": "ki-entwurf",
    "ueberschrift_original": null,
    "titel_modern": {
-    "text": "Rechtlose und Lahme vor Gericht; Kämpen",
+    "text": "Kein Vormund für Rechtlose; Lahme vor Gericht und im Kampf; Kämpen",
     "provenienz": "ki-entwurf"
    },
    "beschreibung_modern": {
-    "text": "Vertretung im gerichtlichen Zweikampf ist standesabhängig geregelt.",
+    "text": "Unehelich Geborene und Rechtlose können in Klage und Kampf keinen Vormund haben. Lahme klagen und antworten ohne Vormund, außer im Kampf: dann ficht ihr ebenbürtiger Schwertmage oder ein anderer, auch ein gedungener. Wer sich mit Kämpen verteidigt, kann auch mit Kämpen überführt werden; einen unbescholtenen Mann aber nicht.",
     "provenienz": "ki-entwurf"
    },
    "begriffe": {
-    "ids": [],
+    "ids": [
+     "begriff:vormundschaft",
+     "begriff:zweikampf",
+     "begriff:klage",
+     "begriff:rechtlosigkeit"
+    ],
     "provenienz": "ki-entwurf"
    },
    "rollen": {
-    "ids": [],
+    "ids": [
+     "rolle:rechtloser",
+     "rolle:gebrechliche",
+     "rolle:schwertmage",
+     "rolle:vormund",
+     "rolle:kaempe"
+    ],
     "provenienz": "ki-entwurf"
    },
-   "querverweise": [],
+   "querverweise": [
+    {
+     "ziel": "lr-i-38",
+     "art": "inhaltlich",
+     "grund": "Wer rechtlos ist",
+     "provenienz": "ki-entwurf"
+    },
+    {
+     "ziel": "lr-i-49",
+     "art": "inhaltlich",
+     "grund": "Kampf durch Vormund",
+     "provenienz": "ki-entwurf"
+    }
+   ],
    "paragraphen": [
     {
      "id": "lr-i-48-s1",
      "typ": "Paragraph",
      "nr": 1,
      "zitierform": "Ldr. I 48 § 1",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XXV",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "27",
       "zeile": 27,
@@ -25609,22 +25637,65 @@
      },
      "text_ocr": "Alle de unechte gheboren sin eder sie rechtlos maket hebbet, de ne moghen ninen uoremünden hebben an eren claghen unde an eren campe.",
      "text_original": {
-      "text": "Alle de unechte gheboren sin eder sie rechtlos maket hebbet, de ne moghen ninen uoremünden hebben an eren claghen unde an eren campe.",
-      "provenienz": "quelle"
+      "text": "Alle de unechte gheboren sin eder sic rechtlos maket hebbet, de ne moghen ninen uoremünden hebben an eren claghen unde an eren campe.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "eder sie rechtlos",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "eder sic rechtlos",
+       "beleg_druck": "Druckbild Lübben S. 26"
+      },
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ü",
+       "lesung": null,
+       "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+       "provenienz": "ki-entwurf"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Alle, die unehelich geboren sind oder sich rechtlos gemacht haben, können in ihren Klagen und in ihrem Kampf keinen Vormund haben.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-48-s1-r1",
+       "typ": "Rechtssatz",
+       "satz": "Alle, die unehelich geboren sind oder sich rechtlos gemacht haben, können in ihren Klagen und im Kampf keinen Vormund haben.",
+       "adressat": "rolle:rechtloser",
+       "modalitaet": "darf_nicht",
+       "handlung": "in Klage und Kampf einen Vormund haben",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "de ne moghen ninen uoremünden hebben an eren claghen unde an eren campe",
+       "beleg": "lr-i-48 § 1",
+       "begriffe": [
+        "begriff:vormundschaft",
+        "begriff:rechtlosigkeit",
+        "begriff:zweikampf"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-48-s2",
      "typ": "Paragraph",
      "nr": 2,
      "zitierform": "Ldr. I 48 § 2",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XXVI",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXVII"
+     },
      "luebben": {
       "seite": "27",
       "zeile": 30,
@@ -25643,15 +25714,106 @@
      },
      "text_ocr": "Lame lüde solen antworden unde claghen ane uoremünden, it ne si dat de clagbe to campe ga, dar si ere uoremünde er euenbordigbe swertmagb, swe he si, det don wille» Ne mach de lame man, ofte men ene to campe grot, sines rechten uoremünden nicht hebben, unde sin recht dar to du, he wint to uoremünden, so wet uor eine don wil, eder swen he mit penninghen ghemeden magh, al moghe men sinen rechten uoremünden biwisen.",
      "text_original": {
-      "text": "Lame lüde solen antworden unde claghen ane uoremünden, it ne si dat de clagbe to campe ga, dar si ere uoremünde er euenbordigbe swertmagb, swe he si, det don wille» Ne mach de lame man, ofte men ene to campe grot, sines rechten uoremünden nicht hebben, unde sin recht dar to du, he wint to uoremünden, so wet uor eine don wil, eder swen he mit penninghen ghemeden magh, al moghe men sinen rechten uoremünden biwisen.",
-      "provenienz": "quelle"
+      "text": "Lame lüde solen antworden unde claghen ane uoremünden, it ne si dat de claghe to campe ga, dar si ere uoremünde er euenbordighe swertmagh, swe he si, det don wille. Ne mach de lame man, ofte men ene to campe grot, sines rechten uoremünden nicht hebben, unde sin recht dar to do, he wint to uoremünden, so wet uor eme don wil, eder swen he mit penninghen ghemeden magh, al moghe men sinen rechten uoremünden biwisen.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "de clagbe to campe",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "de claghe to campe",
+       "beleg_druck": "Druckbild Lübben S. 26–27"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "er euenbordigbe swertmagb",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "er euenbordighe swertmagh",
+       "beleg_druck": "Druckbild Lübben S. 26–27",
+       "hinweis": "Im Druck „uoremůnde ‖ (f. 26) er“ (Blattwechsel der Hs.)."
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "det don wille»",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "det don wille.",
+       "beleg_druck": "Druckbild Lübben S. 26–27"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "sin recht dar to du",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "sin recht dar to do",
+       "beleg_druck": "Druckbild Lübben S. 26–27"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "so wet uor eine don",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "so wet uor eme don",
+       "beleg_druck": "Druckbild Lübben S. 26–27"
+      },
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ü",
+       "lesung": null,
+       "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+       "provenienz": "ki-entwurf"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Lahme Leute sollen ohne Vormund antworten und klagen, es sei denn, die Klage führt zum Kampf; dann soll ihr ebenbürtiger Schwertmage, wer es auch sei, ihr Vormund sein, wenn er es tun will. Kann der Lahme, wenn man ihn zum Kampf fordert, seinen rechten Vormund nicht bekommen, so darf er als Vormund nehmen, wer es für ihn tun will, oder wen er für Geld dingen kann, auch wenn man seinen rechten Vormund nachweisen könnte.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-48-s2-r1",
+       "typ": "Rechtssatz",
+       "satz": "Lahme sollen ohne Vormund antworten und klagen, außer die Klage führt zum Kampf; dann ist ihr ebenbürtiger Schwertmage ihr Vormund, wenn er es tun will.",
+       "adressat": "rolle:gebrechliche",
+       "modalitaet": "muss",
+       "handlung": "als Lahmer ohne Vormund klagen und antworten, außer im Kampf",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": "wenn die Klage zum Kampf führt",
+       "wortlaut": "Lame lüde solen antworden unde claghen ane uoremünden, it ne si dat de claghe to campe ga",
+       "beleg": "lr-i-48 § 2",
+       "begriffe": [
+        "begriff:vormundschaft",
+        "begriff:klage",
+        "begriff:zweikampf"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-48-s2-r2",
+       "typ": "Rechtssatz",
+       "satz": "Bekommt der Lahme im Kampf seinen rechten Vormund nicht, darf er nehmen, wer es für ihn tun will oder wen er für Geld dingen kann.",
+       "adressat": "rolle:gebrechliche",
+       "modalitaet": "darf",
+       "handlung": "als Lahmer einen willigen oder gedungenen Kämpfer zum Vormund nehmen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": "wenn er seinen rechten Vormund nicht bekommen kann",
+       "ausnahme": null,
+       "wortlaut": "he wint to uoremünden, so wet uor eme don wil, eder swen he mit penninghen ghemeden magh",
+       "beleg": "lr-i-48 § 2",
+       "begriffe": [
+        "begriff:vormundschaft",
+        "begriff:zweikampf"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-48-s3",
@@ -25676,51 +25838,155 @@
      },
      "text_ocr": "Weret auer lie sie mit kempen, ghene magh ene wol bereden mit kempen, alne hebbe he enc mit kempen to erst nicht ghegrot, unde nc schadet eme to sinen rechte nicht. Aldus mot men enen doden wol weren, ofte men ene bereden wil. Mit kempen mach sie cn man wol weren aldüs. Mit kempen nc mach auer he enen unbeschuldenen man an sinen rechte nicht bereden.",
      "text_original": {
-      "text": "Weret auer lie sie mit kempen, ghene magh ene wol bereden mit kempen, alne hebbe he enc mit kempen to erst nicht ghegrot, unde nc schadet eme to sinen rechte nicht. Aldus mot men enen doden wol weren, ofte men ene bereden wil. Mit kempen mach sie cn man wol weren aldüs. Mit kempen nc mach auer he enen unbeschuldenen man an sinen rechte nicht bereden.",
-      "provenienz": "quelle"
+      "text": "Weret auer he sic mit kempen, ghene magh ene wol bereden mit kempen, alne hebbe he ene mit kempen to erst nicht ghegrot, unde ne schadet eme to sinen rechte nicht. Aldus mot men enen doden wol weren, ofte men ene bereden wil. Mit kempen mach sic en man wol weren aldüs. Mit kempen ne mach auer he enen unbeschuldenen man an sinen rechte nicht bereden.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "Weret auer lie sie mit kempen",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "Weret auer he sic mit kempen",
+       "beleg_druck": "Druckbild Lübben S. 27"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "hebbe he enc mit kempen",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "hebbe he ene mit kempen",
+       "beleg_druck": "Druckbild Lübben S. 27"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "unde nc schadet",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "unde ne schadet",
+       "beleg_druck": "Druckbild Lübben S. 27"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "mach sie cn man",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "mach sic en man",
+       "beleg_druck": "Druckbild Lübben S. 27"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "Mit kempen nc mach",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "Mit kempen ne mach",
+       "beleg_druck": "Druckbild Lübben S. 27"
+      },
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ü",
+       "lesung": null,
+       "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+       "provenienz": "ki-entwurf"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Verteidigt er sich aber mit Kämpen, so darf ihn der Gegner ebenfalls mit Kämpen überführen, auch wenn er ihn zuerst nicht mit Kämpen gefordert hat, und das schadet ihm an seinem Recht nicht. Auf diese Weise darf man auch einen Toten verteidigen, wenn man ihn überführen will. Mit Kämpen darf sich jemand in dieser Weise verteidigen; einen unbescholtenen Mann kann er mit Kämpen aber nicht an seinem Recht überführen.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-48-s3-r1",
+       "typ": "Rechtssatz",
+       "satz": "Verteidigt sich jemand mit Kämpen, darf ihn der Gegner ebenfalls mit Kämpen überführen, auch wenn er ihn zuerst nicht so gefordert hat.",
+       "adressat": "rolle:person",
+       "modalitaet": "darf",
+       "handlung": "einen, der sich mit Kämpen verteidigt, ebenfalls mit Kämpen überführen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Weret auer he sic mit kempen, ghene magh ene wol bereden mit kempen",
+       "beleg": "lr-i-48 § 3",
+       "begriffe": [
+        "begriff:zweikampf"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-48-s3-r2",
+       "typ": "Rechtssatz",
+       "satz": "Mit Kämpen kann man einen unbescholtenen Mann aber nicht an seinem Recht überführen.",
+       "adressat": "rolle:person",
+       "modalitaet": "darf_nicht",
+       "handlung": "einen unbescholtenen Mann mit Kämpen an seinem Recht überführen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Mit kempen ne mach auer he enen unbeschuldenen man an sinen rechte nicht bereden",
+       "beleg": "lr-i-48 § 3",
+       "begriffe": [
+        "begriff:zweikampf"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     }
    ]
   },
   {
    "id": "lr-i-49",
    "typ": "Artikel",
-   "stufe": "basis",
+   "stufe": "vertieft",
    "buch": "lr-i",
    "artikel": 49,
    "zitierform": "Ldr. I 49",
    "status": "ki-entwurf",
    "ueberschrift_original": null,
    "titel_modern": {
-    "text": "Aufschub des Kampfes bei Verwundung",
+    "text": "Aufschub des Kampfes für einen Verwundeten",
     "provenienz": "ki-entwurf"
    },
    "beschreibung_modern": {
-    "text": "Schutz des Klägers vor Rechtsverlust durch körperliche Schwäche.",
+    "text": "Fordert ein Verwundeter den Täter zum Kampf, kann ihn aber wegen Schwäche nicht ausfechten und hat keinen Vormund, der für ihn ficht, so erhält er Aufschub, bis er selbst kämpfen kann.",
     "provenienz": "ki-entwurf"
    },
    "begriffe": {
-    "ids": [],
+    "ids": [
+     "begriff:zweikampf",
+     "begriff:klage"
+    ],
     "provenienz": "ki-entwurf"
    },
    "rollen": {
-    "ids": [],
+    "ids": [
+     "rolle:klaeger",
+     "rolle:vormund"
+    ],
     "provenienz": "ki-entwurf"
    },
-   "querverweise": [],
+   "querverweise": [
+    {
+     "ziel": "lr-i-48",
+     "art": "inhaltlich",
+     "grund": "Kampf durch Vormund",
+     "provenienz": "ki-entwurf"
+    }
+   ],
    "paragraphen": [
     {
      "id": "lr-i-49-s1",
      "typ": "Paragraph",
      "nr": 1,
      "zitierform": "Ldr. I 49 § 1",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XIX",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "28",
       "zeile": 10,
@@ -25738,16 +26004,26 @@
      },
      "text_ocr": "Sprekt en ghewundet man de to kampe an, de ene ghewundet heuet, unde ne mach he uan uncracht des liues den den j| camp nicht vulbringhen, unde ne heuet he ninen uoremunt, de it uor eme don wille, men sal eme deghedinghen bet an de tid, dat he süluen camp vulbringhen moghe.",
      "text_original": {
-      "text": "Sprekt en ghewundet man de to kampe an, de ene ghewundet heuet, unde ne mach he uan uncracht des liues den den j| camp nicht vulbringhen, unde ne heuet he ninen uoremunt, de it uor eme don wille, men sal eme deghedinghen bet an de tid, dat he süluen camp vulbringhen moghe.",
-      "provenienz": "quelle"
+      "text": "Sprekt en ghewundet man de to kampe an, de ene ghewundet heuet, unde ne mach he uan uncracht des liues den den camp nicht vulbringhen, unde ne heuet he ninen uoremunt, de it uor eme don wille, men sal eme deghedinghen bet an de tid, dat he süluen camp vulbringhen moghe.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
      "ocr_hinweise": [
       {
        "typ": "OcrHinweis",
-       "art": "unsicher",
        "ocr": "den den j| camp",
-       "lesung": "den camp",
-       "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "den den camp",
+       "beleg_druck": "Druckbild Lübben S. 27",
+       "hinweis": "Im Druck „den den ‖ (f. 26b) camp“ (Blattwechsel der Hs.); Kapitelzahl im Druck „XIX.“ (zwischen XXVIII und XXX, wohl für XXIX)."
+      },
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ü",
+       "lesung": null,
+       "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
        "provenienz": "ki-entwurf"
       }
      ],
@@ -25755,7 +26031,26 @@
       "text": "Fordert ein Verwundeter denjenigen zum Kampf, der ihn verwundet hat, und kann er den Kampf wegen körperlicher Schwäche nicht ausfechten und hat er keinen Vormund, der es für ihn tun will, so soll man ihm einen Termin setzen, bis er den Kampf selbst ausfechten kann.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-49-s1-r1",
+       "typ": "Rechtssatz",
+       "satz": "Kann ein Verwundeter, der den Täter zum Kampf gefordert hat, den Kampf wegen Schwäche nicht ausfechten und hat keinen Vormund, soll man ihm Aufschub geben, bis er selbst kämpfen kann.",
+       "adressat": "rolle:klaeger",
+       "modalitaet": "wird",
+       "handlung": "als Verwundeter Aufschub für den Kampf erhalten",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": "wenn er wegen Schwäche nicht kämpfen kann und keinen Vormund hat",
+       "ausnahme": null,
+       "wortlaut": "men sal eme deghedinghen bet an de tid, dat he süluen camp vulbringhen moghe",
+       "beleg": "lr-i-49 § 1",
+       "begriffe": [
+        "begriff:zweikampf"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     }
    ]
   },
@@ -26252,36 +26547,55 @@
   {
    "id": "lr-i-50",
    "typ": "Artikel",
-   "stufe": "basis",
+   "stufe": "vertieft",
    "buch": "lr-i",
    "artikel": 50,
    "zitierform": "Ldr. I 50",
    "status": "ki-entwurf",
    "ueberschrift_original": null,
    "titel_modern": {
-    "text": "Falsche Anklage als Friedensbrecher",
+    "text": "Gescheiterte Anklage als Friedensbrecher; Spielleute und Kämpen",
     "provenienz": "ki-entwurf"
    },
    "beschreibung_modern": {
-    "text": "Missbrauch der Friedensbruchklage wird gegen den Kläger gewendet.",
+    "text": "Wer einen anderen verwundet oder tötet und ihn dann als Friedensbrecher überführen will, ist selbst des Verbrechens überführt, wenn ihm das nicht gelingt. Spielleute und Uneheliche sind nicht Genossen von Räubern und Dieben, gegen die man Kämpen aufbieten könnte.",
     "provenienz": "ki-entwurf"
    },
    "begriffe": {
-    "ids": [],
+    "ids": [
+     "begriff:ungericht",
+     "begriff:klage",
+     "begriff:zweikampf"
+    ],
     "provenienz": "ki-entwurf"
    },
    "rollen": {
-    "ids": [],
+    "ids": [
+     "rolle:klaeger",
+     "rolle:rechtloser",
+     "rolle:kaempe"
+    ],
     "provenienz": "ki-entwurf"
    },
-   "querverweise": [],
+   "querverweise": [
+    {
+     "ziel": "lr-i-38",
+     "art": "inhaltlich",
+     "grund": "Spielleute und Uneheliche sind rechtlos",
+     "provenienz": "ki-entwurf"
+    }
+   ],
    "paragraphen": [
     {
      "id": "lr-i-50-s1",
      "typ": "Paragraph",
      "nr": 1,
      "zitierform": "Ldr. I 50 § 1",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XXX",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "28",
       "zeile": 15,
@@ -26299,22 +26613,72 @@
      },
      "text_ocr": "Swe oc den andren wundet eder dodet unde ene uor gherichte uort unde ene to enen uredebrekere bereden wil, ne vuleumpt he des nicht, he is süluen uorwunnen des ungherichtes, des lie an eme ghedan heuet.",
      "text_original": {
-      "text": "Swe oc den andren wundet eder dodet unde ene uor gherichte uort unde ene to enen uredebrekere bereden wil, ne vuleumpt he des nicht, he is süluen uorwunnen des ungherichtes, des lie an eme ghedan heuet.",
-      "provenienz": "quelle"
+      "text": "Swe oc den andren wundet eder dodet unde ene uor gherichte uort unde ene to enen uredebrekere bereden wil, ne vulcumpt he des nicht, he is süluen uorwunnen des ungherichtes, des he an eme ghedan heuet.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "ne vuleumpt he",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "ne vulcumpt he",
+       "beleg_druck": "Druckbild Lübben S. 27"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "des lie an eme",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "des he an eme",
+       "beleg_druck": "Druckbild Lübben S. 27"
+      },
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ü",
+       "lesung": null,
+       "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+       "provenienz": "ki-entwurf"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Wer einen anderen verwundet oder tötet, ihn vor Gericht bringt und ihn als Friedensbrecher überführen will, dem es aber nicht gelingt, der ist selbst des Verbrechens überführt, das er an jenem begangen hat.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-50-s1-r1",
+       "typ": "Rechtssatz",
+       "satz": "Wer einen anderen verwundet oder tötet und ihn vor Gericht als Friedensbrecher überführen will, ist selbst des Verbrechens überführt, wenn ihm das nicht gelingt.",
+       "adressat": "rolle:klaeger",
+       "modalitaet": "wird",
+       "handlung": "selbst des Verbrechens überführt, wenn er den Verletzten nicht als Friedensbrecher überführt",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": "wenn ihm der Beweis nicht gelingt",
+       "ausnahme": null,
+       "wortlaut": "ne vulcumpt he des nicht, he is süluen uorwunnen des ungherichtes",
+       "beleg": "lr-i-50 § 1",
+       "begriffe": [
+        "begriff:ungericht",
+        "begriff:klage"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-50-s2",
      "typ": "Paragraph",
      "nr": 2,
      "zitierform": "Ldr. I 50 § 2",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XXXI",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "28",
       "zeile": 18,
@@ -26332,51 +26696,111 @@
      },
      "text_ocr": "Al si en man speleman eder vnechte gheboren, he nis doch roueres noch deues ghenot, alse men kempen up ene leden moghe. L",
      "text_original": {
-      "text": "Al si en man speleman eder vnechte gheboren, he nis doch roueres noch deues ghenot, alse men kempen up ene leden moghe. L",
-      "provenienz": "quelle"
+      "text": "Al si en man speleman eder vnechte gheboren, he nis doch roueres noch deues ghenot, alse men kempen up ene leden moghe.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "leden moghe. L",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "leden moghe.",
+       "beleg_druck": "Druckbild Lübben S. 27"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Auch wenn jemand Spielmann oder unehelich geboren ist, ist er doch nicht der Genosse von Räubern oder Dieben, so dass man Kämpen gegen ihn aufbieten könnte.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-50-s2-r1",
+       "typ": "Rechtssatz",
+       "satz": "Auch ein Spielmann oder unehelich Geborener ist nicht Genosse von Räubern oder Dieben, sodass man Kämpen gegen ihn aufbieten könnte.",
+       "adressat": "rolle:rechtloser",
+       "modalitaet": "ist",
+       "handlung": "als Spielmann oder Unehelicher nicht Genosse von Räubern und Dieben",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "he nis doch roueres noch deues ghenot, alse men kempen up ene leden moghe",
+       "beleg": "lr-i-50 § 2",
+       "begriffe": [
+        "begriff:zweikampf",
+        "begriff:rechtlosigkeit"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     }
    ]
   },
   {
    "id": "lr-i-51",
    "typ": "Artikel",
-   "stufe": "basis",
+   "stufe": "vertieft",
    "buch": "lr-i",
    "artikel": 51,
    "zitierform": "Ldr. I 51",
    "status": "ki-entwurf",
    "ueberschrift_original": null,
    "titel_modern": {
-    "text": "Rechtlosigkeit, Ehe und Geburtsstand",
+    "text": "Rechtlose sind ehefähig; Kebskinder; Ahnenprobe und Kampf unter Schöffenbarfreien",
     "provenienz": "ki-entwurf"
    },
    "beschreibung_modern": {
-    "text": "Geburtsstand und Ahnenprobe als Voraussetzung des Kampfrechts.",
+    "text": "Mancher Rechtlose ist ehefähig und kann ebenbürtige Kinder gewinnen, die ihn und die Mutter beerben. Eheliche erben nicht von Unehelichen. Eine Frau kann eheliche, adlige, unfreie und Kebskinder gewinnen. Wer von vier Ahnen und Eltern her unbescholten ist, kann an seiner Geburt nicht angefochten werden. Ein Schöffenbarfreier muss beim Kampfgruß seine vier Ahnen und sein Hantgemal benennen.",
     "provenienz": "ki-entwurf"
    },
    "begriffe": {
-    "ids": [],
+    "ids": [
+     "begriff:rechtlosigkeit",
+     "begriff:ehelichkeit",
+     "begriff:ebenbuertigkeit",
+     "begriff:erbe",
+     "begriff:hantgemal",
+     "begriff:zweikampf",
+     "begriff:busse-wergeld"
+    ],
     "provenienz": "ki-entwurf"
    },
    "rollen": {
-    "ids": [],
+    "ids": [
+     "rolle:rechtloser",
+     "rolle:kind",
+     "rolle:frau",
+     "rolle:schoeffenbarfreier"
+    ],
     "provenienz": "ki-entwurf"
    },
-   "querverweise": [],
+   "querverweise": [
+    {
+     "ziel": "lr-i-38",
+     "art": "inhaltlich",
+     "grund": "Rechtlose",
+     "provenienz": "ki-entwurf"
+    },
+    {
+     "ziel": "lr-i-16",
+     "art": "inhaltlich",
+     "grund": "Angeborenes Recht",
+     "provenienz": "ki-entwurf"
+    }
+   ],
    "paragraphen": [
     {
      "id": "lr-i-51-s1",
      "typ": "Paragraph",
      "nr": 1,
      "zitierform": "Ldr. I 51 § 1",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "I",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: II"
+     },
      "luebben": {
       "seite": "28",
       "zeile": 21,
@@ -26395,15 +26819,74 @@
      },
      "text_ocr": "It is manich man rechtlos, de nicht nis eghtlos, wante de rechtelose man mot wol elich wif nemen vnde kindere bi ir winnen, de eme euenbordich sin; de moten wol sin unde erer moder erue nemen, wante se en euenbordich sin, se ne tweien uan en mit eghenschap. Echte man noch eghtc wif ne nimpt oc vnechtes mannes erue nicht.",
      "text_original": {
-      "text": "It is manich man rechtlos, de nicht nis eghtlos, wante de rechtelose man mot wol elich wif nemen vnde kindere bi ir winnen, de eme euenbordich sin; de moten wol sin unde erer moder erue nemen, wante se en euenbordich sin, se ne tweien uan en mit eghenschap. Echte man noch eghtc wif ne nimpt oc vnechtes mannes erue nicht.",
-      "provenienz": "quelle"
+      "text": "It is manich man rechtlos, de nicht nis eghtlos, wante de rechtelose man mot wol elich wif nemen vnde kindere bi ir winnen, de eme euenbordich sin; de moten wol sin unde erer moder erue nemen, wante se en euenbordich sin, se ne tweien uan en mit eghenschap. Echte man noch eghte wif ne nimpt oc vnechtes mannes erue nicht.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "noch eghtc wif",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "noch eghte wif",
+       "beleg_druck": "Druckbild Lübben S. 27"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "nimpt oc vnechtes mannes",
+       "provenienz": "ki-entwurf",
+       "art": "fussnote",
+       "lesung": null,
+       "beleg_druck": "Druckbild Lübben S. 27",
+       "hinweis": "Im Druck „vnechtes ‖ (f. 27) mannes“ (Blattwechsel der Hs.)."
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Mancher Mann ist rechtlos, der dennoch ehefähig ist; denn der rechtlose Mann darf eine Ehefrau nehmen und Kinder mit ihr bekommen, die ihm ebenbürtig sind. Diese dürfen sein Erbe und das ihrer Mutter nehmen, weil sie ihnen ebenbürtig sind, sofern sie sich nicht durch Unfreiheit von ihnen unterscheiden. Ein ehelicher Mann oder eine eheliche Frau nimmt aber das Erbe eines unehelichen Mannes nicht.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-51-s1-r1",
+       "typ": "Rechtssatz",
+       "satz": "Mancher ist rechtlos, aber nicht ehelos: Der rechtlose Mann darf eine Ehefrau nehmen und mit ihr Kinder gewinnen, die ihm ebenbürtig sind und ihn und ihre Mutter beerben.",
+       "adressat": "rolle:rechtloser",
+       "modalitaet": "darf",
+       "handlung": "eine Ehefrau nehmen und ebenbürtige Kinder gewinnen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "de rechtelose man mot wol elich wif nemen vnde kindere bi ir winnen, de eme euenbordich sin",
+       "beleg": "lr-i-51 § 1",
+       "begriffe": [
+        "begriff:rechtlosigkeit",
+        "begriff:ehelichkeit",
+        "begriff:ebenbuertigkeit"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-51-s1-r2",
+       "typ": "Rechtssatz",
+       "satz": "Ein ehelicher Mann oder eine eheliche Frau nimmt das Erbe eines unehelichen Mannes nicht.",
+       "adressat": "rolle:person",
+       "modalitaet": "darf_nicht",
+       "handlung": "als Ehelicher das Erbe eines Unehelichen nehmen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Echte man noch eghte wif ne nimpt oc vnechtes mannes erue nicht",
+       "beleg": "lr-i-51 § 1",
+       "begriffe": [
+        "begriff:ehelichkeit",
+        "begriff:erbe"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-51-s2",
@@ -26428,22 +26911,55 @@
      },
      "text_ocr": "Men seghet, dat nin kint siner moder keueskint ne si, des nis nicht. En wif mach winnen echte kint, adel kint, eghen kint unde keueskint Is se eghen, men mach se vry laten, is se keues, se mach echtenman nemen vnde mach kindere imber dar bi winnen.",
      "text_original": {
-      "text": "Men seghet, dat nin kint siner moder keueskint ne si, des nis nicht. En wif mach winnen echte kint, adel kint, eghen kint unde keueskint Is se eghen, men mach se vry laten, is se keues, se mach echtenman nemen vnde mach kindere imber dar bi winnen.",
-      "provenienz": "quelle"
+      "text": "Men seghet, dat nin kint siner moder keueskint ne si, des nis nicht. En wif mach winnen echte kint, adel kint, eghen kint unde keueskint. Is se eghen, men mach se vry laten, is se keues, se mach echtenman nemen vnde mach kindere imber dar bi winnen.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "unde keueskint Is se",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "unde keueskint. Is se",
+       "beleg_druck": "Druckbild Lübben S. 27"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Man sagt, kein Kind sei für seine Mutter ein Kebskind; das stimmt nicht. Eine Frau kann ein eheliches Kind bekommen, ein „Adelkind“, ein unfreies Kind und ein Kebskind. Ist sie unfrei, so kann man sie freilassen; ist sie eine Kebse, so kann sie einen Ehemann nehmen und danach mit ihm Kinder bekommen.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-51-s2-r1",
+       "typ": "Rechtssatz",
+       "satz": "Eine Frau kann eheliche Kinder, Adelskinder, unfreie Kinder und Kebskinder gewinnen; ist sie Kebse, kann sie danach einen Ehemann nehmen und mit ihm Kinder gewinnen.",
+       "adressat": "rolle:frau",
+       "modalitaet": "ist",
+       "handlung": "eheliche, adlige, unfreie und Kebskinder gewinnen können",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "En wif mach winnen echte kint, adel kint, eghen kint unde keueskint",
+       "beleg": "lr-i-51 § 2",
+       "begriffe": [
+        "begriff:ehelichkeit"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-51-s3",
      "typ": "Paragraph",
      "nr": 3,
      "zitierform": "Ldr. I 51 § 3",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "III",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "28",
       "zeile": 31,
@@ -26461,22 +26977,72 @@
      },
      "text_ocr": "Swelich man van sinen ucr anen, dat is uan twen elderuaderen vnde uan twen eldermocleren, uan uader vnde uan moder unbeschulden is an sinen rechte, den ne kau nin man bescheiden an siner bort, he ne hebbe sin recht uorwracht.",
      "text_original": {
-      "text": "Swelich man van sinen ucr anen, dat is uan twen elderuaderen vnde uan twen eldermocleren, uan uader vnde uan moder unbeschulden is an sinen rechte, den ne kau nin man bescheiden an siner bort, he ne hebbe sin recht uorwracht.",
-      "provenienz": "quelle"
+      "text": "Swelich man van sinen uer anen, dat is uan twen elderuaderen vnde uan twen eldermoderen, uan uader vnde uan moder unbeschulden is an sinen rechte, den ne kan nin man beschelden an siner bort, he ne hebbe sin recht uorwracht.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "van sinen ucr anen",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "van sinen uer anen",
+       "beleg_druck": "Druckbild Lübben S. 27"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "eldermocleren",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "eldermoderen",
+       "beleg_druck": "Druckbild Lübben S. 27"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "den ne kau nin man bescheiden",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "den ne kan nin man beschelden",
+       "beleg_druck": "Druckbild Lübben S. 27"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Wer von seinen vier Ahnen her, das heißt von zwei Großvätern und zwei Großmüttern, und von Vater und Mutter her an seinem Recht unbescholten ist, den kann niemand an seiner Geburt anfechten, es sei denn, er hat sein Recht verwirkt.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-51-s3-r1",
+       "typ": "Rechtssatz",
+       "satz": "Wer von seinen vier Ahnen und von Vater und Mutter her unbescholten ist, den kann niemand an seiner Geburt anfechten, außer er hat sein Recht verwirkt.",
+       "adressat": "rolle:person",
+       "modalitaet": "darf_nicht",
+       "handlung": "einen von vier Ahnen und Eltern her Unbescholtenen an seiner Geburt anfechten",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": "wenn er sein Recht verwirkt hat",
+       "wortlaut": "den ne kan nin man beschelden an siner bort, he ne hebbe sin recht uorwracht",
+       "beleg": "lr-i-51 § 3",
+       "begriffe": [
+        "begriff:geburtsrecht",
+        "begriff:ehelichkeit"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-51-s4",
      "typ": "Paragraph",
      "nr": 4,
      "zitierform": "Ldr. I 51 § 4",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "IIII",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "28",
       "zeile": 35,
@@ -26494,15 +27060,45 @@
      },
      "text_ocr": "Swelich schepenbare vri man enen sinen ghenot to campe an sprekt, de bedarf wol to wetende sine uer ane unde sin hantghemal unde de to benomende, eder ghene weygherct eme campes mit rechte*",
      "text_original": {
-      "text": "Swelich schepenbare vri man enen sinen ghenot to campe an sprekt, de bedarf wol to wetende sine uer ane unde sin hantghemal unde de to benomende, eder ghene weygherct eme campes mit rechte*",
-      "provenienz": "quelle"
+      "text": "Swelich schepenbare vri man enen sinen ghenot to campe an sprekt, de bedarf wol to wetende sine uer ane unde sin hantghemal unde de to benomende, eder ghene weygheret eme campes mit rechte.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "weygherct eme campes mit rechte*",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "weygheret eme campes mit rechte.",
+       "beleg_druck": "Druckbild Lübben S. 27"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Fordert ein schöffenbarer freier Mann einen Standesgenossen zum Kampf, so muss er seine vier Ahnen und sein Hantgemal kennen und benennen; sonst verweigert ihm der andere den Kampf mit Recht.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-51-s4-r1",
+       "typ": "Rechtssatz",
+       "satz": "Fordert ein schöffenbarer Freier einen Standesgenossen zum Kampf, muss er seine vier Ahnen und sein Hantgemal kennen und benennen; sonst verweigert der andere den Kampf mit Recht.",
+       "adressat": "rolle:schoeffenbarfreier",
+       "modalitaet": "muss",
+       "handlung": "beim Kampfgruß seine vier Ahnen und sein Hantgemal benennen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "de bedarf wol to wetende sine uer ane unde sin hantghemal unde de to benomende",
+       "beleg": "lr-i-51 § 4",
+       "begriffe": [
+        "begriff:hantgemal",
+        "begriff:zweikampf"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-51-s5",
@@ -26527,51 +27123,120 @@
      },
      "text_ocr": "Swe sie des andren underwint mit campe, untgat he eme mit rechte, he mot ene mid böte laten.",
      "text_original": {
-      "text": "Swe sie des andren underwint mit campe, untgat he eme mit rechte, he mot ene mid böte laten.",
-      "provenienz": "quelle"
+      "text": "Swe sic des andren underwint mit campe, untgat he eme mit rechte, he mot ene mid bote laten.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "Swe sie des andren",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "Swe sic des andren",
+       "beleg_druck": "Druckbild Lübben S. 27"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "mid böte laten",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "mid bote laten",
+       "beleg_druck": "Druckbild Lübben S. 27",
+       "hinweis": "Danach im Druck „‖ (f. 27b)“."
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Wer sich eines anderen mit Kampf bemächtigt und dieser ihm mit Recht entgeht, der muss ihn gegen Buße freilassen.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-51-s5-r1",
+       "typ": "Rechtssatz",
+       "satz": "Wer sich eines anderen mit Kampf bemächtigt und dieser ihm mit Recht entgeht, muss ihn gegen Buße freilassen.",
+       "adressat": "rolle:person",
+       "modalitaet": "muss",
+       "handlung": "einen mit Kampf Ergriffenen, der mit Recht entgeht, gegen Buße freilassen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "he mot ene mid bote laten",
+       "beleg": "lr-i-51 § 5",
+       "begriffe": [
+        "begriff:zweikampf",
+        "begriff:busse-wergeld"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     }
    ]
   },
   {
    "id": "lr-i-52",
    "typ": "Artikel",
-   "stufe": "basis",
+   "stufe": "vertieft",
    "buch": "lr-i",
    "artikel": 52,
    "zitierform": "Ldr. I 52",
    "status": "ki-entwurf",
    "ueberschrift_original": null,
    "titel_modern": {
-    "text": "Verfügungen über Eigen und fahrende Habe",
+    "text": "Verfügung über Eigen und fahrende Habe; Gaben in Krankheit",
     "provenienz": "ki-entwurf"
    },
    "beschreibung_modern": {
-    "text": "Schutz der Erben vor Verfügungen auf dem Sterbebett.",
+    "text": "Eigen und Leute darf niemand ohne Erbenzustimmung und echtes Ding weggeben; sonst ziehen die Erben es mit Urteil an sich. Fahrende Habe darf ein Mann ohne Erbenzustimmung vergeben, solange er gegürtet mit Schwert und Schild von einem Stein oder Stock einer Daumelle Höhe ohne Hilfe aufs Pferd kommt. Frau und Gesinde sind für Gaben des kranken Mannes nicht verantwortlich; die Frau haftet nur für das, was unter ihr verstorben ist.",
     "provenienz": "ki-entwurf"
    },
    "begriffe": {
-    "ids": [],
+    "ids": [
+     "begriff:verfuegung",
+     "begriff:eigen",
+     "begriff:fahrende-habe",
+     "begriff:echtes-ding",
+     "begriff:auflassung",
+     "begriff:gewere"
+    ],
     "provenienz": "ki-entwurf"
    },
    "rollen": {
-    "ids": [],
+    "ids": [
+     "rolle:veraeusserer",
+     "rolle:erbe",
+     "rolle:dienstmann",
+     "rolle:ehefrau",
+     "rolle:gesinde"
+    ],
     "provenienz": "ki-entwurf"
    },
-   "querverweise": [],
+   "querverweise": [
+    {
+     "ziel": "lr-i-34",
+     "art": "inhaltlich",
+     "grund": "Veräußerung von Eigen",
+     "provenienz": "ki-entwurf"
+    },
+    {
+     "ziel": "lr-i-21",
+     "art": "inhaltlich",
+     "grund": "Leibzucht mit Erbenzustimmung",
+     "provenienz": "ki-entwurf"
+    }
+   ],
    "paragraphen": [
     {
      "id": "lr-i-52-s1",
      "typ": "Paragraph",
      "nr": 1,
      "zitierform": "Ldr. I 52 § 1",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "V",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: VI"
+     },
      "luebben": {
       "seite": "29",
       "zeile": 2,
@@ -26589,22 +27254,124 @@
      },
      "text_ocr": "Ane eruen ghelof uncle ane echte dinch ne mot nin man sin eghen noch sine lüde gheuen. Doch weslet wol de herren ere denestinan ane richte, ofte men de wederwesle bewisen imde betügben mach. Gift het weder recht an eruen ghelof, de erue vnderwim/es sie mid ordelen, also ofte he dot si, ghene det dar gaf, so hes nicht gheuen ne mochte.",
      "text_original": {
-      "text": "Ane eruen ghelof uncle ane echte dinch ne mot nin man sin eghen noch sine lüde gheuen. Doch weslet wol de herren ere denestinan ane richte, ofte men de wederwesle bewisen imde betügben mach. Gift het weder recht an eruen ghelof, de erue vnderwim/es sie mid ordelen, also ofte he dot si, ghene det dar gaf, so hes nicht gheuen ne mochte.",
-      "provenienz": "quelle"
+      "text": "Ane eruen ghelof unde ane echte dinch ne mot nin man sin eghen noch sine lüde gheuen. Doch weslet wol de herren ere denestman ane richte, ofte men de wederwesle bewisen unde betüghen mach. Gift het weder recht an eruen ghelof, de erue vnderwindes sic mid ordelen, also ofte he dot si, ghene det dar gaf, so hes nicht gheuen ne mochte.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "ghelof uncle ane echte",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "ghelof unde ane echte",
+       "beleg_druck": "Druckbild Lübben S. 27"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "ere denestinan ane richte",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "ere denestman ane richte",
+       "beleg_druck": "Druckbild Lübben S. 27"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "bewisen imde betügben",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "bewisen unde betüghen",
+       "beleg_druck": "Druckbild Lübben S. 27"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "de erue vnderwim/es sie mid ordelen",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "de erue vnderwindes sic mid ordelen",
+       "beleg_druck": "Druckbild Lübben S. 27",
+       "hinweis": "„d“ in „vnderwindes“ kursiv (Besserung Lübbens); Lübben Fn. 1: Hs. underwintes."
+      },
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ü",
+       "lesung": null,
+       "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+       "provenienz": "ki-entwurf"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Ohne Zustimmung der Erben und ohne echtes Ding darf niemand sein Eigen oder seine Leute weggeben. Doch tauschen die Herren ihre Dienstleute auch außerhalb des Gerichts, wenn man den Gegentausch nachweisen und bezeugen kann. Gibt jemand gegen das Recht ohne Zustimmung der Erben etwas weg, so bemächtigen sich die Erben des Gutes mit Urteilen, als wäre derjenige tot, der es gab, weil er es nicht geben durfte.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-52-s1-r1",
+       "typ": "Rechtssatz",
+       "satz": "Ohne Zustimmung der Erben und ohne echtes Ding darf niemand sein Eigen oder seine Leute weggeben.",
+       "adressat": "rolle:veraeusserer",
+       "modalitaet": "darf_nicht",
+       "handlung": "Eigen oder Leute ohne Erbenzustimmung und echtes Ding weggeben",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Ane eruen ghelof unde ane echte dinch ne mot nin man sin eghen noch sine lüde gheuen",
+       "beleg": "lr-i-52 § 1",
+       "begriffe": [
+        "begriff:verfuegung",
+        "begriff:eigen",
+        "begriff:echtes-ding"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-52-s1-r2",
+       "typ": "Rechtssatz",
+       "satz": "Doch tauschen die Herren ihre Dienstleute auch außerhalb des Gerichts, wenn man den Gegentausch beweisen und bezeugen kann.",
+       "adressat": "rolle:lehnsherr",
+       "modalitaet": "darf",
+       "handlung": "Dienstleute auch außerhalb des Gerichts tauschen",
+       "objekt": null,
+       "objekt_rolle": "rolle:dienstmann",
+       "bedingung": "wenn der Gegentausch bewiesen und bezeugt werden kann",
+       "ausnahme": null,
+       "wortlaut": "Doch weslet wol de herren ere denestman ane richte",
+       "beleg": "lr-i-52 § 1",
+       "begriffe": [],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-52-s1-r3",
+       "typ": "Rechtssatz",
+       "satz": "Gibt jemand gegen das Recht ohne Erbenzustimmung etwas weg, ziehen die Erben es mit Urteilen an sich, als wäre der Geber tot.",
+       "adressat": "rolle:erbe",
+       "modalitaet": "darf",
+       "handlung": "ohne Zustimmung Weggegebenes mit Urteil an sich ziehen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "de erue vnderwindes sic mid ordelen, also ofte he dot si",
+       "beleg": "lr-i-52 § 1",
+       "begriffe": [
+        "begriff:verfuegung"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-52-s2",
      "typ": "Paragraph",
      "nr": 2,
      "zitierform": "Ldr. I 52 § 2",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "VII",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "29",
       "zeile": 7,
@@ -26623,15 +27390,90 @@
      },
      "text_ocr": "Alle uarende haue gift en man ane eruenghelof, dat he begort mid enen swerde uude mid enen Schilde up en ors comen mach uan enen stene eder stocke ener dumelen ho ane marines helpe, ersten men eme dat ors unde den stegherep halde. Also he desses nicht don ne mach ? so ne mach he gheuen noch laten noch lenen, dar het gheneme mede untfere, de des na sinen dode wardende is.",
      "text_original": {
-      "text": "Alle uarende haue gift en man ane eruenghelof, dat he begort mid enen swerde uude mid enen Schilde up en ors comen mach uan enen stene eder stocke ener dumelen ho ane marines helpe, ersten men eme dat ors unde den stegherep halde. Also he desses nicht don ne mach ? so ne mach he gheuen noch laten noch lenen, dar het gheneme mede untfere, de des na sinen dode wardende is.",
-      "provenienz": "quelle"
+      "text": "Alle uarende haue gift en man ane eruenghelof, dat he begort mid enen swerde unde mid enen schilde up en ors comen mach uan enen stene eder stocke ener dumelen ho ane mannes helpe, ersten men eme dat ors unde den stegherep halde. Also he desses nicht don ne mach, so ne mach he gheuen noch laten noch lenen, dar het gheneme mede untfere, de des na sinen dode wardende is.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "swerde uude mid enen Schilde",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "swerde unde mid enen schilde",
+       "beleg_druck": "Druckbild Lübben S. 27",
+       "hinweis": "Lübben Fn. 2: Hs. schilde und up."
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "ane marines helpe",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "ane mannes helpe",
+       "beleg_druck": "Druckbild Lübben S. 27"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "dat ors unde den",
+       "provenienz": "ki-entwurf",
+       "art": "fussnote",
+       "lesung": null,
+       "beleg_druck": "Druckbild Lübben S. 27",
+       "hinweis": "Lübben Fn. 3: Hs. in."
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "nicht don ne mach ? so",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "nicht don ne mach, so",
+       "beleg_druck": "Druckbild Lübben S. 27"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Alle fahrende Habe darf ein Mann ohne Zustimmung der Erben weggeben, solange er mit Schwert und Schild gegürtet von einem Stein oder Stock, eine Daumelle hoch, ohne fremde Hilfe auf ein Pferd steigen kann, wobei man ihm Pferd und Steigbügel halten darf. Kann er das nicht mehr, so darf er nichts mehr geben, auflassen oder verleihen, wodurch er es dem entzöge, der nach seinem Tod darauf wartet.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-52-s2-r1",
+       "typ": "Rechtssatz",
+       "satz": "Alle fahrende Habe darf ein Mann ohne Erbenzustimmung vergeben, solange er mit Schwert und Schild gegürtet von einem Stein oder Stock einer Daumelle Höhe ohne fremde Hilfe aufs Pferd kommt.",
+       "adressat": "rolle:veraeusserer",
+       "modalitaet": "darf",
+       "handlung": "fahrende Habe ohne Erbenzustimmung vergeben, solange er gegürtet ohne Hilfe aufs Pferd kommt",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": "solange er die Reiterprobe bestehen kann",
+       "ausnahme": null,
+       "wortlaut": "Alle uarende haue gift en man ane eruenghelof, dat he begort mid enen swerde unde mid enen schilde up en ors comen mach",
+       "beleg": "lr-i-52 § 2",
+       "begriffe": [
+        "begriff:verfuegung",
+        "begriff:fahrende-habe"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-52-s2-r2",
+       "typ": "Rechtssatz",
+       "satz": "Kann er das nicht mehr, darf er nichts mehr geben, auflassen oder verleihen, wodurch er es dem entzöge, der nach seinem Tod darauf wartet.",
+       "adressat": "rolle:veraeusserer",
+       "modalitaet": "darf_nicht",
+       "handlung": "nach Verlust dieser Kraft noch zum Nachteil der Erben vergeben",
+       "objekt": null,
+       "objekt_rolle": "rolle:erbe",
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "so ne mach he gheuen noch laten noch lenen",
+       "beleg": "lr-i-52 § 2",
+       "begriffe": [
+        "begriff:verfuegung",
+        "begriff:auflassung"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-52-s3",
@@ -26656,22 +27498,65 @@
      },
      "text_ocr": "Swat he auer gheuen ghenomen lieft mid vnrechte, dat mot he wol weder laten an ghenes were, dar ne mach he dan nine gaue an spreken, mer solek recht, also he er dar an hadde, er it eme ghenomen wurde.",
      "text_original": {
-      "text": "Swat he auer gheuen ghenomen lieft mid vnrechte, dat mot he wol weder laten an ghenes were, dar ne mach he dan nine gaue an spreken, mer solek recht, also he er dar an hadde, er it eme ghenomen wurde.",
-      "provenienz": "quelle"
+      "text": "Swat he auer ghenen ghenomen heft mid vnrechte, dat mot he wol weder laten an ghenes were, dar ne mach he dan nine gaue an spreken, mer solek recht, also he er dar an hadde, er it eme ghenomen wurde.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "Swat he auer gheuen ghenomen lieft",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "Swat he auer ghenen ghenomen heft",
+       "beleg_druck": "Druckbild Lübben S. 27"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "dat mot he wol weder laten",
+       "provenienz": "ki-entwurf",
+       "art": "fussnote",
+       "lesung": null,
+       "beleg_druck": "Druckbild Lübben S. 27",
+       "hinweis": "Im Druck „weder ‖ (f. 28) laten“ (Blattwechsel der Hs.)."
+      }
+     ],
      "uebersetzung_frei": {
-      "text": "Was er aber zu Unrecht gegeben oder genommen hat, das darf er in die Gewere des anderen zurücklassen; dann kann er dort keine Gabe geltend machen, sondern nur das Recht, das er vorher daran hatte, bevor es ihm genommen wurde.",
-      "provenienz": "ki-entwurf"
+      "text": "Was er aber jenem zu Unrecht genommen hat, das muss er in dessen Gewere zurücklassen; daran kann er dann keine Gabe geltend machen, sondern nur das Recht, das er vorher daran hatte, bevor es ihm genommen wurde.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druck „Swat he auer ghenen ghenomen heft“ (OCR „gheuen ghenomen lieft“): „jenem genommen“, nicht „gegeben oder genommen“. Der Satzsinn des zweiten Teils bleibt unsicher."
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-52-s3-r1",
+       "typ": "Rechtssatz",
+       "satz": "Was er jenem zu Unrecht genommen hat, muss er in dessen Gewere zurücklassen; dann kann er daran keine Gabe geltend machen, nur sein früheres Recht.",
+       "adressat": "rolle:person",
+       "modalitaet": "muss",
+       "handlung": "zu Unrecht Genommenes in die Gewere des anderen zurücklassen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "dat mot he wol weder laten an ghenes were",
+       "beleg": "lr-i-52 § 3",
+       "begriffe": [
+        "begriff:gewere"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-52-s4",
      "typ": "Paragraph",
      "nr": 4,
      "zitierform": "Ldr. I 52 § 4",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "VIII",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: IX"
+     },
      "luebben": {
       "seite": "29",
       "zeile": 18,
@@ -26689,51 +27574,126 @@
      },
      "text_ocr": "Swe in siner suke sine haue uorgift eder ut sat to der tid*), so hes nicht don mach, dat wif unde inghesinne ne sal niman dar umme schüldighen, wante se ne mosten des mannes gaue nicht weder spreken, se si recht eder unrecht. Gift men iemende mid unrechte icht, dat uordere me mit rechte uppe den, den it ghegheuen is. Dat wif ne antwordet uor nin des mannes god, mer uor dat, dat under ir bestoruen is.",
      "text_original": {
-      "text": "Swe in siner suke sine haue uorgift eder ut sat to der tid*), so hes nicht don mach, dat wif unde inghesinne ne sal niman dar umme schüldighen, wante se ne mosten des mannes gaue nicht weder spreken, se si recht eder unrecht. Gift men iemende mid unrechte icht, dat uordere me mit rechte uppe den, den it ghegheuen is. Dat wif ne antwordet uor nin des mannes god, mer uor dat, dat under ir bestoruen is.",
-      "provenienz": "quelle"
+      "text": "Swe in siner suke sine haue uorgift eder ut sat to der tid, so hes nicht don mach, dat wif unde inghesinne ne sal niman dar umme schüldighen, wante se ne mosten des mannes gaue nicht weder spreken, se si recht eder unrecht. Gift men iemende mid unrechte icht, dat uordere me mit rechte uppe den, den it ghegheuen is. Dat wif ne antwordet uor nin des mannes god, mer uor dat, dat under ir bestoruen is.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "to der tid*), so hes",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "to der tid, so hes",
+       "beleg_druck": "Druckbild Lübben S. 27",
+       "hinweis": "„tid“ kursiv; Lübben Fn. 4: fehlt Hs."
+      },
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ü",
+       "lesung": null,
+       "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+       "provenienz": "ki-entwurf"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Wenn jemand in seiner Krankheit seine Habe weggibt oder verpfändet, zu einer Zeit, da er das nicht mehr tun darf, so soll man deswegen weder die Frau noch das Gesinde beschuldigen, denn sie durften der Gabe des Mannes nicht widersprechen, ob sie recht war oder unrecht. Gibt man jemandem zu Unrecht etwas, so fordere man es mit Recht von dem zurück, dem es gegeben wurde. Die Frau haftet für kein Gut des Mannes außer für das, was bei ihr hinterlassen wurde.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-52-s4-r1",
+       "typ": "Rechtssatz",
+       "satz": "Gibt jemand in seiner Krankheit Habe weg, wenn er es nicht mehr darf, soll niemand Frau und Gesinde deswegen beschuldigen, denn sie durften der Gabe nicht widersprechen.",
+       "adressat": "rolle:person",
+       "modalitaet": "darf_nicht",
+       "handlung": "Frau und Gesinde für Gaben des kranken Mannes beschuldigen",
+       "objekt": null,
+       "objekt_rolle": "rolle:ehefrau",
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "dat wif unde inghesinne ne sal niman dar umme schüldighen",
+       "beleg": "lr-i-52 § 4",
+       "begriffe": [
+        "begriff:verfuegung"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-52-s4-r2",
+       "typ": "Rechtssatz",
+       "satz": "Die Frau haftet für kein Gut des Mannes außer für das, was unter ihr verstorben (bei ihr hinterlassen) ist.",
+       "adressat": "rolle:ehefrau",
+       "modalitaet": "ist",
+       "handlung": "nur für das unter ihr verstorbene Gut haften",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Dat wif ne antwordet uor nin des mannes god, mer uor dat, dat under ir bestoruen is",
+       "beleg": "lr-i-52 § 4",
+       "begriffe": [],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     }
    ]
   },
   {
    "id": "lr-i-53",
    "typ": "Artikel",
-   "stufe": "basis",
+   "stufe": "vertieft",
    "buch": "lr-i",
    "artikel": 53,
    "zitierform": "Ldr. I 53",
    "status": "ki-entwurf",
    "ueberschrift_original": null,
    "titel_modern": {
-    "text": "Gewette an den Richter",
+    "text": "Gewette an den Richter; Pfändung durch den Fronboten",
     "provenienz": "ki-entwurf"
    },
    "beschreibung_modern": {
-    "text": "Gewette sind Strafgelder an das Gericht, getrennt von der Buße an den Verletzten.",
+    "text": "Wer dem Gerüfte nicht folgt, seine Klage nicht durchführt, zum Ding nicht kommt, im Ding Unrecht tut oder eine zuerkannte Schuld nicht zahlt, schuldet dem Richter Gewette; bei jeder Bußsache steht dem Richter Gewette zu. Der abgewiesene Kläger bleibt ohne Buße und Gewette, solange er sich des Gutes nicht bemächtigt. Wer nicht zahlt, wird vom Fronboten gepfändet, aber nur auf Urteil. Für eine Sache zahlt man nicht zweimal Gewette, außer bei Friedens- und Bannbruch.",
     "provenienz": "ki-entwurf"
    },
    "begriffe": {
-    "ids": [],
+    "ids": [
+     "begriff:gewette",
+     "begriff:busse-wergeld",
+     "begriff:pfaendung",
+     "begriff:klage",
+     "begriff:gerichtspflicht"
+    ],
     "provenienz": "ki-entwurf"
    },
    "rollen": {
-    "ids": [],
+    "ids": [
+     "rolle:richter",
+     "rolle:fronbote",
+     "rolle:klaeger"
+    ],
     "provenienz": "ki-entwurf"
    },
-   "querverweise": [],
+   "querverweise": [
+    {
+     "ziel": "lr-i-54",
+     "art": "inhaltlich",
+     "grund": "Pfändung durch den Grundherrn",
+     "provenienz": "ki-entwurf"
+    }
+   ],
    "paragraphen": [
     {
      "id": "lr-i-53-s1",
      "typ": "Paragraph",
      "nr": 1,
      "zitierform": "Ldr. I 53 § 1",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "X",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "29",
       "zeile": 25,
@@ -26751,16 +27711,68 @@
      },
      "text_ocr": "Swe so nicht ne uolget, alse men dat rüchte scriet eder sine claghe na rechte nicht vul ne uorderet, eder enen man to campe veyt, de eme mit rechte untgat eder to utghelegheden dinghe to tiden night ne cumpt, eder dat al uorsümet, eder ofte he under dinghe icht spreket eder (f 28 b) dot weder recht eder nicht ne gelt ghettmnnen schult binnen dinghe, vmme iewelike desse sake wedelet he den richtere unde um alle schult, dar de man sine böte mede wint, dar heuet de richtere sin ghewedde an. Doch weddet men dicke dor untucht, de men dot binnen dinghe, dar de claghere, noch uppe den de claghe gad, nine böte an ne winnet.",
      "text_original": {
-      "text": "Swe so nicht ne uolget, alse men dat rüchte scriet eder sine claghe na rechte nicht vul ne uorderet, eder enen man to campe veyt, de eme mit rechte untgat eder to utghelegheden dinghe to tiden night ne cumpt, eder dat al uorsümet, eder ofte he under dinghe icht spreket eder (f 28 b) dot weder recht eder nicht ne gelt ghettmnnen schult binnen dinghe, vmme iewelike desse sake wedelet he den richtere unde um alle schult, dar de man sine böte mede wint, dar heuet de richtere sin ghewedde an. Doch weddet men dicke dor untucht, de men dot binnen dinghe, dar de claghere, noch uppe den de claghe gad, nine böte an ne winnet.",
-      "provenienz": "quelle"
+      "text": "Swe so nicht ne uolget, alse men dat rüchte scriet eder sine claghe na rechte nicht vul ne uorderet, eder enen man to campe veyt, de eme mit rechte untgat eder to utghelegheden dinghe to tiden night ne cumpt, eder dat al uorsümet, eder ofte he under dinghe icht spreket eder dot weder recht eder nicht ne gelt ghewunnen schult binnen dinghe, vmme iewelike desse sake weddet he den richtere unde um alle schult, dar de man sine bote mede wint, dar heuet de richtere sin ghewedde an. Doch weddet men dicke dor untucht, de men dot binnen dinghe, dar de claghere, noch uppe den de claghe gad, nine bote an ne winnet.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
      "ocr_hinweise": [
       {
        "typ": "OcrHinweis",
-       "art": "unsicher",
-       "ocr": "eder (f 28 b) dot",
-       "lesung": "eder dot",
-       "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
+       "ocr": "sine claghe na rechte nicht",
+       "provenienz": "ki-entwurf",
+       "art": "fussnote",
+       "lesung": null,
+       "beleg_druck": "Druckbild Lübben S. 27–28",
+       "hinweis": "„na rechte“ kursiv; Lübben Fn. 4: fehlt Hs."
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "eder (f 28 b) dot weder",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "eder dot weder",
+       "beleg_druck": "Druckbild Lübben S. 27–28",
+       "hinweis": "Im Druck „eder ‖ (f 28b) dőt“ (Blattwechsel der Hs.)."
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "nicht ne gelt ghettmnnen schult",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "nicht ne gelt ghewunnen schult",
+       "beleg_druck": "Druckbild Lübben S. 27–28",
+       "hinweis": "„w“ kursiv (Besserung Lübbens); Lübben Fn. 5: Hs. ghenunnen."
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "wedelet he den richtere",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "weddet he den richtere",
+       "beleg_druck": "Druckbild Lübben S. 27–28"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "de man sine böte mede",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "de man sine bote mede",
+       "beleg_druck": "Druckbild Lübben S. 27–28"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "nine böte an ne winnet",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "nine bote an ne winnet",
+       "beleg_druck": "Druckbild Lübben S. 27–28"
+      },
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ü",
+       "lesung": null,
+       "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
        "provenienz": "ki-entwurf"
       }
      ],
@@ -26768,7 +27780,46 @@
       "text": "Wer nicht folgt, wenn man das Gerüfte erhebt, oder seine Klage nicht nach Recht zu Ende führt, oder einen Mann zum Kampf ergreift, der ihm mit Recht entgeht, oder zu einem angesetzten Ding nicht rechtzeitig kommt oder es ganz versäumt, oder wer im Ding etwas gegen das Recht sagt oder tut, oder wer eine zuerkannte Schuld nicht innerhalb des Dings bezahlt: für jede dieser Sachen schuldet er dem Richter Gewette. Und bei jeder Schuld, für die der Verletzte seine Buße erhält, steht dem Richter sein Gewette zu. Oft aber schuldet man Gewette wegen ungebührlichen Verhaltens im Ding, wofür weder der Kläger noch der Beklagte eine Buße erhält.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-53-s1-r1",
+       "typ": "Rechtssatz",
+       "satz": "Wer dem Gerüfte nicht folgt, seine Klage nicht zu Ende führt, zum Ding nicht kommt, im Ding Unrecht sagt oder tut oder eine zuerkannte Schuld nicht zahlt, schuldet für jede dieser Sachen dem Richter Gewette.",
+       "adressat": "rolle:person",
+       "modalitaet": "muss",
+       "handlung": "dem Richter Gewette zahlen bei Nichtfolgen, Versäumnis oder Unrecht im Ding",
+       "objekt": null,
+       "objekt_rolle": "rolle:richter",
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "vmme iewelike desse sake weddet he den richtere",
+       "beleg": "lr-i-53 § 1",
+       "begriffe": [
+        "begriff:gewette",
+        "begriff:gerichtspflicht"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-53-s1-r2",
+       "typ": "Rechtssatz",
+       "satz": "Bei jeder Schuld, für die der Verletzte Buße erhält, steht dem Richter sein Gewette zu.",
+       "adressat": "rolle:richter",
+       "modalitaet": "ist",
+       "handlung": "bei jeder Bußsache Anspruch auf Gewette haben",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "dar heuet de richtere sin ghewedde an",
+       "beleg": "lr-i-53 § 1",
+       "begriffe": [
+        "begriff:gewette",
+        "begriff:busse-wergeld"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-53-s2",
@@ -26785,22 +27836,72 @@
      },
      "text_ocr": "Sprikt de man göd an, clnghot he dar up vnde wirt he dar mit rechte af ghewist, he blift es ane böte unde ane wedde, de wile hes sie nicht underwint.",
      "text_original": {
-      "text": "Sprikt de man göd an, clnghot he dar up vnde wirt he dar mit rechte af ghewist, he blift es ane böte unde ane wedde, de wile hes sie nicht underwint.",
-      "provenienz": "quelle"
+      "text": "Sprikt de man göd an, claghet he dar up vnde wirt he dar mit rechte af ghewist, he blift es ane bote unde ane wedde, de wile hes sic nicht underwint.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "clnghot he dar up",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "claghet he dar up",
+       "beleg_druck": "Druckbild Lübben S. 28"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "ane böte unde ane wedde, de wile hes sie nicht",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "ane bote unde ane wedde, de wile hes sic nicht",
+       "beleg_druck": "Druckbild Lübben S. 28"
+      },
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ö",
+       "lesung": null,
+       "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+       "provenienz": "ki-entwurf"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Spricht jemand ein Gut an, klagt darauf und wird mit Recht abgewiesen, so bleibt er ohne Buße und ohne Gewette, solange er sich des Gutes nicht bemächtigt.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-53-s2-r1",
+       "typ": "Rechtssatz",
+       "satz": "Spricht jemand ein Gut an und wird mit Recht abgewiesen, bleibt er ohne Buße und Gewette, solange er sich des Gutes nicht bemächtigt.",
+       "adressat": "rolle:klaeger",
+       "modalitaet": "wird",
+       "handlung": "nach Abweisung ohne Buße und Gewette bleiben, solange er sich des Gutes nicht bemächtigt",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "he blift es ane bote unde ane wedde, de wile hes sic nicht underwint",
+       "beleg": "lr-i-53 § 2",
+       "begriffe": [
+        "begriff:gewette",
+        "begriff:klage"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-53-s3",
      "typ": "Paragraph",
      "nr": 3,
      "zitierform": "Ldr. I 53 § 3",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XI",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "30",
       "zeile": 3,
@@ -26819,22 +27920,90 @@
      },
      "text_ocr": "Swe wedde unde böte nicht ne gift to rechter tid, des vronen bode sal ene dar uore panden, unde sal to haut vtsetten eder uoreopen uor de schult. Nicht ne mot des nronen bode panden, he ne werde mid ordelen dar to wunnen.",
      "text_original": {
-      "text": "Swe wedde unde böte nicht ne gift to rechter tid, des vronen bode sal ene dar uore panden, unde sal to haut vtsetten eder uoreopen uor de schult. Nicht ne mot des nronen bode panden, he ne werde mid ordelen dar to wunnen.",
-      "provenienz": "quelle"
+      "text": "Swe wedde unde böte nicht ne gift to rechter tid, des vronen bode sal ene dar uore panden, unde sal to hant vtsetten eder uorcopen uor de schult. Nicht ne mot des uronen bode panden, he ne werde mid ordelen dar to wunnen.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "to haut vtsetten eder uoreopen",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "to hant vtsetten eder uorcopen",
+       "beleg_druck": "Druckbild Lübben S. 28"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "des nronen bode",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "des uronen bode",
+       "beleg_druck": "Druckbild Lübben S. 28"
+      },
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ö",
+       "lesung": null,
+       "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+       "provenienz": "ki-entwurf"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Wer Gewette und Buße nicht zur rechten Zeit zahlt, den soll der Fronbote dafür pfänden und das Pfand sogleich für die Schuld versetzen oder verkaufen. Der Fronbote darf aber nicht pfänden, ohne durch Urteil dazu ermächtigt zu sein.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-53-s3-r1",
+       "typ": "Rechtssatz",
+       "satz": "Wer Gewette und Buße nicht zur rechten Zeit gibt, den soll der Fronbote pfänden und das Pfand für die Schuld versetzen oder verkaufen.",
+       "adressat": "rolle:fronbote",
+       "modalitaet": "muss",
+       "handlung": "säumige Schuldner von Gewette und Buße pfänden",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "des vronen bode sal ene dar uore panden",
+       "beleg": "lr-i-53 § 3",
+       "begriffe": [
+        "begriff:pfaendung",
+        "begriff:gewette"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-53-s3-r2",
+       "typ": "Rechtssatz",
+       "satz": "Der Fronbote darf nicht pfänden, ohne durch Urteil dazu ermächtigt zu sein.",
+       "adressat": "rolle:fronbote",
+       "modalitaet": "darf_nicht",
+       "handlung": "ohne Urteil pfänden",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Nicht ne mot des uronen bode panden, he ne werde mid ordelen dar to wunnen",
+       "beleg": "lr-i-53 § 3",
+       "begriffe": [
+        "begriff:pfaendung"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-53-s4",
      "typ": "Paragraph",
      "nr": 4,
      "zitierform": "Ldr. I 53 § 4",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XII",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "30",
       "zeile": 7,
@@ -26852,51 +28021,116 @@
      },
      "text_ocr": "Nin man ne weddet vm ene Bake twye, he ne breke den urede unde schulde des bannes an euer dat, de mot wedden to gestliken rechte vnde to wertliken unde gift eme böte, den he gheseret heuet.",
      "text_original": {
-      "text": "Nin man ne weddet vm ene Bake twye, he ne breke den urede unde schulde des bannes an euer dat, de mot wedden to gestliken rechte vnde to wertliken unde gift eme böte, den he gheseret heuet.",
-      "provenienz": "quelle"
+      "text": "Nin man ne weddet vm ene sake twye, he ne breke den urede unde schulde des bannes an ener dat, de mot wedden to gestliken rechte vnde to wertliken unde gift eme bote, den he gheseret heuet.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "vm ene Bake twye",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "vm ene sake twye",
+       "beleg_druck": "Druckbild Lübben S. 28"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "an euer dat",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "an ener dat",
+       "beleg_druck": "Druckbild Lübben S. 28",
+       "hinweis": "Im Druck „dat ‖ (f. 29)“ (Blattwechsel der Hs.)."
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "gift eme böte",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "gift eme bote",
+       "beleg_druck": "Druckbild Lübben S. 28"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Niemand schuldet für eine Sache zweimal Gewette, es sei denn, er bricht den Frieden und verletzt außerdem den Bann; der muss nach geistlichem und nach weltlichem Recht Gewette zahlen und dem Buße leisten, den er verletzt hat.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-53-s4-r1",
+       "typ": "Rechtssatz",
+       "satz": "Niemand zahlt für eine Sache zweimal Gewette, außer er bricht den Frieden und verletzt zugleich den Bann; dann zahlt er nach geistlichem und weltlichem Recht und Buße an den Verletzten.",
+       "adressat": "rolle:person",
+       "modalitaet": "darf_nicht",
+       "handlung": "für eine Sache zweimal Gewette zahlen müssen, außer bei Friedens- und Bannbruch",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": "bei Friedensbruch mit Bannbruch",
+       "wortlaut": "Nin man ne weddet vm ene sake twye",
+       "beleg": "lr-i-53 § 4",
+       "begriffe": [
+        "begriff:gewette"
+       ],
+       "provenienz": "ki-entwurf",
+       "hinweis": "„darf nicht“ im Sinne von „muss nicht“."
+      }
+     ]
     }
    ]
   },
   {
    "id": "lr-i-54",
    "typ": "Artikel",
-   "stufe": "basis",
+   "stufe": "vertieft",
    "buch": "lr-i",
    "artikel": 54,
    "zitierform": "Ldr. I 54",
    "status": "ki-entwurf",
    "ueberschrift_original": null,
    "titel_modern": {
-    "text": "Zinsleute und Grundherr",
+    "text": "Zinsleute und Grundherr: Zins, Pfändung, Nutzung",
     "provenienz": "ki-entwurf"
    },
    "beschreibung_modern": {
-    "text": "Grundherrschaftliche Abhängigkeit wird rechtlich begrenzt und geregelt.",
+    "text": "Ein Zinsmann muss keine Pfändung über seinen Jahreszins hinaus dulden. Säumiger Zins verdoppelt sich täglich, wenn der Herr ihn mit Urteil im Haus des Zinsmanns einfordert. Den Zins und Zehnten beweist der Herr eher, als der Zinsmann bestreitet; Zahlung muss der Zinsmann selbdritt beweisen. Der Herr darf auf seinem Gut ohne Richter pfänden. Der Zinsmann darf ohne Erlaubnis keine Gruben graben, kein Holz hauen oder roden, außer auf Erbzinsgut.",
     "provenienz": "ki-entwurf"
    },
    "begriffe": {
-    "ids": [],
+    "ids": [
+     "begriff:zins",
+     "begriff:pfaendung",
+     "begriff:zeugenbeweis"
+    ],
     "provenienz": "ki-entwurf"
    },
    "rollen": {
-    "ids": [],
+    "ids": [
+     "rolle:zinsmann",
+     "rolle:lehnsherr"
+    ],
     "provenienz": "ki-entwurf"
    },
-   "querverweise": [],
+   "querverweise": [
+    {
+     "ziel": "lr-i-53",
+     "art": "inhaltlich",
+     "grund": "Pfändung durch den Fronboten",
+     "provenienz": "ki-entwurf"
+    }
+   ],
    "paragraphen": [
     {
      "id": "lr-i-54-s1",
      "typ": "Paragraph",
      "nr": 1,
      "zitierform": "Ldr. I 54 § 1",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XIII",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "30",
       "zeile": 10,
@@ -26915,14 +28149,36 @@
      "text_ocr": "It ne sal nin tinsman uor sinen herren pant dulden bouen sinen tins, den he iarlikes ghenen sal.",
      "text_original": {
       "text": "It ne sal nin tinsman uor sinen herren pant dulden bouen sinen tins, den he iarlikes ghenen sal.",
-      "provenienz": "quelle"
+      "provenienz": "quelle",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
      "ocr_hinweise": [],
      "uebersetzung_frei": {
       "text": "Kein Zinsmann muss für seinen Herrn eine Pfändung über den Zins hinaus dulden, den er jährlich zu zahlen hat.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-54-s1-r1",
+       "typ": "Rechtssatz",
+       "satz": "Kein Zinsmann muss für seinen Herrn eine Pfändung über den jährlichen Zins hinaus dulden.",
+       "adressat": "rolle:zinsmann",
+       "modalitaet": "darf_nicht",
+       "handlung": "für den Herrn Pfändung über den Jahreszins hinaus dulden müssen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "It ne sal nin tinsman uor sinen herren pant dulden bouen sinen tins",
+       "beleg": "lr-i-54 § 1",
+       "begriffe": [
+        "begriff:zins",
+        "begriff:pfaendung"
+       ],
+       "provenienz": "ki-entwurf",
+       "hinweis": "„darf nicht“ im Sinne von „muss nicht“."
+      }
+     ]
     },
     {
      "id": "lr-i-54-s2",
@@ -26947,22 +28203,90 @@
      },
      "text_ocr": "Swe sinen tins to rechten daghen nicht ne gift, to twen gelden sal he ene gheuen des anderen daglies, und alle daghe also, de wile he ene under cm heuet, erste* eme de herre mit rechten ordelen uolghe, vnde ene to sinen hus esche, wente de man nis nicht plichtich sinen tins buten sinen hus to gheuende.",
      "text_original": {
-      "text": "Swe sinen tins to rechten daghen nicht ne gift, to twen gelden sal he ene gheuen des anderen daglies, und alle daghe also, de wile he ene under cm heuet, erste* eme de herre mit rechten ordelen uolghe, vnde ene to sinen hus esche, wente de man nis nicht plichtich sinen tins buten sinen hus to gheuende.",
-      "provenienz": "quelle"
+      "text": "Swe sinen tins to rechten daghen nicht ne gift, to twen gelden sal he ene gheuen des anderen daghes, und alle daghe also, de wile he ene under em heuet, erste eme de herre mit rechten ordelen uolghe, vnde ene to sinen hus esche, wente de man nis nicht plichtich sinen tins buten sinen hus to gheuende.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "des anderen daglies",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "des anderen daghes",
+       "beleg_druck": "Druckbild Lübben S. 28"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "under cm heuet, erste*",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "under em heuet, erste",
+       "beleg_druck": "Druckbild Lübben S. 28"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "vnde ene to sinen hus",
+       "provenienz": "ki-entwurf",
+       "art": "fussnote",
+       "lesung": null,
+       "beleg_druck": "Druckbild Lübben S. 28",
+       "hinweis": "„ene“ kursiv; Lübben Fn. 1: fehlt Hs."
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Wer seinen Zins nicht an den rechten Tagen zahlt, soll ihn am folgenden Tag doppelt zahlen, und so an jedem weiteren Tag, solange er ihn zurückhält, sofern der Herr ihm mit rechten Urteilen nachgeht und ihn in seinem Haus einfordert; denn der Mann ist nicht verpflichtet, seinen Zins außerhalb seines Hauses zu zahlen.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-54-s2-r1",
+       "typ": "Rechtssatz",
+       "satz": "Wer seinen Zins nicht an den rechten Tagen zahlt, muss ihn am nächsten Tag doppelt zahlen und so jeden Tag weiter, wenn der Herr ihm mit Urteil nachgeht und ihn in seinem Haus einfordert.",
+       "adressat": "rolle:zinsmann",
+       "modalitaet": "muss",
+       "handlung": "säumigen Zins täglich doppelt zahlen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": "wenn der Herr mit Urteil nachgeht und den Zins im Haus des Zinsmanns fordert",
+       "ausnahme": null,
+       "wortlaut": "to twen gelden sal he ene gheuen des anderen daghes",
+       "beleg": "lr-i-54 § 2",
+       "begriffe": [
+        "begriff:zins"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-54-s2-r2",
+       "typ": "Rechtssatz",
+       "satz": "Der Zinsmann ist nicht verpflichtet, seinen Zins außerhalb seines Hauses zu geben.",
+       "adressat": "rolle:zinsmann",
+       "modalitaet": "darf_nicht",
+       "handlung": "zur Zahlung des Zinses außerhalb seines Hauses verpflichtet werden",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "de man nis nicht plichtich sinen tins buten sinen hus to gheuende",
+       "beleg": "lr-i-54 § 2",
+       "begriffe": [
+        "begriff:zins"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-54-s3",
      "typ": "Paragraph",
      "nr": 3,
      "zitierform": "Ldr. I 54 § 3",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XIIII",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "30",
       "zeile": 17,
@@ -26980,22 +28304,83 @@
      },
      "text_ocr": "Tins mot de herre eder sin bode, det lant bestadet, bet behalden dan es de man uerseken moghe, unde tegheden dat sulue an den göde, dar de man uppe sid. Segnet auer de man, he hebbe it uirghulden, dat mot he vulbringhen sulf dridde, det saghen unde horden, dat he uorgulden hebbe, ofte mes eme uerseken wille.",
      "text_original": {
-      "text": "Tins mot de herre eder sin bode, det lant bestadet, bet behalden dan es de man uerseken moghe, unde tegheden dat sulue an den göde, dar de man uppe sid. Segnet auer de man, he hebbe it uirghulden, dat mot he vulbringhen sulf dridde, det saghen unde horden, dat he uorgulden hebbe, ofte mes eme uerseken wille.",
-      "provenienz": "quelle"
+      "text": "Tins mot de herre eder sin bode, det lant bestadet, bet behalden dan es de man uerseken moghe, unde tegheden dat sulue an den göde, dar de man uppe sid. Seghet auer de man, he hebbe it uirghulden, dat mot he vulbringhen sulf dridde, det saghen unde horden, dat he uorgulden hebbe, ofte mes eme uerseken wille.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "Segnet auer de man",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "Seghet auer de man",
+       "beleg_druck": "Druckbild Lübben S. 28"
+      },
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ö",
+       "lesung": null,
+       "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+       "provenienz": "ki-entwurf"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Den Zins kann der Herr oder sein Bote, der das Land verpachtet, eher beweisen, als der Mann ihn bestreiten kann; ebenso den Zehnten von dem Gut, auf dem der Mann sitzt. Behauptet der Mann aber, er habe ihn bezahlt, so muss er das selbdritt beweisen, mit Leuten, die gesehen und gehört haben, dass er bezahlt hat, wenn man es ihm bestreiten will.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-54-s3-r1",
+       "typ": "Rechtssatz",
+       "satz": "Den Zins und den Zehnten kann der Herr oder sein Bote eher beweisen, als der Zinsmann ihn bestreiten kann.",
+       "adressat": "rolle:lehnsherr",
+       "modalitaet": "darf",
+       "handlung": "Zins und Zehnten eher beweisen, als der Zinsmann bestreiten kann",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Tins mot de herre eder sin bode, det lant bestadet, bet behalden dan es de man uerseken moghe",
+       "beleg": "lr-i-54 § 3",
+       "begriffe": [
+        "begriff:zins",
+        "begriff:zeugenbeweis"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-54-s3-r2",
+       "typ": "Rechtssatz",
+       "satz": "Behauptet der Zinsmann, er habe gezahlt, muss er das selbdritt mit Leuten beweisen, die es gesehen und gehört haben.",
+       "adressat": "rolle:zinsmann",
+       "modalitaet": "muss",
+       "handlung": "behauptete Zahlung selbdritt beweisen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "dat mot he vulbringhen sulf dridde, det saghen unde horden",
+       "beleg": "lr-i-54 § 3",
+       "begriffe": [
+        "begriff:zeugenbeweis",
+        "begriff:zins"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-54-s4",
      "typ": "Paragraph",
      "nr": 4,
      "zitierform": "Ldr. I 54 § 4",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XV",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "30",
       "zeile": 23,
@@ -27013,22 +28398,71 @@
      },
      "text_ocr": "De herre mot wol panden nppe sine göde vmme sin gelt, dat men eme uan sinen gode ghelouet, aue des lichteres orlof.",
      "text_original": {
-      "text": "De herre mot wol panden nppe sine göde vmme sin gelt, dat men eme uan sinen gode ghelouet, aue des lichteres orlof.",
-      "provenienz": "quelle"
+      "text": "De herre mot wol panden uppe sine göde vmme sin gelt, dat men eme uan sinen gode ghelouet, ane des richteres orlof.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "panden nppe sine göde",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "panden uppe sine göde",
+       "beleg_druck": "Druckbild Lübben S. 28"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "aue des lichteres orlof",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "ane des richteres orlof",
+       "beleg_druck": "Druckbild Lübben S. 28"
+      },
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ö",
+       "lesung": null,
+       "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+       "provenienz": "ki-entwurf"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Der Herr darf auf seinem Gut wegen des Geldes, das man ihm aus seinem Gut versprochen hat, ohne Erlaubnis des Richters pfänden.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-54-s4-r1",
+       "typ": "Rechtssatz",
+       "satz": "Der Herr darf auf seinem Gut wegen des ihm daraus versprochenen Geldes ohne Erlaubnis des Richters pfänden.",
+       "adressat": "rolle:lehnsherr",
+       "modalitaet": "darf",
+       "handlung": "auf seinem Gut ohne Erlaubnis des Richters pfänden",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "De herre mot wol panden uppe sine göde vmme sin gelt",
+       "beleg": "lr-i-54 § 4",
+       "begriffe": [
+        "begriff:pfaendung"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-54-s5",
      "typ": "Paragraph",
      "nr": 5,
      "zitierform": "Ldr. I 54 § 5",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XVI",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "30",
       "zeile": 25,
@@ -27046,51 +28480,112 @@
      },
      "text_ocr": "Nin tinsman ne mot och stengroiie noch lemgroue grauen ane sines herren orlof, des tinsman he is; noch holt howen noch roden uppe tinsgöde, it ne si sin eruetinsgöd.",
      "text_original": {
-      "text": "Nin tinsman ne mot och stengroiie noch lemgroue grauen ane sines herren orlof, des tinsman he is; noch holt howen noch roden uppe tinsgöde, it ne si sin eruetinsgöd.",
-      "provenienz": "quelle"
+      "text": "Nin tinsman ne mot och stengroue noch lemgroue grauen ane sines herren orlof, des tinsman he is; noch holt howen noch roden uppe tinsgöde, it ne si sin eruetinsgöd.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "stengroiie",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "stengroue",
+       "beleg_druck": "Druckbild Lübben S. 28"
+      },
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ö",
+       "lesung": null,
+       "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+       "provenienz": "ki-entwurf"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Kein Zinsmann darf ohne Erlaubnis des Herrn, dessen Zinsmann er ist, Stein- oder Lehmgruben graben, noch auf dem Zinsgut Holz hauen oder roden, es sei denn, es ist sein Erbzinsgut.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-54-s5-r1",
+       "typ": "Rechtssatz",
+       "satz": "Kein Zinsmann darf ohne Erlaubnis des Herrn Stein- oder Lehmgruben graben, Holz hauen oder auf Zinsgut roden, außer es ist sein Erbzinsgut.",
+       "adressat": "rolle:zinsmann",
+       "modalitaet": "darf_nicht",
+       "handlung": "ohne Erlaubnis Gruben graben, Holz hauen oder roden",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": "auf eigenem Erbzinsgut",
+       "wortlaut": "Nin tinsman ne mot och stengroue noch lemgroue grauen ane sines herren orlof",
+       "beleg": "lr-i-54 § 5",
+       "begriffe": [
+        "begriff:zins"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     }
    ]
   },
   {
    "id": "lr-i-55",
    "typ": "Artikel",
-   "stufe": "basis",
+   "stufe": "vertieft",
    "buch": "lr-i",
    "artikel": 55,
    "zitierform": "Ldr. I 55",
    "status": "ki-entwurf",
    "ueberschrift_original": null,
    "titel_modern": {
-    "text": "Wahl der Richter; Gograf bei handhafter Tat",
+    "text": "Weltliches Gericht beruht auf Wahl; Gograf bei handhafter Tat",
     "provenienz": "ki-entwurf"
    },
    "beschreibung_modern": {
-    "text": "Der Satz von der Wahl als Ursprung aller Gerichtsbarkeit ist eine Kernaussage zur Legitimation von Gerichtsgewalt.",
+    "text": "Alle weltliche Gerichtsbarkeit beruht auf Wahl; kein eingesetzter Mann kann Richter sein, nur ein gewählter oder belehnter. Bei handhafter Tat von Diebstahl oder Raub können mindestens drei Dörfer einen Gografen wählen, wenn der belehnte Richter nicht erreichbar ist.",
     "provenienz": "ki-entwurf"
    },
    "begriffe": {
-    "ids": [],
+    "ids": [
+     "begriff:handhafte-tat",
+     "begriff:gogericht"
+    ],
     "provenienz": "ki-entwurf"
    },
    "rollen": {
-    "ids": [],
+    "ids": [
+     "rolle:richter",
+     "rolle:gograf",
+     "rolle:landsasse"
+    ],
     "provenienz": "ki-entwurf"
    },
-   "querverweise": [],
+   "querverweise": [
+    {
+     "ziel": "lr-i-56",
+     "art": "inhaltlich",
+     "grund": "Gogericht kein Lehen",
+     "provenienz": "ki-entwurf"
+    },
+    {
+     "ziel": "lr-i-57",
+     "art": "inhaltlich",
+     "grund": "Zuständigkeit des Gografen",
+     "provenienz": "ki-entwurf"
+    }
+   ],
    "paragraphen": [
     {
      "id": "lr-i-55-s1",
      "typ": "Paragraph",
      "nr": 1,
      "zitierform": "Ldr. I 55 § 1",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XVII",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "30",
       "zeile": 27,
@@ -27109,15 +28604,42 @@
      },
      "text_ocr": "Al werldlich richte heuet bigbin uan coro; dor dat ne mach nin ghesat man richtere sin noch nin man, he ne si ghecoren eder belent richtere.",
      "text_original": {
-      "text": "Al werldlich richte heuet bigbin uan coro; dor dat ne mach nin ghesat man richtere sin noch nin man, he ne si ghecoren eder belent richtere.",
-      "provenienz": "quelle"
+      "text": "Al werldlich richte heuet bighin uan core; dor dat ne mach nin ghesat man richtere sin noch nin man, he ne si ghecoren eder belent richtere.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "heuet bigbin uan coro",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "heuet bighin uan core",
+       "beleg_druck": "Druckbild Lübben S. 28"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Alle weltliche Gerichtsbarkeit hat ihren Ursprung in der Wahl; deshalb kann kein eingesetzter Mann Richter sein und auch sonst niemand, der nicht gewählter oder belehnter Richter ist.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-55-s1-r1",
+       "typ": "Rechtssatz",
+       "satz": "Alle weltliche Gerichtsbarkeit beruht auf Wahl; deshalb kann kein eingesetzter Mann Richter sein, nur ein gewählter oder belehnter.",
+       "adressat": "rolle:richter",
+       "modalitaet": "ist",
+       "handlung": "nur durch Wahl oder Belehnung Richter",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Al werldlich richte heuet bighin uan core",
+       "beleg": "lr-i-55 § 1",
+       "begriffe": [],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-55-s2",
@@ -27142,16 +28664,26 @@
      },
      "text_ocr": "Beieghenet auer en hanthafte dat uan düue eder uan roue, dar de man mede begrepen wert, dar mot men umme wol kesen enen gogreuen, to minnesten uan dven dorpen 2\\ de gan da^ to richtend«, ofte se des belendes richteres nicht Ij56. ne moghen hebben.",
      "text_original": {
-      "text": "Beieghenet auer en hanthafte dat uan düue eder uan roue, dar de man mede begrepen wert, dar mot men umme wol kesen enen gogreuen, to minnesten uan dven dorpen 2\\ de gan da^ to richtend«, ofte se des belendes richteres nicht Ij56. ne moghen hebben.",
-      "provenienz": "quelle"
+      "text": "Beieghenet auer en hanthafte dat uan düue eder uan roue, dar de man mede begrepen wert, dar mot men umme wol kesen enen gogreuen, to minnesten uan dren dorpen, de gan dat to richtende, ofte se des belendes richteres nicht ne moghen hebben.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
      "ocr_hinweise": [
       {
        "typ": "OcrHinweis",
-       "art": "unsicher",
-       "ocr": " Ij56.",
-       "lesung": "",
-       "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
+       "ocr": "uan dven dorpen 2\\ de gan da^ to richtend«, ofte se des belendes richteres nicht Ij56. ne moghen",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "uan dren dorpen, de gan dat to richtende, ofte se des belendes richteres nicht ne moghen",
+       "beleg_druck": "Druckbild Lübben S. 28",
+       "hinweis": "„r“ in „dren“, „n“ in „dorpen“, „t“ in „dat“ und „nde“ in „richtende“ kursiv (Besserungen Lübbens); Fn. 2: Hs. den dorpe; Fn. 3: Hs. de gan dar ton richte. Der glossierte Oldenb. Codex hat: uan dren dorpen, de dar tho richte ghat."
+      },
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ü",
+       "lesung": null,
+       "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
        "provenienz": "ki-entwurf"
       }
      ],
@@ -27159,14 +28691,34 @@
       "text": "Kommt es aber zu einer handhaften Tat von Diebstahl oder Raub, bei der der Täter ergriffen wird, so darf man dafür einen Gografen wählen, und zwar mindestens aus drei Dörfern, die sich zum Richten versammeln, wenn sie den belehnten Richter nicht bekommen können.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-55-s2-r1",
+       "typ": "Rechtssatz",
+       "satz": "Bei handhafter Tat von Diebstahl oder Raub darf man einen Gografen wählen, mindestens aus drei Dörfern, wenn der belehnte Richter nicht zu erreichen ist.",
+       "adressat": "rolle:landsasse",
+       "modalitaet": "darf",
+       "handlung": "bei handhafter Tat aus mindestens drei Dörfern einen Gografen wählen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": "wenn der belehnte Richter nicht zu erreichen ist",
+       "ausnahme": null,
+       "wortlaut": "dar mot men umme wol kesen enen gogreuen, to minnesten uan dren dorpen",
+       "beleg": "lr-i-55 § 2",
+       "begriffe": [
+        "begriff:handhafte-tat",
+        "begriff:gogericht"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     }
    ]
   },
   {
    "id": "lr-i-56",
    "typ": "Artikel",
-   "stufe": "basis",
+   "stufe": "vertieft",
    "buch": "lr-i",
    "artikel": 56,
    "zitierform": "Ldr. I 56",
@@ -27177,25 +28729,44 @@
     "provenienz": "ki-entwurf"
    },
    "beschreibung_modern": {
-    "text": "Genossenschaftliche Wahl hat Vorrang vor herrschaftlicher Verleihung.",
+    "text": "Am Gogericht gibt es von Rechts wegen kein Lehen und keine Lehnsfolge, denn die Landleute wählen den Gografen frei. Verleiht es dennoch ein Herr, muss er seinem Mann und dessen Kindern Lehnrecht daran gewähren, außer die Landleute brechen es durch ihre Wahl.",
     "provenienz": "ki-entwurf"
    },
    "begriffe": {
-    "ids": [],
+    "ids": [
+     "begriff:gogericht",
+     "begriff:lehen",
+     "begriff:lehnrecht"
+    ],
     "provenienz": "ki-entwurf"
    },
    "rollen": {
-    "ids": [],
+    "ids": [
+     "rolle:gograf",
+     "rolle:landsasse",
+     "rolle:lehnsherr"
+    ],
     "provenienz": "ki-entwurf"
    },
-   "querverweise": [],
+   "querverweise": [
+    {
+     "ziel": "lr-i-55",
+     "art": "inhaltlich",
+     "grund": "Wahl des Gografen",
+     "provenienz": "ki-entwurf"
+    }
+   ],
    "paragraphen": [
     {
      "id": "lr-i-56-s1",
      "typ": "Paragraph",
      "nr": 1,
      "zitierform": "Ldr. I 56 § 1",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XVIII",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "30",
       "zeile": 35,
@@ -27213,44 +28784,124 @@
      },
      "text_ocr": "An goschap nis mit rechte nin lengöd noch nin uolghe, went it is der lantlude vrye core, dat se gogreuen kesen to ieweliker gan dat eder to beschedener tid. Lent se auer en herre, he sal da?- lenrechtes sinen manne unde sinen kinderen af pleghen, it ne breken en beyden de lantlude mit eren rechten core.",
      "text_original": {
-      "text": "An goschap nis mit rechte nin lengöd noch nin uolghe, went it is der lantlude vrye core, dat se gogreuen kesen to ieweliker gan dat eder to beschedener tid. Lent se auer en herre, he sal da?- lenrechtes sinen manne unde sinen kinderen af pleghen, it ne breken en beyden de lantlude mit eren rechten core.",
-      "provenienz": "quelle"
+      "text": "An goschap nis mit rechte nin lengöd noch nin uolghe, went it is der lantlude vrye core, dat se gogreuen kesen to ieweliker gan dat eder to beschedener tid. Lent se auer en herre, he sal dar lenrechtes sinen manne unde sinen kinderen af pleghen, it ne breken en beyden de lantlude mit eren rechten core.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "he sal da?- lenrechtes",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "he sal dar lenrechtes",
+       "beleg_druck": "Druckbild Lübben S. 28–29",
+       "hinweis": "„r“ in „dar“ und „es“ in „lenrechtes“ kursiv; Lübben Fn. 2: Hs. dat lantrecht; Fn. 1: Die Zahl XVIII. steht in der Tafel vor: Ne wirt etc."
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "to ieweliker gan dat",
+       "provenienz": "ki-entwurf",
+       "art": "fussnote",
+       "lesung": null,
+       "beleg_druck": "Druckbild Lübben S. 28–29",
+       "hinweis": "Im Druck „ieweliker ‖ (f. 30) gan dat“ (Blattwechsel der Hs.)."
+      },
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ö",
+       "lesung": null,
+       "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+       "provenienz": "ki-entwurf"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Am Gogericht gibt es von Rechts wegen kein Lehngut und keine Lehnsfolge, denn es ist die freie Wahl der Landleute, einen Gografen für jede handhafte Tat oder für eine bestimmte Zeit zu wählen. Verleiht es aber ein Herr, so soll er seinem Mann und dessen Kindern daran Lehnrecht gewähren, es sei denn, die Landleute brechen es ihnen beiden durch ihre rechte Wahl.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-56-s1-r1",
+       "typ": "Rechtssatz",
+       "satz": "Am Gogericht gibt es kein Lehngut und keine Lehnsfolge, denn es ist die freie Wahl der Landleute, einen Gografen für jede handhafte Tat oder für bestimmte Zeit zu wählen.",
+       "adressat": "rolle:landsasse",
+       "modalitaet": "darf",
+       "handlung": "den Gografen frei wählen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "it is der lantlude vrye core, dat se gogreuen kesen",
+       "beleg": "lr-i-56 § 1",
+       "begriffe": [
+        "begriff:gogericht"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-56-s1-r2",
+       "typ": "Rechtssatz",
+       "satz": "Verleiht es dennoch ein Herr, muss er seinem Mann und dessen Kindern Lehnrecht daran gewähren, außer die Landleute brechen es durch ihre rechte Wahl.",
+       "adressat": "rolle:lehnsherr",
+       "modalitaet": "muss",
+       "handlung": "bei Verleihung des Gogerichts dem Belehnten und seinen Kindern Lehnrecht gewähren",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": "wenn die Landleute es durch ihre Wahl brechen",
+       "wortlaut": "he sal dar lenrechtes sinen manne unde sinen kinderen af pleghen",
+       "beleg": "lr-i-56 § 1",
+       "begriffe": [
+        "begriff:lehnrecht",
+        "begriff:gogericht"
+       ],
+       "provenienz": "ki-entwurf",
+       "hinweis": "Lübben Fn. 2: Hs. dat lantrecht."
+      }
+     ]
     }
    ]
   },
   {
    "id": "lr-i-57",
    "typ": "Artikel",
-   "stufe": "basis",
+   "stufe": "vertieft",
    "buch": "lr-i",
    "artikel": 57,
    "zitierform": "Ldr. I 57",
    "status": "ki-entwurf",
    "ueberschrift_original": null,
    "titel_modern": {
-    "text": "Zuständigkeit des Gografen",
+    "text": "Zuständigkeit des Gografen bei handhafter Tat",
     "provenienz": "ki-entwurf"
    },
    "beschreibung_modern": {
-    "text": "Zeitliche Begrenzung der Notgerichtsbarkeit.",
+    "text": "Wird der Dieb oder Räuber nicht binnen Tag und Nacht überführt, hat der für die handhafte Tat gewählte Gograf kein Gericht mehr darüber; dann richtet der belehnte Richter.",
     "provenienz": "ki-entwurf"
    },
    "begriffe": {
-    "ids": [],
+    "ids": [
+     "begriff:handhafte-tat",
+     "begriff:gogericht"
+    ],
     "provenienz": "ki-entwurf"
    },
    "rollen": {
-    "ids": [],
+    "ids": [
+     "rolle:gograf",
+     "rolle:richter"
+    ],
     "provenienz": "ki-entwurf"
    },
-   "querverweise": [],
+   "querverweise": [
+    {
+     "ziel": "lr-i-58",
+     "art": "inhaltlich",
+     "grund": "Belehnter Gograf",
+     "provenienz": "ki-entwurf"
+    }
+   ],
    "paragraphen": [
     {
      "id": "lr-i-57-s1",
@@ -27275,44 +28926,113 @@
      },
      "text_ocr": "Ne wirt de def eder de rotiere binnen dach unde nacht nicht uerwunnen, so ne heuet de gogreue nin richte dar an, so sal it richten de beiende richtere. Dit is gheredet umme den gogreuen, den men küset to enen ungherichte in der hantbaften dat to richtende des süllien daghes.",
      "text_original": {
-      "text": "Ne wirt de def eder de rotiere binnen dach unde nacht nicht uerwunnen, so ne heuet de gogreue nin richte dar an, so sal it richten de beiende richtere. Dit is gheredet umme den gogreuen, den men küset to enen ungherichte in der hantbaften dat to richtende des süllien daghes.",
-      "provenienz": "quelle"
+      "text": "Ne wirt de def eder de rouere binnen dach unde nacht nicht uerwunnen, so ne heuet de gogreue nin richte dar an, so sal it richten de belende richtere. Dit is gheredet umme den gogreuen, den men küset to enen ungherichte in der hanthaften dat to richtende des süluen daghes.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "de rotiere binnen",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "de rouere binnen",
+       "beleg_druck": "Druckbild Lübben S. 29"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "de beiende richtere",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "de belende richtere",
+       "beleg_druck": "Druckbild Lübben S. 29"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "in der hantbaften dat to richtende des süllien daghes",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "in der hanthaften dat to richtende des süluen daghes",
+       "beleg_druck": "Druckbild Lübben S. 29"
+      },
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ü",
+       "lesung": null,
+       "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+       "provenienz": "ki-entwurf"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Wird der Dieb oder Räuber nicht binnen Tag und Nacht überführt, so hat der Gograf darüber keine Gerichtsgewalt; dann soll der belehnte Richter darüber richten. Dies gilt für den Gografen, den man für ein Verbrechen auf handhafter Tat wählt, um noch am selben Tag zu richten.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-57-s1-r1",
+       "typ": "Rechtssatz",
+       "satz": "Wird der Dieb oder Räuber nicht binnen Tag und Nacht überführt, hat der Gograf kein Gericht darüber; dann richtet der belehnte Richter.",
+       "adressat": "rolle:gograf",
+       "modalitaet": "ist",
+       "handlung": "nur binnen Tag und Nacht für die handhafte Tat zuständig",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Ne wirt de def eder de rouere binnen dach unde nacht nicht uerwunnen, so ne heuet de gogreue nin richte dar an",
+       "beleg": "lr-i-57 § 1",
+       "begriffe": [
+        "begriff:handhafte-tat",
+        "begriff:gogericht"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     }
    ]
   },
   {
    "id": "lr-i-58",
    "typ": "Artikel",
-   "stufe": "basis",
+   "stufe": "vertieft",
    "buch": "lr-i",
    "artikel": 58,
    "zitierform": "Ldr. I 58",
    "status": "ki-entwurf",
    "ueberschrift_original": null,
    "titel_modern": {
-    "text": "Belehnter Gograf; höhere Richter",
+    "text": "Belehnter Gograf; Vorrang höherer Richter",
     "provenienz": "ki-entwurf"
    },
    "beschreibung_modern": {
-    "text": "Gerichtshierarchie: Die Anwesenheit des höheren Richters verdrängt den niederen.",
+    "text": "Den auf längere Zeit gewählten Gografen belehnt der Graf oder Markgraf; er kann auch übernächtige Verbrechen richten (Satz fehlt nach Lübben in der Hs.). Kommt der Graf in das Gogericht, ruht dieses; ebenso ruht das Grafengericht, wenn der König kommt, außer die Klage richtet sich gegen den König.",
     "provenienz": "ki-entwurf"
    },
    "begriffe": {
-    "ids": [],
+    "ids": [
+     "begriff:gogericht",
+     "begriff:ungericht"
+    ],
     "provenienz": "ki-entwurf"
    },
    "rollen": {
-    "ids": [],
+    "ids": [
+     "rolle:gograf",
+     "rolle:graf",
+     "rolle:koenig",
+     "rolle:richter"
+    ],
     "provenienz": "ki-entwurf"
    },
-   "querverweise": [],
+   "querverweise": [
+    {
+     "ziel": "lr-i-57",
+     "art": "inhaltlich",
+     "grund": "Gograf bei handhafter Tat",
+     "provenienz": "ki-entwurf"
+    }
+   ],
    "paragraphen": [
     {
      "id": "lr-i-58-s1",
@@ -27337,22 +29057,83 @@
      },
      "text_ocr": "Swen men auer kuset to langer tid, den sal de greue eder de marJcgreue belenen; uor deine gift men achte *, de mot oh ivol ouernachtich ungherichte richten. Swenne de greue com et to des gogreuen dinghe, so sal des gogreuen dingh neder sin gheleghet",
      "text_original": {
-      "text": "Swen men auer kuset to langer tid, den sal de greue eder de marJcgreue belenen; uor deine gift men achte *, de mot oh ivol ouernachtich ungherichte richten. Swenne de greue com et to des gogreuen dinghe, so sal des gogreuen dingh neder sin gheleghet",
-      "provenienz": "quelle"
+      "text": "Swen men auer kuset to langer tid, den sal de greue eder de markgreue belenen; uor deme gift men achte; de mot ok wol ouernachtich ungherichte richten. Swenne de greue comet to des gogreuen dinghe, so sal des gogreuen dingh neder sin gheleghet",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "de marJcgreue belenen; uor deine gift men achte *, de mot oh ivol",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "de markgreue belenen; uor deme gift men achte; de mot ok wol",
+       "beleg_druck": "Druckbild Lübben S. 29",
+       "hinweis": "Der Satz „Swen men auer kuset … richten“ ist kursiv; Lübben Fn. 3: fehlt Hs. Nach dem glossierten Codex."
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "de greue com et to",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "de greue comet to",
+       "beleg_druck": "Druckbild Lübben S. 29"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Wen man aber auf längere Zeit wählt, den soll der Graf oder der Markgraf belehnen; vor ihm wird auch die Acht erwirkt, und er darf auch übernächtige Verbrechen richten. Wenn der Graf zum Ding des Gografen kommt, so soll das Ding des Gografen ruhen.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-58-s1-r1",
+       "typ": "Rechtssatz",
+       "satz": "Wen man auf längere Zeit wählt, den soll der Graf oder Markgraf belehnen; vor ihm erwirkt man die Acht, und er darf auch übernächtige Verbrechen richten.",
+       "adressat": "rolle:graf",
+       "modalitaet": "muss",
+       "handlung": "den auf längere Zeit gewählten Gografen belehnen",
+       "objekt": null,
+       "objekt_rolle": "rolle:gograf",
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "den sal de greue eder de markgreue belenen",
+       "beleg": "lr-i-58 § 1",
+       "begriffe": [
+        "begriff:gogericht"
+       ],
+       "provenienz": "ki-entwurf",
+       "hinweis": "Satz kursiv: fehlt nach Lübben (Fn. 3) in der Hs., ergänzt nach dem glossierten Codex."
+      },
+      {
+       "id": "lr-i-58-s1-r2",
+       "typ": "Rechtssatz",
+       "satz": "Kommt der Graf zum Ding des Gografen, soll das Ding des Gografen ruhen.",
+       "adressat": "rolle:gograf",
+       "modalitaet": "ist",
+       "handlung": "sein Ding ruhen lassen, wenn der Graf kommt",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "so sal des gogreuen dingh neder sin gheleghet",
+       "beleg": "lr-i-58 § 1",
+       "begriffe": [
+        "begriff:gogericht"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-58-s2",
      "typ": "Paragraph",
      "nr": 2,
      "zitierform": "Ldr. I 58 § 2",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XX",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "31",
       "zeile": 14,
@@ -27370,44 +29151,89 @@
      },
      "text_ocr": "Also is des greuen, wanne de coningh in sine grafschaf cuinpt, dar se beyde antwerdes sin. Also is iewelikes richteres, dar de coningh to antwerde is, de claghe ne ga dan uppe den coningh.",
      "text_original": {
-      "text": "Also is des greuen, wanne de coningh in sine grafschaf cuinpt, dar se beyde antwerdes sin. Also is iewelikes richteres, dar de coningh to antwerde is, de claghe ne ga dan uppe den coningh.",
-      "provenienz": "quelle"
+      "text": "Also is des greuen, wanne de coningh in sine grafschaf cumpt, dar se beyde antwerdes sin. Also is iewelikes richteres, dar de coningh to antwerde is, de claghe ne ga dan uppe den coningh.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "grafschaf cuinpt",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "grafschaf cumpt",
+       "beleg_druck": "Druckbild Lübben S. 29"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Ebenso verhält es sich mit dem Grafen, wenn der König in seine Grafschaft kommt und beide anwesend sind. So ist es bei jedem Richter, wo der König anwesend ist, es sei denn, die Klage richtet sich gegen den König selbst.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-58-s2-r1",
+       "typ": "Rechtssatz",
+       "satz": "Ebenso ruht das Gericht des Grafen und jedes Richters, wenn der König anwesend ist, außer die Klage richtet sich gegen den König.",
+       "adressat": "rolle:richter",
+       "modalitaet": "ist",
+       "handlung": "sein Gericht ruhen lassen, wenn der König anwesend ist",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": "wenn die Klage sich gegen den König richtet",
+       "wortlaut": "Also is iewelikes richteres, dar de coningh to antwerde is, de claghe ne ga dan uppe den coningh",
+       "beleg": "lr-i-58 § 2",
+       "begriffe": [],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     }
    ]
   },
   {
    "id": "lr-i-59",
    "typ": "Artikel",
-   "stufe": "basis",
+   "stufe": "vertieft",
    "buch": "lr-i",
    "artikel": 59,
    "zitierform": "Ldr. I 59",
    "status": "ki-entwurf",
    "ueberschrift_original": null,
    "titel_modern": {
-    "text": "Königsbann und echtes Ding",
+    "text": "Königsbann, echtes Ding und Schultheiß",
     "provenienz": "ki-entwurf"
    },
    "beschreibung_modern": {
-    "text": "Der Königsbann bindet die Hochgerichtsbarkeit an den König.",
+    "text": "Der Richter darf in seinem Bezirk überall richten, über Eigen aber nur an der rechten Dingstätte unter Königsbann. Unter Königsbann darf nur richten, wer den Bann vom König empfangen hat; beim Tod des Königs muss er ihn nicht neu empfangen; in einer Vogtei gibt es nur einen Bann. Wer ohne Bann unter Königsbann richtet, verwirkt seine Zunge. Der Graf hält das echte Ding nur mit seinem Schultheißen, den er zuerst nach dem Urteil fragt.",
     "provenienz": "ki-entwurf"
    },
    "begriffe": {
-    "ids": [],
+    "ids": [
+     "begriff:koenigsbann",
+     "begriff:echtes-ding",
+     "begriff:eigen",
+     "begriff:klage"
+    ],
     "provenienz": "ki-entwurf"
    },
    "rollen": {
-    "ids": [],
+    "ids": [
+     "rolle:richter",
+     "rolle:graf",
+     "rolle:schultheiss",
+     "rolle:koenig",
+     "rolle:vorsprecher"
+    ],
     "provenienz": "ki-entwurf"
    },
-   "querverweise": [],
+   "querverweise": [
+    {
+     "ziel": "lr-i-58",
+     "art": "inhaltlich",
+     "grund": "Grafengericht",
+     "provenienz": "ki-entwurf"
+    }
+   ],
    "paragraphen": [
     {
      "id": "lr-i-59-s1",
@@ -27433,22 +29259,103 @@
      },
      "text_ocr": "Alle claghe unde al ungherichte mot de richtere wol richten in sinen richte, war he is, ane ofte men up eghen claghet. Des ne mach de richtere nicht richten wan to rechter dincgestede vnde under coninghes banne. Bi coninges banne ne mot nin man dinghen, he ne hebbe den ban uan den coninghe untfanghen. Swe den ban enes untfeid, he ne darf ene anderwarue nicht untfan, ofte de coninch steift. Binnen ener uoghedie ne mach nin coninghes ban sin ane en. Swe bi coninghes banne dincget, de den ban nicht untfanghen ne heuet, de sal wedden sine tunghen.",
      "text_original": {
-      "text": "Alle claghe unde al ungherichte mot de richtere wol richten in sinen richte, war he is, ane ofte men up eghen claghet. Des ne mach de richtere nicht richten wan to rechter dincgestede vnde under coninghes banne. Bi coninges banne ne mot nin man dinghen, he ne hebbe den ban uan den coninghe untfanghen. Swe den ban enes untfeid, he ne darf ene anderwarue nicht untfan, ofte de coninch steift. Binnen ener uoghedie ne mach nin coninghes ban sin ane en. Swe bi coninghes banne dincget, de den ban nicht untfanghen ne heuet, de sal wedden sine tunghen.",
-      "provenienz": "quelle"
+      "text": "Alle claghe unde al ungherichte mot de richtere wol richten in sinen richte, war he is, ane ofte men up eghen claghet. Des ne mach de richtere nicht richten wan to rechter dincgestede vnde under coninghes banne. Bi coninges banne ne mot nin man dinghen, he ne hebbe den ban uan den coninghe untfanghen. Swe den ban enes untfeid, he ne darf ene anderwarue nicht untfan, ofte de coninch sterft. Binnen ener uoghedie ne mach nin coninghes ban sin ane en. Swe bi coninghes banne dincget, de den ban nicht untfanghen ne heuet, de sal wedden sine tunghen.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "ane ofte men up eghen",
+       "provenienz": "ki-entwurf",
+       "art": "fussnote",
+       "lesung": null,
+       "beleg_druck": "Druckbild Lübben S. 29",
+       "hinweis": "Im Druck „ofte ‖ (f. 30b) men“ (Blattwechsel der Hs.)."
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "ofte de coninch steift",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "ofte de coninch sterft",
+       "beleg_druck": "Druckbild Lübben S. 29"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Alle Klagen und alle Verbrechen darf der Richter in seinem Gerichtsbezirk richten, wo immer er sich befindet, außer wenn um Eigen geklagt wird. Darüber kann der Richter nur an der rechten Dingstätte und unter Königsbann richten. Unter Königsbann darf niemand Gericht halten, der den Bann nicht vom König empfangen hat. Wer den Bann einmal empfangen hat, braucht ihn nicht erneut zu empfangen, wenn der König stirbt. Innerhalb einer Vogtei kann es nur einen Königsbann geben. Wer unter Königsbann Gericht hält, ohne den Bann empfangen zu haben, soll seine Zunge verwirken.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-59-s1-r1",
+       "typ": "Rechtssatz",
+       "satz": "Alle Klagen und Verbrechen darf der Richter in seinem Gerichtsbezirk richten, wo er ist, außer bei Klagen um Eigen; darüber nur an der rechten Dingstätte und unter Königsbann.",
+       "adressat": "rolle:richter",
+       "modalitaet": "darf",
+       "handlung": "in seinem Bezirk überall richten, über Eigen aber nur an der Dingstätte unter Königsbann",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": "Klagen um Eigen nur an der rechten Dingstätte unter Königsbann",
+       "wortlaut": "Alle claghe unde al ungherichte mot de richtere wol richten in sinen richte, war he is, ane ofte men up eghen claghet",
+       "beleg": "lr-i-59 § 1",
+       "begriffe": [
+        "begriff:koenigsbann",
+        "begriff:echtes-ding",
+        "begriff:eigen"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-59-s1-r2",
+       "typ": "Rechtssatz",
+       "satz": "Unter Königsbann darf niemand Gericht halten, der den Bann nicht vom König empfangen hat; wer es dennoch tut, verwirkt seine Zunge.",
+       "adressat": "rolle:richter",
+       "modalitaet": "darf_nicht",
+       "handlung": "ohne vom König empfangenen Bann unter Königsbann richten",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Bi coninges banne ne mot nin man dinghen, he ne hebbe den ban uan den coninghe untfanghen",
+       "beleg": "lr-i-59 § 1",
+       "begriffe": [
+        "begriff:koenigsbann"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-59-s1-r3",
+       "typ": "Rechtssatz",
+       "satz": "Wer den Bann einmal empfangen hat, braucht ihn nicht erneut zu empfangen, wenn der König stirbt.",
+       "adressat": "rolle:richter",
+       "modalitaet": "darf_nicht",
+       "handlung": "den Bann nach dem Tod des Königs erneut empfangen müssen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Swe den ban enes untfeid, he ne darf ene anderwarue nicht untfan, ofte de coninch sterft",
+       "beleg": "lr-i-59 § 1",
+       "begriffe": [
+        "begriff:koenigsbann"
+       ],
+       "provenienz": "ki-entwurf",
+       "hinweis": "„darf nicht“ im Sinne von „muss nicht“."
+      }
+     ]
     },
     {
      "id": "lr-i-59-s2",
      "typ": "Paragraph",
      "nr": 2,
      "zitierform": "Ldr. I 59 § 2",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XXIII",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "31",
       "zeile": 27,
@@ -27466,15 +29373,115 @@
      },
      "text_ocr": "It ne mach nin greue, de bi coninghes banne dinghet, echt dinch hebben ane sinen schulteten, uor den he sie to rechte beden sal. Dor dat sal he den schulteten des ersten ordels uraghen, of it dineghetid si, dar na, ofte he uorbeden mote dingslete unde unlüst. Also eme dat ghevunden wirt, so claghe manlik mit uorespraken, dat eme wTerre, dor dat he sie nicht ne uorsume.",
      "text_original": {
-      "text": "It ne mach nin greue, de bi coninghes banne dinghet, echt dinch hebben ane sinen schulteten, uor den he sie to rechte beden sal. Dor dat sal he den schulteten des ersten ordels uraghen, of it dineghetid si, dar na, ofte he uorbeden mote dingslete unde unlüst. Also eme dat ghevunden wirt, so claghe manlik mit uorespraken, dat eme wTerre, dor dat he sie nicht ne uorsume.",
-      "provenienz": "quelle"
+      "text": "It ne mach nin greue, de bi coninghes banne dinghet, echt dinch hebben ane sinen schulteten, uor den he sic to rechte beden sal. Dor dat sal he den schulteten des ersten ordels uraghen, of it dincghetid si, dar na, ofte he uorbeden mote dingslete unde unlüst. Also eme dat ghevunden wirt, so claghe manlik mit uorespraken, dat eme werre, dor dat he sic nicht ne uorsume.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "It ne mach nin greue",
+       "provenienz": "ki-entwurf",
+       "art": "fussnote",
+       "lesung": null,
+       "beleg_druck": "Druckbild Lübben S. 29",
+       "hinweis": "Lübben Fn. 4: Die Initiale I fehlt."
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "uor den he sie to rechte",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "uor den he sic to rechte",
+       "beleg_druck": "Druckbild Lübben S. 29"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "of it dineghetid si",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "of it dincghetid si",
+       "beleg_druck": "Druckbild Lübben S. 29"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "dat eme wTerre, dor dat he sie nicht",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "dat eme werre, dor dat he sic nicht",
+       "beleg_druck": "Druckbild Lübben S. 29",
+       "hinweis": "Im Druck „uorespraken ‖ (f. 31)“ (Blattwechsel der Hs.)."
+      },
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ü",
+       "lesung": null,
+       "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+       "provenienz": "ki-entwurf"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Kein Graf, der unter Königsbann Gericht hält, kann ein echtes Ding ohne seinen Schultheißen abhalten, vor dem er selbst sich zu Recht stellen muss. Deshalb soll er den Schultheißen zuerst um das Urteil fragen, ob es Dingzeit sei, und danach, ob er Störung und Unruhe im Ding verbieten dürfe. Wenn ihm das als Urteil gefunden ist, soll jeder durch seinen Vorsprecher klagen, was ihm fehlt, damit er sein Recht nicht versäumt.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-59-s2-r1",
+       "typ": "Rechtssatz",
+       "satz": "Kein Graf, der unter Königsbann richtet, kann echtes Ding ohne seinen Schultheißen halten, vor dem er selbst sich zu Recht stellen muss.",
+       "adressat": "rolle:graf",
+       "modalitaet": "darf_nicht",
+       "handlung": "ohne seinen Schultheißen ein echtes Ding halten",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "It ne mach nin greue, de bi coninghes banne dinghet, echt dinch hebben ane sinen schulteten",
+       "beleg": "lr-i-59 § 2",
+       "begriffe": [
+        "begriff:echtes-ding",
+        "begriff:koenigsbann"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-59-s2-r2",
+       "typ": "Rechtssatz",
+       "satz": "Deshalb soll er den Schultheißen zuerst um das Urteil fragen, ob Dingzeit sei, und danach, ob er Störung und Unruhe verbieten dürfe.",
+       "adressat": "rolle:graf",
+       "modalitaet": "muss",
+       "handlung": "den Schultheißen zuerst nach Dingzeit und Dingfrieden fragen",
+       "objekt": null,
+       "objekt_rolle": "rolle:schultheiss",
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "sal he den schulteten des ersten ordels uraghen, of it dincghetid si",
+       "beleg": "lr-i-59 § 2",
+       "begriffe": [
+        "begriff:echtes-ding"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-59-s2-r3",
+       "typ": "Rechtssatz",
+       "satz": "Ist das Urteil gefunden, klagt jeder mit seinem Vorsprecher, was ihm fehlt, damit er sein Recht nicht versäumt.",
+       "adressat": "rolle:klaeger",
+       "modalitaet": "darf",
+       "handlung": "mit Vorsprecher klagen, was ihm fehlt",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "so claghe manlik mit uorespraken, dat eme werre",
+       "beleg": "lr-i-59 § 2",
+       "begriffe": [
+        "begriff:klage"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     }
    ]
   },
@@ -54469,6 +56476,269 @@
     "rolle:witwe",
     "begriff:erbe",
     "begriff:zeugenbeweis"
+   ],
+   "provenienz": "ki-entwurf"
+  },
+  {
+   "id": "rolle:gograf",
+   "typ": "Rolle",
+   "schema": "ssp:Rollen",
+   "label": "Gograf",
+   "alt_labels": [
+    "Gografen",
+    "Gorichter"
+   ],
+   "formen_original": [
+    "gogreue",
+    "gogreuen"
+   ],
+   "definition": {
+    "text": "Von den Landleuten gewählter Richter im Gogericht; bei handhafter Tat für Tag und Nacht oder auf längere Zeit, dann vom Grafen oder Markgrafen belehnt (Ldr. I 55–58).",
+    "provenienz": "ki-entwurf"
+   },
+   "broader": [
+    "rolle:richter"
+   ],
+   "provenienz": "ki-entwurf"
+  },
+  {
+   "id": "rolle:graf",
+   "typ": "Rolle",
+   "schema": "ssp:Rollen",
+   "label": "Graf",
+   "alt_labels": [
+    "Markgraf",
+    "Grafen"
+   ],
+   "formen_original": [
+    "greue",
+    "markgreue"
+   ],
+   "definition": {
+    "text": "Richter unter Königsbann in seiner Grafschaft; belehnt den auf längere Zeit gewählten Gografen; braucht für das echte Ding seinen Schultheißen (Ldr. I 58–59).",
+    "provenienz": "ki-entwurf"
+   },
+   "broader": [
+    "rolle:richter"
+   ],
+   "provenienz": "ki-entwurf"
+  },
+  {
+   "id": "rolle:schultheiss",
+   "typ": "Rolle",
+   "schema": "ssp:Rollen",
+   "label": "Schultheiß",
+   "alt_labels": [
+    "Schultheißen"
+   ],
+   "formen_original": [
+    "schulteten"
+   ],
+   "definition": {
+    "text": "Urteilsweiser im Grafending; der Graf fragt ihn zuerst nach dem Urteil, ob Dingzeit sei, und muss sich selbst vor ihm zu Recht stellen (Ldr. I 59 § 2).",
+    "provenienz": "ki-entwurf"
+   },
+   "broader": [
+    "rolle:person"
+   ],
+   "provenienz": "ki-entwurf"
+  },
+  {
+   "id": "rolle:zinsmann",
+   "typ": "Rolle",
+   "schema": "ssp:Rollen",
+   "label": "Zinsmann",
+   "alt_labels": [
+    "Zinsleute",
+    "Pächter",
+    "Zinspflichtiger"
+   ],
+   "formen_original": [
+    "tinsman"
+   ],
+   "definition": {
+    "text": "Wer Land gegen jährlichen Zins vom Herrn innehat; zahlt er nicht rechtzeitig, verdoppelt sich der Zins täglich (Ldr. I 54).",
+    "provenienz": "ki-entwurf"
+   },
+   "broader": [
+    "rolle:person"
+   ],
+   "provenienz": "ki-entwurf"
+  },
+  {
+   "id": "rolle:vorsprecher",
+   "typ": "Rolle",
+   "schema": "ssp:Rollen",
+   "label": "Vorsprecher",
+   "alt_labels": [
+    "Fürsprecher"
+   ],
+   "formen_original": [
+    "uorespraken"
+   ],
+   "definition": {
+    "text": "Wortführer einer Partei vor Gericht; man kann auch ohne Vorsprecher klagen und antworten (Ldr. I 59 § 2, I 60).",
+    "provenienz": "ki-entwurf"
+   },
+   "broader": [
+    "rolle:person"
+   ],
+   "provenienz": "ki-entwurf"
+  },
+  {
+   "id": "begriff:gewette",
+   "typ": "Rechtsbegriff",
+   "schema": "ssp:Rechtsbegriffe",
+   "label": "Gewette",
+   "alt_labels": [
+    "Wette",
+    "Strafgeld an den Richter"
+   ],
+   "formen_original": [
+    "wedde",
+    "ghewedde",
+    "weddet"
+   ],
+   "definition": {
+    "text": "Bußzahlung an den Richter für Verstöße im Verfahren (Nichtfolgen beim Gerüfte, Versäumnis, Unrecht im Ding); bei jeder Schuld, für die der Verletzte Buße erhält, steht dem Richter Gewette zu (Ldr. I 53).",
+    "provenienz": "ki-entwurf"
+   },
+   "related": [
+    "begriff:busse-wergeld",
+    "rolle:richter",
+    "rolle:fronbote"
+   ],
+   "provenienz": "ki-entwurf"
+  },
+  {
+   "id": "begriff:pfaendung",
+   "typ": "Rechtsbegriff",
+   "schema": "ssp:Rechtsbegriffe",
+   "label": "Pfändung",
+   "alt_labels": [
+    "Pfand",
+    "pfänden"
+   ],
+   "formen_original": [
+    "panden",
+    "pant"
+   ],
+   "definition": {
+    "text": "Wegnahme von Habe zur Befriedigung einer Schuld; der Fronbote pfändet für Gewette und Buße nur aufgrund eines Urteils, der Grundherr auf seinem Gut auch ohne Erlaubnis des Richters (Ldr. I 53–54).",
+    "provenienz": "ki-entwurf"
+   },
+   "related": [
+    "rolle:fronbote",
+    "begriff:gewette"
+   ],
+   "provenienz": "ki-entwurf"
+  },
+  {
+   "id": "begriff:zins",
+   "typ": "Rechtsbegriff",
+   "schema": "ssp:Rechtsbegriffe",
+   "label": "Zins",
+   "alt_labels": [
+    "Pachtzins",
+    "Abgabe",
+    "Zehnt"
+   ],
+   "formen_original": [
+    "tins"
+   ],
+   "definition": {
+    "text": "Jährliche Abgabe des Zinsmanns an den Herrn; ist im Haus des Zinsmanns einzufordern, der Herr kann ihn eher beweisen, als der Zinsmann ihn bestreiten kann (Ldr. I 54).",
+    "provenienz": "ki-entwurf"
+   },
+   "related": [
+    "rolle:zinsmann"
+   ],
+   "provenienz": "ki-entwurf"
+  },
+  {
+   "id": "begriff:gogericht",
+   "typ": "Rechtsbegriff",
+   "schema": "ssp:Rechtsbegriffe",
+   "label": "Gogericht",
+   "alt_labels": [
+    "Goschaft"
+   ],
+   "formen_original": [
+    "goschap"
+   ],
+   "definition": {
+    "text": "Gericht des von den Landleuten frei gewählten Gografen; es ist von Rechts wegen kein Lehen (Ldr. I 56).",
+    "provenienz": "ki-entwurf"
+   },
+   "related": [
+    "rolle:gograf",
+    "begriff:handhafte-tat"
+   ],
+   "provenienz": "ki-entwurf"
+  },
+  {
+   "id": "begriff:koenigsbann",
+   "typ": "Rechtsbegriff",
+   "schema": "ssp:Rechtsbegriffe",
+   "label": "Königsbann",
+   "alt_labels": [
+    "Bann",
+    "Blutbann"
+   ],
+   "formen_original": [
+    "coninghes ban",
+    "banne"
+   ],
+   "definition": {
+    "text": "Vom König verliehene Gerichtsgewalt; nur wer den Bann empfangen hat, darf unter ihm richten, sonst verwirkt er seine Zunge; über Eigen wird nur unter Königsbann gerichtet (Ldr. I 59).",
+    "provenienz": "ki-entwurf"
+   },
+   "related": [
+    "rolle:koenig",
+    "rolle:graf",
+    "begriff:echtes-ding"
+   ],
+   "provenienz": "ki-entwurf"
+  },
+  {
+   "id": "begriff:echtes-ding",
+   "typ": "Rechtsbegriff",
+   "schema": "ssp:Rechtsbegriffe",
+   "label": "Echtes Ding",
+   "alt_labels": [
+    "ordentliches Gericht",
+    "Dingstätte"
+   ],
+   "formen_original": [
+    "echt dinch",
+    "echte dinch",
+    "dincgestede"
+   ],
+   "definition": {
+    "text": "Ordentliche Gerichtsversammlung an der rechten Dingstätte; Eigen kann nur im echten Ding vergeben werden (Ldr. I 52), der Graf hält es nur mit seinem Schultheißen (Ldr. I 59).",
+    "provenienz": "ki-entwurf"
+   },
+   "related": [
+    "begriff:koenigsbann",
+    "rolle:schultheiss"
+   ],
+   "provenienz": "ki-entwurf"
+  },
+  {
+   "id": "begriff:hantgemal",
+   "typ": "Rechtsbegriff",
+   "schema": "ssp:Rechtsbegriffe",
+   "label": "Hantgemal",
+   "formen_original": [
+    "hantghemal"
+   ],
+   "definition": {
+    "text": "Stammgut bzw. Zeichen der Herkunft eines Schöffenbarfreien; wer einen Standesgenossen zum Kampf fordert, muss seine vier Ahnen und sein Hantgemal benennen (Ldr. I 51 § 4).",
+    "provenienz": "ki-entwurf"
+   },
+   "related": [
+    "rolle:schoeffenbarfreier",
+    "begriff:zweikampf"
    ],
    "provenienz": "ki-entwurf"
   }

@@ -1,6 +1,6 @@
 # Competency Questions – Ergebnis
 
-48 von 48 CQs liefern genau die erwarteten Artikel (SPARQL auf build/graph.ttl, Oxigraph).
+54 von 54 CQs liefern genau die erwarteten Artikel (SPARQL auf build/graph.ttl, Oxigraph).
 
 | ID | Frage | erwartet | Ergebnis | Status |
 |---|---|---|---|---|
@@ -29,7 +29,7 @@
 | cq-23 | Wer hat den ersten Heerschild? | Ldr. I 3 | Ldr. I 3 | ok |
 | cq-24 | Wem hat Gott das weltliche Schwert gegeben? | Ldr. I 1 | Ldr. I 1 | ok |
 | cq-25 | Wer erbt zuerst, wenn mehrere Verwandte vorhanden sind? | Ldr. I 3 | Ldr. I 3 | ok |
-| cq-26 | Welche Regeln gelten für Frauen (einschließlich Ehefrauen, Witwen und Jungfrauen)? | Ldr. I 11, Ldr. I 17, Ldr. I 20, Ldr. I 21, Ldr. I 22, Ldr. I 24, Ldr. I 25, Ldr. I 27, Ldr. I 31, Ldr. I 32, Ldr. I 33, Ldr. I 41, Ldr. I 45, Ldr. I 46, Ldr. I 47, Ldr. I 5 | Ldr. I 11, Ldr. I 17, Ldr. I 20, Ldr. I 21, Ldr. I 22, Ldr. I 24, Ldr. I 25, Ldr. I 27, Ldr. I 31, Ldr. I 32, Ldr. I 33, Ldr. I 41, Ldr. I 45, Ldr. I 46, Ldr. I 47, Ldr. I 5 | ok |
+| cq-26 | Welche Regeln gelten für Frauen (einschließlich Ehefrauen, Witwen und Jungfrauen)? | Ldr. I 11, Ldr. I 17, Ldr. I 20, Ldr. I 21, Ldr. I 22, Ldr. I 24, Ldr. I 25, Ldr. I 27, Ldr. I 31, Ldr. I 32, Ldr. I 33, Ldr. I 41, Ldr. I 45, Ldr. I 46, Ldr. I 47, Ldr. I 5, Ldr. I 51, Ldr. I 52 | Ldr. I 11, Ldr. I 17, Ldr. I 20, Ldr. I 21, Ldr. I 22, Ldr. I 24, Ldr. I 25, Ldr. I 27, Ldr. I 31, Ldr. I 32, Ldr. I 33, Ldr. I 41, Ldr. I 45, Ldr. I 46, Ldr. I 47, Ldr. I 5, Ldr. I 51, Ldr. I 52 | ok |
 | cq-27 | Welche Artikel verweisen auf Ldr. I 45? | Ldr. I 23, Ldr. I 31, Ldr. I 41, Ldr. I 42 | Ldr. I 23, Ldr. I 31, Ldr. I 41, Ldr. I 42 | ok |
 | cq-28 | Darf eine Witwe wieder heiraten? | – | – | ok |
 | cq-29 | Welche Strafe steht auf Diebstahl? | – | – | nur Suche |
@@ -54,3 +54,9 @@
 | cq-48 | Erbt ein Kind, das erst nach dem Tod seines Vaters geboren wird? | Ldr. I 33 | Ldr. I 33 | ok |
 | cq-49 | Was geschieht mit dem Eigen und Lehen eines Geächteten? | Ldr. I 38 | Ldr. I 38 | ok |
 | cq-50 | Darf ein Mann sein Eigen ohne Erlaubnis des Richters weggeben? | Ldr. I 34 | Ldr. I 34 | ok |
+| cq-51 | Bis wann darf ein Mann seine fahrende Habe ohne Zustimmung der Erben verschenken? | Ldr. I 52 | Ldr. I 52 | ok |
+| cq-52 | Wann muss man dem Richter Gewette zahlen? | Ldr. I 53 | Ldr. I 53 | ok |
+| cq-53 | Was passiert, wenn ein Zinsmann seinen Zins nicht rechtzeitig zahlt? | Ldr. I 54 | Ldr. I 54 | ok |
+| cq-54 | Wer wählt den Gografen? | Ldr. I 55, Ldr. I 56 | Ldr. I 55, Ldr. I 56 | ok |
+| cq-55 | Wer darf unter Königsbann Gericht halten? | Ldr. I 59 | Ldr. I 59 | ok |
+| cq-56 | Darf ein Rechtloser heiraten und eheliche Kinder haben? | Ldr. I 51 | Ldr. I 51 | ok |

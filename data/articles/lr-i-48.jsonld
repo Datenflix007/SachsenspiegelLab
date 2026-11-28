@@ -2,36 +2,64 @@
   "@context": "../context.jsonld",
   "id": "lr-i-48",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 48,
   "zitierform": "Ldr. I 48",
   "status": "ki-entwurf",
   "ueberschrift_original": null,
   "titel_modern": {
-    "text": "Rechtlose und Lahme vor Gericht; Kämpen",
+    "text": "Kein Vormund für Rechtlose; Lahme vor Gericht und im Kampf; Kämpen",
     "provenienz": "ki-entwurf"
   },
   "beschreibung_modern": {
-    "text": "Vertretung im gerichtlichen Zweikampf ist standesabhängig geregelt.",
+    "text": "Unehelich Geborene und Rechtlose können in Klage und Kampf keinen Vormund haben. Lahme klagen und antworten ohne Vormund, außer im Kampf: dann ficht ihr ebenbürtiger Schwertmage oder ein anderer, auch ein gedungener. Wer sich mit Kämpen verteidigt, kann auch mit Kämpen überführt werden; einen unbescholtenen Mann aber nicht.",
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:vormundschaft",
+      "begriff:zweikampf",
+      "begriff:klage",
+      "begriff:rechtlosigkeit"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:rechtloser",
+      "rolle:gebrechliche",
+      "rolle:schwertmage",
+      "rolle:vormund",
+      "rolle:kaempe"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-38",
+      "art": "inhaltlich",
+      "grund": "Wer rechtlos ist",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-49",
+      "art": "inhaltlich",
+      "grund": "Kampf durch Vormund",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-i-48-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. I 48 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "27",
         "zeile": 27,
@@ -49,22 +77,65 @@
       },
       "text_ocr": "Alle de unechte gheboren sin eder sie rechtlos maket hebbet, de ne moghen ninen uoremünden hebben an eren claghen unde an eren campe.",
       "text_original": {
-        "text": "Alle de unechte gheboren sin eder sie rechtlos maket hebbet, de ne moghen ninen uoremünden hebben an eren claghen unde an eren campe.",
-        "provenienz": "quelle"
+        "text": "Alle de unechte gheboren sin eder sic rechtlos maket hebbet, de ne moghen ninen uoremünden hebben an eren claghen unde an eren campe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eder sie rechtlos",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eder sic rechtlos",
+          "beleg_druck": "Druckbild Lübben S. 26"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Alle, die unehelich geboren sind oder sich rechtlos gemacht haben, können in ihren Klagen und in ihrem Kampf keinen Vormund haben.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-48-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Alle, die unehelich geboren sind oder sich rechtlos gemacht haben, können in ihren Klagen und im Kampf keinen Vormund haben.",
+          "adressat": "rolle:rechtloser",
+          "modalitaet": "darf_nicht",
+          "handlung": "in Klage und Kampf einen Vormund haben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "de ne moghen ninen uoremünden hebben an eren claghen unde an eren campe",
+          "beleg": "lr-i-48 § 1",
+          "begriffe": [
+            "begriff:vormundschaft",
+            "begriff:rechtlosigkeit",
+            "begriff:zweikampf"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-48-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. I 48 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXVII"
+      },
       "luebben": {
         "seite": "27",
         "zeile": 30,
@@ -83,15 +154,106 @@
       },
       "text_ocr": "Lame lüde solen antworden unde claghen ane uoremünden, it ne si dat de clagbe to campe ga, dar si ere uoremünde er euenbordigbe swertmagb, swe he si, det don wille» Ne mach de lame man, ofte men ene to campe grot, sines rechten uoremünden nicht hebben, unde sin recht dar to du, he wint to uoremünden, so wet uor eine don wil, eder swen he mit penninghen ghemeden magh, al moghe men sinen rechten uoremünden biwisen.",
       "text_original": {
-        "text": "Lame lüde solen antworden unde claghen ane uoremünden, it ne si dat de clagbe to campe ga, dar si ere uoremünde er euenbordigbe swertmagb, swe he si, det don wille» Ne mach de lame man, ofte men ene to campe grot, sines rechten uoremünden nicht hebben, unde sin recht dar to du, he wint to uoremünden, so wet uor eine don wil, eder swen he mit penninghen ghemeden magh, al moghe men sinen rechten uoremünden biwisen.",
-        "provenienz": "quelle"
+        "text": "Lame lüde solen antworden unde claghen ane uoremünden, it ne si dat de claghe to campe ga, dar si ere uoremünde er euenbordighe swertmagh, swe he si, det don wille. Ne mach de lame man, ofte men ene to campe grot, sines rechten uoremünden nicht hebben, unde sin recht dar to do, he wint to uoremünden, so wet uor eme don wil, eder swen he mit penninghen ghemeden magh, al moghe men sinen rechten uoremünden biwisen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "de clagbe to campe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "de claghe to campe",
+          "beleg_druck": "Druckbild Lübben S. 26–27"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "er euenbordigbe swertmagb",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "er euenbordighe swertmagh",
+          "beleg_druck": "Druckbild Lübben S. 26–27",
+          "hinweis": "Im Druck „uoremůnde ‖ (f. 26) er“ (Blattwechsel der Hs.)."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "det don wille»",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "det don wille.",
+          "beleg_druck": "Druckbild Lübben S. 26–27"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sin recht dar to du",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sin recht dar to do",
+          "beleg_druck": "Druckbild Lübben S. 26–27"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "so wet uor eine don",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "so wet uor eme don",
+          "beleg_druck": "Druckbild Lübben S. 26–27"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Lahme Leute sollen ohne Vormund antworten und klagen, es sei denn, die Klage führt zum Kampf; dann soll ihr ebenbürtiger Schwertmage, wer es auch sei, ihr Vormund sein, wenn er es tun will. Kann der Lahme, wenn man ihn zum Kampf fordert, seinen rechten Vormund nicht bekommen, so darf er als Vormund nehmen, wer es für ihn tun will, oder wen er für Geld dingen kann, auch wenn man seinen rechten Vormund nachweisen könnte.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-48-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Lahme sollen ohne Vormund antworten und klagen, außer die Klage führt zum Kampf; dann ist ihr ebenbürtiger Schwertmage ihr Vormund, wenn er es tun will.",
+          "adressat": "rolle:gebrechliche",
+          "modalitaet": "muss",
+          "handlung": "als Lahmer ohne Vormund klagen und antworten, außer im Kampf",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn die Klage zum Kampf führt",
+          "wortlaut": "Lame lüde solen antworden unde claghen ane uoremünden, it ne si dat de claghe to campe ga",
+          "beleg": "lr-i-48 § 2",
+          "begriffe": [
+            "begriff:vormundschaft",
+            "begriff:klage",
+            "begriff:zweikampf"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-48-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Bekommt der Lahme im Kampf seinen rechten Vormund nicht, darf er nehmen, wer es für ihn tun will oder wen er für Geld dingen kann.",
+          "adressat": "rolle:gebrechliche",
+          "modalitaet": "darf",
+          "handlung": "als Lahmer einen willigen oder gedungenen Kämpfer zum Vormund nehmen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er seinen rechten Vormund nicht bekommen kann",
+          "ausnahme": null,
+          "wortlaut": "he wint to uoremünden, so wet uor eme don wil, eder swen he mit penninghen ghemeden magh",
+          "beleg": "lr-i-48 § 2",
+          "begriffe": [
+            "begriff:vormundschaft",
+            "begriff:zweikampf"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-48-s3",
@@ -116,15 +278,102 @@
       },
       "text_ocr": "Weret auer lie sie mit kempen, ghene magh ene wol bereden mit kempen, alne hebbe he enc mit kempen to erst nicht ghegrot, unde nc schadet eme to sinen rechte nicht. Aldus mot men enen doden wol weren, ofte men ene bereden wil. Mit kempen mach sie cn man wol weren aldüs. Mit kempen nc mach auer he enen unbeschuldenen man an sinen rechte nicht bereden.",
       "text_original": {
-        "text": "Weret auer lie sie mit kempen, ghene magh ene wol bereden mit kempen, alne hebbe he enc mit kempen to erst nicht ghegrot, unde nc schadet eme to sinen rechte nicht. Aldus mot men enen doden wol weren, ofte men ene bereden wil. Mit kempen mach sie cn man wol weren aldüs. Mit kempen nc mach auer he enen unbeschuldenen man an sinen rechte nicht bereden.",
-        "provenienz": "quelle"
+        "text": "Weret auer he sic mit kempen, ghene magh ene wol bereden mit kempen, alne hebbe he ene mit kempen to erst nicht ghegrot, unde ne schadet eme to sinen rechte nicht. Aldus mot men enen doden wol weren, ofte men ene bereden wil. Mit kempen mach sic en man wol weren aldüs. Mit kempen ne mach auer he enen unbeschuldenen man an sinen rechte nicht bereden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Weret auer lie sie mit kempen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Weret auer he sic mit kempen",
+          "beleg_druck": "Druckbild Lübben S. 27"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hebbe he enc mit kempen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hebbe he ene mit kempen",
+          "beleg_druck": "Druckbild Lübben S. 27"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "unde nc schadet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde ne schadet",
+          "beleg_druck": "Druckbild Lübben S. 27"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mach sie cn man",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mach sic en man",
+          "beleg_druck": "Druckbild Lübben S. 27"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Mit kempen nc mach",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Mit kempen ne mach",
+          "beleg_druck": "Druckbild Lübben S. 27"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Verteidigt er sich aber mit Kämpen, so darf ihn der Gegner ebenfalls mit Kämpen überführen, auch wenn er ihn zuerst nicht mit Kämpen gefordert hat, und das schadet ihm an seinem Recht nicht. Auf diese Weise darf man auch einen Toten verteidigen, wenn man ihn überführen will. Mit Kämpen darf sich jemand in dieser Weise verteidigen; einen unbescholtenen Mann kann er mit Kämpen aber nicht an seinem Recht überführen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-48-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Verteidigt sich jemand mit Kämpen, darf ihn der Gegner ebenfalls mit Kämpen überführen, auch wenn er ihn zuerst nicht so gefordert hat.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "einen, der sich mit Kämpen verteidigt, ebenfalls mit Kämpen überführen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Weret auer he sic mit kempen, ghene magh ene wol bereden mit kempen",
+          "beleg": "lr-i-48 § 3",
+          "begriffe": [
+            "begriff:zweikampf"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-48-s3-r2",
+          "typ": "Rechtssatz",
+          "satz": "Mit Kämpen kann man einen unbescholtenen Mann aber nicht an seinem Recht überführen.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "einen unbescholtenen Mann mit Kämpen an seinem Recht überführen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Mit kempen ne mach auer he enen unbeschuldenen man an sinen rechte nicht bereden",
+          "beleg": "lr-i-48 § 3",
+          "begriffe": [
+            "begriff:zweikampf"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }
