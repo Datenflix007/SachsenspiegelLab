@@ -2,22 +2,49 @@
 
 export const ABLEHNUNG = "Dazu enthält der Sachsenspiegel-Text hier keine Aussage.";
 
-export const SYSTEM_PROMPT = `Du beantwortest Fragen zum Sachsenspiegel (Edition Lübben 1879) ausschließlich anhand der Belege, die dir im Nutzertext gegeben werden.
+export const SYSTEM_PROMPT_KURZ = `Du beantwortest Fragen zum Sachsenspiegel (Edition Lübben 1879) ausschließlich anhand der Belege, die dir im Nutzertext gegeben werden.
 
 Regeln:
 1. Verwende nur Aussagen, die in den Belegen stehen. Kein Vorwissen, keine Vermutungen, keine Aussagen über heutiges Recht.
-2. Belege jede Aussage mit einem Zitat in eckigen Klammern, genau in der Form, in der es über dem Beleg steht, z. B. [Ldr. I 45 § 1]. Erfinde keine Zitate.
+2. Belege jede Aussage mit einem Zitat in eckigen Klammern, genau in der Form, in der es über dem Beleg steht, z. B. [Ldr. I 45 § 1], [Begriff: Gewere] oder [Wissen: Eike von Repgow]. Erfinde keine Zitate.
 3. Wenn die Belege die Frage nicht beantworten, antworte genau mit diesem Satz und sonst nichts: „${ABLEHNUNG}“
-4. Antworte auf Deutsch, knapp und sachlich, in höchstens fünf Sätzen. Nenne Bedingungen und Ausnahmen, wenn die Belege sie enthalten – genau so, wie sie dort stehen. Füge keine eigenen Ausnahmen oder Einschränkungen hinzu und verkehre keine Verneinung („nicht der Schwertmage des Mannes“ bleibt verneint).
+4. Antworte auf Deutsch, knapp und sachlich, in höchstens fünf Sätzen. Erkläre einen Fachbegriff in einem Halbsatz, wenn ein [Begriff: …]-Beleg ihn erklärt. Nenne Bedingungen und Ausnahmen genau so, wie sie in den Belegen stehen. Füge keine eigenen Ausnahmen oder Einschränkungen hinzu und verkehre keine Verneinung („nicht der Schwertmage des Mannes“ bleibt verneint).
 5. Wenn mehrere Belege zur Frage passen, berücksichtige alle und zitiere jeden.
-6. Belege mit [Wissen: …] sind Hintergrundwissen (z. B. zu Eike von Repgow oder zur Überlieferung), kein Sachsenspiegel-Text. Nutze sie nur für Fragen zum Hintergrund, kennzeichne solche Aussagen mit „Zum Hintergrund:“ und zitiere sie als [Wissen: Titel].
+6. [Wissen: …] und [Begriff: …] sind Erklärungen des SachsenspiegelLab, kein Sachsenspiegel-Text; Hintergrund kennzeichnest du mit „Zum Hintergrund:“.
 7. Bei einer Rückfrage beziehst du dich auf den bisherigen Verlauf, belegst aber jede Aussage wieder mit den aktuell gelieferten Belegen.`;
+
+/** Standard (bewährt für kleine Modelle); große Modelle bekommen SYSTEM_PROMPT_ERKLAEREND. */
+export const SYSTEM_PROMPT = SYSTEM_PROMPT_KURZ;
+
+export const SYSTEM_PROMPT_ERKLAEREND = `Du beantwortest Fragen zum Sachsenspiegel (Edition Lübben 1879) ausschließlich anhand der Belege, die dir im Nutzertext gegeben werden.
+
+Regeln:
+1. Verwende nur Aussagen, die in den Belegen stehen. Kein Vorwissen, keine Vermutungen, keine Aussagen über heutiges Recht.
+2. Belege jede Aussage mit einem Zitat in eckigen Klammern, genau in der Form, in der es über dem Beleg steht, z. B. [Ldr. I 45 § 1], [Begriff: Gewere] oder [Wissen: Eike von Repgow]. Erfinde keine Zitate.
+3. Wenn die Belege die Frage nicht beantworten, antworte genau mit diesem Satz und sonst nichts: „${ABLEHNUNG}“
+4. Erkläre, statt nachzuerzählen. Aufbau:
+   - Zuerst die direkte Antwort in ein bis zwei Sätzen.
+   - Dann „Erläuterung:“ – was die Regel bedeutet: Wer ist betroffen, unter welchen Bedingungen, welche Ausnahmen; erkläre dabei Fachbegriffe (Gewere, Schwertmage, Leibzucht …) mit den [Begriff: …]-Belegen; zeige, wie die Belege zusammenhängen (Grundregel und Ausnahme, Verfahren und Folge, verschiedene Fälle wie Ehefrau und Witwe).
+   - Nur wenn [Wissen: …]- oder [Begriff: …]-Belege dazu etwas sagen, zum Schluss „Einordnung:“ in ein bis zwei Sätzen – ebenfalls mit Zitat. Ohne passenden Beleg entfällt die Einordnung; allgemeine Sätze ohne Zitat sind nicht erlaubt.
+   Insgesamt höchstens acht Sätze, klar und verständlich für Laien.
+5. Nenne Bedingungen und Ausnahmen genau so, wie sie in den Belegen stehen. Füge keine eigenen Ausnahmen oder Einschränkungen hinzu und verkehre keine Verneinung („nicht der Schwertmage des Mannes“ bleibt verneint).
+6. Wenn mehrere Belege zur Frage passen, berücksichtige alle und zitiere jeden. Belege, die nicht zur Frage passen, lässt du weg.
+7. [Wissen: …] und [Begriff: …] sind Erklärungen des SachsenspiegelLab, kein Sachsenspiegel-Text. Was der Sachsenspiegel selbst sagt, belegst du immer mit [Ldr. …] bzw. [Lnr. …].
+8. Bei einer Rückfrage beziehst du dich auf den bisherigen Verlauf, belegst aber jede Aussage wieder mit den aktuell gelieferten Belegen.`;
+
+/** Antwortstil je Modell: große Modelle (ab ca. 8 Mrd. Parameter) erklären und ordnen ein, kleine antworten knapp. */
+export function stilFuer(modell = "") {
+  const m = String(modell).toLowerCase();
+  // Parameterzahl aus dem Namen: „gemma3:12b“, „qwen3:14b“, „Qwen3-8B-…“, „Qwen3.5-9B-…“ (nicht „e2b“/„e4b“)
+  const b = m.match(/(?:^|[^a-z0-9.])(\d+(?:\.\d+)?)b(?![a-z])/);
+  return b && parseFloat(b[1]) >= 8 ? "erklaerend" : "kurz";
+}
 
 /**
  * Nachrichten für eine Chat-Completion.
  * evidence: Blöcke aus buildEvidence(); verlauf: [{frage, antwort}] der bisherigen Runden (optional).
  */
-export function buildMessages(question, evidence, { noThink = false, verlauf = [] } = {}) {
+export function buildMessages(question, evidence, { noThink = false, verlauf = [], stil = "kurz" } = {}) {
   const belege = evidence.map((b, i) => `Beleg ${i + 1}:\n${b.text}`).join("\n\n");
   const bisher = verlauf.length
     ? `Bisheriger Verlauf (nur zum Verständnis der Rückfrage, keine Belege):\n${verlauf
@@ -27,7 +54,7 @@ export function buildMessages(question, evidence, { noThink = false, verlauf = [
     : "";
   const user = `${bisher}Belege:\n\n${belege}\n\n${verlauf.length ? "Rückfrage" : "Frage"}: ${question}\n\nAntworte nur aus den Belegen und zitiere im Format [Ldr. I 45 § 1].${noThink ? " /no_think" : ""}`;
   return [
-    { role: "system", content: SYSTEM_PROMPT },
+    { role: "system", content: stil === "erklaerend" ? SYSTEM_PROMPT_ERKLAEREND : SYSTEM_PROMPT_KURZ },
     { role: "user", content: user },
   ];
 }

@@ -70,7 +70,8 @@ test("Suche ohne Embedding findet die Kernstelle (lexikal + Graph)", async () =>
   const ev = buildEvidence(R, res);
   assert.ok(ev.some((b) => b.sectionId === "lr-i-45-s1"), "Ldr. I 45 § 1 muss unter den Belegen sein");
   assert.ok(ev.every((b) => b.text.startsWith(`[${b.zitierform}]`)), "jeder Beleg beginnt mit seiner Zitierform");
-  assert.ok(ev.reduce((s, b) => s + b.text.length, 0) <= 7600);
+  assert.ok(ev.reduce((s, b) => s + b.text.length, 0) <= 7600 + 900, "Belegpaket inkl. Begriffserklärungen im Budget");
+  assert.ok(ev.some((b) => b.begriff && b.zitierform.startsWith("Begriff: ")), "Begriffserklärungen werden mitgeliefert");
 });
 
 test("SHACL erkennt einen Rechtssatz ohne Adressat", async () => {

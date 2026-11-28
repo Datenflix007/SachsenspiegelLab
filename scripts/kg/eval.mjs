@@ -19,7 +19,7 @@ import { readFile, writeFile, mkdir } from "node:fs/promises";
 import * as yaml from "js-yaml";
 import { p } from "./lib.mjs";
 import { createRetriever, search, buildEvidence, dequantize } from "../../js/kg/retrieve.js";
-import { buildMessages, cleanAnswer, ABLEHNUNG } from "../../js/kg/prompt.js";
+import { buildMessages, cleanAnswer, ABLEHNUNG, stilFuer } from "../../js/kg/prompt.js";
 import { pruefeZitate, splitSectionId } from "../../js/kg/cite.js";
 
 const arg = (name) => {
@@ -50,7 +50,7 @@ async function ask(messages) {
   const res = await fetch(`${OLLAMA}/api/chat`, {
     method: "POST",
     headers: { "content-type": "application/json" },
-    body: JSON.stringify({ model: LLM, messages, stream: false, think: false, options: { temperature: 0.1, top_p: 0.9, num_predict: 400, num_ctx: 4096 } }),
+    body: JSON.stringify({ model: LLM, messages, stream: false, think: false, options: { temperature: 0.1, top_p: 0.9, num_predict: 700, num_ctx: 8192 } }),
   });
   if (!res.ok) throw new Error(`Ollama: HTTP ${res.status} ${await res.text()}`);
   const j = await res.json();
@@ -61,7 +61,7 @@ const rows = [];
 for (const cq of cqs) {
   const res = search(R, cq.frage, await qvec(cq.frage));
   const evidence = buildEvidence(R, res);
-  const articles = evidence.filter((b) => !b.wissen).map((b) => splitSectionId(b.sectionId).articleId);
+  const articles = evidence.filter((b) => !b.wissen && !b.begriff).map((b) => splitSectionId(b.sectionId).articleId);
   const want = cq.erwartet || [];
   const firstRank = want.length ? Math.min(...want.map((a) => articles.indexOf(a)).filter((x) => x >= 0)) : null;
   const row = {
@@ -75,8 +75,8 @@ for (const cq of cqs) {
     ersterTrefferRang: Number.isFinite(firstRank) ? firstRank + 1 : null,
   };
   if (LLM) {
-    const { text, ms } = await ask(buildMessages(cq.frage, evidence));
-    const check = pruefeZitate(text, evidence.filter((b) => !b.wissen).map((b) => b.sectionId), { wissenTitel: evidence.filter((b) => b.wissen).map((b) => b.zitierform.replace(/^Wissen:\s*/, "")) });
+    const { text, ms } = await ask(buildMessages(cq.frage, evidence, { stil: arg("--stil") || stilFuer(LLM) }));
+    const check = pruefeZitate(text, evidence.filter((b) => !b.wissen && !b.begriff).map((b) => b.sectionId), { wissenTitel: evidence.filter((b) => b.wissen).map((b) => b.zitierform.replace(/^Wissen:\s*/, "")), begriffTitel: evidence.filter((b) => b.begriff).map((b) => b.zitierform.replace(/^Begriff:\s*/, "")) });
     const zitierteArtikel = [...new Set(check.gueltig.map((z) => z.parsed.articleId))];
     row.antwort = text;
     row.ms = ms;

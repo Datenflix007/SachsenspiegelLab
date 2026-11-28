@@ -2,7 +2,7 @@
 // beantwortet sie mit einem lokalen Sprachmodell (WebLLM, WebGPU). Alles läuft im Browser.
 
 import { createRetriever, search, buildEvidence, dequantize } from "./retrieve.js";
-import { buildMessages, cleanAnswer } from "./prompt.js";
+import { buildMessages, cleanAnswer, stilFuer } from "./prompt.js";
 import { pruefeZitate } from "./cite.js";
 
 // Fest gepinnte Versionen (müssen zu build/manifest.json bzw. zur geprüften Modellliste passen)
@@ -20,6 +20,8 @@ export const MODELS = [
   { id: "gemma-4-E2B-it-q4f16_1-MLC", label: "Gemma 4 E2B (empfohlen)", size: 2.8, vram: 3.4, f16: true, alt: "gemma-4-E2B-it-q4f32_1-MLC", note: "im Pilottest 30/30 Antworten korrekt zitiert, alle Negativfragen abgelehnt; gutes Deutsch" },
   { id: "Qwen3-4B-q4f16_1-MLC", label: "Qwen3 4B", size: 2.26, vram: 3.4, f16: true, alt: "Qwen3-4B-q4f32_1-MLC", thinking: true, note: "im Pilot nicht im Browser getestet; Denkmodus wird abgeschaltet" },
   { id: "Ministral-3-3B-Instruct-2512-BF16-q4f16_1-MLC", label: "Ministral 3 3B", size: 1.93, vram: 2.9, f16: true, alt: "Ministral-3-3B-Instruct-2512-BF16-q4f32_1-MLC", note: "kleiner; im Pilottest zitierte es in 5 von 30 Antworten außerhalb der Belege (verworfen)" },
+  { id: "Qwen3-8B-q4f16_1-MLC", label: "Qwen3 8B (groß, erklärt ausführlicher)", size: 4.61, vram: 5.7, f16: true, alt: "Qwen3-8B-q4f32_1-MLC", thinking: true, note: "für Grafikkarten ab ca. 8 GB; erklärt und ordnet ein (ausführlicher Antwortstil)" },
+  { id: "Qwen3.5-9B-q4f16_1-MLC", label: "Qwen3.5 9B (groß)", size: 5.04, vram: 6.4, f16: true, alt: "Qwen3.5-9B-q4f32_1-MLC", note: "für Grafikkarten ab ca. 8 GB; ausführlicher Antwortstil; im Browser noch nicht getestet" },
   { id: "Qwen3-1.7B-q4f16_1-MLC", label: "Qwen3 1.7B (leicht)", size: 0.97, vram: 2.0, f16: true, alt: "Qwen3-1.7B-q4f32_1-MLC", thinking: true, note: "für schwächere Grafikkarten; im Pilot nicht getestet, vermutlich ungenauer" },
 ];
 
@@ -182,7 +184,7 @@ export class QaEngine {
     const res = await fetch(`${this.ollama.host}/api/chat`, {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ model: this.ollama.model, messages, stream: true, think: false, options: { temperature: 0.1, top_p: 0.9, num_predict: 400, num_ctx: 4096 } }),
+      body: JSON.stringify({ model: this.ollama.model, messages, stream: true, think: false, options: { temperature: 0.1, top_p: 0.9, num_predict: 700, num_ctx: 8192 } }),
     });
     if (!res.ok || !res.body) throw new Error(`Ollama: HTTP ${res.status}`);
     const reader = res.body.getReader();
@@ -212,21 +214,21 @@ export class QaEngine {
 
   /** Antwort erzeugen; onToken erhält den bisherigen Text. */
   async answer(question, evidence, onToken, { verlauf = [] } = {}) {
-    const check = (text) => pruefeZitate(text, evidence.filter((b) => !b.wissen).map((b) => b.sectionId), { wissenTitel: evidence.filter((b) => b.wissen).map((b) => b.zitierform.replace(/^Wissen:\s*/, "")) });
+    const check = (text) => pruefeZitate(text, evidence.filter((b) => !b.wissen && !b.begriff).map((b) => b.sectionId), { wissenTitel: evidence.filter((b) => b.wissen).map((b) => b.zitierform.replace(/^Wissen:\s*/, "")), begriffTitel: evidence.filter((b) => b.begriff).map((b) => b.zitierform.replace(/^Begriff:\s*/, "")) });
     if (this.ollama && !this.llm) {
       const t0 = performance.now();
-      const clean = cleanAnswer(await this.answerOllama(buildMessages(question, evidence, { verlauf }), onToken));
+      const clean = cleanAnswer(await this.answerOllama(buildMessages(question, evidence, { verlauf, stil: stilFuer(this.ollama.model) }), onToken));
       return { text: clean, ms: Math.round(performance.now() - t0), check: check(clean) };
     }
     if (!this.llm) throw new Error("Kein Sprachmodell geladen.");
     const m = MODELS.find((x) => x.id === this.modelId || x.alt === this.modelId);
-    const messages = buildMessages(question, evidence, { noThink: !!m?.thinking, verlauf });
+    const messages = buildMessages(question, evidence, { noThink: !!m?.thinking, verlauf, stil: stilFuer(this.modelId) });
     const t0 = performance.now();
     const stream = await this.llm.chat.completions.create({
       messages,
       temperature: 0.1,
       top_p: 0.9,
-      max_tokens: 400,
+      max_tokens: 700,
       stream: true,
       ...(m?.thinking ? { extra_body: { enable_thinking: false } } : {}),
     });

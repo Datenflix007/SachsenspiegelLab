@@ -331,7 +331,7 @@ export function renderAsk(ctx) {
         <div class="chat-a">
           ${r.pending ? `<div class="ask-answer__text is-streaming" data-stream>${r.streamText ? formatAnswer(r.streamText, null) : `<p class="meta-source">${esc(r.pending)}</p>`}</div>` : answer}
           ${conceptLine(r)}
-          ${r.belege?.length ? `<details class="chat-ev" ${latest ? "open" : ""}><summary>Belege (${r.belege.length})</summary>${evidenceHtml(r)}</details>` : ""}
+          ${r.belege?.length ? `<details class="chat-ev" ${latest ? "open" : ""}><summary>Belege (${r.belege.filter((b) => !b.begriff).length}${r.belege.some((b) => b.begriff) ? ` + ${r.belege.filter((b) => b.begriff).length} Begriffe` : ""})</summary>${evidenceHtml(r)}</details>` : ""}
           ${r.pending ? "" : feedbackHtml(r)}
         </div>
       </article>`;
@@ -377,7 +377,7 @@ export function renderAsk(ctx) {
           konzepte: res.concepts,
           modalitaet: res.modality,
           semantisch: res.dense,
-          belege: res.evidence.map((b) => ({ sectionId: b.sectionId, zitierform: b.zitierform, via: b.via, wissen: !!b.wissen })),
+          belege: res.evidence.map((b) => ({ sectionId: b.sectionId, zitierform: b.zitierform, via: b.via, wissen: !!b.wissen, begriff: !!b.begriff })),
         });
         if (engine.ready) {
           r.pending = "Antwort wird erzeugt …";
@@ -505,6 +505,11 @@ function formatAnswer(text, r) {
     inner
       .split(/\s*;\s*/)
       .map((part) => {
+        const bg = part.match(/^Begriff:\s*(.+)$/i);
+        if (bg && ok.has(part)) {
+          const c = engine.R?.concepts.find((x) => x.label.toLowerCase() === bg[1].trim().toLowerCase());
+          return `<a class="cite cite--begriff" href="#graph/${encodeURIComponent(c?.id || "")}" title="Begriffserklärung (KI-Entwurf)">[${part}]</a>`;
+        }
         const w = part.match(/^Wissen:\s*(.+)$/i);
         if (w && ok.has(part)) return `<a class="cite cite--wissen" href="https://github.com/Datenflix007/SachsenspiegelLab/blob/main/knowledge.md" target="_blank" rel="noopener" title="Hintergrundwissen aus knowledge.md">[${part}]</a>`;
         const z = part.match(/^(Ldr\.?\s?(?:Vorr\.?|(?:III|II|I)\s?\d+)|Lnr\.?\s?\d+)(?:,?\s?§\s?(\d+))?$/i);
@@ -593,7 +598,14 @@ function issueUrl(r, art, text, quelle) {
 }
 
 function evidenceHtml(r) {
-  return `<div class="ask-evidence">${r.belege
+  const begriffe = r.belege.filter((b) => b.begriff).map((b) => engine.R?.matcher.byId.get(b.sectionId)).filter(Boolean);
+  const begriffHtml = begriffe.length
+    ? `<div class="ask-ev ask-ev--begriffe card"><span class="eyebrow">Begriffe</span><dl>${begriffe
+        .map((c) => `<dt><a href="#graph/${encodeURIComponent(c.id)}">${esc(c.label)}</a></dt><dd>${esc(c.definition.text)}${c.formen_original?.length ? ` <i lang="nds">(${esc(c.formen_original.join(", "))})</i>` : ""}</dd>`)
+        .join("")}</dl><p class="meta-source">Begriffserklärungen des SachsenspiegelLab (KI-Entwurf), kein Sachsenspiegel-Text.</p></div>`
+    : "";
+  return `<div class="ask-evidence">${begriffHtml}${r.belege
+    .filter((b) => !b.begriff)
     .map((b) => {
       if (b.wissen) {
         const w = engine.R?.wissenIndex.get(b.sectionId);

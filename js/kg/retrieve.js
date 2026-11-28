@@ -259,8 +259,12 @@ export function search(R, question, qvec, { topSections = 5, expand = 3, maxWiss
 // ---------------- Belegpaket ----------------
 const MOD = { darf: "darf", muss: "muss", darf_nicht: "darf nicht / kann nicht", ist: "ist", wird: "wird" };
 
-/** Belegpaket für den Prompt; maxChars begrenzt die Länge (ca. 3,5 Zeichen je Token). */
-export function buildEvidence(R, result, { maxChars = 7600 } = {}) {
+/**
+ * Belegpaket für den Prompt; maxChars begrenzt die Länge (ca. 3,5 Zeichen je Token).
+ * begriffe: Definitionen der erkannten Konzepte und der Begriffe aus den besten Belegen anhängen (max. maxBegriffe),
+ * damit die Antwort Begriffe erklären kann – zitiert als [Begriff: …].
+ */
+export function buildEvidence(R, result, { maxChars = 7600, begriffe = true, maxBegriffe = 4 } = {}) {
   const blocks = [];
   let used = 0;
   for (const s of result.sections) {
@@ -287,6 +291,23 @@ ${w.text}`;
     if (used + block.length > maxChars && blocks.length) break;
     used += block.length;
     blocks.push({ sectionId: p.id, zitierform: p.zitierform, via: s.via, text: block });
+  }
+  if (begriffe) {
+    const ids = [];
+    const add = (id) => id && !ids.includes(id) && R.matcher.byId.get(id)?.definition?.text && ids.push(id);
+    (result.concepts || []).forEach(add);
+    for (const b of blocks.filter((x) => !x.wissen).slice(0, 2)) {
+      const hit = R.sectionIndex.get(b.sectionId);
+      for (const r of hit?.paragraph.rechtssaetze || []) (r.begriffe || []).forEach(add);
+    }
+    for (const id of ids.filter((x) => x !== "rolle:person").slice(0, maxBegriffe)) {
+      const c = R.matcher.byId.get(id);
+      const block = `[Begriff: ${c.label}] – Begriffserklärung des SachsenspiegelLab (${c.provenienz === "geprüft" ? "geprüft" : "KI-Entwurf"}), KEIN Sachsenspiegel-Text
+${c.definition.text}${c.formen_original?.length ? ` Im Text: ${c.formen_original.join(", ")}.` : ""}`;
+      if (used + block.length > maxChars + 900) break;
+      used += block.length;
+      blocks.push({ sectionId: c.id, zitierform: `Begriff: ${c.label}`, via: "begriff", begriff: true, text: block });
+    }
   }
   return blocks;
 }
