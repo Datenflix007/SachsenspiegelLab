@@ -58,6 +58,15 @@ async function main() {
     Object.assign(content, (await readJson(`data/content/${f}`)).articles);
   }
 
+  // Wissensgraph-Artikel (data/articles/*.jsonld) sind für ihre §§ die Quelle der Wahrheit:
+  // Originaltext (am Druck gegengelesen) und Übersetzung kommen von dort.
+  const kgSections = new Map();
+  for (const f of await readdir(p("data/articles")).catch(() => [])) {
+    if (!f.endsWith(".jsonld")) continue;
+    const doc = await readJson(`data/articles/${f}`);
+    for (const par of doc.paragraphen) kgSections.set(`${doc.id}#${par.nr}`, par);
+  }
+
   const pageByNumber = new Map(manuscript.pages.map((pg) => [pg.pageNumber, pg]));
   const pageRef = (n, extra = {}) => {
     const pg = pageByNumber.get(n);
@@ -196,10 +205,20 @@ async function main() {
       continue;
     }
     const manual = pageMap.sections[key];
-    const layout = textLayout.get(key) || [];
+    let layout = textLayout.get(key) || [];
+    // Wissensgraph-Text: Zeilen-Zuordnung bleibt auf dem bisherigen Text berechnet (damit sich die
+    // Schätzung der übrigen §§ nicht verschiebt) und wird auf die neue Textlänge umskaliert.
+    const kgPar = kgSections.get(key);
+    if (kgPar) {
+      const neu = kgPar.text_original.text;
+      const k = neu.length / Math.max(s.text.length, 1);
+      layout = layout.map((r) => ({ ...r, from: Math.round(r.from * k), to: Math.min(neu.length, Math.round(r.to * k)) }));
+      s.text = neu;
+      s.ocr = kgPar.ocr_hinweise.some((h) => h.art === "korrigiert") ? "corrected" : "cleaned";
+    }
     const layoutPages = [...new Set(layout.map((r) => r.pageNumber))];
     const pages = manual ? manual.pages : layoutPages.length ? layoutPages : estimates.get(key) || [];
-    const translation = content[s.articleId]?.sections?.[String(s.section)] ?? "";
+    const translation = kgPar?.uebersetzung_frei.text ?? content[s.articleId]?.sections?.[String(s.section)] ?? "";
     if (!translation) log.push(`Keine Übertragung: ${key}`);
     const first = pageByNumber.get(pages[0]);
     const t = {
