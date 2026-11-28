@@ -659,6 +659,7 @@ export async function openEditor({ data, articleId, page, status }) {
       );
       status = { ...status, branch: r.branch, geschuetzt: false };
       renderPanel();
+      out.lastElementChild?.scrollIntoView({ block: "nearest" });
     } catch (e) {
       out.insertAdjacentHTML("beforeend", `<p class="notice notice--warn">Commit fehlgeschlagen: ${esc(e.message)}</p>`);
     }
