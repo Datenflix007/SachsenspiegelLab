@@ -67,6 +67,29 @@ async function main() {
     for (const par of doc.paragraphen) kgSections.set(`${doc.id}#${par.nr}`, par);
   }
 
+  // Kuration der Handschriften-Markierungen (data/kuration/<artikel>.json, W3C Web Annotation).
+  // Kuratierte Paragraphen ersetzen die automatischen Markierungen; diese bleiben im Build unverändert.
+  const kuration = new Map(); // sectionId → { status, marks, seiten }
+  const lineRegionsAll = (await readJson("data/line-regions.json", { pages: {} })).pages;
+  for (const f of await readdir(p("data/kuration")).catch(() => [])) {
+    if (!f.endsWith(".json")) continue;
+    const file = await readJson(`data/kuration/${f}`);
+    for (const [sid, par] of Object.entries(file.paragraphen || {})) {
+      const items = (file.items || []).filter((a) => a.paragraph === sid);
+      const marks = items.map((a) => {
+        const [x, y, w, h] = a.target.selector.value.replace(/^xywh=(pixel:)?/, "").split(",").map(Number);
+        const W = a.bild?.width || lineRegionsAll[String(a.seite)]?.width || 1000;
+        const H = a.bild?.height || lineRegionsAll[String(a.seite)]?.height || 1400;
+        return { page: a.seite, satz: a.satz ?? null, rect: [x / W, y / H, w / W, h / H].map((v) => +v.toFixed(5)), provenienz: a.provenienz };
+      });
+      kuration.set(sid, {
+        status: par.kuratiert ? (marks.length && marks.every((m) => m.provenienz === "bestätigt") ? "bestätigt" : "kuratiert") : null,
+        marks: par.kuratiert ? marks : [],
+        seiten: par.seiten || null,
+      });
+    }
+  }
+
   const pageByNumber = new Map(manuscript.pages.map((pg) => [pg.pageNumber, pg]));
   const pageRef = (n, extra = {}) => {
     const pg = pageByNumber.get(n);
@@ -217,7 +240,8 @@ async function main() {
       s.ocr = kgPar.ocr_hinweise.some((h) => h.art === "korrigiert") ? "corrected" : "cleaned";
     }
     const layoutPages = [...new Set(layout.map((r) => r.pageNumber))];
-    const pages = manual ? manual.pages : layoutPages.length ? layoutPages : estimates.get(key) || [];
+    const kur = kuration.get(sectionId);
+    const pages = kur?.seiten ? kur.seiten.werte : manual ? manual.pages : layoutPages.length ? layoutPages : estimates.get(key) || [];
     const translation = kgPar?.uebersetzung_frei.text ?? content[s.articleId]?.sections?.[String(s.section)] ?? "";
     if (!translation) log.push(`Keine Übertragung: ${key}`);
     const first = pageByNumber.get(pages[0]);
@@ -228,7 +252,7 @@ async function main() {
       pageNumber: pages[0] ?? null,
       pages,
       canvasId: first?.canvasId ?? null,
-      pageMapping: manual ? manual.checkedBy : layoutPages.length ? "estimate-lines" : "estimate-text-length",
+      pageMapping: kur?.seiten ? kur.seiten.status : manual ? manual.checkedBy : layoutPages.length ? "estimate-lines" : "estimate-text-length",
       plainText: s.text,
       translation,
       status: "draft",
@@ -238,6 +262,8 @@ async function main() {
       sourceNote: SOURCE_NOTE,
       // Zeilen der Dresdner Hs., auf die der Text (geschätzt) fällt; from/to = Zeichenbereich in plainText
       textRegions: layout,
+      // manuell kuratierte Markierungen (Vorrang vor den aus textRegions geschätzten)
+      ...(kur?.status ? { curation: { status: kur.status, marks: kur.marks } } : {}),
     };
     transcriptions.push(t);
     if (!sectionsByArticle.has(s.articleId)) sectionsByArticle.set(s.articleId, []);
@@ -271,7 +297,7 @@ async function main() {
       sectionCount: secs.length,
       pages: pageNums.map((n) =>
         pageRef(n, {
-          mappingStatus: "unverified",
+          mappingStatus: secs.length && secs.every((t) => t.pageMapping === "bestätigt") ? "verified" : "unverified",
           method: checked ? secs[0].pageMapping : "estimate-text-length",
         })
       ),
@@ -285,25 +311,23 @@ async function main() {
   const counts = { verified: 0, draft: 0, missing: 0 };
   for (const a of articles) counts[a.status]++;
 
-  await writeFile(
-    p("data/articles.json"),
-    JSON.stringify(
-      {
-        generatedAt: new Date().toISOString(),
-        books: BOOKS.map(({ id, label, short, part, count, released }) => ({ id, label, short, part, count, released })),
-        counts,
-        articles,
-      },
-      null,
-      1
-    ),
-    "utf8"
-  );
-  await writeFile(
-    p("data/transcriptions.json"),
-    JSON.stringify({ generatedAt: new Date().toISOString(), transcriptions }, null, 1),
-    "utf8"
-  );
+  // Nur schreiben, wenn sich inhaltlich etwas ändert (sonst bliebe nur ein neuer Zeitstempel als Diff)
+  const writeIfChanged = async (file, body) => {
+    const prev = await readJson(file, null);
+    if (prev) {
+      const { generatedAt: _a, ...oldRest } = prev;
+      if (JSON.stringify(oldRest) === JSON.stringify(body)) return false;
+    }
+    await writeFile(p(file), JSON.stringify({ generatedAt: new Date().toISOString(), ...body }, null, 1), "utf8");
+    return true;
+  };
+  const w1 = await writeIfChanged("data/articles.json", {
+    books: BOOKS.map(({ id, label, short, part, count, released }) => ({ id, label, short, part, count, released })),
+    counts,
+    articles,
+  });
+  const w2 = await writeIfChanged("data/transcriptions.json", { transcriptions });
+  if (!w1 && !w2) console.log("unverändert: data/articles.json, data/transcriptions.json");
   console.log(`Artikel: ${articles.length} – verified ${counts.verified}, draft ${counts.draft}, missing ${counts.missing}`);
   console.log(`Abschnitte: ${transcriptions.length}`);
   if (log.length) console.log("\nHinweise:\n" + log.join("\n"));

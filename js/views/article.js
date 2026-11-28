@@ -7,6 +7,7 @@ import { altText } from "../components/viewer.js";
 import { pageLabel } from "../data.js";
 import { makeMatcher, highlightAll } from "../search.js";
 import { alignSentences, sectionLines, cropHtml, paintCropMarks } from "../components/crop.js";
+import { kurationStatus, modeOn, setMode } from "../curate/gate.js";
 
 /** Editionstext mit Satz-Spans (Bereiche aus der Satzzuordnung), Lücken bleiben schlichter Text. */
 function origWithSentences(text, items, fmt) {
@@ -29,6 +30,9 @@ const METHOD_LABEL = {
   "claude-visual-estimate": "am Bild abgeglichen/geschätzt (Claude), noch nicht bestätigt",
   "manifest-structure": "aus der Gliederung des IIIF-Manifests",
   "estimate-text-length": "geschätzt nach Textmenge – unverifiziert",
+  "estimate-lines": "nach erkannten Zeilen geschätzt – unverifiziert",
+  kuratiert: "manuell kuratiert",
+  "bestätigt": "manuell bestätigt",
 };
 
 export function renderArticle(ctx, id, params) {
@@ -87,6 +91,7 @@ export function renderArticle(ctx, id, params) {
   const tools = html`<div class="art-tools">
     ${pagesHtml}
     ${method ? html`<span class="meta-source" style="margin:0">Seitenzuordnung: ${METHOD_LABEL[method] || method}</span>` : ""}
+    <span class="kur-slot" data-kur-slot></span>
   </div>`;
 
   const tabs = html`<div class="mobile-tabs" role="tablist" aria-label="Spalten">
@@ -128,7 +133,9 @@ export function renderArticle(ctx, id, params) {
                 </div>
                 ${crops
                   ? html`<div class="ms-crops">${raw(crops)}</div>
-                      <p class="crop-note">Ausschnitt der Dresdner Bilderhandschrift · Abschnitt eingegrenzt, ${align.exact ? "Sätze nach Satzgrenzen zugeordnet" : "Satzmarkierung anteilig geschätzt"} – unverifiziert</p>
+                      <p class="crop-note">Ausschnitt der Dresdner Bilderhandschrift · ${byPage.curated
+                        ? html`Markierungen <span class="badge badge--verified">${byPage.curated === "bestätigt" ? "bestätigt" : "manuell kuratiert"}</span>`
+                        : html`Abschnitt eingegrenzt, ${align.exact ? "Sätze nach Satzgrenzen zugeordnet" : "Satzmarkierung anteilig geschätzt"} – unverifiziert`}</p>
                       <details class="src-details"${matcher ? " open" : ""}>
                         <summary>Editionstext (Lübben 1879)</summary>
                         <div class="src-text" lang="nds">${srcHtml}</div>
@@ -192,6 +199,45 @@ export function renderArticle(ctx, id, params) {
     const reader = $(".reader", root);
     $("h1", root)?.setAttribute("id", "artTitle");
 
+    // Kurationsmodus (nur lokal mit scripts/dev-server.mjs; auf GitHub Pages nie aktiv)
+    kurationStatus().then((st) => {
+      if (!st || !root.contains(reader)) return;
+      if (params.get("kuration") === "1") setMode(true);
+      const slot = $("[data-kur-slot]", root);
+      const open = async (page) => {
+        const { openEditor } = await import("../curate/editor.js");
+        const { dialog } = await openEditor({ data, articleId: a.id, page, status: st });
+        dialog.addEventListener("close", () => dialog.dataset.saved === "1" && location.reload());
+      };
+      const apply = () => {
+        const on = modeOn();
+        reader.classList.toggle("is-kuration", on);
+        slot.innerHTML = `<button type="button" class="btn btn--small ${on ? "btn--primary" : ""}" data-kur-toggle aria-pressed="${on}" title="Markierungen und Seitenzuordnung lokal korrigieren">✎ Kurieren</button>${
+          on ? ` <button type="button" class="btn btn--small" data-kur-open>Editor öffnen</button>` : ""
+        }`;
+        $$(".ms-crop", root).forEach((fig) => {
+          const old = fig.querySelector(".kur-open");
+          if (old) old.outerHTML = "";
+          if (on) fig.insertAdjacentHTML("beforeend", `<button type="button" class="kur-open" data-kur-page="${fig.dataset.page}">✎ Markierungen bearbeiten</button>`);
+        });
+      };
+      apply();
+      root.addEventListener(
+        "click",
+        (e) => {
+          if (e.target.closest("[data-kur-toggle]")) {
+            setMode(!modeOn());
+            apply();
+          } else if (e.target.closest("[data-kur-open]")) open(sections.find((t) => t.pageNumber)?.pageNumber || a.pages[0]?.pageNumber);
+          else if (e.target.closest(".kur-open")) {
+            e.stopPropagation();
+            open(Number(e.target.closest(".kur-open").dataset.kurPage));
+          }
+        },
+        true
+      );
+    });
+
     // Verzeichnis: aktuellen Eintrag sichtbar machen, Filter, Mobil-Schublade
     const cur = $(`[data-toc-id="${a.id}"]`, root);
     cur?.scrollIntoView({ block: "center" });
@@ -232,7 +278,7 @@ export function renderArticle(ctx, id, params) {
       const info = rowInfo.get(row.dataset.sid);
       if (!info) return;
       const it = i == null ? null : info.align.items[i];
-      paintCropMarks(row, info.byPage, it ? it.o : null);
+      paintCropMarks(row, info.byPage, it ? it.o : null, it ? i : null);
       $$(".sent", row).forEach((s) => s.classList.toggle("is-on", !!it && Number(s.dataset.sent) === i));
       $$(".osent", row).forEach((s) => s.classList.toggle("is-on", !!it && Number(s.dataset.osent) === i));
       $$(".sent", row).forEach((s) => s.classList.toggle("is-pinned", !!pinned && pinned.sid === row.dataset.sid && Number(s.dataset.sent) === pinned.i));

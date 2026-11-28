@@ -541,3 +541,61 @@ dialog.modal .row { display: flex; gap: 8px; justify-content: flex-end; flex-wra
 .btn[hidden], .chip[hidden], .kg-rs[hidden] { display: none !important; }
 .ask-ollama { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--line); }
 .ask-ollama .field { width: auto; }
+
+/* =========================================================
+   Kurationsmodus (nur lokal mit scripts/dev-server.mjs)
+   ========================================================= */
+.kur-slot { display: inline-flex; gap: 6px; align-items: center; }
+.kur-open { position: absolute; left: 8px; bottom: 8px; z-index: 3; border: 0; border-radius: 999px; padding: 4px 10px;
+  font: 600 .78rem var(--font-ui); background: var(--accent-2); color: #fff; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,.35); }
+.reader.is-kuration .ms-crop { outline: 2px dashed var(--accent-2); outline-offset: 2px; }
+.sec-row .sent.is-kur, .sec-row .osent.is-kur { background: rgba(167, 139, 250, .35); border-radius: 3px; }
+
+.kur-dialog { width: min(1600px, 98vw); height: 94vh; max-width: none; max-height: none; padding: 0; border: 1px solid var(--line-strong);
+  border-radius: var(--radius); background: var(--surface); color: var(--text); }
+.kur-dialog::backdrop { background: rgba(3, 6, 12, .7); }
+.kur { display: grid; grid-template-columns: 1fr 440px; height: 100%; }
+.kur-stagewrap { position: relative; background: #1b1610; overflow: hidden; }
+.kur-stage { width: 100%; height: 100%; display: block; cursor: grab; outline: none; touch-action: none; }
+.kur-stage.is-draw { cursor: crosshair; }
+.kur-mark { fill: color-mix(in srgb, var(--c) 18%, transparent); stroke: var(--c); stroke-width: 2; vector-effect: non-scaling-stroke; cursor: move; }
+.kur-mark.prov-kuratiert { stroke-width: 2.5; }
+.kur-mark.prov-bestätigt { stroke-width: 3; fill: color-mix(in srgb, var(--c) 28%, transparent); }
+.kur-mark.is-hl { fill: rgba(250, 204, 21, .45); stroke: #eab308; }
+.kur-mark.is-sel { stroke: #fff; stroke-width: 3; fill: color-mix(in srgb, var(--c) 35%, transparent); }
+.kur-old { fill: none; stroke: #f87171; stroke-width: 1.6; stroke-dasharray: 6 4; vector-effect: non-scaling-stroke; pointer-events: none; }
+.kur-handle { fill: #fff; stroke: #111; stroke-width: 1; vector-effect: non-scaling-stroke; }
+.kur-handle.h-nw, .kur-handle.h-se { cursor: nwse-resize; } .kur-handle.h-ne, .kur-handle.h-sw { cursor: nesw-resize; }
+.kur-handle.h-n, .kur-handle.h-s { cursor: ns-resize; } .kur-handle.h-e, .kur-handle.h-w { cursor: ew-resize; }
+.kur-draft { fill: rgba(167, 139, 250, .25); stroke: var(--accent-2); stroke-dasharray: 4 3; vector-effect: non-scaling-stroke; }
+.kur-draft[visible="false"] { display: none; }
+.kur-zoom { position: absolute; top: 10px; left: 10px; display: grid; gap: 4px; }
+.kur-zoom button { width: 32px; height: 32px; border-radius: 8px; border: 1px solid var(--line-strong); background: var(--surface-2); color: var(--text); font-size: 1rem; cursor: pointer; }
+.kur-help { position: absolute; left: 10px; right: 10px; bottom: 6px; margin: 0; font-size: .72rem; color: #e7dcc4; text-shadow: 0 1px 2px #000; pointer-events: none; }
+.kur-panel { overflow: auto; padding: 14px 16px; border-left: 1px solid var(--line); display: grid; gap: 12px; align-content: start; font-size: .9rem; }
+.kur-head { display: flex; justify-content: space-between; gap: 10px; align-items: start; }
+.kur-head h2 { margin: 2px 0 0; font-size: 1.05rem; }
+.kur-status { margin: 0; font-size: .82rem; color: var(--text-2); }
+.kur-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.kur-row label, .kur-xywh label { display: grid; gap: 2px; font-size: .78rem; color: var(--text-2); }
+.kur-row select { max-width: 260px; }
+.kur-xywh { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.kur-xywh input { width: 100%; }
+.kur-tools { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.kur-tools button { padding: 4px 8px; border-radius: 8px; border: 1px solid var(--line-strong); background: var(--surface-2); color: var(--text); font-size: .8rem; cursor: pointer; }
+.kur-tools button.is-on { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.kur-tools button:disabled { opacity: .4; cursor: default; }
+.kur-toggle { font-size: .8rem; display: inline-flex; gap: 4px; align-items: center; margin-left: 4px; }
+.kur-sents ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; max-height: 300px; overflow: auto; }
+.kur-sent { padding: 6px 8px; border-radius: 8px; background: var(--surface-2); cursor: pointer; display: grid; gap: 2px; border: 1px solid transparent; }
+.kur-sent.is-hl { border-color: #eab308; background: rgba(250, 204, 21, .14); }
+.kur-sent__o { font-family: var(--font-source); color: var(--source-text); }
+.kur-sent__t { color: var(--text-2); font-size: .84rem; }
+.kur-sent__n { font-size: .72rem; color: var(--muted); }
+.kur-pg { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 6px; }
+.kur-pg input { width: 70px; }
+.kur-foot { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 8px; border-top: 1px solid var(--line); }
+.kur-difflist { margin: 6px 0; padding-left: 18px; display: grid; gap: 3px; font-size: .82rem; }
+.kur-difflist .d-chg::marker { color: var(--warn); } .kur-difflist .d-new::marker { color: var(--ok); } .kur-difflist .d-del::marker { color: var(--bad); }
+.kur-gitdiff { font-size: .76rem; background: var(--surface-3); padding: 6px 8px; border-radius: 6px; white-space: pre-wrap; }
+.kur-commit { color: var(--ok); font-weight: 600; }
