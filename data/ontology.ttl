@@ -1,0 +1,191 @@
+@prefix ssp:     <https://datenflix007.github.io/SachsenspiegelLab/ontology#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+
+# ---------------------------------------------------------------------------
+# SachsenspiegelLab – Ontologie
+# Textgrundlage: A. Lübben (Hg.), Der Sachsenspiegel … nach dem Oldenburger
+# Codex picturatus von 1336, Oldenburg 1879 (OCR). Zählung: Randzählung bei Lübben.
+# ---------------------------------------------------------------------------
+
+<https://datenflix007.github.io/SachsenspiegelLab/ontology>
+    a owl:Ontology ;
+    rdfs:label "SachsenspiegelLab-Ontologie"@de ;
+    dcterms:description "Artikel, Paragraphen und atomare Rechtssätze des Sachsenspiegels (Edition Lübben 1879) mit Rollen, Rechtsbegriffen und Provenienz je Feld."@de ;
+    owl:versionInfo "0.1.0" .
+
+# ---------------- Klassen ----------------
+
+ssp:Artikel a owl:Class ;
+    rdfs:label "Artikel"@de ;
+    rdfs:comment "Artikel nach der Randzählung der Edition Lübben (Homeyer-Zählung, wie Lübben sie druckt)."@de .
+
+ssp:Paragraph a owl:Class ;
+    rdfs:label "Paragraph"@de ;
+    rdfs:comment "Paragraph (§) eines Artikels; trägt den Editionstext."@de .
+
+ssp:Rechtssatz a owl:Class ;
+    rdfs:label "Rechtssatz"@de ;
+    rdfs:comment "Atomare Norm, abgeleitet aus genau einem Paragraphen und dort am Wortlaut verankert."@de .
+
+ssp:Konzept a owl:Class ;
+    rdfs:subClassOf skos:Concept ;
+    rdfs:label "Konzept"@de .
+
+ssp:Rolle a owl:Class ;
+    rdfs:subClassOf ssp:Konzept ;
+    rdfs:label "Rolle"@de ;
+    rdfs:comment "Soziale Gruppe oder Rolle (z. B. Witwe, Schwertmage, Richter)."@de .
+
+ssp:Rechtsbegriff a owl:Class ;
+    rdfs:subClassOf ssp:Konzept ;
+    rdfs:label "Rechtsbegriff"@de ;
+    rdfs:comment "Rechtsbegriff (z. B. Vormundschaft, Gewere, Leibzucht)."@de .
+
+ssp:Feld a owl:Class ;
+    rdfs:label "Feld mit Provenienz"@de ;
+    rdfs:comment "Textwert (rdf:value) mit Angabe seiner Herkunft (ssp:provenienz)."@de .
+
+ssp:OcrHinweis a owl:Class ;
+    rdfs:label "OCR-Hinweis"@de ;
+    rdfs:comment "Abweichung zwischen OCR und Lesung am Druckbild: Korrektur, unsichere Stelle oder Zeichenhinweis."@de .
+
+ssp:Querverweis a owl:Class ;
+    rdfs:label "Querverweis"@de .
+
+ssp:Fundstelle a owl:Class ;
+    rdfs:label "Fundstelle bei Lübben"@de .
+
+ssp:Provenienz a owl:Class ;
+    rdfs:label "Provenienz"@de ;
+    owl:oneOf ( ssp:quelle ssp:ki-entwurf ssp:geprueft ) .
+
+ssp:quelle a ssp:Provenienz ;
+    rdfs:label "Quelle"@de ;
+    rdfs:comment "Unverändert aus dem Lübben-OCR."@de .
+ssp:ki-entwurf a ssp:Provenienz ;
+    rdfs:label "KI-Entwurf"@de ;
+    rdfs:comment "Maschinell erstellt, nicht geprüft."@de .
+ssp:geprueft a ssp:Provenienz ;
+    rdfs:label "geprüft"@de ;
+    rdfs:comment "Vom Projektinhaber geprüft."@de .
+
+ssp:Modalitaet a owl:Class ;
+    rdfs:label "Modalität"@de ;
+    owl:oneOf ( ssp:darf ssp:muss ssp:darf_nicht ssp:ist ssp:wird ) .
+
+ssp:darf a ssp:Modalitaet ;
+    rdfs:label "darf"@de ; rdfs:comment "Erlaubnis"@de .
+ssp:muss a ssp:Modalitaet ;
+    rdfs:label "muss"@de ; rdfs:comment "Gebot/Pflicht"@de .
+ssp:darf_nicht a ssp:Modalitaet ;
+    rdfs:label "darf nicht"@de ; rdfs:comment "Verbot bzw. rechtliches Nicht-Können"@de .
+ssp:ist a ssp:Modalitaet ;
+    rdfs:label "ist"@de ; rdfs:comment "Status- oder Zuordnungssatz (konstitutiv/definitorisch)"@de .
+ssp:wird a ssp:Modalitaet ;
+    rdfs:label "wird"@de ; rdfs:comment "Rechtsfolge, die eintritt (z. B. wird Vormund, verliert)"@de .
+
+ssp:Rollen a skos:ConceptScheme ; rdfs:label "Rollen"@de .
+ssp:Rechtsbegriffe a skos:ConceptScheme ; rdfs:label "Rechtsbegriffe"@de .
+
+# ---------------- Struktur ----------------
+
+ssp:hatParagraph a owl:ObjectProperty ;
+    rdfs:domain ssp:Artikel ; rdfs:range ssp:Paragraph ;
+    owl:inverseOf ssp:teilVon .
+ssp:teilVon a owl:ObjectProperty, owl:FunctionalProperty ;
+    rdfs:domain ssp:Paragraph ; rdfs:range ssp:Artikel .
+
+ssp:hatRechtssatz a owl:ObjectProperty ;
+    rdfs:domain ssp:Paragraph ; rdfs:range ssp:Rechtssatz ;
+    owl:inverseOf ssp:belegtIn .
+ssp:belegtIn a owl:ObjectProperty, owl:FunctionalProperty ;
+    rdfs:domain ssp:Rechtssatz ; rdfs:range ssp:Paragraph ;
+    rdfs:subPropertyOf prov:wasDerivedFrom .
+
+ssp:buch a owl:DatatypeProperty ; rdfs:domain ssp:Artikel ; rdfs:range xsd:string .
+ssp:artikelNr a owl:DatatypeProperty ; rdfs:domain ssp:Artikel ; rdfs:range xsd:integer .
+ssp:paragraphNr a owl:DatatypeProperty ; rdfs:domain ssp:Paragraph ; rdfs:range xsd:integer .
+ssp:zitierform a owl:DatatypeProperty ; rdfs:label "Zitierform"@de ;
+    rdfs:comment "z. B. „Ldr. I 45 § 1“, „Lnr. 26 § 1“."@de .
+
+# ---------------- Texte (je als ssp:Feld mit Provenienz) ----------------
+
+ssp:textOcr a owl:DatatypeProperty ; rdfs:domain ssp:Paragraph ;
+    rdfs:comment "OCR-Text nach automatischer Bereinigung (Fußnotenzeichen, Silbentrennung), ohne inhaltliche Korrektur."@de .
+ssp:textOriginal a owl:ObjectProperty ; rdfs:domain ssp:Paragraph ; rdfs:range ssp:Feld .
+ssp:uebersetzungFrei a owl:ObjectProperty ; rdfs:domain ssp:Paragraph ; rdfs:range ssp:Feld .
+ssp:titelModern a owl:ObjectProperty ; rdfs:domain ssp:Artikel ; rdfs:range ssp:Feld .
+ssp:beschreibungModern a owl:ObjectProperty ; rdfs:domain ssp:Artikel ; rdfs:range ssp:Feld .
+ssp:ueberschriftOriginal a owl:ObjectProperty ; rdfs:domain ssp:Artikel ; rdfs:range ssp:Feld .
+ssp:kapitelOldenburg a owl:ObjectProperty ; rdfs:domain ssp:Paragraph ; rdfs:range ssp:Feld ;
+    rdfs:comment "Kapitelzahl der Oldenburger Hs., die Lübben vor dem Abschnitt druckt."@de .
+ssp:provenienz a owl:ObjectProperty ; rdfs:range ssp:Provenienz .
+ssp:status a owl:ObjectProperty ; rdfs:domain ssp:Artikel ; rdfs:range ssp:Provenienz ;
+    rdfs:comment "Aggregiert: geprüft nur, wenn alle Deutungsfelder geprüft sind."@de .
+ssp:hinweis a owl:DatatypeProperty .
+ssp:geprueftAm a owl:DatatypeProperty ; rdfs:range xsd:date .
+
+ssp:ocrHinweis a owl:ObjectProperty ; rdfs:domain ssp:Paragraph ; rdfs:range ssp:OcrHinweis .
+ssp:ocrForm a owl:DatatypeProperty ; rdfs:domain ssp:OcrHinweis .
+ssp:lesung a owl:DatatypeProperty ; rdfs:domain ssp:OcrHinweis .
+ssp:art a owl:DatatypeProperty ;
+    rdfs:comment "korrigiert | unsicher | zeichen | apparat | fussnote"@de .
+ssp:belegDruck a owl:DatatypeProperty ; rdfs:domain ssp:OcrHinweis .
+
+# ---------------- Fundstellen ----------------
+
+ssp:luebben a owl:ObjectProperty ; rdfs:domain ssp:Paragraph ; rdfs:range ssp:Fundstelle .
+ssp:luebbenSeite a owl:DatatypeProperty ; rdfs:domain ssp:Fundstelle .
+ssp:luebbenZeile a owl:DatatypeProperty ; rdfs:domain ssp:Fundstelle ; rdfs:range xsd:integer .
+ssp:luebbenBisSeite a owl:DatatypeProperty ; rdfs:domain ssp:Fundstelle .
+ssp:luebbenBisZeile a owl:DatatypeProperty ; rdfs:domain ssp:Fundstelle ; rdfs:range xsd:integer .
+ssp:digitalisatBlatt a owl:DatatypeProperty ; rdfs:domain ssp:Fundstelle ; rdfs:range xsd:integer .
+ssp:digitalisat a owl:ObjectProperty ; rdfs:domain ssp:Fundstelle .
+ssp:methode a owl:DatatypeProperty .
+ssp:handschrift a owl:ObjectProperty ; rdfs:domain ssp:Paragraph ;
+    rdfs:comment "Zuordnung zur Dresdner Bilderhandschrift (SLUB Mscr.Dresd.M.32), geschätzt."@de .
+ssp:handschriftSeite a owl:DatatypeProperty ; rdfs:range xsd:integer .
+ssp:zuordnung a owl:DatatypeProperty .
+
+# ---------------- Rechtssätze ----------------
+
+ssp:satz a owl:DatatypeProperty ; rdfs:domain ssp:Rechtssatz ;
+    rdfs:comment "Der Rechtssatz als ganzer Satz in heutigem Deutsch."@de .
+ssp:adressat a owl:ObjectProperty, owl:FunctionalProperty ;
+    rdfs:domain ssp:Rechtssatz ; rdfs:range ssp:Rolle .
+ssp:modalitaet a owl:ObjectProperty, owl:FunctionalProperty ;
+    rdfs:domain ssp:Rechtssatz ; rdfs:range ssp:Modalitaet .
+ssp:handlung a owl:DatatypeProperty ; rdfs:domain ssp:Rechtssatz .
+ssp:objekt a owl:DatatypeProperty ; rdfs:domain ssp:Rechtssatz .
+ssp:objektRolle a owl:ObjectProperty ; rdfs:domain ssp:Rechtssatz ; rdfs:range ssp:Rolle .
+ssp:bedingung a owl:DatatypeProperty ; rdfs:domain ssp:Rechtssatz .
+ssp:ausnahme a owl:DatatypeProperty ; rdfs:domain ssp:Rechtssatz .
+ssp:wortlaut a owl:DatatypeProperty ; rdfs:domain ssp:Rechtssatz ;
+    rdfs:comment "Wörtliches Teilstück des Originaltexts, auf dem der Rechtssatz beruht."@de .
+ssp:beleg a owl:DatatypeProperty ; rdfs:domain ssp:Rechtssatz ;
+    rdfs:comment "Belegangabe in der Form „lr-i-45 § 1“."@de .
+
+# ---------------- Begriffe, Rollen, Verweise ----------------
+
+ssp:begriffe a owl:ObjectProperty ; rdfs:comment "Feld mit Begriffsliste (ssp:betrifft) und Provenienz."@de .
+ssp:rollen a owl:ObjectProperty ; rdfs:comment "Feld mit Rollenliste (ssp:betrifft) und Provenienz."@de .
+ssp:betrifft a owl:ObjectProperty ; rdfs:range ssp:Konzept .
+ssp:betrifftBegriff a owl:ObjectProperty ; rdfs:range ssp:Rechtsbegriff ;
+    rdfs:comment "Abgeleitet: Artikel/Rechtssatz → Rechtsbegriff."@de .
+ssp:betrifftRolle a owl:ObjectProperty ; rdfs:range ssp:Rolle ;
+    rdfs:comment "Abgeleitet: Artikel/Rechtssatz → Rolle (Adressat, Objekt oder Artikelrolle)."@de .
+
+ssp:querverweis a owl:ObjectProperty ; rdfs:range ssp:Querverweis .
+ssp:ziel a owl:ObjectProperty ; rdfs:domain ssp:Querverweis .
+ssp:grund a owl:DatatypeProperty ; rdfs:domain ssp:Querverweis .
+ssp:verweistAuf a owl:ObjectProperty ;
+    rdfs:comment "Abgeleitet: Artikel → Zielartikel eines Querverweises."@de .
+
+ssp:formOriginal a owl:DatatypeProperty ; rdfs:domain ssp:Konzept ;
+    rdfs:comment "Schreibformen im Editionstext (mittelniederdeutsch)."@de .
