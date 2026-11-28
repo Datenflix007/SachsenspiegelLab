@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-i-40",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 40,
   "zitierform": "Ldr. I 40",
@@ -13,25 +13,41 @@
     "provenienz": "ki-entwurf"
   },
   "beschreibung_modern": {
-    "text": "Lehnrechtliche Treuepflicht wird mit Ehr- und Lehnsverlust sanktioniert.",
+    "text": "Wer der Treulosigkeit überführt wird oder aus dem Reichsdienst geflohen ist, verliert Ehre und Lehnrecht, nicht aber das Leben.",
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:lehnrecht",
+      "begriff:rechtlosigkeit"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-38",
+      "art": "inhaltlich",
+      "grund": "Verlust des Rechts",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-i-40-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. I 40 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "26",
         "zeile": 6,
@@ -49,24 +65,55 @@
       },
       "text_ocr": "Swe tiüelos beredet wirt, eder hcrenluehtieh nt des rikes deneste, den uerdelt men sine ere unde sin lenreclit (f* unde nicht sin lif.",
       "text_original": {
-        "text": "Swe tiüelos beredet wirt, eder hcrenluehtieh nt des rikes deneste, den uerdelt men sine ere unde sin lenreclit (f* unde nicht sin lif.",
-        "provenienz": "quelle"
+        "text": "Swe trüelos beredet wirt, eder hereulüchtich ut des rikes deneste, den uerdelt men sine ere unde sin lenrecht unde nicht sin lif.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "lenreclit (f* unde",
-          "lesung": "lenreclit unde",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "Swe tiüelos beredet wirt, eder hcrenluehtieh nt des rikes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Swe trüelos beredet wirt, eder hereulüchtich ut des rikes",
+          "beleg_druck": "Druckbild Lübben S. 25",
+          "hinweis": "Im Druck „trůelos“ und „hereulůchtich“ (u mit übergesetztem o)."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sin lenreclit (f* unde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sin lenrecht unde",
+          "beleg_druck": "Druckbild Lübben S. 25",
+          "hinweis": "Im Druck „lenrecht ‖ (f. 24) unde“ (Blattwechsel der Hs.)."
         }
       ],
       "uebersetzung_frei": {
         "text": "Wer als treulos überführt wird oder als einer, der aus dem Heeresdienst des Reiches geflohen ist, dem spricht man seine Ehre und sein Lehnrecht ab, nicht aber sein Leben.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-40-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer als treulos überführt wird oder aus dem Heeresdienst des Reiches geflohen ist, dem spricht man Ehre und Lehnrecht ab, nicht aber das Leben.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "bei Treulosigkeit oder Heerflucht Ehre und Lehnrecht, nicht aber das Leben verlieren",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er der Treulosigkeit oder Heerflucht überführt ist",
+          "ausnahme": null,
+          "wortlaut": "den uerdelt men sine ere unde sin lenrecht unde nicht sin lif",
+          "beleg": "lr-i-40 § 1",
+          "begriffe": [
+            "begriff:lehnrecht",
+            "begriff:rechtlosigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

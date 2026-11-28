@@ -498,13 +498,23 @@ _:b103_b9 a ssp:OcrHinweis;
     ssp:lesung "in den nesten";
     ssp:ocrForm "in den oesten";
     ssp:provenienz ssp:ki-entwurf.
-_:b104_b0 ssp:provenienz ssp:ki-entwurf.
+_:b104_b0 ssp:betrifft begriff:eigen, begriff:leibzucht, begriff:zeugenbeweis;
+    ssp:provenienz ssp:ki-entwurf.
 _:b104_b1 a ssp:Feld;
-    rdf:value "Grenze zwischen lebenslanger Nutzung und Eigentum.";
+    rdf:value "Eine Frau kann ihre Leibzucht nicht als Eigen behalten oder vererben, solange bewiesen werden kann, dass sie ihr nur auf Lebenszeit gegeben ist. Behauptet sie fälschlich Eigentum und wird überführt, verliert sie Eigen und Leibzucht.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b104_b10 ssp:betrifft rolle:frau;
+    ssp:provenienz ssp:ki-entwurf.
+_:b104_b11 a ssp:Feld;
+    rdf:value "Leibzucht wird nicht zu Eigen";
     ssp:provenienz ssp:ki-entwurf.
 _:b104_b2 ssp:handschriftSeite 32;
     ssp:zuordnung "estimate-lines".
-_:b104_b3 a ssp:Fundstelle;
+_:b104_b3 a ssp:Feld;
+    rdf:value "XXX";
+    ssp:hinweis "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b104_b4 a ssp:Fundstelle;
     ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n53/mode/1up>;
     ssp:digitalisatBlatt 54;
     ssp:luebbenBisSeite "24";
@@ -512,23 +522,64 @@ _:b104_b3 a ssp:Fundstelle;
     ssp:luebbenSeite "24";
     ssp:luebbenZeile 10;
     ssp:methode "hocr-abgleich".
-_:b104_b4 a ssp:Feld;
-    rdf:value "Nin wif ne mach oc to egene behalden ir liftucht noch ir erue na eren dode, de wile men dat tilgen inagh, dat it ir to eren liue gheuen su Spreket se, dat it ir eghen si, vnde wirt se dar af ghcwist mit rechte, se heuet beyde eghen unde liftucht uorlorn.";
-    ssp:provenienz ssp:quelle.
-_:b104_b5 a ssp:Feld;
+_:b104_b5 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 23–24";
+    ssp:lesung "men dat tugen magh, dat it ir to eren liue gheuen si. Spreket";
+    ssp:ocrForm "men dat tilgen inagh, dat it ir to eren liue gheuen su Spreket";
+    ssp:provenienz ssp:ki-entwurf.
+_:b104_b6 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 23–24";
+    ssp:lesung "dar af ghewist";
+    ssp:ocrForm "dar af ghcwist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b104_b7 a ssp:Feld;
+    rdf:value "Nin wif ne mach oc to egene behalden ir liftucht noch ir erue na eren dode, de wile men dat tugen magh, dat it ir to eren liue gheuen si. Spreket se, dat it ir eghen si, vnde wirt se dar af ghewist mit rechte, se heuet beyde eghen unde liftucht uorlorn.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b104_b8 a ssp:Feld;
     rdf:value "Keine Frau kann ihre Leibzucht oder ihr Erbe nach ihrem Tod als Eigen behalten, solange man beweisen kann, dass es ihr nur auf Lebenszeit gegeben ist. Behauptet sie, es sei ihr Eigen, und wird sie dessen mit Recht überführt, so hat sie beides verloren, Eigen und Leibzucht.";
     ssp:provenienz ssp:ki-entwurf.
-_:b104_b6 ssp:provenienz ssp:ki-entwurf.
-_:b104_b7 a ssp:Feld;
-    rdf:value "Leibzucht ist kein Eigen";
+_:b104_b9 a ssp:Querverweis;
+    ssp:art "inhaltlich";
+    ssp:grund "Leibzucht der Frau";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:ziel id:lr-i-21.
+_:b105_b0 ssp:betrifft begriff:dreissigster, begriff:ebenbuertigkeit, begriff:erbe, begriff:lehen, begriff:schwangerschaft, begriff:zeugenbeweis;
     ssp:provenienz ssp:ki-entwurf.
-_:b105_b0 ssp:provenienz ssp:ki-entwurf.
 _:b105_b1 a ssp:Feld;
-    rdf:value "Schutz des ungeborenen Erben und Regeln zum Lebendnachweis.";
+    rdf:value "Zeigt sich eine Witwe beim Begräbnis oder Dreißigsten schwanger und wird das Kind lebend geboren – bezeugt von vier Männern, die es gehört haben, und zwei Frauen, die bei der Geburt halfen –, erbt das Kind den Vater. Stirbt es danach, erbt die ebenbürtige Mutter; die Lehen des Vaters werden dem Herrn frei. Wer das öffentlich zur Kirche gebrachte Kind sieht und hört, ist tauglicher Zeuge für sein Leben.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b105_b10 a ssp:Feld;
+    rdf:value "Nu uornemet um en wif, de kint dreget na ires mannes dode unde sich barhaftich wiset to der bigraft eder to deme drittigesten; wirt dat kint leuendich gheboren unde heuet de vrowe des tuch an ver mannen, det ghehort hebbet, unde an twen wiuen, de ir holpen to eren arebeyde, dat kint behalt des vader erue, unde sterft it dar na, it erft uppe de moder, ofte se eme euenbordich is, vnde brekt al ghedinghe an des uader lene, wente it leuede na des uader dode, so werdet de len den heren ledich, ofte dat kint bewist wirt unde ghesen also grot, dat it lifhagtich mochte wesen. Wirt it auer to der kerken bracht openbare, we it süt unde hort, de mot sines liues wol tuch sin.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b105_b11 a ssp:Feld;
+    rdf:value "Nun hört von einer Frau, die nach dem Tod ihres Mannes ein Kind trägt und sich beim Begräbnis oder beim Dreißigsten als schwanger zu erkennen gibt: Wird das Kind lebend geboren und hat die Frau dafür das Zeugnis von vier Männern, die es gehört haben, und von zwei Frauen, die ihr bei der Geburt geholfen haben, so erhält das Kind das Erbe des Vaters. Stirbt es danach, so vererbt es auf die Mutter, wenn sie ihm ebenbürtig ist, und bricht alle Anwartschaften am Lehen des Vaters, weil es nach dem Tod des Vaters gelebt hat; so werden die Lehen dem Herrn frei, sofern das Kind vorgezeigt und als so groß befunden wird, dass es lebensfähig sein konnte. Wird es aber öffentlich zur Kirche gebracht, so kann jeder, der es sieht und hört, Zeuge dafür sein, dass es gelebt hat.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b105_b12 a ssp:Querverweis;
+    ssp:art "inhaltlich";
+    ssp:grund "Zu spät geborene Kinder";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:ziel id:lr-i-36.
+_:b105_b13 a ssp:Querverweis;
+    ssp:art "inhaltlich";
+    ssp:grund "Erbfolge der Mutter";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:ziel id:lr-i-17.
+_:b105_b14 ssp:betrifft rolle:kind, rolle:lehnsherr, rolle:mutter, rolle:witwe;
+    ssp:provenienz ssp:ki-entwurf.
+_:b105_b15 a ssp:Feld;
+    rdf:value "Das nach dem Tod des Vaters geborene Kind";
     ssp:provenienz ssp:ki-entwurf.
 _:b105_b2 ssp:handschriftSeite 32;
     ssp:zuordnung "estimate-lines".
-_:b105_b3 a ssp:Fundstelle;
+_:b105_b3 a ssp:Feld;
+    rdf:value "XXXI";
+    ssp:hinweis "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: I";
+    ssp:provenienz ssp:ki-entwurf.
+_:b105_b4 a ssp:Fundstelle;
     ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n53/mode/1up>;
     ssp:digitalisatBlatt 54;
     ssp:luebbenBisSeite "24";
@@ -536,71 +587,42 @@ _:b105_b3 a ssp:Fundstelle;
     ssp:luebbenSeite "24";
     ssp:luebbenZeile 14;
     ssp:methode "hocr-abgleich".
-_:b105_b4 a ssp:OcrHinweis;
-    ssp:art "unsicher";
-    ssp:hinweis "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft";
-    ssp:lesung "an des uader";
-    ssp:ocrForm "an des (f* uader";
+_:b105_b5 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 24";
+    ssp:lesung "leuendich gheboren";
+    ssp:ocrForm "leuendich gheborcn";
     ssp:provenienz ssp:ki-entwurf.
-_:b105_b5 a ssp:Feld;
-    rdf:value "Nu uornemet um en wif, de kint dreget na ires mannes dode unde sich barhaftich wiset to der bigraft eder to deme drittigesten; wirt dat kint leuendich gheborcn unde heuet de vrowe des tuch an ver mannen, det ghehort hebbet, unde an twen wiuen, de ir holpen to eren arebeyde, dat kint behalt des vader erue, unde sterft it dar na, it erft uppe de moder, ofte se eme euenbordich is, vnde brekt al ghedinghe an des (f* uader lene, wente it leuede na des uader dode, so werdet de len den heren ledich, ofte dat kint beweist wirt unde ghesen also grot, dat it lifhagtich mochte wesen. Wirt it auer to der kerken bracht openbare, we it süt unde bort, de mot sines liues wol tuch sin.";
-    ssp:provenienz ssp:quelle.
-_:b105_b6 a ssp:Feld;
-    rdf:value "Nun hört von einer Frau, die nach dem Tod ihres Mannes ein Kind trägt und sich beim Begräbnis oder beim Dreißigsten als schwanger zu erkennen gibt: Wird das Kind lebend geboren und hat die Frau dafür das Zeugnis von vier Männern, die es gehört haben, und von zwei Frauen, die ihr bei der Geburt geholfen haben, so erhält das Kind das Erbe des Vaters. Stirbt es danach, so vererbt es auf die Mutter, wenn sie ihm ebenbürtig ist, und bricht alle Anwartschaften am Lehen des Vaters, weil es nach dem Tod des Vaters gelebt hat; so werden die Lehen dem Herrn frei, sofern das Kind vorgezeigt und als so groß befunden wird, dass es lebensfähig sein konnte. Wird es aber öffentlich zur Kirche gebracht, so kann jeder, der es sieht und hört, Zeuge dafür sein, dass es gelebt hat.";
+_:b105_b6 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 24";
+    ssp:hinweis "Im Druck „des ‖ (f. 22) uader“ (Blattwechsel der Hs.).";
+    ssp:lesung "an des uader lene";
+    ssp:ocrForm "an des (f* uader lene";
     ssp:provenienz ssp:ki-entwurf.
-_:b105_b7 ssp:provenienz ssp:ki-entwurf.
-_:b105_b8 a ssp:Feld;
-    rdf:value "Das nachgeborene Kind";
+_:b105_b7 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 24";
+    ssp:lesung "dat kint bewist wirt";
+    ssp:ocrForm "dat kint beweist wirt";
     ssp:provenienz ssp:ki-entwurf.
-_:b106_b0 ssp:provenienz ssp:ki-entwurf.
+_:b105_b8 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 24";
+    ssp:lesung "we it süt unde hort";
+    ssp:ocrForm "we it süt unde bort";
+    ssp:provenienz ssp:ki-entwurf.
+_:b105_b9 a ssp:OcrHinweis;
+    ssp:art "zeichen";
+    ssp:hinweis "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.";
+    ssp:ocrForm "ü";
+    ssp:provenienz ssp:ki-entwurf.
+_:b106_b0 ssp:betrifft begriff:auflassung, begriff:eigen, begriff:gewere, begriff:lehen, begriff:zeugenbeweis;
+    ssp:provenienz ssp:ki-entwurf.
 _:b106_b1 a ssp:Feld;
-    rdf:value "Grundbesitz bleibt an Erben, Gericht und Mindestbestand gebunden.";
+    rdf:value "Ein Mann darf sein Eigen ohne Erlaubnis des Richters mit Zustimmung der Erben weggeben, wenn er eine halbe Hufe und eine Hofstätte behält. Gibt jemand sein Eigen weg und empfängt es als Lehen zurück, nützt das dem Herrn erst, wenn dieser es Jahr und Tag in lediger Gewere hatte. Verweigert der Richter die Auflassung zu Unrecht, kann sie vor dem König erfolgen, wenn er nach Sachsen kommt.";
     ssp:provenienz ssp:ki-entwurf.
-_:b106_b10 ssp:handschriftSeite 33;
-    ssp:zuordnung "claude-visual".
-_:b106_b11 a ssp:Fundstelle;
-    ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n53/mode/1up>;
-    ssp:digitalisatBlatt 54;
-    ssp:luebbenBisSeite "25";
-    ssp:luebbenBisZeile 3;
-    ssp:luebbenSeite "24";
-    ssp:luebbenZeile 34;
-    ssp:methode "hocr-abgleich".
-_:b106_b12 a ssp:OcrHinweis;
-    ssp:art "unsicher";
-    ssp:hinweis "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft";
-    ssp:lesung "coningh uppe";
-    ssp:ocrForm "coningh c a a i k e e e i uppe";
-    ssp:provenienz ssp:ki-entwurf.
-_:b106_b13 a ssp:Feld;
-    rdf:value "Erret de richtere mit vnrechte, dat de man sin eghen nicht gheuen ne mot, alse de coningh c a a i k e e e i uppe sassesche art cumpt, uor eme mot liet wol gheuen, alse het uor deme richtere solde, erste men des tuch hebbe, dat des de richtere to unrechte weygLeret hebbe.";
-    ssp:provenienz ssp:quelle.
-_:b106_b14 a ssp:Feld;
-    rdf:value "Verwehrt der Richter einem Mann zu Unrecht, sein Eigen zu vergeben, so darf er es, wenn der König in das sächsische Land kommt, vor diesem vergeben, so wie er es vor dem Richter hätte tun sollen, sofern man Zeugnis dafür hat, dass der Richter es zu Unrecht verweigert hat.";
-    ssp:provenienz ssp:ki-entwurf.
-_:b106_b15 ssp:provenienz ssp:ki-entwurf.
-_:b106_b16 a ssp:Feld;
-    rdf:value "Veräußerung von Eigen";
-    ssp:provenienz ssp:ki-entwurf.
-_:b106_b2 ssp:handschriftSeite 32;
-    ssp:zuordnung "estimate-lines".
-_:b106_b3 a ssp:Fundstelle;
-    ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n53/mode/1up>;
-    ssp:digitalisatBlatt 54;
-    ssp:luebbenBisSeite "24";
-    ssp:luebbenBisZeile 29;
-    ssp:luebbenSeite "24";
-    ssp:luebbenZeile 26;
-    ssp:methode "hocr-abgleich".
-_:b106_b4 a ssp:Feld;
-    rdf:value "Ane des richters orlof mot en man sin eghen wTol uorgheuen in eruengelof, erste hes behalde ene halue houe unde ene wort, dar men enen waghen uppe wenden moghe; dar af sal he den richtere sines rechtes pleghen.";
-    ssp:provenienz ssp:quelle.
-_:b106_b5 a ssp:Feld;
-    rdf:value "Ohne Erlaubnis des Richters darf ein Mann sein Eigen mit Zustimmung der Erben weggeben, sofern er eine halbe Hufe behält und eine Hofstätte, auf der man einen Wagen wenden kann; davon soll er dem Richter seine Rechte leisten.";
-    ssp:provenienz ssp:ki-entwurf.
-_:b106_b6 ssp:handschriftSeite 33;
-    ssp:zuordnung "claude-visual".
-_:b106_b7 a ssp:Fundstelle;
+_:b106_b10 a ssp:Fundstelle;
     ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n53/mode/1up>;
     ssp:digitalisatBlatt 54;
     ssp:luebbenBisSeite "24";
@@ -608,39 +630,126 @@ _:b106_b7 a ssp:Fundstelle;
     ssp:luebbenSeite "24";
     ssp:luebbenZeile 29;
     ssp:methode "hocr-abgleich".
-_:b106_b8 a ssp:Feld;
-    rdf:value "Swelich man sin eghen gift unde dat weder to lene eutfeyt, den herren ne helpt de gaue nicht, he ne behalde dat göth in ledichliken weren iar unde dach. Sint mach het sekerliken ghenen weder laten eder lenen, so dat be noch sin erue nin eghen dar an bereden ne magh.";
-    ssp:provenienz ssp:quelle.
-_:b106_b9 a ssp:Feld;
+_:b106_b11 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 24";
+    ssp:lesung "to lene entfeyt";
+    ssp:ocrForm "to lene eutfeyt";
+    ssp:provenienz ssp:ki-entwurf.
+_:b106_b12 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 24";
+    ssp:lesung "so dat he noch";
+    ssp:ocrForm "so dat be noch";
+    ssp:provenienz ssp:ki-entwurf.
+_:b106_b13 a ssp:OcrHinweis;
+    ssp:art "zeichen";
+    ssp:hinweis "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.";
+    ssp:ocrForm "ö";
+    ssp:provenienz ssp:ki-entwurf.
+_:b106_b14 a ssp:Feld;
+    rdf:value "Swelich man sin eghen gift unde dat weder to lene entfeyt, den herren ne helpt de gaue nicht, he ne behalde dat göth in ledichliken weren iar unde dach. Sint mach het sekerliken ghenen weder laten eder lenen, so dat he noch sin erue nin eghen dar an bereden ne magh.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b106_b15 a ssp:Feld;
     rdf:value "Wer sein Eigen weggibt und es als Lehen zurückempfängt, dem Herrn nützt die Gabe nichts, solange er das Gut nicht Jahr und Tag in lediger Gewere gehabt hat. Danach kann er es ihm sicher zurück auflassen oder verleihen, so dass weder der Geber noch sein Erbe ein Eigen daran nachweisen kann.";
     ssp:provenienz ssp:ki-entwurf.
-_:b107_b0 ssp:provenienz ssp:ki-entwurf.
-_:b107_b1 a ssp:Feld;
-    rdf:value "Früher Ansatz eines königlichen Bergregals.";
-    ssp:provenienz ssp:ki-entwurf.
-_:b107_b10 ssp:provenienz ssp:ki-entwurf.
-_:b107_b11 a ssp:Feld;
-    rdf:value "Schatzfund und Silberabbau";
-    ssp:provenienz ssp:ki-entwurf.
-_:b107_b2 ssp:handschriftSeite 33;
+_:b106_b16 ssp:handschriftSeite 33;
     ssp:zuordnung "claude-visual".
-_:b107_b3 a ssp:Fundstelle;
-    ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n56/mode/1up>;
-    ssp:digitalisatBlatt 57;
+_:b106_b17 a ssp:Feld;
+    rdf:value "IIII";
+    ssp:hinweis "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b106_b18 a ssp:Fundstelle;
+    ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n53/mode/1up>;
+    ssp:digitalisatBlatt 54;
     ssp:luebbenBisSeite "25";
-    ssp:luebbenBisZeile 5;
-    ssp:luebbenSeite "25";
-    ssp:luebbenZeile 3;
+    ssp:luebbenBisZeile 3;
+    ssp:luebbenSeite "24";
+    ssp:luebbenZeile 34;
     ssp:methode "hocr-abgleich".
-_:b107_b4 a ssp:Feld;
-    rdf:value "Al schat under der erden begrauen deper den en ploch geyt, de bort to der conincliken walt.";
-    ssp:provenienz ssp:quelle.
-_:b107_b5 a ssp:Feld;
-    rdf:value "Jeder Schatz, der tiefer in der Erde vergraben liegt, als ein Pflug reicht, gehört der königlichen Gewalt.";
+_:b106_b19 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 24";
+    ssp:hinweis "Im Druck „sin eghen ‖ (f. 22b) nicht gheuen“; die Zeichenfolge im OCR stammt aus dem Seitenwechsel.";
+    ssp:lesung "alse de coningh uppe sassesche";
+    ssp:ocrForm "alse de coningh c a a i k e e e i uppe sassesche";
     ssp:provenienz ssp:ki-entwurf.
-_:b107_b6 ssp:handschriftSeite 33;
+_:b106_b2 ssp:handschriftSeite 32;
+    ssp:zuordnung "estimate-lines".
+_:b106_b20 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 24";
+    ssp:lesung "mot het wol";
+    ssp:ocrForm "mot liet wol";
+    ssp:provenienz ssp:ki-entwurf.
+_:b106_b21 a ssp:OcrHinweis;
+    ssp:art "unsicher";
+    ssp:belegDruck "Druckbild Lübben S. 24";
+    ssp:hinweis "Im Druck steht „nor“ (beschädigte Type oder Druckfehler für „uor“).";
+    ssp:lesung "het uor deme richtere?";
+    ssp:ocrForm "het uor deme richtere";
+    ssp:provenienz ssp:ki-entwurf.
+_:b106_b22 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 24";
+    ssp:lesung "weygheret";
+    ssp:ocrForm "weygLeret";
+    ssp:provenienz ssp:ki-entwurf.
+_:b106_b23 a ssp:Feld;
+    rdf:value "Erret de richtere mit vnrechte, dat de man sin eghen nicht gheuen ne mot, alse de coningh uppe sassesche art cumpt, uor eme mot het wol gheuen, alse het uor deme richtere solde, erste men des tuch hebbe, dat des de richtere to unrechte weygheret hebbe.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b106_b24 a ssp:Feld;
+    rdf:value "Verwehrt der Richter einem Mann zu Unrecht, sein Eigen zu vergeben, so darf er es, wenn der König in das sächsische Land kommt, vor diesem vergeben, so wie er es vor dem Richter hätte tun sollen, sofern man Zeugnis dafür hat, dass der Richter es zu Unrecht verweigert hat.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b106_b25 a ssp:Querverweis;
+    ssp:art "inhaltlich";
+    ssp:grund "Zustimmung der Erben zur Veräußerung";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:ziel id:lr-i-52.
+_:b106_b26 ssp:betrifft rolle:erbe, rolle:koenig, rolle:lehnsherr, rolle:mann, rolle:richter, rolle:veraeusserer;
+    ssp:provenienz ssp:ki-entwurf.
+_:b106_b27 a ssp:Feld;
+    rdf:value "Veräußerung von Eigen: Erbenzustimmung, Lehnsauftragung, Weigerung des Richters";
+    ssp:provenienz ssp:ki-entwurf.
+_:b106_b3 a ssp:Feld;
+    rdf:value "II";
+    ssp:hinweis "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b106_b4 a ssp:Fundstelle;
+    ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n53/mode/1up>;
+    ssp:digitalisatBlatt 54;
+    ssp:luebbenBisSeite "24";
+    ssp:luebbenBisZeile 29;
+    ssp:luebbenSeite "24";
+    ssp:luebbenZeile 26;
+    ssp:methode "hocr-abgleich".
+_:b106_b5 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 24";
+    ssp:lesung "sin eghen wol";
+    ssp:ocrForm "sin eghen wTol";
+    ssp:provenienz ssp:ki-entwurf.
+_:b106_b6 a ssp:Feld;
+    rdf:value "Ane des richters orlof mot en man sin eghen wol uorgheuen in eruengelof, erste hes behalde ene halue houe unde ene wort, dar men enen waghen uppe wenden moghe; dar af sal he den richtere sines rechtes pleghen.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b106_b7 a ssp:Feld;
+    rdf:value "Ohne Erlaubnis des Richters darf ein Mann sein Eigen mit Zustimmung der Erben weggeben, sofern er eine halbe Hufe behält und eine Hofstätte, auf der man einen Wagen wenden kann; davon soll er dem Richter seine Rechte leisten.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b106_b8 ssp:handschriftSeite 33;
     ssp:zuordnung "claude-visual".
-_:b107_b7 a ssp:Fundstelle;
+_:b106_b9 a ssp:Feld;
+    rdf:value "III";
+    ssp:hinweis "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b107_b0 ssp:betrifft begriff:schatzregal;
+    ssp:provenienz ssp:ki-entwurf.
+_:b107_b1 a ssp:Feld;
+    rdf:value "Ein Schatz, der tiefer vergraben ist, als der Pflug reicht, gehört der königlichen Gewalt. Silber darf niemand auf fremdem Grund ohne Willen des Grundherrn abbauen; erlaubt dieser es, steht ihm die Vogtei darüber zu.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b107_b10 a ssp:Fundstelle;
     ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n56/mode/1up>;
     ssp:digitalisatBlatt 57;
     ssp:luebbenBisSeite "25";
@@ -648,39 +757,68 @@ _:b107_b7 a ssp:Fundstelle;
     ssp:luebbenSeite "25";
     ssp:luebbenZeile 5;
     ssp:methode "hocr-abgleich".
-_:b107_b8 a ssp:Feld;
-    rdf:value "Süluer ne mot nin man breken up enes anderen mannes gode ane des willen des de stede is; gift au er hes orlof, de uoghedye is sin dar ouer.";
-    ssp:provenienz ssp:quelle.
-_:b107_b9 a ssp:Feld;
+_:b107_b11 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 24";
+    ssp:lesung "gift auer hes";
+    ssp:ocrForm "gift au er hes";
+    ssp:provenienz ssp:ki-entwurf.
+_:b107_b12 a ssp:OcrHinweis;
+    ssp:art "zeichen";
+    ssp:hinweis "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.";
+    ssp:ocrForm "ü";
+    ssp:provenienz ssp:ki-entwurf.
+_:b107_b13 a ssp:Feld;
+    rdf:value "Süluer ne mot nin man breken up enes anderen mannes gode ane des willen des de stede is; gift auer hes orlof, de uoghedye is sin dar ouer.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b107_b14 a ssp:Feld;
     rdf:value "Silber darf niemand auf dem Grund eines anderen ohne den Willen dessen abbauen, dem der Grund gehört; gibt dieser aber die Erlaubnis, so steht ihm die Vogtei darüber zu.";
     ssp:provenienz ssp:ki-entwurf.
-_:b108_b0 ssp:provenienz ssp:ki-entwurf.
-_:b108_b1 a ssp:Feld;
-    rdf:value "Vermutungen zur Ehelichkeit anhand der Schwangerschaftsdauer.";
+_:b107_b15 ssp:betrifft rolle:koenig, rolle:person;
     ssp:provenienz ssp:ki-entwurf.
-_:b108_b10 ssp:provenienz ssp:ki-entwurf.
-_:b108_b11 a ssp:Feld;
-    rdf:value "Zu früh oder zu spät geborene Kinder";
+_:b107_b16 a ssp:Feld;
+    rdf:value "Schatzfund und Silberabbau";
     ssp:provenienz ssp:ki-entwurf.
-_:b108_b2 ssp:handschriftSeite 33;
+_:b107_b2 ssp:handschriftSeite 33;
     ssp:zuordnung "claude-visual".
-_:b108_b3 a ssp:Fundstelle;
+_:b107_b3 a ssp:Feld;
+    rdf:value "V";
+    ssp:hinweis "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b107_b4 a ssp:Fundstelle;
     ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n56/mode/1up>;
     ssp:digitalisatBlatt 57;
     ssp:luebbenBisSeite "25";
-    ssp:luebbenBisZeile 10;
+    ssp:luebbenBisZeile 5;
     ssp:luebbenSeite "25";
-    ssp:luebbenZeile 7;
+    ssp:luebbenZeile 3;
     ssp:methode "hocr-abgleich".
-_:b108_b4 a ssp:Feld;
-    rdf:value "Swen dat wif erst nimpt man, wint se kint er ir rechter tid; dat dat kint leuen moghe, men magh it bescheiden an sinen rechte, want it to vro boren is.";
-    ssp:provenienz ssp:quelle.
-_:b108_b5 a ssp:Feld;
-    rdf:value "Wenn eine Frau zum ersten Mal einen Mann heiratet und vor der rechten Zeit ein Kind bekommt, und zwar so, dass das Kind lebensfähig ist, so kann man es in seinem Recht anfechten, weil es zu früh geboren ist.";
+_:b107_b5 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 24";
+    ssp:lesung "de hort to der";
+    ssp:ocrForm "de bort to der";
     ssp:provenienz ssp:ki-entwurf.
-_:b108_b6 ssp:handschriftSeite 33;
+_:b107_b6 a ssp:Feld;
+    rdf:value "Al schat under der erden begrauen deper den en ploch geyt, de hort to der conincliken walt.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b107_b7 a ssp:Feld;
+    rdf:value "Jeder Schatz, der tiefer in der Erde vergraben liegt, als ein Pflug reicht, gehört der königlichen Gewalt.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b107_b8 ssp:handschriftSeite 33;
     ssp:zuordnung "claude-visual".
-_:b108_b7 a ssp:Fundstelle;
+_:b107_b9 a ssp:Feld;
+    rdf:value "VI";
+    ssp:hinweis "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b108_b0 ssp:betrifft begriff:ehelichkeit, begriff:geburtsrecht;
+    ssp:provenienz ssp:ki-entwurf.
+_:b108_b1 a ssp:Feld;
+    rdf:value "Bekommt eine Frau in ihrer ersten Ehe ein lebensfähiges Kind vor der rechten Zeit, kann man es in seinem Recht anfechten, weil es zu früh geboren ist; ebenso ein nach dem Tod des Mannes nach Ablauf der rechten Zeit geborenes Kind, weil es zu spät geboren ist.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b108_b10 a ssp:Fundstelle;
     ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n56/mode/1up>;
     ssp:digitalisatBlatt 57;
     ssp:luebbenBisSeite "25";
@@ -688,19 +826,91 @@ _:b108_b7 a ssp:Fundstelle;
     ssp:luebbenSeite "25";
     ssp:luebbenZeile 10;
     ssp:methode "hocr-abgleich".
-_:b108_b8 a ssp:Feld;
-    rdf:value "Wint se kint na eres mannes dode, £.2. na ir rechter tid, men mach it bescheiden, want it to spade is gheboren.";
-    ssp:provenienz ssp:quelle.
-_:b108_b9 a ssp:Feld;
+_:b108_b11 a ssp:OcrHinweis;
+    ssp:art "apparat";
+    ssp:belegDruck "Druckbild Lübben S. 24";
+    ssp:hinweis "Randzählung „§. 2.“ im OCR-Text";
+    ssp:lesung "";
+    ssp:ocrForm " £.2.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b108_b12 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 24";
+    ssp:lesung "mach it beschelden";
+    ssp:ocrForm "mach it bescheiden";
+    ssp:provenienz ssp:ki-entwurf.
+_:b108_b13 a ssp:Feld;
+    rdf:value "Wint se kint na eres mannes dode, na ir rechter tid, men mach it beschelden, want it to spade is gheboren.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b108_b14 a ssp:Feld;
     rdf:value "Bekommt sie nach dem Tod ihres Mannes ein Kind nach Ablauf der rechten Zeit, so kann man es anfechten, weil es zu spät geboren ist.";
     ssp:provenienz ssp:ki-entwurf.
-_:b109_b0 ssp:provenienz ssp:ki-entwurf.
+_:b108_b15 a ssp:Querverweis;
+    ssp:art "inhaltlich";
+    ssp:grund "Nachgeborenes Kind";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:ziel id:lr-i-33.
+_:b108_b16 a ssp:Querverweis;
+    ssp:art "inhaltlich";
+    ssp:grund "Eheliche Kinder";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:ziel id:lr-i-37.
+_:b108_b17 ssp:betrifft rolle:ehefrau, rolle:kind, rolle:witwe;
+    ssp:provenienz ssp:ki-entwurf.
+_:b108_b18 a ssp:Feld;
+    rdf:value "Zu früh oder zu spät geborene Kinder";
+    ssp:provenienz ssp:ki-entwurf.
+_:b108_b2 ssp:handschriftSeite 33;
+    ssp:zuordnung "claude-visual".
+_:b108_b3 a ssp:Feld;
+    rdf:value "VII";
+    ssp:hinweis "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b108_b4 a ssp:Fundstelle;
+    ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n56/mode/1up>;
+    ssp:digitalisatBlatt 57;
+    ssp:luebbenBisSeite "25";
+    ssp:luebbenBisZeile 10;
+    ssp:luebbenSeite "25";
+    ssp:luebbenZeile 7;
+    ssp:methode "hocr-abgleich".
+_:b108_b5 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 24";
+    ssp:lesung "rechter tid, dat dat";
+    ssp:ocrForm "rechter tid; dat dat";
+    ssp:provenienz ssp:ki-entwurf.
+_:b108_b6 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 24";
+    ssp:lesung "magh it beschelden";
+    ssp:ocrForm "magh it bescheiden";
+    ssp:provenienz ssp:ki-entwurf.
+_:b108_b7 a ssp:Feld;
+    rdf:value "Swen dat wif erst nimpt man, wint se kint er ir rechter tid, dat dat kint leuen moghe, men magh it beschelden an sinen rechte, want it to vro boren is.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b108_b8 a ssp:Feld;
+    rdf:value "Wenn eine Frau zum ersten Mal einen Mann heiratet und vor der rechten Zeit ein Kind bekommt, und zwar so, dass das Kind lebensfähig ist, so kann man es in seinem Recht anfechten, weil es zu früh geboren ist.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b108_b9 ssp:handschriftSeite 33;
+    ssp:zuordnung "claude-visual".
+_:b109_b0 ssp:betrifft begriff:ehelichkeit;
+    ssp:provenienz ssp:ki-entwurf.
 _:b109_b1 a ssp:Feld;
-    rdf:value "Ehehindernis aus vorangegangenem Unrecht.";
+    rdf:value "Wer öffentlich mit der Frau eines anderen Ehebruch begeht oder eine Frau oder Jungfrau vergewaltigt und sie danach heiratet, gewinnt mit ihr niemals eheliche Kinder.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b109_b10 a ssp:Feld;
+    rdf:value "Keine ehelichen Kinder aus einer Ehe nach Ehebruch oder Notzucht";
     ssp:provenienz ssp:ki-entwurf.
 _:b109_b2 ssp:handschriftSeite 33;
     ssp:zuordnung "claude-visual".
-_:b109_b3 a ssp:Fundstelle;
+_:b109_b3 a ssp:Feld;
+    rdf:value "VIII";
+    ssp:hinweis "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b109_b4 a ssp:Fundstelle;
     ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n56/mode/1up>;
     ssp:digitalisatBlatt 57;
     ssp:luebbenBisSeite "25";
@@ -708,15 +918,25 @@ _:b109_b3 a ssp:Fundstelle;
     ssp:luebbenSeite "25";
     ssp:luebbenZeile 12;
     ssp:methode "hocr-abgleich".
-_:b109_b4 a ssp:Feld;
+_:b109_b5 a ssp:OcrHinweis;
+    ssp:art "fussnote";
+    ssp:belegDruck "Druckbild Lübben S. 24";
+    ssp:hinweis "Im Druck „to ‖ (f. 23) echte“ (Blattwechsel der Hs.).";
+    ssp:ocrForm "se dar na to echte";
+    ssp:provenienz ssp:ki-entwurf.
+_:b109_b6 a ssp:Feld;
     rdf:value "Swe so enes mannes wif behoret openbare eder wif eder maghet nodeghet, nimpt he se dar na to echte, echte kint ne wint he nimber bi er.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
     ssp:provenienz ssp:quelle.
-_:b109_b5 a ssp:Feld;
+_:b109_b7 a ssp:Feld;
     rdf:value "Wer öffentlich mit der Frau eines anderen Mannes Ehebruch begeht oder eine Frau oder Jungfrau vergewaltigt und sie danach zur Ehe nimmt, bekommt mit ihr niemals eheliche Kinder.";
     ssp:provenienz ssp:ki-entwurf.
-_:b109_b6 ssp:provenienz ssp:ki-entwurf.
-_:b109_b7 a ssp:Feld;
-    rdf:value "Ehe nach Ehebruch oder Vergewaltigung";
+_:b109_b8 a ssp:Querverweis;
+    ssp:art "inhaltlich";
+    ssp:grund "Anfechtung der Ehelichkeit";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:ziel id:lr-i-36.
+_:b109_b9 ssp:betrifft rolle:ehefrau, rolle:maget, rolle:mann;
     ssp:provenienz ssp:ki-entwurf.
 _:b10_b0 ssp:provenienz ssp:ki-entwurf.
 _:b10_b1 a ssp:Feld;
@@ -758,47 +978,16 @@ _:b10_b8 a ssp:Feld;
 _:b10_b9 a ssp:Feld;
     rdf:value "Der Mann kann allen Beschuldigungen mit seinem Unschuldseid entgehen, von denen niemand bezeugen kann, dass sie vor Gericht geschehen sind.";
     ssp:provenienz ssp:ki-entwurf.
-_:b110_b0 ssp:provenienz ssp:ki-entwurf.
+_:b110_b0 ssp:betrifft begriff:ehelichkeit, begriff:eid, begriff:eigen, begriff:lehen, begriff:rechtlosigkeit, begriff:reichsacht;
+    ssp:provenienz ssp:ki-entwurf.
 _:b110_b1 a ssp:Feld;
-    rdf:value "Zentrale Bestimmung zur Rechtlosigkeit als Minderung des Rechtsstatus.";
+    rdf:value "Rechtlos sind Lohnkämpfer und ihre Kinder, Spielleute, unehelich Geborene, wer Diebstahl oder Raub durch Sühne beglichen hat und überführt ist, und wer Leib, Haut und Haar ausgelöst hat. Wer Jahr und Tag in der Reichsacht ist, wird rechtlos; Lehen fallen an den Herrn, Eigen an die königliche Gewalt, aus der die Erben es binnen Jahr und Tag lösen müssen. Der Geächtete kann sich aus der Acht lösen, sein Recht aber nur durch Tjost vor dem Heer des Kaisers zurückgewinnen, sein Gut nicht.";
     ssp:provenienz ssp:ki-entwurf.
-_:b110_b10 ssp:handschriftSeite 34;
-    ssp:zuordnung "estimate-lines".
+_:b110_b10 a ssp:Feld;
+    rdf:value "X";
+    ssp:hinweis "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XI";
+    ssp:provenienz ssp:ki-entwurf.
 _:b110_b11 a ssp:Fundstelle;
-    ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n56/mode/1up>;
-    ssp:digitalisatBlatt 57;
-    ssp:luebbenSeite "25";
-    ssp:luebbenZeile 27;
-    ssp:methode "hocr-abgleich".
-_:b110_b12 a ssp:Feld;
-    rdf:value "Echte kindere mach de vnechte man seder mer nicht Winnen. Swe iar unde dach in des rikes achte is unde eme na der iartale echt unde recht uerdelt wirt, ut der achte mach he sie dan noch ten, so dat eme mit der achte niman sinen lif nemen ne mach. In sin recht ne can he auer nicht weder comen, he ne dyostere uor des keysers schare, dar he enen anderen coninch mit stride bestad; so wint he weder sin recht unde nicht sin göd, dat eme uerdelt is.";
-    ssp:provenienz ssp:quelle.
-_:b110_b13 a ssp:Feld;
-    rdf:value "Eheliche Kinder kann der rechtlose Mann danach nicht mehr bekommen. Wer Jahr und Tag in der Reichsacht ist und dem nach Ablauf dieser Frist Ehe und Recht abgesprochen werden, kann sich danach zwar noch aus der Acht lösen, so dass ihm wegen der Acht niemand das Leben nehmen darf. In sein Recht kann er aber nicht zurückkehren, es sei denn, er tjostiert vor dem Heer des Kaisers, wenn dieser einen anderen König im Kampf angreift; so gewinnt er sein Recht zurück, nicht aber sein Gut, das ihm abgesprochen wurde.";
-    ssp:provenienz ssp:ki-entwurf.
-_:b110_b14 ssp:provenienz ssp:ki-entwurf.
-_:b110_b15 a ssp:Feld;
-    rdf:value "Rechtlose und Geächtete";
-    ssp:provenienz ssp:ki-entwurf.
-_:b110_b2 ssp:handschriftSeite 33;
-    ssp:zuordnung "claude-visual".
-_:b110_b3 a ssp:Fundstelle;
-    ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n56/mode/1up>;
-    ssp:digitalisatBlatt 57;
-    ssp:luebbenBisSeite "25";
-    ssp:luebbenBisZeile 18;
-    ssp:luebbenSeite "25";
-    ssp:luebbenZeile 14;
-    ssp:methode "hocr-abgleich".
-_:b110_b4 a ssp:Feld;
-    rdf:value "Kempen unde ere kindere, spellude unde alle de unecht gheboren sin unde de düue eder rof sonet eder weder gheuet, unde ses uor richte vorwunnen werdet, eder de lif, hud unde har ledegLet, de sunt alle rechtlos.";
-    ssp:provenienz ssp:quelle.
-_:b110_b5 a ssp:Feld;
-    rdf:value "Lohnkämpfer und ihre Kinder, Spielleute und alle, die unehelich geboren sind, ferner die Diebstahl oder Raub durch Sühne oder Rückgabe beglichen haben und deswegen vor Gericht überführt worden sind, oder die Leib, Haut und Haar ausgelöst haben – sie alle sind rechtlos.";
-    ssp:provenienz ssp:ki-entwurf.
-_:b110_b6 ssp:handschriftSeite 33, 34;
-    ssp:zuordnung "claude-visual".
-_:b110_b7 a ssp:Fundstelle;
     ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n56/mode/1up>;
     ssp:digitalisatBlatt 57;
     ssp:luebbenBisSeite "25";
@@ -806,19 +995,174 @@ _:b110_b7 a ssp:Fundstelle;
     ssp:luebbenSeite "25";
     ssp:luebbenZeile 18;
     ssp:methode "hocr-abgleich".
-_:b110_b8 a ssp:Feld;
-    rdf:value "De iar unde dach in des rikes achte sin, de delt men rechtlos unde uerdelt em eghen unde len, dat len den herren ledich, dat eghen in de conincliken walt. Ne tedet de emen r) nicht ut der conincliken walt binnen iare unde dage mit eren ede, se uerleset it mit sament gheneme, it ne beneme eme echte not, dat se nicht uore comen ne moghew; de not sal men auer bewisen, als en recht is. Denestmanne eghen ne mach in de conincliken walt nicht comen noch buten eres Leren walt, ofte se sie vor werket an eren rechte.";
-    ssp:provenienz ssp:quelle.
-_:b110_b9 a ssp:Feld;
+_:b110_b12 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 24";
+    ssp:hinweis "„n“ in „eruen“ kursiv (Besserung Lübbens); Lübben Fn. 1: Hs. erue.";
+    ssp:lesung "Ne tedet de eruen nicht";
+    ssp:ocrForm "Ne tedet de emen r) nicht";
+    ssp:provenienz ssp:ki-entwurf.
+_:b110_b13 a ssp:OcrHinweis;
+    ssp:art "fussnote";
+    ssp:belegDruck "Druckbild Lübben S. 24";
+    ssp:hinweis "Lübben Fn. 2: Hs. ghenemente.";
+    ssp:ocrForm "mit sament gheneme";
+    ssp:provenienz ssp:ki-entwurf.
+_:b110_b14 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 24";
+    ssp:hinweis "„se“ und „n“ in „moghen“ kursiv; Lübben Fn. 3: Hs. he .. moghe, der Sing. wol veranlasst durch das vorhergehende eme, das Sing. u. Plur. (= ene) sein kann.";
+    ssp:lesung "comen ne moghen";
+    ssp:ocrForm "comen ne moghew";
+    ssp:provenienz ssp:ki-entwurf.
+_:b110_b15 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 24";
+    ssp:lesung "buten eres heren walt, ofte se sic vorwerket";
+    ssp:ocrForm "buten eres Leren walt, ofte se sie vor werket";
+    ssp:provenienz ssp:ki-entwurf.
+_:b110_b16 a ssp:Feld;
+    rdf:value "De iar unde dach in des rikes achte sin, de delt men rechtlos unde uerdelt em eghen unde len, dat len den herren ledich, dat eghen in de conincliken walt. Ne tedet de eruen nicht ut der conincliken walt binnen iare unde dage mit eren ede, se uerleset it mit sament gheneme, it ne beneme eme echte not, dat se nicht uore comen ne moghen; de not sal men auer bewisen, als en recht is. Denestmanne eghen ne mach in de conincliken walt nicht comen noch buten eres heren walt, ofte se sic vorwerket an eren rechte.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b110_b17 a ssp:Feld;
     rdf:value "Wer Jahr und Tag in der Acht des Reiches ist, den erklärt man für rechtlos und spricht ihm Eigen und Lehen ab: das Lehen fällt dem Herrn heim, das Eigen der königlichen Gewalt. Holen die Erben es nicht binnen Jahr und Tag mit ihrem Eid aus der königlichen Gewalt, so verlieren sie es zusammen mit ihm, es sei denn, echte Not hat sie daran gehindert, vor Gericht zu erscheinen; die Not muss man aber, wie es Recht ist, nachweisen. Das Eigen von Dienstleuten kann nicht in die königliche Gewalt kommen und auch nicht aus der Gewalt ihres Herrn, wenn sie sich an ihrem Recht verwirken.";
     ssp:provenienz ssp:ki-entwurf.
-_:b111_b0 ssp:provenienz ssp:ki-entwurf.
+_:b110_b18 ssp:handschriftSeite 34;
+    ssp:zuordnung "estimate-lines".
+_:b110_b19 a ssp:Fundstelle;
+    ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n56/mode/1up>;
+    ssp:digitalisatBlatt 57;
+    ssp:luebbenSeite "25";
+    ssp:luebbenZeile 27;
+    ssp:methode "hocr-abgleich".
+_:b110_b2 ssp:handschriftSeite 33;
+    ssp:zuordnung "claude-visual".
+_:b110_b20 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 24–25";
+    ssp:hinweis "Im Druck „mer ‖ (f. 23b) nicht“ (Blattwechsel der Hs.).";
+    ssp:lesung "seder mer nicht winnen";
+    ssp:ocrForm "seder mer nicht Winnen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b110_b21 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 24–25";
+    ssp:hinweis "„n“ in „dan“ kursiv; Lübben Fn. 4: Hs. da.";
+    ssp:lesung "mach he sic dan noch ten";
+    ssp:ocrForm "mach he sie dan noch ten";
+    ssp:provenienz ssp:ki-entwurf.
+_:b110_b22 a ssp:OcrHinweis;
+    ssp:art "fussnote";
+    ssp:belegDruck "Druckbild Lübben S. 24–25";
+    ssp:hinweis "Lübben Fn. 5: Hs. neman.";
+    ssp:ocrForm "sinen lif nemen ne mach";
+    ssp:provenienz ssp:ki-entwurf.
+_:b110_b23 a ssp:OcrHinweis;
+    ssp:art "fussnote";
+    ssp:belegDruck "Druckbild Lübben S. 24–25";
+    ssp:hinweis "„dar“ kursiv; Lübben Fn. 6: Hs. de.";
+    ssp:ocrForm "schare, dar he enen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b110_b24 a ssp:OcrHinweis;
+    ssp:art "zeichen";
+    ssp:hinweis "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.";
+    ssp:ocrForm "ö";
+    ssp:provenienz ssp:ki-entwurf.
+_:b110_b25 a ssp:Feld;
+    rdf:value "Echte kindere mach de vnechte man seder mer nicht winnen. Swe iar unde dach in des rikes achte is unde eme na der iartale echt unde recht uerdelt wirt, ut der achte mach he sic dan noch ten, so dat eme mit der achte niman sinen lif nemen ne mach. In sin recht ne can he auer nicht weder comen, he ne dyostere uor des keysers schare, dar he enen anderen coninch mit stride bestad; so wint he weder sin recht unde nicht sin göd, dat eme uerdelt is.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b110_b26 a ssp:Feld;
+    rdf:value "Eheliche Kinder kann der rechtlose Mann danach nicht mehr bekommen. Wer Jahr und Tag in der Reichsacht ist und dem nach Ablauf dieser Frist Ehe und Recht abgesprochen werden, kann sich danach zwar noch aus der Acht lösen, so dass ihm wegen der Acht niemand das Leben nehmen darf. In sein Recht kann er aber nicht zurückkehren, es sei denn, er tjostiert vor dem Heer des Kaisers, wenn dieser einen anderen König im Kampf angreift; so gewinnt er sein Recht zurück, nicht aber sein Gut, das ihm abgesprochen wurde.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b110_b27 a ssp:Querverweis;
+    ssp:art "inhaltlich";
+    ssp:grund "Beweis der Rechtlosen";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:ziel id:lr-i-39.
+_:b110_b28 a ssp:Querverweis;
+    ssp:art "inhaltlich";
+    ssp:grund "Angeborenes Recht";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:ziel id:lr-i-16.
+_:b110_b29 ssp:betrifft rolle:dienstmann, rolle:erbe, rolle:kaempe, rolle:koenig, rolle:lehnsherr, rolle:rechtloser;
+    ssp:provenienz ssp:ki-entwurf.
+_:b110_b3 a ssp:Feld;
+    rdf:value "IX";
+    ssp:hinweis "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b110_b30 a ssp:Feld;
+    rdf:value "Rechtlose und Geächtete";
+    ssp:provenienz ssp:ki-entwurf.
+_:b110_b4 a ssp:Fundstelle;
+    ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n56/mode/1up>;
+    ssp:digitalisatBlatt 57;
+    ssp:luebbenBisSeite "25";
+    ssp:luebbenBisZeile 18;
+    ssp:luebbenSeite "25";
+    ssp:luebbenZeile 14;
+    ssp:methode "hocr-abgleich".
+_:b110_b5 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 24";
+    ssp:lesung "har ledeghet";
+    ssp:ocrForm "har ledegLet";
+    ssp:provenienz ssp:ki-entwurf.
+_:b110_b6 a ssp:OcrHinweis;
+    ssp:art "zeichen";
+    ssp:hinweis "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.";
+    ssp:ocrForm "ü";
+    ssp:provenienz ssp:ki-entwurf.
+_:b110_b7 a ssp:Feld;
+    rdf:value "Kempen unde ere kindere, spellude unde alle de unecht gheboren sin unde de düue eder rof sonet eder weder gheuet, unde ses uor richte vorwunnen werdet, eder de lif, hud unde har ledeghet, de sunt alle rechtlos.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b110_b8 a ssp:Feld;
+    rdf:value "Lohnkämpfer und ihre Kinder, Spielleute und alle, die unehelich geboren sind, ferner die Diebstahl oder Raub durch Sühne oder Rückgabe beglichen haben und deswegen vor Gericht überführt worden sind, oder die Leib, Haut und Haar ausgelöst haben – sie alle sind rechtlos.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b110_b9 ssp:handschriftSeite 33, 34;
+    ssp:zuordnung "claude-visual".
+_:b111_b0 ssp:betrifft begriff:eid, begriff:gottesurteil, begriff:rechtlosigkeit, begriff:unschuldseid, begriff:zweikampf;
+    ssp:provenienz ssp:ki-entwurf.
 _:b111_b1 a ssp:Feld;
-    rdf:value "Gottesurteile ersetzen den Eid, wenn die Eidesfähigkeit verloren ist.";
+    rdf:value "Wer sein Recht durch Raub oder Diebstahl verloren hat und erneut beschuldigt wird, kann sich nicht mit Eid reinigen. Er hat die Wahl zwischen drei Proben: glühendes Eisen tragen, bis zum Ellenbogen in einen siedenden Kessel greifen oder sich gegen einen Kämpen verteidigen.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b111_b10 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 25";
+    ssp:lesung "den kempen sic to werende";
+    ssp:ocrForm "den kempen sie to werende";
+    ssp:provenienz ssp:ki-entwurf.
+_:b111_b11 a ssp:OcrHinweis;
+    ssp:art "zeichen";
+    ssp:hinweis "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.";
+    ssp:ocrForm "ü";
+    ssp:provenienz ssp:ki-entwurf.
+_:b111_b12 a ssp:Feld;
+    rdf:value "De ere recht mit roue eder mit düue uerloren hebbet, ofte men se duue eder roues ander veyde schüldeghet, se ne moghen mit eren ede nicht unschuldich werden. Se hebbet drier core: dat gloyende isern to dregende eder in enen sedenghen ketel to gripende bet to den ellenboghen eder den kempen sic to werende.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b111_b13 a ssp:Feld;
+    rdf:value "Wer sein Recht durch Raub oder Diebstahl verloren hat, kann sich, wenn man ihn erneut wegen Diebstahls oder Raubes beschuldigt, nicht mit seinem Eid freischwören. Er hat drei Möglichkeiten zur Wahl: das glühende Eisen zu tragen, bis zum Ellenbogen in einen siedenden Kessel zu greifen oder sich gegen einen Kämpen zu verteidigen.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b111_b14 a ssp:Querverweis;
+    ssp:art "inhaltlich";
+    ssp:grund "Wer rechtlos ist";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:ziel id:lr-i-38.
+_:b111_b15 ssp:betrifft rolle:kaempe, rolle:rechtloser;
+    ssp:provenienz ssp:ki-entwurf.
+_:b111_b16 a ssp:Feld;
+    rdf:value "Rechtlose können sich nicht mit Eid reinigen – Wahl des Gottesurteils";
     ssp:provenienz ssp:ki-entwurf.
 _:b111_b2 ssp:handschriftSeite 34;
     ssp:zuordnung "estimate-lines".
-_:b111_b3 a ssp:Fundstelle;
+_:b111_b3 a ssp:Feld;
+    rdf:value "XIII";
+    ssp:hinweis "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b111_b4 a ssp:Fundstelle;
     ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n57/mode/1up>;
     ssp:digitalisatBlatt 58;
     ssp:luebbenBisSeite "26";
@@ -826,15 +1170,36 @@ _:b111_b3 a ssp:Fundstelle;
     ssp:luebbenSeite "26";
     ssp:luebbenZeile 1;
     ssp:methode "hocr-abgleich".
-_:b111_b4 a ssp:Feld;
-    rdf:value "De crc recht mit roue eder mit düue uerloren bebbet, oftc inen se duue eder roues ander veyde schüldeghet, sc ne moghen mit eren ede nicht Unschuldich werden. Se hebbet drier core: dat gloyende isern to drehende eder in enen sedenghen ketel to gripende bet to den ellenboghen eder den kempen sie to werende.";
-    ssp:provenienz ssp:quelle.
-_:b111_b5 a ssp:Feld;
-    rdf:value "Wer sein Recht durch Raub oder Diebstahl verloren hat, kann sich, wenn man ihn erneut wegen Diebstahls oder Raubes beschuldigt, nicht mit seinem Eid freischwören. Er hat drei Möglichkeiten zur Wahl: das glühende Eisen zu tragen, bis zum Ellenbogen in einen siedenden Kessel zu greifen oder sich gegen einen Kämpen zu verteidigen.";
+_:b111_b5 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 25";
+    ssp:hinweis "„recht“ kursiv; Lübben Fn. 1: fehlt in dem Text; in der Tafel steht es.";
+    ssp:lesung "De ere recht";
+    ssp:ocrForm "De crc recht";
     ssp:provenienz ssp:ki-entwurf.
-_:b111_b6 ssp:provenienz ssp:ki-entwurf.
-_:b111_b7 a ssp:Feld;
-    rdf:value "Gottesurteil für Rechtlose";
+_:b111_b6 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 25";
+    ssp:lesung "uerloren hebbet, ofte men se duue";
+    ssp:ocrForm "uerloren bebbet, oftc inen se duue";
+    ssp:provenienz ssp:ki-entwurf.
+_:b111_b7 a ssp:OcrHinweis;
+    ssp:art "fussnote";
+    ssp:belegDruck "Druckbild Lübben S. 25";
+    ssp:hinweis "Lübben Fn. 2: d. i. anderweide, = iterum.";
+    ssp:ocrForm "ander veyde";
+    ssp:provenienz ssp:ki-entwurf.
+_:b111_b8 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 25";
+    ssp:lesung "se ne moghen mit eren ede nicht unschuldich";
+    ssp:ocrForm "sc ne moghen mit eren ede nicht Unschuldich";
+    ssp:provenienz ssp:ki-entwurf.
+_:b111_b9 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 25";
+    ssp:lesung "isern to dregende";
+    ssp:ocrForm "isern to drehende";
     ssp:provenienz ssp:ki-entwurf.
 _:b112_b0 ssp:betrifft begriff:erbe, begriff:gebrechen, begriff:lehen, begriff:lehnrecht;
     ssp:provenienz ssp:ki-entwurf.
@@ -940,13 +1305,23 @@ _:b112_b9 a ssp:OcrHinweis;
     ssp:lesung "lantrechte";
     ssp:ocrForm "lantrcchtc";
     ssp:provenienz ssp:ki-entwurf.
-_:b113_b0 ssp:provenienz ssp:ki-entwurf.
+_:b113_b0 ssp:betrifft begriff:lehnrecht, begriff:rechtlosigkeit;
+    ssp:provenienz ssp:ki-entwurf.
 _:b113_b1 a ssp:Feld;
-    rdf:value "Lehnrechtliche Treuepflicht wird mit Ehr- und Lehnsverlust sanktioniert.";
+    rdf:value "Wer der Treulosigkeit überführt wird oder aus dem Reichsdienst geflohen ist, verliert Ehre und Lehnrecht, nicht aber das Leben.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b113_b10 ssp:betrifft rolle:person;
+    ssp:provenienz ssp:ki-entwurf.
+_:b113_b11 a ssp:Feld;
+    rdf:value "Treulosigkeit und Heerflucht";
     ssp:provenienz ssp:ki-entwurf.
 _:b113_b2 ssp:handschriftSeite 34;
     ssp:zuordnung "estimate-lines".
-_:b113_b3 a ssp:Fundstelle;
+_:b113_b3 a ssp:Feld;
+    rdf:value "XIIII";
+    ssp:hinweis "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen";
+    ssp:provenienz ssp:ki-entwurf.
+_:b113_b4 a ssp:Fundstelle;
     ssp:digitalisat <https://archive.org/details/dersachsenspiege00lbbe/page/n57/mode/1up>;
     ssp:digitalisatBlatt 58;
     ssp:luebbenBisSeite "26";
@@ -954,22 +1329,32 @@ _:b113_b3 a ssp:Fundstelle;
     ssp:luebbenSeite "26";
     ssp:luebbenZeile 6;
     ssp:methode "hocr-abgleich".
-_:b113_b4 a ssp:OcrHinweis;
-    ssp:art "unsicher";
-    ssp:hinweis "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft";
-    ssp:lesung "lenreclit unde";
-    ssp:ocrForm "lenreclit (f* unde";
+_:b113_b5 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 25";
+    ssp:hinweis "Im Druck „trůelos“ und „hereulůchtich“ (u mit übergesetztem o).";
+    ssp:lesung "Swe trüelos beredet wirt, eder hereulüchtich ut des rikes";
+    ssp:ocrForm "Swe tiüelos beredet wirt, eder hcrenluehtieh nt des rikes";
     ssp:provenienz ssp:ki-entwurf.
-_:b113_b5 a ssp:Feld;
-    rdf:value "Swe tiüelos beredet wirt, eder hcrenluehtieh nt des rikes deneste, den uerdelt men sine ere unde sin lenreclit (f* unde nicht sin lif.";
-    ssp:provenienz ssp:quelle.
-_:b113_b6 a ssp:Feld;
+_:b113_b6 a ssp:OcrHinweis;
+    ssp:art "korrigiert";
+    ssp:belegDruck "Druckbild Lübben S. 25";
+    ssp:hinweis "Im Druck „lenrecht ‖ (f. 24) unde“ (Blattwechsel der Hs.).";
+    ssp:lesung "sin lenrecht unde";
+    ssp:ocrForm "sin lenreclit (f* unde";
+    ssp:provenienz ssp:ki-entwurf.
+_:b113_b7 a ssp:Feld;
+    rdf:value "Swe trüelos beredet wirt, eder hereulüchtich ut des rikes deneste, den uerdelt men sine ere unde sin lenrecht unde nicht sin lif.";
+    ssp:hinweis "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist";
+    ssp:provenienz ssp:ki-entwurf.
+_:b113_b8 a ssp:Feld;
     rdf:value "Wer als treulos überführt wird oder als einer, der aus dem Heeresdienst des Reiches geflohen ist, dem spricht man seine Ehre und sein Lehnrecht ab, nicht aber sein Leben.";
     ssp:provenienz ssp:ki-entwurf.
-_:b113_b7 ssp:provenienz ssp:ki-entwurf.
-_:b113_b8 a ssp:Feld;
-    rdf:value "Treulosigkeit und Heerflucht";
-    ssp:provenienz ssp:ki-entwurf.
+_:b113_b9 a ssp:Querverweis;
+    ssp:art "inhaltlich";
+    ssp:grund "Verlust des Rechts";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:ziel id:lr-i-38.
 _:b114_b0 ssp:betrifft begriff:balemuenden, begriff:eigen, begriff:gewere, begriff:klage, begriff:ladung, begriff:lehen, begriff:leibzucht, begriff:vormundschaft;
     ssp:provenienz ssp:ki-entwurf.
 _:b114_b1 a ssp:Feld;
@@ -14731,6 +15116,21 @@ _:b313_b1 a ssp:Feld;
 _:b313_b10 a ssp:Feld;
     rdf:value "Vormund, den der Richter für eine bestimmte Klage oder Gerichtssitzung bestellt.";
     ssp:provenienz ssp:ki-entwurf.
+_:b313_b100 a ssp:Feld;
+    rdf:value "Minderung der Rechtsstellung: Rechtlose können nach Ldr. I 39 nicht mit Eid unschuldig werden, nach Ldr. I 38 § 3 keine ehelichen Kinder mehr gewinnen.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b313_b101 a ssp:Feld;
+    rdf:value "Beweis durch Probe: glühendes Eisen tragen, in den siedenden Kessel greifen oder Zweikampf gegen einen Kämpen; nach Ldr. I 39 die Wahl des Rechtlosen statt des Eides.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b313_b102 a ssp:Feld;
+    rdf:value "Ein Schatz, der tiefer liegt, als der Pflug geht, gehört nach Ldr. I 35 der königlichen Gewalt; Silber darf nur mit Willen des Grundherrn gebrochen werden.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b313_b103 a ssp:Feld;
+    rdf:value "Geburt aus rechter Ehe; zu früh oder zu spät geborene Kinder können angefochten werden (Ldr. I 36), aus einer Ehe nach Ehebruch oder Notzucht gehen keine ehelichen Kinder hervor (Ldr. I 37).";
+    ssp:provenienz ssp:ki-entwurf.
+_:b313_b104 a ssp:Feld;
+    rdf:value "Kind, das nach dem Tod des Vaters geboren wird; lebt es nachweislich (vier Männer, zwei Frauen als Zeugen), erbt es und vererbt weiter an die Mutter (Ldr. I 33).";
+    ssp:provenienz ssp:ki-entwurf.
 _:b313_b11 a ssp:Feld;
     rdf:value "Person, die unter Vormundschaft steht.";
     ssp:provenienz ssp:ki-entwurf.
@@ -15009,6 +15409,18 @@ _:b313_b94 a ssp:Feld;
     ssp:provenienz ssp:ki-entwurf.
 _:b313_b95 a ssp:Feld;
     rdf:value "Verlust eines Rechts durch langes Schweigen; nach Ldr. I 29 beim Sachsen an Eigen und Hufen erst nach dreißig Jahren und Jahr und Tag, beim Reich und beim Schwaben nie, solange sie es bezeugen können.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b313_b96 a ssp:Feld;
+    rdf:value "Wer nach Ldr. I 38 rechtlos ist (u. a. Lohnkämpfer und ihre Kinder, Spielleute, unehelich Geborene, überführte Diebe und Räuber, wer Jahr und Tag in der Reichsacht ist); er kann sich nicht mit Eid reinigen (Ldr. I 39).";
+    ssp:provenienz ssp:ki-entwurf.
+_:b313_b97 a ssp:Feld;
+    rdf:value "Wer für Lohn den gerichtlichen Zweikampf für andere ficht; Kämpen und ihre Kinder sind rechtlos (Ldr. I 38 § 1).";
+    ssp:provenienz ssp:ki-entwurf.
+_:b313_b98 a ssp:Feld;
+    rdf:value "Unfreier Dienstmann eines Herrn; sein Eigen fällt nach Ldr. I 38 § 2 weder an die königliche Gewalt noch aus der Gewalt seines Herrn.";
+    ssp:provenienz ssp:ki-entwurf.
+_:b313_b99 a ssp:Feld;
+    rdf:value "Ausschluss aus dem Rechtsschutz des Reiches; wer Jahr und Tag darin bleibt, wird rechtlos, Lehen fallen an den Herrn, Eigen an die königliche Gewalt (Ldr. I 38 §§ 2–3).";
     ssp:provenienz ssp:ki-entwurf.
 _:b31_b0 ssp:provenienz ssp:ki-entwurf.
 _:b31_b1 a ssp:Feld;
@@ -22191,6 +22603,14 @@ begriff:ebenbuertigkeit a ssp:Konzept, ssp:Rechtsbegriff;
     skos:prefLabel "Ebenbürtigkeit";
     ssp:formOriginal "euenbordich", "euenbordighe";
     ssp:provenienz ssp:ki-entwurf.
+begriff:ehelichkeit a ssp:Konzept, ssp:Rechtsbegriff;
+    skos:altLabel "Ehelichkeit", "echte Geburt", "uneheliche Geburt";
+    skos:definition _:b313_b103;
+    skos:inScheme ssp:Rechtsbegriffe;
+    skos:prefLabel "Eheliche Geburt";
+    skos:related begriff:geburtsrecht, rolle:kind;
+    ssp:formOriginal "echte kint", "unecht gheboren";
+    ssp:provenienz ssp:ki-entwurf.
 begriff:eid a ssp:Konzept, ssp:Rechtsbegriff;
     skos:altLabel "Schwur";
     skos:definition _:b313_b45;
@@ -22304,6 +22724,14 @@ begriff:gewere a ssp:Konzept, ssp:Rechtsbegriff;
     ssp:formOriginal "were";
     ssp:hinweis "DRW führt Gewere im Sammelartikel „Gewähr, Gewere“; daher kein eindeutiger Link.";
     ssp:provenienz ssp:ki-entwurf.
+begriff:gottesurteil a ssp:Konzept, ssp:Rechtsbegriff;
+    skos:altLabel "Feuerprobe", "Kesselfang", "Ordal";
+    skos:definition _:b313_b101;
+    skos:inScheme ssp:Rechtsbegriffe;
+    skos:prefLabel "Gottesurteil";
+    skos:related begriff:eid, begriff:zweikampf;
+    ssp:formOriginal "gloyende isern", "sedenghen ketel";
+    ssp:provenienz ssp:ki-entwurf.
 begriff:handhafte-tat a ssp:Konzept, ssp:Rechtsbegriff;
     skos:altLabel "Tat auf frischer Tat";
     skos:definition _:b313_b43;
@@ -22401,6 +22829,22 @@ begriff:notklage a ssp:Konzept, ssp:Rechtsbegriff;
     skos:prefLabel "Notklage";
     ssp:formOriginal "notnüftigher claghe";
     ssp:provenienz ssp:ki-entwurf.
+begriff:rechtlosigkeit a ssp:Konzept, ssp:Rechtsbegriff;
+    skos:altLabel "Ehrlosigkeit", "Verlust des Rechts";
+    skos:definition _:b313_b100;
+    skos:inScheme ssp:Rechtsbegriffe;
+    skos:prefLabel "Rechtlosigkeit";
+    skos:related begriff:eid, rolle:rechtloser;
+    ssp:formOriginal "rechtlos";
+    ssp:provenienz ssp:ki-entwurf.
+begriff:reichsacht a ssp:Konzept, ssp:Rechtsbegriff;
+    skos:altLabel "Acht", "Oberacht";
+    skos:definition _:b313_b99;
+    skos:inScheme ssp:Rechtsbegriffe;
+    skos:prefLabel "Reichsacht";
+    skos:related begriff:ungericht, rolle:rechtloser;
+    ssp:formOriginal "des rikes achte";
+    ssp:provenienz ssp:ki-entwurf.
 begriff:ruege a ssp:Konzept, ssp:Rechtsbegriff;
     skos:altLabel "Anzeige", "Rügepflicht";
     skos:definition _:b313_b51;
@@ -22408,6 +22852,22 @@ begriff:ruege a ssp:Konzept, ssp:Rechtsbegriff;
     skos:inScheme ssp:Rechtsbegriffe;
     skos:prefLabel "Rüge (Anzeige von Vergehen)";
     ssp:formOriginal "wrogen", "wroghen";
+    ssp:provenienz ssp:ki-entwurf.
+begriff:schatzregal a ssp:Konzept, ssp:Rechtsbegriff;
+    skos:altLabel "Bergregal", "Schatzregal", "Silberabbau";
+    skos:definition _:b313_b102;
+    skos:inScheme ssp:Rechtsbegriffe;
+    skos:prefLabel "Schatzfund";
+    skos:related rolle:koenig;
+    ssp:formOriginal "schat", "suluer";
+    ssp:provenienz ssp:ki-entwurf.
+begriff:schwangerschaft a ssp:Konzept, ssp:Rechtsbegriff;
+    skos:altLabel "Lebendgeburt", "Schwangerschaft der Witwe", "posthumes Kind";
+    skos:definition _:b313_b104;
+    skos:inScheme ssp:Rechtsbegriffe;
+    skos:prefLabel "Nachgeborenes Kind";
+    skos:related begriff:erbe, begriff:zeugenbeweis, rolle:witwe;
+    ssp:formOriginal "barhaftich", "kint dreget";
     ssp:provenienz ssp:ki-entwurf.
 begriff:sippe a ssp:Konzept, ssp:Rechtsbegriff;
     skos:altLabel "Sippezahl", "Verwandtschaft", "Verwandtschaftsgrad";
@@ -28940,220 +29400,582 @@ id:lr-i-31-s2-r3 a ssp:Rechtssatz;
     ssp:wortlaut "de man ne can an sines wiues göde nine andere were winnen".
 id:lr-i-32 a ssp:Artikel;
     ssp:artikelNr 32;
-    ssp:bearbeitungsstufe "basis";
+    ssp:bearbeitungsstufe "vertieft";
     ssp:begriffe _:b104_b0;
     ssp:beschreibungModern _:b104_b1;
+    ssp:betrifftBegriff begriff:eigen, begriff:leibzucht, begriff:zeugenbeweis;
+    ssp:betrifftRolle rolle:frau;
     ssp:buch "lr-i";
     ssp:hatParagraph id:lr-i-32-s1;
-    ssp:rollen _:b104_b6;
+    ssp:querverweis _:b104_b9;
+    ssp:rollen _:b104_b10;
     ssp:status ssp:ki-entwurf;
-    ssp:titelModern _:b104_b7;
+    ssp:titelModern _:b104_b11;
+    ssp:verweistAuf id:lr-i-21;
     ssp:zitierform "Ldr. I 32".
 id:lr-i-32-s1 a ssp:Paragraph;
     ssp:handschrift _:b104_b2;
-    ssp:luebben _:b104_b3;
+    ssp:hatRechtssatz id:lr-i-32-s1-r1, id:lr-i-32-s1-r2;
+    ssp:kapitelOldenburg _:b104_b3;
+    ssp:luebben _:b104_b4;
+    ssp:ocrHinweis _:b104_b5, _:b104_b6;
     ssp:paragraphNr 1;
     ssp:teilVon id:lr-i-32;
     ssp:textOcr "Nin wif ne mach oc to egene behalden ir liftucht noch ir erue na eren dode, de wile men dat tilgen inagh, dat it ir to eren liue gheuen su Spreket se, dat it ir eghen si, vnde wirt se dar af ghcwist mit rechte, se heuet beyde eghen unde liftucht uorlorn.";
-    ssp:textOriginal _:b104_b4;
-    ssp:uebersetzungFrei _:b104_b5;
+    ssp:textOriginal _:b104_b7;
+    ssp:uebersetzungFrei _:b104_b8;
     ssp:zitierform "Ldr. I 32 § 1".
+id:lr-i-32-s1-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:frau;
+    ssp:bedingung "solange bewiesen werden kann, dass es nur auf Lebenszeit gegeben ist";
+    ssp:begriffe begriff:eigen, begriff:leibzucht;
+    ssp:beleg "lr-i-32 § 1";
+    ssp:belegtIn id:lr-i-32-s1;
+    ssp:betrifftBegriff begriff:eigen, begriff:leibzucht;
+    ssp:betrifftRolle rolle:frau;
+    ssp:handlung "ihre Leibzucht als Eigen behalten oder vererben";
+    ssp:modalitaet ssp:darf_nicht;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Keine Frau kann ihre Leibzucht oder ihr Erbe nach ihrem Tod als Eigen behalten, solange man beweisen kann, dass es ihr nur auf Lebenszeit gegeben ist.";
+    ssp:wortlaut "Nin wif ne mach oc to egene behalden ir liftucht noch ir erue na eren dode".
+id:lr-i-32-s1-r2 a ssp:Rechtssatz;
+    ssp:adressat rolle:frau;
+    ssp:bedingung "wenn sie Eigentum behauptet und überführt wird";
+    ssp:begriffe begriff:eigen, begriff:leibzucht;
+    ssp:beleg "lr-i-32 § 1";
+    ssp:belegtIn id:lr-i-32-s1;
+    ssp:betrifftBegriff begriff:eigen, begriff:leibzucht;
+    ssp:betrifftRolle rolle:frau;
+    ssp:handlung "Eigen und Leibzucht verlieren, wenn sie fälschlich Eigentum behauptet";
+    ssp:modalitaet ssp:wird;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Behauptet sie, es sei ihr Eigen, und wird sie mit Recht überführt, verliert sie Eigen und Leibzucht.";
+    ssp:wortlaut "se heuet beyde eghen unde liftucht uorlorn".
 id:lr-i-33 a ssp:Artikel;
     ssp:artikelNr 33;
-    ssp:bearbeitungsstufe "basis";
+    ssp:bearbeitungsstufe "vertieft";
     ssp:begriffe _:b105_b0;
     ssp:beschreibungModern _:b105_b1;
+    ssp:betrifftBegriff begriff:dreissigster, begriff:ebenbuertigkeit, begriff:erbe, begriff:lehen, begriff:schwangerschaft, begriff:zeugenbeweis;
+    ssp:betrifftRolle rolle:kind, rolle:lehnsherr, rolle:mutter, rolle:witwe;
     ssp:buch "lr-i";
     ssp:hatParagraph id:lr-i-33-s1;
-    ssp:rollen _:b105_b7;
+    ssp:querverweis _:b105_b12, _:b105_b13;
+    ssp:rollen _:b105_b14;
     ssp:status ssp:ki-entwurf;
-    ssp:titelModern _:b105_b8;
+    ssp:titelModern _:b105_b15;
+    ssp:verweistAuf id:lr-i-17, id:lr-i-36;
     ssp:zitierform "Ldr. I 33".
 id:lr-i-33-s1 a ssp:Paragraph;
     ssp:handschrift _:b105_b2;
-    ssp:luebben _:b105_b3;
-    ssp:ocrHinweis _:b105_b4;
+    ssp:hatRechtssatz id:lr-i-33-s1-r1, id:lr-i-33-s1-r2, id:lr-i-33-s1-r3, id:lr-i-33-s1-r4;
+    ssp:kapitelOldenburg _:b105_b3;
+    ssp:luebben _:b105_b4;
+    ssp:ocrHinweis _:b105_b5, _:b105_b6, _:b105_b7, _:b105_b8, _:b105_b9;
     ssp:paragraphNr 1;
     ssp:teilVon id:lr-i-33;
     ssp:textOcr "Nu uornemet um en wif, de kint dreget na ires mannes dode unde sich barhaftich wiset to der bigraft eder to deme drittigesten; wirt dat kint leuendich gheborcn unde heuet de vrowe des tuch an ver mannen, det ghehort hebbet, unde an twen wiuen, de ir holpen to eren arebeyde, dat kint behalt des vader erue, unde sterft it dar na, it erft uppe de moder, ofte se eme euenbordich is, vnde brekt al ghedinghe an des (f* uader lene, wente it leuede na des uader dode, so werdet de len den heren ledich, ofte dat kint beweist wirt unde ghesen also grot, dat it lifhagtich mochte wesen. Wirt it auer to der kerken bracht openbare, we it süt unde bort, de mot sines liues wol tuch sin.";
-    ssp:textOriginal _:b105_b5;
-    ssp:uebersetzungFrei _:b105_b6;
+    ssp:textOriginal _:b105_b10;
+    ssp:uebersetzungFrei _:b105_b11;
     ssp:zitierform "Ldr. I 33 § 1".
+id:lr-i-33-s1-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:kind;
+    ssp:bedingung "wenn sich die Frau beim Begräbnis oder Dreißigsten schwanger zeigte und die Lebendgeburt bezeugt ist";
+    ssp:begriffe begriff:erbe, begriff:schwangerschaft, begriff:zeugenbeweis;
+    ssp:beleg "lr-i-33 § 1";
+    ssp:belegtIn id:lr-i-33-s1;
+    ssp:betrifftBegriff begriff:erbe, begriff:schwangerschaft, begriff:zeugenbeweis;
+    ssp:betrifftRolle rolle:kind;
+    ssp:handlung "als nachgeborenes, lebend geborenes Kind das Erbe des Vaters erhalten";
+    ssp:modalitaet ssp:wird;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Wird das nach dem Tod des Vaters geborene Kind lebend geboren und hat die Frau dafür das Zeugnis von vier Männern, die es gehört haben, und zwei Frauen, die bei der Geburt halfen, erhält das Kind das Erbe des Vaters.";
+    ssp:wortlaut "dat kint behalt des vader erue".
+id:lr-i-33-s1-r2 a ssp:Rechtssatz;
+    ssp:adressat rolle:mutter;
+    ssp:bedingung "wenn sie ihm ebenbürtig ist";
+    ssp:begriffe begriff:ebenbuertigkeit, begriff:erbe;
+    ssp:beleg "lr-i-33 § 1";
+    ssp:belegtIn id:lr-i-33-s1;
+    ssp:betrifftBegriff begriff:ebenbuertigkeit, begriff:erbe;
+    ssp:betrifftRolle rolle:mutter;
+    ssp:handlung "das nachgeborene Kind beerben, wenn sie ihm ebenbürtig ist";
+    ssp:modalitaet ssp:wird;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Stirbt das Kind danach, vererbt es auf die Mutter, wenn sie ihm ebenbürtig ist.";
+    ssp:wortlaut "unde sterft it dar na, it erft uppe de moder, ofte se eme euenbordich is".
+id:lr-i-33-s1-r3 a ssp:Rechtssatz;
+    ssp:adressat rolle:lehnsherr;
+    ssp:bedingung "wenn das Kind vorgezeigt und als lebensfähig groß befunden wird";
+    ssp:begriffe begriff:lehen;
+    ssp:beleg "lr-i-33 § 1";
+    ssp:belegtIn id:lr-i-33-s1;
+    ssp:betrifftBegriff begriff:lehen;
+    ssp:betrifftRolle rolle:lehnsherr;
+    ssp:handlung "die Lehen des Vaters frei erhalten, wenn das nachgeborene Kind gelebt hat";
+    ssp:modalitaet ssp:wird;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Weil das Kind nach dem Tod des Vaters gelebt hat, bricht es alle Anwartschaften am Lehen des Vaters, und die Lehen werden dem Herrn frei, wenn das Kind vorgezeigt und als lebensfähig befunden wird.";
+    ssp:wortlaut "so werdet de len den heren ledich".
+id:lr-i-33-s1-r4 a ssp:Rechtssatz;
+    ssp:adressat rolle:person;
+    ssp:bedingung "wenn das Kind öffentlich zur Kirche gebracht wurde";
+    ssp:begriffe begriff:zeugenbeweis;
+    ssp:beleg "lr-i-33 § 1";
+    ssp:belegtIn id:lr-i-33-s1;
+    ssp:betrifftBegriff begriff:zeugenbeweis;
+    ssp:betrifftRolle rolle:person;
+    ssp:handlung "als Zeuge für das Leben des Kindes auftreten, wenn er es in der Kirche gesehen und gehört hat";
+    ssp:modalitaet ssp:darf;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Wird das Kind öffentlich zur Kirche gebracht, kann jeder, der es sieht und hört, Zeuge für sein Leben sein.";
+    ssp:wortlaut "Wirt it auer to der kerken bracht openbare, we it süt unde hort, de mot sines liues wol tuch sin".
 id:lr-i-34 a ssp:Artikel;
     ssp:artikelNr 34;
-    ssp:bearbeitungsstufe "basis";
+    ssp:bearbeitungsstufe "vertieft";
     ssp:begriffe _:b106_b0;
     ssp:beschreibungModern _:b106_b1;
+    ssp:betrifftBegriff begriff:auflassung, begriff:eigen, begriff:gewere, begriff:lehen, begriff:zeugenbeweis;
+    ssp:betrifftRolle rolle:erbe, rolle:koenig, rolle:lehnsherr, rolle:mann, rolle:richter, rolle:veraeusserer;
     ssp:buch "lr-i";
     ssp:hatParagraph id:lr-i-34-s1, id:lr-i-34-s2, id:lr-i-34-s3;
-    ssp:rollen _:b106_b15;
+    ssp:querverweis _:b106_b25;
+    ssp:rollen _:b106_b26;
     ssp:status ssp:ki-entwurf;
-    ssp:titelModern _:b106_b16;
+    ssp:titelModern _:b106_b27;
+    ssp:verweistAuf id:lr-i-52;
     ssp:zitierform "Ldr. I 34".
 id:lr-i-34-s1 a ssp:Paragraph;
     ssp:handschrift _:b106_b2;
-    ssp:luebben _:b106_b3;
+    ssp:hatRechtssatz id:lr-i-34-s1-r1, id:lr-i-34-s1-r2;
+    ssp:kapitelOldenburg _:b106_b3;
+    ssp:luebben _:b106_b4;
+    ssp:ocrHinweis _:b106_b5;
     ssp:paragraphNr 1;
     ssp:teilVon id:lr-i-34;
     ssp:textOcr "Ane des richters orlof mot en man sin eghen wTol uorgheuen in eruengelof, erste hes behalde ene halue houe unde ene wort, dar men enen waghen uppe wenden moghe; dar af sal he den richtere sines rechtes pleghen.";
-    ssp:textOriginal _:b106_b4;
-    ssp:uebersetzungFrei _:b106_b5;
+    ssp:textOriginal _:b106_b6;
+    ssp:uebersetzungFrei _:b106_b7;
     ssp:zitierform "Ldr. I 34 § 1".
+id:lr-i-34-s1-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:veraeusserer;
+    ssp:bedingung "mit Zustimmung der Erben, wenn er eine halbe Hufe und eine Hofstätte behält";
+    ssp:begriffe begriff:auflassung, begriff:eigen;
+    ssp:beleg "lr-i-34 § 1";
+    ssp:belegtIn id:lr-i-34-s1;
+    ssp:betrifftBegriff begriff:auflassung, begriff:eigen;
+    ssp:betrifftRolle rolle:veraeusserer;
+    ssp:handlung "sein Eigen ohne Erlaubnis des Richters mit Zustimmung der Erben weggeben";
+    ssp:modalitaet ssp:darf;
+    ssp:objekt "Eigen";
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Ohne Erlaubnis des Richters darf ein Mann sein Eigen mit Zustimmung der Erben weggeben, sofern er eine halbe Hufe und eine Hofstätte behält, auf der man einen Wagen wenden kann.";
+    ssp:wortlaut "Ane des richters orlof mot en man sin eghen wol uorgheuen in eruengelof".
+id:lr-i-34-s1-r2 a ssp:Rechtssatz;
+    ssp:adressat rolle:veraeusserer;
+    ssp:beleg "lr-i-34 § 1";
+    ssp:belegtIn id:lr-i-34-s1;
+    ssp:betrifftRolle rolle:richter, rolle:veraeusserer;
+    ssp:handlung "dem Richter von dem Behaltenen seine Rechte leisten";
+    ssp:modalitaet ssp:muss;
+    ssp:objektRolle rolle:richter;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Von dem Behaltenen soll er dem Richter seine Rechte leisten.";
+    ssp:wortlaut "dar af sal he den richtere sines rechtes pleghen".
 id:lr-i-34-s2 a ssp:Paragraph;
-    ssp:handschrift _:b106_b6;
-    ssp:luebben _:b106_b7;
+    ssp:handschrift _:b106_b8;
+    ssp:hatRechtssatz id:lr-i-34-s2-r1;
+    ssp:kapitelOldenburg _:b106_b9;
+    ssp:luebben _:b106_b10;
+    ssp:ocrHinweis _:b106_b11, _:b106_b12, _:b106_b13;
     ssp:paragraphNr 2;
     ssp:teilVon id:lr-i-34;
     ssp:textOcr "Swelich man sin eghen gift unde dat weder to lene eutfeyt, den herren ne helpt de gaue nicht, he ne behalde dat göth in ledichliken weren iar unde dach. Sint mach het sekerliken ghenen weder laten eder lenen, so dat be noch sin erue nin eghen dar an bereden ne magh.";
-    ssp:textOriginal _:b106_b8;
-    ssp:uebersetzungFrei _:b106_b9;
+    ssp:textOriginal _:b106_b14;
+    ssp:uebersetzungFrei _:b106_b15;
     ssp:zitierform "Ldr. I 34 § 2".
+id:lr-i-34-s2-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:lehnsherr;
+    ssp:bedingung "nach Jahr und Tag in lediger Gewere";
+    ssp:begriffe begriff:auflassung, begriff:eigen, begriff:gewere, begriff:lehen;
+    ssp:beleg "lr-i-34 § 2";
+    ssp:belegtIn id:lr-i-34-s2;
+    ssp:betrifftBegriff begriff:auflassung, begriff:eigen, begriff:gewere, begriff:lehen;
+    ssp:betrifftRolle rolle:lehnsherr;
+    ssp:handlung "das ihm aufgetragene Eigen erst nach Jahr und Tag lediger Gewere sicher zurückverleihen";
+    ssp:modalitaet ssp:darf;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Gibt jemand sein Eigen weg und empfängt es als Lehen zurück, nützt die Gabe dem Herrn nichts, solange er das Gut nicht Jahr und Tag in lediger Gewere hatte; danach kann er es sicher zurück auflassen oder verleihen.";
+    ssp:wortlaut "den herren ne helpt de gaue nicht, he ne behalde dat göth in ledichliken weren iar unde dach".
 id:lr-i-34-s3 a ssp:Paragraph;
-    ssp:handschrift _:b106_b10;
-    ssp:luebben _:b106_b11;
-    ssp:ocrHinweis _:b106_b12;
+    ssp:handschrift _:b106_b16;
+    ssp:hatRechtssatz id:lr-i-34-s3-r1;
+    ssp:kapitelOldenburg _:b106_b17;
+    ssp:luebben _:b106_b18;
+    ssp:ocrHinweis _:b106_b19, _:b106_b20, _:b106_b21, _:b106_b22;
     ssp:paragraphNr 3;
     ssp:teilVon id:lr-i-34;
     ssp:textOcr "Erret de richtere mit vnrechte, dat de man sin eghen nicht gheuen ne mot, alse de coningh c a a i k e e e i uppe sassesche art cumpt, uor eme mot liet wol gheuen, alse het uor deme richtere solde, erste men des tuch hebbe, dat des de richtere to unrechte weygLeret hebbe.";
-    ssp:textOriginal _:b106_b13;
-    ssp:uebersetzungFrei _:b106_b14;
+    ssp:textOriginal _:b106_b23;
+    ssp:uebersetzungFrei _:b106_b24;
     ssp:zitierform "Ldr. I 34 § 3".
+id:lr-i-34-s3-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:veraeusserer;
+    ssp:bedingung "wenn der König in sächsisches Land kommt und die unrechte Weigerung bezeugt ist";
+    ssp:begriffe begriff:auflassung, begriff:eigen, begriff:zeugenbeweis;
+    ssp:beleg "lr-i-34 § 3";
+    ssp:belegtIn id:lr-i-34-s3;
+    ssp:betrifftBegriff begriff:auflassung, begriff:eigen, begriff:zeugenbeweis;
+    ssp:betrifftRolle rolle:veraeusserer;
+    ssp:handlung "sein Eigen vor dem König vergeben, wenn der Richter es zu Unrecht verweigert hat";
+    ssp:modalitaet ssp:darf;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Verwehrt der Richter einem Mann zu Unrecht, sein Eigen zu vergeben, darf er es vor dem König vergeben, wenn dieser nach Sachsen kommt, sofern bezeugt ist, dass der Richter es zu Unrecht verweigert hat.";
+    ssp:wortlaut "uor eme mot het wol gheuen, alse het uor deme richtere solde".
 id:lr-i-35 a ssp:Artikel;
     ssp:artikelNr 35;
-    ssp:bearbeitungsstufe "basis";
+    ssp:bearbeitungsstufe "vertieft";
     ssp:begriffe _:b107_b0;
     ssp:beschreibungModern _:b107_b1;
+    ssp:betrifftBegriff begriff:schatzregal;
+    ssp:betrifftRolle rolle:koenig, rolle:person;
     ssp:buch "lr-i";
     ssp:hatParagraph id:lr-i-35-s1, id:lr-i-35-s2;
-    ssp:rollen _:b107_b10;
+    ssp:rollen _:b107_b15;
     ssp:status ssp:ki-entwurf;
-    ssp:titelModern _:b107_b11;
+    ssp:titelModern _:b107_b16;
     ssp:zitierform "Ldr. I 35".
 id:lr-i-35-s1 a ssp:Paragraph;
     ssp:handschrift _:b107_b2;
-    ssp:luebben _:b107_b3;
+    ssp:hatRechtssatz id:lr-i-35-s1-r1;
+    ssp:kapitelOldenburg _:b107_b3;
+    ssp:luebben _:b107_b4;
+    ssp:ocrHinweis _:b107_b5;
     ssp:paragraphNr 1;
     ssp:teilVon id:lr-i-35;
     ssp:textOcr "Al schat under der erden begrauen deper den en ploch geyt, de bort to der conincliken walt.";
-    ssp:textOriginal _:b107_b4;
-    ssp:uebersetzungFrei _:b107_b5;
+    ssp:textOriginal _:b107_b6;
+    ssp:uebersetzungFrei _:b107_b7;
     ssp:zitierform "Ldr. I 35 § 1".
+id:lr-i-35-s1-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:koenig;
+    ssp:begriffe begriff:schatzregal;
+    ssp:beleg "lr-i-35 § 1";
+    ssp:belegtIn id:lr-i-35-s1;
+    ssp:betrifftBegriff begriff:schatzregal;
+    ssp:betrifftRolle rolle:koenig;
+    ssp:handlung "Schätze erhalten, die tiefer liegen, als der Pflug geht";
+    ssp:modalitaet ssp:ist;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Jeder Schatz, der tiefer in der Erde vergraben ist, als ein Pflug reicht, gehört der königlichen Gewalt.";
+    ssp:wortlaut "Al schat under der erden begrauen deper den en ploch geyt, de hort to der conincliken walt".
 id:lr-i-35-s2 a ssp:Paragraph;
-    ssp:handschrift _:b107_b6;
-    ssp:luebben _:b107_b7;
+    ssp:handschrift _:b107_b8;
+    ssp:hatRechtssatz id:lr-i-35-s2-r1;
+    ssp:kapitelOldenburg _:b107_b9;
+    ssp:luebben _:b107_b10;
+    ssp:ocrHinweis _:b107_b11, _:b107_b12;
     ssp:paragraphNr 2;
     ssp:teilVon id:lr-i-35;
     ssp:textOcr "Süluer ne mot nin man breken up enes anderen mannes gode ane des willen des de stede is; gift au er hes orlof, de uoghedye is sin dar ouer.";
-    ssp:textOriginal _:b107_b8;
-    ssp:uebersetzungFrei _:b107_b9;
+    ssp:textOriginal _:b107_b13;
+    ssp:uebersetzungFrei _:b107_b14;
     ssp:zitierform "Ldr. I 35 § 2".
+id:lr-i-35-s2-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:person;
+    ssp:ausnahme "mit Erlaubnis des Grundherrn; dann hat dieser die Vogtei";
+    ssp:begriffe begriff:schatzregal;
+    ssp:beleg "lr-i-35 § 2";
+    ssp:belegtIn id:lr-i-35-s2;
+    ssp:betrifftBegriff begriff:schatzregal;
+    ssp:betrifftRolle rolle:person;
+    ssp:handlung "auf fremdem Grund ohne Willen des Grundherrn Silber brechen";
+    ssp:modalitaet ssp:darf_nicht;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Silber darf niemand auf dem Grund eines anderen ohne dessen Willen abbauen; gibt dieser die Erlaubnis, steht ihm die Vogtei darüber zu.";
+    ssp:wortlaut "Süluer ne mot nin man breken up enes anderen mannes gode ane des willen des de stede is".
 id:lr-i-36 a ssp:Artikel;
     ssp:artikelNr 36;
-    ssp:bearbeitungsstufe "basis";
+    ssp:bearbeitungsstufe "vertieft";
     ssp:begriffe _:b108_b0;
     ssp:beschreibungModern _:b108_b1;
+    ssp:betrifftBegriff begriff:ehelichkeit, begriff:geburtsrecht;
+    ssp:betrifftRolle rolle:ehefrau, rolle:kind, rolle:witwe;
     ssp:buch "lr-i";
     ssp:hatParagraph id:lr-i-36-s1, id:lr-i-36-s2;
-    ssp:rollen _:b108_b10;
+    ssp:querverweis _:b108_b15, _:b108_b16;
+    ssp:rollen _:b108_b17;
     ssp:status ssp:ki-entwurf;
-    ssp:titelModern _:b108_b11;
+    ssp:titelModern _:b108_b18;
+    ssp:verweistAuf id:lr-i-33, id:lr-i-37;
     ssp:zitierform "Ldr. I 36".
 id:lr-i-36-s1 a ssp:Paragraph;
     ssp:handschrift _:b108_b2;
-    ssp:luebben _:b108_b3;
+    ssp:hatRechtssatz id:lr-i-36-s1-r1;
+    ssp:kapitelOldenburg _:b108_b3;
+    ssp:luebben _:b108_b4;
+    ssp:ocrHinweis _:b108_b5, _:b108_b6;
     ssp:paragraphNr 1;
     ssp:teilVon id:lr-i-36;
     ssp:textOcr "Swen dat wif erst nimpt man, wint se kint er ir rechter tid; dat dat kint leuen moghe, men magh it bescheiden an sinen rechte, want it to vro boren is.";
-    ssp:textOriginal _:b108_b4;
-    ssp:uebersetzungFrei _:b108_b5;
+    ssp:textOriginal _:b108_b7;
+    ssp:uebersetzungFrei _:b108_b8;
     ssp:zitierform "Ldr. I 36 § 1".
+id:lr-i-36-s1-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:kind;
+    ssp:bedingung "wenn es vor der rechten Zeit nach der ersten Eheschließung geboren ist";
+    ssp:begriffe begriff:ehelichkeit, begriff:geburtsrecht;
+    ssp:beleg "lr-i-36 § 1";
+    ssp:belegtIn id:lr-i-36-s1;
+    ssp:betrifftBegriff begriff:ehelichkeit, begriff:geburtsrecht;
+    ssp:betrifftRolle rolle:kind;
+    ssp:handlung "in seinem Recht angefochten werden können, wenn es zu früh geboren ist";
+    ssp:modalitaet ssp:wird;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Bekommt eine Frau in ihrer ersten Ehe vor der rechten Zeit ein lebensfähiges Kind, kann man es in seinem Recht anfechten, weil es zu früh geboren ist.";
+    ssp:wortlaut "men magh it beschelden an sinen rechte, want it to vro boren is".
 id:lr-i-36-s2 a ssp:Paragraph;
-    ssp:handschrift _:b108_b6;
-    ssp:luebben _:b108_b7;
+    ssp:handschrift _:b108_b9;
+    ssp:hatRechtssatz id:lr-i-36-s2-r1;
+    ssp:luebben _:b108_b10;
+    ssp:ocrHinweis _:b108_b11, _:b108_b12;
     ssp:paragraphNr 2;
     ssp:teilVon id:lr-i-36;
     ssp:textOcr "Wint se kint na eres mannes dode, £.2. na ir rechter tid, men mach it bescheiden, want it to spade is gheboren.";
-    ssp:textOriginal _:b108_b8;
-    ssp:uebersetzungFrei _:b108_b9;
+    ssp:textOriginal _:b108_b13;
+    ssp:uebersetzungFrei _:b108_b14;
     ssp:zitierform "Ldr. I 36 § 2".
+id:lr-i-36-s2-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:kind;
+    ssp:bedingung "wenn es nach dem Tod des Mannes nach der rechten Zeit geboren ist";
+    ssp:begriffe begriff:ehelichkeit;
+    ssp:beleg "lr-i-36 § 2";
+    ssp:belegtIn id:lr-i-36-s2;
+    ssp:betrifftBegriff begriff:ehelichkeit;
+    ssp:betrifftRolle rolle:kind;
+    ssp:handlung "angefochten werden können, wenn es nach dem Tod des Mannes zu spät geboren ist";
+    ssp:modalitaet ssp:wird;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Bekommt sie nach dem Tod ihres Mannes nach Ablauf der rechten Zeit ein Kind, kann man es anfechten, weil es zu spät geboren ist.";
+    ssp:wortlaut "men mach it beschelden, want it to spade is gheboren".
 id:lr-i-37 a ssp:Artikel;
     ssp:artikelNr 37;
-    ssp:bearbeitungsstufe "basis";
+    ssp:bearbeitungsstufe "vertieft";
     ssp:begriffe _:b109_b0;
     ssp:beschreibungModern _:b109_b1;
+    ssp:betrifftBegriff begriff:ehelichkeit;
+    ssp:betrifftRolle rolle:ehefrau, rolle:maget, rolle:mann;
     ssp:buch "lr-i";
     ssp:hatParagraph id:lr-i-37-s1;
-    ssp:rollen _:b109_b6;
+    ssp:querverweis _:b109_b8;
+    ssp:rollen _:b109_b9;
     ssp:status ssp:ki-entwurf;
-    ssp:titelModern _:b109_b7;
+    ssp:titelModern _:b109_b10;
+    ssp:verweistAuf id:lr-i-36;
     ssp:zitierform "Ldr. I 37".
 id:lr-i-37-s1 a ssp:Paragraph;
     ssp:handschrift _:b109_b2;
-    ssp:luebben _:b109_b3;
+    ssp:hatRechtssatz id:lr-i-37-s1-r1;
+    ssp:kapitelOldenburg _:b109_b3;
+    ssp:luebben _:b109_b4;
+    ssp:ocrHinweis _:b109_b5;
     ssp:paragraphNr 1;
     ssp:teilVon id:lr-i-37;
     ssp:textOcr "Swe so enes mannes wif behoret openbare eder wif eder maghet nodeghet, nimpt he se dar na to echte, echte kint ne wint he nimber bi er.";
-    ssp:textOriginal _:b109_b4;
-    ssp:uebersetzungFrei _:b109_b5;
+    ssp:textOriginal _:b109_b6;
+    ssp:uebersetzungFrei _:b109_b7;
     ssp:zitierform "Ldr. I 37 § 1".
+id:lr-i-37-s1-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:mann;
+    ssp:bedingung "wenn er sie nach dem öffentlichen Ehebruch oder der Notzucht heiratet";
+    ssp:begriffe begriff:ehelichkeit;
+    ssp:beleg "lr-i-37 § 1";
+    ssp:belegtIn id:lr-i-37-s1;
+    ssp:betrifftBegriff begriff:ehelichkeit;
+    ssp:betrifftRolle rolle:mann;
+    ssp:handlung "mit einer Frau, mit der er Ehebruch beging oder die er vergewaltigte, eheliche Kinder gewinnen";
+    ssp:hinweis "„darf nicht“ hier im Sinne von „kann nicht“.";
+    ssp:modalitaet ssp:darf_nicht;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Wer öffentlich mit der Frau eines anderen Ehebruch begeht oder eine Frau oder Jungfrau vergewaltigt und sie danach heiratet, bekommt mit ihr niemals eheliche Kinder.";
+    ssp:wortlaut "nimpt he se dar na to echte, echte kint ne wint he nimber bi er".
 id:lr-i-38 a ssp:Artikel;
     ssp:artikelNr 38;
-    ssp:bearbeitungsstufe "basis";
+    ssp:bearbeitungsstufe "vertieft";
     ssp:begriffe _:b110_b0;
     ssp:beschreibungModern _:b110_b1;
+    ssp:betrifftBegriff begriff:ehelichkeit, begriff:eid, begriff:eigen, begriff:lehen, begriff:rechtlosigkeit, begriff:reichsacht;
+    ssp:betrifftRolle rolle:dienstmann, rolle:erbe, rolle:kaempe, rolle:koenig, rolle:lehnsherr, rolle:rechtloser;
     ssp:buch "lr-i";
     ssp:hatParagraph id:lr-i-38-s1, id:lr-i-38-s2, id:lr-i-38-s3;
-    ssp:rollen _:b110_b14;
+    ssp:querverweis _:b110_b27, _:b110_b28;
+    ssp:rollen _:b110_b29;
     ssp:status ssp:ki-entwurf;
-    ssp:titelModern _:b110_b15;
+    ssp:titelModern _:b110_b30;
+    ssp:verweistAuf id:lr-i-16, id:lr-i-39;
     ssp:zitierform "Ldr. I 38".
 id:lr-i-38-s1 a ssp:Paragraph;
     ssp:handschrift _:b110_b2;
-    ssp:luebben _:b110_b3;
+    ssp:hatRechtssatz id:lr-i-38-s1-r1;
+    ssp:kapitelOldenburg _:b110_b3;
+    ssp:luebben _:b110_b4;
+    ssp:ocrHinweis _:b110_b5, _:b110_b6;
     ssp:paragraphNr 1;
     ssp:teilVon id:lr-i-38;
     ssp:textOcr "Kempen unde ere kindere, spellude unde alle de unecht gheboren sin unde de düue eder rof sonet eder weder gheuet, unde ses uor richte vorwunnen werdet, eder de lif, hud unde har ledegLet, de sunt alle rechtlos.";
-    ssp:textOriginal _:b110_b4;
-    ssp:uebersetzungFrei _:b110_b5;
+    ssp:textOriginal _:b110_b7;
+    ssp:uebersetzungFrei _:b110_b8;
     ssp:zitierform "Ldr. I 38 § 1".
+id:lr-i-38-s1-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:rechtloser;
+    ssp:begriffe begriff:ehelichkeit, begriff:rechtlosigkeit;
+    ssp:beleg "lr-i-38 § 1";
+    ssp:belegtIn id:lr-i-38-s1;
+    ssp:betrifftBegriff begriff:ehelichkeit, begriff:rechtlosigkeit;
+    ssp:betrifftRolle rolle:rechtloser;
+    ssp:handlung "rechtlos sein: Kämpen, Spielleute, Uneheliche, überführte Diebe und Räuber";
+    ssp:modalitaet ssp:ist;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Lohnkämpfer und ihre Kinder, Spielleute, alle unehelich Geborenen, wer Diebstahl oder Raub durch Sühne oder Rückgabe beglichen hat und deswegen vor Gericht überführt ist, und wer Leib, Haut und Haar ausgelöst hat, sind alle rechtlos.";
+    ssp:wortlaut "Kempen unde ere kindere, spellude unde alle de unecht gheboren sin".
 id:lr-i-38-s2 a ssp:Paragraph;
-    ssp:handschrift _:b110_b6;
-    ssp:luebben _:b110_b7;
+    ssp:handschrift _:b110_b9;
+    ssp:hatRechtssatz id:lr-i-38-s2-r1, id:lr-i-38-s2-r2, id:lr-i-38-s2-r3;
+    ssp:kapitelOldenburg _:b110_b10;
+    ssp:luebben _:b110_b11;
+    ssp:ocrHinweis _:b110_b12, _:b110_b13, _:b110_b14, _:b110_b15;
     ssp:paragraphNr 2;
     ssp:teilVon id:lr-i-38;
     ssp:textOcr "De iar unde dach in des rikes achte sin, de delt men rechtlos unde uerdelt em eghen unde len, dat len den herren ledich, dat eghen in de conincliken walt. Ne tedet de emen r) nicht ut der conincliken walt binnen iare unde dage mit eren ede, se uerleset it mit sament gheneme, it ne beneme eme echte not, dat se nicht uore comen ne moghew; de not sal men auer bewisen, als en recht is. Denestmanne eghen ne mach in de conincliken walt nicht comen noch buten eres Leren walt, ofte se sie vor werket an eren rechte.";
-    ssp:textOriginal _:b110_b8;
-    ssp:uebersetzungFrei _:b110_b9;
+    ssp:textOriginal _:b110_b16;
+    ssp:uebersetzungFrei _:b110_b17;
     ssp:zitierform "Ldr. I 38 § 2".
+id:lr-i-38-s2-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:person;
+    ssp:bedingung "nach Jahr und Tag in der Reichsacht";
+    ssp:begriffe begriff:eigen, begriff:lehen, begriff:rechtlosigkeit, begriff:reichsacht;
+    ssp:beleg "lr-i-38 § 2";
+    ssp:belegtIn id:lr-i-38-s2;
+    ssp:betrifftBegriff begriff:eigen, begriff:lehen, begriff:rechtlosigkeit, begriff:reichsacht;
+    ssp:betrifftRolle rolle:person;
+    ssp:handlung "nach Jahr und Tag in der Reichsacht rechtlos und verliert Eigen und Lehen";
+    ssp:modalitaet ssp:wird;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Wer Jahr und Tag in der Reichsacht ist, wird rechtlos; das Lehen fällt an den Herrn, das Eigen an die königliche Gewalt.";
+    ssp:wortlaut "De iar unde dach in des rikes achte sin, de delt men rechtlos unde uerdelt em eghen unde len".
+id:lr-i-38-s2-r2 a ssp:Rechtssatz;
+    ssp:adressat rolle:erbe;
+    ssp:ausnahme "wenn echte Not sie gehindert hat";
+    ssp:begriffe begriff:eid, begriff:eigen, begriff:reichsacht;
+    ssp:beleg "lr-i-38 § 2";
+    ssp:belegtIn id:lr-i-38-s2;
+    ssp:betrifftBegriff begriff:eid, begriff:eigen, begriff:reichsacht;
+    ssp:betrifftRolle rolle:erbe;
+    ssp:handlung "das Eigen binnen Jahr und Tag mit Eid aus der königlichen Gewalt lösen";
+    ssp:modalitaet ssp:muss;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Holen die Erben das Eigen nicht binnen Jahr und Tag mit ihrem Eid aus der königlichen Gewalt, verlieren sie es, außer echte Not hat sie gehindert, die sie nachweisen müssen.";
+    ssp:wortlaut "Ne tedet de eruen nicht ut der conincliken walt binnen iare unde dage mit eren ede, se uerleset it".
+id:lr-i-38-s2-r3 a ssp:Rechtssatz;
+    ssp:adressat rolle:dienstmann;
+    ssp:begriffe begriff:eigen;
+    ssp:beleg "lr-i-38 § 2";
+    ssp:belegtIn id:lr-i-38-s2;
+    ssp:betrifftBegriff begriff:eigen;
+    ssp:betrifftRolle rolle:dienstmann;
+    ssp:handlung "sein Eigen bei Verwirkung weder an die königliche Gewalt noch aus der Gewalt des Herrn verlieren";
+    ssp:modalitaet ssp:ist;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Das Eigen von Dienstleuten kann nicht in die königliche Gewalt und nicht aus der Gewalt ihres Herrn kommen, wenn sie sich an ihrem Recht verwirken.";
+    ssp:wortlaut "Denestmanne eghen ne mach in de conincliken walt nicht comen noch buten eres heren walt".
 id:lr-i-38-s3 a ssp:Paragraph;
-    ssp:handschrift _:b110_b10;
-    ssp:luebben _:b110_b11;
+    ssp:handschrift _:b110_b18;
+    ssp:hatRechtssatz id:lr-i-38-s3-r1, id:lr-i-38-s3-r2;
+    ssp:luebben _:b110_b19;
+    ssp:ocrHinweis _:b110_b20, _:b110_b21, _:b110_b22, _:b110_b23, _:b110_b24;
     ssp:paragraphNr 3;
     ssp:teilVon id:lr-i-38;
     ssp:textOcr "Echte kindere mach de vnechte man seder mer nicht Winnen. Swe iar unde dach in des rikes achte is unde eme na der iartale echt unde recht uerdelt wirt, ut der achte mach he sie dan noch ten, so dat eme mit der achte niman sinen lif nemen ne mach. In sin recht ne can he auer nicht weder comen, he ne dyostere uor des keysers schare, dar he enen anderen coninch mit stride bestad; so wint he weder sin recht unde nicht sin göd, dat eme uerdelt is.";
-    ssp:textOriginal _:b110_b12;
-    ssp:uebersetzungFrei _:b110_b13;
+    ssp:textOriginal _:b110_b25;
+    ssp:uebersetzungFrei _:b110_b26;
     ssp:zitierform "Ldr. I 38 § 3".
+id:lr-i-38-s3-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:rechtloser;
+    ssp:begriffe begriff:ehelichkeit, begriff:rechtlosigkeit;
+    ssp:beleg "lr-i-38 § 3";
+    ssp:belegtIn id:lr-i-38-s3;
+    ssp:betrifftBegriff begriff:ehelichkeit, begriff:rechtlosigkeit;
+    ssp:betrifftRolle rolle:rechtloser;
+    ssp:handlung "danach eheliche Kinder gewinnen";
+    ssp:hinweis "„vnechte man“ hier der rechtlos Gewordene; „darf nicht“ im Sinne von „kann nicht“.";
+    ssp:modalitaet ssp:darf_nicht;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Eheliche Kinder kann der Rechtlose danach nicht mehr bekommen.";
+    ssp:wortlaut "Echte kindere mach de vnechte man seder mer nicht winnen".
+id:lr-i-38-s3-r2 a ssp:Rechtssatz;
+    ssp:adressat rolle:rechtloser;
+    ssp:begriffe begriff:rechtlosigkeit, begriff:reichsacht;
+    ssp:beleg "lr-i-38 § 3";
+    ssp:belegtIn id:lr-i-38-s3;
+    ssp:betrifftBegriff begriff:rechtlosigkeit, begriff:reichsacht;
+    ssp:betrifftRolle rolle:rechtloser;
+    ssp:handlung "sich aus der Acht lösen, sein Recht aber nur durch Tjost vor dem Heer des Kaisers zurückgewinnen";
+    ssp:modalitaet ssp:darf;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Der nach Jahr und Tag Geächtete kann sich aus der Acht lösen, sodass ihm niemand wegen der Acht das Leben nehmen darf; sein Recht gewinnt er nur zurück, wenn er vor dem Heer des Kaisers tjostiert, wenn dieser einen anderen König angreift – sein abgesprochenes Gut aber nicht.";
+    ssp:wortlaut "so wint he weder sin recht unde nicht sin göd, dat eme uerdelt is".
 id:lr-i-39 a ssp:Artikel;
     ssp:artikelNr 39;
-    ssp:bearbeitungsstufe "basis";
+    ssp:bearbeitungsstufe "vertieft";
     ssp:begriffe _:b111_b0;
     ssp:beschreibungModern _:b111_b1;
+    ssp:betrifftBegriff begriff:eid, begriff:gottesurteil, begriff:rechtlosigkeit, begriff:unschuldseid, begriff:zweikampf;
+    ssp:betrifftRolle rolle:kaempe, rolle:rechtloser;
     ssp:buch "lr-i";
     ssp:hatParagraph id:lr-i-39-s1;
-    ssp:rollen _:b111_b6;
+    ssp:querverweis _:b111_b14;
+    ssp:rollen _:b111_b15;
     ssp:status ssp:ki-entwurf;
-    ssp:titelModern _:b111_b7;
+    ssp:titelModern _:b111_b16;
+    ssp:verweistAuf id:lr-i-38;
     ssp:zitierform "Ldr. I 39".
 id:lr-i-39-s1 a ssp:Paragraph;
     ssp:handschrift _:b111_b2;
-    ssp:luebben _:b111_b3;
+    ssp:hatRechtssatz id:lr-i-39-s1-r1, id:lr-i-39-s1-r2;
+    ssp:kapitelOldenburg _:b111_b3;
+    ssp:luebben _:b111_b4;
+    ssp:ocrHinweis _:b111_b10, _:b111_b11, _:b111_b5, _:b111_b6, _:b111_b7, _:b111_b8, _:b111_b9;
     ssp:paragraphNr 1;
     ssp:teilVon id:lr-i-39;
     ssp:textOcr "De crc recht mit roue eder mit düue uerloren bebbet, oftc inen se duue eder roues ander veyde schüldeghet, sc ne moghen mit eren ede nicht Unschuldich werden. Se hebbet drier core: dat gloyende isern to drehende eder in enen sedenghen ketel to gripende bet to den ellenboghen eder den kempen sie to werende.";
-    ssp:textOriginal _:b111_b4;
-    ssp:uebersetzungFrei _:b111_b5;
+    ssp:textOriginal _:b111_b12;
+    ssp:uebersetzungFrei _:b111_b13;
     ssp:zitierform "Ldr. I 39 § 1".
+id:lr-i-39-s1-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:rechtloser;
+    ssp:bedingung "bei erneuter Beschuldigung wegen Diebstahl oder Raub";
+    ssp:begriffe begriff:rechtlosigkeit, begriff:unschuldseid;
+    ssp:beleg "lr-i-39 § 1";
+    ssp:belegtIn id:lr-i-39-s1;
+    ssp:betrifftBegriff begriff:rechtlosigkeit, begriff:unschuldseid;
+    ssp:betrifftRolle rolle:rechtloser;
+    ssp:handlung "sich bei erneuter Beschuldigung wegen Diebstahl oder Raub mit Eid reinigen";
+    ssp:modalitaet ssp:darf_nicht;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Wer sein Recht durch Raub oder Diebstahl verloren hat, kann sich bei erneuter Beschuldigung nicht mit seinem Eid freischwören.";
+    ssp:wortlaut "se ne moghen mit eren ede nicht unschuldich werden".
+id:lr-i-39-s1-r2 a ssp:Rechtssatz;
+    ssp:adressat rolle:rechtloser;
+    ssp:begriffe begriff:gottesurteil, begriff:zweikampf;
+    ssp:beleg "lr-i-39 § 1";
+    ssp:belegtIn id:lr-i-39-s1;
+    ssp:betrifftBegriff begriff:gottesurteil, begriff:zweikampf;
+    ssp:betrifftRolle rolle:rechtloser;
+    ssp:handlung "zwischen Eisenprobe, Kesselfang und Zweikampf wählen";
+    ssp:modalitaet ssp:darf;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Er hat drei Möglichkeiten zur Wahl: das glühende Eisen tragen, bis zum Ellenbogen in einen siedenden Kessel greifen oder sich gegen einen Kämpen verteidigen.";
+    ssp:wortlaut "Se hebbet drier core: dat gloyende isern to dregende".
 id:lr-i-4 a ssp:Artikel;
     ssp:artikelNr 4;
     ssp:bearbeitungsstufe "vertieft";
@@ -29262,25 +30084,44 @@ id:lr-i-4-s1-r6 a ssp:Rechtssatz;
     ssp:wortlaut "heuet het auer er der suke untfanchen vnde wirt he seder siec, he ne verluset it dar mede nicht".
 id:lr-i-40 a ssp:Artikel;
     ssp:artikelNr 40;
-    ssp:bearbeitungsstufe "basis";
+    ssp:bearbeitungsstufe "vertieft";
     ssp:begriffe _:b113_b0;
     ssp:beschreibungModern _:b113_b1;
+    ssp:betrifftBegriff begriff:lehnrecht, begriff:rechtlosigkeit;
+    ssp:betrifftRolle rolle:person;
     ssp:buch "lr-i";
     ssp:hatParagraph id:lr-i-40-s1;
-    ssp:rollen _:b113_b7;
+    ssp:querverweis _:b113_b9;
+    ssp:rollen _:b113_b10;
     ssp:status ssp:ki-entwurf;
-    ssp:titelModern _:b113_b8;
+    ssp:titelModern _:b113_b11;
+    ssp:verweistAuf id:lr-i-38;
     ssp:zitierform "Ldr. I 40".
 id:lr-i-40-s1 a ssp:Paragraph;
     ssp:handschrift _:b113_b2;
-    ssp:luebben _:b113_b3;
-    ssp:ocrHinweis _:b113_b4;
+    ssp:hatRechtssatz id:lr-i-40-s1-r1;
+    ssp:kapitelOldenburg _:b113_b3;
+    ssp:luebben _:b113_b4;
+    ssp:ocrHinweis _:b113_b5, _:b113_b6;
     ssp:paragraphNr 1;
     ssp:teilVon id:lr-i-40;
     ssp:textOcr "Swe tiüelos beredet wirt, eder hcrenluehtieh nt des rikes deneste, den uerdelt men sine ere unde sin lenreclit (f* unde nicht sin lif.";
-    ssp:textOriginal _:b113_b5;
-    ssp:uebersetzungFrei _:b113_b6;
+    ssp:textOriginal _:b113_b7;
+    ssp:uebersetzungFrei _:b113_b8;
     ssp:zitierform "Ldr. I 40 § 1".
+id:lr-i-40-s1-r1 a ssp:Rechtssatz;
+    ssp:adressat rolle:person;
+    ssp:bedingung "wenn er der Treulosigkeit oder Heerflucht überführt ist";
+    ssp:begriffe begriff:lehnrecht, begriff:rechtlosigkeit;
+    ssp:beleg "lr-i-40 § 1";
+    ssp:belegtIn id:lr-i-40-s1;
+    ssp:betrifftBegriff begriff:lehnrecht, begriff:rechtlosigkeit;
+    ssp:betrifftRolle rolle:person;
+    ssp:handlung "bei Treulosigkeit oder Heerflucht Ehre und Lehnrecht, nicht aber das Leben verlieren";
+    ssp:modalitaet ssp:wird;
+    ssp:provenienz ssp:ki-entwurf;
+    ssp:satz "Wer als treulos überführt wird oder aus dem Heeresdienst des Reiches geflohen ist, dem spricht man Ehre und Lehnrecht ab, nicht aber das Leben.";
+    ssp:wortlaut "den uerdelt men sine ere unde sin lenrecht unde nicht sin lif".
 id:lr-i-41 a ssp:Artikel;
     ssp:artikelNr 41;
     ssp:bearbeitungsstufe "vertieft";
@@ -37945,6 +38786,14 @@ rolle:christ a ssp:Konzept, ssp:Rolle;
     skos:prefLabel "Christ (jeder christliche Mann)";
     ssp:formOriginal "kerstene man";
     ssp:provenienz ssp:ki-entwurf.
+rolle:dienstmann a ssp:Konzept, ssp:Rolle;
+    skos:altLabel "Dienstleute", "Ministerialer";
+    skos:broader rolle:person;
+    skos:definition _:b313_b98;
+    skos:inScheme ssp:Rollen;
+    skos:prefLabel "Dienstmann (Ministeriale)";
+    ssp:formOriginal "denestman", "denestmanne";
+    ssp:provenienz ssp:ki-entwurf.
 rolle:ehefrau a ssp:Konzept, ssp:Rolle;
     skos:altLabel "Frau eines Mannes", "Gattin", "verheiratete Frau";
     skos:broader rolle:frau;
@@ -37962,7 +38811,7 @@ rolle:ehemann a ssp:Konzept, ssp:Rolle;
     ssp:formOriginal "eres mannes", "man";
     ssp:provenienz ssp:ki-entwurf.
 rolle:eigenmann a ssp:Konzept, ssp:Rolle;
-    skos:altLabel "Dienstfrau", "Dienstmann", "Eigener Mann", "Freigelassener", "Unfreier";
+    skos:altLabel "Dienstfrau", "Eigener Mann", "Freigelassener", "Unfreier";
     skos:broader rolle:person;
     skos:definition _:b313_b80;
     skos:inScheme ssp:Rollen;
@@ -38048,6 +38897,14 @@ rolle:gesinde a ssp:Konzept, ssp:Rolle;
     skos:inScheme ssp:Rollen;
     skos:prefLabel "Gesinde";
     ssp:formOriginal "gemedede man", "inghesinne";
+    ssp:provenienz ssp:ki-entwurf.
+rolle:kaempe a ssp:Konzept, ssp:Rolle;
+    skos:altLabel "Berufskämpfer", "Lohnkämpfer";
+    skos:broader rolle:rechtloser;
+    skos:definition _:b313_b97;
+    skos:inScheme ssp:Rollen;
+    skos:prefLabel "Kämpe (Lohnkämpfer)";
+    ssp:formOriginal "kempe", "kempen";
     ssp:provenienz ssp:ki-entwurf.
 rolle:kaiser a ssp:Konzept, ssp:Rolle;
     skos:altLabel "Träger der weltlichen Gewalt";
@@ -38184,6 +39041,14 @@ rolle:rechter-vormund a ssp:Konzept, ssp:Rolle;
     skos:inScheme ssp:Rollen;
     skos:prefLabel "Rechter (natürlicher) Vormund";
     ssp:formOriginal "rechte uoremunde";
+    ssp:provenienz ssp:ki-entwurf.
+rolle:rechtloser a ssp:Konzept, ssp:Rolle;
+    skos:altLabel "Ehrlose", "Rechtlose";
+    skos:broader rolle:person;
+    skos:definition _:b313_b96;
+    skos:inScheme ssp:Rollen;
+    skos:prefLabel "Rechtloser";
+    ssp:formOriginal "rechtlos";
     ssp:provenienz ssp:ki-entwurf.
 rolle:richter a ssp:Konzept, ssp:Rolle;
     skos:altLabel "Gerichtsherr", "Gerichtsvorsitzender";

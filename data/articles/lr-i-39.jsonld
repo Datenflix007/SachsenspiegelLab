@@ -2,36 +2,56 @@
   "@context": "../context.jsonld",
   "id": "lr-i-39",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 39,
   "zitierform": "Ldr. I 39",
   "status": "ki-entwurf",
   "ueberschrift_original": null,
   "titel_modern": {
-    "text": "Gottesurteil für Rechtlose",
+    "text": "Rechtlose können sich nicht mit Eid reinigen – Wahl des Gottesurteils",
     "provenienz": "ki-entwurf"
   },
   "beschreibung_modern": {
-    "text": "Gottesurteile ersetzen den Eid, wenn die Eidesfähigkeit verloren ist.",
+    "text": "Wer sein Recht durch Raub oder Diebstahl verloren hat und erneut beschuldigt wird, kann sich nicht mit Eid reinigen. Er hat die Wahl zwischen drei Proben: glühendes Eisen tragen, bis zum Ellenbogen in einen siedenden Kessel greifen oder sich gegen einen Kämpen verteidigen.",
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:rechtlosigkeit",
+      "begriff:gottesurteil",
+      "begriff:eid",
+      "begriff:unschuldseid",
+      "begriff:zweikampf"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:rechtloser",
+      "rolle:kaempe"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-38",
+      "art": "inhaltlich",
+      "grund": "Wer rechtlos ist",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-i-39-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. I 39 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "26",
         "zeile": 1,
@@ -49,15 +69,114 @@
       },
       "text_ocr": "De crc recht mit roue eder mit düue uerloren bebbet, oftc inen se duue eder roues ander veyde schüldeghet, sc ne moghen mit eren ede nicht Unschuldich werden. Se hebbet drier core: dat gloyende isern to drehende eder in enen sedenghen ketel to gripende bet to den ellenboghen eder den kempen sie to werende.",
       "text_original": {
-        "text": "De crc recht mit roue eder mit düue uerloren bebbet, oftc inen se duue eder roues ander veyde schüldeghet, sc ne moghen mit eren ede nicht Unschuldich werden. Se hebbet drier core: dat gloyende isern to drehende eder in enen sedenghen ketel to gripende bet to den ellenboghen eder den kempen sie to werende.",
-        "provenienz": "quelle"
+        "text": "De ere recht mit roue eder mit düue uerloren hebbet, ofte men se duue eder roues ander veyde schüldeghet, se ne moghen mit eren ede nicht unschuldich werden. Se hebbet drier core: dat gloyende isern to dregende eder in enen sedenghen ketel to gripende bet to den ellenboghen eder den kempen sic to werende.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "De crc recht",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "De ere recht",
+          "beleg_druck": "Druckbild Lübben S. 25",
+          "hinweis": "„recht“ kursiv; Lübben Fn. 1: fehlt in dem Text; in der Tafel steht es."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uerloren bebbet, oftc inen se duue",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uerloren hebbet, ofte men se duue",
+          "beleg_druck": "Druckbild Lübben S. 25"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ander veyde",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 25",
+          "hinweis": "Lübben Fn. 2: d. i. anderweide, = iterum."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sc ne moghen mit eren ede nicht Unschuldich",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "se ne moghen mit eren ede nicht unschuldich",
+          "beleg_druck": "Druckbild Lübben S. 25"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "isern to drehende",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "isern to dregende",
+          "beleg_druck": "Druckbild Lübben S. 25"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "den kempen sie to werende",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "den kempen sic to werende",
+          "beleg_druck": "Druckbild Lübben S. 25"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer sein Recht durch Raub oder Diebstahl verloren hat, kann sich, wenn man ihn erneut wegen Diebstahls oder Raubes beschuldigt, nicht mit seinem Eid freischwören. Er hat drei Möglichkeiten zur Wahl: das glühende Eisen zu tragen, bis zum Ellenbogen in einen siedenden Kessel zu greifen oder sich gegen einen Kämpen zu verteidigen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-39-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer sein Recht durch Raub oder Diebstahl verloren hat, kann sich bei erneuter Beschuldigung nicht mit seinem Eid freischwören.",
+          "adressat": "rolle:rechtloser",
+          "modalitaet": "darf_nicht",
+          "handlung": "sich bei erneuter Beschuldigung wegen Diebstahl oder Raub mit Eid reinigen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "bei erneuter Beschuldigung wegen Diebstahl oder Raub",
+          "ausnahme": null,
+          "wortlaut": "se ne moghen mit eren ede nicht unschuldich werden",
+          "beleg": "lr-i-39 § 1",
+          "begriffe": [
+            "begriff:rechtlosigkeit",
+            "begriff:unschuldseid"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-39-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Er hat drei Möglichkeiten zur Wahl: das glühende Eisen tragen, bis zum Ellenbogen in einen siedenden Kessel greifen oder sich gegen einen Kämpen verteidigen.",
+          "adressat": "rolle:rechtloser",
+          "modalitaet": "darf",
+          "handlung": "zwischen Eisenprobe, Kesselfang und Zweikampf wählen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Se hebbet drier core: dat gloyende isern to dregende",
+          "beleg": "lr-i-39 § 1",
+          "begriffe": [
+            "begriff:gottesurteil",
+            "begriff:zweikampf"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

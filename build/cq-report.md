@@ -1,6 +1,6 @@
 # Competency Questions – Ergebnis
 
-42 von 42 CQs liefern genau die erwarteten Artikel (SPARQL auf build/graph.ttl, Oxigraph).
+48 von 48 CQs liefern genau die erwarteten Artikel (SPARQL auf build/graph.ttl, Oxigraph).
 
 | ID | Frage | erwartet | Ergebnis | Status |
 |---|---|---|---|---|
@@ -29,7 +29,7 @@
 | cq-23 | Wer hat den ersten Heerschild? | Ldr. I 3 | Ldr. I 3 | ok |
 | cq-24 | Wem hat Gott das weltliche Schwert gegeben? | Ldr. I 1 | Ldr. I 1 | ok |
 | cq-25 | Wer erbt zuerst, wenn mehrere Verwandte vorhanden sind? | Ldr. I 3 | Ldr. I 3 | ok |
-| cq-26 | Welche Regeln gelten für Frauen (einschließlich Ehefrauen, Witwen und Jungfrauen)? | Ldr. I 11, Ldr. I 17, Ldr. I 20, Ldr. I 21, Ldr. I 22, Ldr. I 24, Ldr. I 25, Ldr. I 27, Ldr. I 31, Ldr. I 41, Ldr. I 45, Ldr. I 46, Ldr. I 47, Ldr. I 5 | Ldr. I 11, Ldr. I 17, Ldr. I 20, Ldr. I 21, Ldr. I 22, Ldr. I 24, Ldr. I 25, Ldr. I 27, Ldr. I 31, Ldr. I 41, Ldr. I 45, Ldr. I 46, Ldr. I 47, Ldr. I 5 | ok |
+| cq-26 | Welche Regeln gelten für Frauen (einschließlich Ehefrauen, Witwen und Jungfrauen)? | Ldr. I 11, Ldr. I 17, Ldr. I 20, Ldr. I 21, Ldr. I 22, Ldr. I 24, Ldr. I 25, Ldr. I 27, Ldr. I 31, Ldr. I 32, Ldr. I 33, Ldr. I 41, Ldr. I 45, Ldr. I 46, Ldr. I 47, Ldr. I 5 | Ldr. I 11, Ldr. I 17, Ldr. I 20, Ldr. I 21, Ldr. I 22, Ldr. I 24, Ldr. I 25, Ldr. I 27, Ldr. I 31, Ldr. I 32, Ldr. I 33, Ldr. I 41, Ldr. I 45, Ldr. I 46, Ldr. I 47, Ldr. I 5 | ok |
 | cq-27 | Welche Artikel verweisen auf Ldr. I 45? | Ldr. I 23, Ldr. I 31, Ldr. I 41, Ldr. I 42 | Ldr. I 23, Ldr. I 31, Ldr. I 41, Ldr. I 42 | ok |
 | cq-28 | Darf eine Witwe wieder heiraten? | – | – | ok |
 | cq-29 | Welche Strafe steht auf Diebstahl? | – | – | nur Suche |
@@ -48,3 +48,9 @@
 | cq-42 | Verliert ein Mann sein Lehen, wenn er ins Kloster geht? | Ldr. I 25 | Ldr. I 25 | ok |
 | cq-43 | Muss der Vormund dem Erben des Kindes Rechenschaft ablegen? | Ldr. I 23 | Ldr. I 23 | ok |
 | cq-44 | Was gehört zur Gerade einer Frau? | Ldr. I 24 | Ldr. I 24 | ok |
+| cq-45 | Wem gehört ein Schatz, der in der Erde gefunden wird? | Ldr. I 35 | Ldr. I 35 | ok |
+| cq-46 | Wer ist nach dem Sachsenspiegel rechtlos? | Ldr. I 38 | Ldr. I 38 | ok |
+| cq-47 | Wie kann sich ein Rechtloser gegen den Vorwurf des Diebstahls verteidigen? | Ldr. I 39 | Ldr. I 39 | ok |
+| cq-48 | Erbt ein Kind, das erst nach dem Tod seines Vaters geboren wird? | Ldr. I 33 | Ldr. I 33 | ok |
+| cq-49 | Was geschieht mit dem Eigen und Lehen eines Geächteten? | Ldr. I 38 | Ldr. I 38 | ok |
+| cq-50 | Darf ein Mann sein Eigen ohne Erlaubnis des Richters weggeben? | Ldr. I 34 | Ldr. I 34 | ok |

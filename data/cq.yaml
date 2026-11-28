@@ -314,7 +314,7 @@
       ?rs ssp:adressat ?a ; ssp:belegtIn/ssp:teilVon ?artikel .
       ?a skos:broader* rolle:frau .
     }
-  erwartet: [lr-i-5, lr-i-11, lr-i-17, lr-i-20, lr-i-21, lr-i-22, lr-i-24, lr-i-25, lr-i-27, lr-i-31, lr-i-41, lr-i-45, lr-i-46, lr-i-47]  # wächst mit jeder vertieften Tranche
+  erwartet: [lr-i-5, lr-i-11, lr-i-17, lr-i-20, lr-i-21, lr-i-22, lr-i-24, lr-i-25, lr-i-27, lr-i-31, lr-i-32, lr-i-33, lr-i-41, lr-i-45, lr-i-46, lr-i-47]  # wächst mit jeder vertieften Tranche
   kern: [Vormund]
   im_pilot: true
 
@@ -404,7 +404,8 @@
   kategorie: recht
   sparql: |
     SELECT DISTINCT ?artikel WHERE {
-      ?rs ssp:adressat rolle:mutter ; ssp:betrifftBegriff begriff:erbe ; ssp:belegtIn/ssp:teilVon ?artikel .
+      ?rs ssp:adressat rolle:mutter ; ssp:betrifftBegriff begriff:erbe ; ssp:satz ?s ; ssp:belegtIn/ssp:teilVon ?artikel .
+      FILTER(CONTAINS(LCASE(?s), "bruder"))
     }
   erwartet: [lr-i-17]
   kern: [Mutter, Bruder]
@@ -527,4 +528,74 @@
     }
   erwartet: [lr-i-24]
   kern: [Schafe, Gänse, Kleider]
+  im_pilot: true
+
+# --- Tranche 4 (Ldr. I 32–40, vertieft) ---
+
+- id: cq-45
+  frage: "Wem gehört ein Schatz, der in der Erde gefunden wird?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:koenig ; ssp:betrifftBegriff begriff:schatzregal ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-35]
+  kern: [Pflug, königlich]
+  im_pilot: true
+
+- id: cq-46
+  frage: "Wer ist nach dem Sachsenspiegel rechtlos?"
+  kategorie: rolle
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:rechtloser ; ssp:modalitaet ssp:ist ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-38]
+  kern: [Spielleute, unehelich]
+  im_pilot: true
+
+- id: cq-47
+  frage: "Wie kann sich ein Rechtloser gegen den Vorwurf des Diebstahls verteidigen?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:gottesurteil ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-39]
+  kern: [Eisen, Kessel]
+  im_pilot: true
+
+- id: cq-48
+  frage: "Erbt ein Kind, das erst nach dem Tod seines Vaters geboren wird?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:kind ; ssp:betrifftBegriff begriff:schwangerschaft ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-33]
+  kern: [Zeugen, lebend]
+  im_pilot: true
+
+- id: cq-49
+  frage: "Was geschieht mit dem Eigen und Lehen eines Geächteten?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:reichsacht , begriff:eigen ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-38]
+  kern: [Jahr und Tag, königliche]
+  im_pilot: true
+
+- id: cq-50
+  frage: "Darf ein Mann sein Eigen ohne Erlaubnis des Richters weggeben?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:veraeusserer ; ssp:modalitaet ssp:darf ; ssp:betrifftBegriff begriff:eigen ; ssp:satz ?s ;
+          ssp:belegtIn/ssp:teilVon ?artikel .
+      FILTER(CONTAINS(LCASE(?s), "richter"))
+    }
+  erwartet: [lr-i-34]
+  kern: [Erben, Hufe]
   im_pilot: true

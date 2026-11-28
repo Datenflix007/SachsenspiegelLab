@@ -1,15 +1,15 @@
 {
   "name": "SachsenspiegelLab – Wissensgraph",
-  "version": "1.97baf4602a69",
+  "version": "1.e6cec5e947c7",
   "quelle": "A. Lübben (Hg.), Der Sachsenspiegel, Landrecht und Lehnrecht, nach dem Oldenburger Codex picturatus von 1336, Oldenburg 1879 (OCR, gemeinfrei)",
   "lizenzHinweis": "Editionstext gemeinfrei; Übersetzungen, Rechtssätze und Beschreibungen: KI-Entwürfe des SachsenspiegelLab, sofern nicht als geprüft markiert.",
   "counts": {
     "articles": 313,
     "paragraphs": 996,
-    "rechtssaetze": 200,
-    "concepts": 96,
-    "chunks": 1204,
-    "triples": 40984
+    "rechtssaetze": 224,
+    "concepts": 105,
+    "chunks": 1228,
+    "triples": 42054
   },
   "embedding": {
     "model": "Xenova/multilingual-e5-small",
@@ -21,33 +21,33 @@
     "passagePrefix": "passage: ",
     "transformersJs": "4.3.2",
     "storage": "int8 (round(v*127)), zeilenweise, je Vektor neu normieren",
-    "count": 1204,
+    "count": 1228,
     "file": "embeddings.bin"
   },
   "files": {
     "graph.ttl": {
-      "sha256": "be6ed6866c217add295d9e0b8bf5dde008b6a1bfad1aeccac4e80d0f8f5206da",
-      "bytes": 2171084
+      "sha256": "6d6cb12d9dcd9d3f910ab83d445e207f226a0f13e16dbdf2354cd7adb33022f1",
+      "bytes": 2217463
     },
     "graph.jsonld": {
-      "sha256": "73be6e67a81c7fd92e85398e8e34ed1bf9f66b1a6deb8b0c0daa2d21febb531f",
-      "bytes": 2104370
+      "sha256": "dd3d9945e229b9ff00bb3e84e48bb918135dee41cce7c006f9a1e4925eb557e7",
+      "bytes": 2148690
     },
     "kg.json": {
-      "sha256": "cbec646b6870f11a381190b6749700b8e0eacbaf20ab9e8d988dcf11ad4f90d5",
-      "bytes": 1742777
+      "sha256": "3c47228f4cbde293e575ec12e1e4f93c8a8bd672eeb025558694095764dbb61f",
+      "bytes": 1777725
     },
     "cq-questions.json": {
-      "sha256": "d489b2856ac5612abb58848aaf9d52a077cccd1299a8ef060b3c12c5f6003029",
-      "bytes": 8158
+      "sha256": "b8f60b5303b2bdf10d1f92566ae11e4950e81c2b94db7f81885533ad3eb98b17",
+      "bytes": 9322
     },
     "search-index.json": {
-      "sha256": "bc8330dc2450e4092edc201541b4e32718ff3b2c5b03ae735c4f9c4be897da53",
-      "bytes": 1277719
+      "sha256": "63592b8a72e48fd40cddddf06d939e63810a98c049289d0c4ecb2c0d4ce6f0a7",
+      "bytes": 1303310
     },
     "embeddings.bin": {
-      "sha256": "2a405230b775826c356f6cbf4f09e773d816e7b460aa83a1e39069a6b9083c73",
-      "bytes": 462336
+      "sha256": "b311f7e6fc5c46f77adf17dd54cc2b4e2960e18cf1033835e558f2e8c0ae6011",
+      "bytes": 471552
     }
   }
 }
