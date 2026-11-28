@@ -17,6 +17,8 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const MANIFEST_URL = "https://iiif.slub-dresden.de/iiif/2/272362328/manifest.json";
+const METS_URL = "https://digital.slub-dresden.de/oai/?verb=GetRecord&metadataPrefix=mets&identifier=oai:de:slub-dresden:db:id-272362328";
+const IMAGE_API = "https://images.iiif.slub-dresden.de/iiif/2/";
 const OUT = resolve(ROOT, "data/manuscript-pages.json");
 const WORK_URL = (n) => `https://sachsen.digital/werk/6439/${n}`;
 
@@ -25,6 +27,63 @@ async function loadManifest() {
   const res = await fetch(MANIFEST_URL, { headers: { Accept: "application/json" } });
   if (!res.ok) throw new Error(`Manifest nicht ladbar: ${res.status}`);
   return res.json();
+}
+
+/**
+ * Das IIIF-Manifest verweist nur auf die 1000-px-Derivate (`medium.jpg`).
+ * Die offizielle OAI-METS-Antwort der SLUB führt zusätzlich die veröffentlichten
+ * ORIGINAL-Dateien. Sie liefern denselben Bildausschnitt mit deutlich mehr Pixeln.
+ */
+function originalServiceFromDownload(downloadUrl) {
+  const path = decodeURIComponent(new URL(downloadUrl).pathname);
+  const dataAt = path.indexOf("/data/");
+  if (dataAt < 0) return null;
+  return `${IMAGE_API}${encodeURIComponent(path.slice(dataAt + 1))}`;
+}
+
+async function loadOriginalServices() {
+  try {
+    const res = await fetch(METS_URL, { headers: { Accept: "application/xml,text/xml" } });
+    if (!res.ok) throw new Error(`METS nicht ladbar: ${res.status}`);
+    const xml = await res.text();
+    const originalGroup = xml.match(/<mets:fileGrp\s+USE="ORIGINAL"[^>]*>([\s\S]*?)<\/mets:fileGrp>/i)?.[1] || "";
+    const services = new Map();
+    for (const match of originalGroup.matchAll(/xlink:href="([^"]+\.tif\.original\.jpg)"/gi)) {
+      const number = Number(match[1].match(/\/(\d+)\.tif\.original\.jpg$/i)?.[1]);
+      const service = originalServiceFromDownload(match[1]);
+      if (number && service) services.set(number, service);
+    }
+    if (!services.size) throw new Error("keine ORIGINAL-Dateien im METS gefunden");
+    return services;
+  } catch (error) {
+    console.warn(`ORIGINAL-Bilder nicht verfügbar; verwende Manifest-Derivate (${error.message}).`);
+    return new Map();
+  }
+}
+
+async function imageDimensions(service, fallback) {
+  try {
+    const res = await fetch(`${service}/info.json`, { headers: { Accept: "application/json" } });
+    if (!res.ok) throw new Error(`IIIF info.json: ${res.status}`);
+    const info = await res.json();
+    const width = Number(info.width), height = Number(info.height);
+    return Number.isFinite(width) && Number.isFinite(height) ? { width, height } : fallback;
+  } catch {
+    return fallback;
+  }
+}
+
+async function mapWithConcurrency(items, fn, limit = 8) {
+  const out = new Array(items.length);
+  let cursor = 0;
+  const worker = async () => {
+    while (cursor < items.length) {
+      const index = cursor++;
+      out[index] = await fn(items[index], index);
+    }
+  };
+  await Promise.all(Array.from({ length: Math.min(limit, items.length) }, worker));
+  return out;
 }
 
 function sectionFor(structures, canvasId) {
@@ -39,21 +98,24 @@ async function main() {
   const m = await loadManifest();
   const canvases = m.sequences?.[0]?.canvases || [];
   if (!canvases.length) throw new Error("Keine Canvases im Manifest gefunden");
+  const originalServices = await loadOriginalServices();
 
-  const pages = canvases.map((c, i) => {
+  const pages = await mapWithConcurrency(canvases, async (c, i) => {
     const pageNumber = i + 1;
     const rawLabel = String(c.label ?? "").replace(/^Seite\s*/, "").trim();
     const label = rawLabel && rawLabel !== "-" ? rawLabel : null;
-    const service = c.images?.[0]?.resource?.service?.["@id"];
-    if (!service) throw new Error(`Seite ${pageNumber}: kein Image-Service`);
+    const manifestService = c.images?.[0]?.resource?.service?.["@id"];
+    if (!manifestService) throw new Error(`Seite ${pageNumber}: kein Image-Service`);
+    const service = originalServices.get(pageNumber) || manifestService;
+    const { width, height } = await imageDimensions(service, { width: c.width, height: c.height });
     const sections = sectionFor(m.structures, c["@id"]);
     return {
       pageNumber,
       label,
       displayLabel: label ? `Bl. ${label}` : sections.find((s) => /Einband/.test(s)) || "ohne Blattzählung",
       canvasId: c["@id"],
-      width: c.width,
-      height: c.height,
+      width,
+      height,
       imageServiceUrl: service,
       thumbnailUrl: `${service}/full/250,/0/default.jpg`,
       previewUrl: `${service}/full/500,/0/default.jpg`,
@@ -95,7 +157,7 @@ async function main() {
     ),
     "utf8"
   );
-  console.log(`${pages.length} Seiten → ${OUT}`);
+  console.log(`${pages.length} Seiten → ${OUT} (${originalServices.size ? `${originalServices.size} SLUB-ORIGINAL-Bilder` : "Manifest-Derivate"})`);
   for (const s of structures) console.log(`  ${s.label}: S. ${s.firstPage}–${s.lastPage}`);
 }
 

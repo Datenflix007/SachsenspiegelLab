@@ -40,7 +40,9 @@ const round = (v) => Math.round(v);
 export function imageSize(data, n) {
   const reg = data.lineRegions?.[String(n)];
   const pg = data.pageByNumber.get(n);
-  return { width: reg?.width || pg?.width || 1000, height: reg?.height || pg?.height || 1400 };
+  // line-regions speichert normierte Rechtecke. Seine Altmaße dürfen die
+  // aktuellen Maße der IIIF-Originalressource nicht übersteuern.
+  return { width: pg?.width || reg?.width || 1000, height: pg?.height || reg?.height || 1400 };
 }
 
 /** Sätze eines Paragraphen (Index = Satznummer der Markierungen). */

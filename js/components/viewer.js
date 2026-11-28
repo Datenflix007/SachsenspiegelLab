@@ -115,7 +115,7 @@ export function createViewer(host, opts = {}) {
     if (osd) osd.open(`${p.imageServiceUrl}/info.json`);
     else if (fallback) {
       fallback.img.alt = altText(p);
-      fallback.img.src = `${p.imageServiceUrl}/full/1000,/0/default.jpg`;
+      fallback.img.src = `${p.imageServiceUrl}/full/${Math.min(1600, p.width || 1000)},/0/default.jpg`;
     }
   }
 

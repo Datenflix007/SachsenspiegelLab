@@ -49,8 +49,10 @@ export function cropHtml(data, t, byPage) {
     const p = data.pageByNumber.get(n);
     const reg = data.lineRegions?.[String(n)];
     if (!p || !reg) continue;
-    const W = reg.width || p.width || 1000;
-    const H = reg.height || p.height || 1400;
+    // Die Zeilen liegen normiert vor; daher dürfen wir für schärfere IIIF-Originale
+    // die aktuellen Seitenmaße verwenden, ohne die Zuordnung zu verschieben.
+    const W = p.width || reg.width || 1000;
+    const H = p.height || reg.height || 1400;
     const lh = lines.reduce((s, l) => s + l.rect[3], 0) / lines.length;
     const col = reg.column || [Math.min(...lines.map((l) => l.rect[0])), Math.max(...lines.map((l) => l.rect[0] + l.rect[2]))];
     const x0 = Math.max(0, col[0] - 0.015);
@@ -64,7 +66,7 @@ export function cropHtml(data, t, byPage) {
       .map((l) => `<rect x="${l.rect[0] * W - pad}" y="${l.rect[1] * H - pad}" width="${l.rect[2] * W + 2 * pad}" height="${l.rect[3] * H + 2 * pad}" rx="4"/>`)
       .join("");
     out += `<figure class="ms-crop" data-page="${n}" style="aspect-ratio:${cw.toFixed(1)} / ${ch.toFixed(1)}">
-      <img src="${esc(`${p.imageServiceUrl}/full/1000,/0/default.jpg`)}" alt="Ausschnitt ${esc(p.displayLabel || "S. " + n)}: Stelle des Paragraphen in der Handschrift" loading="lazy" decoding="async"
+      <img src="${esc(`${p.imageServiceUrl}/full/${Math.min(1400, W)},/0/default.jpg`)}" alt="Ausschnitt ${esc(p.displayLabel || "S. " + n)}: Stelle des Paragraphen in der Handschrift" loading="lazy" decoding="async"
         style="width:${((W / cw) * 100).toFixed(3)}%;left:${((-cx / cw) * 100).toFixed(3)}%;top:${((-cy / ch) * 100).toFixed(3)}%" />
       <svg class="crop-svg" viewBox="${cx.toFixed(1)} ${cy.toFixed(1)} ${cw.toFixed(1)} ${ch.toFixed(1)}" aria-hidden="true">
         <defs><mask id="${mid}"><rect x="0" y="0" width="${W}" height="${H}" fill="#fff"/><g fill="#000">${holes}</g></mask></defs>

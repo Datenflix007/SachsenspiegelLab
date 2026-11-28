@@ -33,7 +33,8 @@ test("automatische Markierungen für Ldr. I 1 (Bl. 4r): Bildpixel, je Satz, im B
   const ms = autoMarks(data, t);
   assert.ok(ms.length > 5);
   assert.ok(ms.every((m) => m.page === 15 && m.provenienz === "automatisch"));
-  assert.ok(ms.every((m) => Number.isInteger(m.x) && m.x >= 0 && m.x + m.w <= 1000 && m.y + m.h <= 1317));
+  const page = data.pageByNumber.get(15);
+  assert.ok(ms.every((m) => Number.isInteger(m.x) && m.x >= 0 && m.x + m.w <= page.width && m.y + m.h <= page.height));
   const n = sentencesOf(t).length;
   assert.deepEqual([...new Set(ms.map((m) => m.satz))].sort(), [...Array(n).keys()]);
 });
@@ -45,7 +46,11 @@ test("Web Annotation hin und zurück, FragmentSelector xywh", () => {
   assert.equal(a.target.selector.type, "FragmentSelector");
   assert.equal(a.target.selector.value, fragment(m));
   assert.equal(a.target.source.id, data.pageByNumber.get(15).canvasId);
-  assert.deepEqual(a.bild, { id: data.pageByNumber.get(15).imageServiceUrl, width: 1000, height: 1317 });
+  assert.deepEqual(a.bild, {
+    id: data.pageByNumber.get(15).imageServiceUrl,
+    width: data.pageByNumber.get(15).width,
+    height: data.pageByNumber.get(15).height,
+  });
   const back = fromAnnotation(a);
   assert.deepEqual([back.x, back.y, back.w, back.h, back.satz, back.page], [m.x, m.y, m.w, m.h, m.satz, m.page]);
   assert.deepEqual(parseFragment("xywh=pixel:1,2,3,4"), { x: 1, y: 2, w: 3, h: 4 });
@@ -98,7 +103,12 @@ test("Validierung: zeichenweise kuratierte Zeilenbereiche", () => {
 });
 
 test("Validierung: außerhalb des Bildes, unbekannter Satz, fremder Paragraph", () => {
-  const out = curatedFile((ms) => ((ms[0].x = 990), (ms[0].w = 40), ms));
+  const out = curatedFile((ms) => {
+    const page = data.pageByNumber.get(ms[0].page);
+    ms[0].x = page.width - 10;
+    ms[0].w = 40;
+    return ms;
+  });
   assert.ok(validateFile(out, data).fehler.some((e) => /außerhalb des Bildes/.test(e)));
   const satz = curatedFile((ms) => ((ms[0].satz = 99), ms));
   assert.ok(validateFile(satz, data).fehler.some((e) => /Satz 99 existiert nicht/.test(e)));

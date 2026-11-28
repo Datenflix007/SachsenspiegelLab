@@ -11,6 +11,7 @@
     "migrate": "node scripts/migrate-articles.mjs",
     "validate": "node scripts/kg/validate.mjs && node scripts/validate-kuration.mjs",
     "build:data": "node scripts/build-data.mjs",
+    "build:pages": "node scripts/build-page-index.mjs",
     "build:kg": "node scripts/kg/build.mjs",
     "cq": "node scripts/kg/run-cq.mjs",
     "test": "node --test scripts/tests/*.test.mjs",

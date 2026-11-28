@@ -64,6 +64,10 @@ Zeichenbereichs-Kuration ist eine visuelle Zuordnung des **Editionstexts** zu ei
 dass der abweichende Dresdner Handschriftenwortlaut damit transkribiert sei. `npm run validate` prüft die
 Kurationsdateien (Bildgrenzen, existierende Paragraphen und Sätze, Canvas, Provenienz sowie Zeichenbereiche).
 
+Die Seitenbilder stammen direkt aus dem IIIF-Service der SLUB. `npm run build:pages` bevorzugt die in der offiziellen
+OAI-METS-Antwort ausgewiesenen `ORIGINAL`-Dateien gegenüber den 1000-px-Manifestderivaten; Zeilen- und
+Annotationskoordinaten bleiben dabei normiert und damit lagegleich.
+
 ## Funktionen
 
 - **Übersicht** – Themenkarten (Landrecht/Lehnrecht) mit konkreten Artikelintervallen und ein Gesamtverzeichnis
