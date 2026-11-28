@@ -7,7 +7,7 @@ import { altText } from "../components/viewer.js";
 import { pageLabel } from "../data.js";
 import { makeMatcher, highlightAll } from "../search.js";
 import { alignSentences, sectionLines, cropHtml, paintCropMarks } from "../components/crop.js";
-import { kurationStatus, modeOn, setMode } from "../curate/gate.js";
+import { curationPageHash, kurationStatus } from "../curate/gate.js";
 
 /** Editionstext mit Satz-Spans (Bereiche aus der Satzzuordnung), Lücken bleiben schlichter Text. */
 function origWithSentences(text, items, fmt) {
@@ -34,6 +34,16 @@ const METHOD_LABEL = {
   kuratiert: "manuell kuratiert",
   "bestätigt": "manuell bestätigt",
 };
+
+function cropMappingNote(t, byPage, align) {
+  if (byPage.curated) {
+    return html`Markierungen <span class="badge badge--verified">${byPage.curated === "bestätigt" ? "bestätigt" : "manuell kuratiert"}</span>`;
+  }
+  if (t.textRegionsStatus === "kuratiert") {
+    return html`Zeichengrenzen der Edition manuell kuratiert${align.exact ? "; Sätze nach Satzgrenzen zugeordnet" : "; Satzmarkierung anteilig geschätzt"}`;
+  }
+  return html`Abschnitt eingegrenzt, ${align.exact ? "Sätze nach Satzgrenzen zugeordnet" : "Satzmarkierung anteilig geschätzt"} – unverifiziert`;
+}
 
 export function renderArticle(ctx, id, params) {
   const { data } = ctx;
@@ -133,9 +143,7 @@ export function renderArticle(ctx, id, params) {
                 </div>
                 ${crops
                   ? html`<div class="ms-crops">${raw(crops)}</div>
-                      <p class="crop-note">Ausschnitt der Dresdner Bilderhandschrift · ${byPage.curated
-                        ? html`Markierungen <span class="badge badge--verified">${byPage.curated === "bestätigt" ? "bestätigt" : "manuell kuratiert"}</span>`
-                        : html`Abschnitt eingegrenzt, ${align.exact ? "Sätze nach Satzgrenzen zugeordnet" : "Satzmarkierung anteilig geschätzt"} – unverifiziert`}</p>
+                      <p class="crop-note">Ausschnitt der Dresdner Bilderhandschrift · ${cropMappingNote(t, byPage, align)}</p>
                       <details class="src-details"${matcher ? " open" : ""}>
                         <summary>Editionstext (Lübben 1879)</summary>
                         <div class="src-text" lang="nds">${srcHtml}</div>
@@ -199,40 +207,22 @@ export function renderArticle(ctx, id, params) {
     const reader = $(".reader", root);
     $("h1", root)?.setAttribute("id", "artTitle");
 
-    // Kurationsmodus (nur lokal mit scripts/dev-server.mjs; auf GitHub Pages nie aktiv)
+    // Der Handschriften-Viewer ist der einzige Einstieg für die Projekt-Kuration.
+    // Die Artikelansicht leitet nur in den bereits auf den Paragraphen fokussierten Viewer weiter.
     kurationStatus().then((st) => {
       if (!st || !root.contains(reader)) return;
-      if (params.get("kuration") === "1") setMode(true);
       const slot = $("[data-kur-slot]", root);
-      const open = async (page) => {
-        const { openEditor } = await import("../curate/editor.js");
-        const { dialog } = await openEditor({ data, articleId: a.id, page, status: st });
-        dialog.addEventListener("close", () => dialog.dataset.saved === "1" && location.reload());
+      const openViewer = () => {
+        const requested = params.get("s");
+        const section = sections.find((t) => t.sectionId === requested || String(t.section) === requested) || sections.find((t) => t.pageNumber || t.pages?.length);
+        const page = section?.pageNumber || section?.pages?.[0] || a.pages[0]?.pageNumber;
+        if (section && page) location.hash = curationPageHash(page, section.sectionId);
       };
-      const apply = () => {
-        const on = modeOn();
-        reader.classList.toggle("is-kuration", on);
-        slot.innerHTML = `<button type="button" class="btn btn--small ${on ? "btn--primary" : ""}" data-kur-toggle aria-pressed="${on}" title="Markierungen und Seitenzuordnung lokal korrigieren">✎ Kurieren</button>${
-          on ? ` <button type="button" class="btn btn--small" data-kur-open>Editor öffnen</button>` : ""
-        }`;
-        $$(".ms-crop", root).forEach((fig) => {
-          const old = fig.querySelector(".kur-open");
-          if (old) old.outerHTML = "";
-          if (on) fig.insertAdjacentHTML("beforeend", `<button type="button" class="kur-open" data-kur-page="${fig.dataset.page}">✎ Markierungen bearbeiten</button>`);
-        });
-      };
-      apply();
+      slot.innerHTML = `<button type="button" class="btn btn--small" data-kur-viewer title="Zeichengrenzen, Bildmarkierungen und Seitenzuordnung im Handschriften-Viewer kuratieren">✎ Im Handschriften-Viewer kuratieren</button>`;
       root.addEventListener(
         "click",
         (e) => {
-          if (e.target.closest("[data-kur-toggle]")) {
-            setMode(!modeOn());
-            apply();
-          } else if (e.target.closest("[data-kur-open]")) open(sections.find((t) => t.pageNumber)?.pageNumber || a.pages[0]?.pageNumber);
-          else if (e.target.closest(".kur-open")) {
-            e.stopPropagation();
-            open(Number(e.target.closest(".kur-open").dataset.kurPage));
-          }
+          if (e.target.closest("[data-kur-viewer]")) openViewer();
         },
         true
       );

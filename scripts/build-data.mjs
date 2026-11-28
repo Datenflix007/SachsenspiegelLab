@@ -68,8 +68,9 @@ async function main() {
   }
 
   // Kuration der Handschriften-Markierungen (data/kuration/<artikel>.json, W3C Web Annotation).
-  // Kuratierte Paragraphen ersetzen die automatischen Markierungen; diese bleiben im Build unverändert.
-  const kuration = new Map(); // sectionId → { status, marks, seiten }
+  // Kuratierte Paragraphen ersetzen die automatischen Markierungen; zusätzlich können die
+  // Zeichenbereiche je erkannter Handschriftenzeile ausdrücklich festgelegt werden.
+  const kuration = new Map(); // sectionId → { status, marks, seiten, textRegions }
   const lineRegionsAll = (await readJson("data/line-regions.json", { pages: {} })).pages;
   for (const f of await readdir(p("data/kuration")).catch(() => [])) {
     if (!f.endsWith(".json")) continue;
@@ -86,6 +87,9 @@ async function main() {
         status: par.kuratiert ? (marks.length && marks.every((m) => m.provenienz === "bestätigt") ? "bestätigt" : "kuratiert") : null,
         marks: par.kuratiert ? marks : [],
         seiten: par.seiten || null,
+        // Nicht als Bildrechteck interpretieren: Diese Bereiche steuern die normale
+        // Text-/Zeilenüberlagerung und bleiben daher auch ohne `kuratiert: true` wirksam.
+        textRegions: Array.isArray(par.textRegions) ? par.textRegions.map((r) => ({ pageNumber: r.pageNumber, line: r.line, from: r.from, to: r.to })) : null,
       });
     }
   }
@@ -239,8 +243,12 @@ async function main() {
       s.text = neu;
       s.ocr = kgPar.ocr_hinweise.some((h) => h.art === "korrigiert") ? "corrected" : "cleaned";
     }
-    const layoutPages = [...new Set(layout.map((r) => r.pageNumber))];
     const kur = kuration.get(sectionId);
+    // Eine lokale Zeichenbereichs-Kuration bezieht sich auf den tatsächlich angezeigten
+    // Editionstext (bei KG-Abschnitten also nach dessen Übernahme) und darf nicht erneut
+    // proportional geschätzt werden.
+    if (kur?.textRegions) layout = kur.textRegions;
+    const layoutPages = [...new Set(layout.map((r) => r.pageNumber))];
     const pages = kur?.seiten ? kur.seiten.werte : manual ? manual.pages : layoutPages.length ? layoutPages : estimates.get(key) || [];
     const translation = kgPar?.uebersetzung_frei.text ?? content[s.articleId]?.sections?.[String(s.section)] ?? "";
     if (!translation) log.push(`Keine Übertragung: ${key}`);
@@ -262,6 +270,9 @@ async function main() {
       sourceNote: SOURCE_NOTE,
       // Zeilen der Dresdner Hs., auf die der Text (geschätzt) fällt; from/to = Zeichenbereich in plainText
       textRegions: layout,
+       // Die Zuordnung kann lokal zeichenweise kuratiert werden. Das ändert keine Aussage
+       // über den abweichenden Wortlaut der Dresdner Handschrift.
+       ...(kur?.textRegions ? { textRegionsStatus: "kuratiert" } : {}),
       // manuell kuratierte Markierungen (Vorrang vor den aus textRegions geschätzten)
       ...(kur?.status ? { curation: { status: kur.status, marks: kur.marks } } : {}),
     };

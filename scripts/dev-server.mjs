@@ -78,6 +78,16 @@ const seitenDiff = (a, b) => {
   }
   return out;
 };
+const textRegionsDiff = (a, b) => {
+  const out = [];
+  const keys = new Set([...Object.keys(a?.paragraphen || {}), ...Object.keys(b?.paragraphen || {})]);
+  for (const paragraph of keys) {
+    const vorher = a?.paragraphen?.[paragraph]?.textRegions || null;
+    const nachher = b?.paragraphen?.[paragraph]?.textRegions || null;
+    if (JSON.stringify(vorher) !== JSON.stringify(nachher)) out.push({ paragraph, vorher, nachher });
+  }
+  return out;
+};
 const slim = (m) => ({ id: m.id, paragraph: m.sectionId, seite: m.page, satz: m.satz, xywh: `${m.x},${m.y},${m.w},${m.h}`, provenienz: m.provenienz });
 
 /** Commit einer Kurationsdatei; auf main/master zuerst Branch kuration/<datum>. Nie pushen. */
@@ -98,13 +108,14 @@ export async function commitKuration(id, { cwd = ROOT, date = new Date(), data =
     ? diffMarks(marksOf(before, data, id), marksOf(now, data, id)).anzahl
     : diffMarks((before?.items || []).map(fromAnnotation), now.items.map(fromAnnotation)).anzahl;
   const nSeiten = seitenDiff(before, now).length;
+  const nTextRegions = textRegionsDiff(before, now).reduce((sum, x) => sum + Math.max(x.vorher?.length || 0, x.nachher?.length || 0), 0);
   // Kurationsdatei + die daraus erzeugten Daten der Artikelansicht (nur wenn geändert)
   const exists = (f) => stat(join(cwd, f)).then(() => true, () => false);
   const paths = [rel(id), ...(await Promise.all(GENERATED.map(async (f) => ((await exists(f)) ? f : null)))).filter(Boolean)];
   await git(["add", "--", ...paths], cwd);
   const staged = (await git(["diff", "--cached", "--name-only", "--", ...paths], cwd)).split("\n").filter(Boolean);
   if (!staged.includes(rel(id))) return { branch, switched, commit: null, hinweis: "Keine Änderungen gegenüber dem letzten Commit." };
-  const message = `Kuration: ${id} – ${n} Markierung${n === 1 ? "" : "en"} angepasst${nSeiten ? `, ${nSeiten} Seitenzuordnung${nSeiten === 1 ? "" : "en"}` : ""}`;
+  const message = `Kuration: ${id} – ${n} Markierung${n === 1 ? "" : "en"} angepasst${nTextRegions ? `, ${nTextRegions} Zeichenbereich${nTextRegions === 1 ? "" : "e"}` : ""}${nSeiten ? `, ${nSeiten} Seitenzuordnung${nSeiten === 1 ? "" : "en"}` : ""}`;
   await git(["commit", "-m", message, "--", ...staged], cwd);
   const hash = await git(["rev-parse", "--short", "HEAD"], cwd);
   return { branch, switched, commit: hash, message, dateien: staged };
@@ -141,6 +152,7 @@ async function api(req, res, url) {
     const base = marksOf(prev, data, id);
     const next = marksOf(file, data, id);
     const d = diffMarks(base, next);
+    const textRegions = textRegionsDiff(prev, file);
     await mkdir(join(ROOT, "data", "kuration"), { recursive: true });
     await writeFile(kurPath(id), JSON.stringify(file, null, 1) + "\n", "utf8");
     // Artikelansicht aktualisieren (Kuration → transcriptions.json); die automatischen Daten bleiben erhalten
@@ -150,7 +162,14 @@ async function api(req, res, url) {
       ok: true,
       pfad: rel(id),
       warnungen,
-      diff: { geaendert: d.geaendert.map((x) => ({ vorher: slim(x.vorher), nachher: slim(x.nachher), felder: x.felder })), neu: d.neu.map(slim), geloescht: d.geloescht.map(slim), seiten: seitenDiff(prev, file), anzahl: d.anzahl },
+      diff: {
+        geaendert: d.geaendert.map((x) => ({ vorher: slim(x.vorher), nachher: slim(x.nachher), felder: x.felder })),
+        neu: d.neu.map(slim),
+        geloescht: d.geloescht.map(slim),
+        seiten: seitenDiff(prev, file),
+        textRegions,
+        anzahl: d.anzahl,
+      },
       gitDiff: gitDiff || "(neue, noch nicht versionierte Datei)",
     });
   }

@@ -179,11 +179,46 @@ export function validateFile(file, data) {
   if (!Array.isArray(file?.items)) fehler.push("items fehlt");
   const secs = new Set((data.sectionsByArticle.get(aid) || []).map((t) => t.sectionId));
   for (const [sid, p] of Object.entries(file?.paragraphen || {})) {
+    const par = p && typeof p === "object" ? p : {};
     if (!secs.has(sid)) fehler.push(`Paragraph ${sid} gehört nicht zu ${aid}`);
-    if (p.seiten) {
-      if (!Array.isArray(p.seiten.werte) || !p.seiten.werte.length) fehler.push(`${sid}: seiten.werte leer`);
-      for (const n of p.seiten.werte || []) if (!data.pageByNumber.has(n)) fehler.push(`${sid}: Seite ${n} existiert nicht`);
-      if (!SEITEN_STATUS.includes(p.seiten.status)) fehler.push(`${sid}: seiten.status „${p.seiten.status}“ ungültig`);
+    if (par.seiten) {
+      if (!Array.isArray(par.seiten.werte) || !par.seiten.werte.length) fehler.push(`${sid}: seiten.werte leer`);
+      for (const n of par.seiten.werte || []) if (!data.pageByNumber.has(n)) fehler.push(`${sid}: Seite ${n} existiert nicht`);
+      if (!SEITEN_STATUS.includes(par.seiten.status)) fehler.push(`${sid}: seiten.status „${par.seiten.status}“ ungültig`);
+    }
+    // Zeichenbereiche referenzieren die Anzeige-Edition, nicht einen behaupteten
+    // diplomatischen Handschriftenwortlaut. Sie müssen geordnet und innerhalb des
+    // aktuellen Editionstextes bleiben; Randlücken sind zulässig (z. B. Zeilenwechsel).
+    if (par.textRegions != null) {
+      if (!Array.isArray(par.textRegions) || !par.textRegions.length) {
+        fehler.push(`${sid}: textRegions muss eine nichtleere Liste sein`);
+      } else {
+        const t = data.sectionById.get(sid);
+        let previous = null;
+        const occupiedLines = new Set();
+        for (const [i, r] of par.textRegions.entries()) {
+          const where = `${sid}: textRegions[${i}]`;
+          if (!r || !Number.isInteger(r.pageNumber) || !Number.isInteger(r.line) || !Number.isInteger(r.from) || !Number.isInteger(r.to)) {
+            fehler.push(`${where}: pageNumber, line, from und to müssen ganze Zahlen sein`);
+            continue;
+          }
+          const page = data.lineRegions?.[String(r.pageNumber)];
+          if (!data.pageByNumber.has(r.pageNumber) || !page?.lines?.[r.line]) {
+            fehler.push(`${where}: Handschriftenzeile S. ${r.pageNumber}, Z. ${r.line + 1} existiert nicht`);
+          }
+          if (!t || r.from < 0 || r.to <= r.from || r.to > t.plainText.length) {
+            fehler.push(`${where}: Zeichenbereich ${r.from}–${r.to} liegt nicht im Editionstext`);
+          }
+          const lineKey = `${r.pageNumber}:${r.line}`;
+          if (occupiedLines.has(lineKey)) fehler.push(`${where}: dieselbe Handschriftenzeile ist doppelt belegt`);
+          occupiedLines.add(lineKey);
+          if (previous && (r.pageNumber < previous.pageNumber || (r.pageNumber === previous.pageNumber && r.line < previous.line))) {
+            fehler.push(`${where}: Handschriftenzeilen müssen in Lesereihenfolge stehen`);
+          }
+          if (previous && r.from < previous.to) fehler.push(`${where}: Zeichenbereiche überlappen sich`);
+          previous = r;
+        }
+      }
     }
   }
   const ids = new Set();

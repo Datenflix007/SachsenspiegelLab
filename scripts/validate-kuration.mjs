@@ -45,6 +45,10 @@ for (const f of files) {
       console.error(`✗ ${where}: Seitenzuordnung von ${sid} nicht übernommen – bitte \`npm run build:data\` ausführen`);
       fehler++;
     }
+    if (Array.isArray(p.textRegions) && JSON.stringify(t?.textRegions) !== JSON.stringify(p.textRegions)) {
+      console.error(`✗ ${where}: Zeichenbereiche von ${sid} nicht übernommen – bitte \`npm run build:data\` ausführen`);
+      fehler++;
+    }
   }
   marks += file.items.length;
 }

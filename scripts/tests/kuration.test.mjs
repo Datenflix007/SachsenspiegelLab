@@ -6,7 +6,10 @@ import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildData } from "../../js/data.js";
+import { toHtml } from "../../js/util.js";
+import { renderPage } from "../../js/views/manuscript.js";
 import { autoMarks, toAnnotation, fromAnnotation, parseFragment, fragment, diffMarks, validateFile, emptyFile, effectiveMarks, sentencesOf } from "../../js/curate/marks.js";
+import { curationPageHash } from "../../js/curate/gate.js";
 import { commitKuration, git } from "../dev-server.mjs";
 
 const ROOT = resolve(fileURLToPath(import.meta.url), "../../..");
@@ -15,6 +18,16 @@ const raw = {};
 for (const [k, f] of Object.entries(F)) raw[k] = JSON.parse(await readFile(join(ROOT, f), "utf8"));
 const data = buildData(raw);
 const t = data.sectionById.get("lr-i-1-s1");
+
+test("Kurationsroute verbindet Viewer-Seite und ausgewählten Paragraphen", () => {
+  assert.equal(curationPageHash(27, "lr-i-21-s1"), "#page/27?s=lr-i-21-s1&kuration=1");
+});
+
+test("Seiten-Viewer enthält den gemeinsamen Kurationsplatz und trennt eigene Annotationen", () => {
+  const markup = toHtml(renderPage({ data, params: new URLSearchParams("s=lr-i-21-s1&kuration=1") }, 27).html);
+  assert.match(markup, /data-kuration-slot/);
+  assert.match(markup, /Eigene Annotationen/);
+});
 
 test("automatische Markierungen für Ldr. I 1 (Bl. 4r): Bildpixel, je Satz, im Bild", () => {
   const ms = autoMarks(data, t);
@@ -67,6 +80,21 @@ test("Validierung: gültige Datei, Vorrang kuratierter Markierungen", () => {
   const eff = effectiveMarks(data, t, file);
   assert.equal(eff.quelle, "kuratiert");
   assert.equal(eff.marks[0].x, autoMarks(data, t)[0].x + 5);
+});
+
+test("Validierung: zeichenweise kuratierte Zeilenbereiche", () => {
+  const file = emptyFile("lr-i-1");
+  const regions = structuredClone(t.textRegions);
+  file.paragraphen["lr-i-1-s1"] = { kuratiert: false, textRegions: regions };
+  assert.deepEqual(validateFile(file, data).fehler, []);
+
+  const badBounds = structuredClone(file);
+  badBounds.paragraphen["lr-i-1-s1"].textRegions[0].to = t.plainText.length + 1;
+  assert.ok(validateFile(badBounds, data).fehler.some((e) => /Zeichenbereich/.test(e)));
+
+  const duplicateLine = structuredClone(file);
+  duplicateLine.paragraphen["lr-i-1-s1"].textRegions.push({ ...regions[0], from: regions.at(-1).to, to: Math.min(t.plainText.length, regions.at(-1).to + 1) });
+  assert.ok(validateFile(duplicateLine, data).fehler.some((e) => /doppelt belegt/.test(e)));
 });
 
 test("Validierung: außerhalb des Bildes, unbekannter Satz, fremder Paragraph", () => {

@@ -320,7 +320,11 @@ W3C-Web-Annotation-Seite (`"type": "AnnotationPage"`). Automatisch erzeugte Mark
   "type": "AnnotationPage", "artikel": "lr-i-1",
   "paragraphen": {
     "lr-i-1-s1": { "kuratiert": true,
-                   "seiten": { "werte": [15], "status": "bestätigt", "bearbeiter": "…", "datum": "2026-11-28" } }
+                   "seiten": { "werte": [15], "status": "bestätigt", "bearbeiter": "…", "datum": "2026-11-28" },
+                   "textRegions": [
+                     { "pageNumber": 15, "line": 7, "from": 0, "to": 42 },
+                     { "pageNumber": 15, "line": 8, "from": 42, "to": 84 }
+                   ] }
   },
   "items": [{
     "id": "auto:lr-i-1-s1:p15:s1:1", "type": "Annotation", "motivation": "identifying",
@@ -340,5 +344,11 @@ W3C-Web-Annotation-Seite (`"type": "AnnotationPage"`). Automatisch erzeugte Mark
   `provenienz: "automatisch"`); ohne Eintrag gelten die automatischen Markierungen.
 - `satz` = Index der Satzzuordnung Übertragung ↔ Original (`js/components/sentences.js`), `satzText` dient als Kontrolle.
 - `provenienz`: `automatisch` (Claude) → `kuratiert` (manuell) → `bestätigt`.
+- `textRegions` ist optional und überschreibt nur die automatische Zeichen-/Zeilenzuordnung des angegebenen
+  Paragraphen. Jeder Eintrag `{ pageNumber, line, from, to }` verweist auf eine erkannte Zeile und einen
+  exklusiven Zeichenbereich in `plainText`. Die Grenzen werden im lokalen Kurationseditor graphemweise bewegt;
+  sie müssen geordnet, überlappungsfrei und innerhalb des Editionstextes liegen. Diese visuelle Zuordnung ist
+  keine diplomatische Transkription der Dresdner Handschrift.
 - `build-data.mjs` übernimmt kuratierte Paragraphen als `transcriptions[].curation = { status, marks: [{ page, satz, rect }] }`
-  (rect in Seitenanteilen) und bestätigte/korrigierte Seiten als `pages`/`pageMapping`.
+  (rect in Seitenanteilen), `textRegions` als `transcriptions[].textRegions` mit
+  `textRegionsStatus: "kuratiert"` und bestätigte/korrigierte Seiten als `pages`/`pageMapping`.

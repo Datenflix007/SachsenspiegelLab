@@ -26,3 +26,9 @@ export const setMode = (on) => {
     sessionStorage.setItem("ssl.kuration", on ? "1" : "0");
   } catch {}
 };
+
+/** Kanonische lokale Arbeitsansicht für eine Abschnittszuordnung. */
+export const curationPageHash = (page, sectionId) => {
+  const query = new URLSearchParams({ s: String(sectionId), kuration: "1" });
+  return `#page/${encodeURIComponent(page)}?${query}`;
+};

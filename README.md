@@ -30,30 +30,39 @@ oder „Mit lokalem Ollama verbinden“ wählen.
 
 ## Kurationsmodus (nur lokal)
 
-Die Markierungen im Handschriften-Ausschnitt (Zeilen/Sätze) und die Seitenzuordnung lassen sich lokal mit der Maus
-korrigieren:
+Die Markierungen im Handschriften-Ausschnitt (Zeilen/Sätze), die Zeichenbereiche des zugrunde gelegten
+Editionstexts und die Seitenzuordnung lassen sich lokal mit der Maus korrigieren:
 
 ```bash
-npm run dev            # oder: start.cmd -Kuration   → http://localhost:8000/#article/lr-i-1?kuration=1
+npm run dev            # oder: start.cmd -Kuration   → http://localhost:8000/#page/15?s=lr-i-1-s1&kuration=1
 ```
 
-In der Artikelansicht „✎ Kurieren“ einschalten und am Ausschnitt „✎ Markierungen bearbeiten“ wählen. Im Editor:
+Die Artikelansicht führt mit „✎ Im Handschriften-Viewer kuratieren“ in den zentralen Arbeitsort. Alternativ die
+Seitenadresse `#page/<seite>?s=<paragraph-id>&kuration=1` öffnen und bei der ausgewählten Textstelle
+„Textgrenzen & Markierungen kuratieren“ wählen. Im Editor:
 Markierung anklicken (Shift = mehrere), ziehen = verschieben, Anfasser = Größe, Pfeiltasten 1 px (Shift 10 px),
 Alt+Pfeile = Größe, „▭ Neu“ zeichnen, Entf löschen, Teilen/Verbinden, Satz per Dropdown oder Klick in der Satzliste
 zuordnen (Hover koppelt Markierung ↔ Satz in Original und Übertragung), Strg+Z/Strg+Y, „Vorher/Nachher“ (alte
 Position rot gestrichelt), Mausrad = Zoom, Ziehen auf freier Fläche = Bild verschieben, Seitenzuordnung bestätigen oder
-ändern. Zwischenstände bleiben im Browser (localStorage) erhalten.
+ändern. Unter **„Zeichengrenzen“** wird jede erkannte Handschriftenzeile cyan direkt über dem Bild gezeigt:
+Zeile wählen, dann Beginn oder Ende mit `−`/`+` jeweils um ein sichtbares Zeichen verschieben
+(`Alt`+`←`/`→`, mit Umschalt zehn Zeichen). Benachbarte Zeilen bleiben ohne Überlappung verbunden.
+Zwischenstände bleiben im Browser (localStorage) erhalten.
 
 „Kurationsvorschlag speichern“ schreibt `data/kuration/<artikel-id>.json` (W3C Web Annotation, `FragmentSelector`
 `xywh=…` in Pixeln der IIIF-Bildressource in voller Auflösung, Provenienz je Markierung: automatisch (Claude) →
-kuratiert (manuell) → bestätigt, mit Bearbeiter aus `git config user.name` und Datum), zeigt den Diff und aktualisiert
-die Artikeldaten (`build-data`). „Committen“ führt `git add`/`git commit` aus – auf `main`/`master` zuerst auf einem
+kuratiert (manuell) → bestätigt, mit Bearbeiter aus `git config user.name` und Datum) und bei einer
+Zeichengrenzen-Kuration zusätzlich `paragraphen.<id>.textRegions` (`pageNumber`, `line`, `from`, `to`). Der
+Dev-Server zeigt den Diff und aktualisiert die Artikeldaten (`build-data`). „Committen“ führt `git add`/`git commit` aus – auf `main`/`master` zuerst auf einem
 neuen Branch `kuration/<datum>` – und **pusht nie**.
 
 Der Schreib-Endpunkt existiert nur im Dev-Server (`scripts/dev-server.mjs`, lauscht nur auf 127.0.0.1, prüft Host und
 Origin). Auf GitHub Pages fehlt er; der Editor wird dort nicht geladen, und der Schalter erscheint nicht. Kuratierte
-Markierungen erscheinen öffentlich mit dem Badge „manuell kuratiert“ bzw. „bestätigt“ statt „unverifiziert“.
-`npm run validate` prüft die Kurationsdateien (Bildgrenzen, existierende Paragraphen und Sätze, Canvas, Provenienz).
+Markierungen erscheinen öffentlich mit dem Badge „manuell kuratiert“ bzw. „bestätigt“ statt „unverifiziert“;
+gespeicherte Zeichenbereiche werden in der normalen Textüberlagerung und Artikelansicht verwendet. Die
+Zeichenbereichs-Kuration ist eine visuelle Zuordnung des **Editionstexts** zu einer Bildzeile und keine Behauptung,
+dass der abweichende Dresdner Handschriftenwortlaut damit transkribiert sei. `npm run validate` prüft die
+Kurationsdateien (Bildgrenzen, existierende Paragraphen und Sätze, Canvas, Provenienz sowie Zeichenbereiche).
 
 ## Funktionen
 

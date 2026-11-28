@@ -19,7 +19,7 @@ const api = (path, opts = {}) =>
 const uid = () => (crypto.randomUUID ? crypto.randomUUID().slice(0, 8) : Math.random().toString(36).slice(2, 10));
 const today = () => new Date().toISOString().slice(0, 10);
 
-export async function openEditor({ data, articleId, page, status }) {
+export async function openEditor({ data, articleId, page, sectionId = null, status }) {
   const article = data.articleById.get(articleId);
   const sections = data.sectionsByArticle.get(articleId) || [];
   const secById = new Map(sections.map((t) => [t.sectionId, t]));
@@ -31,12 +31,17 @@ export async function openEditor({ data, articleId, page, status }) {
   // ---------- Zustand ----------
   const loaded = await api(`datei/${articleId}`);
   let savedFile = loaded.datei || emptyFile(articleId);
+  const draftBasis = () => JSON.stringify(savedFile);
   const fromFile = (file) => {
     const marks = [];
     const paras = {};
     for (const t of sections) {
       const p = file.paragraphen?.[t.sectionId];
-      paras[t.sectionId] = { kuratiert: !!p?.kuratiert, seiten: p?.seiten || null };
+      paras[t.sectionId] = {
+        kuratiert: !!p?.kuratiert,
+        seiten: p?.seiten || null,
+        textRegions: Array.isArray(p?.textRegions) ? structuredClone(p.textRegions) : null,
+      };
       if (p?.kuratiert) marks.push(...file.items.filter((a) => a.paragraph === t.sectionId).map(fromAnnotation));
       else marks.push(...autoMarks(data, t));
     }
@@ -47,7 +52,7 @@ export async function openEditor({ data, articleId, page, status }) {
   let restored = false;
   try {
     const d = JSON.parse(localStorage.getItem(draftKey) || "null");
-    if (d?.state && d.basis === JSON.stringify(savedFile.items.length) + (savedFile.paragraphen ? Object.keys(savedFile.paragraphen).join() : "")) {
+    if (d?.state && d.basis === draftBasis()) {
       state = d.state;
       restored = true;
     }
@@ -58,10 +63,15 @@ export async function openEditor({ data, articleId, page, status }) {
   let tool = "select";
   let showBefore = false;
   let hoverSatz = null; // {sid, satz}
+  let textSel = null; // { sid, index }: ausgewählte Zeilenbindung des Editionstextes
+  let textEdge = "start"; // Start oder Ende für Alt+←/→
+  let textKeyboard = false;
   let lastPointer = null;
   const pages = [...new Set([...sections.flatMap((t) => t.pages || []), ...state.marks.map((m) => m.page)])].sort((a, b) => a - b);
   let curPage = pages.includes(page) ? page : pages[0];
-  let activeSid = sections[0]?.sectionId;
+  // Der Seiten-Viewer übergibt seinen per ?s= ausgewählten Paragraphen. Dadurch
+  // öffnen Artikel- und Seitenansicht denselben Editor auch wirklich im selben Kontext.
+  let activeSid = sectionId && secById.has(sectionId) ? sectionId : sections[0]?.sectionId;
 
   const snapshot = () => JSON.stringify(state);
   const commitHistory = (before) => {
@@ -73,7 +83,7 @@ export async function openEditor({ data, articleId, page, status }) {
   };
   const persist = () => {
     try {
-      localStorage.setItem(draftKey, JSON.stringify({ state, basis: JSON.stringify(savedFile.items.length) + (savedFile.paragraphen ? Object.keys(savedFile.paragraphen).join() : ""), zeit: new Date().toISOString() }));
+      localStorage.setItem(draftKey, JSON.stringify({ state, basis: draftBasis(), zeit: new Date().toISOString() }));
     } catch {}
     renderAll();
   };
@@ -93,6 +103,96 @@ export async function openEditor({ data, articleId, page, status }) {
   const byId = (id) => state.marks.find((m) => m.id === id);
   const { width: W, height: H } = imageSize(data, curPage);
   const dims = () => imageSize(data, curPage);
+  const textRegionsOf = (sid) => state.paras[sid]?.textRegions || secById.get(sid)?.textRegions || [];
+  const ownTextRegions = (sid) => {
+    const p = state.paras[sid];
+    if (!p.textRegions) p.textRegions = structuredClone(secById.get(sid)?.textRegions || []);
+    return p.textRegions;
+  };
+  const sortedTextRegions = (sid) =>
+    textRegionsOf(sid)
+      .map((r, index) => ({ r, index }))
+      .sort((a, b) => a.r.pageNumber - b.r.pageNumber || a.r.line - b.r.line || a.r.from - b.r.from);
+
+  // JavaScript speichert die Offsets des Editionstextes als UTF-16-Indizes. Für die
+  // Bedienung springen wir trotzdem an Graphemgrenzen, damit nie ein sichtbares Zeichen
+  // halbiert wird. Der gespeicherte Index bleibt mit String.slice() kompatibel.
+  const graphemeOffsets = (text) => {
+    if (Intl.Segmenter) return [...new Intl.Segmenter("de", { granularity: "grapheme" }).segment(text)].map((part) => part.index).concat(text.length);
+    const out = [];
+    for (let i = 0; i < text.length; ) {
+      out.push(i);
+      i += String.fromCodePoint(text.codePointAt(i)).length;
+    }
+    return out.concat(text.length);
+  };
+  const nextBoundary = (text, at, direction) => {
+    const offsets = graphemeOffsets(text);
+    const exact = offsets.indexOf(at);
+    if (exact >= 0) return offsets[Math.max(0, Math.min(offsets.length - 1, exact + direction))];
+    if (direction < 0) return [...offsets].reverse().find((x) => x < at) ?? 0;
+    return offsets.find((x) => x > at) ?? text.length;
+  };
+  const sourceRegionsFor = (t) => state.paras[t.sectionId]?.textRegions || t.textRegions || [];
+  function textRegionRect(sid, index) {
+    const target = textRegionsOf(sid)[index];
+    if (!target) return null;
+    const page = data.lineRegions?.[String(target.pageNumber)];
+    const line = page?.lines?.[target.line];
+    if (!line) return null;
+    const fragments = [];
+    for (const t of data.transcriptionsByPage.get(target.pageNumber) || []) {
+      sourceRegionsFor(t).forEach((r, regionIndex) => {
+        if (r.pageNumber !== target.pageNumber || r.line !== target.line) return;
+        const text = t.plainText.slice(r.from, r.to).trim();
+        fragments.push({ sectionId: t.sectionId, regionIndex, length: Math.max(1, text.length), order: (data.articleIndex.get(t.articleId) ?? 0) * 100 + t.section });
+      });
+    }
+    if (!fragments.some((f) => f.sectionId === sid && f.regionIndex === index)) {
+      const t = secById.get(sid);
+      fragments.push({ sectionId: sid, regionIndex: index, length: Math.max(1, t?.plainText.slice(target.from, target.to).trim().length || 0), order: (data.articleIndex.get(t?.articleId) ?? 0) * 100 + (t?.section || 0) });
+    }
+    fragments.sort((a, b) => a.order - b.order || a.regionIndex - b.regionIndex);
+    const total = fragments.reduce((sum, fragment) => sum + fragment.length, 0);
+    let x = line[0];
+    for (const fragment of fragments) {
+      const w = (line[2] * fragment.length) / total;
+      if (fragment.sectionId === sid && fragment.regionIndex === index) return [x, line[1], w, line[3]];
+      x += w;
+    }
+    return null;
+  }
+  function nudgeTextBoundary(sid, index, edge, delta) {
+    const t = secById.get(sid);
+    const text = t?.plainText || "";
+    const target = textRegionsOf(sid)[index];
+    if (!target || !text) return;
+    const hadOwnRegions = !!state.paras[sid]?.textRegions;
+    const regions = ownTextRegions(sid);
+    const region = regions[index];
+    if (!region) return;
+    const direction = Math.sign(delta);
+    let changed = false;
+    for (let step = 0; step < Math.abs(delta); step++) {
+      const before = edge === "start" ? region.from : region.to;
+      const next = nextBoundary(text, before, direction);
+      if (next === before) break;
+      if (edge === "start") {
+        const min = index ? regions[index - 1].from + 1 : 0;
+        if (next < min || next >= region.to) break;
+        region.from = next;
+        if (index) regions[index - 1].to = next;
+        changed = true;
+      } else {
+        const max = index < regions.length - 1 ? regions[index + 1].to - 1 : text.length;
+        if (next <= region.from || next > max) break;
+        region.to = next;
+        if (index < regions.length - 1) regions[index + 1].from = next;
+        changed = true;
+      }
+    }
+    if (!changed && !hadOwnRegions) state.paras[sid].textRegions = null;
+  }
 
   // ---------- DOM ----------
   const dlg = document.createElement("dialog");
@@ -102,7 +202,7 @@ export async function openEditor({ data, articleId, page, status }) {
       <div class="kur-stagewrap">
         <svg class="kur-stage" xmlns="${SVGNS}" tabindex="0" aria-label="Seite der Handschrift mit Markierungen">
           <image class="kur-img" x="0" y="0" preserveAspectRatio="none"/>
-          <g class="kur-marks"></g><g class="kur-before"></g><g class="kur-handles"></g>
+           <g class="kur-text-regions"></g><g class="kur-marks"></g><g class="kur-before"></g><g class="kur-handles"></g>
           <rect class="kur-draft" visible="false"/>
         </svg>
         <div class="kur-zoom">
@@ -135,6 +235,7 @@ export async function openEditor({ data, articleId, page, status }) {
         </div>
         <section class="kur-sel" data-sel></section>
         <section class="kur-sents"><h3 class="eyebrow">Sätze <span data-sents-for></span></h3><ol data-sents></ol></section>
+        <section class="kur-boundaries" data-boundaries></section>
         <section class="kur-pages"><h3 class="eyebrow">Seitenzuordnung</h3><div data-pages></div></section>
         <footer class="kur-foot">
           <button type="button" class="btn btn--ghost btn--small" data-act="discard">Änderungen verwerfen</button>
@@ -150,6 +251,7 @@ export async function openEditor({ data, articleId, page, status }) {
   const img = $(".kur-img");
   const gBefore = $(".kur-before");
   const gMarks = $(".kur-marks");
+  const gTextRegions = $(".kur-text-regions");
   const gHandles = $(".kur-handles");
   const draft = $(".kur-draft");
 
@@ -217,6 +319,54 @@ export async function openEditor({ data, articleId, page, status }) {
       }
     }
   }
+  function renderTextRegions() {
+    const t = secById.get(activeSid);
+    if (!t) return (gTextRegions.innerHTML = "");
+    const selected = textSel?.sid === activeSid ? textSel.index : null;
+    gTextRegions.innerHTML = sortedTextRegions(activeSid)
+      .filter(({ r }) => r.pageNumber === curPage)
+      .map(({ r, index }) => {
+        const rect = textRegionRect(activeSid, index);
+        if (!rect) return "";
+        const [x, y, w, h] = rect;
+        const isSelected = index === selected;
+        const excerpt = t.plainText.slice(r.from, r.to).trim();
+        const label = `Editionstext: Zeichen ${r.from}–${r.to}, S. ${r.pageNumber}, Zeile ${r.line + 1}`;
+        return `<g class="kur-text-region${isSelected ? " is-sel" : ""}" data-text-sid="${esc(activeSid)}" data-text-index="${index}">
+          <title>${esc(label)}</title><rect x="${x * dims().width}" y="${y * dims().height}" width="${w * dims().width}" height="${h * dims().height}" rx="3"/>
+          ${isSelected && excerpt ? `<text x="${x * dims().width + 2}" y="${y * dims().height + h * dims().height * 0.72}" font-size="${Math.max(9, h * dims().height * 0.58)}" textLength="${Math.max(8, w * dims().width - 4)}" lengthAdjust="spacingAndGlyphs">${esc(excerpt)}</text>` : ""}
+        </g>`;
+      })
+      .join("");
+  }
+  function renderTextBoundaries() {
+    const host = $("[data-boundaries]");
+    const sid = textSel?.sid && secById.has(textSel.sid) ? textSel.sid : activeSid;
+    const t = secById.get(sid);
+    const regions = sortedTextRegions(sid);
+    if (!t || !regions.length) {
+      host.innerHTML = `<h3 class="eyebrow">Zeichengrenzen</h3><p class="meta-source">Für diesen Paragraphen gibt es keine erkannte Handschriftenzeile.</p>`;
+      return;
+    }
+    if (!textSel || textSel.sid !== sid || !regions.some((entry) => entry.index === textSel.index)) textSel = { sid, index: regions[0].index };
+    const selected = regions.find((entry) => entry.index === textSel.index) || regions[0];
+    const r = selected.r;
+    const excerpt = t.plainText.slice(r.from, r.to).trim();
+    const around = (at) => `${at > 18 ? "…" : ""}${esc(t.plainText.slice(Math.max(0, at - 18), at))}<b>|</b>${esc(t.plainText.slice(at, Math.min(t.plainText.length, at + 26)))}${at + 26 < t.plainText.length ? "…" : ""}`;
+    host.innerHTML = `<h3 class="eyebrow">Zeichengrenzen <span>– § ${esc(t.section)}</span></h3>
+      <p class="meta-source">Cyan markiert den zugrunde gelegten <b>Editionstext</b> auf dem Bild. Start und Ende lassen sich zeichenweise verschieben; der Wortlaut der Dresdner Handschrift wird dadurch nicht behauptet.</p>
+      <ol class="kur-regions">${regions
+        .map(({ r: region, index }) => `<li class="${index === selected.index ? "is-sel" : ""}"><button type="button" data-text-select="${index}" title="Diese Handschriftenzeile wählen">S. ${region.pageNumber} · Z. ${region.line + 1}<code>${region.from}–${region.to}</code><span>${esc(t.plainText.slice(region.from, region.to).trim().slice(0, 54))}</span></button></li>`)
+        .join("")}</ol>
+      <div class="kur-boundary-preview"><span>${around(r.from)}</span><span>${around(r.to)}</span></div>
+      <div class="kur-boundary-actions">
+        <div><b>Beginn</b><button type="button" data-text-shift="-1" data-text-edge="start" title="ein Zeichen zurück">−</button><code>${r.from}</code><button type="button" data-text-shift="1" data-text-edge="start" title="ein Zeichen vor">+</button></div>
+        <div><b>Ende</b><button type="button" data-text-shift="-1" data-text-edge="end" title="ein Zeichen zurück">−</button><code>${r.to}</code><button type="button" data-text-shift="1" data-text-edge="end" title="ein Zeichen vor">+</button></div>
+      </div>
+      <p class="meta-source">Tipp: Nach Wahl einer Grenze verschiebt Alt+←/→ ein Zeichen, Umschalt+Alt+←/→ zehn Zeichen. Angrenzende Zeilen bleiben ohne Überlappung verbunden.</p>
+      ${state.paras[sid]?.kuratiert ? `<p class="notice">Für diesen Paragraphen bleiben zusätzlich manuell gesetzte Bildrechtecke maßgeblich. Sie lassen sich weiterhin getrennt auswählen und verschieben.</p>` : ""}
+      <p class="kur-boundary-excerpt" lang="nds">${esc(excerpt || "(kein sichtbarer Zeichenbereich)")}</p>`;
+  }
   function renderPanel() {
     const n = sel.size;
     const first = n ? byId([...sel][0]) : null;
@@ -264,10 +414,12 @@ export async function openEditor({ data, articleId, page, status }) {
     $('[data-act="undo"]').disabled = !undo.length;
     $('[data-act="redo"]').disabled = !redo.length;
     svg.classList.toggle("is-draw", tool === "draw");
+    renderTextBoundaries();
   }
   function renderAll() {
     renderMarks();
     renderPanel();
+    renderTextRegions();
     syncArticle();
   }
   // Satz-Hervorhebung auch in der Artikelansicht hinter dem Dialog
@@ -287,6 +439,7 @@ export async function openEditor({ data, articleId, page, status }) {
   }
   function setSelected(ids) {
     sel = new Set(ids);
+    if (sel.size) textKeyboard = false;
     const first = byId([...sel][0]);
     if (first) activeSid = first.sectionId;
     renderAll();
@@ -306,8 +459,17 @@ export async function openEditor({ data, articleId, page, status }) {
     lastPointer = p;
     const handle = e.target.closest?.("[data-h]");
     const markEl = e.target.closest?.(".kur-mark");
+    const textRegionEl = e.target.closest?.(".kur-text-region");
     if (tool === "draw" && e.button === 0) {
       drag = { kind: "draw", x0: p.x, y0: p.y };
+      return;
+    }
+    if (textRegionEl && e.button === 0) {
+      textSel = { sid: textRegionEl.dataset.textSid, index: Number(textRegionEl.dataset.textIndex) };
+      textEdge = "start";
+      textKeyboard = true;
+      sel = new Set();
+      renderAll();
       return;
     }
     if (handle && e.button === 0) {
@@ -527,10 +689,17 @@ export async function openEditor({ data, articleId, page, status }) {
   $("[data-page]").addEventListener("change", (e) => {
     curPage = Number(e.target.value);
     sel = new Set();
+    textKeyboard = false;
     loadPage();
     renderAll();
   });
-  $("[data-active]").addEventListener("change", (e) => ((activeSid = e.target.value), (sel = new Set()), renderAll()));
+  $("[data-active]").addEventListener("change", (e) => {
+    activeSid = e.target.value;
+    sel = new Set();
+    textSel = null;
+    textKeyboard = false;
+    renderAll();
+  });
 
   // Felder der Auswahl
   dlg.addEventListener("change", (e) => {
@@ -549,6 +718,25 @@ export async function openEditor({ data, articleId, page, status }) {
         touch(m);
       }
     });
+  });
+  // Auswahl und zeichenweises Verschieben der Textgrenzen.
+  dlg.addEventListener("click", (e) => {
+    const select = e.target.closest?.("[data-text-select]");
+    if (select) {
+      textSel = { sid: activeSid, index: Number(select.dataset.textSelect) };
+      textEdge = "start";
+      textKeyboard = true;
+      sel = new Set();
+      renderAll();
+      return;
+    }
+    const shift = e.target.closest?.("[data-text-shift]");
+    if (!shift || !textSel) return;
+    const edge = shift.dataset.textEdge;
+    const amount = Number(shift.dataset.textShift) * (e.shiftKey ? 10 : 1);
+    textEdge = edge;
+    textKeyboard = true;
+    apply(() => nudgeTextBoundary(textSel.sid, textSel.index, edge, amount));
   });
   // Klick auf Satz: Auswahl diesem Satz zuordnen
   dlg.addEventListener("click", (e) => {
@@ -587,6 +775,11 @@ export async function openEditor({ data, articleId, page, status }) {
     if (k === "n" || k === "N") return (tool = "draw"), renderPanel();
     if (k === "v" || k === "V") return (tool = "select"), renderPanel();
     if (k === "Escape" && sel.size) return e.preventDefault(), setSelected([]);
+    if (textKeyboard && textSel && e.altKey && (k === "ArrowLeft" || k === "ArrowRight")) {
+      e.preventDefault();
+      const amount = (k === "ArrowLeft" ? -1 : 1) * (e.shiftKey ? 10 : 1);
+      return apply(() => nudgeTextBoundary(textSel.sid, textSel.index, textEdge, amount));
+    }
     const dir = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[k];
     if (dir && sel.size) {
       e.preventDefault();
@@ -608,8 +801,8 @@ export async function openEditor({ data, articleId, page, status }) {
     const file = emptyFile(articleId);
     for (const t of sections) {
       const p = state.paras[t.sectionId];
-      if (!p.kuratiert && !p.seiten) continue;
-      file.paragraphen[t.sectionId] = { kuratiert: !!p.kuratiert, ...(p.seiten ? { seiten: p.seiten } : {}) };
+      if (!p.kuratiert && !p.seiten && !p.textRegions) continue;
+      file.paragraphen[t.sectionId] = { kuratiert: !!p.kuratiert, ...(p.seiten ? { seiten: p.seiten } : {}), ...(p.textRegions ? { textRegions: p.textRegions } : {}) };
       if (p.kuratiert) {
         const ss = sentences.get(t.sectionId) || [];
         for (const m of state.marks.filter((x) => x.sectionId === t.sectionId)) file.items.push(toAnnotation(m, data, { sentence: m.satz != null ? ss[m.satz]?.uebersetzung : null }));
@@ -629,12 +822,14 @@ export async function openEditor({ data, articleId, page, status }) {
       restored = false;
       localStorage.removeItem(draftKey);
       const d = r.diff;
+      const textChanges = d.textRegions || [];
       out.innerHTML = `<h3 class="eyebrow">Gespeichert: ${esc(r.pfad)}</h3>
-        <p><b>${d.anzahl}</b> Markierung${d.anzahl === 1 ? "" : "en"} gegenüber dem vorherigen Stand: ${d.geaendert.length} geändert, ${d.neu.length} neu, ${d.geloescht.length} gelöscht${d.seiten.length ? `, ${d.seiten.length} Seitenzuordnung(en)` : ""}.</p>
+        <p><b>${d.anzahl}</b> Markierung${d.anzahl === 1 ? "" : "en"} gegenüber dem vorherigen Stand: ${d.geaendert.length} geändert, ${d.neu.length} neu, ${d.geloescht.length} gelöscht${textChanges.length ? `, ${textChanges.length} Zeichenbereichs-Kuration(en)` : ""}${d.seiten.length ? `, ${d.seiten.length} Seitenzuordnung(en)` : ""}.</p>
         <ul class="kur-difflist">
           ${d.geaendert.map((x) => `<li class="d-chg">geändert ${row(x.nachher)} <span class="meta-source">vorher <code>${x.vorher.xywh}</code>, Satz ${x.vorher.satz == null ? "–" : x.vorher.satz + 1} · Felder: ${x.felder.join(", ")}</span></li>`).join("")}
           ${d.neu.map((x) => `<li class="d-new">neu ${row(x)}</li>`).join("")}
           ${d.geloescht.map((x) => `<li class="d-del">gelöscht ${row(x)}</li>`).join("")}
+          ${textChanges.map((x) => `<li class="d-chg">Zeichengrenzen ${esc(x.paragraph)}: ${x.vorher ? `${x.vorher.length} Zeile(n)` : "automatisch"} → ${x.nachher ? `${x.nachher.length} Zeile(n)` : "automatisch"}</li>`).join("")}
           ${d.seiten.map((x) => `<li class="d-chg">Seiten ${esc(x.paragraph)}: ${esc(JSON.stringify(x.vorher?.werte || "auto"))} → ${esc(JSON.stringify(x.nachher?.werte))} (${esc(x.nachher?.status || "")})</li>`).join("")}
         </ul>
         ${r.warnungen?.length ? `<p class="notice">${r.warnungen.map(esc).join("<br>")}</p>` : ""}

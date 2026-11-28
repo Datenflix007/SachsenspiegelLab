@@ -5,6 +5,7 @@ import { createViewer, altText, shapeOf, linesForPage } from "../components/view
 import { noteBlock, noteItem } from "../components/notes.js";
 import { sanitizeHtml } from "../components/editor.js";
 import { pageLabel } from "../data.js";
+import { kurationStatus, modeOn, setMode } from "../curate/gate.js";
 
 function articlesShort(data, n) {
   const list = data.articlesByPage.get(n) || [];
@@ -140,7 +141,8 @@ export function renderPage(ctx, n) {
       <a class="btn btn--small btn--ghost" href="${p.sachsenDigitalUrl}" target="_blank" rel="noopener">Quelle ↗</a>
     </div>
 
-    <div class="tool-bar" role="toolbar" aria-label="Werkzeuge">
+    <div class="tool-bar" role="toolbar" aria-label="Werkzeuge für eigene Annotationen">
+      <span class="eyebrow tool-bar__label">Eigene Annotationen</span>
       <button type="button" class="tool-btn" data-toggle-text aria-pressed="${prefs.text}" title="Transkribierten Text über das Bild legen">¶ Text</button>
       <label title="Deckkraft der Textebene">Deckkraft <input type="range" min="0.15" max="1" step="0.05" value="${prefs.opacity}" data-opacity /></label>
       <span class="sep"></span>
@@ -167,7 +169,7 @@ export function renderPage(ctx, n) {
             <button type="button" class="icon-btn" data-full aria-label="Vollbild" title="Vollbild">⛶</button>
           </div>
           <div class="viewer-label">${pageLabel(p)}</div>
-          <div class="viewer-hint" data-hint hidden>Auf dem Bild zeichnen · Esc beendet</div>
+          <div class="viewer-hint" data-hint hidden>Eigene Markierung zeichnen · Esc beendet</div>
           <div class="osd-host" data-osd style="position:absolute;inset:0"></div>
         </div>
         <nav class="filmstrip" aria-label="Benachbarte Seiten">
@@ -189,14 +191,15 @@ export function renderPage(ctx, n) {
                 return html`<li><button type="button" class="link-btn" style="font-size:.88rem;text-align:left" data-sec-pick="${t.sectionId}">${a.label} § ${t.section}${a.title ? ` – ${a.title}` : ""}</button></li>`;
               })}</ul>
               <div data-sec-detail></div>
+              <div data-kuration-slot></div>
               <p class="meta-source">Zeilenzuordnung automatisch geschätzt (Zeilenerkennung + Textmenge); Text nach Lübben 1879, nicht der Wortlaut dieser Handschrift.</p>`
             : html`<p class="meta-source" style="margin:0">Für diese Seite ist noch kein Text zugeordnet.</p>`}
           ${arts.length && !secs.length ? html`<ul>${arts.map(({ article: a }) => html`<li><a href="#article/${a.id}?page=${n}">${a.label}</a></li>`)}</ul>` : ""}
         </section>
         <section class="side-card" aria-labelledby="glH">
-          <h2 id="glH">Glossen &amp; Markierungen</h2>
+          <h2 id="glH">Eigene Notizen &amp; Markierungen</h2>
           <div data-glosses class="notes"></div>
-          <p class="meta-source">Mit ▭ ╱ ✎ auf dem Bild zeichnen; danach eine Glosse im Editor schreiben. Farbe und Stärke in der Werkzeugleiste.</p>
+          <p class="meta-source">Diese persönlichen Annotationen bleiben im Browser. Mit ▭ ╱ ✎ auf dem Bild zeichnen; danach eine Glosse im Editor schreiben. Sie ändern keine Projekt-Kuration.</p>
         </section>
         <section class="side-card" aria-labelledby="notesH">
           <h2 id="notesH">Notizen zur Seite</h2>
@@ -212,6 +215,44 @@ export function renderPage(ctx, n) {
     const hint = $("[data-hint]", root);
     const savePrefs = () => storage.set("ssl.viewer", prefs);
     let activeGloss = null;
+    let activeSectionId = null;
+    let localCuration = null;
+
+    const sectionIsOnPage = (t) =>
+      Number(t?.pageNumber) === n ||
+      (t?.pages || []).includes(n) ||
+      (t?.textRegions || []).some((r) => Number(r.pageNumber) === n);
+    const renderCurationSlot = () => {
+      const slot = $("[data-kuration-slot]", root);
+      const t = activeSectionId && data.sectionById.get(activeSectionId);
+      if (!slot) return;
+      if (!localCuration || !t || !sectionIsOnPage(t)) {
+        slot.innerHTML = "";
+        return;
+      }
+      if (!modeOn()) {
+        slot.innerHTML = `<div class="page-curation"><button type="button" class="btn btn--small" data-kur-mode>✎ Diese Zuordnung kuratieren</button></div>`;
+        return;
+      }
+      slot.innerHTML = `<div class="page-curation">
+        <p class="meta-source">Projekt-Kuration: korrigiert die Zeichenbereiche des Editionstexts, Bildmarkierungen und Seitenzuordnung für alle.</p>
+        <button type="button" class="btn btn--small btn--primary" data-kur-open="${esc(t.sectionId)}">Textgrenzen &amp; Markierungen kuratieren</button>
+      </div>`;
+    };
+    const openCuration = async (sid) => {
+      const t = data.sectionById.get(sid);
+      if (!localCuration || !t || !sectionIsOnPage(t)) return;
+      const { openEditor } = await import("../curate/editor.js");
+      const { dialog } = await openEditor({ data, articleId: t.articleId, page: n, sectionId: sid, status: localCuration });
+      dialog.addEventListener("close", () => dialog.dataset.saved === "1" && location.reload());
+    };
+
+    if (ctx.params.get("kuration") === "1") setMode(true);
+    kurationStatus().then((status) => {
+      if (!status || !root.contains(stage)) return;
+      localCuration = status;
+      renderCurationSlot();
+    });
 
     const viewer = createViewer(host, {
       onShapeClick: (id) => selectGloss(id, false),
@@ -237,6 +278,7 @@ export function renderPage(ctx, n) {
     function showSection(sid, focus) {
       const t = data.sectionById.get(sid);
       if (!t) return;
+      activeSectionId = sid;
       viewer.highlightSection(sid, { focus });
       const a = data.articleById.get(t.articleId);
       $$("[data-sec-pick]", root).forEach((b) => b.classList.toggle("is-active", b.dataset.secPick === sid));
@@ -248,6 +290,7 @@ export function renderPage(ctx, n) {
           <p style="margin:6px 0;font-size:.92rem">${t.translation}</p>
           <a class="btn btn--small" href="#article/${a.id}?s=${t.section}&page=${n}">Im Artikel öffnen</a>
         </div>`);
+      renderCurationSlot();
     }
 
     function glossCard(s) {
@@ -286,7 +329,7 @@ export function renderPage(ctx, n) {
     function glossDialog(title, a = {}, style) {
       return ctx.formDialog({
         title,
-        intro: `${pageLabel(p)} – Glosse oder Anmerkung zur Markierung.`,
+        intro: `${pageLabel(p)} – eigene Glosse oder Anmerkung zur Markierung.`,
         fields: [
           { name: "html", label: "Glosse", type: "editor", value: a.html || esc(a.text || "") },
           { name: "tags", label: "Tags (optional, durch Komma getrennt)", type: "text", value: (a.tags || []).join(", ") },
@@ -312,6 +355,12 @@ export function renderPage(ctx, n) {
     }
 
     root.addEventListener("click", async (e) => {
+      if (e.target.closest("[data-kur-mode]")) {
+        setMode(true);
+        return renderCurationSlot();
+      }
+      const curate = e.target.closest("[data-kur-open]");
+      if (curate) return openCuration(curate.dataset.kurOpen);
       const tb = e.target.closest("[data-tool]");
       if (tb) return viewer.setTool(tb.dataset.tool || null, { color: prefs.color, width: prefs.width });
       const pick = e.target.closest("[data-sec-pick]");
