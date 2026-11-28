@@ -528,6 +528,7 @@ dialog.modal .row { display: flex; gap: 8px; justify-content: flex-end; flex-wra
 .ask-verdict--neutral { color: var(--text-2); }
 .cite { font-weight: 600; white-space: nowrap; }
 .cite--bad { color: var(--bad); text-decoration: line-through; }
+.cite--ohne { color: var(--muted, inherit); text-decoration: underline dashed; text-underline-offset: 3px; }
 .ask-evidence { display: grid; gap: 12px; }
 .ask-ev__head { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 6px; }
 .ask-ev__cite { font-weight: 700; }

@@ -6,7 +6,7 @@
 
 import { html, esc, $, $$, download, storage } from "../util.js";
 import { engine, MODELS, webgpuInfo, modelBytes, OLLAMA_MODEL } from "../kg/engine.js";
-import { splitSectionId } from "../kg/cite.js";
+import { splitSectionId, splitZitatGruppe, begriffKey, gleicherBegriff } from "../kg/cite.js";
 import { ABLEHNUNG } from "../kg/prompt.js";
 
 const REPO = "https://github.com/Datenflix007/SachsenspiegelLab";
@@ -387,7 +387,7 @@ export function renderAsk(ctx) {
             const el = $(`[data-round="${CSS.escape(r.id)}"] [data-stream]`, root);
             if (el) el.innerHTML = formatAnswer(t, null);
           }, { verlauf });
-          Object.assign(r, { antwort: a.text, ms: a.ms, modell: engine.modelId, urteil: a.check.urteil, gueltig: a.check.gueltig.map((z) => z.raw), ungueltig: a.check.ungueltig.map((z) => z.raw) });
+          Object.assign(r, { antwort: a.text, ms: a.ms, modell: engine.modelId, urteil: a.check.urteil, gueltig: a.check.gueltig.map((z) => z.raw), ungueltig: a.check.ungueltig.map((z) => z.raw), ohneErklaerung: (a.check.ohneErklaerung || []).map((z) => z.raw), unbelegtTeile: a.check.unbelegt.length });
         }
       } catch (e) {
         r.fehler = e.message;
@@ -501,13 +501,14 @@ function conceptLine(r) {
 function formatAnswer(text, r) {
   const ok = new Set(r?.gueltig || []);
   const bad = new Set(r?.ungueltig || []);
+  const ohne = new Set(r?.ohneErklaerung || []);
   const body = esc(text).replace(/\[([^\]\n]{3,80})\]/g, (m, inner) =>
-    inner
-      .split(/\s*;\s*/)
+    splitZitatGruppe(inner)
       .map((part) => {
-        const bg = part.match(/^Begriff:\s*(.+)$/i);
+        const bg = part.match(/^(?:Wissen:\s*)?Begriff:\s*(.+)$/i);
         if (bg && ok.has(part)) {
-          const c = engine.R?.concepts.find((x) => x.label.toLowerCase() === bg[1].trim().toLowerCase());
+          const key = begriffKey(bg[1]);
+          const c = engine.R?.concepts.find((x) => [x.label, ...(x.alt_labels || []), ...(x.formen_original || [])].some((l) => gleicherBegriff(begriffKey(l), key)));
           return `<a class="cite cite--begriff" href="#graph/${encodeURIComponent(c?.id || "")}" title="Begriffserklärung (KI-Entwurf)">[${part}]</a>`;
         }
         const w = part.match(/^Wissen:\s*(.+)$/i);
@@ -517,6 +518,7 @@ function formatAnswer(text, r) {
           const id = zitatToId(part);
           return id ? `<a class="cite" href="#article/${id.articleId}${id.section ? "?s=" + id.section : ""}">[${part}]</a>` : `[${part}]`;
         }
+        if (ohne.has(part)) return `<span class="cite cite--ohne" title="Zu diesem Begriff wurde keine Erklärung mitgeliefert – nicht belegt">[${part}]</span>`;
         if (bad.has(part)) return `<span class="cite cite--bad" title="Dieses Zitat steht nicht in den gelieferten Belegen">[${part}]</span>`;
         return `[${part}]`;
       })
@@ -543,7 +545,7 @@ function answerHtml(r) {
   const verdict = {
     ok: ["ok", "Alle Zitate stammen aus den Belegen."],
     ablehnung: ["neutral", "In den Belegen steht dazu nichts."],
-    "teilweise-unbelegt": ["warn", "Teile der Antwort sind ohne Zitat – nicht belegt."],
+    "teilweise-unbelegt": ["warn", r.ohneErklaerung?.length && !r.unbelegtTeile ? "Belegt – aber einzelne Begriffsverweise (gestrichelt) haben keine mitgelieferte Erklärung." : "Teile der Antwort sind ohne Zitat – nicht belegt."],
     verworfen: ["bad", r.ungueltig?.length ? `Verworfen: ${r.ungueltig.length} Zitat(e) stehen nicht in den Belegen.` : "Verworfen: keine Zitate."],
   }[r.urteil] || ["neutral", ""];
   const text = formatAnswer(r.antwort, r);

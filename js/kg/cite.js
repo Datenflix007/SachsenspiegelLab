@@ -30,6 +30,8 @@ export function splitSectionId(sid) {
  */
 export function parseZitat(s) {
   const t = s.replace(/\s+/g, " ").trim();
+  const wb = t.match(/^Wissen:\s*Begriff:\s*(.+)$/i);
+  if (wb) return { begriff: wb[1].trim() };
   const w = t.match(/^Wissen:\s*(.+)$/i);
   if (w) return { wissen: w[1].trim() };
   const b = t.match(/^Begriff:\s*(.+)$/i);
@@ -43,11 +45,22 @@ export function parseZitat(s) {
   return null;
 }
 
+/** Teilt den Inhalt einer Klammer in einzelne Zitate („;“ oder „,“ vor einer neuen Zitierform). */
+export function splitZitatGruppe(inner) {
+  return inner.split(/\s*;\s*|\s*,\s*(?=(?:Ldr|Lnr|Wissen|Begriff)[.:\s])/);
+}
+
+/** Sieht der Klammerinhalt überhaupt wie ein Zitat aus? („[Pfleghaften]“, „[sic]“ sind keine Zitate.) */
+export function istZitatForm(part) {
+  return /^\s*(?:Ldr|Lnr|Wissen|Begriff)\b/i.test(part);
+}
+
 /** Alle Zitate in eckigen Klammern; mehrere in einer Klammer mit „;“ getrennt. */
 export function extractZitate(answer) {
   const out = [];
   for (const m of answer.matchAll(/\[([^\]\n]{3,80})\]/g)) {
-    for (const part of m[1].split(/\s*;\s*/)) {
+    for (const part of splitZitatGruppe(m[1])) {
+      if (!istZitatForm(part)) continue;
       out.push({ raw: part, index: m.index, parsed: parseZitat(part) });
     }
   }
@@ -59,22 +72,46 @@ export function extractZitate(answer) {
  * belegIds: Set der Paragraph-IDs (z. B. "lr-i-45-s1") im Belegpaket.
  * Ein Zitat ohne § gilt, wenn mindestens ein § dieses Artikels im Belegpaket liegt.
  */
+/** Vergleichsform für Begriffe: klein, ohne Akzente und Klammerzusätze („Jungfrau (Maget)“ → „jungfrau“). */
+export function begriffKey(s) {
+  return String(s)
+    .toLowerCase()
+    .replace(/ß/g, "ss")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/\(.*?\)/g, " ")
+    .split(/[^a-z0-9]+/)
+    .filter(Boolean)
+    .join(" ");
+}
+
+/** Gleicher Begriff bis auf eine Beugungsendung („Mannes“ ~ „Mann“, „Frauen“ ~ „Frau“, „Vormunds“ ~ „Vormund“)? */
+export function gleicherBegriff(a, b) {
+  if (a === b) return true;
+  const [k, l] = a.length <= b.length ? [a, b] : [b, a];
+  return k.length >= 4 && l.startsWith(k) && l.length - k.length <= 3;
+}
+
 export function pruefeZitate(answer, belegIds, { wissenTitel = [], begriffTitel = [] } = {}) {
   const ids = new Set(belegIds);
   const articles = new Set([...ids].map((x) => splitSectionId(x).articleId));
   const wt = new Set(wissenTitel.map((x) => x.toLowerCase()));
-  const bt = new Set(begriffTitel.map((x) => x.toLowerCase()));
+  // begriffTitel: Titel oder Listen von Aliasformen je geliefertem Begriff
+  const bt = new Set(begriffTitel.flat().map(begriffKey));
   const zitate = extractZitate(answer);
   const gueltig = [];
   const ungueltig = [];
+  // Begriffszitate ohne gelieferte Erklärung: kein erfundener Beleg im engeren Sinn, aber nicht gedeckt
+  const ohneErklaerung = [];
   for (const z of zitate) {
     if (!z.parsed) {
       ungueltig.push({ ...z, grund: "Format nicht erkannt" });
       continue;
     }
     if (z.parsed.begriff) {
-      if (bt.has(z.parsed.begriff.toLowerCase())) gueltig.push({ ...z, sectionId: null });
-      else ungueltig.push({ ...z, grund: "nicht im Belegpaket" });
+      const key = begriffKey(z.parsed.begriff);
+      if ([...bt].some((b) => gleicherBegriff(b, key))) gueltig.push({ ...z, sectionId: null });
+      else ohneErklaerung.push({ ...z, grund: "Begriff nicht im Belegpaket" });
       continue;
     }
     if (z.parsed.wissen) {
@@ -86,7 +123,11 @@ export function pruefeZitate(answer, belegIds, { wissenTitel = [], begriffTitel 
     if (sid ? ids.has(sid) : articles.has(z.parsed.articleId)) gueltig.push({ ...z, sectionId: sid });
     else ungueltig.push({ ...z, grund: "nicht im Belegpaket" });
   }
-  const ablehnung = /Dazu enthält der Sachsenspiegel-Text hier keine Aussage/i.test(answer);
+  // Ablehnung nur, wenn die Antwort damit beginnt (große Modelle verwenden den Satz sonst auch in der „Einordnung“)
+  const ersterAbsatz = answer.trim().split(/\n\s*\n/)[0] || "";
+  const ablehnung = /Dazu enthält der Sachsenspiegel-Text hier keine Aussage/i.test(ersterAbsatz);
+  // Textbelege (Ldr./Lnr.) – Begriffs-/Wissenszitate allein sind keine Antwort aus dem Sachsenspiegel
+  const textBelege = gueltig.filter((z) => z.parsed.articleId);
   // Absätze mit Inhalt, aber ohne Zitat
   const unbelegt = answer
     .split(/\n\s*\n/)
@@ -95,8 +136,8 @@ export function pruefeZitate(answer, belegIds, { wissenTitel = [], begriffTitel 
   let urteil;
   if (ungueltig.length) urteil = "verworfen";
   else if (!gueltig.length && !ablehnung) urteil = "verworfen";
-  else if (ablehnung && !gueltig.length) urteil = "ablehnung";
-  else if (unbelegt.length) urteil = "teilweise-unbelegt";
+  else if (ablehnung && !textBelege.length) urteil = "ablehnung";
+  else if (unbelegt.length || ohneErklaerung.length) urteil = "teilweise-unbelegt";
   else urteil = "ok";
-  return { urteil, gueltig, ungueltig, unbelegt, ablehnung };
+  return { urteil, gueltig, ungueltig, unbelegt, ohneErklaerung, ablehnung };
 }

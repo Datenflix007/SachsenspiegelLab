@@ -279,7 +279,7 @@ const MOD = { darf: "darf", muss: "muss", darf_nicht: "darf nicht / kann nicht",
  * begriffe: Definitionen der erkannten Konzepte und der Begriffe aus den besten Belegen anhängen (max. maxBegriffe),
  * damit die Antwort Begriffe erklären kann – zitiert als [Begriff: …].
  */
-export function buildEvidence(R, result, { maxChars = 7600, begriffe = true, maxBegriffe = 4 } = {}) {
+export function buildEvidence(R, result, { maxChars = 7600, begriffe = true, maxBegriffe = 8 } = {}) {
   const blocks = [];
   let used = 0;
   for (const s of result.sections) {
@@ -311,9 +311,9 @@ ${w.text}`;
     const ids = [];
     const add = (id) => id && !ids.includes(id) && R.matcher.byId.get(id)?.definition?.text && ids.push(id);
     (result.concepts || []).forEach(add);
-    for (const b of blocks.filter((x) => !x.wissen).slice(0, 2)) {
+    for (const b of blocks.filter((x) => !x.wissen).slice(0, 3)) {
       const hit = R.sectionIndex.get(b.sectionId);
-      for (const r of hit?.paragraph.rechtssaetze || []) (r.begriffe || []).forEach(add);
+      for (const r of hit?.paragraph.rechtssaetze || []) [r.adressat, r.objekt_rolle, ...(r.begriffe || [])].forEach(add);
     }
     for (const id of ids.filter((x) => x !== "rolle:person").slice(0, maxBegriffe)) {
       const c = R.matcher.byId.get(id);
@@ -321,7 +321,7 @@ ${w.text}`;
 ${c.definition.text}${c.formen_original?.length ? ` Im Text: ${c.formen_original.join(", ")}.` : ""}`;
       if (used + block.length > maxChars + 900) break;
       used += block.length;
-      blocks.push({ sectionId: c.id, zitierform: `Begriff: ${c.label}`, via: "begriff", begriff: true, text: block });
+      blocks.push({ sectionId: c.id, zitierform: `Begriff: ${c.label}`, via: "begriff", begriff: true, aliase: [c.label, c.label.replace(/\s*\(.*?\)\s*/g, " ").trim(), ...(c.alt_labels || []), ...(c.formen_original || [])], text: block });
     }
   }
   return blocks;

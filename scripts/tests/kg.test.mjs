@@ -34,7 +34,9 @@ test("Zitatprüfung: gültig, erfunden, Ablehnung, unbelegt", () => {
   assert.equal(teil.urteil, "teilweise-unbelegt");
   // Artikelzitat ohne § ist gültig, wenn ein § des Artikels im Belegpaket liegt
   assert.equal(pruefeZitate("Vgl. [Ldr. I 45].", belege).urteil, "ok");
-  assert.equal(extractZitate("[Ldr. I 45 § 1] und [Unsinn]").length, 2);
+  // Klammern ohne Zitierform („[Unsinn]“, „[sic]“) sind keine Zitate; kaputte Zitierformen schon
+  assert.equal(extractZitate("[Ldr. I 45 § 1] und [Unsinn]").length, 1);
+  assert.equal(pruefeZitate("Siehe [Ldr. XYZ].", belege).urteil, "verworfen");
 });
 
 test("OCR-Hinweise: nur korrigiert/apparat ändern den Text", () => {
@@ -100,6 +102,15 @@ test("knowledge.md: Abschnitte, Zitat [Wissen: …] und Auswahl nur bei Wortbezu
   // Zitatprüfung
   assert.equal(pruefeZitate("Er war Schöffe [Wissen: Eike von Repgow].", [], { wissenTitel: ["Eike von Repgow"] }).urteil, "ok");
   assert.equal(pruefeZitate("Erfunden [Wissen: Erfundenes Kapitel].", [], { wissenTitel: ["Eike von Repgow"] }).urteil, "verworfen");
+  // Begriffszitate: tolerant, Klammern ohne Zitierform sind keine Zitate, fehlende Begriffe nur Hinweis
+  const bt = { begriffTitel: [["Vormund", "vormunt"]] };
+  assert.equal(pruefeZitate("Der Vormund handelt [Ldr. I 1 § 1] [Begriff: Vormunds].", ["lr-i-1-s1"], bt).urteil, "ok");
+  assert.equal(pruefeZitate("Der Vormund handelt [Ldr. I 1 § 1] [Wissen: Begriff: Vormund].", ["lr-i-1-s1"], bt).urteil, "ok");
+  assert.equal(pruefeZitate("Die [Pfleghaften] zahlen [Ldr. I 1 § 1].", ["lr-i-1-s1"], bt).urteil, "ok");
+  const ohne = pruefeZitate("Die Gerade fällt an sie [Ldr. I 1 § 1; Begriff: Gerade].", ["lr-i-1-s1"], bt);
+  assert.equal(ohne.urteil, "teilweise-unbelegt");
+  assert.equal(ohne.ohneErklaerung.length, 1);
+  assert.equal(pruefeZitate("Nur ein Begriff [Begriff: Gerade].", [], bt).urteil, "verworfen");
   // Suche: Hintergrundfrage → Wissen; Rechtsfrage → kein Wissen
   const kg = JSON.parse(await readFile(p("build/kg.json"), "utf8"));
   const idx = JSON.parse(await readFile(p("build/search-index.json"), "utf8"));

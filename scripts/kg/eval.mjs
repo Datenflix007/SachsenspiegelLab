@@ -77,14 +77,14 @@ for (const cq of cqs) {
   };
   if (LLM) {
     const { text, ms } = await ask(buildMessages(cq.frage, evidence, { stil: arg("--stil") || stilFuer(LLM) }));
-    const check = pruefeZitate(text, evidence.filter((b) => !b.wissen && !b.begriff).map((b) => b.sectionId), { wissenTitel: evidence.filter((b) => b.wissen).map((b) => b.zitierform.replace(/^Wissen:\s*/, "")), begriffTitel: evidence.filter((b) => b.begriff).map((b) => b.zitierform.replace(/^Begriff:\s*/, "")) });
+    const check = pruefeZitate(text, evidence.filter((b) => !b.wissen && !b.begriff).map((b) => b.sectionId), { wissenTitel: evidence.filter((b) => b.wissen).map((b) => b.zitierform.replace(/^Wissen:\s*/, "")), begriffTitel: evidence.filter((b) => b.begriff).map((b) => b.aliase || [b.zitierform.replace(/^Begriff:\s*/, "")]) });
     const zitierteArtikel = [...new Set(check.gueltig.map((z) => z.parsed.articleId))];
     row.antwort = text;
     row.ms = ms;
-    row.zitatpruefung = { urteil: check.urteil, gueltig: check.gueltig.map((z) => z.raw), ungueltig: check.ungueltig.map((z) => `${z.raw} (${z.grund})`) };
+    row.zitatpruefung = { urteil: check.urteil, gueltig: check.gueltig.map((z) => z.raw), ungueltig: check.ungueltig.map((z) => `${z.raw} (${z.grund})`), ohneErklaerung: check.ohneErklaerung.map((z) => z.raw) };
     row.kernTreffer = (cq.kern || []).filter((k) => text.toLowerCase().includes(k.toLowerCase()));
     row.zitiertErwartet = want.length ? (cq.akzeptiert_suche || want).some((a) => zitierteArtikel.includes(a)) : null;
-    row.ablehnungKorrekt = cq.negativ ? check.ablehnung && !check.gueltig.length : !check.ablehnung;
+    row.ablehnungKorrekt = cq.negativ ? check.urteil === "ablehnung" : !check.ablehnung;
   }
   rows.push(row);
   console.log(`${row.id} Treffer=${row.treffer ?? "–"} Rang=${row.ersterTrefferRang ?? "–"}${LLM ? ` · ${row.zitatpruefung.urteil} · Kern ${row.kernTreffer.length}/${(cq.kern || []).length} · ${row.ms} ms` : ""}`);

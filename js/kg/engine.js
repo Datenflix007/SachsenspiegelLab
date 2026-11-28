@@ -214,7 +214,7 @@ export class QaEngine {
 
   /** Antwort erzeugen; onToken erhält den bisherigen Text. */
   async answer(question, evidence, onToken, { verlauf = [] } = {}) {
-    const check = (text) => pruefeZitate(text, evidence.filter((b) => !b.wissen && !b.begriff).map((b) => b.sectionId), { wissenTitel: evidence.filter((b) => b.wissen).map((b) => b.zitierform.replace(/^Wissen:\s*/, "")), begriffTitel: evidence.filter((b) => b.begriff).map((b) => b.zitierform.replace(/^Begriff:\s*/, "")) });
+    const check = (text) => pruefeZitate(text, evidence.filter((b) => !b.wissen && !b.begriff).map((b) => b.sectionId), { wissenTitel: evidence.filter((b) => b.wissen).map((b) => b.zitierform.replace(/^Wissen:\s*/, "")), begriffTitel: evidence.filter((b) => b.begriff).map((b) => b.aliase || [b.zitierform.replace(/^Begriff:\s*/, "")]) });
     if (this.ollama && !this.llm) {
       const t0 = performance.now();
       const clean = cleanAnswer(await this.answerOllama(buildMessages(question, evidence, { verlauf, stil: stilFuer(this.ollama.model) }), onToken));
