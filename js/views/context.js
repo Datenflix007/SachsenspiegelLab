@@ -21,27 +21,81 @@ const SHIELD_INFO = [
 // ---------- A · Lehnrecht / Heerschilde ----------
 function heerschild(data) {
   const steps = [
-    ["König", "Spitze der lehnrechtlichen Ordnung"],
-    ["Geistliche Fürsten", "Bischöfe, Äbte und Äbtissinnen mit Heerschild"],
-    ["Weltliche Fürsten", "weltliche Fürsten des Reichs"],
-    ["Freie Herren", "edelfreie Herren unterhalb der Fürsten"],
-    ["Schöffenbarfreie", "Mannen freier Herren; ihre Stellung berührt sich mit dem fünften Schild"],
-    ["Deren Mannen", "weitere nachgeordnete Lehnsleute"],
-    ["Siebter Schild", "in der Quelle nicht eindeutig einer festen Gruppe zugewiesen"],
+    {
+      title: "König",
+      note: "Spitze der lehnrechtlichen Ordnung; oberster Lehnsherr im Reich.",
+      grants: "Reichsgut und Fahnenlehen an Fürsten; über diese konnten weitere Lehen und Ämter vergeben werden.",
+      receives: "Von den Mannen: Huldigung, Treue und die jeweils geschuldeten Reichs- und Heerfahrtsdienste. Das waren Pflichten, keine pauschale Geldrente.",
+      holder: "Der Belehnte erhielt die Nutzung und die Rechte des konkreten Lehens. Erträge aus Gut oder Amt kamen ihm nach den jeweiligen Bedingungen zugute.",
+    },
+    {
+      title: "Geistliche Fürsten",
+      note: "Bischöfe, Äbte und Äbtissinnen mit Heerschild; sie konnten zugleich Lehnsmann und Lehnsherr sein.",
+      grants: "Nach Empfang des Fürstenlehens konnten sie Herrschaftsgüter weiterverleihen. Lehnrecht 1 nennt für Priester Burglehen, Kirchen und dienstfreie Lehen.",
+      receives: "Von ihren Mannen: Treue und die vereinbarten Dienste. Einkünfte oder Abgaben hingen vom jeweiligen Gut oder Recht ab.",
+      holder: "Der Mann erhielt die bedungene Nutzung und gegebenenfalls Einkünfte aus dem Gut oder Recht; Umfang und Dauer waren nicht für alle Lehen gleich.",
+    },
+    {
+      title: "Weltliche Fürsten",
+      note: "Fürsten, die ihre Stellung durch ein Fahnenlehen vom König empfangen.",
+      grants: "Güter, Herrschaftsrechte und nachgeordnete Lehen innerhalb ihrer eigenen Verfügungsgewalt; die Belehnung von Grafen mit Grafschaften ist in Ldr. III 52–53 beschrieben.",
+      receives: "Von ihren Mannen: Huldigung, Treue sowie vereinbarte Heer-, Hof- oder Gerichtsdienste. Die konkreten Pflichten richteten sich nach dem Lehen.",
+      holder: "Der Empfänger erhielt die Nutzung des übertragenen Guts oder Rechts. Daraus folgende Einnahmen waren kein einheitlicher Zins an den Fürsten.",
+    },
+    {
+      title: "Freie Herren",
+      note: "Edelfreie Herren unterhalb der Fürsten.",
+      grants: "Eigene Güter und Rechte, soweit sie darüber verfügen konnten; eine Weitergabe blieb an das empfangene Lehen und die Rechte des Oberherrn gebunden.",
+      receives: "Von ihren Mannen: Treue, Huldigung und die vereinbarten Dienste. Welche Leistungen anfielen, hing vom einzelnen Lehnsverhältnis ab.",
+      holder: "Der Mann bekam die vereinbarte Nutzung des Lehens. Erträge aus Land oder Rechten standen ihm nur nach den jeweiligen Bedingungen zu.",
+    },
+    {
+      title: "Schöffenbarfreie",
+      note: "Im Modell mit den Mannen freier Herren verbunden; die genaue Zuordnung ist nicht in allen Einzelheiten eindeutig.",
+      grants: "Eine Weiterbelehnung war nur im Umfang der eigenen Lehnsgewere und der Zustimmung beziehungsweise Regeln des Oberherrn möglich.",
+      receives: "Als Mann schuldeten sie ihrem Herrn Treue und die für ihr Lehen festgelegten Dienste; daraus folgt keine pauschale Abgabe.",
+      holder: "Sie erhielten die Nutzung des ihnen verliehenen Guts oder Rechts. Ein möglicher Ertrag war vom konkreten Lehen abhängig.",
+    },
+    {
+      title: "Deren Mannen",
+      note: "Weitere nachgeordnete Lehnsleute; ihr Handlungsspielraum war an die über ihnen stehenden Herren gebunden.",
+      grants: "Keine freie Weitergabe kraft Rang allein: maßgeblich waren die eigene Lehnsgewere und die Zustimmung des Lehnsherrn.",
+      receives: "Der jeweilige Herr erhielt Treue und nur die konkret geschuldeten Dienste oder Abgaben.",
+      holder: "Der Belehnte erhielt die festgelegte Nutzung. Ob daraus Zins, Naturalabgabe oder eine andere Einnahme entstand, bestimmte nicht der Heerschild allein.",
+    },
+    {
+      title: "Siebter Schild",
+      note: "In der Quelle nicht eindeutig einer festen Gruppe zugewiesen.",
+      grants: "Aus der offenen Zuordnung lässt sich keine bestimmte Art oder Menge von Lehen ableiten.",
+      receives: "Auch Pflichten oder Abgaben einer konkreten Gruppe sind für diese Stufe nicht sicher zu bestimmen.",
+      holder: "Eine verlässliche Aussage über Nutzung oder Ertrag ist aus der Schilddarstellung allein nicht möglich.",
+    },
   ];
   const shields = data.pageByNumber.get(16);
   return html`<section class="diagram" id="heerschild" aria-labelledby="dA">
-    <div class="diagram__head"><h2 id="dA">A · Lehnrecht / Heerschilde</h2><span class="flag flag--heuristic">schematisch</span></div>
-    <p class="diagram__sub">Rang im Lehensverband – nicht Bevölkerungspyramide</p>
-    <p class="diagram__prose">Der Sachsenspiegel ordnet hier, wer im Lehnsrecht wem ebenbürtig ist und vor wessen Mannen Zeugnis ablegen oder Urteil finden kann. Die Stufen sind deshalb eine Rangfolge innerhalb von Lehnsbeziehungen, keine vollständige Einteilung aller Menschen. Die Einrückung zeigt schematisch den engeren Spielraum zum Weiterverleihen; sie misst weder Landbesitz noch tatsächliche Macht.</p>
+    <div class="diagram__head"><h2 id="dA">A · Lehnrecht / Heerschilde: Rang, Verleihung und Gegenleistung</h2><span class="flag flag--heuristic">schematisch</span></div>
+    <p class="diagram__sub">Die Heerschildordnung beschreibt Rangbeziehungen im Lehensverband – keine Bevölkerungspyramide.</p>
+    <p class="diagram__prose">Der Sachsenspiegel ordnet, wer im Lehnsrecht wem ebenbürtig ist und vor wessen Mannen Zeugnis ablegen oder Urteil finden kann. Die eingerückten Stufen machen den engeren Spielraum zum Weiterverleihen anschaulich; sie geben keine feste Menge an Land oder Lehen an. Entscheidend blieb, was der jeweilige Herr selbst als Lehen innehatte und weitergeben durfte.</p>
+    <div class="ladder__key" aria-label="So lesen Sie die Angaben je Heerschild">
+      <span><b>Kann verleihen:</b> Gut, Recht oder Amt</span>
+      <span><b>Lehnsherr erhält:</b> Treue und vereinbarte Dienste</span>
+      <span><b>Belehnter erhält:</b> Nutzung und mögliche Erträge</span>
+    </div>
     <div class="ladder" role="list">
       ${steps.map(
-        ([t, n], i) => html`<div class="ladder__row" style="--level:${i}" role="listitem">
-          <div class="ladder__step${i === steps.length - 1 ? " is-last is-open" : ""}"><span class="ladder__number">${i + 1}</span><span>${t}</span></div>
-          <p class="ladder__note">${n}</p>
-        </div>`
+        (step, i) => html`<article class="ladder__row" style="--level:${i}" role="listitem">
+          <div class="ladder__rank">
+            <div class="ladder__step${i === steps.length - 1 ? " is-last is-open" : ""}"><span class="ladder__number">${i + 1}</span><span>${step.title}</span></div>
+            <p class="ladder__note">${step.note}</p>
+          </div>
+          <div class="ladder__exchange">
+            <div class="ladder__fact" data-ladder-field="grant"><b>Kann verleihen</b><p>${step.grants}</p></div>
+            <div class="ladder__fact" data-ladder-field="return"><b>Lehnsherr erhält</b><p>${step.receives}</p></div>
+            <div class="ladder__fact" data-ladder-field="benefit"><b>Belehnter erhält</b><p>${step.holder}</p></div>
+          </div>
+        </article>`
       )}
-      <div class="ladder__foot">Lehen / Treue / Dienste: Herr-Mann-Beziehung</div>
+      <div class="ladder__foot">Keine allgemeine Lehensrente: Die Nutzungserträge gehören zum konkreten Lehen; der Herr erhält Treue und die vereinbarten Dienste oder Abgaben.</div>
     </div>
     <figure style="margin:18px 0 0">
       <a href="#page/16" aria-label="Seite 16 (Bl. 4v) mit den sieben Heerschilden im Viewer öffnen">
@@ -54,31 +108,16 @@ function heerschild(data) {
       <p class="meta-source">Wählen Sie einen Schild. Die Bezeichnung folgt dem sichtbaren Motiv; die vermutete Bedeutung bleibt ausdrücklich vorsichtig.</p>
       <div class="shield-explorer__choices" role="group" aria-label="Heerschild und Bildmotiv auswählen">
         ${SHIELD_INFO.map(([motif], i) => html`<button type="button" class="shield-choice" data-shield-choice="${i}" aria-pressed="${i === 0}">
-          <span class="shield-choice__number">Schild ${i + 1}</span><b>${steps[i][0]}</b><span>${motif}</span>
+          <span class="shield-choice__number">Schild ${i + 1}</span><b>${steps[i].title}</b><span>${motif}</span>
         </button>`)}
       </div>
       <div class="shield-explorer__detail" aria-live="polite">
-        <b data-shield-name>Schild 1 · ${steps[0][0]} – ${SHIELD_INFO[0][0]}</b>
+        <b data-shield-name>Schild 1 · ${steps[0].title} – ${SHIELD_INFO[0][0]}</b>
         <p data-shield-description>${SHIELD_INFO[0][1]}</p>
       </div>
       <p class="meta-source">Die Abfolge orientiert sich am Bildstreifen der Dresdner Bilderhandschrift. Bildzeichen sind keine sichere Identifikation eines konkreten Wappens; auch die Deutung des siebten Schildes bleibt offen.</p>
     </div>
-    <div class="diagram__section">
-      <h3>Was wird verliehen – und was erhält der Lehnsherr?</h3>
-      <p class="diagram__prose">Ein Lehen konnte ein Gut, ein Recht oder ein Amt umfassen. Der Mann erhielt daran eine rechtlich geregelte Nutzung und schuldete dem Herrn im Gegenzug Bindung und Pflichten. Umfang und Ertrag hingen vom jeweiligen Lehen ab – eine einheitliche „Rente“ für alle Stufen gab es nicht.</p>
-      <div class="table-wrap">
-        <table class="data-table">
-          <thead><tr><th scope="col">Rang / Rolle</th><th scope="col">Mögliche Verleihung</th><th scope="col">Gegenleistung oder Ertrag</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">König</th><td>Reichsgut und Fahnenlehen; daran konnten weitere Lehen und Ämter anknüpfen.</td><td>Treue, Heerfahrt und Reichsdienst. Die konkrete Pflicht hing von Art und Bedingungen des Lehens ab.</td></tr>
-            <tr><th scope="row">Geistliche Fürsten</th><td>Nach Empfang des Fürstenlehens konnten Bischöfe, Äbte und Äbtissinnen im Rahmen ihrer Herrschaftsgüter weiterverleihen. Lehnrecht 1 nennt für Priester unter anderem Burglehen, Kirchen und dienstfreie Lehen.</td><td>Treue und die jeweils vereinbarten Dienste der Mannen; Einkünfte aus verliehenen Rechten oder Gütern nur, wenn diese im konkreten Fall vorgesehen waren.</td></tr>
-            <tr><th scope="row">Weltliche Fürsten und freie Herren</th><td>Güter und Rechte, über die sie selbst verfügten; die Weitergabe war an die eigene Lehnsbindung und die konkrete Rechtsform gebunden.</td><td>Huldigung, Dienst, Heerfahrt oder Gerichtspflichten. Nicht jedes Lehen brachte dieselben Leistungen oder Abgaben ein.</td></tr>
-            <tr><th scope="row">Nachgeordnete Mannen</th><td>Eine Weitergabe war nicht automatisch frei möglich; sie setzte ausreichende Lehnsgewere und die Regeln des Oberherrn voraus.</td><td>Der Lehnsherr erhielt vor allem Treue und Dienste. Zins oder andere Einnahmen sind für einzelne Rechte und Güter möglich, aber keine allgemeine „Lehensrente“.</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="meta-source">Quellenhinweise: Ldr. III 52–53 zur Weitergabe von Fahnenlehen und Grafschaften; Lnr. 1 zu geistlichen Lehen; Lnr. 3–4 zu Huldigung und Reichsdienst; Lnr. 7 zu Grenzen der Weitergabe. Die Beispiele erklären Rechtsformen, nicht eine für alle Lehen geltende Abgabenordnung.</p>
-    </div>
+    <p class="meta-source">Quellenhinweise: Ldr. III 52–53 zu Fahnenlehen und Grafschaften; Lnr. 1 zu geistlichen Lehen; Lnr. 3–4 zu Huldigung und Reichsdienst; Lnr. 7 zu Grenzen der Weitergabe. Die Einzelheiten richten sich nach dem jeweiligen Lehen, nicht allein nach der Schildstufe.</p>
     ${links(data, [["lr-i-3", "LR I 3"], ["lehnrecht-1", "Lehnrecht 1"], ["lehnrecht-2", "Lehnrecht 2"]])}
   </section>`;
 }

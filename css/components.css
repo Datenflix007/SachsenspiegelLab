@@ -310,20 +310,27 @@ mark, .hit { background: var(--mark); color: inherit; border-radius: 3px; paddin
 .flag--heuristic { color: var(--accent-2); border-color: currentColor; }
 .flag--recon { color: var(--warn); border-color: currentColor; }
 
-.ladder { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
-.ladder__row { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: 18px; align-items: center; }
+.ladder { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.ladder__row { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: 16px; align-items: start; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.ladder__rank { display: grid; gap: 6px; margin-left: calc(var(--level, 0) * clamp(8px, 2vw, 24px)); min-width: 0; }
 .ladder__step {
-  display: flex; align-items: center; gap: 10px; margin-left: calc(var(--level, 0) * clamp(8px, 2vw, 24px));
+  display: flex; align-items: center; gap: 10px;
   padding: 10px 14px; border-radius: 12px; text-align: left; font-weight: 700;
   border: 2px solid var(--c-lehn); background: color-mix(in srgb, var(--c-lehn) 16%, var(--surface)); color: var(--heading);
 }
 .ladder__number { display: grid; place-items: center; width: 26px; height: 26px; flex: 0 0 26px; border-radius: 50%; background: var(--c-lehn); color: var(--heading); font-size: .82rem; }
 .ladder__step.is-open { border-style: dashed; }
 .ladder__note { margin: 0; color: var(--text-2); font-size: .9rem; }
-.ladder__foot { grid-column: 1 / -1; margin-top: 10px; padding: 12px; text-align: center; border-radius: 12px; border: 2px solid var(--c-lehn); font-weight: 700; color: var(--heading); }
+.ladder__exchange { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; min-width: 0; }
+.ladder__fact { padding: 10px; border: 1px solid var(--line); border-top: 2px solid var(--c-lehn); border-radius: 9px; background: var(--surface-2); }
+.ladder__fact b { display: block; margin-bottom: 4px; color: var(--heading); font-size: .8rem; }
+.ladder__fact p { margin: 0; color: var(--text-2); font-size: .82rem; line-height: 1.48; }
+.ladder__key { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 0 0 8px; }
+.ladder__key span { padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; color: var(--text-2); background: var(--surface-2); font-size: .8rem; }
+.ladder__key b { color: var(--heading); }
+.ladder__foot { margin-top: 10px; padding: 12px; text-align: left; border-radius: 10px; border: 1px solid var(--c-lehn); background: color-mix(in srgb, var(--c-lehn) 9%, var(--surface)); color: var(--text-2); font-size: .88rem; }
 .diagram__prose { max-width: 92ch; margin: 0 0 14px; color: var(--text-2); }
-.diagram__section { margin-top: 26px; padding-top: 20px; border-top: 1px solid var(--line); }
-.diagram__section h3, .shield-explorer h3 { margin: 0 0 8px; color: var(--heading); font-family: var(--font-display); font-size: 1.15rem; }
+.shield-explorer h3 { margin: 0 0 8px; color: var(--heading); font-family: var(--font-display); font-size: 1.15rem; }
 .diagram__followup { margin-top: 12px; }
 
 .shield-explorer { margin-top: 18px; padding: 16px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface-2); }
@@ -441,8 +448,9 @@ dialog.modal .row { display: flex; gap: 8px; justify-content: flex-end; flex-wra
   .reader[data-tab="notes"] .sec-cell:not(.sec-cell--notes) { display: none; }
   .reader[data-tab="ms"] .sec-list, .reader[data-tab="ms"] .sec-cols-head { display: none; }
   .reader[data-tab="ms"] .reader__panel { display: block; position: relative; top: 0; height: 72vh; }
-  .ladder__row { grid-template-columns: 1fr; gap: 4px; }
-  .ladder__note { margin-left: 12px; }
+  .ladder__row { grid-template-columns: 1fr; gap: 8px; }
+  .ladder__rank { margin-left: calc(var(--level, 0) * clamp(4px, 1vw, 8px)); }
+  .ladder__exchange, .ladder__key { grid-template-columns: 1fr; }
   .society-comparison { grid-template-columns: 1fr; gap: 8px; }
   .society-comparison__divider { min-height: 18px; }
   .model-flow { display: flex; flex-direction: column; }
