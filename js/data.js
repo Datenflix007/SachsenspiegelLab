@@ -18,7 +18,7 @@ async function getJson(url) {
 }
 
 /** Apply source-controlled manual corrections without rewriting the detector output. */
-function withLineRegionOverrides(base, overrides) {
+export function withLineRegionOverrides(base, overrides) {
   const pages = Object.fromEntries(
     Object.entries(base || {}).map(([pageNumber, page]) => [pageNumber, { ...page, lines: [...(page.lines || [])] }])
   );

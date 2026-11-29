@@ -1,5 +1,5 @@
 {
-  "_info": "Manuell kuratierte Zeilenrechtecke. Werte sind normalisierte [x, y, w, h]-Anteile des SLUB-IIIF-Originals. Die Rohdaten in line-regions.json bleiben als automatische Ausgangsanalyse erhalten.",
+  "_info": "Gezielt geprüfte Zeilenrechtecke. Werte sind normalisierte [x, y, w, h]-Anteile des SLUB-IIIF-Originals. Die Rohdaten in line-regions.json bleiben als automatische Ausgangsanalyse erhalten.",
   "pages": {
     "15": {
       "basis": "LR I 1–2, Bl. 4r: visuell gegen das SLUB-ORIGINAL (1671 x 2117 px) abgeglichen. Die Rechtecke folgen den sichtbaren Schriftzeilen, nicht proportionalen Zeichenabschnitten.",
@@ -36,6 +36,42 @@
         "29": [0.523639, 0.749173, 0.344704, 0.024563],
         "30": [0.523639, 0.775626, 0.333932, 0.024091],
         "31": [0.523639, 0.79641, 0.333333, 0.023618]
+      }
+    },
+    "26": {
+      "basis": "LR I 20, Bl. 9v: Die Rohanalyse ließ sechs sichtbare Schriftzeilen aus. Diese vollständige 31-Zeilen-Folge wurde mit derselben Bildanalyse bei niedrigerer Schwelle erzeugt und visuell gegen das IIIF-Bild geprüft; die rote Kapitelrubrik ohne Editionstext bleibt ausgespart.",
+      "lines": {
+        "0": [0.511, 0.093354, 0.376, 0.023734],
+        "1": [0.513, 0.115506, 0.377, 0.025316],
+        "2": [0.512, 0.136867, 0.373, 0.028481],
+        "3": [0.512, 0.160601, 0.375, 0.024525],
+        "4": [0.512, 0.182753, 0.373, 0.024525],
+        "5": [0.513, 0.206487, 0.377, 0.021361],
+        "6": [0.511, 0.226266, 0.375, 0.023734],
+        "7": [0.512, 0.247627, 0.373, 0.028481],
+        "8": [0.511, 0.276108, 0.38, 0.021361],
+        "9": [0.511, 0.299842, 0.37, 0.023734],
+        "10": [0.51, 0.321994, 0.377, 0.021361],
+        "11": [0.508, 0.344937, 0.371, 0.02057],
+        "12": [0.51, 0.369462, 0.373, 0.019778],
+        "13": [0.509, 0.390032, 0.383, 0.023734],
+        "14": [0.51, 0.414557, 0.371, 0.019778],
+        "15": [0.509, 0.436709, 0.382, 0.02057],
+        "16": [0.511, 0.462025, 0.381, 0.019778],
+        "17": [0.512, 0.485759, 0.379, 0.02057],
+        "18": [0.512, 0.503956, 0.355, 0.026108],
+        "19": [0.512, 0.529272, 0.372, 0.021361],
+        "20": [0.545, 0.553797, 0.344, 0.019778],
+        "21": [0.512, 0.579114, 0.367, 0.016614],
+        "22": [0.514, 0.593354, 0.367, 0.025316],
+        "23": [0.514, 0.621835, 0.362, 0.021361],
+        "24": [0.512, 0.641614, 0.363, 0.024525],
+        "25": [0.48, 0.6875, 0.405, 0.030854],
+        "26": [0.482, 0.708861, 0.402, 0.030854],
+        "27": [0.514, 0.738133, 0.365, 0.021361],
+        "28": [0.514, 0.760285, 0.367, 0.021361],
+        "29": [0.515, 0.782437, 0.371, 0.024525],
+        "30": [0.515, 0.807753, 0.363, 0.024525]
       }
     }
   }

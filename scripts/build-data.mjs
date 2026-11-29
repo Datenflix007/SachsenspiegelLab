@@ -19,6 +19,7 @@
 import { readFile, writeFile, readdir } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { withLineRegionOverrides } from "../js/data.js";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const p = (...x) => resolve(ROOT, ...x);
@@ -73,7 +74,10 @@ async function main() {
   // Kuratierte Paragraphen ersetzen die automatischen Markierungen; zusätzlich können die
   // Zeichenbereiche je erkannter Handschriftenzeile ausdrücklich festgelegt werden.
   const kuration = new Map(); // sectionId → { status, marks, seiten, textRegions }
-  const lineRegionsAll = (await readJson("data/line-regions.json", { pages: {} })).pages;
+  const lineRegionsAll = withLineRegionOverrides(
+    (await readJson("data/line-regions.json", { pages: {} })).pages,
+    await readJson("data/line-region-overrides.json", { pages: {} })
+  );
   for (const f of await readdir(p("data/kuration")).catch(() => [])) {
     if (!f.endsWith(".json")) continue;
     const file = await readJson(`data/kuration/${f}`);
@@ -156,7 +160,7 @@ async function main() {
   // --- Zeilen-Zuordnung (Text → erkannte Zeilen der Dresdner Hs.) ---
   // Je Teil (Landrecht, Lehnrecht) eine durchgehende Zeilenfolge über die Seiten; der Text wird
   // stückweise linear nach Zeichenzahl verteilt, zwischen Ankerpunkten aus page-map.json (lineAnchors).
-  const lineRegions = await readJson("data/line-regions.json", { pages: {} });
+  const lineRegions = { pages: lineRegionsAll };
   const textLayout = new Map(); // key → [{pageNumber, line, from, to}]
   const PARTS = [
     { books: ["lr-i", "lr-ii", "lr-iii"], from: 14, to: 119 },
