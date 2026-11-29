@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-58",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 58,
   "zitierform": "Lnr. 58",
@@ -17,21 +17,43 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:anfall",
+      "begriff:muendigkeit",
+      "begriff:belehnung",
+      "begriff:fluchtsal",
+      "begriff:treue",
+      "begriff:gewette"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:kind",
+      "rolle:lehnsherr",
+      "rolle:lehnsmann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-26",
+      "art": "inhaltlich",
+      "grund": "Lehen unmündiger Kinder",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-58-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 58 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "I",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: II"
+      },
       "luebben": {
         "seite": "126",
         "zeile": 25,
@@ -50,22 +72,109 @@
       },
       "text_ocr": "Kint mach kinde god lenen, de wile se beyde binnen iren iaren sin, unde aneuelle, of it eme sulucn erst ghelent is. In den aneuelle nis auer nin uolghe, of de herre sterft, det ghelent heuet. Van sinen manne nirnpt de herre aneuelle alse in sines sulues göde, de wile de kinderc beyde binnen eren iaren sin.",
       "text_original": {
-        "text": "Kint mach kinde god lenen, de wile se beyde binnen iren iaren sin, unde aneuelle, of it eme sulucn erst ghelent is. In den aneuelle nis auer nin uolghe, of de herre sterft, det ghelent heuet. Van sinen manne nirnpt de herre aneuelle alse in sines sulues göde, de wile de kinderc beyde binnen eren iaren sin.",
-        "provenienz": "quelle"
+        "text": "Kint mach kinde god lenen, de wile se beyde binnen iren iaren sin, unde aneuelle, of it eme suluen erst ghelent is. In den aneuelle nis auer nin uolghe, of de herre sterft, det ghelent heuet. Van sinen manne nimpt de herre aneuelle alse in sines sulues göde, de wile de kindere beyde binnen eren iaren sin.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sulucn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "suluen",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nirnpt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nimpt",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "kinderc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "kindere",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Kint mach",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 126",
+          "hinweis": "Fn. 6: Hs. große Initiale"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Ein Kind kann einem Kind Gut verleihen, solange beide unmündig sind, und auch den Anfall, wenn er ihm selbst zuerst verliehen ist. Am Anfall gibt es aber keine Folge, wenn der Herr stirbt, der ihn verliehen hat. Von seinem Mann nimmt der Herr den Anfall wie an seinem eigenen Gut, solange beide Kinder unmündig sind.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-58-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Ein Kind kann einem Kind Gut verleihen, solange beide unmündig sind, und auch den Anfall, wenn er ihm selbst zuerst verliehen ist.",
+          "adressat": "rolle:kind",
+          "modalitaet": "darf",
+          "handlung": "einem Kind Gut und verliehenen Anfall leihen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Kint mach kinde god lenen, de wile se beyde binnen iren iaren sin, unde aneuelle, of it eme suluen erst ghelent is.",
+          "beleg": "lehnrecht-58 § 1",
+          "begriffe": [
+            "begriff:muendigkeit",
+            "begriff:anfall",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-58-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Am Anfall gibt es aber keine Folge, wenn der Herr stirbt, der ihn verliehen hat.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "am Anfall Folge haben, wenn der verleihende Herr stirbt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "In den aneuelle nis auer nin uolghe, of de herre sterft, det ghelent heuet.",
+          "beleg": "lehnrecht-58 § 1",
+          "begriffe": [
+            "begriff:anfall",
+            "begriff:lehnsfolge"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-58-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 58 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "III",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: IIII"
+      },
       "luebben": {
         "seite": "126",
         "zeile": 30,
@@ -83,15 +192,113 @@
       },
       "text_ocr": "Swe so göd lent to uluchtsale, he mot dar umme wedden sime herren, hc ne untschuldeghes sie na rechte, unde mot binnen ses weken de leninghe breken gheneme mit rechte, eder men uordclt eme sin göd. Vluchtsale het, wat de man lent an twiuele sines liues, an suke, eder alse he dat lant rumen wil, unde of hc gheneset eder weder cumpt, dat he dat göd weder hebben wil. Swe dus göd lent, it is weder god, weder recht unde weder sine truwe, wante he sime herren plichtich is truwe unde holt to wesende. He ne lent nicht dat sin is, he lent dat sines herren is eder enes anderen na sime dode, wan lies bi sinen liue nicht umberen ne wil.",
       "text_original": {
-        "text": "Swe so göd lent to uluchtsale, he mot dar umme wedden sime herren, hc ne untschuldeghes sie na rechte, unde mot binnen ses weken de leninghe breken gheneme mit rechte, eder men uordclt eme sin göd. Vluchtsale het, wat de man lent an twiuele sines liues, an suke, eder alse he dat lant rumen wil, unde of hc gheneset eder weder cumpt, dat he dat göd weder hebben wil. Swe dus göd lent, it is weder god, weder recht unde weder sine truwe, wante he sime herren plichtich is truwe unde holt to wesende. He ne lent nicht dat sin is, he lent dat sines herren is eder enes anderen na sime dode, wan lies bi sinen liue nicht umberen ne wil.",
-        "provenienz": "quelle"
+        "text": "Swe so göd lent to uluchtsale, he mot dar umme wedden sime herren, he ne untschuldeghes sic na rechte, unde mot binnen ses weken de leninghe breken gheneme mit rechte, eder men uordelt eme sin göd. Vluchtsale het, wat de man lent an twiuele sines liues, an suke, eder alse he dat lant rumen wil, unde of he gheneset eder weder cumpt, dat he dat göd weder hebben wil. Swe dus göd lent, it is weder god, weder recht unde weder sine truwe, wante he sime herren plichtich is truwe unde holt to wesende. He ne lent nicht dat sin is, he lent dat sines herren is eder enes anderen na sime dode, wan hes bi sinen liue nicht umberen ne wil.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hc ne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he ne",
+          "beleg_druck": "Druckbild Lübben S. 126–127"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 126–127"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uordclt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uordelt",
+          "beleg_druck": "Druckbild Lübben S. 126–127"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hc gheneset",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he gheneset",
+          "beleg_druck": "Druckbild Lübben S. 126–127"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lies",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hes",
+          "beleg_druck": "Druckbild Lübben S. 126–127"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "weder god, weder",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 126–127",
+          "hinweis": "S. 127 Fn. 1: Hs. gőd"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer Gut als Fluchtsal verleiht, muss dafür seinem Herrn wetten, es sei denn, er entschuldigt sich nach Recht, und muss binnen sechs Wochen die Belehnung jenem gegenüber mit Recht brechen, oder man spricht ihm sein Gut ab. Fluchtsal heißt, was der Mann in Zweifel um sein Leben, in Krankheit oder wenn er das Land verlassen will, verleiht, mit der Absicht, das Gut wiederzuhaben, wenn er genest oder zurückkommt. Wer so Gut verleiht, handelt gegen Gott, gegen das Recht und gegen seine Treue, denn er ist seinem Herrn verpflichtet, treu und hold zu sein. Er verleiht nicht, was sein ist; er verleiht, was nach seinem Tod seinem Herrn oder einem anderen gehört, während er es zu Lebzeiten nicht entbehren will.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-58-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer Gut als Fluchtsal verleiht, muss dafür seinem Herrn wetten, es sei denn, er entschuldigt sich nach Recht, und muss binnen sechs Wochen die Belehnung jenem gegenüber mit Recht brechen, oder man spricht ihm sein Gut ab.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "für Fluchtsal wetten und die Belehnung binnen sechs Wochen brechen, sonst verliert er das Gut",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": "wenn er sich entschuldigt",
+          "wortlaut": "Swe so göd lent to uluchtsale, he mot dar umme wedden sime herren, he ne untschuldeghes sic na rechte, unde mot binnen ses weken de leninghe breken gheneme mit rechte, eder men uordelt eme sin göd.",
+          "beleg": "lehnrecht-58 § 2",
+          "begriffe": [
+            "begriff:fluchtsal",
+            "begriff:gewette"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-58-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Fluchtsal heißt, was der Mann in Zweifel um sein Leben, in Krankheit oder wenn er das Land verlassen will, verleiht, mit der Absicht, das Gut wiederzuhaben, wenn er genest oder zurückkommt. Wer so Gut verleiht, handelt gegen Gott, gegen das Recht und gegen seine Treue, denn er ist seinem Herrn verpflichtet, treu und hold zu sein.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "ist",
+          "handlung": "Fluchtsal ist Verleihung in Krankheit, Lebensgefahr oder vor dem Auszug mit Rückkehrwillen; sie ist gegen Gott, Recht und Treue",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vluchtsale het, wat de man lent an twiuele sines liues, an suke, eder alse he dat lant rumen wil, unde of he gheneset eder weder cumpt, dat he dat göd weder hebben wil. Swe dus göd lent, it is weder god, weder recht unde weder sine truwe, wante he sime herren plichtich is truwe unde holt to wesende.",
+          "beleg": "lehnrecht-58 § 2",
+          "begriffe": [
+            "begriff:fluchtsal",
+            "begriff:treue"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

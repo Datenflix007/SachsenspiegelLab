@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-2",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 2,
   "zitierform": "Lnr. 2",
@@ -17,21 +17,52 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:lehnsfaehigkeit",
+      "begriff:heerschild",
+      "begriff:zeugenbeweis",
+      "begriff:lehnsfolge",
+      "begriff:lehnserbrecht",
+      "begriff:burglehen"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:priester",
+      "rolle:bauer",
+      "rolle:frau",
+      "rolle:rechtloser",
+      "rolle:lehnsherr",
+      "rolle:lehnsmann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-1",
+      "art": "inhaltlich",
+      "grund": "Heerschild",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-3",
+      "art": "inhaltlich",
+      "grund": "Heerschilde",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-2-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 2 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "II",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "101",
         "zeile": 6,
@@ -49,31 +80,72 @@
       },
       "text_ocr": "Papen, coplude, dorperc, wif unde alle de rechtes daruet eder unechte gheborn sint unde al de nicht ne sin uan ridders art uan uader unde uan elderuader, de solen /^rechtes daruen.",
       "text_original": {
-        "text": "Papen, coplude, dorperc, wif unde alle de rechtes daruet eder unechte gheborn sint unde al de nicht ne sin uan ridders art uan uader unde uan elderuader, de solen /^rechtes daruen.",
-        "provenienz": "quelle"
+        "text": "Papen, coplude, dorpere, wif unde alle de rechtes daruet eder unechte gheborn sint unde al de nicht ne sin uan ridders art uan uader unde uan elderuader, de solen lenrechtes daruen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "de solen /^rechtes daruen",
-          "lesung": "de solen lenrechtes daruen",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "dorperc,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dorpere,",
+          "beleg_druck": "Druckbild Lübben S. 101"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "/^rechtes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lenrechtes",
+          "beleg_druck": "Druckbild Lübben S. 101"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "daruen",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 101",
+          "hinweis": "„lenrechtes daruen“: „len“ kursiv, fehlt Hs. (Fn. 1)"
         }
       ],
       "uebersetzung_frei": {
         "text": "Priester, Kaufleute, Bauern, Frauen und alle, die rechtlos oder unehelich geboren sind, und alle, die nicht von Vater und Großvater her von ritterlicher Art sind, sollen des Lehnrechts entbehren.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-2-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Priester, Kaufleute, Bauern, Frauen und alle, die rechtlos oder unehelich geboren sind, und alle, die nicht von Vater und Großvater her von ritterlicher Art sind, sollen des Lehnrechts entbehren.",
+          "adressat": "rolle:person",
+          "modalitaet": "ist",
+          "handlung": "als Priester, Kaufmann, Bauer, Frau, Rechtloser, Unehelicher oder nicht Ritterbürtiger ohne Lehnrecht",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Papen, coplude, dorpere, wif unde alle de rechtes daruet eder unechte gheborn sint unde al de nicht ne sin uan ridders art uan uader unde uan elderuader, de solen lenrechtes daruen.",
+          "beleg": "lehnrecht-2 § 1",
+          "begriffe": [
+            "begriff:lehnsfaehigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-2-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 2 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "III",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "101",
         "zeile": 9,
@@ -91,22 +163,89 @@
       },
       "text_ocr": "Swelieh berre doch deser eneme lent göd, uan den hebbet se lenrecht in den göde unde ne erft dat nicht in ere hindere unde daruet seluen der uolghc in enen anderen herren.",
       "text_original": {
-        "text": "Swelieh berre doch deser eneme lent göd, uan den hebbet se lenrecht in den göde unde ne erft dat nicht in ere hindere unde daruet seluen der uolghc in enen anderen herren.",
-        "provenienz": "quelle"
+        "text": "Swelich herre doch deser eneme lent göd, uan den hebbet se lenrecht in den göde unde ne erft dat nicht in ere kindere unde daruet seluen der uolghe in enen anderen herren.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Swelieh",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Swelich",
+          "beleg_druck": "Druckbild Lübben S. 101"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre",
+          "beleg_druck": "Druckbild Lübben S. 101"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hindere",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "kindere",
+          "beleg_druck": "Druckbild Lübben S. 101"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uolghc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uolghe",
+          "beleg_druck": "Druckbild Lübben S. 101"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Verleiht ein Herr dennoch einem von ihnen ein Gut, so haben sie an diesem Gut Lehnrecht gegenüber diesem Herrn; es vererbt sich aber nicht auf ihre Kinder, und sie entbehren selbst der Folge an einen anderen Herrn.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-2-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Verleiht ein Herr dennoch einem von ihnen ein Gut, so haben sie an diesem Gut Lehnrecht gegenüber diesem Herrn; es vererbt sich aber nicht auf ihre Kinder, und sie entbehren selbst der Folge an einen anderen Herrn.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "als Lehnsunfähiger gegenüber dem verleihenden Herrn Lehnrecht haben, aber nicht vererben oder folgen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swelich herre doch deser eneme lent göd, uan den hebbet se lenrecht in den göde unde ne erft dat nicht in ere kindere unde daruet seluen der uolghe in enen anderen herren.",
+          "beleg": "lehnrecht-2 § 2",
+          "begriffe": [
+            "begriff:lehnsfaehigkeit",
+            "begriff:lehnserbrecht",
+            "begriff:lehnsfolge"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-2-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Lnr. 2 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "IIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "101",
         "zeile": 12,
@@ -124,22 +263,109 @@
       },
       "text_ocr": "Van ghetughe mach men se uorlegghcn in lenrechte unde ordel to uindene al de des herschildes daruet. Ir berre auer, uan den se lenrecht hebbet, de mot eren tueb liden unde ordel unde ne mach se uppe nemene mitten.",
       "text_original": {
-        "text": "Van ghetughe mach men se uorlegghcn in lenrechte unde ordel to uindene al de des herschildes daruet. Ir berre auer, uan den se lenrecht hebbet, de mot eren tueb liden unde ordel unde ne mach se uppe nemene mitten.",
-        "provenienz": "quelle"
+        "text": "Van ghetughe mach men se uorlegghen in lenrechte unde ordel to uindene al de des herschildes daruet. Ir herre auer, uan den se lenrecht hebbet, de mot eren tuch liden unde ordel unde ne mach se uppe nemene nutten.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uorlegghcn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uorlegghen",
+          "beleg_druck": "Druckbild Lübben S. 101"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre",
+          "beleg_druck": "Druckbild Lübben S. 101"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tueb",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tuch",
+          "beleg_druck": "Druckbild Lübben S. 101"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mitten.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nutten.",
+          "beleg_druck": "Druckbild Lübben S. 101"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uindene al de",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 101",
+          "hinweis": "„de“ kursiv, fehlt Hs. (Fn. 2); Fn. 3: § 3 fehlt in der Hs., auch in der Quedlinburger (Lübben zählt diesen Abschnitt noch zu § 2)."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Mit Zeugnis kann man sie im Lehnrecht abweisen, und alle, die des Heerschilds entbehren, beim Urteilfinden. Ihr Herr aber, von dem sie Lehnrecht haben, muss ihr Zeugnis und Urteil dulden und kann sie gegen niemanden sonst einsetzen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-2-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Mit Zeugnis kann man sie im Lehnrecht abweisen, und alle, die des Heerschilds entbehren, beim Urteilfinden.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "ohne Heerschild im Lehnrecht zeugen oder urteilen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Van ghetughe mach men se uorlegghen in lenrechte unde ordel to uindene al de des herschildes daruet.",
+          "beleg": "lehnrecht-2 § 3",
+          "begriffe": [
+            "begriff:lehnsfaehigkeit",
+            "begriff:zeugenbeweis",
+            "begriff:lehnsgericht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-2-s3-r2",
+          "typ": "Rechtssatz",
+          "satz": "Ihr Herr aber, von dem sie Lehnrecht haben, muss ihr Zeugnis und Urteil dulden und kann sie gegen niemanden sonst einsetzen.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "Zeugnis und Urteil derer dulden, die von ihm Lehnrecht haben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ir herre auer, uan den se lenrecht hebbet, de mot eren tuch liden unde ordel unde ne mach se uppe nemene nutten.",
+          "beleg": "lehnrecht-2 § 3",
+          "begriffe": [
+            "begriff:lehnsfaehigkeit",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-2-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Lnr. 2 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "V",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "101",
         "zeile": 16,
@@ -157,22 +383,97 @@
       },
       "text_ocr": "Of twe man en göd anspreket ghelike unde tueb dar to bedet, en de to den hereschilde nicht gbeboren ne si unde en ander, de an lenrechte vuleomen si, des tueb sal uore ghan, de in den hereschilde vulcomen is, unde ghenes tuch si uorleghet.",
       "text_original": {
-        "text": "Of twe man en göd anspreket ghelike unde tueb dar to bedet, en de to den hereschilde nicht gbeboren ne si unde en ander, de an lenrechte vuleomen si, des tueb sal uore ghan, de in den hereschilde vulcomen is, unde ghenes tuch si uorleghet.",
-        "provenienz": "quelle"
+        "text": "Of twe man en göd anspreket ghelike unde tuch dar to bedet, en de to den hereschilde nicht gheboren ne si unde en ander, de an lenrechte vulcomen si, des tuch sal uore ghan, de in den hereschilde vulcomen is, unde ghenes tuch si uorleghet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tueb dar",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tuch dar",
+          "beleg_druck": "Druckbild Lübben S. 101"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbeboren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheboren",
+          "beleg_druck": "Druckbild Lübben S. 101"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vuleomen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vulcomen",
+          "beleg_druck": "Druckbild Lübben S. 101"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tueb sal",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tuch sal",
+          "beleg_druck": "Druckbild Lübben S. 101"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "en ander, de",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 101",
+          "hinweis": "„unde en ander, de an lenrechte vulcomen si“ und „tuch“ kursiv, fehlen Hs. (Fn. 2); Fn. 4: Hs. unde"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Sprechen zwei Männer gleichermaßen ein Gut an und bieten dazu Zeugnis an, der eine nicht zum Heerschild geboren, der andere im Lehnrecht vollkommen, so soll das Zeugnis dessen vorgehen, der im Heerschild vollkommen ist, und das des anderen ist abgewiesen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-2-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Sprechen zwei Männer gleichermaßen ein Gut an und bieten dazu Zeugnis an, der eine nicht zum Heerschild geboren, der andere im Lehnrecht vollkommen, so soll das Zeugnis dessen vorgehen, der im Heerschild vollkommen ist, und das des anderen ist abgewiesen.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "als im Heerschild Vollkommener mit seinem Zeugnis vorgehen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Of twe man en göd anspreket ghelike unde tuch dar to bedet, en de to den hereschilde nicht gheboren ne si unde en ander, de an lenrechte vulcomen si, des tuch sal uore ghan, de in den hereschilde vulcomen is, unde ghenes tuch si uorleghet.",
+          "beleg": "lehnrecht-2 § 4",
+          "begriffe": [
+            "begriff:zeugenbeweis",
+            "begriff:heerschild"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-2-s5",
       "typ": "Paragraph",
       "nr": 5,
       "zitierform": "Lnr. 2 § 5",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "101",
         "zeile": 20,
@@ -190,22 +491,106 @@
       },
       "text_ocr": "Swelik man to den hereschilde nicht gbeboren nis, de ne mach nicht weygheren göd to lenende, deme des herescbildes daruet unde ne mach ninen sinen herren uorlegghen, of he an enc uolgben sal, dannoch he des herescbildes nicht ne heuet.",
       "text_original": {
-        "text": "Swelik man to den hereschilde nicht gbeboren nis, de ne mach nicht weygheren göd to lenende, deme des herescbildes daruet unde ne mach ninen sinen herren uorlegghen, of he an enc uolgben sal, dannoch he des herescbildes nicht ne heuet.",
-        "provenienz": "quelle"
+        "text": "Swelik man to den hereschilde nicht gheboren nis, de ne mach nicht weygheren göd to lenende, deme des hereschildes daruet unde ne mach ninen sinen herren uorlegghen, of he an ene uolghen sal, dannoch he des hereschildes nicht ne heuet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbeboren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheboren",
+          "beleg_druck": "Druckbild Lübben S. 101"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "herescbildes daruet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hereschildes daruet",
+          "beleg_druck": "Druckbild Lübben S. 101"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "enc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ene",
+          "beleg_druck": "Druckbild Lübben S. 101"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uolgben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uolghen",
+          "beleg_druck": "Druckbild Lübben S. 101"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "herescbildes nicht",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hereschildes nicht",
+          "beleg_druck": "Druckbild Lübben S. 101"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dannoch he des",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 101",
+          "hinweis": "„n“ kursiv; Fn. 5: Hs. da noch"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer nicht zum Heerschild geboren ist, kann nicht verweigern, ein Gut von einem zu nehmen, der des Heerschilds entbehrt, und kann keinen seiner Herren abweisen, dem er folgen soll, obwohl dieser den Heerschild nicht hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-2-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer nicht zum Heerschild geboren ist, kann nicht verweigern, ein Gut von einem zu nehmen, der des Heerschilds entbehrt, und kann keinen seiner Herren abweisen, dem er folgen soll, obwohl dieser den Heerschild nicht hat.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "ohne Heerschild einen Herrn ohne Heerschild ablehnen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swelik man to den hereschilde nicht gheboren nis, de ne mach nicht weygheren göd to lenende, deme des hereschildes daruet unde ne mach ninen sinen herren uorlegghen, of he an ene uolghen sal, dannoch he des hereschildes nicht ne heuet.",
+          "beleg": "lehnrecht-2 § 5",
+          "begriffe": [
+            "begriff:heerschild",
+            "begriff:lehnsfaehigkeit",
+            "begriff:lehnsfolge"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-2-s6",
       "typ": "Paragraph",
       "nr": 6,
       "zitierform": "Lnr. 2 § 6",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: VIII"
+      },
       "luebben": {
         "seite": "101",
         "zeile": 24,
@@ -224,22 +609,121 @@
       },
       "text_ocr": "Of en man vulcomen an den hereschilde uan papen eder uan wiue eder uan enen, de des herescbildes nicht ne heuet, bclent wirr, deme lene mach he nicht uolghen an enen andren herren; VIII. it ne si, dat en pape eder en wif des rikes göd bi core untfa unde den herescbilt dar af bebbe; dat göd moghen se lenen unde den göde mach men uolghen au enen andren herren.",
       "text_original": {
-        "text": "Of en man vulcomen an den hereschilde uan papen eder uan wiue eder uan enen, de des herescbildes nicht ne heuet, bclent wirr, deme lene mach he nicht uolghen an enen andren herren; VIII. it ne si, dat en pape eder en wif des rikes göd bi core untfa unde den herescbilt dar af bebbe; dat göd moghen se lenen unde den göde mach men uolghen au enen andren herren.",
-        "provenienz": "quelle"
+        "text": "Of en man vulcomen an den hereschilde uan papen eder uan wiue eder uan enen, de des hereschildes nicht ne heuet, belent wirt, deme lene mach he nicht uolghen an enen andren herren; it ne si, dat en pape eder en wif des rikes göd bi core untfa unde den hereschilt dar af hebbe; dat göd moghen se lenen unde den göde mach men uolghen an enen andren herren.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "herescbildes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hereschildes",
+          "beleg_druck": "Druckbild Lübben S. 101"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bclent",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "belent",
+          "beleg_druck": "Druckbild Lübben S. 101"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wirr,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wirt,",
+          "beleg_druck": "Druckbild Lübben S. 101"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "VIII. it",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "it",
+          "beleg_druck": "Druckbild Lübben S. 101"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "herescbilt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hereschilt",
+          "beleg_druck": "Druckbild Lübben S. 101"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bebbe;",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hebbe;",
+          "beleg_druck": "Druckbild Lübben S. 101"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "au",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "an",
+          "beleg_druck": "Druckbild Lübben S. 101"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mach men",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 101",
+          "hinweis": "kursiv, fehlt Hs. (Fn. 2)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wird ein im Heerschild vollkommener Mann von einem Priester, einer Frau oder einem, der den Heerschild nicht hat, belehnt, so kann er diesem Lehen nicht an einen anderen Herrn folgen – es sei denn, ein Priester oder eine Frau empfängt Reichsgut durch Wahl und hat davon den Heerschild; dieses Gut dürfen sie verleihen, und diesem Gut kann man an einen anderen Herrn folgen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-2-s6-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wird ein im Heerschild vollkommener Mann von einem Priester, einer Frau oder einem, der den Heerschild nicht hat, belehnt, so kann er diesem Lehen nicht an einen anderen Herrn folgen – es sei denn, ein Priester oder eine Frau empfängt Reichsgut durch Wahl und hat davon den Heerschild; dieses Gut dürfen sie verleihen, und diesem Gut kann man an einen anderen Herrn folgen.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf_nicht",
+          "handlung": "einem Lehen von Priester, Frau oder Schildlosem an einen anderen Herrn folgen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "Reichsgut, das Priester oder Frau durch Wahl empfangen haben",
+          "wortlaut": "Of en man vulcomen an den hereschilde uan papen eder uan wiue eder uan enen, de des hereschildes nicht ne heuet, belent wirt, deme lene mach he nicht uolghen an enen andren herren; it ne si, dat en pape eder en wif des rikes göd bi core untfa unde den hereschilt dar af hebbe; dat göd moghen se lenen unde den göde mach men uolghen an enen andren herren.",
+          "beleg": "lehnrecht-2 § 6",
+          "begriffe": [
+            "begriff:lehnsfolge",
+            "begriff:heerschild"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-2-s7",
       "typ": "Paragraph",
       "nr": 7,
       "zitierform": "Lnr. 2 § 7",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "IX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "101",
         "zeile": 31,
@@ -258,14 +742,46 @@
       "text_ocr": "Borchlen auer unde kerken unde alle len, dar en man den rike plichtich nis nicht af to denende, dar mach pape lenen unde wif, al ne hebbet se des herescildes nicht, unde den mach men uolghen in enen andren herren.",
       "text_original": {
         "text": "Borchlen auer unde kerken unde alle len, dar en man den rike plichtich nis nicht af to denende, dar mach pape lenen unde wif, al ne hebbet se des herescildes nicht, unde den mach men uolghen in enen andren herren.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "den rike",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 101–102",
+          "hinweis": "Fn. 6 im Druck ohne Text"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Burglehen aber und Kirchenlehen und alle Lehen, von denen man dem Reich keinen Dienst schuldet, dürfen Priester und Frauen verleihen, auch wenn sie den Heerschild nicht haben, und diesen kann man an einen anderen Herrn folgen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-2-s7-r1",
+          "typ": "Rechtssatz",
+          "satz": "Burglehen aber und Kirchenlehen und alle Lehen, von denen man dem Reich keinen Dienst schuldet, dürfen Priester und Frauen verleihen, auch wenn sie den Heerschild nicht haben, und diesen kann man an einen anderen Herrn folgen.",
+          "adressat": "rolle:priester",
+          "modalitaet": "darf",
+          "handlung": "ebenso wie Frauen Burglehen, Kirchen und dienstfreie Lehen verleihen, mit Folge",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Borchlen auer unde kerken unde alle len, dar en man den rike plichtich nis nicht af to denende, dar mach pape lenen unde wif, al ne hebbet se des herescildes nicht, unde den mach men uolghen in enen andren herren.",
+          "beleg": "lehnrecht-2 § 7",
+          "begriffe": [
+            "begriff:burglehen",
+            "begriff:lehnsfolge",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-35",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 35,
   "zitierform": "Lnr. 35",
@@ -17,21 +17,42 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:belehnung",
+      "begriff:lehnsgewere",
+      "begriff:zeugenbeweis",
+      "begriff:mutung",
+      "begriff:lehnsfrist"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:vater",
+      "rolle:kind",
+      "rolle:lehnsherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-5",
+      "art": "inhaltlich",
+      "grund": "Gedinge",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-35-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 35 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "III",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "117",
         "zeile": 27,
@@ -49,22 +70,116 @@
       },
       "text_ocr": "Lent de herre kinderen eres uader göd bi des uader liue, unde it de uader al ene in sinen weren heuet bet an sinen dot, na des uader dode komen de kindere to deme herren unde bidden, dat he bekenne eme sodanes gödes, alse he eme ghelent heuet. Deses solen se gheren binnen ir iartale. Ne bekant en de herre nicht des gödes, so beden se it mit ghetughe to behaldene. Den tuch mach de herre wol uorlegghen, so se der ghewere daruet, se ne moghen de lenmghe tughen na ghedinghes rechte. So is den kinderen gut, dat se uolgben ires uader gode manschap to bedene deme herren, wante se ne moghen ane ghewere nin len daran bereden, is ne bekenne eme de berre.",
       "text_original": {
-        "text": "Lent de herre kinderen eres uader göd bi des uader liue, unde it de uader al ene in sinen weren heuet bet an sinen dot, na des uader dode komen de kindere to deme herren unde bidden, dat he bekenne eme sodanes gödes, alse he eme ghelent heuet. Deses solen se gheren binnen ir iartale. Ne bekant en de herre nicht des gödes, so beden se it mit ghetughe to behaldene. Den tuch mach de herre wol uorlegghen, so se der ghewere daruet, se ne moghen de lenmghe tughen na ghedinghes rechte. So is den kinderen gut, dat se uolgben ires uader gode manschap to bedene deme herren, wante se ne moghen ane ghewere nin len daran bereden, is ne bekenne eme de berre.",
-        "provenienz": "quelle"
+        "text": "Lent de herre kinderen eres uader göd bi des uader liue, unde it de uader al ene in sinen weren heuet bet an sinen dot, na des uader dode komen de kindere to deme herren unde bidden, dat he bekenne eme sodanes gödes, alse he eme ghelent heuet. Deses solen se gheren binnen ir iartale. Ne bekant en de herre nicht des gödes, so beden se it mit ghetughe to behaldene. Den tuch mach de herre wol uorlegghen, so se der ghewere daruet, se ne moghen de leninghe tughen na ghedinghes rechte. So is den kinderen güt, dat se uolghen ires uader gode manschap to bedene deme herren, wante se ne moghen ane ghewere nin len daran bereden, is ne bekenne eme de herre.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lenmghe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "leninghe",
+          "beleg_druck": "Druckbild Lübben S. 117–118"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gut,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "güt,",
+          "beleg_druck": "Druckbild Lübben S. 117–118"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uolgben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uolghen",
+          "beleg_druck": "Druckbild Lübben S. 117–118"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre.",
+          "beleg_druck": "Druckbild Lübben S. 117–118"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tughen",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 117–118",
+          "hinweis": "„de leninghe tughen“: „in“ kursiv; Fn. 4: Hs. lenghe"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Verleiht der Herr den Kindern das Gut ihres Vaters zu dessen Lebzeiten, und hat der Vater es allein bis zu seinem Tod in seiner Gewere, so sollen die Kinder nach dem Tod des Vaters zum Herrn kommen und bitten, dass er ihnen solches Gut anerkenne, wie er es ihnen verliehen hat. Das sollen sie binnen ihrer Jahresfrist begehren. Erkennt ihnen der Herr das Gut nicht an, so bieten sie an, es mit Zeugnis zu behaupten. Dieses Zeugnis kann der Herr leicht abweisen, da sie der Gewere entbehren, es sei denn, sie bezeugen die Belehnung nach Gedingerecht. Darum ist es für die Kinder gut, dass sie für das Gut ihres Vaters dem Herrn Mannschaft anbieten, denn ohne Gewere können sie daran kein Lehen beweisen, wenn der Herr es ihnen nicht anerkennt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-35-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Verleiht der Herr den Kindern das Gut ihres Vaters zu dessen Lebzeiten, und hat der Vater es allein bis zu seinem Tod in seiner Gewere, so sollen die Kinder nach dem Tod des Vaters zum Herrn kommen und bitten, dass er ihnen solches Gut anerkenne, wie er es ihnen verliehen hat. Das sollen sie binnen ihrer Jahresfrist begehren.",
+          "adressat": "rolle:kind",
+          "modalitaet": "muss",
+          "handlung": "nach des Vaters Tod binnen der Jahresfrist Anerkennung der Belehnung vom Herrn begehren",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": "wenn der Vater das Gut allein in Gewere hatte",
+          "ausnahme": null,
+          "wortlaut": "Lent de herre kinderen eres uader göd bi des uader liue, unde it de uader al ene in sinen weren heuet bet an sinen dot, na des uader dode komen de kindere to deme herren unde bidden, dat he bekenne eme sodanes gödes, alse he eme ghelent heuet. Deses solen se gheren binnen ir iartale.",
+          "beleg": "lehnrecht-35 § 1",
+          "begriffe": [
+            "begriff:belehnung",
+            "begriff:lehnsfrist"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-35-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Erkennt ihnen der Herr das Gut nicht an, so bieten sie an, es mit Zeugnis zu behaupten. Dieses Zeugnis kann der Herr leicht abweisen, da sie der Gewere entbehren, es sei denn, sie bezeugen die Belehnung nach Gedingerecht.",
+          "adressat": "rolle:kind",
+          "modalitaet": "muss",
+          "handlung": "ohne Gewere die Belehnung nach Gedingerecht bezeugen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ne bekant en de herre nicht des gödes, so beden se it mit ghetughe to behaldene. Den tuch mach de herre wol uorlegghen, so se der ghewere daruet, se ne moghen de leninghe tughen na ghedinghes rechte.",
+          "beleg": "lehnrecht-35 § 1",
+          "begriffe": [
+            "begriff:zeugenbeweis",
+            "begriff:gedinge"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-35-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 35 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "IIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "118",
         "zeile": 2,
@@ -82,15 +197,95 @@
       },
       "text_ocr": "Swar auer de uader unde de kindere ene mene unde like were hebbet an deme göde, de kindere bell aide t na des nader dode dat göd, of se irtuglict de leninghe in der iartale keglien den berre n.",
       "text_original": {
-        "text": "Swar auer de uader unde de kindere ene mene unde like were hebbet an deme göde, de kindere bell aide t na des nader dode dat göd, of se irtuglict de leninghe in der iartale keglien den berre n.",
-        "provenienz": "quelle"
+        "text": "Swar auer de uader unde de kindere ene mene unde like were hebbet an deme göde, de kindere behaldet na des uader dode dat göd, of se irtughet de leninghe in der iartale keghen den herren.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bell aide t",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "behaldet",
+          "beleg_druck": "Druckbild Lübben S. 118"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nader",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uader",
+          "beleg_druck": "Druckbild Lübben S. 118"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "irtuglict",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "irtughet",
+          "beleg_druck": "Druckbild Lübben S. 118"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "keglien",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "keghen",
+          "beleg_druck": "Druckbild Lübben S. 118"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre n.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herren.",
+          "beleg_druck": "Druckbild Lübben S. 118"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "de leninghe in",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 118",
+          "hinweis": "„in“ kursiv; Fn. 1: Hs. lenghe"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wo aber Vater und Kinder eine gemeinsame und gleiche Gewere an dem Gut haben, behalten die Kinder nach dem Tod des Vaters das Gut, wenn sie die Belehnung in der Jahresfrist gegen den Herrn bezeugen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-35-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wo aber Vater und Kinder eine gemeinsame und gleiche Gewere an dem Gut haben, behalten die Kinder nach dem Tod des Vaters das Gut, wenn sie die Belehnung in der Jahresfrist gegen den Herrn bezeugen.",
+          "adressat": "rolle:kind",
+          "modalitaet": "darf",
+          "handlung": "bei gleicher Gewere mit dem Vater das Gut behalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn es die Belehnung in der Jahresfrist bezeugt",
+          "ausnahme": null,
+          "wortlaut": "Swar auer de uader unde de kindere ene mene unde like were hebbet an deme göde, de kindere behaldet na des uader dode dat göd, of se irtughet de leninghe in der iartale keghen den herren.",
+          "beleg": "lehnrecht-35 § 2",
+          "begriffe": [
+            "begriff:lehnsgewere",
+            "begriff:belehnung",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

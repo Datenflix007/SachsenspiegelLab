@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-53",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 53,
   "zitierform": "Lnr. 53",
@@ -17,21 +17,39 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:lehnsgewere",
+      "begriff:belehnung",
+      "begriff:gewaehrschaft"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsherr",
+      "rolle:lehnsmann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-13",
+      "art": "inhaltlich",
+      "grund": "Lehnsgewere",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-53-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 53 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXIII"
+      },
       "luebben": {
         "seite": "123",
         "zeile": 19,
@@ -49,15 +67,121 @@
       },
       "text_ocr": "Lent de herre sines mannes god enen andren imdc of hes sin were is mit uinghere unde mit tunghen, dor dat ne sal de ghcne der ersten lcnesghen were nicht daruen, de herre ne moghe dat tnghen, dat he eme de were mit lenrechte uordelt unde ghebroken hebbc. De herre ne mach nemene göd lcncn unde ene des gheweren, he ne hebbet suluen in gheweren.",
       "text_original": {
-        "text": "Lent de herre sines mannes god enen andren imdc of hes sin were is mit uinghere unde mit tunghen, dor dat ne sal de ghcne der ersten lcnesghen were nicht daruen, de herre ne moghe dat tnghen, dat he eme de were mit lenrechte uordelt unde ghebroken hebbc. De herre ne mach nemene göd lcncn unde ene des gheweren, he ne hebbet suluen in gheweren.",
-        "provenienz": "quelle"
+        "text": "Lent de herre sines mannes god enen andren unde of hes sin were is mit uinghere unde mit tunghen, dor dat ne sal de ghene der ersten lenesghen were nicht daruen, de herre ne moghe dat tughen, dat he eme de were mit lenrechte uordelt unde ghebroken hebbe. De herre ne mach nemene göd lenen unde ene des gheweren, he ne hebbet suluen in gheweren.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "imdc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 123"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghcne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghene",
+          "beleg_druck": "Druckbild Lübben S. 123"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lcnesghen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lenesghen",
+          "beleg_druck": "Druckbild Lübben S. 123"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tnghen,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tughen,",
+          "beleg_druck": "Druckbild Lübben S. 123"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hebbc.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hebbe.",
+          "beleg_druck": "Druckbild Lübben S. 123"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lcncn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lenen",
+          "beleg_druck": "Druckbild Lübben S. 123"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ersten",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 123",
+          "hinweis": "„ersten lenesghen were“: Fn. 5: lenes ghewere?"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Verleiht der Herr das Gut seines Mannes einem anderen und gelobt er ihm mit Finger und Zunge, sein Gewährsmann zu sein, so soll der erste darum der ersten Lehnsgewere nicht entbehren, es sei denn, der Herr kann bezeugen, dass er ihm die Gewere nach Lehnrecht abgesprochen und gebrochen hat. Der Herr kann niemandem Gut verleihen und ihm dafür Gewähr leisten, wenn er es nicht selbst in Gewere hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-53-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Verleiht der Herr das Gut seines Mannes einem anderen und gelobt er ihm mit Finger und Zunge, sein Gewährsmann zu sein, so soll der erste darum der ersten Lehnsgewere nicht entbehren, es sei denn, der Herr kann bezeugen, dass er ihm die Gewere nach Lehnrecht abgesprochen und gebrochen hat.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "durch Weiterverleihung die erste Lehnsgewere nicht verlieren",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": "wenn der Herr bezeugt, dass sie ihm abgesprochen ist",
+          "wortlaut": "Lent de herre sines mannes god enen andren unde of hes sin were is mit uinghere unde mit tunghen, dor dat ne sal de ghene der ersten lenesghen were nicht daruen, de herre ne moghe dat tughen, dat he eme de were mit lenrechte uordelt unde ghebroken hebbe.",
+          "beleg": "lehnrecht-53 § 1",
+          "begriffe": [
+            "begriff:lehnsgewere",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-53-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Der Herr kann niemandem Gut verleihen und ihm dafür Gewähr leisten, wenn er es nicht selbst in Gewere hat.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf_nicht",
+          "handlung": "Gut verleihen und gewähren, das er nicht in Gewere hat",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De herre ne mach nemene göd lenen unde ene des gheweren, he ne hebbet suluen in gheweren.",
+          "beleg": "lehnrecht-53 § 1",
+          "begriffe": [
+            "begriff:belehnung",
+            "begriff:gewaehrschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

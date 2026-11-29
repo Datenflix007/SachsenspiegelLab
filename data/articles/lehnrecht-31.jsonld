@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-31",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 31,
   "zitierform": "Lnr. 31",
@@ -17,21 +17,42 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:leibzucht",
+      "begriff:gedinge",
+      "begriff:muendigkeit",
+      "begriff:zeugenbeweis"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:ehemann",
+      "rolle:ehefrau",
+      "rolle:sohn",
+      "rolle:lehnsherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-21",
+      "art": "inhaltlich",
+      "grund": "Leibzucht",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-31-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 31 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "116",
         "zeile": 21,
@@ -49,15 +70,82 @@
       },
       "text_ocr": "Diu ghet en man sime wiue göd mit der sonen gheloue, de to iren iaren comen sin, dat ne can noch de herre noch de kindere breken, ofte se es tuch heuet. Louet it auer de kindere binnen eren iaren, dat moghen se breken unde nicht de herre.",
       "text_original": {
-        "text": "Diu ghet en man sime wiue göd mit der sonen gheloue, de to iren iaren comen sin, dat ne can noch de herre noch de kindere breken, ofte se es tuch heuet. Louet it auer de kindere binnen eren iaren, dat moghen se breken unde nicht de herre.",
-        "provenienz": "quelle"
+        "text": "Dinghet en man sime wiue göd mit der sonen gheloue, de to iren iaren comen sin, dat ne can noch de herre noch de kindere breken, ofte se es tuch heuet. Louet it auer de kindere binnen eren iaren, dat moghen se breken unde nicht de herre.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Diu ghet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Dinghet",
+          "beleg_druck": "Druckbild Lübben S. 116"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nicht de herre",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 116",
+          "hinweis": "Fn. 4: § 2 fehlt in der Hs., wie in vielen andern."
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Gibt ein Mann seiner Frau Gut mit Zustimmung seiner Söhne, die mündig sind, so können weder der Herr noch die Kinder das brechen, wenn sie dafür Zeugnis hat. Stimmen die Kinder aber in ihrer Unmündigkeit zu, so können sie es brechen, nicht aber der Herr.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-31-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Gibt ein Mann seiner Frau Gut mit Zustimmung seiner Söhne, die mündig sind, so können weder der Herr noch die Kinder das brechen, wenn sie dafür Zeugnis hat.",
+          "adressat": "rolle:ehefrau",
+          "modalitaet": "darf",
+          "handlung": "mit Zustimmung mündiger Söhne gegebenes Gut gegen Herrn und Kinder behalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Dinghet en man sime wiue göd mit der sonen gheloue, de to iren iaren comen sin, dat ne can noch de herre noch de kindere breken, ofte se es tuch heuet.",
+          "beleg": "lehnrecht-31 § 1",
+          "begriffe": [
+            "begriff:leibzucht",
+            "begriff:gedinge",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-31-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Stimmen die Kinder aber in ihrer Unmündigkeit zu, so können sie es brechen, nicht aber der Herr.",
+          "adressat": "rolle:kind",
+          "modalitaet": "darf",
+          "handlung": "eine unmündig erteilte Zustimmung brechen, der Herr nicht",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Louet it auer de kindere binnen eren iaren, dat moghen se breken unde nicht de herre.",
+          "beleg": "lehnrecht-31 § 1",
+          "begriffe": [
+            "begriff:leibzucht",
+            "begriff:muendigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

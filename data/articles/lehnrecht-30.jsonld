@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-30",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 30,
   "zitierform": "Lnr. 30",
@@ -17,21 +17,37 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:auflassung",
+      "begriff:lehnsgewere"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsmann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-16",
+      "art": "inhaltlich",
+      "grund": "Rückerwerb",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-30-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 30 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "116",
         "zeile": 18,
@@ -50,14 +66,45 @@
       "text_ocr": "Swe sime herren eder sime kinde eder iemene, de des wardene is, sin len uernen wil, of het lent eder let, nicht ne scadet it gheneme, of het wedernimpt unde in ghewere behalt bet an sinen dot.",
       "text_original": {
         "text": "Swe sime herren eder sime kinde eder iemene, de des wardene is, sin len uernen wil, of het lent eder let, nicht ne scadet it gheneme, of het wedernimpt unde in ghewere behalt bet an sinen dot.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bet an sinen dot",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 116",
+          "hinweis": "Fn. 3: Der § „Men ne mach oc ninen manne sin len nemen darmede, ofte he blint is eder ofte he ieneghes ledes daruet, noch umme ninerhande suke“ fehlt Hs."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer seinem Herrn oder dessen Kind oder jemandem, der darauf wartet, sein Lehen entziehen will, indem er es weiterverleiht oder auflässt, der schadet damit niemandem, wenn er es zurücknimmt und es bis zu seinem Tod in Gewere behält.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-30-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer seinem Herrn oder dessen Kind oder jemandem, der darauf wartet, sein Lehen entziehen will, indem er es weiterverleiht oder auflässt, der schadet damit niemandem, wenn er es zurücknimmt und es bis zu seinem Tod in Gewere behält.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "durch Auflassung oder Verleihung niemandem schaden, wenn er das Lehen zurücknimmt und bis zum Tod behält",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe sime herren eder sime kinde eder iemene, de des wardene is, sin len uernen wil, of het lent eder let, nicht ne scadet it gheneme, of het wedernimpt unde in ghewere behalt bet an sinen dot.",
+          "beleg": "lehnrecht-30 § 1",
+          "begriffe": [
+            "begriff:auflassung",
+            "begriff:lehnsgewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

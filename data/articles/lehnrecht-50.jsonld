@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-50",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 50,
   "zitierform": "Lnr. 50",
@@ -17,21 +17,40 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:lehnsfrist",
+      "begriff:mutung",
+      "begriff:verschweigung"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsherr",
+      "rolle:lehnsmann",
+      "rolle:kind"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-25",
+      "art": "inhaltlich",
+      "grund": "Jahresfristen",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-50-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 50 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XV, XVI"
+      },
       "luebben": {
         "seite": "122",
         "zeile": 23,
@@ -50,15 +69,211 @@
       },
       "text_ocr": "Varet de berre ut den laude binnen des mannes iartale, dat be sin god untfan sal, dat ne scadet deme manne niebt to sime reebte. Wan auer de berre weder cumpt, so gat des mannes iartale an. Sud auer de man den berren binnen der iartale to boue eder to buse eder to degbedingben, na des de herre wedercomen is, unde untfeyt he sin god uan eme nicht, he uorsumet sie an sime gö*de. Varet oc de man ut deine lande binnen siner iartale, be ne lenet de iartale dar mede nicht",
       "text_original": {
-        "text": "Varet de berre ut den laude binnen des mannes iartale, dat be sin god untfan sal, dat ne scadet deme manne niebt to sime reebte. Wan auer de berre weder cumpt, so gat des mannes iartale an. Sud auer de man den berren binnen der iartale to boue eder to buse eder to degbedingben, na des de herre wedercomen is, unde untfeyt he sin god uan eme nicht, he uorsumet sie an sime gö*de. Varet oc de man ut deine lande binnen siner iartale, be ne lenet de iartale dar mede nicht",
-        "provenienz": "quelle"
+        "text": "Varet de herre ut den lande binnen des mannes iartale, dat he sin god untfan sal, dat ne scadet deme manne nicht to sime rechte. Wan auer de herre weder cumpt, so gat des mannes iartale an. Sud auer de man den herren binnen der iartale to houe eder to huse eder to deghedinghen, na des de herre wedercomen is, unde untfeyt he sin god uan eme nicht, he uorsumet sic an sime göde. Varet oc de man ut deme lande binnen siner iartale, he ne lenet de iartale dar mede nicht.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre ut",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre ut",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "laude",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lande",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be sin",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he sin",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "niebt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nicht",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "reebte.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "rechte.",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre weder",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre weder",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herren",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "boue",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "houe",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "buse",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "huse",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "degbedingben,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deghedinghen,",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gö*de.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göde.",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deme",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be ne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he ne",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mede nicht",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mede nicht.",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "na des de herre",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 122",
+          "hinweis": "„de herre“ kursiv, fehlt Hs. (Fn. 1); Fn. 3: Hs. heuet"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Fährt der Herr binnen der Jahresfrist des Mannes, in der dieser sein Gut empfangen soll, außer Landes, so schadet das dem Mann an seinem Recht nicht. Wenn aber der Herr zurückkommt, beginnt die Jahresfrist des Mannes. Sieht aber der Mann den Herrn innerhalb der Frist, nachdem dieser zurückgekommen ist, bei Hof, im Haus oder vor Gericht und empfängt sein Gut nicht von ihm, so versäumt er sich an seinem Gut. Fährt auch der Mann binnen seiner Jahresfrist außer Landes, so verlängert er damit seine Frist nicht.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-50-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Fährt der Herr binnen der Jahresfrist des Mannes, in der dieser sein Gut empfangen soll, außer Landes, so schadet das dem Mann an seinem Recht nicht. Wenn aber der Herr zurückkommt, beginnt die Jahresfrist des Mannes.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "durch Abwesenheit des Herrn außer Landes keine Frist verlieren",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Varet de herre ut den lande binnen des mannes iartale, dat he sin god untfan sal, dat ne scadet deme manne nicht to sime rechte. Wan auer de herre weder cumpt, so gat des mannes iartale an.",
+          "beleg": "lehnrecht-50 § 1",
+          "begriffe": [
+            "begriff:lehnsfrist",
+            "begriff:mutung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-50-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Sieht aber der Mann den Herrn innerhalb der Frist, nachdem dieser zurückgekommen ist, bei Hof, im Haus oder vor Gericht und empfängt sein Gut nicht von ihm, so versäumt er sich an seinem Gut.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "sich versäumen, wenn er den zurückgekehrten Herrn sieht und nicht empfängt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sud auer de man den herren binnen der iartale to houe eder to huse eder to deghedinghen, na des de herre wedercomen is, unde untfeyt he sin god uan eme nicht, he uorsumet sic an sime göde.",
+          "beleg": "lehnrecht-50 § 1",
+          "begriffe": [
+            "begriff:verschweigung",
+            "begriff:mutung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-50-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Fährt auch der Mann binnen seiner Jahresfrist außer Landes, so verlängert er damit seine Frist nicht.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "durch eigene Abwesenheit die Frist nicht verlängern",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Varet oc de man ut deme lande binnen siner iartale, he ne lenet de iartale dar mede nicht.",
+          "beleg": "lehnrecht-50 § 1",
+          "begriffe": [
+            "begriff:lehnsfrist"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-50-s2",
@@ -83,22 +298,82 @@
       },
       "text_ocr": "Also alse de man sine iartale lenet, of be sines godes sinnet unde des eme de berre weygberet mit unrechte, also cort si eine de berre, of be eme dat god but.",
       "text_original": {
-        "text": "Also alse de man sine iartale lenet, of be sines godes sinnet unde des eme de berre weygberet mit unrechte, also cort si eine de berre, of be eme dat god but.",
-        "provenienz": "quelle"
+        "text": "Also alse de man sine iartale lenet, of be sines godes sinnet unde des eme de herre weygheret mit unrechte, also cort si eme de herre, of be eme dat god but.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre weygberet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre weygheret",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre,",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "iartale lenet",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 122",
+          "hinweis": "Fn. 4: Hs. lent"
+        }
+      ],
       "uebersetzung_frei": {
-        "text": "So wie der Mann seine Jahresfrist verlängert, wenn er sein Gut mutet und der Herr es ihm zu Unrecht verweigert, so wird die Frist des Herrn verkürzt, wenn er ihm das Gut anbietet.",
-        "provenienz": "ki-entwurf"
+        "text": "So wie der Mann seine Jahresfrist verlängert, wenn er sein Gut mutet und der Herr es ihm zu Unrecht verweigert, so verkürzt sie ihm der Herr, wenn er ihm das Gut anbietet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "„also cort si eme de herre“: der Herr verkürzt sie (die Jahresfrist) dem Mann; so zu verstehen."
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-50-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "So wie der Mann seine Jahresfrist verlängert, wenn er sein Gut mutet und der Herr es ihm zu Unrecht verweigert, so verkürzt sie ihm der Herr, wenn er ihm das Gut anbietet.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "durch Mutung die Frist verlängern; der Herr verkürzt sie durch Anbieten",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Also alse de man sine iartale lenet, of be sines godes sinnet unde des eme de herre weygheret mit unrechte, also cort si eme de herre, of be eme dat god but.",
+          "beleg": "lehnrecht-50 § 2",
+          "begriffe": [
+            "begriff:lehnsfrist",
+            "begriff:mutung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-50-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Lnr. 50 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "122",
         "zeile": 34,
@@ -116,22 +391,122 @@
       },
       "text_ocr": "Hut sie de berre eder beslut be sie up ener horch, dat de man to eme nicht comen ne moghe, dat ne scadet deme manne nicht to sime rechte, of hes tuch 'heuet, dat he sinen herren sochte to boue unde to huse, dar sin invart unde utfart si, unde manscap bode umine sin göd, eder it uttoghe na rechte.",
       "text_original": {
-        "text": "Hut sie de berre eder beslut be sie up ener horch, dat de man to eme nicht comen ne moghe, dat ne scadet deme manne nicht to sime rechte, of hes tuch 'heuet, dat he sinen herren sochte to boue unde to huse, dar sin invart unde utfart si, unde manscap bode umine sin göd, eder it uttoghe na rechte.",
-        "provenienz": "quelle"
+        "text": "Hut sic de herre eder beslut he sic up ener borch, dat de man to eme nicht comen ne moghe, dat ne scadet deme manne nicht to sime rechte, of hes tuch heuet, dat he sinen herren sochte to houe unde to huse, dar sin invart unde utfart si, unde manscap bode umme sin göd, eder it uttoghe na rechte.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie de",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic de",
+          "beleg_druck": "Druckbild Lübben S. 122–123"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre",
+          "beleg_druck": "Druckbild Lübben S. 122–123"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be sie up",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he sic up",
+          "beleg_druck": "Druckbild Lübben S. 122–123"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "horch,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borch,",
+          "beleg_druck": "Druckbild Lübben S. 122–123"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "'heuet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "heuet,",
+          "beleg_druck": "Druckbild Lübben S. 122–123"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "boue",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "houe",
+          "beleg_druck": "Druckbild Lübben S. 122–123"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "umine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "umme",
+          "beleg_druck": "Druckbild Lübben S. 122–123"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dat he sinen",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 122–123",
+          "hinweis": "„he sinen“ kursiv, fehlt Hs. (S. 123 Fn. 1)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Verbirgt sich der Herr oder schließt er sich auf einer Burg ein, so dass der Mann nicht zu ihm kommen kann, so schadet das dem Mann an seinem Recht nicht, wenn er Zeugnis hat, dass er seinen Herrn bei Hof und Haus aufsuchte, wo dessen Ein- und Ausfahrt ist, und Mannschaft für sein Gut anbot oder es nach Recht herauszog.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-50-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Verbirgt sich der Herr oder schließt er sich auf einer Burg ein, so dass der Mann nicht zu ihm kommen kann, so schadet das dem Mann an seinem Recht nicht, wenn er Zeugnis hat, dass er seinen Herrn bei Hof und Haus aufsuchte, wo dessen Ein- und Ausfahrt ist, und Mannschaft für sein Gut anbot oder es nach Recht herauszog.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "nicht geschädigt, wenn sich der Herr verbirgt und er ihn mit Zeugen an Hof und Haus gesucht hat",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Hut sic de herre eder beslut he sic up ener borch, dat de man to eme nicht comen ne moghe, dat ne scadet deme manne nicht to sime rechte, of hes tuch heuet, dat he sinen herren sochte to houe unde to huse, dar sin invart unde utfart si, unde manscap bode umme sin göd, eder it uttoghe na rechte.",
+          "beleg": "lehnrecht-50 § 3",
+          "begriffe": [
+            "begriff:mutung",
+            "begriff:lehnsfrist",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-50-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Lnr. 50 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XIX"
+      },
       "luebben": {
         "seite": "123",
         "zeile": 4,
@@ -149,15 +524,93 @@
       },
       "text_ocr": "Steift en man ouer mere eder andersvvar, wanne sine kindere erst sinen dot irescket, dar gad an ire iartale ire göd to untfande. Sterft auer enes marines herre unweteliken deine manne, swanne se sinen dot erst ireschet, dar gad an ere iartale ere got to untfande.",
       "text_original": {
-        "text": "Steift en man ouer mere eder andersvvar, wanne sine kindere erst sinen dot irescket, dar gad an ire iartale ire göd to untfande. Sterft auer enes marines herre unweteliken deine manne, swanne se sinen dot erst ireschet, dar gad an ere iartale ere got to untfande.",
-        "provenienz": "quelle"
+        "text": "Sterft en man ouer mere eder anderswar, wanne sine kindere erst sinen dot ireschet, dar gad an ire iartale ire göd to untfande. Sterft auer enes mannes herre unweteliken deme manne, swanne se sinen dot erst ireschet, dar gad an ere iartale ere got to untfande.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Steift",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Sterft",
+          "beleg_druck": "Druckbild Lübben S. 123"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "andersvvar,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "anderswar,",
+          "beleg_druck": "Druckbild Lübben S. 123"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "irescket,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ireschet,",
+          "beleg_druck": "Druckbild Lübben S. 123"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "marines",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mannes",
+          "beleg_druck": "Druckbild Lübben S. 123"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deme",
+          "beleg_druck": "Druckbild Lübben S. 123"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Sterft auer",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 123",
+          "hinweis": "„Sterft auer enes mannes … untfande“ kursiv: fehlt im Text; es steht aber unten die Bemerkung: sterft auer deest. In der Tafel stehen die Anfangsworte (Fn. 2)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Stirbt ein Mann übers Meer oder anderswo, so beginnt die Jahresfrist seiner Kinder, ihr Gut zu empfangen, sobald sie zuerst von seinem Tod erfahren. Stirbt aber der Herr eines Mannes ohne dessen Wissen, so beginnt die Jahresfrist der Mannen, ihr Gut zu empfangen, sobald sie zuerst von seinem Tod erfahren.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-50-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Stirbt ein Mann übers Meer oder anderswo, so beginnt die Jahresfrist seiner Kinder, ihr Gut zu empfangen, sobald sie zuerst von seinem Tod erfahren. Stirbt aber der Herr eines Mannes ohne dessen Wissen, so beginnt die Jahresfrist der Mannen, ihr Gut zu empfangen, sobald sie zuerst von seinem Tod erfahren.",
+          "adressat": "rolle:kind",
+          "modalitaet": "ist",
+          "handlung": "die Frist beginnt mit der Kenntnis vom Tod des Vaters, ebenso für den Mann beim Tod des Herrn",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sterft en man ouer mere eder anderswar, wanne sine kindere erst sinen dot ireschet, dar gad an ire iartale ire göd to untfande. Sterft auer enes mannes herre unweteliken deme manne, swanne se sinen dot erst ireschet, dar gad an ere iartale ere got to untfande.",
+          "beleg": "lehnrecht-50 § 4",
+          "begriffe": [
+            "begriff:lehnsfrist"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

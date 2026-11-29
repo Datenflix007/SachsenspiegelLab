@@ -276,7 +276,7 @@
     SELECT DISTINCT ?artikel WHERE {
       ?rs ssp:adressat rolle:koenig ; ssp:betrifftBegriff begriff:heerschild ; ssp:belegtIn/ssp:teilVon ?artikel .
     }
-  erwartet: [lr-i-3]
+  erwartet: [lehnrecht-1, lehnrecht-69, lr-i-3]
   kern: [König]
   im_pilot: true
 
@@ -314,7 +314,7 @@
       ?rs ssp:adressat ?a ; ssp:belegtIn/ssp:teilVon ?artikel .
       ?a skos:broader* rolle:frau .
     }
-  erwartet: [lr-i-11, lr-i-17, lr-i-20, lr-i-21, lr-i-22, lr-i-24, lr-i-25, lr-i-27, lr-i-31, lr-i-32, lr-i-33, lr-i-41, lr-i-45, lr-i-46, lr-i-47, lr-i-5, lr-i-51, lr-i-52, lr-ii-21, lr-ii-23, lr-ii-63, lr-ii-64, lr-iii-3, lr-iii-38, lr-iii-45, lr-iii-74, lr-iii-75, lr-iii-76]  # wächst mit jeder vertieften Tranche
+  erwartet: [lehnrecht-31, lehnrecht-34, lehnrecht-56, lehnrecht-75, lr-i-11, lr-i-17, lr-i-20, lr-i-21, lr-i-22, lr-i-24, lr-i-25, lr-i-27, lr-i-31, lr-i-32, lr-i-33, lr-i-41, lr-i-45, lr-i-46, lr-i-47, lr-i-5, lr-i-51, lr-i-52, lr-ii-21, lr-ii-23, lr-ii-63, lr-ii-64, lr-iii-3, lr-iii-38, lr-iii-45, lr-iii-74, lr-iii-75, lr-iii-76]  # wächst mit jeder vertieften Tranche
   kern: [Vormund]
   im_pilot: true
 
@@ -758,7 +758,7 @@
     SELECT DISTINCT ?artikel WHERE {
       ?rs ssp:betrifftBegriff begriff:urteilsschelte ; ssp:betrifftRolle rolle:koenig ; ssp:belegtIn/ssp:teilVon ?artikel .
     }
-  erwartet: [lr-ii-12]
+  erwartet: [lehnrecht-69, lr-ii-12]
   kern: [König]
   im_pilot: true
 
@@ -866,7 +866,7 @@
   kategorie: pflicht
   sparql: |
     SELECT DISTINCT ?artikel WHERE {
-      ?rs ssp:betrifftBegriff begriff:nachbarrecht ; ssp:modalitaet ssp:muss ; ssp:belegtIn/ssp:teilVon ?artikel .
+      ?rs ssp:betrifftBegriff begriff:nachbarrecht ; ssp:modalitaet ssp:muss ; ssp:adressat rolle:person ; ssp:belegtIn/ssp:teilVon ?artikel .
     }
   erwartet: [lr-ii-49, lr-ii-50, lr-ii-51]
   kern: [drei Fuß]
@@ -1099,7 +1099,7 @@
     SELECT DISTINCT ?artikel WHERE {
       ?rs ssp:betrifftBegriff begriff:befestigung ; ssp:modalitaet ssp:darf_nicht ; ssp:belegtIn/ssp:teilVon ?artikel .
     }
-  erwartet: [lr-iii-66]
+  erwartet: [lehnrecht-72, lr-iii-66]
   kern: [Richter]
   im_pilot: true
 
@@ -1167,4 +1167,147 @@
     }
   erwartet: [lr-iii-91]
   kern: [Bewilligung]
+  im_pilot: true
+
+- id: cq-102
+  frage: "Wer hat kein Lehnrecht?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:lehnsfaehigkeit ; ssp:modalitaet ssp:ist ; ssp:adressat rolle:person ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lehnrecht-2]
+  kern: [Priester, Frauen]
+  im_pilot: true
+
+- id: cq-103
+  frage: "Wie lange muss ein Lehnsmann dem Reich auf eigene Kosten dienen?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:reichsdienst ; ssp:adressat rolle:lehnsmann ; ssp:modalitaet ssp:muss ; ssp:belegtIn/ssp:teilVon ?artikel ; ssp:handlung ?h . FILTER(CONTAINS(STR(?h), "Wochen"))
+    }
+  erwartet: [lehnrecht-4]
+  kern: [sechs Wochen]
+  im_pilot: true
+
+- id: cq-104
+  frage: "Was ist ein Gedinge im Lehnrecht?"
+  kategorie: begriff
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:gedinge, begriff:belehnung ; ssp:adressat rolle:lehnsherr ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lehnrecht-5, lehnrecht-10]
+  kern: [Gewere]
+  im_pilot: true
+
+- id: cq-105
+  frage: "Was muss ein Lehnsmann seinem Herrn schwören?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:huldigung, begriff:treue ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lehnrecht-3]
+  kern: [Treue]
+  im_pilot: true
+
+- id: cq-106
+  frage: "Innerhalb welcher Frist muss ein Sohn sein Lehen beim Herrn muten?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:mutung, begriff:lehnsfrist ; ssp:adressat rolle:sohn ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lehnrecht-22]
+  kern: [Jahr und Tag]
+  im_pilot: true
+
+- id: cq-107
+  frage: "Wann darf der Herr die Mannschaft ablehnen?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:mutung ; ssp:adressat rolle:lehnsherr ; ssp:modalitaet ssp:darf_nicht ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lehnrecht-23]
+  kern: [Heerschild, Acht]
+  im_pilot: true
+
+- id: cq-108
+  frage: "Was passiert mit dem Lehen, wenn der Herr dem Mann die Treue aufsagt?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:absage, begriff:lehnsfolge ; ssp:adressat rolle:lehnsherr ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lehnrecht-76]
+  kern: [oberer Herr]
+  im_pilot: true
+
+- id: cq-109
+  frage: "Muss ein Burgmann Heerfahrt leisten?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:burglehen, begriff:reichsdienst ; ssp:adressat rolle:burgmann ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lehnrecht-71]
+  kern: [Burg]
+  im_pilot: true
+
+- id: cq-110
+  frage: "Was ist ein Fluchtsal?"
+  kategorie: begriff
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:fluchtsal ; ssp:modalitaet ssp:ist ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lehnrecht-58]
+  kern: [Krankheit]
+  im_pilot: true
+
+- id: cq-111
+  frage: "Darf der Lehnsherr im Haus oder in einer Burg Lehngericht halten?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:lehnsgericht, begriff:burg ; ssp:adressat rolle:lehnsherr ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lehnrecht-65]
+  kern: [Dach]
+  im_pilot: true
+
+- id: cq-112
+  frage: "Ab welchem Alter ist ein Kind im Lehnrecht mündig?"
+  kategorie: begriff
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:muendigkeit, begriff:lehnsfrist ; ssp:modalitaet ssp:ist ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lehnrecht-26]
+  kern: [dreizehn Jahre, sechs Wochen]
+  im_pilot: true
+
+- id: cq-113
+  frage: "Wie viel Gewette zahlt ein Lehnsmann seinem Herrn?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:gewette ; ssp:adressat rolle:lehnsmann ; ssp:belegtIn <https://datenflix007.github.io/SachsenspiegelLab/id/lehnrecht-68-s8> ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lehnrecht-68]
+  kern: [zehn Pfund]
+  im_pilot: true
+
+- id: cq-114
+  frage: "Können Brüder ein Lehen gemeinsam empfangen?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:gesamthand ; ssp:adressat rolle:bruder ; ssp:modalitaet ssp:darf ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lehnrecht-32]
+  kern: [gesamte Hand]
   im_pilot: true

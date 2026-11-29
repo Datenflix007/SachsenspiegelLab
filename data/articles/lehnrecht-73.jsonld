@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-73",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 73,
   "zitierform": "Lnr. 73",
@@ -17,21 +17,41 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:zins",
+      "begriff:zinsgut",
+      "begriff:dienst-lohn",
+      "begriff:gerichtspflicht"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsherr",
+      "rolle:zinsmann",
+      "rolle:lehnsmann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-54",
+      "art": "inhaltlich",
+      "grund": "Zinsleute",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-73-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 73 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXXIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "143",
         "zeile": 6,
@@ -49,22 +69,81 @@
       },
       "text_ocr": "Vorlent de herre en göd, dar de tinsgelden to boren sint oder sie in dat tinsgelt gheeoft hebbet unde ichteswat denestes dar af plichtich sin to donde, dat denest mach de herre ledich behalden, of het ut beschedet, alse he dat göd uorlent.",
       "text_original": {
-        "text": "Vorlent de herre en göd, dar de tinsgelden to boren sint oder sie in dat tinsgelt gheeoft hebbet unde ichteswat denestes dar af plichtich sin to donde, dat denest mach de herre ledich behalden, of het ut beschedet, alse he dat göd uorlent.",
-        "provenienz": "quelle"
+        "text": "Vorlent de herre en göd, dar de tinsgelden to boren sint oder sic in dat tinsgelt ghecoft hebbet unde ichteswat denestes dar af plichtich sin to donde, dat denest mach de herre ledich behalden, of het ut beschedet, alse he dat göd uorlent.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 143"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gheeoft",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghecoft",
+          "beleg_druck": "Druckbild Lübben S. 143"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ichteswat",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 143",
+          "hinweis": "Fn. 4: Hs. ichteswot"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Verleiht der Herr ein Gut, zu dem die Zinspflichtigen gehören oder in dessen Zinsrecht sie sich eingekauft haben und von dem sie gewisse Dienste zu leisten haben, so kann der Herr den Dienst frei behalten, wenn er ihn ausnimmt, als er das Gut verleiht.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-73-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Verleiht der Herr ein Gut, zu dem die Zinspflichtigen gehören oder in dessen Zinsrecht sie sich eingekauft haben und von dem sie gewisse Dienste zu leisten haben, so kann der Herr den Dienst frei behalten, wenn er ihn ausnimmt, als er das Gut verleiht.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf",
+          "handlung": "den Dienst der Zinsleute behalten, wenn er ihn bei der Verleihung ausnimmt",
+          "objekt": null,
+          "objekt_rolle": "rolle:zinsmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vorlent de herre en göd, dar de tinsgelden to boren sint oder sic in dat tinsgelt ghecoft hebbet unde ichteswat denestes dar af plichtich sin to donde, dat denest mach de herre ledich behalden, of het ut beschedet, alse he dat göd uorlent.",
+          "beleg": "lehnrecht-73 § 1",
+          "begriffe": [
+            "begriff:zinsgut",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-73-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 73 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XL",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "143",
         "zeile": 10,
@@ -83,14 +162,71 @@
       "text_ocr": "Is auer en vry göd, dar neman tinsrecht an ne heuet noch dar to gheboren nis, unde bestadet he dat göd enen gaste, uordret ieman to deme deneste bede eder herberghe, dat is unrecht, wente he ne sal nicht dar af don, wen alse he weder sinen herren bedinghet heuet. Richte auer unde senet sal he dar af soken.",
       "text_original": {
         "text": "Is auer en vry göd, dar neman tinsrecht an ne heuet noch dar to gheboren nis, unde bestadet he dat göd enen gaste, uordret ieman to deme deneste bede eder herberghe, dat is unrecht, wente he ne sal nicht dar af don, wen alse he weder sinen herren bedinghet heuet. Richte auer unde senet sal he dar af soken.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eder herberghe",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 143",
+          "hinweis": "Fn. 5: Hiermit hört die weitere Bezifferung auf; Fn. 6: Hs. herborghe"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Ist es aber ein freies Gut, an dem niemand Zinsrecht hat und zu dem niemand geboren ist, und gibt er das Gut einem Gast aus, und fordert jemand von diesem Dienst, Bede oder Herberge, so ist das unrecht, denn er soll davon nur leisten, was er mit seinem Herrn ausgemacht hat. Gericht und Send soll er aber davon besuchen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-73-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Ist es aber ein freies Gut, an dem niemand Zinsrecht hat und zu dem niemand geboren ist, und gibt er das Gut einem Gast aus, und fordert jemand von diesem Dienst, Bede oder Herberge, so ist das unrecht, denn er soll davon nur leisten, was er mit seinem Herrn ausgemacht hat.",
+          "adressat": "rolle:zinsmann",
+          "modalitaet": "muss",
+          "handlung": "als Gast auf freiem Gut nur das Vereinbarte leisten",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Is auer en vry göd, dar neman tinsrecht an ne heuet noch dar to gheboren nis, unde bestadet he dat göd enen gaste, uordret ieman to deme deneste bede eder herberghe, dat is unrecht, wente he ne sal nicht dar af don, wen alse he weder sinen herren bedinghet heuet.",
+          "beleg": "lehnrecht-73 § 2",
+          "begriffe": [
+            "begriff:zinsgut",
+            "begriff:zins"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-73-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Gericht und Send soll er aber davon besuchen.",
+          "adressat": "rolle:zinsmann",
+          "modalitaet": "muss",
+          "handlung": "Gericht und Send besuchen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Richte auer unde senet sal he dar af soken.",
+          "beleg": "lehnrecht-73 § 2",
+          "begriffe": [
+            "begriff:gerichtspflicht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

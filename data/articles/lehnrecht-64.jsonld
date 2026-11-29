@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-64",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 64,
   "zitierform": "Lnr. 64",
@@ -17,14 +17,28 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:mutung",
+      "begriff:huldigung",
+      "begriff:eid"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsmann",
+      "rolle:lehnsherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-22",
+      "art": "inhaltlich",
+      "grund": "Mutung",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-64-s1",
@@ -41,22 +55,72 @@
       },
       "text_ocr": "De mau sal ieghelikes gödes mit rnanscap sinnen, al si he des herren man.",
       "text_original": {
-        "text": "De mau sal ieghelikes gödes mit rnanscap sinnen, al si he des herren man.",
-        "provenienz": "quelle"
+        "text": "De man sal ieghelikes gödes mit manscap sinnen, al si he des herren man.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mau",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "man",
+          "beleg_druck": "Druckbild Lübben S. 128–129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "rnanscap",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "manscap",
+          "beleg_druck": "Druckbild Lübben S. 128–129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Mann soll jedes Gut mit Mannschaft muten, auch wenn er schon Mann des Herrn ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-64-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Mann soll jedes Gut mit Mannschaft muten, auch wenn er schon Mann des Herrn ist.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "jedes Gut mit Mannschaft muten, auch als Mann des Herrn",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De man sal ieghelikes gödes mit manscap sinnen, al si he des herren man.",
+          "beleg": "lehnrecht-64 § 1",
+          "begriffe": [
+            "begriff:mutung",
+            "begriff:huldigung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-64-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 64 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "129",
         "zeile": 2,
@@ -74,15 +138,85 @@
       },
       "text_ocr": "Manscap mot de man uppen hilghen wol bebakten, der eme de berre bebect; be mot auer suluen de biligben Winnen.",
       "text_original": {
-        "text": "Manscap mot de man uppen hilghen wol bebakten, der eme de berre bebect; be mot auer suluen de biligben Winnen.",
-        "provenienz": "quelle"
+        "text": "Manscap mot de man uppen hilghen wol behalden, der eme de herre besect; he mot auer suluen de hilighen winnen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bebakten,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "behalden,",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bebect;",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "besect;",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be mot",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he mot",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "biligben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hilighen",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Winnen.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "winnen.",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Die Mannschaft, die ihm der Herr bestreitet, kann der Mann wohl auf die Heiligen behaupten; er muss aber die Reliquien selbst beschaffen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-64-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Die Mannschaft, die ihm der Herr bestreitet, kann der Mann wohl auf die Heiligen behaupten; er muss aber die Reliquien selbst beschaffen.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "die bestrittene Mannschaft beschwören",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Manscap mot de man uppen hilghen wol behalden, der eme de herre besect; he mot auer suluen de hilighen winnen.",
+          "beleg": "lehnrecht-64 § 2",
+          "begriffe": [
+            "begriff:huldigung",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

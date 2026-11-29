@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-5",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 5,
   "zitierform": "Lnr. 5",
@@ -17,21 +17,47 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:gedinge",
+      "begriff:lehnsgewere",
+      "begriff:lehnsfolge",
+      "begriff:zeugenbeweis",
+      "begriff:auflassung"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsherr",
+      "rolle:lehnsmann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-7",
+      "art": "inhaltlich",
+      "grund": "Gedinge",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lehnrecht-10",
+      "art": "inhaltlich",
+      "grund": "Belehnung",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-5-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 5 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "II",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "103",
         "zeile": 8,
@@ -49,16 +75,58 @@
       },
       "text_ocr": "Twen mannen mach de herre en göd »§.l. lenen also dat en de were dar an hebbe unde de andere dat ghedinghe, of de andere an leneruen sterue, det in gheweren heuet. An ghedinghe nis nin uolgbe. Lat U oc ghene, det in gheweren heuet, dat ghedinghe is ghebroken, be ne untfat weder, de it ghelaten heuet unde sterue dar an.",
       "text_original": {
-        "text": "Twen mannen mach de herre en göd »§.l. lenen also dat en de were dar an hebbe unde de andere dat ghedinghe, of de andere an leneruen sterue, det in gheweren heuet. An ghedinghe nis nin uolgbe. Lat U oc ghene, det in gheweren heuet, dat ghedinghe is ghebroken, be ne untfat weder, de it ghelaten heuet unde sterue dar an.",
-        "provenienz": "quelle"
+        "text": "Twen mannen mach de herre en göd lenen also dat en de were dar an hebbe unde de andere dat ghedinghe, of de andere an leneruen sterue, det in gheweren heuet. An ghedinghe nis nin uolghe. Lat it oc ghene, det in gheweren heuet, dat ghedinghe is ghebroken, he ne untfat weder, de it ghelaten heuet unde sterue dar an.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "en göd »§.l. lenen",
-          "lesung": "en göd lenen",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
+          "ocr": "»§.l. lenen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lenen",
+          "beleg_druck": "Druckbild Lübben S. 103"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uolgbe.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uolghe.",
+          "beleg_druck": "Druckbild Lübben S. 103"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "U",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "it",
+          "beleg_druck": "Druckbild Lübben S. 103"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be ne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he ne",
+          "beleg_druck": "Druckbild Lübben S. 103"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Lat",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 103",
+          "hinweis": "„Lat it oc“: „it“ kursiv, fehlt Hs. (Fn. 2): Oder ist lat = lat it?"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
           "provenienz": "ki-entwurf"
         }
       ],
@@ -66,14 +134,76 @@
         "text": "Der Herr kann zwei Männern ein Gut so verleihen, dass der eine die Gewere daran hat und der andere das Gedinge, falls der, der es in Gewere hat, ohne Lehnserben stirbt. Am Gedinge gibt es keine Folge. Lässt aber derjenige, der es in Gewere hat, das Gut auf, so ist das Gedinge gebrochen, es sei denn, der Auflassende empfängt es wieder und stirbt daran.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-5-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Herr kann zwei Männern ein Gut so verleihen, dass der eine die Gewere daran hat und der andere das Gedinge, falls der, der es in Gewere hat, ohne Lehnserben stirbt.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf",
+          "handlung": "ein Gut dem einen zur Gewere, dem anderen zum Gedinge leihen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Twen mannen mach de herre en göd lenen also dat en de were dar an hebbe unde de andere dat ghedinghe, of de andere an leneruen sterue, det in gheweren heuet.",
+          "beleg": "lehnrecht-5 § 1",
+          "begriffe": [
+            "begriff:gedinge",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-5-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Am Gedinge gibt es keine Folge.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf_nicht",
+          "handlung": "mit dem Gedinge einem anderen Herrn folgen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "An ghedinghe nis nin uolghe.",
+          "beleg": "lehnrecht-5 § 1",
+          "begriffe": [
+            "begriff:gedinge",
+            "begriff:lehnsfolge"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-5-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Lässt aber derjenige, der es in Gewere hat, das Gut auf, so ist das Gedinge gebrochen, es sei denn, der Auflassende empfängt es wieder und stirbt daran.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "das Gedinge verlieren, wenn der Inhaber das Gut auflässt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn der Auflassende es wieder empfängt und daran stirbt",
+          "wortlaut": "Lat it oc ghene, det in gheweren heuet, dat ghedinghe is ghebroken, he ne untfat weder, de it ghelaten heuet unde sterue dar an.",
+          "beleg": "lehnrecht-5 § 1",
+          "begriffe": [
+            "begriff:gedinge",
+            "begriff:auflassung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-5-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 5 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "III",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "103",
         "zeile": 13,
@@ -91,15 +221,113 @@
       },
       "text_ocr": "Swe so dat göd in gheweren heuet, de mach it ghetugheu, of lies bedarf, mit des herren mannen, det weten, dat it sin len si. Det ghedinghe dar an heuet, de mot ghetughen mit den, det saghen unde borden, dat it eine lent si, dar dat he der were daruet.",
       "text_original": {
-        "text": "Swe so dat göd in gheweren heuet, de mach it ghetugheu, of lies bedarf, mit des herren mannen, det weten, dat it sin len si. Det ghedinghe dar an heuet, de mot ghetughen mit den, det saghen unde borden, dat it eine lent si, dar dat he der were daruet.",
-        "provenienz": "quelle"
+        "text": "Swe so dat göd in gheweren heuet, de mach it ghetughen, of hes bedarf, mit des herren mannen, det weten, dat it sin len si. Det ghedinghe dar an heuet, de mot ghetughen mit den, det saghen unde horden, dat it eme lent si, dor dat he der were daruet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghetugheu,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghetughen,",
+          "beleg_druck": "Druckbild Lübben S. 103"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lies",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hes",
+          "beleg_druck": "Druckbild Lübben S. 103"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "borden,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "horden,",
+          "beleg_druck": "Druckbild Lübben S. 103"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme",
+          "beleg_druck": "Druckbild Lübben S. 103"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dar dat",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dor dat",
+          "beleg_druck": "Druckbild Lübben S. 103"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mit den, det",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 103",
+          "hinweis": "„den“ kursiv, fehlt Hs. (Fn. 3)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer das Gut in Gewere hat, kann es, wenn er es braucht, mit den Lehnsleuten des Herrn bezeugen, die wissen, dass es sein Lehen ist. Wer das Gedinge daran hat, muss es mit denen bezeugen, die gesehen und gehört haben, dass es ihm verliehen wurde, da er der Gewere entbehrt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-5-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer das Gut in Gewere hat, kann es, wenn er es braucht, mit den Lehnsleuten des Herrn bezeugen, die wissen, dass es sein Lehen ist.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "als Inhaber der Gewere das Lehen mit den Mannen des Herrn bezeugen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe so dat göd in gheweren heuet, de mach it ghetughen, of hes bedarf, mit des herren mannen, det weten, dat it sin len si.",
+          "beleg": "lehnrecht-5 § 2",
+          "begriffe": [
+            "begriff:lehnsgewere",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-5-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wer das Gedinge daran hat, muss es mit denen bezeugen, die gesehen und gehört haben, dass es ihm verliehen wurde, da er der Gewere entbehrt.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "das Gedinge mit Augen- und Ohrenzeugen der Belehnung beweisen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Det ghedinghe dar an heuet, de mot ghetughen mit den, det saghen unde horden, dat it eme lent si, dor dat he der were daruet.",
+          "beleg": "lehnrecht-5 § 2",
+          "begriffe": [
+            "begriff:gedinge",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

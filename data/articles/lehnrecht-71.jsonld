@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-71",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 71,
   "zitierform": "Lnr. 71",
@@ -13,25 +13,66 @@
     "provenienz": "ki-entwurf"
   },
   "beschreibung_modern": {
-    "text": "Sonderregeln für Gerichts-, Eigen- und Burglehen sowie Definition des Reichsfürsten.",
+    "text": "Drei Lehnsarten weichen vom gemeinen Lehnrecht ab: Gerichtslehen (nur bis in die dritte Hand), Lehen an Eigen (keine Folge) und Burglehen. Dazu das Recht der Burgmannen, das Burggericht und das Urteilen von und über Fürsten mit Fahnenlehen.",
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:gerichtsleihe",
+      "begriff:eigenlehen",
+      "begriff:burglehen",
+      "begriff:burgrecht",
+      "begriff:gedinge",
+      "begriff:lehnsfolge",
+      "begriff:gewette",
+      "begriff:zeugenbeweis"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsmann",
+      "rolle:lehnsherr",
+      "rolle:burgmann",
+      "rolle:fuerst",
+      "rolle:koenig",
+      "rolle:graf",
+      "rolle:schultheiss",
+      "rolle:oberherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-52",
+      "art": "inhaltlich",
+      "grund": "Gerichtsleihe",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-iii-58",
+      "art": "inhaltlich",
+      "grund": "Fürsten und Fahnenlehen",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lehnrecht-72",
+      "art": "inhaltlich",
+      "grund": "Burgrecht",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-71-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 71 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "LVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "139",
         "zeile": 3,
@@ -49,31 +90,64 @@
       },
       "text_ocr": "Al dat hir uore gheredet is, dat is uan menen lenrechte Art. TL redet; noch sal ik iu dre leninghe bescheden unde segghen, war se twien uan menen lenrechte.",
       "text_original": {
-        "text": "Al dat hir uore gheredet is, dat is uan menen lenrechte Art. TL redet; noch sal ik iu dre leninghe bescheden unde segghen, war se twien uan menen lenrechte.",
-        "provenienz": "quelle"
+        "text": "Al dat hir uore gheredet is, dat is uan menen lenrechte redet; noch sal ik iu dre leninghe bescheden unde segghen, war se twien uan menen lenrechte.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "Art. TL redet",
-          "lesung": "redet",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "Art. TL redet;",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "redet;",
+          "beleg_druck": "Druckbild Lübben S. 139"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sal ik iu",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 139",
+          "hinweis": "„ik“ kursiv, fehlt Hs. (Fn. 2)"
         }
       ],
       "uebersetzung_frei": {
         "text": "Alles, was hier zuvor gesagt ist, ist vom gemeinen Lehnrecht gesagt; nun will ich euch noch drei Belehnungsarten erklären und sagen, worin sie vom gemeinen Lehnrecht abweichen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-71-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Alles, was hier zuvor gesagt ist, ist vom gemeinen Lehnrecht gesagt; nun will ich euch noch drei Belehnungsarten erklären und sagen, worin sie vom gemeinen Lehnrecht abweichen.",
+          "adressat": "rolle:person",
+          "modalitaet": "ist",
+          "handlung": "Drei Belehnungsarten weichen vom gemeinen Lehnrecht ab",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Al dat hir uore gheredet is, dat is uan menen lenrechte redet; noch sal ik iu dre leninghe bescheden unde segghen, war se twien uan menen lenrechte.",
+          "beleg": "lehnrecht-71 § 1",
+          "begriffe": [
+            "begriff:lehnrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-71-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 71 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "I",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "139",
         "zeile": 5,
@@ -91,22 +165,89 @@
       },
       "text_ocr": "Swe gherichte to lene heuet uan deme coninghe nederwart, dat ne mach nicht comen an de verden hant ane schultedorn al ene, wante nin greue dingen ne mach ane beienden schütteten.",
       "text_original": {
-        "text": "Swe gherichte to lene heuet uan deme coninghe nederwart, dat ne mach nicht comen an de verden hant ane schultedorn al ene, wante nin greue dingen ne mach ane beienden schütteten.",
-        "provenienz": "quelle"
+        "text": "Swe gherichte to lene heuet uan deme coninghe nederwart, dat ne mach nicht comen an de verden hant ane schultedom al ene, wante nin greue dingen ne mach ane belenden schulteten.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "schultedorn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schultedom",
+          "beleg_druck": "Druckbild Lübben S. 139"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beienden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "belenden",
+          "beleg_druck": "Druckbild Lübben S. 139"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "schütteten.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schulteten.",
+          "beleg_druck": "Druckbild Lübben S. 139"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Swe",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 139",
+          "hinweis": "„schulteten“: Fn. 3: Hs. schuldeten"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer ein Gericht vom König abwärts zu Lehen hat, das kann nicht an die vierte Hand kommen außer dem Schultheißentum allein, denn kein Graf kann ohne belehnten Schultheißen Gericht halten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-71-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer ein Gericht vom König abwärts zu Lehen hat, das kann nicht an die vierte Hand kommen außer dem Schultheißentum allein, denn kein Graf kann ohne belehnten Schultheißen Gericht halten.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "Gerichtslehen in vierter Hand haben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "Schultheißentum",
+          "wortlaut": "Swe gherichte to lene heuet uan deme coninghe nederwart, dat ne mach nicht comen an de verden hant ane schultedom al ene, wante nin greue dingen ne mach ane belenden schulteten.",
+          "beleg": "lehnrecht-71 § 2",
+          "begriffe": [
+            "begriff:gerichtsleihe",
+            "begriff:echtes-ding"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-71-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Lnr. 71 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "II",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "139",
         "zeile": 8,
@@ -124,22 +265,64 @@
       },
       "text_ocr": "It ne mach nin man oc nin richte lenen, dat eme ghelent is, it ne si en sunderlik richte, dat in sin gherichte bore, alse grafschap in der marke unde in ander uanlen, dat mot he wol uorlenen unde ne mot it dan mit rechte nicht ouer en iar ledich behalden.",
       "text_original": {
-        "text": "It ne mach nin man oc nin richte lenen, dat eme ghelent is, it ne si en sunderlik richte, dat in sin gherichte bore, alse grafschap in der marke unde in ander uanlen, dat mot he wol uorlenen unde ne mot it dan mit rechte nicht ouer en iar ledich behalden.",
-        "provenienz": "quelle"
+        "text": "It ne mach nin man oc nin richte lenen, dat eme ghelent is, it ne si en sunderlik richte, dat in sin gherichte hore, alse grafschap in der marke unde in ander uanlen, dat mot he wol uorlenen unde ne mot it dan mit rechte nicht ouer en iar ledich behalden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bore,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hore,",
+          "beleg_druck": "Druckbild Lübben S. 139"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "it ne si en",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 139",
+          "hinweis": "„si en“ kursiv, fehlt Hs. (Fn. 2); Fn. 4: Hs. auer"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Niemand kann ein Gericht, das ihm verliehen ist, weiterverleihen, es sei denn ein besonderes Gericht, das zu seinem Gericht gehört, wie eine Grafschaft in der Mark und in anderen Fahnenlehen; das kann er weiterverleihen und darf es dann von Rechts wegen nicht länger als ein Jahr frei behalten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-71-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Niemand kann ein Gericht, das ihm verliehen ist, weiterverleihen, es sei denn ein besonderes Gericht, das zu seinem Gericht gehört, wie eine Grafschaft in der Mark und in anderen Fahnenlehen; das kann er weiterverleihen und darf es dann von Rechts wegen nicht länger als ein Jahr frei behalten.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "verliehenes Gericht weiterverleihen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "zugehöriges Sondergericht wie Grafschaft in der Mark, binnen eines Jahres",
+          "wortlaut": "It ne mach nin man oc nin richte lenen, dat eme ghelent is, it ne si en sunderlik richte, dat in sin gherichte hore, alse grafschap in der marke unde in ander uanlen, dat mot he wol uorlenen unde ne mot it dan mit rechte nicht ouer en iar ledich behalden.",
+          "beleg": "lehnrecht-71 § 3",
+          "begriffe": [
+            "begriff:gerichtsleihe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-71-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Lnr. 71 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "III",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "139",
         "zeile": 13,
@@ -158,21 +341,47 @@
       "text_ocr": "Twe man ne moghen in enen richte nin mene lenrecht hebben; dat ghedinghe mach men auer dar an uorlenen als in anderen lene.",
       "text_original": {
         "text": "Twe man ne moghen in enen richte nin mene lenrecht hebben; dat ghedinghe mach men auer dar an uorlenen als in anderen lene.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Zwei Mannen können an einem Gericht kein gemeinsames Lehnrecht haben; das Gedinge kann man aber daran verleihen wie an anderen Lehen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-71-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Zwei Mannen können an einem Gericht kein gemeinsames Lehnrecht haben; das Gedinge kann man aber daran verleihen wie an anderen Lehen.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "zu zweit gemeinsames Lehnrecht an einem Gericht haben, wohl aber Gedinge",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Twe man ne moghen in enen richte nin mene lenrecht hebben; dat ghedinghe mach men auer dar an uorlenen als in anderen lene.",
+          "beleg": "lehnrecht-71 § 4",
+          "begriffe": [
+            "begriff:gerichtsleihe",
+            "begriff:gesamthand",
+            "begriff:gedinge"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-71-s5",
       "typ": "Paragraph",
       "nr": 5,
       "zitierform": "Lnr. 71 § 5",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "IIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: V"
+      },
       "luebben": {
         "seite": "139",
         "zeile": 15,
@@ -190,22 +399,81 @@
       },
       "text_ocr": "Swen de coninch in achte ghedan heuet, de ne mach oc nicht richten mit rechte, noch swen sin gherichte is uordclt, de wile het nicht utghetoghen ne heuet, V. noch de, uppe den da£ gherichte irsterft, de wile het nicht untfanghen heuet, it beneme eme echte not, dat he des nicht untfan ne moghe, swen he to sinen iaren comen is.",
       "text_original": {
-        "text": "Swen de coninch in achte ghedan heuet, de ne mach oc nicht richten mit rechte, noch swen sin gherichte is uordclt, de wile het nicht utghetoghen ne heuet, V. noch de, uppe den da£ gherichte irsterft, de wile het nicht untfanghen heuet, it beneme eme echte not, dat he des nicht untfan ne moghe, swen he to sinen iaren comen is.",
-        "provenienz": "quelle"
+        "text": "Swen de coninch in achte ghedan heuet, de ne mach oc nicht richten mit rechte, noch swen sin gherichte is uordelt, de wile het nicht utghetoghen ne heuet, noch de, uppe den dat gherichte irsterft, de wile het nicht untfanghen heuet, it beneme eme echte not, dat he des nicht untfan ne moghe, swen he to sinen iaren comen is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uordclt,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uordelt,",
+          "beleg_druck": "Druckbild Lübben S. 139"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "V. noch",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "noch",
+          "beleg_druck": "Druckbild Lübben S. 139"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "da£",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dat",
+          "beleg_druck": "Druckbild Lübben S. 139"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gherichte",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 139",
+          "hinweis": "„den dat gherichte“: „t“ kursiv; Fn. 5: Hs. dagherichte; Fn. 6: it ne neme?"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wen der König in die Acht getan hat, der kann von Rechts wegen nicht richten, ebenso nicht der, dem sein Gericht abgesprochen ist, solange er es nicht herausgezogen hat, und nicht der, auf den das Gericht vererbt ist, solange er es nicht empfangen hat – es sei denn, echte Not hindert ihn, es zu empfangen, nachdem er mündig geworden ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-71-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wen der König in die Acht getan hat, der kann von Rechts wegen nicht richten, ebenso nicht der, dem sein Gericht abgesprochen ist, solange er es nicht herausgezogen hat, und nicht der, auf den das Gericht vererbt ist, solange er es nicht empfangen hat – es sei denn, echte Not hindert ihn, es zu empfangen, nachdem er mündig geworden ist.",
+          "adressat": "rolle:richter",
+          "modalitaet": "darf_nicht",
+          "handlung": "in Acht, mit abgesprochenem oder nicht empfangenem Gericht richten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "echte Not am Empfang",
+          "wortlaut": "Swen de coninch in achte ghedan heuet, de ne mach oc nicht richten mit rechte, noch swen sin gherichte is uordelt, de wile het nicht utghetoghen ne heuet, noch de, uppe den dat gherichte irsterft, de wile het nicht untfanghen heuet, it beneme eme echte not, dat he des nicht untfan ne moghe, swen he to sinen iaren comen is.",
+          "beleg": "lehnrecht-71 § 5",
+          "begriffe": [
+            "begriff:gerichtsleihe",
+            "begriff:reichsacht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-71-s6",
       "typ": "Paragraph",
       "nr": 6,
       "zitierform": "Lnr. 71 § 6",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: VII, VIII, IX"
+      },
       "luebben": {
         "seite": "139",
         "zeile": 21,
@@ -224,22 +492,123 @@
       },
       "text_ocr": "Swe so eghen to lene heuet, dar nis nin uolghe an. Doch gad de leninghe bet iu de seueden hant, als ander len, dat des rikes göd is. Deser nin ne mach den andren wo\\ghe uorsegghen noch lenrechtes an deme gode weygheren, ane de oucre herre, des eghen dat is. De sulue herre, det göd lent, mot it wol weder nemen, of lies bedarf, erste het den manne mit liker wesle an des rikes göde irstade.",
       "text_original": {
-        "text": "Swe so eghen to lene heuet, dar nis nin uolghe an. Doch gad de leninghe bet iu de seueden hant, als ander len, dat des rikes göd is. Deser nin ne mach den andren wo\\ghe uorsegghen noch lenrechtes an deme gode weygheren, ane de oucre herre, des eghen dat is. De sulue herre, det göd lent, mot it wol weder nemen, of lies bedarf, erste het den manne mit liker wesle an des rikes göde irstade.",
-        "provenienz": "quelle"
+        "text": "Swe so eghen to lene heuet, dar nis nin uolghe an. Doch gad de leninghe bet in de seueden hant, als ander len, dat des rikes göd is. Deser nin ne mach den andren uolghe uorsegghen noch lenrechtes an deme göde weygheren, ane de ouere herre, des eghen dat is. De sulue herre, det göd lent, mot it wol weder nemen, of hes bedarf, erste het den manne mit liker wesle an des rikes göde irstade.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "iu",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "in",
+          "beleg_druck": "Druckbild Lübben S. 139"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wo\\ghe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uolghe",
+          "beleg_druck": "Druckbild Lübben S. 139"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gode",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göde",
+          "beleg_druck": "Druckbild Lübben S. 139"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "oucre",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ouere",
+          "beleg_druck": "Druckbild Lübben S. 139"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lies",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hes",
+          "beleg_druck": "Druckbild Lübben S. 139"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uorsegghen",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 139",
+          "hinweis": "„uolghe uorsegghen“: „ghe“ kursiv; Fn. 7: Hs. uol; Fn. 8: „dat“ steht doppelt; „het“ fehlt Hs. (Fn. 2)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer Eigen zu Lehen hat, hat daran keine Folge. Doch geht die Belehnung bis in die siebente Hand wie bei anderen Lehen, die Reichsgut sind. Keiner von diesen kann dem anderen die Folge versagen oder das Lehnrecht an dem Gut verweigern, außer dem oberen Herrn, dessen Eigen es ist. Derselbe Herr, der das Gut verleiht, kann es wohl zurücknehmen, wenn er es braucht, sofern er den Mann mit gleichem Tausch an Reichsgut entschädigt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-71-s6-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer Eigen zu Lehen hat, hat daran keine Folge.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf_nicht",
+          "handlung": "an Eigenlehen Folge haben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe so eghen to lene heuet, dar nis nin uolghe an.",
+          "beleg": "lehnrecht-71 § 6",
+          "begriffe": [
+            "begriff:eigenlehen",
+            "begriff:lehnsfolge"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-71-s6-r2",
+          "typ": "Rechtssatz",
+          "satz": "Derselbe Herr, der das Gut verleiht, kann es wohl zurücknehmen, wenn er es braucht, sofern er den Mann mit gleichem Tausch an Reichsgut entschädigt.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf",
+          "handlung": "verliehenes Eigen gegen gleichwertiges Reichsgut zurücknehmen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De sulue herre, det göd lent, mot it wol weder nemen, of hes bedarf, erste het den manne mit liker wesle an des rikes göde irstade.",
+          "beleg": "lehnrecht-71 § 6",
+          "begriffe": [
+            "begriff:eigenlehen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-71-s7",
       "typ": "Paragraph",
       "nr": 7,
       "zitierform": "Lnr. 71 § 7",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "X",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "139",
         "zeile": 28,
@@ -258,21 +627,56 @@
       "text_ocr": "Of eghen in dat rike irsterft eder dat men dat in en godes hus ghift, den man, det to lene heuet, ne mach men ut der uolghe nicht wisen.",
       "text_original": {
         "text": "Of eghen in dat rike irsterft eder dat men dat in en godes hus ghift, den man, det to lene heuet, ne mach men ut der uolghe nicht wisen.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "in en godes hus",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 139",
+          "hinweis": "Fn. 9: Hs. gődes"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Fällt Eigen an das Reich oder wird es einem Gotteshaus gegeben, so kann man den Mann, der es zu Lehen hat, nicht aus der Folge weisen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-71-s7-r1",
+          "typ": "Rechtssatz",
+          "satz": "Fällt Eigen an das Reich oder wird es einem Gotteshaus gegeben, so kann man den Mann, der es zu Lehen hat, nicht aus der Folge weisen.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "die Folge behalten, wenn das Eigen an Reich oder Gotteshaus fällt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Of eghen in dat rike irsterft eder dat men dat in en godes hus ghift, den man, det to lene heuet, ne mach men ut der uolghe nicht wisen.",
+          "beleg": "lehnrecht-71 § 7",
+          "begriffe": [
+            "begriff:eigenlehen",
+            "begriff:lehnsfolge"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-71-s8",
       "typ": "Paragraph",
       "nr": 8,
       "zitierform": "Lnr. 71 § 8",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "139",
         "zeile": 30,
@@ -290,22 +694,57 @@
       },
       "text_ocr": "In borglcne is ghedinghe unde wedde als in andren lene.",
       "text_original": {
-        "text": "In borglcne is ghedinghe unde wedde als in andren lene.",
-        "provenienz": "quelle"
+        "text": "In borglene is ghedinghe unde wedde als in andren lene.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "borglcne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borglene",
+          "beleg_druck": "Druckbild Lübben S. 139"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "An Burglehen gibt es Gedinge und Gewette wie an anderem Lehen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-71-s8-r1",
+          "typ": "Rechtssatz",
+          "satz": "An Burglehen gibt es Gedinge und Gewette wie an anderem Lehen.",
+          "adressat": "rolle:person",
+          "modalitaet": "ist",
+          "handlung": "am Burglehen gibt es Gedinge und Gewette wie an anderem Lehen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "In borglene is ghedinghe unde wedde als in andren lene.",
+          "beleg": "lehnrecht-71 § 8",
+          "begriffe": [
+            "begriff:burglehen",
+            "begriff:gedinge",
+            "begriff:gewette"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-71-s9",
       "typ": "Paragraph",
       "nr": 9,
       "zitierform": "Lnr. 71 § 9",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "139",
         "zeile": 31,
@@ -323,22 +762,172 @@
       },
       "text_ocr": "Borchlen ne mach nin borghere lenen. Lent auer de borghere sin borchlen enen andren, wen it de herre ireschet, de mach wol mid ordelen eme beden, dat he sin borchlen binnen ses weken untwerre unde weder neme. Ne dot hes nicht, he mach em uordelen sin borchlen. Sterft de borchere, er dit gbesche, unde beuet de beiende man dat god an lenesgher weren ane recbte wedersprake ber ghebracht, bc uolghet sime göde binnen siner rechten iartale an den oucrcn herren, erste het ghetugbe alse lenrecht is. Swcren mot de man, dat he nin des herren borchlen dar an ne wiste, do bct untfene.",
       "text_original": {
-        "text": "Borchlen ne mach nin borghere lenen. Lent auer de borghere sin borchlen enen andren, wen it de herre ireschet, de mach wol mid ordelen eme beden, dat he sin borchlen binnen ses weken untwerre unde weder neme. Ne dot hes nicht, he mach em uordelen sin borchlen. Sterft de borchere, er dit gbesche, unde beuet de beiende man dat god an lenesgher weren ane recbte wedersprake ber ghebracht, bc uolghet sime göde binnen siner rechten iartale an den oucrcn herren, erste het ghetugbe alse lenrecht is. Swcren mot de man, dat he nin des herren borchlen dar an ne wiste, do bct untfene.",
-        "provenienz": "quelle"
+        "text": "Borchlen ne mach nin borghere lenen. Lent auer de borghere sin borchlen enen andren, wen it de herre ireschet, de mach wol mid ordelen eme beden, dat he sin borchlen binnen ses weken untwerre unde weder neme. Ne dot hes nicht, he mach em uordelen sin borchlen. Sterft de borchere, er dit ghesche, unde heuet de belende man dat göd an lenesgher weren ane rechte wedersprake her ghebracht, he uolghet sime göde binnen siner rechten iartale an den oueren herren, erste het ghetughe alse lenrecht is. Sweren mot de man, dat he nin des herren borchlen dar an ne wiste, do het untfenc.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbesche,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghesche,",
+          "beleg_druck": "Druckbild Lübben S. 139–140"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beuet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "heuet",
+          "beleg_druck": "Druckbild Lübben S. 139–140"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beiende",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "belende",
+          "beleg_druck": "Druckbild Lübben S. 139–140"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "god",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göd",
+          "beleg_druck": "Druckbild Lübben S. 139–140"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "recbte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "rechte",
+          "beleg_druck": "Druckbild Lübben S. 139–140"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ber",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "her",
+          "beleg_druck": "Druckbild Lübben S. 139–140"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bc uolghet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he uolghet",
+          "beleg_druck": "Druckbild Lübben S. 139–140"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "oucrcn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "oueren",
+          "beleg_druck": "Druckbild Lübben S. 139–140"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghetugbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghetughe",
+          "beleg_druck": "Druckbild Lübben S. 139–140"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Swcren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Sweren",
+          "beleg_druck": "Druckbild Lübben S. 139–140"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bct",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "het",
+          "beleg_druck": "Druckbild Lübben S. 139–140"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "untfene.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "untfenc.",
+          "beleg_druck": "Druckbild Lübben S. 139–140"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Burglehen kann kein Burgmann weiterverleihen. Verleiht aber der Burgmann sein Burglehen einem anderen, so kann der Herr, wenn er es erfährt, ihm mit Urteilen gebieten, sein Burglehen binnen sechs Wochen zu befreien und zurückzunehmen. Tut er das nicht, so kann er ihm sein Burglehen absprechen. Stirbt der Burgmann, bevor das geschieht, und hat der belehnte Mann das Gut in Lehnsgewere ohne rechten Widerspruch hergebracht, so folgt er seinem Gut binnen seiner rechten Jahresfrist an den oberen Herrn, sofern er es bezeugt, wie es Lehnrecht ist. Schwören muss der Mann, dass er nicht wusste, dass es Burglehen des Herrn war, als er es empfing.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-71-s9-r1",
+          "typ": "Rechtssatz",
+          "satz": "Burglehen kann kein Burgmann weiterverleihen. Verleiht aber der Burgmann sein Burglehen einem anderen, so kann der Herr, wenn er es erfährt, ihm mit Urteilen gebieten, sein Burglehen binnen sechs Wochen zu befreien und zurückzunehmen. Tut er das nicht, so kann er ihm sein Burglehen absprechen.",
+          "adressat": "rolle:burgmann",
+          "modalitaet": "darf_nicht",
+          "handlung": "Burglehen weiterverleihen; der Herr lässt es binnen sechs Wochen zurücknehmen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Borchlen ne mach nin borghere lenen. Lent auer de borghere sin borchlen enen andren, wen it de herre ireschet, de mach wol mid ordelen eme beden, dat he sin borchlen binnen ses weken untwerre unde weder neme. Ne dot hes nicht, he mach em uordelen sin borchlen.",
+          "beleg": "lehnrecht-71 § 9",
+          "begriffe": [
+            "begriff:burglehen",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-71-s9-r2",
+          "typ": "Rechtssatz",
+          "satz": "Stirbt der Burgmann, bevor das geschieht, und hat der belehnte Mann das Gut in Lehnsgewere ohne rechten Widerspruch hergebracht, so folgt er seinem Gut binnen seiner rechten Jahresfrist an den oberen Herrn, sofern er es bezeugt, wie es Lehnrecht ist. Schwören muss der Mann, dass er nicht wusste, dass es Burglehen des Herrn war, als er es empfing.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "gutgläubig empfangenem Burglehen nach dem Tod des Burgmanns an den oberen Herrn folgen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sterft de borchere, er dit ghesche, unde heuet de belende man dat göd an lenesgher weren ane rechte wedersprake her ghebracht, he uolghet sime göde binnen siner rechten iartale an den oueren herren, erste het ghetughe alse lenrecht is. Sweren mot de man, dat he nin des herren borchlen dar an ne wiste, do het untfenc.",
+          "beleg": "lehnrecht-71 § 9",
+          "begriffe": [
+            "begriff:burglehen",
+            "begriff:lehnsfolge",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-71-s10",
       "typ": "Paragraph",
       "nr": 10,
       "zitierform": "Lnr. 71 § 10",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "140",
         "zeile": 6,
@@ -356,22 +945,88 @@
       },
       "text_ocr": "De berrc ne mach oc siner manne len nicht uplaten unde to borcblene untfan* Dot het aaer mit unrechte, so sinnen se an den oueren herren der lcninglic oder der wisinghe in den man, de en lenrecht mit deme gode don moghe.",
       "text_original": {
-        "text": "De berrc ne mach oc siner manne len nicht uplaten unde to borcblene untfan* Dot het aaer mit unrechte, so sinnen se an den oueren herren der lcninglic oder der wisinghe in den man, de en lenrecht mit deme gode don moghe.",
-        "provenienz": "quelle"
+        "text": "De herre ne mach oc siner manne len nicht uplaten unde to borchlene untfan. Dot het auer mit unrechte, so sinnen se an den oueren herren der leninghe oder der wisinghe in den man, de en lenrecht mit deme gode don moghe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berrc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre",
+          "beleg_druck": "Druckbild Lübben S. 140"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "borcblene",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borchlene",
+          "beleg_druck": "Druckbild Lübben S. 140"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "untfan*",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "untfan.",
+          "beleg_druck": "Druckbild Lübben S. 140"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "aaer",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "auer",
+          "beleg_druck": "Druckbild Lübben S. 140"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lcninglic",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "leninghe",
+          "beleg_druck": "Druckbild Lübben S. 140"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Herr kann auch die Lehen seiner Mannen nicht auflassen und als Burglehen empfangen. Tut er es aber zu Unrecht, so muten sie beim oberen Herrn die Belehnung oder die Zuweisung an einen Mann, der ihnen mit dem Gut Lehnrecht tun kann.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-71-s10-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Herr kann auch die Lehen seiner Mannen nicht auflassen und als Burglehen empfangen. Tut er es aber zu Unrecht, so muten sie beim oberen Herrn die Belehnung oder die Zuweisung an einen Mann, der ihnen mit dem Gut Lehnrecht tun kann.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf_nicht",
+          "handlung": "Lehen seiner Mannen auflassen und als Burglehen empfangen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De herre ne mach oc siner manne len nicht uplaten unde to borchlene untfan. Dot het auer mit unrechte, so sinnen se an den oueren herren der leninghe oder der wisinghe in den man, de en lenrecht mit deme gode don moghe.",
+          "beleg": "lehnrecht-71 § 10",
+          "begriffe": [
+            "begriff:burglehen",
+            "begriff:auflassung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-71-s11",
       "typ": "Paragraph",
       "nr": 11,
       "zitierform": "Lnr. 71 § 11",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "140",
         "zeile": 10,
@@ -390,22 +1045,117 @@
       },
       "text_ocr": "Sterft en man, de wile sin wif kint dreghet unde is dat ghedinghe an sime gode uorlcgben, ghene, deme dat ghedinghe ghelcnt is dar an, de sal besitten mit deme gode bct to der tid, dat dat wif enen sonen winne J). De sone ne verret oc nemene nin ghedinghe, he ne werde leuendich gheboren unde lenede na des uaders dode.",
       "text_original": {
-        "text": "Sterft en man, de wile sin wif kint dreghet unde is dat ghedinghe an sime gode uorlcgben, ghene, deme dat ghedinghe ghelcnt is dar an, de sal besitten mit deme gode bct to der tid, dat dat wif enen sonen winne J). De sone ne verret oc nemene nin ghedinghe, he ne werde leuendich gheboren unde lenede na des uaders dode.",
-        "provenienz": "quelle"
+        "text": "Sterft en man, de wile sin wif kint dreghet unde is dat ghedinghe an sime gode uorleghen, ghene, deme dat ghedinghe ghelent is dar an, de sal besitten mit deme göde bet to der tid, dat dat wif enen sonen winne. De sone ne verret oc nemene nin ghedinghe, he ne werde leuendich gheboren unde leuede na des uaders dode.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uorlcgben,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uorleghen,",
+          "beleg_druck": "Druckbild Lübben S. 140"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghelcnt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghelent",
+          "beleg_druck": "Druckbild Lübben S. 140"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gode bct",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göde bet",
+          "beleg_druck": "Druckbild Lübben S. 140"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "winne J).",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "winne.",
+          "beleg_druck": "Druckbild Lübben S. 140"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lenede",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "leuede",
+          "beleg_druck": "Druckbild Lübben S. 140"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sonen winne",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 140",
+          "hinweis": "Fn. 1: Hs. winnen"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Stirbt ein Mann, während seine Frau ein Kind trägt, und ist das Gedinge an seinem Gut verliehen, so soll der, dem das Gedinge daran verliehen ist, das Gut besitzen bis zu der Zeit, da die Frau einen Sohn gebiert. Der Sohn entzieht aber niemandem ein Gedinge, wenn er nicht lebend geboren wird und nach des Vaters Tod lebt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-71-s11-r1",
+          "typ": "Rechtssatz",
+          "satz": "Stirbt ein Mann, während seine Frau ein Kind trägt, und ist das Gedinge an seinem Gut verliehen, so soll der, dem das Gedinge daran verliehen ist, das Gut besitzen bis zu der Zeit, da die Frau einen Sohn gebiert.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "als Inhaber des Gedinges das Gut bis zur Geburt eines Sohnes besitzen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sterft en man, de wile sin wif kint dreghet unde is dat ghedinghe an sime gode uorleghen, ghene, deme dat ghedinghe ghelent is dar an, de sal besitten mit deme göde bet to der tid, dat dat wif enen sonen winne.",
+          "beleg": "lehnrecht-71 § 11",
+          "begriffe": [
+            "begriff:gedinge",
+            "begriff:schwangerschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-71-s11-r2",
+          "typ": "Rechtssatz",
+          "satz": "Der Sohn entzieht aber niemandem ein Gedinge, wenn er nicht lebend geboren wird und nach des Vaters Tod lebt.",
+          "adressat": "rolle:sohn",
+          "modalitaet": "wird",
+          "handlung": "nur lebend geboren das Gedinge brechen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De sone ne verret oc nemene nin ghedinghe, he ne werde leuendich gheboren unde leuede na des uaders dode.",
+          "beleg": "lehnrecht-71 § 11",
+          "begriffe": [
+            "begriff:gedinge",
+            "begriff:schwangerschaft",
+            "begriff:lehnserbrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-71-s12",
       "typ": "Paragraph",
       "nr": 12,
       "zitierform": "Lnr. 71 § 12",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "140",
         "zeile": 16,
@@ -423,22 +1173,74 @@
       },
       "text_ocr": "Ouerlent en herre sine horch ganz oder let he se sime unghenoten, de borghere ne sin nicht plichtich to uolgende an ghenen mit eren borcblene, se behaldet it, uan deme se it ghehat hebbet, uor ir rechte len oder se uolghet dar mede in den, deme het ghelcnt heuet uor en recht len; ir ghebow upper borch sal men ene ghelden, of se ne willet nicht bliuen.",
       "text_original": {
-        "text": "Ouerlent en herre sine horch ganz oder let he se sime unghenoten, de borghere ne sin nicht plichtich to uolgende an ghenen mit eren borcblene, se behaldet it, uan deme se it ghehat hebbet, uor ir rechte len oder se uolghet dar mede in den, deme het ghelcnt heuet uor en recht len; ir ghebow upper borch sal men ene ghelden, of se ne willet nicht bliuen.",
-        "provenienz": "quelle"
+        "text": "Ouerlent en herre sine borch ganz oder let he se sime unghenoten, de borghere ne sin nicht plichtich to uolgende an ghenen mit eren borchlene, se behaldet it, uan deme se it ghehat hebbet, uor ir rechte len oder se uolghet dar mede in den, deme het ghelent heuet uor en recht len; ir ghebow upper borch sal men ene ghelden, of se ne willet nicht bliuen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "horch",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borch",
+          "beleg_druck": "Druckbild Lübben S. 140"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "borcblene,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borchlene,",
+          "beleg_druck": "Druckbild Lübben S. 140"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghelcnt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghelent",
+          "beleg_druck": "Druckbild Lübben S. 140"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Verleiht ein Herr seine Burg ganz weiter oder lässt er sie einem Nicht-Ebenbürtigen auf, so sind die Burgmannen nicht verpflichtet, jenem mit ihrem Burglehen zu folgen; sie behalten es von dem, von dem sie es hatten, als ihr rechtes Lehen, oder sie folgen damit dem, dem er es verliehen hat, als rechtes Lehen; ihre Bauten auf der Burg soll man ihnen bezahlen, wenn sie nicht bleiben wollen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-71-s12-r1",
+          "typ": "Rechtssatz",
+          "satz": "Verleiht ein Herr seine Burg ganz weiter oder lässt er sie einem Nicht-Ebenbürtigen auf, so sind die Burgmannen nicht verpflichtet, jenem mit ihrem Burglehen zu folgen; sie behalten es von dem, von dem sie es hatten, als ihr rechtes Lehen, oder sie folgen damit dem, dem er es verliehen hat, als rechtes Lehen; ihre Bauten auf der Burg soll man ihnen bezahlen, wenn sie nicht bleiben wollen.",
+          "adressat": "rolle:burgmann",
+          "modalitaet": "darf",
+          "handlung": "dem neuen, unebenbürtigen Burgherrn die Folge verweigern und sein Lehen als rechtes Lehen behalten",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ouerlent en herre sine borch ganz oder let he se sime unghenoten, de borghere ne sin nicht plichtich to uolgende an ghenen mit eren borchlene, se behaldet it, uan deme se it ghehat hebbet, uor ir rechte len oder se uolghet dar mede in den, deme het ghelent heuet uor en recht len; ir ghebow upper borch sal men ene ghelden, of se ne willet nicht bliuen.",
+          "beleg": "lehnrecht-71 § 12",
+          "begriffe": [
+            "begriff:burglehen",
+            "begriff:heerschild",
+            "begriff:lehnsfolge",
+            "begriff:gebaeude"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-71-s13",
       "typ": "Paragraph",
       "nr": 13,
       "zitierform": "Lnr. 71 § 13",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "140",
         "zeile": 22,
@@ -456,22 +1258,58 @@
       },
       "text_ocr": "An borcblene is aneuelle unde wedde des herren unde ghedinghe als in anderen lene.",
       "text_original": {
-        "text": "An borcblene is aneuelle unde wedde des herren unde ghedinghe als in anderen lene.",
-        "provenienz": "quelle"
+        "text": "An borchlene is aneuelle unde wedde des herren unde ghedinghe als in anderen lene.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "borcblene",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borchlene",
+          "beleg_druck": "Druckbild Lübben S. 140"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "An Burglehen gibt es Anfall und Gewette des Herrn und Gedinge wie an anderen Lehen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-71-s13-r1",
+          "typ": "Rechtssatz",
+          "satz": "An Burglehen gibt es Anfall und Gewette des Herrn und Gedinge wie an anderen Lehen.",
+          "adressat": "rolle:person",
+          "modalitaet": "ist",
+          "handlung": "am Burglehen gibt es Anfall, Gewette und Gedinge",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "An borchlene is aneuelle unde wedde des herren unde ghedinghe als in anderen lene.",
+          "beleg": "lehnrecht-71 § 13",
+          "begriffe": [
+            "begriff:burglehen",
+            "begriff:anfall",
+            "begriff:gedinge",
+            "begriff:gewette"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-71-s14",
       "typ": "Paragraph",
       "nr": 14,
       "zitierform": "Lnr. 71 § 14",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "140",
         "zeile": 23,
@@ -490,21 +1328,46 @@
       "text_ocr": "Lent en borghere sin borchlen eneme to lene, he ne can it eme mit lenrechte nicht breken; he daruet auer der uolghe dar an, it ne come also, alse hir uore gheredet is.",
       "text_original": {
         "text": "Lent en borghere sin borchlen eneme to lene, he ne can it eme mit lenrechte nicht breken; he daruet auer der uolghe dar an, it ne come also, alse hir uore gheredet is.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Verleiht ein Burgmann sein Burglehen einem zu Lehen, so kann er es ihm nach Lehnrecht nicht brechen; dieser entbehrt aber der Folge daran, es sei denn, es kommt so, wie hier zuvor gesagt ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-71-s14-r1",
+          "typ": "Rechtssatz",
+          "satz": "Verleiht ein Burgmann sein Burglehen einem zu Lehen, so kann er es ihm nach Lehnrecht nicht brechen; dieser entbehrt aber der Folge daran, es sei denn, es kommt so, wie hier zuvor gesagt ist.",
+          "adressat": "rolle:burgmann",
+          "modalitaet": "darf_nicht",
+          "handlung": "eine selbst vorgenommene Verleihung des Burglehens brechen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Lent en borghere sin borchlen eneme to lene, he ne can it eme mit lenrechte nicht breken; he daruet auer der uolghe dar an, it ne come also, alse hir uore gheredet is.",
+          "beleg": "lehnrecht-71 § 14",
+          "begriffe": [
+            "begriff:burglehen",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-71-s15",
       "typ": "Paragraph",
       "nr": 15,
       "zitierform": "Lnr. 71 § 15",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "140",
         "zeile": 26,
@@ -522,22 +1385,57 @@
       },
       "text_ocr": "De man uolghet borcblene unde erft it sime sone, al si beyde borch unde borchlen eghen des herren, det eme ghelent heuet oder ir ander.",
       "text_original": {
-        "text": "De man uolghet borcblene unde erft it sime sone, al si beyde borch unde borchlen eghen des herren, det eme ghelent heuet oder ir ander.",
-        "provenienz": "quelle"
+        "text": "De man uolghet borchlene unde erft it sime sone, al si beyde borch unde borchlen eghen des herren, det eme ghelent heuet oder ir ander.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "borcblene",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borchlene",
+          "beleg_druck": "Druckbild Lübben S. 140"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Mann folgt dem Burglehen und vererbt es seinem Sohn, auch wenn Burg und Burglehen Eigen des Herrn sind, der es ihm verliehen hat, oder eines anderen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-71-s15-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Mann folgt dem Burglehen und vererbt es seinem Sohn, auch wenn Burg und Burglehen Eigen des Herrn sind, der es ihm verliehen hat, oder eines anderen.",
+          "adressat": "rolle:burgmann",
+          "modalitaet": "darf",
+          "handlung": "Burglehen vererben und ihm folgen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De man uolghet borchlene unde erft it sime sone, al si beyde borch unde borchlen eghen des herren, det eme ghelent heuet oder ir ander.",
+          "beleg": "lehnrecht-71 § 15",
+          "begriffe": [
+            "begriff:burglehen",
+            "begriff:lehnsfolge",
+            "begriff:lehnserbrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-71-s16",
       "typ": "Paragraph",
       "nr": 16,
       "zitierform": "Lnr. 71 § 16",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "140",
         "zeile": 29,
@@ -555,22 +1453,100 @@
       },
       "text_ocr": "Swe auer borghere unde borghe heuet, sterft he, de wile sin kint oder andre sine cruen to lantrechte oder to lenrechte umbelent sin mit der borch, de borghere sin plichtich en allen to swerende truwe unde holt to wesende, alse borghere eren herren solen wesen, se sin wif eder man, unde ire borch en to haldene weder aller niallekeme na borghere rechte. Dit sal don ir iewelicb, de wile he sin borghere wesen wil I. Sin borchlen ne darf he auer nicht mer dan uan ir eneme untfan.",
       "text_original": {
-        "text": "Swe auer borghere unde borghe heuet, sterft he, de wile sin kint oder andre sine cruen to lantrechte oder to lenrechte umbelent sin mit der borch, de borghere sin plichtich en allen to swerende truwe unde holt to wesende, alse borghere eren herren solen wesen, se sin wif eder man, unde ire borch en to haldene weder aller niallekeme na borghere rechte. Dit sal don ir iewelicb, de wile he sin borghere wesen wil I. Sin borchlen ne darf he auer nicht mer dan uan ir eneme untfan.",
-        "provenienz": "quelle"
+        "text": "Swe auer borghere unde borghe heuet, sterft he, de wile sin kint oder andre sine eruen to lantrechte oder to lenrechte umbelent sin mit der borch, de borghere sin plichtich en allen to swerende truwe unde holt to wesende, alse borghere eren herren solen wesen, se sin wif eder man, unde ire borch en to haldene weder aller mallekeme na borghere rechte. Dit sal don ir iewelich, de wile he sin borghere wesen wil. Sin borchlen ne darf he auer nicht mer dan uan ir eneme untfan.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "cruen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eruen",
+          "beleg_druck": "Druckbild Lübben S. 140–141"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "niallekeme",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mallekeme",
+          "beleg_druck": "Druckbild Lübben S. 140–141"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "iewelicb,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "iewelich,",
+          "beleg_druck": "Druckbild Lübben S. 140–141"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wil I.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wil.",
+          "beleg_druck": "Druckbild Lübben S. 140–141"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer Burgmannen und Burgen hat und stirbt, während sein Kind oder seine anderen Erben nach Landrecht oder Lehnrecht mit der Burg noch unbelehnt sind, so sind die Burgmannen verpflichtet, ihnen allen zu schwören, treu und hold zu sein, wie Burgmannen ihren Herren sein sollen, seien es Frauen oder Männer, und ihre Burg ihnen gegen jedermann nach Burgmannenrecht zu halten. Das soll jeder tun, solange er ihr Burgmann sein will. Sein Burglehen braucht er aber nur von einem von ihnen zu empfangen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-71-s16-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer Burgmannen und Burgen hat und stirbt, während sein Kind oder seine anderen Erben nach Landrecht oder Lehnrecht mit der Burg noch unbelehnt sind, so sind die Burgmannen verpflichtet, ihnen allen zu schwören, treu und hold zu sein, wie Burgmannen ihren Herren sein sollen, seien es Frauen oder Männer, und ihre Burg ihnen gegen jedermann nach Burgmannenrecht zu halten. Das soll jeder tun, solange er ihr Burgmann sein will.",
+          "adressat": "rolle:burgmann",
+          "modalitaet": "muss",
+          "handlung": "den unbelehnten Erben des Burgherrn Treue schwören und die Burg halten",
+          "objekt": null,
+          "objekt_rolle": "rolle:erbe",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe auer borghere unde borghe heuet, sterft he, de wile sin kint oder andre sine eruen to lantrechte oder to lenrechte umbelent sin mit der borch, de borghere sin plichtich en allen to swerende truwe unde holt to wesende, alse borghere eren herren solen wesen, se sin wif eder man, unde ire borch en to haldene weder aller mallekeme na borghere rechte. Dit sal don ir iewelich, de wile he sin borghere wesen wil.",
+          "beleg": "lehnrecht-71 § 16",
+          "begriffe": [
+            "begriff:burglehen",
+            "begriff:treue",
+            "begriff:burg"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-71-s16-r2",
+          "typ": "Rechtssatz",
+          "satz": "Sein Burglehen braucht er aber nur von einem von ihnen zu empfangen.",
+          "adressat": "rolle:burgmann",
+          "modalitaet": "muss",
+          "handlung": "sein Burglehen nur von einem Erben empfangen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sin borchlen ne darf he auer nicht mer dan uan ir eneme untfan.",
+          "beleg": "lehnrecht-71 § 16",
+          "begriffe": [
+            "begriff:burglehen",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-71-s17",
       "typ": "Paragraph",
       "nr": 17,
       "zitierform": "Lnr. 71 § 17",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "141",
         "zeile": 2,
@@ -589,15 +1565,45 @@
       },
       "text_ocr": "Van des rikes gode mot men wol borchlen lenen, alne si de horch eghen.",
       "text_original": {
-        "text": "Van des rikes gode mot men wol borchlen lenen, alne si de horch eghen.",
-        "provenienz": "quelle"
+        "text": "Van des rikes gode mot men wol borchlen lenen, alne si de borch eghen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "horch",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borch",
+          "beleg_druck": "Druckbild Lübben S. 141"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Vom Reichsgut kann man wohl Burglehen verleihen, auch wenn die Burg Eigen ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-71-s17-r1",
+          "typ": "Rechtssatz",
+          "satz": "Vom Reichsgut kann man wohl Burglehen verleihen, auch wenn die Burg Eigen ist.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "vom Reichsgut Burglehen verleihen, auch wenn die Burg Eigen ist",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Van des rikes gode mot men wol borchlen lenen, alne si de borch eghen.",
+          "beleg": "lehnrecht-71 § 17",
+          "begriffe": [
+            "begriff:burglehen",
+            "begriff:eigen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-71-s18",
@@ -622,22 +1628,57 @@
       },
       "text_ocr": "Uan borchlene nis he nicht plichtich sinen herren to denende noch hofvart noch hereuart, mer upper horch sal he wonen unde se weren, of ses bedarf unde sime herren ordel uinden to borchrechte.",
       "text_original": {
-        "text": "Uan borchlene nis he nicht plichtich sinen herren to denende noch hofvart noch hereuart, mer upper horch sal he wonen unde se weren, of ses bedarf unde sime herren ordel uinden to borchrechte.",
-        "provenienz": "quelle"
+        "text": "Uan borchlene nis he nicht plichtich sinen herren to denende noch hofvart noch hereuart, mer upper borch sal he wonen unde se weren, of ses bedarf unde sime herren ordel uinden to borchrechte.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "horch",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borch",
+          "beleg_druck": "Druckbild Lübben S. 141"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Vom Burglehen ist man nicht verpflichtet, seinem Herrn Hof- oder Heerfahrt zu leisten, sondern man soll auf der Burg wohnen und sie verteidigen, wenn es nötig ist, und seinem Herrn nach Burgrecht Urteil finden.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-71-s18-r1",
+          "typ": "Rechtssatz",
+          "satz": "Vom Burglehen ist man nicht verpflichtet, seinem Herrn Hof- oder Heerfahrt zu leisten, sondern man soll auf der Burg wohnen und sie verteidigen, wenn es nötig ist, und seinem Herrn nach Burgrecht Urteil finden.",
+          "adressat": "rolle:burgmann",
+          "modalitaet": "muss",
+          "handlung": "auf der Burg wohnen, sie verteidigen und Urteil finden; Hof- und Heerfahrt schuldet er nicht",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Uan borchlene nis he nicht plichtich sinen herren to denende noch hofvart noch hereuart, mer upper borch sal he wonen unde se weren, of ses bedarf unde sime herren ordel uinden to borchrechte.",
+          "beleg": "lehnrecht-71 § 18",
+          "begriffe": [
+            "begriff:burglehen",
+            "begriff:reichsdienst",
+            "begriff:burgrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-71-s19",
       "typ": "Paragraph",
       "nr": 19,
       "zitierform": "Lnr. 71 § 19",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "141",
         "zeile": 7,
@@ -655,22 +1696,83 @@
       },
       "text_ocr": "Borchrecht ne mach de herre nerghene hebben mer uppe sinen borghen. Ordel uinden unde tuch weseu ne mot nin man, he ne hebbe borchlen uan deme herren. Oc ne mach men uan borglene noch ordel uinden noch tuch wesen ouer den, de recht len beuet, noch ghene ouer desen.",
       "text_original": {
-        "text": "Borchrecht ne mach de herre nerghene hebben mer uppe sinen borghen. Ordel uinden unde tuch weseu ne mot nin man, he ne hebbe borchlen uan deme herren. Oc ne mach men uan borglene noch ordel uinden noch tuch wesen ouer den, de recht len beuet, noch ghene ouer desen.",
-        "provenienz": "quelle"
+        "text": "Borchrecht ne mach de herre nerghene hebben mer uppe sinen borghen. Ordel uinden unde tuch wesen ne mot nin man, he ne hebbe borchlen uan deme herren. Oc ne mach men uan borglene noch ordel uinden noch tuch wesen ouer den, de recht len heuet, noch ghene ouer desen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "weseu",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wesen",
+          "beleg_druck": "Druckbild Lübben S. 141"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beuet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "heuet,",
+          "beleg_druck": "Druckbild Lübben S. 141"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Burgrecht kann der Herr nirgends halten außer auf seinen Burgen. Urteil finden und Zeuge sein darf darin niemand, der kein Burglehen vom Herrn hat. Auch kann man vom Burglehen aus weder Urteil finden noch Zeuge sein über den, der rechtes Lehen hat, noch jener über diesen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-71-s19-r1",
+          "typ": "Rechtssatz",
+          "satz": "Burgrecht kann der Herr nirgends halten außer auf seinen Burgen.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf",
+          "handlung": "Burgrecht nur auf seinen Burgen halten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Borchrecht ne mach de herre nerghene hebben mer uppe sinen borghen.",
+          "beleg": "lehnrecht-71 § 19",
+          "begriffe": [
+            "begriff:burgrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-71-s19-r2",
+          "typ": "Rechtssatz",
+          "satz": "Urteil finden und Zeuge sein darf darin niemand, der kein Burglehen vom Herrn hat. Auch kann man vom Burglehen aus weder Urteil finden noch Zeuge sein über den, der rechtes Lehen hat, noch jener über diesen.",
+          "adressat": "rolle:burgmann",
+          "modalitaet": "darf",
+          "handlung": "allein im Burggericht urteilen und zeugen, nicht über rechte Lehen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ordel uinden unde tuch wesen ne mot nin man, he ne hebbe borchlen uan deme herren. Oc ne mach men uan borglene noch ordel uinden noch tuch wesen ouer den, de recht len heuet, noch ghene ouer desen.",
+          "beleg": "lehnrecht-71 § 19",
+          "begriffe": [
+            "begriff:burgrecht",
+            "begriff:zeugenbeweis",
+            "begriff:burglehen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-71-s20",
       "typ": "Paragraph",
       "nr": 20,
       "zitierform": "Lnr. 71 § 20",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXIII"
+      },
       "luebben": {
         "seite": "141",
         "zeile": 11,
@@ -689,14 +1791,55 @@
       "text_ocr": "Van iewelkeme andren lene ane borchlen mot de man ordel uinden ouer den andren unde tuch wesen, de an deme hereschilde is vulcomen, ane uppe uorsten uanlen. De uorste mach auer ordel uinden unde tuch wesen ouer iewelken man des rikes.",
       "text_original": {
         "text": "Van iewelkeme andren lene ane borchlen mot de man ordel uinden ouer den andren unde tuch wesen, de an deme hereschilde is vulcomen, ane uppe uorsten uanlen. De uorste mach auer ordel uinden unde tuch wesen ouer iewelken man des rikes.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Von jedem anderen Lehen außer Burglehen kann der Mann, der im Heerschild vollkommen ist, über den anderen Urteil finden und Zeuge sein, außer über fürstliche Fahnenlehen. Der Fürst aber kann über jeden Mann des Reiches Urteil finden und Zeuge sein.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-71-s20-r1",
+          "typ": "Rechtssatz",
+          "satz": "Von jedem anderen Lehen außer Burglehen kann der Mann, der im Heerschild vollkommen ist, über den anderen Urteil finden und Zeuge sein, außer über fürstliche Fahnenlehen.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "im Heerschild vollkommen über alle Lehen urteilen und zeugen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "Fahnenlehen der Fürsten",
+          "wortlaut": "Van iewelkeme andren lene ane borchlen mot de man ordel uinden ouer den andren unde tuch wesen, de an deme hereschilde is vulcomen, ane uppe uorsten uanlen.",
+          "beleg": "lehnrecht-71 § 20",
+          "begriffe": [
+            "begriff:heerschild",
+            "begriff:zeugenbeweis",
+            "begriff:lehnsgericht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-71-s20-r2",
+          "typ": "Rechtssatz",
+          "satz": "Der Fürst aber kann über jeden Mann des Reiches Urteil finden und Zeuge sein.",
+          "adressat": "rolle:fuerst",
+          "modalitaet": "darf",
+          "handlung": "über jeden Mann des Reichs urteilen und zeugen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De uorste mach auer ordel uinden unde tuch wesen ouer iewelken man des rikes.",
+          "beleg": "lehnrecht-71 § 20",
+          "begriffe": [
+            "begriff:zeugenbeweis",
+            "begriff:lehnsgericht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-71-s21",
@@ -721,22 +1864,91 @@
       },
       "text_ocr": "Uorste het dor dat uorste des rikes, dat J) sin uanlen |, dar he uorste af wesen sal, niman uor em untfan ne sal. Swen it uor em en ander untfeyd, det eme lent, so nis he de uordereste in der leninghe nicht; dor dat ne mach he in der leninghe nin uorste sin. Swe uanlen heuet unde uorste is, de ne sal ninen leyen to heren hebben ane den coninch.",
       "text_original": {
-        "text": "Uorste het dor dat uorste des rikes, dat J) sin uanlen |, dar he uorste af wesen sal, niman uor em untfan ne sal. Swen it uor em en ander untfeyd, det eme lent, so nis he de uordereste in der leninghe nicht; dor dat ne mach he in der leninghe nin uorste sin. Swe uanlen heuet unde uorste is, de ne sal ninen leyen to heren hebben ane den coninch.",
-        "provenienz": "quelle"
+        "text": "Uorste het dor dat uorste des rikes, dat sin uanlen, dar he uorste af wesen sal, niman uor em untfan ne sal. Swen it uor em en ander untfeyd, det eme lent, so nis he de uordereste in der leninghe nicht; dor dat ne mach he in der leninghe nin uorste sin. Swe uanlen heuet unde uorste is, de ne sal ninen leyen to heren hebben ane den coninch.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "J) sin",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sin",
+          "beleg_druck": "Druckbild Lübben S. 141"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uanlen |,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uanlen,",
+          "beleg_druck": "Druckbild Lübben S. 141"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uanlen",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 141",
+          "hinweis": "„dat sin uanlen“: Fn. 1: Hs. dat he sin"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Fürst des Reiches heißt er deshalb, weil niemand vor ihm sein Fahnenlehen empfangen soll, um dessentwillen er Fürst sein soll. Empfängt es ein anderer vor ihm, der es ihm verleiht, so ist er nicht der Erste in der Belehnung; darum kann er in dieser Belehnung kein Fürst sein. Wer Fahnenlehen hat und Fürst ist, soll keinen Laien zum Herrn haben außer dem König.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-71-s21-r1",
+          "typ": "Rechtssatz",
+          "satz": "Fürst des Reiches heißt er deshalb, weil niemand vor ihm sein Fahnenlehen empfangen soll, um dessentwillen er Fürst sein soll. Empfängt es ein anderer vor ihm, der es ihm verleiht, so ist er nicht der Erste in der Belehnung; darum kann er in dieser Belehnung kein Fürst sein.",
+          "adressat": "rolle:fuerst",
+          "modalitaet": "ist",
+          "handlung": "Reichsfürst, weil niemand vor ihm sein Fahnenlehen empfängt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Uorste het dor dat uorste des rikes, dat sin uanlen, dar he uorste af wesen sal, niman uor em untfan ne sal. Swen it uor em en ander untfeyd, det eme lent, so nis he de uordereste in der leninghe nicht; dor dat ne mach he in der leninghe nin uorste sin.",
+          "beleg": "lehnrecht-71 § 21",
+          "begriffe": [
+            "begriff:gerichtsleihe",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-71-s21-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wer Fahnenlehen hat und Fürst ist, soll keinen Laien zum Herrn haben außer dem König.",
+          "adressat": "rolle:fuerst",
+          "modalitaet": "darf_nicht",
+          "handlung": "einen anderen Laien als den König zum Herrn haben",
+          "objekt": null,
+          "objekt_rolle": "rolle:koenig",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe uanlen heuet unde uorste is, de ne sal ninen leyen to heren hebben ane den coninch.",
+          "beleg": "lehnrecht-71 § 21",
+          "begriffe": [
+            "begriff:gerichtsleihe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-71-s22",
       "typ": "Paragraph",
       "nr": 22,
       "zitierform": "Lnr. 71 § 22",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "141",
         "zeile": 22,
@@ -755,21 +1967,56 @@
       "text_ocr": "Vppe iewelic des uorsten len ane uanlen mot iewelk man, de uan sinen herren belent is, ghetuch wesen unde ordel uinden, of he anme hereschilde vulcomen is.",
       "text_original": {
         "text": "Vppe iewelic des uorsten len ane uanlen mot iewelk man, de uan sinen herren belent is, ghetuch wesen unde ordel uinden, of he anme hereschilde vulcomen is.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uan sinen herren",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 141",
+          "hinweis": "„uan“ und „of“ kursiv; Fn. 2: Hs. iewelk man vulcomen sin anme hereschilde de sinen herren belent is ghetuch wesen unde ordel uinden"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Über jedes Lehen des Fürsten außer dem Fahnenlehen kann jeder Mann, der von seinem Herrn belehnt ist, Zeuge sein und Urteil finden, wenn er im Heerschild vollkommen ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-71-s22-r1",
+          "typ": "Rechtssatz",
+          "satz": "Über jedes Lehen des Fürsten außer dem Fahnenlehen kann jeder Mann, der von seinem Herrn belehnt ist, Zeuge sein und Urteil finden, wenn er im Heerschild vollkommen ist.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "im Heerschild vollkommen über jedes Lehen des Fürsten außer dem Fahnenlehen zeugen und urteilen",
+          "objekt": null,
+          "objekt_rolle": "rolle:fuerst",
+          "bedingung": null,
+          "ausnahme": "Fahnenlehen",
+          "wortlaut": "Vppe iewelic des uorsten len ane uanlen mot iewelk man, de uan sinen herren belent is, ghetuch wesen unde ordel uinden, of he anme hereschilde vulcomen is.",
+          "beleg": "lehnrecht-71 § 22",
+          "begriffe": [
+            "begriff:heerschild",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-71-s23",
       "typ": "Paragraph",
       "nr": 23,
       "zitierform": "Lnr. 71 § 23",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "141",
         "zeile": 24,
@@ -789,14 +2036,35 @@
       "text_ocr": "Nin man ne mach oc weygheren to lenrechte ordel to uindene, tuch unde uoresprake to wesene, de herre uppen man unde de man uppen herren, de mach uppen mach.",
       "text_original": {
         "text": "Nin man ne mach oc weygheren to lenrechte ordel to uindene, tuch unde uoresprake to wesene, de herre uppen man unde de man uppen herren, de mach uppen mach.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
-        "text": "Niemand kann sich auch weigern, im Lehngericht Urteil zu finden, Zeuge und Vorsprecher zu sein – der Herr gegen den Mann und der Mann gegen den Herrn, wer es (nach seinem Stand) vermag.",
+        "text": "Niemand kann sich auch weigern, im Lehngericht Urteil zu finden, Zeuge und Vorsprecher zu sein, der Herr gegen den Mann und der Mann gegen den Herrn, der Verwandte gegen den Verwandten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-71-s23-r1",
+          "typ": "Rechtssatz",
+          "satz": "Niemand kann sich auch weigern, im Lehngericht Urteil zu finden, Zeuge und Vorsprecher zu sein, der Herr gegen den Mann und der Mann gegen den Herrn, der Verwandte gegen den Verwandten.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "im Lehngericht Urteil, Zeugnis oder Vorsprache verweigern, auch gegen Herrn, Mann oder Verwandten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Nin man ne mach oc weygheren to lenrechte ordel to uindene, tuch unde uoresprake to wesene, de herre uppen man unde de man uppen herren, de mach uppen mach.",
+          "beleg": "lehnrecht-71 § 23",
+          "begriffe": [
+            "begriff:lehnsgericht",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

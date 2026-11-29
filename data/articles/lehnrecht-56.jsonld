@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-56",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 56,
   "zitierform": "Lnr. 56",
@@ -17,21 +17,49 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:gesamthand",
+      "begriff:lehnsfolge",
+      "begriff:heerschild",
+      "begriff:lehnsgewere",
+      "begriff:vormundschaft",
+      "begriff:gedinge"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:frau",
+      "rolle:lehnsmann",
+      "rolle:lehnsherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-2",
+      "art": "inhaltlich",
+      "grund": "Lehnsfähigkeit",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lehnrecht-32",
+      "art": "inhaltlich",
+      "grund": "Gesamthand",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-56-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 56 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: IX"
+      },
       "luebben": {
         "seite": "125",
         "zeile": 5,
@@ -49,22 +77,93 @@
       },
       "text_ocr": "Oc mach de man göd untfan mit euer urowen, so dat he se an deme göde uorsta unde uolghe dar mede an enen andren herren, of ir herre sterue, dat ir der uolghe nicht ne tosta, wan se des herescildes daruet. De man heuet den herescilt unde de were uan der urowen half an deme gode, dor dat heuet he de uolghe dar an.",
       "text_original": {
-        "text": "Oc mach de man göd untfan mit euer urowen, so dat he se an deme göde uorsta unde uolghe dar mede an enen andren herren, of ir herre sterue, dat ir der uolghe nicht ne tosta, wan se des herescildes daruet. De man heuet den herescilt unde de were uan der urowen half an deme gode, dor dat heuet he de uolghe dar an.",
-        "provenienz": "quelle"
+        "text": "Oc mach de man göd untfan mit ener urowen, so dat he se an deme göde uorsta unde uolghe dar mede an enen andren herren, of ir herre sterue, dat ir der uolghe nicht ne tosta, wan se des herescildes daruet. De man heuet den herescilt unde de were uan der urowen half an deme gode, dor dat heuet he de uolghe dar an.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "euer",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ener",
+          "beleg_druck": "Druckbild Lübben S. 125"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ir der uolghe",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 125",
+          "hinweis": "„der“ kursiv, fehlt Hs. (Fn. 2)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Auch kann der Mann Gut zusammen mit einer Frau empfangen, so dass er sie an dem Gut vertritt und damit einem anderen Herrn folgt, wenn ihr Herr stirbt, da ihr die Folge nicht zusteht, weil sie des Heerschilds entbehrt. Der Mann hat den Heerschild, und die Gewere an dem Gut hat er von der Frau her; darum hat er die Folge daran.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-56-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Auch kann der Mann Gut zusammen mit einer Frau empfangen, so dass er sie an dem Gut vertritt und damit einem anderen Herrn folgt, wenn ihr Herr stirbt, da ihr die Folge nicht zusteht, weil sie des Heerschilds entbehrt. Der Mann hat den Heerschild, und die Gewere an dem Gut hat er von der Frau her; darum hat er die Folge daran.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "mit einer Frau Gut empfangen, sie vertreten und der Folge walten",
+          "objekt": null,
+          "objekt_rolle": "rolle:frau",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Oc mach de man göd untfan mit ener urowen, so dat he se an deme göde uorsta unde uolghe dar mede an enen andren herren, of ir herre sterue, dat ir der uolghe nicht ne tosta, wan se des herescildes daruet. De man heuet den herescilt unde de were uan der urowen half an deme gode, dor dat heuet he de uolghe dar an.",
+          "beleg": "lehnrecht-56 § 1",
+          "begriffe": [
+            "begriff:gesamthand",
+            "begriff:lehnsfolge",
+            "begriff:heerschild"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-56-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Der Frau steht die Folge nicht zu, weil sie des Heerschilds entbehrt.",
+          "adressat": "rolle:frau",
+          "modalitaet": "ist",
+          "handlung": "mangels Heerschilds ohne Folge",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "dat ir der uolghe nicht ne tosta, wan se des herescildes daruet",
+          "beleg": "lehnrecht-56 § 1",
+          "begriffe": [
+            "begriff:lehnsfaehigkeit",
+            "begriff:lehnsfolge"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-56-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 56 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "X",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "125",
         "zeile": 10,
@@ -82,22 +181,64 @@
       },
       "text_ocr": "Sterft auer de vrowe, uan der haluen he de were heuet in deme göde, sin leninghe heuet ende, de he to uoremuntscap untfenc, eme ne si recht len eder ghedinghe dar an ghelent",
       "text_original": {
-        "text": "Sterft auer de vrowe, uan der haluen he de were heuet in deme göde, sin leninghe heuet ende, de he to uoremuntscap untfenc, eme ne si recht len eder ghedinghe dar an ghelent",
-        "provenienz": "quelle"
+        "text": "Sterft auer de vrowe, uan der haluen he de were heuet in deme göde, sin leninghe heuet ende, de he to uoremuntscap untfenc, eme ne si recht len eder ghedinghe dar an ghelent.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghelent",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghelent.",
+          "beleg_druck": "Druckbild Lübben S. 125"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Stirbt aber die Frau, von der her er die Gewere an dem Gut hat, so endet seine Belehnung, die er als Vormundschaft empfangen hatte, es sei denn, ihm ist rechtes Lehen oder ein Gedinge daran verliehen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-56-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Stirbt aber die Frau, von der her er die Gewere an dem Gut hat, so endet seine Belehnung, die er als Vormundschaft empfangen hatte, es sei denn, ihm ist rechtes Lehen oder ein Gedinge daran verliehen.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "mit dem Tod der Frau die Belehnung verlieren",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn ihm rechtes Lehen oder Gedinge verliehen ist",
+          "wortlaut": "Sterft auer de vrowe, uan der haluen he de were heuet in deme göde, sin leninghe heuet ende, de he to uoremuntscap untfenc, eme ne si recht len eder ghedinghe dar an ghelent.",
+          "beleg": "lehnrecht-56 § 2",
+          "begriffe": [
+            "begriff:gesamthand",
+            "begriff:vormundschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-56-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Lnr. 56 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "125",
         "zeile": 13,
@@ -115,22 +256,55 @@
       },
       "text_ocr": "Svve mer leninghe seghet in gode, dat men manlike lent, dan hir uore redet is, de seghet unrecht, it si herre eder man.",
       "text_original": {
-        "text": "Svve mer leninghe seghet in gode, dat men manlike lent, dan hir uore redet is, de seghet unrecht, it si herre eder man.",
-        "provenienz": "quelle"
+        "text": "Swe mer leninghe seghet in gode, dat men manlike lent, dan hir uore redet is, de seghet unrecht, it si herre eder man.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Svve",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Swe",
+          "beleg_druck": "Druckbild Lübben S. 125"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer behauptet, es gebe an Gut, das man als Mannlehen verleiht, mehr Belehnungsarten als hier vorher gesagt ist, der spricht unrecht, sei es Herr oder Mann.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-56-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer behauptet, es gebe an Gut, das man als Mannlehen verleiht, mehr Belehnungsarten als hier vorher gesagt ist, der spricht unrecht, sei es Herr oder Mann.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "weitere Arten von Mannlehen behaupten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe mer leninghe seghet in gode, dat men manlike lent, dan hir uore redet is, de seghet unrecht, it si herre eder man.",
+          "beleg": "lehnrecht-56 § 3",
+          "begriffe": [
+            "begriff:mannlehen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-56-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Lnr. 56 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XIII, XIIII"
+      },
       "luebben": {
         "seite": "125",
         "zeile": 15,
@@ -149,22 +323,129 @@
       },
       "text_ocr": "Let oc de urowe ir göd up eder wirt it ere mit lenrechte uordelt, ghene ne heuet dar nicht an, det mit ere untfenc. Let auer het eder wirt it eme uerdelt mit lenrechte, se ne uorluset dar mede nicht, weilt se in den gheweren sit. Lenen ne mach he oc io nicht dar an weder der urowen willen, ane dat ene uorlent an cumpt unde dar he mit lenrechte to dwunghen wirt. Swat dar ledich an wirt, dat is der urowen ledich unde nicht deme herren noch deme manne, de dat mit ere untfenc.",
       "text_original": {
-        "text": "Let oc de urowe ir göd up eder wirt it ere mit lenrechte uordelt, ghene ne heuet dar nicht an, det mit ere untfenc. Let auer het eder wirt it eme uerdelt mit lenrechte, se ne uorluset dar mede nicht, weilt se in den gheweren sit. Lenen ne mach he oc io nicht dar an weder der urowen willen, ane dat ene uorlent an cumpt unde dar he mit lenrechte to dwunghen wirt. Swat dar ledich an wirt, dat is der urowen ledich unde nicht deme herren noch deme manne, de dat mit ere untfenc.",
-        "provenienz": "quelle"
+        "text": "Let oc de urowe ir göd up eder wirt it ere mit lenrechte uordelt, ghene ne heuet dar nicht an, det mit ere untfenc. Let auer het eder wirt it eme uerdelt mit lenrechte, se ne uorluset dar mede nicht, went se in den gheweren sit. Lenen ne mach he oc io nicht dar an weder der urowen willen, ane dat ene uorlent an cumpt unde dar he mit lenrechte to dwunghen wirt. Swat dar ledich an wirt, dat is der urowen ledich unde nicht deme herren noch deme manne, de dat mit ere untfenc.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "weilt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "went",
+          "beleg_druck": "Druckbild Lübben S. 125"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Swat dar ledich",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 125",
+          "hinweis": "„Swat dar ledich an wirt“ kursiv, fehlt Hs., auch in einigen anderen (Fn. 4); Fn. 3: „io“ fehlt in der Tafel"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Lässt die Frau ihr Gut auf oder wird es ihr nach Lehnrecht abgesprochen, so hat der, der es mit ihr empfing, nichts mehr daran. Lässt aber er es auf oder wird es ihm nach Lehnrecht abgesprochen, so verliert sie dadurch nichts, weil sie in der Gewere sitzt. Er kann auch nie gegen den Willen der Frau daran verleihen, außer was als verliehenes Lehen anfällt und wozu er nach Lehnrecht gezwungen wird. Was daran frei wird, das wird der Frau frei und nicht dem Herrn noch dem Mann, der es mit ihr empfing.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-56-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Lässt die Frau ihr Gut auf oder wird es ihr nach Lehnrecht abgesprochen, so hat der, der es mit ihr empfing, nichts mehr daran.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "alles Recht verlieren, wenn die mitbelehnte Frau das Gut auflässt oder verliert",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Let oc de urowe ir göd up eder wirt it ere mit lenrechte uordelt, ghene ne heuet dar nicht an, det mit ere untfenc.",
+          "beleg": "lehnrecht-56 § 4",
+          "begriffe": [
+            "begriff:gesamthand",
+            "begriff:auflassung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-56-s4-r2",
+          "typ": "Rechtssatz",
+          "satz": "Lässt aber er es auf oder wird es ihm nach Lehnrecht abgesprochen, so verliert sie dadurch nichts, weil sie in der Gewere sitzt.",
+          "adressat": "rolle:frau",
+          "modalitaet": "wird",
+          "handlung": "durch Auflassung des Mannes nichts verlieren",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Let auer het eder wirt it eme uerdelt mit lenrechte, se ne uorluset dar mede nicht, went se in den gheweren sit.",
+          "beleg": "lehnrecht-56 § 4",
+          "begriffe": [
+            "begriff:gesamthand",
+            "begriff:lehnsgewere"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-56-s4-r3",
+          "typ": "Rechtssatz",
+          "satz": "Er kann auch nie gegen den Willen der Frau daran verleihen, außer was als verliehenes Lehen anfällt und wozu er nach Lehnrecht gezwungen wird.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf_nicht",
+          "handlung": "gegen den Willen der Frau verleihen",
+          "objekt": null,
+          "objekt_rolle": "rolle:frau",
+          "bedingung": null,
+          "ausnahme": "anfallendes verliehenes Gut und Lehnszwang",
+          "wortlaut": "Lenen ne mach he oc io nicht dar an weder der urowen willen, ane dat ene uorlent an cumpt unde dar he mit lenrechte to dwunghen wirt.",
+          "beleg": "lehnrecht-56 § 4",
+          "begriffe": [
+            "begriff:gesamthand",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-56-s4-r4",
+          "typ": "Rechtssatz",
+          "satz": "Was daran frei wird, das wird der Frau frei und nicht dem Herrn noch dem Mann, der es mit ihr empfing.",
+          "adressat": "rolle:frau",
+          "modalitaet": "darf",
+          "handlung": "alles daran ledig Werdende erhalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swat dar ledich an wirt, dat is der urowen ledich unde nicht deme herren noch deme manne, de dat mit ere untfenc.",
+          "beleg": "lehnrecht-56 § 4",
+          "begriffe": [
+            "begriff:gesamthand"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-56-s5",
       "typ": "Paragraph",
       "nr": 5,
       "zitierform": "Lnr. 56 § 5",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "125",
         "zeile": 24,
@@ -183,14 +464,45 @@
       "text_ocr": "Ghedinghe an uorlenden göde mach he uorlenen mit der urowen willen, unde wat dar ledich an wird, dor dat se beyde en vul recht hebbet mit ghesamneder hant an deme göde untfangen; he heuet de leninghe unde den herescilt, se heuet de suluen leninghe unde de ghewere.",
       "text_original": {
         "text": "Ghedinghe an uorlenden göde mach he uorlenen mit der urowen willen, unde wat dar ledich an wird, dor dat se beyde en vul recht hebbet mit ghesamneder hant an deme göde untfangen; he heuet de leninghe unde den herescilt, se heuet de suluen leninghe unde de ghewere.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Ein Gedinge an verliehenem Gut kann er mit dem Willen der Frau verleihen, und was daran frei wird, weil sie beide volles Recht zur gesamten Hand an dem Gut empfangen haben: er hat die Belehnung und den Heerschild, sie hat dieselbe Belehnung und die Gewere.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-56-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Ein Gedinge an verliehenem Gut kann er mit dem Willen der Frau verleihen, und was daran frei wird, weil sie beide volles Recht zur gesamten Hand an dem Gut empfangen haben: er hat die Belehnung und den Heerschild, sie hat dieselbe Belehnung und die Gewere.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "mit Willen der Frau Gedinge und Lediges verleihen",
+          "objekt": null,
+          "objekt_rolle": "rolle:frau",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ghedinghe an uorlenden göde mach he uorlenen mit der urowen willen, unde wat dar ledich an wird, dor dat se beyde en vul recht hebbet mit ghesamneder hant an deme göde untfangen; he heuet de leninghe unde den herescilt, se heuet de suluen leninghe unde de ghewere.",
+          "beleg": "lehnrecht-56 § 5",
+          "begriffe": [
+            "begriff:gesamthand",
+            "begriff:gedinge",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

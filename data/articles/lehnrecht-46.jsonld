@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-46",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 46,
   "zitierform": "Lnr. 46",
@@ -17,21 +17,41 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:zeugenbeweis",
+      "begriff:reichsdienst",
+      "begriff:heersteuer",
+      "begriff:lehnsgericht",
+      "begriff:ladung"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsherr",
+      "rolle:lehnsmann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-4",
+      "art": "inhaltlich",
+      "grund": "Reichsdienst",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-46-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 46 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "II",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: III, IIII"
+      },
       "luebben": {
         "seite": "121",
         "zeile": 6,
@@ -49,31 +69,131 @@
       },
       "text_ocr": "Nicht wan dre sake ne Art 46. mach de herre uppe den man tughen. Wat de man binnen len rechte sprict eder dot eder louet, wil hes besaken, dat mot de herre wol uortughen. Is deine manne des rikes denest ghebodeu mit ordelen, nnde heuet es de herre tuch in sinen mannen, det horden, he mot ene wol uortugben. Deghedinghet oc de herre sime manne to lenrechte, he suluen eme suluen uan munde to munde mit ordelen, dese dre sake mot de herre bet highen mit twTen sinen mannen, det horden unde saghen, dan es de man moghe uuschuldich werden.",
       "text_original": {
-        "text": "Nicht wan dre sake ne Art 46. mach de herre uppe den man tughen. Wat de man binnen len rechte sprict eder dot eder louet, wil hes besaken, dat mot de herre wol uortughen. Is deine manne des rikes denest ghebodeu mit ordelen, nnde heuet es de herre tuch in sinen mannen, det horden, he mot ene wol uortugben. Deghedinghet oc de herre sime manne to lenrechte, he suluen eme suluen uan munde to munde mit ordelen, dese dre sake mot de herre bet highen mit twTen sinen mannen, det horden unde saghen, dan es de man moghe uuschuldich werden.",
-        "provenienz": "quelle"
+        "text": "Nicht wan dre sake ne mach de herre uppe den man tughen. Wat de man binnen lenrechte sprict eder dot eder louet, wil hes besaken, dat mot de herre wol uortughen. Is deme manne des rikes denest gheboden mit ordelen, unde heuet es de herre tuch in sinen mannen, det horden, he mot ene wol uortughen. Deghedinghet oc de herre sime manne to lenrechte, he suluen eme suluen uan munde to munde mit ordelen, dese dre sake mot de herre bet tughen mit twen sinen mannen, det horden unde saghen, dan es de man moghe unschuldich werden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "ne Art 46. mach",
-          "lesung": "ne mach",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "Art 46. mach",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mach",
+          "beleg_druck": "Druckbild Lübben S. 121"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "len rechte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lenrechte",
+          "beleg_druck": "Druckbild Lübben S. 121"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deme",
+          "beleg_druck": "Druckbild Lübben S. 121"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghebodeu",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheboden",
+          "beleg_druck": "Druckbild Lübben S. 121"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nnde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 121"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uortugben.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uortughen.",
+          "beleg_druck": "Druckbild Lübben S. 121"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "highen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tughen",
+          "beleg_druck": "Druckbild Lübben S. 121"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "twTen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "twen",
+          "beleg_druck": "Druckbild Lübben S. 121"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uuschuldich",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unschuldich",
+          "beleg_druck": "Druckbild Lübben S. 121"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "to lenrechte, he",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 121",
+          "hinweis": "Fn. 1: „to“ steht doppelt; „suluen“ fehlt Hs. (Fn. 2)"
         }
       ],
       "uebersetzung_frei": {
         "text": "Nur in drei Sachen kann der Herr gegen den Mann Zeugnis führen. Was der Mann im Lehngericht spricht, tut oder gelobt – will er es leugnen, so kann der Herr es ihm wohl bezeugen. Ist dem Mann der Reichsdienst mit Urteilen geboten und hat der Herr dafür Zeugen unter seinen Mannen, die es hörten, so kann er es ihm wohl bezeugen. Lädt der Herr auch seinen Mann selbst von Mund zu Mund mit Urteilen nach Lehnrecht – diese drei Sachen kann der Herr mit zwei seiner Mannen, die es hörten und sahen, leichter bezeugen, als der Mann sich davon reinigen kann.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-46-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Nur in drei Sachen kann der Herr gegen den Mann Zeugnis führen. Was der Mann im Lehngericht spricht, tut oder gelobt – will er es leugnen, so kann der Herr es ihm wohl bezeugen. Ist dem Mann der Reichsdienst mit Urteilen geboten und hat der Herr dafür Zeugen unter seinen Mannen, die es hörten, so kann er es ihm wohl bezeugen. Lädt der Herr auch seinen Mann selbst von Mund zu Mund mit Urteilen nach Lehnrecht – diese drei Sachen kann der Herr mit zwei seiner Mannen, die es hörten und sahen, leichter bezeugen, als der Mann sich davon reinigen kann.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf",
+          "handlung": "nur über Handeln im Lehngericht, gebotenen Reichsdienst und mündliche Ladung gegen den Mann zeugen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Nicht wan dre sake ne mach de herre uppe den man tughen. Wat de man binnen lenrechte sprict eder dot eder louet, wil hes besaken, dat mot de herre wol uortughen. Is deme manne des rikes denest gheboden mit ordelen, unde heuet es de herre tuch in sinen mannen, det horden, he mot ene wol uortughen. Deghedinghet oc de herre sime manne to lenrechte, he suluen eme suluen uan munde to munde mit ordelen, dese dre sake mot de herre bet tughen mit twen sinen mannen, det horden unde saghen, dan es de man moghe unschuldich werden.",
+          "beleg": "lehnrecht-46 § 1",
+          "begriffe": [
+            "begriff:zeugenbeweis",
+            "begriff:lehnsgericht",
+            "begriff:reichsdienst",
+            "begriff:ladung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-46-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 46 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "V",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "121",
         "zeile": 16,
@@ -91,22 +211,80 @@
       },
       "text_ocr": "Heuet de man twe herren eder mer, de eme alle des rikes denest bedet mit ordelen, de it eme erst bot, mit deine sal he Haren unde den andren allen heresture gheueu, den tegheden schilliuch eder punt, dat he iarlikes uan eme heuet.",
       "text_original": {
-        "text": "Heuet de man twe herren eder mer, de eme alle des rikes denest bedet mit ordelen, de it eme erst bot, mit deine sal he Haren unde den andren allen heresture gheueu, den tegheden schilliuch eder punt, dat he iarlikes uan eme heuet.",
-        "provenienz": "quelle"
+        "text": "Heuet de man twe herren eder mer, de eme alle des rikes denest bedet mit ordelen, de it eme erst bot, mit deme sal he uaren unde den andren allen heresture gheuen, den tegheden schillinch eder punt, dat he iarlikes uan eme heuet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deme",
+          "beleg_druck": "Druckbild Lübben S. 121"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Haren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uaren",
+          "beleg_druck": "Druckbild Lübben S. 121"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gheueu,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheuen,",
+          "beleg_druck": "Druckbild Lübben S. 121"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "schilliuch",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schillinch",
+          "beleg_druck": "Druckbild Lübben S. 121"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Hat der Mann zwei oder mehr Herren, die ihm alle den Reichsdienst mit Urteilen gebieten, so soll er mit dem fahren, der es ihm zuerst gebot, und allen anderen Heersteuer geben: den zehnten Schilling oder das zehnte Pfund dessen, was er jährlich von ihnen hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-46-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Hat der Mann zwei oder mehr Herren, die ihm alle den Reichsdienst mit Urteilen gebieten, so soll er mit dem fahren, der es ihm zuerst gebot, und allen anderen Heersteuer geben: den zehnten Schilling oder das zehnte Pfund dessen, was er jährlich von ihnen hat.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "mit dem Herrn fahren, der es zuerst gebot, und den anderen Heersteuer geben",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Heuet de man twe herren eder mer, de eme alle des rikes denest bedet mit ordelen, de it eme erst bot, mit deme sal he uaren unde den andren allen heresture gheuen, den tegheden schillinch eder punt, dat he iarlikes uan eme heuet.",
+          "beleg": "lehnrecht-46 § 2",
+          "begriffe": [
+            "begriff:reichsdienst",
+            "begriff:heersteuer"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-46-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Lnr. 46 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "121",
         "zeile": 19,
@@ -125,15 +303,44 @@
       },
       "text_ocr": "Nyn herre ne mot oc des rikes denest beclen sime manne, it ne si eme uore mit ordelen gheboden.",
       "text_original": {
-        "text": "Nyn herre ne mot oc des rikes denest beclen sime manne, it ne si eme uore mit ordelen gheboden.",
-        "provenienz": "quelle"
+        "text": "Nyn herre ne mot oc des rikes denest beden sime manne, it ne si eme uore mit ordelen gheboden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beclen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "beden",
+          "beleg_druck": "Druckbild Lübben S. 121"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Kein Herr darf seinem Mann den Reichsdienst gebieten, wenn er ihm nicht zuvor mit Urteilen geboten worden ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-46-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Kein Herr darf seinem Mann den Reichsdienst gebieten, wenn er ihm nicht zuvor mit Urteilen geboten worden ist.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf_nicht",
+          "handlung": "Reichsdienst gebieten, der ihm nicht selbst mit Urteil geboten ist",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Nyn herre ne mot oc des rikes denest beden sime manne, it ne si eme uore mit ordelen gheboden.",
+          "beleg": "lehnrecht-46 § 3",
+          "begriffe": [
+            "begriff:reichsdienst"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

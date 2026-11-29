@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-15",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 15,
   "zitierform": "Lnr. 15",
@@ -17,21 +17,41 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:lehnsfolge",
+      "begriff:weisung",
+      "begriff:zeugenbeweis",
+      "begriff:verschweigung"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsherr",
+      "rolle:oberherr",
+      "rolle:lehnsmann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-25",
+      "art": "inhaltlich",
+      "grund": "Folge beim Tod des Herrn",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-15-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 15 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XIII"
+      },
       "luebben": {
         "seite": "108",
         "zeile": 7,
@@ -49,22 +69,129 @@
       },
       "text_ocr": "Of cn herre sines manuea godes besäet uor den ouersten herren, eder het nicht henomet, wan het untfeyt unde het durch recht benomen sal, de man uolghe sime lene an den ouersten herren binnen sinen rechten deghedinghen jj. De herre mach sie uorspreken unde uorswighen in sime rechte unde nicht sine man, of sc dat göd uorstat na rechte.",
       "text_original": {
-        "text": "Of cn herre sines manuea godes besäet uor den ouersten herren, eder het nicht henomet, wan het untfeyt unde het durch recht benomen sal, de man uolghe sime lene an den ouersten herren binnen sinen rechten deghedinghen jj. De herre mach sie uorspreken unde uorswighen in sime rechte unde nicht sine man, of sc dat göd uorstat na rechte.",
-        "provenienz": "quelle"
+        "text": "Of en herre sines mannes godes besact uor den ouersten herren, eder het nicht benomet, wan het untfeyt unde het durch recht benomen sal, de man uolghe sime lene an den ouersten herren binnen sinen rechten deghedinghen. De herre mach sic uorspreken unde uorswighen in sime rechte unde nicht sine man, of se dat göd uorstat na rechte.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "cn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "en",
+          "beleg_druck": "Druckbild Lübben S. 108"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "manuea",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mannes",
+          "beleg_druck": "Druckbild Lübben S. 108"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "besäet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "besact",
+          "beleg_druck": "Druckbild Lübben S. 108"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "henomet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "benomet,",
+          "beleg_druck": "Druckbild Lübben S. 108"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deghedinghen jj.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deghedinghen.",
+          "beleg_druck": "Druckbild Lübben S. 108"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 108"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "se",
+          "beleg_druck": "Druckbild Lübben S. 108"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Bestreitet ein Herr das Gut seines Mannes vor dem obersten Herrn oder benennt er es nicht, wenn er es empfängt und es von Rechts wegen benennen soll, so folge der Mann seinem Lehen an den obersten Herrn binnen seiner rechten Fristen. Der Herr kann sich in seinem Recht verschweigen und versprechen, nicht aber seine Mannen, wenn sie das Gut nach Recht vertreten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-15-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Bestreitet ein Herr das Gut seines Mannes vor dem obersten Herrn oder benennt er es nicht, wenn er es empfängt und es von Rechts wegen benennen soll, so folge der Mann seinem Lehen an den obersten Herrn binnen seiner rechten Fristen.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "dem obersten Herrn folgen, wenn sein Herr das Gut bestreitet oder nicht benennt",
+          "objekt": null,
+          "objekt_rolle": "rolle:oberherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Of en herre sines mannes godes besact uor den ouersten herren, eder het nicht benomet, wan het untfeyt unde het durch recht benomen sal, de man uolghe sime lene an den ouersten herren binnen sinen rechten deghedinghen.",
+          "beleg": "lehnrecht-15 § 1",
+          "begriffe": [
+            "begriff:lehnsfolge"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-15-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Der Herr kann sich in seinem Recht verschweigen und versprechen, nicht aber seine Mannen, wenn sie das Gut nach Recht vertreten.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf_nicht",
+          "handlung": "durch eigenes Versäumnis die Rechte seiner Mannen verlieren lassen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De herre mach sic uorspreken unde uorswighen in sime rechte unde nicht sine man, of se dat göd uorstat na rechte.",
+          "beleg": "lehnrecht-15 § 1",
+          "begriffe": [
+            "begriff:verschweigung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-15-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 15 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "108",
         "zeile": 13,
@@ -83,22 +210,72 @@
       },
       "text_ocr": "Swan de man in den ouersten herren uolghet sime göde unde der leninghe eder der wisinghe an ene gheret, he is plichtich deme herren dat göd to henomene unde den herren, uan deme het ghehat hebbe, er mau ene belene eder wise.",
       "text_original": {
-        "text": "Swan de man in den ouersten herren uolghet sime göde unde der leninghe eder der wisinghe an ene gheret, he is plichtich deme herren dat göd to henomene unde den herren, uan deme het ghehat hebbe, er mau ene belene eder wise.",
-        "provenienz": "quelle"
+        "text": "Swan de man in den ouersten herren uolghet sime göde unde der leninghe eder der wisinghe an ene gheret, he is plichtich deme herren dat göd to benomene unde den herren, uan deme het ghehat hebbe, er man ene belene eder wise.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "henomene",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "benomene",
+          "beleg_druck": "Druckbild Lübben S. 108"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mau",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "man",
+          "beleg_druck": "Druckbild Lübben S. 108"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wenn der Mann mit seinem Gut dem obersten Herrn folgt und Belehnung oder Zuweisung von ihm begehrt, ist er verpflichtet, dem Herrn das Gut zu benennen und den Herrn, von dem er es gehabt hat, bevor man ihn belehnt oder zuweist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-15-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wenn der Mann mit seinem Gut dem obersten Herrn folgt und Belehnung oder Zuweisung von ihm begehrt, ist er verpflichtet, dem Herrn das Gut zu benennen und den Herrn, von dem er es gehabt hat, bevor man ihn belehnt oder zuweist.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "dem obersten Herrn Gut und bisherigen Herrn benennen",
+          "objekt": null,
+          "objekt_rolle": "rolle:oberherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swan de man in den ouersten herren uolghet sime göde unde der leninghe eder der wisinghe an ene gheret, he is plichtich deme herren dat göd to benomene unde den herren, uan deme het ghehat hebbe, er man ene belene eder wise.",
+          "beleg": "lehnrecht-15 § 2",
+          "begriffe": [
+            "begriff:lehnsfolge",
+            "begriff:weisung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-15-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Lnr. 15 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "108",
         "zeile": 17,
@@ -116,15 +293,54 @@
       },
       "text_ocr": "Wil ene oc de herre nicht wisen, gbene sal de wisinghe behalden mit ghetughe keghen den herren mit siner manne rechte, dat he an ene also gheuolghet hebbe, alse he eme durch recht wisen sole. Ghetughet he dit keghen den ouersten herren, so ne bedarf he nines tughes keghen den herren, dar men ene wiset.",
       "text_original": {
-        "text": "Wil ene oc de herre nicht wisen, gbene sal de wisinghe behalden mit ghetughe keghen den herren mit siner manne rechte, dat he an ene also gheuolghet hebbe, alse he eme durch recht wisen sole. Ghetughet he dit keghen den ouersten herren, so ne bedarf he nines tughes keghen den herren, dar men ene wiset.",
-        "provenienz": "quelle"
+        "text": "Wil ene oc de herre nicht wisen, ghene sal de wisinghe behalden mit ghetughe keghen den herren mit siner manne rechte, dat he an ene also gheuolghet hebbe, alse he eme durch recht wisen sole. Ghetughet he dit keghen den ouersten herren, so ne bedarf he nines tughes keghen den herren, dar men ene wiset.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbene",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghene",
+          "beleg_druck": "Druckbild Lübben S. 108"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "de herre nicht wisen",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 108",
+          "hinweis": "„nicht“ kursiv, fehlt Hs., wie in vielen anderen Hss. (Fn. 1)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Will ihn der Herr auch nicht zuweisen, so soll er die Zuweisung mit Zeugnis gegen den Herrn nach dem Recht seiner Mannen behaupten, dass er ihm so gefolgt sei, wie er ihn von Rechts wegen zuweisen solle. Bezeugt er das gegen den obersten Herrn, so braucht er kein Zeugnis gegenüber dem Herrn, an den man ihn weist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-15-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Will ihn der Herr auch nicht zuweisen, so soll er die Zuweisung mit Zeugnis gegen den Herrn nach dem Recht seiner Mannen behaupten, dass er ihm so gefolgt sei, wie er ihn von Rechts wegen zuweisen solle.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "die verweigerte Weisung mit Zeugnis behaupten",
+          "objekt": null,
+          "objekt_rolle": "rolle:oberherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wil ene oc de herre nicht wisen, ghene sal de wisinghe behalden mit ghetughe keghen den herren mit siner manne rechte, dat he an ene also gheuolghet hebbe, alse he eme durch recht wisen sole.",
+          "beleg": "lehnrecht-15 § 3",
+          "begriffe": [
+            "begriff:weisung",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

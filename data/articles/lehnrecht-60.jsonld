@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-60",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 60,
   "zitierform": "Lnr. 60",
@@ -17,21 +17,44 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:zinsgut",
+      "begriff:zins",
+      "begriff:muehle",
+      "begriff:muenze",
+      "begriff:zoll",
+      "begriff:lehnsgewere"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:zinsmann",
+      "rolle:lehnsherr",
+      "rolle:lehnsmann",
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-13",
+      "art": "inhaltlich",
+      "grund": "Zinsgut und Lehen",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-60-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 60 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "128",
         "zeile": 1,
@@ -50,16 +73,130 @@
       },
       "text_ocr": "Swe in unrechter were Bit ane leninghe, wil he sc behalden dar mede, dat he segghei, dat g<5d si sin tinsgöd, of it oc ghene bekant, an den lie is tud, so wethe men daf, dat borghe noch stede noch richte noeh denest oner manne göd nin man mach to tinsc don, nemelike sime ghenote eder manne honen sie, so dat it sin herre uan eme dulden dorue noeh de lnde noch de man, ouer de dal gherichte eder denest gad.",
       "text_original": {
-        "text": "Swe in unrechter were Bit ane leninghe, wil he sc behalden dar mede, dat he segghei, dat g<5d si sin tinsgöd, of it oc ghene bekant, an den lie is tud, so wethe men daf, dat borghe noch stede noch richte noeh denest oner manne göd nin man mach to tinsc don, nemelike sime ghenote eder manne honen sie, so dat it sin herre uan eme dulden dorue noeh de lnde noch de man, ouer de dal gherichte eder denest gad.",
-        "provenienz": "quelle"
+        "text": "Swe in unrechter were sit ane leninghe, wil he se behalden dar mede, dat he segghet, dat göd si sin tinsgöd, of it oc ghene bekant, an den he is tud, so wethe men dat, dat borghe noch stede noch richte noch denest ouer manne göd nin man mach to tinse don, nemelike sime ghenote eder manne bouen sic, so dat it sin herre uan eme dulden dorue noch de lude noch de man, ouer de dat gherichte eder denest gad.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "dat g<5d si",
-          "lesung": "dat göd si",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
+          "ocr": "Bit",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sit",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sc behalden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "se behalden",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "segghei,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "segghet,",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "g<5d",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göd",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "daf,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dat,",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "noeh denest",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "noch denest",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "oner",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ouer",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tinsc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tinse",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "honen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bouen",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic,",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "noeh de lnde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "noch de lude",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dal",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dat",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dat",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 128",
+          "hinweis": "„dat he segghet“: „dat he segghet“ kursiv, fehlt Hs. (Fn. 1); Fn. 2: Hs. herre dulden deme noch etc."
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
           "provenienz": "ki-entwurf"
         }
       ],
@@ -67,14 +204,39 @@
         "text": "Wer in unrechter Gewere ohne Belehnung sitzt und sie damit behaupten will, dass er sagt, das Gut sei sein Zinsgut – auch wenn jener es anerkennt, an den der Zins geht –, der soll wissen, dass niemand Burgen, Städte, Gerichte, Dienst oder Gut von Mannen zu Zins ausgeben kann, namentlich nicht seinem Ebenbürtigen oder einem höheren Mann, so dass es sein Herr von ihm dulden müsste, weder die Leute noch die Mannen, über die das Gericht oder der Dienst geht.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-60-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer in unrechter Gewere ohne Belehnung sitzt und sie damit behaupten will, dass er sagt, das Gut sei sein Zinsgut – auch wenn jener es anerkennt, an den der Zins geht –, der soll wissen, dass niemand Burgen, Städte, Gerichte, Dienst oder Gut von Mannen zu Zins ausgeben kann, namentlich nicht seinem Ebenbürtigen oder einem höheren Mann, so dass es sein Herr von ihm dulden müsste, weder die Leute noch die Mannen, über die das Gericht oder der Dienst geht.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "Burg, Stadt, Gericht, Dienst oder Mannengut zu Zins ausgeben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe in unrechter were sit ane leninghe, wil he se behalden dar mede, dat he segghet, dat göd si sin tinsgöd, of it oc ghene bekant, an den he is tud, so wethe men dat, dat borghe noch stede noch richte noch denest ouer manne göd nin man mach to tinse don, nemelike sime ghenote eder manne bouen sic, so dat it sin herre uan eme dulden dorue noch de lude noch de man, ouer de dat gherichte eder denest gad.",
+          "beleg": "lehnrecht-60 § 1",
+          "begriffe": [
+            "begriff:zinsgut",
+            "begriff:gerichtsleihe",
+            "begriff:burg"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-60-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 60 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XIII"
+      },
       "luebben": {
         "seite": "128",
         "zeile": 8,
@@ -92,16 +254,121 @@
       },
       "text_ocr": "Molen auer eder munte unde allerhande toln, hone nnde god to tinse ntghedan eder to pleghe, ne mot anderwarne nin man to tinse don, so men dat dor recht liden dorne. Swe tinsgod redeliken wil hebben, de sal it snlnen arebeyden eder sine knechte, de he becosteghet mit spise nnde mit lone Dot het anderwarue Inden to tinse eder to pleghe, so is he snlnen en unrecht tinsman in deme Art 61. göde.",
       "text_original": {
-        "text": "Molen auer eder munte unde allerhande toln, hone nnde god to tinse ntghedan eder to pleghe, ne mot anderwarne nin man to tinse don, so men dat dor recht liden dorne. Swe tinsgod redeliken wil hebben, de sal it snlnen arebeyden eder sine knechte, de he becosteghet mit spise nnde mit lone Dot het anderwarue Inden to tinse eder to pleghe, so is he snlnen en unrecht tinsman in deme Art 61. göde.",
-        "provenienz": "quelle"
+        "text": "Molen auer eder münte unde allerhande toln, houe unde göd to tinse utghedan eder to pleghe, ne mot anderwarue nin man to tinse don, so men dat dor recht liden dorue. Swe tinsgöd redeliken wil hebben, de sal it suluen arebeyden eder sine knechte, de he becosteghet mit spise unde mit lone. Dot het anderwarue luden to tinse eder to pleghe, so is he suluen en unrecht tinsman in deme göde.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "in deme Art 61. göde",
-          "lesung": "in deme göde",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
+          "ocr": "munte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "münte",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hone",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "houe",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nnde god to",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde göd to",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ntghedan",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "utghedan",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "anderwarne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "anderwarue",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dorne.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dorue.",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tinsgod",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tinsgöd",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "snlnen arebeyden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "suluen arebeyden",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nnde mit",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde mit",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lone",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lone.",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Inden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "luden",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "snlnen en",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "suluen en",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Art 61. göde.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göde.",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
           "provenienz": "ki-entwurf"
         }
       ],
@@ -109,7 +376,48 @@
         "text": "Mühlen aber und Münze und allerlei Zölle, Höfe und Gut, zu Zins oder Pacht ausgegeben, darf niemand anderweitig zu Zins ausgeben, so dass man das von Rechts wegen dulden müsste. Wer Zinsgut redlich haben will, soll es selbst bearbeiten oder durch seine Knechte, die er mit Speise und Lohn verköstigt. Gibt er es anderen Leuten zu Zins oder Pacht, so ist er selbst ein unrechter Zinsmann an dem Gut.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-60-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Mühlen aber und Münze und allerlei Zölle, Höfe und Gut, zu Zins oder Pacht ausgegeben, darf niemand anderweitig zu Zins ausgeben, so dass man das von Rechts wegen dulden müsste.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "zu Zins ausgegebene Mühle, Münze, Zoll oder Hof weiter zu Zins geben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Molen auer eder münte unde allerhande toln, houe unde göd to tinse utghedan eder to pleghe, ne mot anderwarue nin man to tinse don, so men dat dor recht liden dorue.",
+          "beleg": "lehnrecht-60 § 2",
+          "begriffe": [
+            "begriff:zinsgut",
+            "begriff:muehle",
+            "begriff:muenze",
+            "begriff:zoll"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-60-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wer Zinsgut redlich haben will, soll es selbst bearbeiten oder durch seine Knechte, die er mit Speise und Lohn verköstigt. Gibt er es anderen Leuten zu Zins oder Pacht, so ist er selbst ein unrechter Zinsmann an dem Gut.",
+          "adressat": "rolle:zinsmann",
+          "modalitaet": "muss",
+          "handlung": "Zinsgut selbst oder durch eigene Knechte bearbeiten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe tinsgöd redeliken wil hebben, de sal it suluen arebeyden eder sine knechte, de he becosteghet mit spise unde mit lone. Dot het anderwarue luden to tinse eder to pleghe, so is he suluen en unrecht tinsman in deme göde.",
+          "beleg": "lehnrecht-60 § 2",
+          "begriffe": [
+            "begriff:zinsgut",
+            "begriff:zins"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

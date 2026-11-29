@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-3",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 3,
   "zitierform": "Lnr. 3",
@@ -17,21 +17,39 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:huldigung",
+      "begriff:treue",
+      "begriff:zeugenbeweis"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsmann",
+      "rolle:lehnsherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-78",
+      "art": "inhaltlich",
+      "grund": "Treue",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-3-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 3 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "X",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "102",
         "zeile": 2,
@@ -49,15 +67,179 @@
       },
       "text_ocr": "De man sal l)i plicht sinen herren hnlde don unde sweren, dat he eine also truwe unde also holt si; alse dor recht en man sinen herren solc, de wilc he sin man wesen wille unde sin göd hebben wille. De wile hct nicht ne dot, so ne mach he nemcncs tucb sin an lenrechte. He sal oc sinen herren mit worden unde mit dat, war he bi eine is, eren unde upstan keghen ene unde enc laten uorc gan.",
       "text_original": {
-        "text": "De man sal l)i plicht sinen herren hnlde don unde sweren, dat he eine also truwe unde also holt si; alse dor recht en man sinen herren solc, de wilc he sin man wesen wille unde sin göd hebben wille. De wile hct nicht ne dot, so ne mach he nemcncs tucb sin an lenrechte. He sal oc sinen herren mit worden unde mit dat, war he bi eine is, eren unde upstan keghen ene unde enc laten uorc gan.",
-        "provenienz": "quelle"
+        "text": "De man sal bi plicht sinen herren hulde don unde sweren, dat he eme also truwe unde also holt si, alse dor recht en man sinen herren sole, de wile he sin man wesen wille unde sin göd hebben wille. De wile het nicht ne dot, so ne mach he nemenes tuch sin an lenrechte. He sal oc sinen herren mit worden unde mit dat, war he bi eme is, eren unde upstan keghen ene unde ene laten uore gan.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "l)i",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bi",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hnlde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hulde",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eine also",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme also",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "si;",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "si,",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "solc,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sole,",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wilc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wile",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hct",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "het",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nemcncs",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nemenes",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tucb",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tuch",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eine is,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme is,",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "enc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ene",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uorc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uore",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Mann soll pflichtgemäß seinem Herrn huldigen und schwören, dass er ihm so treu und hold sei, wie von Rechts wegen ein Mann seinem Herrn sein soll, solange er sein Mann sein und sein Gut haben will. Solange er das nicht tut, kann er im Lehnrecht niemandes Zeuge sein. Er soll seinen Herrn auch, wo er bei ihm ist, mit Worten und Taten ehren, vor ihm aufstehen und ihn vorangehen lassen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-3-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Mann soll pflichtgemäß seinem Herrn huldigen und schwören, dass er ihm so treu und hold sei, wie von Rechts wegen ein Mann seinem Herrn sein soll, solange er sein Mann sein und sein Gut haben will.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "dem Herrn huldigen und Treue schwören",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De man sal bi plicht sinen herren hulde don unde sweren, dat he eme also truwe unde also holt si, alse dor recht en man sinen herren sole, de wile he sin man wesen wille unde sin göd hebben wille.",
+          "beleg": "lehnrecht-3 § 1",
+          "begriffe": [
+            "begriff:huldigung",
+            "begriff:treue",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-3-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Solange er das nicht tut, kann er im Lehnrecht niemandes Zeuge sein.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf_nicht",
+          "handlung": "ohne Huldigung im Lehnrecht Zeuge sein",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De wile het nicht ne dot, so ne mach he nemenes tuch sin an lenrechte.",
+          "beleg": "lehnrecht-3 § 1",
+          "begriffe": [
+            "begriff:huldigung",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-3-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Er soll seinen Herrn auch, wo er bei ihm ist, mit Worten und Taten ehren, vor ihm aufstehen und ihn vorangehen lassen.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "den Herrn mit Worten und Taten ehren, aufstehen und vorgehen lassen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "He sal oc sinen herren mit worden unde mit dat, war he bi eme is, eren unde upstan keghen ene unde ene laten uore gan.",
+          "beleg": "lehnrecht-3 § 1",
+          "begriffe": [
+            "begriff:huldigung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "anzahl": 99,
-  "ok": 99,
+  "anzahl": 112,
+  "ok": 112,
   "abweichungen": 0,
   "ergebnisse": [
     {
@@ -288,9 +288,13 @@
       "frage": "Wer hat den ersten Heerschild?",
       "kategorie": "begriff",
       "erwartet": [
+        "lehnrecht-1",
+        "lehnrecht-69",
         "lr-i-3"
       ],
       "ergebnis": [
+        "lehnrecht-1",
+        "lehnrecht-69",
         "lr-i-3"
       ],
       "status": "ok"
@@ -326,6 +330,10 @@
       "frage": "Welche Regeln gelten für Frauen (einschließlich Ehefrauen, Witwen und Jungfrauen)?",
       "kategorie": "graph",
       "erwartet": [
+        "lehnrecht-31",
+        "lehnrecht-34",
+        "lehnrecht-56",
+        "lehnrecht-75",
         "lr-i-11",
         "lr-i-17",
         "lr-i-20",
@@ -356,6 +364,10 @@
         "lr-iii-76"
       ],
       "ergebnis": [
+        "lehnrecht-31",
+        "lehnrecht-34",
+        "lehnrecht-56",
+        "lehnrecht-75",
         "lr-i-11",
         "lr-i-17",
         "lr-i-20",
@@ -854,9 +866,11 @@
       "frage": "Wohin zieht man ein gescholtenes Urteil?",
       "kategorie": "verfahren",
       "erwartet": [
+        "lehnrecht-69",
         "lr-ii-12"
       ],
       "ergebnis": [
+        "lehnrecht-69",
         "lr-ii-12"
       ],
       "status": "ok"
@@ -1246,9 +1260,11 @@
       "frage": "Darf man ohne Erlaubnis eine Burg bauen?",
       "kategorie": "recht",
       "erwartet": [
+        "lehnrecht-72",
         "lr-iii-66"
       ],
       "ergebnis": [
+        "lehnrecht-72",
         "lr-iii-66"
       ],
       "status": "ok"
@@ -1322,6 +1338,164 @@
       ],
       "ergebnis": [
         "lr-iii-91"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-102",
+      "frage": "Wer hat kein Lehnrecht?",
+      "kategorie": "recht",
+      "erwartet": [
+        "lehnrecht-2"
+      ],
+      "ergebnis": [
+        "lehnrecht-2"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-103",
+      "frage": "Wie lange muss ein Lehnsmann dem Reich auf eigene Kosten dienen?",
+      "kategorie": "pflicht",
+      "erwartet": [
+        "lehnrecht-4"
+      ],
+      "ergebnis": [
+        "lehnrecht-4"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-104",
+      "frage": "Was ist ein Gedinge im Lehnrecht?",
+      "kategorie": "begriff",
+      "erwartet": [
+        "lehnrecht-10",
+        "lehnrecht-5"
+      ],
+      "ergebnis": [
+        "lehnrecht-10",
+        "lehnrecht-5"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-105",
+      "frage": "Was muss ein Lehnsmann seinem Herrn schwören?",
+      "kategorie": "pflicht",
+      "erwartet": [
+        "lehnrecht-3"
+      ],
+      "ergebnis": [
+        "lehnrecht-3"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-106",
+      "frage": "Innerhalb welcher Frist muss ein Sohn sein Lehen beim Herrn muten?",
+      "kategorie": "pflicht",
+      "erwartet": [
+        "lehnrecht-22"
+      ],
+      "ergebnis": [
+        "lehnrecht-22"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-107",
+      "frage": "Wann darf der Herr die Mannschaft ablehnen?",
+      "kategorie": "recht",
+      "erwartet": [
+        "lehnrecht-23"
+      ],
+      "ergebnis": [
+        "lehnrecht-23"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-108",
+      "frage": "Was passiert mit dem Lehen, wenn der Herr dem Mann die Treue aufsagt?",
+      "kategorie": "verfahren",
+      "erwartet": [
+        "lehnrecht-76"
+      ],
+      "ergebnis": [
+        "lehnrecht-76"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-109",
+      "frage": "Muss ein Burgmann Heerfahrt leisten?",
+      "kategorie": "pflicht",
+      "erwartet": [
+        "lehnrecht-71"
+      ],
+      "ergebnis": [
+        "lehnrecht-71"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-110",
+      "frage": "Was ist ein Fluchtsal?",
+      "kategorie": "begriff",
+      "erwartet": [
+        "lehnrecht-58"
+      ],
+      "ergebnis": [
+        "lehnrecht-58"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-111",
+      "frage": "Darf der Lehnsherr im Haus oder in einer Burg Lehngericht halten?",
+      "kategorie": "verfahren",
+      "erwartet": [
+        "lehnrecht-65"
+      ],
+      "ergebnis": [
+        "lehnrecht-65"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-112",
+      "frage": "Ab welchem Alter ist ein Kind im Lehnrecht mündig?",
+      "kategorie": "begriff",
+      "erwartet": [
+        "lehnrecht-26"
+      ],
+      "ergebnis": [
+        "lehnrecht-26"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-113",
+      "frage": "Wie viel Gewette zahlt ein Lehnsmann seinem Herrn?",
+      "kategorie": "pflicht",
+      "erwartet": [
+        "lehnrecht-68"
+      ],
+      "ergebnis": [
+        "lehnrecht-68"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-114",
+      "frage": "Können Brüder ein Lehen gemeinsam empfangen?",
+      "kategorie": "recht",
+      "erwartet": [
+        "lehnrecht-32"
+      ],
+      "ergebnis": [
+        "lehnrecht-32"
       ],
       "status": "ok"
     }

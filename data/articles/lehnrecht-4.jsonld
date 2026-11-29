@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-4",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 4,
   "zitierform": "Lnr. 4",
@@ -17,21 +17,48 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:reichsdienst",
+      "begriff:lehnsgericht",
+      "begriff:gebundene-tage",
+      "begriff:rechtsverweigerung"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsmann",
+      "rolle:lehnsherr",
+      "rolle:koenig",
+      "rolle:kurfuerst"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-57",
+      "art": "inhaltlich",
+      "grund": "Wähler",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-iii-64",
+      "art": "inhaltlich",
+      "grund": "Hoftag",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-4-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 4 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XII, XIII"
+      },
       "luebben": {
         "seite": "102",
         "zeile": 8,
@@ -50,22 +77,204 @@
       },
       "text_ocr": "Des rikes denest, dat deine manne gheboden wirt mit ordelen ses weken uor den daghe, er he uaren solc, unde eine dat ghecundighet wirt, dat it twe man des herren hören, dat sal he deneu ]) l)i plicht hinnen dudeschci tunghen, de deme roniescheme rike underdan is. Alle de auer in osterbalf der sale helent sin, de solen denen to wenden, to bebem unde to polenen. Ses weken sal de man denen simc herren bi siner cost, ses weken uore unde ses weken na sal he des rikes vrede hebben unde scachtrowc, so dat ene nin sin herre to lenrechte deghedinghen ne mach noch des rikes denest beden.",
       "text_original": {
-        "text": "Des rikes denest, dat deine manne gheboden wirt mit ordelen ses weken uor den daghe, er he uaren solc, unde eine dat ghecundighet wirt, dat it twe man des herren hören, dat sal he deneu ]) l)i plicht hinnen dudeschci tunghen, de deme roniescheme rike underdan is. Alle de auer in osterbalf der sale helent sin, de solen denen to wenden, to bebem unde to polenen. Ses weken sal de man denen simc herren bi siner cost, ses weken uore unde ses weken na sal he des rikes vrede hebben unde scachtrowc, so dat ene nin sin herre to lenrechte deghedinghen ne mach noch des rikes denest beden.",
-        "provenienz": "quelle"
+        "text": "Des rikes denest, dat deme manne gheboden wirt mit ordelen ses weken uor den daghe, er he uaren sole, unde eme dat ghecundighet wirt, dat it twe man des herren horen, dat sal he denen bi plicht binnen dudescher tunghen, de deme romescheme rike underdan is. Alle de auer in osterhalf der sale belent sin, de solen denen to wenden, to behem unde to polenen. Ses weken sal de man denen sime herren bi siner cost, ses weken uore unde ses weken na sal he des rikes vrede hebben unde scachtrowe, so dat ene nin sin herre to lenrechte deghedinghen ne mach noch des rikes denest beden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deme",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "solc,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sole,",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eine dat",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme dat",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hören,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "horen,",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deneu ]) l)i",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "denen bi",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hinnen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "binnen",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dudeschci",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dudescher",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "roniescheme",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "romescheme",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "osterbalf",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "osterhalf",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "helent",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "belent",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bebem",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "behem",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "simc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sime",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "scachtrowc,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "scachtrowe,",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deme",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 102",
+          "hinweis": "„de deme romescheme“: „deme“ kursiv, fehlt Hs. (Fn. 2); Fn. 1: Hs. dat he sal den"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Den Reichsdienst, der dem Mann mit Urteilen sechs Wochen vor dem Tag, an dem er ausziehen soll, geboten und ihm so angekündigt wird, dass es zwei Männer des Herrn hören, soll er pflichtgemäß innerhalb deutscher Zunge leisten, die dem römischen Reich untertan ist. Alle aber, die östlich der Saale belehnt sind, sollen gegen die Wenden, gegen Böhmen und gegen Polen dienen. Sechs Wochen soll der Mann seinem Herrn auf eigene Kosten dienen; sechs Wochen vorher und sechs Wochen nachher soll er des Reiches Frieden und Ruhe haben, so dass ihn kein Herr nach Lehnrecht laden oder Reichsdienst gebieten kann.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-4-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Den Reichsdienst, der dem Mann mit Urteilen sechs Wochen vor dem Tag, an dem er ausziehen soll, geboten und ihm so angekündigt wird, dass es zwei Männer des Herrn hören, soll er pflichtgemäß innerhalb deutscher Zunge leisten, die dem römischen Reich untertan ist.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "den sechs Wochen vorher gebotenen Reichsdienst innerhalb deutscher Zunge leisten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Des rikes denest, dat deme manne gheboden wirt mit ordelen ses weken uor den daghe, er he uaren sole, unde eme dat ghecundighet wirt, dat it twe man des herren horen, dat sal he denen bi plicht binnen dudescher tunghen, de deme romescheme rike underdan is.",
+          "beleg": "lehnrecht-4 § 1",
+          "begriffe": [
+            "begriff:reichsdienst"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-4-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Alle aber, die östlich der Saale belehnt sind, sollen gegen die Wenden, gegen Böhmen und gegen Polen dienen.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "östlich der Saale belehnt gegen Wenden, Böhmen und Polen dienen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Alle de auer in osterhalf der sale belent sin, de solen denen to wenden, to behem unde to polenen.",
+          "beleg": "lehnrecht-4 § 1",
+          "begriffe": [
+            "begriff:reichsdienst"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-4-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Sechs Wochen soll der Mann seinem Herrn auf eigene Kosten dienen; sechs Wochen vorher und sechs Wochen nachher soll er des Reiches Frieden und Ruhe haben, so dass ihn kein Herr nach Lehnrecht laden oder Reichsdienst gebieten kann.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "sechs Wochen auf eigene Kosten dienen und hat vorher und nachher sechs Wochen Frieden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ses weken sal de man denen sime herren bi siner cost, ses weken uore unde ses weken na sal he des rikes vrede hebben unde scachtrowe, so dat ene nin sin herre to lenrechte deghedinghen ne mach noch des rikes denest beden.",
+          "beleg": "lehnrecht-4 § 1",
+          "begriffe": [
+            "begriff:reichsdienst"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-4-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 4 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "102",
         "zeile": 19,
@@ -83,22 +292,80 @@
       },
       "text_ocr": "Swan auer de dudeschen enen coninch keset unde he to rome uaret na der wiginghe, so sint pliebtich ses uorsten mit eme to uarende, de de ersten in deme corc sin, de bischop uan meghenzen, uan trere, van colne, de palenzgrcuc uan den rine, de hertoghe van sassen, de maregreue uan brandenborch, dor dat den pauese wetelik si des coninghes redelike core.",
       "text_original": {
-        "text": "Swan auer de dudeschen enen coninch keset unde he to rome uaret na der wiginghe, so sint pliebtich ses uorsten mit eme to uarende, de de ersten in deme corc sin, de bischop uan meghenzen, uan trere, van colne, de palenzgrcuc uan den rine, de hertoghe van sassen, de maregreue uan brandenborch, dor dat den pauese wetelik si des coninghes redelike core.",
-        "provenienz": "quelle"
+        "text": "Swan auer de dudeschen enen coninch keset unde he to rome uaret na der wiginghe, so sint plichtich ses uorsten mit eme to uarende, de de ersten in deme core sin, de bischop uan meghenzen, uan trere, van colne, de palenzgreue uan den rine, de hertoghe van sassen, de marcgreue uan brandenborch, dor dat den pauese wetelik si des coninghes redelike core.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "pliebtich",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "plichtich",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "corc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "core",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "palenzgrcuc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "palenzgreue",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "maregreue",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "marcgreue",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wenn aber die Deutschen einen König wählen und er nach der Weihe nach Rom fährt, so sind sechs Fürsten verpflichtet, mit ihm zu fahren, die die ersten bei der Wahl sind: die Bischöfe von Mainz, Trier und Köln, der Pfalzgraf bei Rhein, der Herzog von Sachsen und der Markgraf von Brandenburg, damit dem Papst die rechtmäßige Wahl des Königs bekannt sei.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-4-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wenn aber die Deutschen einen König wählen und er nach der Weihe nach Rom fährt, so sind sechs Fürsten verpflichtet, mit ihm zu fahren, die die ersten bei der Wahl sind: die Bischöfe von Mainz, Trier und Köln, der Pfalzgraf bei Rhein, der Herzog von Sachsen und der Markgraf von Brandenburg, damit dem Papst die rechtmäßige Wahl des Königs bekannt sei.",
+          "adressat": "rolle:kurfuerst",
+          "modalitaet": "muss",
+          "handlung": "den gewählten König zur Romfahrt begleiten",
+          "objekt": null,
+          "objekt_rolle": "rolle:koenig",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swan auer de dudeschen enen coninch keset unde he to rome uaret na der wiginghe, so sint plichtich ses uorsten mit eme to uarende, de de ersten in deme core sin, de bischop uan meghenzen, uan trere, van colne, de palenzgreue uan den rine, de hertoghe van sassen, de marcgreue uan brandenborch, dor dat den pauese wetelik si des coninghes redelike core.",
+          "beleg": "lehnrecht-4 § 2",
+          "begriffe": [
+            "begriff:reichsdienst",
+            "begriff:koenigswahl"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-4-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Lnr. 4 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "102",
         "zeile": 25,
@@ -116,22 +383,114 @@
       },
       "text_ocr": "Oc sal dar uaren iewelik man mit tinen herren, de des rikes god to lene heuet, eder he sal losen de uart mit den tegheden punde, dat he iarlikes uan eme heuet. Desc hereuart sal men beden ses weken unde en iar unde die daghe uore er der samninghe, unde de hereuart lent den dudeschen, alse de coninch ghewigbet is.",
       "text_original": {
-        "text": "Oc sal dar uaren iewelik man mit tinen herren, de des rikes god to lene heuet, eder he sal losen de uart mit den tegheden punde, dat he iarlikes uan eme heuet. Desc hereuart sal men beden ses weken unde en iar unde die daghe uore er der samninghe, unde de hereuart lent den dudeschen, alse de coninch ghewigbet is.",
-        "provenienz": "quelle"
+        "text": "Oc sal dar uaren iewelik man mit sinen herren, de des rikes göd to lene heuet, eder he sal losen de uart mit den tegheden punde, dat he iarlikes uan eme heuet. Dese hereuart sal men beden ses weken unde en iar unde dre daghe uore er der samninghe, unde de hereuart lent den dudeschen, alse de coninch ghewighet is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tinen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sinen",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "god",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göd",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Desc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Dese",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "die",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dre",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghewigbet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghewighet",
+          "beleg_druck": "Druckbild Lübben S. 102"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sal men beden",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 102",
+          "hinweis": "Fn. 4: Hs. mēden; fehlt manne? (men den manne?)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Auch soll jeder Mann mit seinem Herrn dorthin fahren, der Reichsgut zu Lehen hat, oder er soll die Fahrt mit dem zehnten Pfund dessen lösen, was er jährlich von ihm hat. Diese Heerfahrt soll man sechs Wochen, ein Jahr und drei Tage vor der Sammlung gebieten, und die Heerfahrt obliegt den Deutschen, sobald der König geweiht ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-4-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Auch soll jeder Mann mit seinem Herrn dorthin fahren, der Reichsgut zu Lehen hat, oder er soll die Fahrt mit dem zehnten Pfund dessen lösen, was er jährlich von ihm hat.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "mit Reichsgut belehnt die Romfahrt mitmachen oder mit dem zehnten Pfund lösen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Oc sal dar uaren iewelik man mit sinen herren, de des rikes göd to lene heuet, eder he sal losen de uart mit den tegheden punde, dat he iarlikes uan eme heuet.",
+          "beleg": "lehnrecht-4 § 3",
+          "begriffe": [
+            "begriff:reichsdienst"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-4-s3-r2",
+          "typ": "Rechtssatz",
+          "satz": "Diese Heerfahrt soll man sechs Wochen, ein Jahr und drei Tage vor der Sammlung gebieten, und die Heerfahrt obliegt den Deutschen, sobald der König geweiht ist.",
+          "adressat": "rolle:koenig",
+          "modalitaet": "muss",
+          "handlung": "die Romfahrt ein Jahr, sechs Wochen und drei Tage vorher gebieten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Dese hereuart sal men beden ses weken unde en iar unde dre daghe uore er der samninghe, unde de hereuart lent den dudeschen, alse de coninch ghewighet is.",
+          "beleg": "lehnrecht-4 § 3",
+          "begriffe": [
+            "begriff:reichsdienst"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-4-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Lnr. 4 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "102",
         "zeile": 30,
@@ -149,22 +508,121 @@
       },
       "text_ocr": "De man sal oc sime herren denen dar mede, dat he eme ordelc uinde to lenrechte er mitdagbe unde buten gbebundenen daghen. Swat auer er middagbe unde buten gbebundenen daghen unde hüten uircldaghen mit ordelen begrepen wird, dat mot men wol lenden na middaghe unde in ghebundenen daghen, ane in uireldaghen.",
       "text_original": {
-        "text": "De man sal oc sime herren denen dar mede, dat he eme ordelc uinde to lenrechte er mitdagbe unde buten gbebundenen daghen. Swat auer er middagbe unde buten gbebundenen daghen unde hüten uircldaghen mit ordelen begrepen wird, dat mot men wol lenden na middaghe unde in ghebundenen daghen, ane in uireldaghen.",
-        "provenienz": "quelle"
+        "text": "De man sal oc sime herren denen dar mede, dat he eme ordele uinde to lenrechte er mitdaghe unde buten ghebundenen daghen. Swat auer er middaghe unde buten ghebundenen daghen unde buten uireldaghen mit ordelen begrepen wird, dat mot men wol lenden na middaghe unde in ghebundenen daghen, ane in uireldaghen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ordelc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ordele",
+          "beleg_druck": "Druckbild Lübben S. 102–103"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mitdagbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mitdaghe",
+          "beleg_druck": "Druckbild Lübben S. 102–103"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbebundenen daghen.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghebundenen daghen.",
+          "beleg_druck": "Druckbild Lübben S. 102–103"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "middagbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "middaghe",
+          "beleg_druck": "Druckbild Lübben S. 102–103"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbebundenen daghen unde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghebundenen daghen unde",
+          "beleg_druck": "Druckbild Lübben S. 102–103"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hüten",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "buten",
+          "beleg_druck": "Druckbild Lübben S. 102–103"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uircldaghen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uireldaghen",
+          "beleg_druck": "Druckbild Lübben S. 102–103"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghebundenen",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 102–103",
+          "hinweis": "„buten ghebundenen“: Fn. 5: Nach dem Folgenden und nach anderen Hss. hinzuzufügen: unde buten uireldaghen"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Mann soll seinem Herrn auch damit dienen, dass er ihm im Lehnrecht vor Mittag und außerhalb gebundener Tage Urteile findet. Was aber vor Mittag und außerhalb gebundener Tage und Feiertage mit Urteilen begonnen wurde, darf man nach Mittag und an gebundenen Tagen zu Ende bringen, nicht aber an Feiertagen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-4-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Mann soll seinem Herrn auch damit dienen, dass er ihm im Lehnrecht vor Mittag und außerhalb gebundener Tage Urteile findet.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "dem Herrn vor Mittag außerhalb gebundener Tage Urteil finden",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De man sal oc sime herren denen dar mede, dat he eme ordele uinde to lenrechte er mitdaghe unde buten ghebundenen daghen.",
+          "beleg": "lehnrecht-4 § 4",
+          "begriffe": [
+            "begriff:lehnsgericht",
+            "begriff:gebundene-tage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-4-s5",
       "typ": "Paragraph",
       "nr": 5,
       "zitierform": "Lnr. 4 § 5",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: I"
+      },
       "luebben": {
         "seite": "103",
         "zeile": 2,
@@ -183,15 +641,121 @@
       },
       "text_ocr": "Swe en perd eder sines godes gight sime herren lent heuet, eder icht in sime deneste uorlorn, dat eine unuorgulden is, de wile nis be nicht plichtich sime herren to denende noch lenrecbtes to plegende. Weygheret auer de herre sinen manne rechtes, swen be uan im beclagbet wirt uor sinen mannen, de wile ne darf be nicht eine denen noch lenrecbtes pleghen.",
       "text_original": {
-        "text": "Swe en perd eder sines godes gight sime herren lent heuet, eder icht in sime deneste uorlorn, dat eine unuorgulden is, de wile nis be nicht plichtich sime herren to denende noch lenrecbtes to plegende. Weygheret auer de herre sinen manne rechtes, swen be uan im beclagbet wirt uor sinen mannen, de wile ne darf be nicht eine denen noch lenrecbtes pleghen.",
-        "provenienz": "quelle"
+        "text": "Swe en perd eder sines godes gight sime herren lent heuet, eder icht in sime deneste uorlorn, dat eme unuorgulden is, de wile nis he nicht plichtich sime herren to denende noch lenrechtes to plegende. Weygheret auer de herre sinen manne rechtes, swen he uan im beclaghet wirt uor sinen mannen, de wile ne darf he nicht eme denen noch lenrechtes pleghen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eine unuorgulden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme unuorgulden",
+          "beleg_druck": "Druckbild Lübben S. 103"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be nicht plichtich",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he nicht plichtich",
+          "beleg_druck": "Druckbild Lübben S. 103"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lenrecbtes to",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lenrechtes to",
+          "beleg_druck": "Druckbild Lübben S. 103"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be uan",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he uan",
+          "beleg_druck": "Druckbild Lübben S. 103"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beclagbet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "beclaghet",
+          "beleg_druck": "Druckbild Lübben S. 103"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be nicht eine denen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he nicht eme denen",
+          "beleg_druck": "Druckbild Lübben S. 103"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lenrecbtes pleghen.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lenrechtes pleghen.",
+          "beleg_druck": "Druckbild Lübben S. 103"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "godes gight",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 103",
+          "hinweis": "„godes“ kursiv, fehlt im Text, aber nicht in der Tafel (Fn. 1)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer seinem Herrn ein Pferd oder etwas von seinem Gut geliehen oder in seinem Dienst verloren hat, das ihm nicht ersetzt ist, der ist so lange nicht verpflichtet, seinem Herrn zu dienen oder ihm Lehnrecht zu gewähren. Verweigert aber der Herr seinem Mann das Recht, wenn er von ihm vor seinen Mannen verklagt wird, so braucht er ihm so lange weder zu dienen noch Lehnrecht zu gewähren.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-4-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer seinem Herrn ein Pferd oder etwas von seinem Gut geliehen oder in seinem Dienst verloren hat, das ihm nicht ersetzt ist, der ist so lange nicht verpflichtet, seinem Herrn zu dienen oder ihm Lehnrecht zu gewähren.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "Dienst und Lehnrecht verweigern, solange der Herr ihm Geliehenes oder Verlorenes nicht ersetzt",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe en perd eder sines godes gight sime herren lent heuet, eder icht in sime deneste uorlorn, dat eme unuorgulden is, de wile nis he nicht plichtich sime herren to denende noch lenrechtes to plegende.",
+          "beleg": "lehnrecht-4 § 5",
+          "begriffe": [
+            "begriff:reichsdienst",
+            "begriff:schadensersatz"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-4-s5-r2",
+          "typ": "Rechtssatz",
+          "satz": "Verweigert aber der Herr seinem Mann das Recht, wenn er von ihm vor seinen Mannen verklagt wird, so braucht er ihm so lange weder zu dienen noch Lehnrecht zu gewähren.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "den Dienst verweigern, solange ihm der Herr Recht verweigert",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Weygheret auer de herre sinen manne rechtes, swen he uan im beclaghet wirt uor sinen mannen, de wile ne darf he nicht eme denen noch lenrechtes pleghen.",
+          "beleg": "lehnrecht-4 § 5",
+          "begriffe": [
+            "begriff:reichsdienst",
+            "begriff:rechtsverweigerung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

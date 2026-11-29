@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-70",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 70,
   "zitierform": "Lnr. 70",
@@ -17,21 +17,38 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:zeugenbeweis",
+      "begriff:nachbarrecht",
+      "begriff:gemeinde"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:bauer"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-21",
+      "art": "inhaltlich",
+      "grund": "Streit um Gewere",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-70-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 70 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "LVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: LVII"
+      },
       "luebben": {
         "seite": "138",
         "zeile": 31,
@@ -49,15 +66,118 @@
       },
       "text_ocr": "LVI. Of twe dorp um ene marcschedinghe twiet, de nesten, de dar bi iigget, solen se lieschcden mit tughe* Swclk er den mesten tuch heuet, de behalt. LVII. Twiet men auer in deme tughe so sere, dat nien se nicht bescheden ne mach, so beschede men dat; alse hir uore redet is in deme lantrechte. LVIII.",
       "text_original": {
-        "text": "LVI. Of twe dorp um ene marcschedinghe twiet, de nesten, de dar bi iigget, solen se lieschcden mit tughe* Swclk er den mesten tuch heuet, de behalt. LVII. Twiet men auer in deme tughe so sere, dat nien se nicht bescheden ne mach, so beschede men dat; alse hir uore redet is in deme lantrechte. LVIII.",
-        "provenienz": "quelle"
+        "text": "Of twe dorp um ene marcschedinghe twiet, de nesten, de dar bi ligget, solen se bescheden mit tughe. Swelk er den mesten tuch heuet, de behalt. Twiet men auer in deme tughe so sere, dat men se nicht bescheden ne mach, so beschede men dat, alse hir uore redet is in deme lantrechte.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "LVI. Of",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Of",
+          "beleg_druck": "Druckbild Lübben S. 138–139"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "iigget,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ligget,",
+          "beleg_druck": "Druckbild Lübben S. 138–139"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lieschcden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bescheden",
+          "beleg_druck": "Druckbild Lübben S. 138–139"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tughe*",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tughe.",
+          "beleg_druck": "Druckbild Lübben S. 138–139"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Swclk",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Swelk",
+          "beleg_druck": "Druckbild Lübben S. 138–139"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "LVII. Twiet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Twiet",
+          "beleg_druck": "Druckbild Lübben S. 138–139"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nien",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "men",
+          "beleg_druck": "Druckbild Lübben S. 138–139"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dat;",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dat,",
+          "beleg_druck": "Druckbild Lübben S. 138–139"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lantrechte. LVIII.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lantrechte.",
+          "beleg_druck": "Druckbild Lübben S. 138–139"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "so beschede",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 138–139",
+          "hinweis": "S. 139 Fn. 1: Hs. bescheden"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Streiten zwei Dörfer um eine Markgrenze, so sollen die nächsten, die dabei liegen, sie durch Zeugnis entscheiden. Wer von ihnen das meiste Zeugnis hat, der behält. Streitet man aber im Zeugnis so sehr, dass man sie nicht entscheiden kann, so entscheide man es, wie hier zuvor im Landrecht gesagt ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-70-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Streiten zwei Dörfer um eine Markgrenze, so sollen die nächsten, die dabei liegen, sie durch Zeugnis entscheiden. Wer von ihnen das meiste Zeugnis hat, der behält.",
+          "adressat": "rolle:bauer",
+          "modalitaet": "muss",
+          "handlung": "als Nachbar den Grenzstreit zweier Dörfer durch Zeugnis entscheiden; die Mehrheit gewinnt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Of twe dorp um ene marcschedinghe twiet, de nesten, de dar bi ligget, solen se bescheden mit tughe. Swelk er den mesten tuch heuet, de behalt.",
+          "beleg": "lehnrecht-70 § 1",
+          "begriffe": [
+            "begriff:zeugenbeweis",
+            "begriff:nachbarrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

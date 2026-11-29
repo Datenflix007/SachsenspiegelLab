@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-20",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 20,
   "zitierform": "Lnr. 20",
@@ -17,21 +17,50 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:lehnserbrecht",
+      "begriff:gedinge",
+      "begriff:ebenbuertigkeit",
+      "begriff:gerichtsleihe"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:sohn",
+      "rolle:lehnserbe",
+      "rolle:lehnsmann",
+      "rolle:lehnsherr",
+      "rolle:koenig",
+      "rolle:fuerst"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-6",
+      "art": "inhaltlich",
+      "grund": "Vererbung",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-33",
+      "art": "inhaltlich",
+      "grund": "Nachgeborenes Kind",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-20-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 20 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXIII"
+      },
       "luebben": {
         "seite": "109",
         "zeile": 10,
@@ -49,22 +78,139 @@
       },
       "text_ocr": "Swenne de sone na des uader dode leuet also langhe, dat men sine stcmne hören mach in ver wenden des huses, so is he beerft mit sines uader lene unde heuet dat gbevernt al den, de dat gbedinghe dar au hadden. De sone, de sterft er deme uadere, nis nin lenerue, waute he mit nine lene beerft nis; dor dat ne brect be nemenes gbedinghe an des uader lene.",
       "text_original": {
-        "text": "Swenne de sone na des uader dode leuet also langhe, dat men sine stcmne hören mach in ver wenden des huses, so is he beerft mit sines uader lene unde heuet dat gbevernt al den, de dat gbedinghe dar au hadden. De sone, de sterft er deme uadere, nis nin lenerue, waute he mit nine lene beerft nis; dor dat ne brect be nemenes gbedinghe an des uader lene.",
-        "provenienz": "quelle"
+        "text": "Swenne de sone na des uader dode leuet also langhe, dat men sine stemne horen mach in ver wenden des huses, so is he beerft mit sines uader lene unde heuet dat ghevernt al den, de dat ghedinghe dar an hadden. De sone, de sterft er deme uadere, nis nin lenerue, wante he mit nine lene beerft nis; dor dat ne brect he nemenes ghedinghe an des uader lene.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "stcmne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "stemne",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hören",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "horen",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbevernt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghevernt",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbedinghe dar",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghedinghe dar",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "au hadden.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "an hadden.",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "waute",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wante",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be nemenes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he nemenes",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbedinghe an",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghedinghe an",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wenn der Sohn nach dem Tod des Vaters so lange lebt, dass man seine Stimme in den vier Wänden des Hauses hören kann, so ist er mit dem Lehen seines Vaters beerbt und hat es allen entzogen, die das Gedinge daran hatten. Der Sohn, der vor dem Vater stirbt, ist kein Lehnserbe, weil er mit keinem Lehen beerbt ist; darum bricht er niemandes Gedinge am Lehen des Vaters.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-20-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wenn der Sohn nach dem Tod des Vaters so lange lebt, dass man seine Stimme in den vier Wänden des Hauses hören kann, so ist er mit dem Lehen seines Vaters beerbt und hat es allen entzogen, die das Gedinge daran hatten.",
+          "adressat": "rolle:sohn",
+          "modalitaet": "wird",
+          "handlung": "Lehnserbe, wenn er den Vater überlebt und seine Stimme in den vier Wänden gehört wird",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swenne de sone na des uader dode leuet also langhe, dat men sine stemne horen mach in ver wenden des huses, so is he beerft mit sines uader lene unde heuet dat ghevernt al den, de dat ghedinghe dar an hadden.",
+          "beleg": "lehnrecht-20 § 1",
+          "begriffe": [
+            "begriff:lehnserbrecht",
+            "begriff:gedinge"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-20-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Der Sohn, der vor dem Vater stirbt, ist kein Lehnserbe, weil er mit keinem Lehen beerbt ist; darum bricht er niemandes Gedinge am Lehen des Vaters.",
+          "adressat": "rolle:sohn",
+          "modalitaet": "darf_nicht",
+          "handlung": "vor dem Vater gestorben als Lehnserbe gelten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De sone, de sterft er deme uadere, nis nin lenerue, wante he mit nine lene beerft nis; dor dat ne brect he nemenes ghedinghe an des uader lene.",
+          "beleg": "lehnrecht-20 § 1",
+          "begriffe": [
+            "begriff:lehnserbrecht",
+            "begriff:gedinge"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-20-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 20 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "109",
         "zeile": 16,
@@ -82,22 +228,64 @@
       },
       "text_ocr": "Swelekeme manne men sin göd uordelt eder he uplet, was eme ienich gbedinghe daran gheleghen, des daruet he mit den gode.",
       "text_original": {
-        "text": "Swelekeme manne men sin göd uordelt eder he uplet, was eme ienich gbedinghe daran gheleghen, des daruet he mit den gode.",
-        "provenienz": "quelle"
+        "text": "Swelekeme manne men sin göd uordelt eder he uplet, was eme ienich ghedinghe daran gheleghen, des daruet he mit den gode.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbedinghe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghedinghe",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wem man sein Gut abspricht oder wer es auflässt, hatte er daran irgendein Gedinge, so verliert er es mit dem Gut.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-20-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wem man sein Gut abspricht oder wer es auflässt, hatte er daran irgendein Gedinge, so verliert er es mit dem Gut.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "mit dem abgesprochenen oder aufgelassenen Gut auch das Gedinge verlieren",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swelekeme manne men sin göd uordelt eder he uplet, was eme ienich ghedinghe daran gheleghen, des daruet he mit den gode.",
+          "beleg": "lehnrecht-20 § 2",
+          "begriffe": [
+            "begriff:gedinge",
+            "begriff:auflassung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-20-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Lnr. 20 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "109",
         "zeile": 18,
@@ -115,22 +303,72 @@
       },
       "text_ocr": "Swar de sone deme uader nicht euenbordich nis unde de man weygheren mogben ir göd van eme to entfande, al leuet de sone na des uader dode, he ne uernet nemene nin gbedinghe an uorleghenen gode sines uader.",
       "text_original": {
-        "text": "Swar de sone deme uader nicht euenbordich nis unde de man weygheren mogben ir göd van eme to entfande, al leuet de sone na des uader dode, he ne uernet nemene nin gbedinghe an uorleghenen gode sines uader.",
-        "provenienz": "quelle"
+        "text": "Swar de sone deme uader nicht euenbordich nis unde de man weygheren moghen ir göd van eme to entfande, al leuet de sone na des uader dode, he ne uernet nemene nin ghedinghe an uorleghenen gode sines uader.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mogben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "moghen",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbedinghe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghedinghe",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wo der Sohn dem Vater nicht ebenbürtig ist und die Mannen verweigern können, ihr Gut von ihm zu empfangen, da entzieht er, auch wenn er nach dem Tod des Vaters lebt, niemandem ein Gedinge an verliehenem Gut seines Vaters.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-20-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wo der Sohn dem Vater nicht ebenbürtig ist und die Mannen verweigern können, ihr Gut von ihm zu empfangen, da entzieht er, auch wenn er nach dem Tod des Vaters lebt, niemandem ein Gedinge an verliehenem Gut seines Vaters.",
+          "adressat": "rolle:sohn",
+          "modalitaet": "darf_nicht",
+          "handlung": "als Unebenbürtiger Gedinge an verliehenem Gut des Vaters brechen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swar de sone deme uader nicht euenbordich nis unde de man weygheren moghen ir göd van eme to entfande, al leuet de sone na des uader dode, he ne uernet nemene nin ghedinghe an uorleghenen gode sines uader.",
+          "beleg": "lehnrecht-20 § 3",
+          "begriffe": [
+            "begriff:gedinge",
+            "begriff:ebenbuertigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-20-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Lnr. 20 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "109",
         "zeile": 22,
@@ -149,22 +387,105 @@
       },
       "text_ocr": "Of en herre to unrecbte sime manne untseghet, unde de man deme herren nicht, neweder dingbe noch len ne uerluset de man dar mede unde bebalt dat god ane denest oc to sime liue, mit deme be nicht uorebat uolgben ne mach.",
       "text_original": {
-        "text": "Of en herre to unrecbte sime manne untseghet, unde de man deme herren nicht, neweder dingbe noch len ne uerluset de man dar mede unde bebalt dat god ane denest oc to sime liue, mit deme be nicht uorebat uolgben ne mach.",
-        "provenienz": "quelle"
+        "text": "Of en herre to unrechte sime manne untseghet, unde de man deme herren nicht, neweder dinghe noch len ne uerluset de man dar mede unde behalt dat göd ane denest oc to sime liue, mit deme he nicht uorebat uolghen ne mach.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "unrecbte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unrechte",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dingbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dinghe",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bebalt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "behalt",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "god",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göd",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be nicht",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he nicht",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uolgben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uolghen",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Of en herre",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 109",
+          "hinweis": "Fn. 2: Hs. XVI (Kapitelzahl)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Sagt ein Herr seinem Mann zu Unrecht ab, der Mann aber nicht dem Herrn, so verliert der Mann dadurch weder Gedinge noch Lehen und behält das Gut ohne Dienst auf Lebenszeit, mit dem er aber nicht weiter folgen kann.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-20-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Sagt ein Herr seinem Mann zu Unrecht ab, der Mann aber nicht dem Herrn, so verliert der Mann dadurch weder Gedinge noch Lehen und behält das Gut ohne Dienst auf Lebenszeit, mit dem er aber nicht weiter folgen kann.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "bei unrechter Absage des Herrn das Gut lebenslang ohne Dienst behalten",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Of en herre to unrechte sime manne untseghet, unde de man deme herren nicht, neweder dinghe noch len ne uerluset de man dar mede unde behalt dat göd ane denest oc to sime liue, mit deme he nicht uorebat uolghen ne mach.",
+          "beleg": "lehnrecht-20 § 4",
+          "begriffe": [
+            "begriff:treue",
+            "begriff:lehen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-20-s5",
       "typ": "Paragraph",
       "nr": 5,
       "zitierform": "Lnr. 20 § 5",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "I",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: II"
+      },
       "luebben": {
         "seite": "109",
         "zeile": 26,
@@ -182,15 +503,72 @@
       },
       "text_ocr": "Biscope god unde uanlen sal de coningb gantz lenen unde nicht twien. Swe oc uan eme uorsten belent wird, de uanlen heuet, he ne darf dat len uan nemene untfan, de uanlenes daruet, al si be en gheboren uorste.",
       "text_original": {
-        "text": "Biscope god unde uanlen sal de coningb gantz lenen unde nicht twien. Swe oc uan eme uorsten belent wird, de uanlen heuet, he ne darf dat len uan nemene untfan, de uanlenes daruet, al si be en gheboren uorste.",
-        "provenienz": "quelle"
+        "text": "Biscope god unde uanlen sal de coningh gantz lenen unde nicht twien. Swe oc uan eme uorsten belent wird, de uanlen heuet, he ne darf dat len uan nemene untfan, de uanlenes daruet, al si he en gheboren uorste.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "coningb",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "coningh",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be en",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he en",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Bischofsgut und Fahnenlehen soll der König ganz verleihen und nicht zweien. Wer auch von einem Fürsten belehnt wird, der ein Fahnenlehen hat, der braucht das Lehen von niemandem zu empfangen, der des Fahnenlehens entbehrt, auch wenn er ein geborener Fürst ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-20-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Bischofsgut und Fahnenlehen soll der König ganz verleihen und nicht zweien.",
+          "adressat": "rolle:koenig",
+          "modalitaet": "muss",
+          "handlung": "Bischofsgut und Fahnenlehen ungeteilt verleihen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Biscope god unde uanlen sal de coningh gantz lenen unde nicht twien.",
+          "beleg": "lehnrecht-20 § 5",
+          "begriffe": [
+            "begriff:gerichtsleihe",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-20-s5-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wer auch von einem Fürsten belehnt wird, der ein Fahnenlehen hat, der braucht das Lehen von niemandem zu empfangen, der des Fahnenlehens entbehrt, auch wenn er ein geborener Fürst ist.",
+          "adressat": "rolle:fuerst",
+          "modalitaet": "darf_nicht",
+          "handlung": "genötigt werden, ein Lehen von jemandem ohne Fahnenlehen zu empfangen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe oc uan eme uorsten belent wird, de uanlen heuet, he ne darf dat len uan nemene untfan, de uanlenes daruet, al si he en gheboren uorste.",
+          "beleg": "lehnrecht-20 § 5",
+          "begriffe": [
+            "begriff:gerichtsleihe",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

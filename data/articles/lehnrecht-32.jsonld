@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-32",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 32,
   "zitierform": "Lnr. 32",
@@ -17,21 +17,48 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:gesamthand",
+      "begriff:erbteilung",
+      "begriff:lehnserbrecht",
+      "begriff:lehnsfolge"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:bruder",
+      "rolle:kind",
+      "rolle:lehnsherr",
+      "rolle:lehnsmann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-8",
+      "art": "inhaltlich",
+      "grund": "Gemeinsames Lehen",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-12",
+      "art": "inhaltlich",
+      "grund": "Gemeinschaft der Brüder",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-32-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 32 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "116",
         "zeile": 26,
@@ -49,15 +76,124 @@
       },
       "text_ocr": "Men mach uele broderen en göd lenen, of set mit ghesammeder hant untfan unde ghelike were dar an hebbet. Willet auer se sie Scheden mit deme göde, se delet it ander sie ane des herren orlof, wo se willet. Swen auer se delet, ir nyn ne heuet recht an des anderen göde, of ir en steift. eme nc si anderwarue dat ghedinghe daran ghelent.",
       "text_original": {
-        "text": "Men mach uele broderen en göd lenen, of set mit ghesammeder hant untfan unde ghelike were dar an hebbet. Willet auer se sie Scheden mit deme göde, se delet it ander sie ane des herren orlof, wo se willet. Swen auer se delet, ir nyn ne heuet recht an des anderen göde, of ir en steift. eme nc si anderwarue dat ghedinghe daran ghelent.",
-        "provenienz": "quelle"
+        "text": "Men mach uele broderen en göd lenen, of set mit ghesammeder hant untfan unde ghelike were dar an hebbet. Willet auer se sic scheden mit deme göde, se delet it under sic ane des herren orlof, wo se willet. Swen auer se delet, ir nyn ne heuet recht an des anderen göde, of ir en sterft, eme ne si anderwarue dat ghedinghe daran ghelent.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie Scheden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic scheden",
+          "beleg_druck": "Druckbild Lübben S. 116"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ander sie ane",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "under sic ane",
+          "beleg_druck": "Druckbild Lübben S. 116"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "steift.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sterft,",
+          "beleg_druck": "Druckbild Lübben S. 116"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ne",
+          "beleg_druck": "Druckbild Lübben S. 116"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mach uele broderen",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 116",
+          "hinweis": "Fn. 5: Hs. Den, aber am Rande corrigiert in Men"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Man kann vielen Brüdern ein Gut verleihen, wenn sie es zur gesamten Hand empfangen und gleiche Gewere daran haben. Wollen sie sich aber hinsichtlich des Gutes trennen, so teilen sie es untereinander ohne Erlaubnis des Herrn, wie sie wollen. Haben sie aber geteilt, so hat keiner Recht am Gut des anderen, wenn einer stirbt, es sei denn, ihm ist das Gedinge daran gesondert verliehen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-32-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Man kann vielen Brüdern ein Gut verleihen, wenn sie es zur gesamten Hand empfangen und gleiche Gewere daran haben.",
+          "adressat": "rolle:bruder",
+          "modalitaet": "darf",
+          "handlung": "mit Brüdern ein Lehen zur gesamten Hand empfangen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Men mach uele broderen en göd lenen, of set mit ghesammeder hant untfan unde ghelike were dar an hebbet.",
+          "beleg": "lehnrecht-32 § 1",
+          "begriffe": [
+            "begriff:gesamthand",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-32-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wollen sie sich aber hinsichtlich des Gutes trennen, so teilen sie es untereinander ohne Erlaubnis des Herrn, wie sie wollen.",
+          "adressat": "rolle:bruder",
+          "modalitaet": "darf",
+          "handlung": "das gemeinsame Lehen ohne Erlaubnis des Herrn teilen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Willet auer se sic scheden mit deme göde, se delet it under sic ane des herren orlof, wo se willet.",
+          "beleg": "lehnrecht-32 § 1",
+          "begriffe": [
+            "begriff:gesamthand",
+            "begriff:erbteilung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-32-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Haben sie aber geteilt, so hat keiner Recht am Gut des anderen, wenn einer stirbt, es sei denn, ihm ist das Gedinge daran gesondert verliehen.",
+          "adressat": "rolle:bruder",
+          "modalitaet": "darf_nicht",
+          "handlung": "nach der Teilung das Gut des verstorbenen Bruders beanspruchen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn ihm das Gedinge verliehen ist",
+          "wortlaut": "Swen auer se delet, ir nyn ne heuet recht an des anderen göde, of ir en sterft, eme ne si anderwarue dat ghedinghe daran ghelent.",
+          "beleg": "lehnrecht-32 § 1",
+          "begriffe": [
+            "begriff:gesamthand",
+            "begriff:lehnserbrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-32-s2",
@@ -82,21 +218,55 @@
       "text_ocr": "De wile se it to samene hebbet, sterft ir en, sin kind tred in des uader stad unde behalt dat göd mit den uedderen, als it sin uader hadde.",
       "text_original": {
         "text": "De wile se it to samene hebbet, sterft ir en, sin kind tred in des uader stad unde behalt dat göd mit den uedderen, als it sin uader hadde.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Solange sie es gemeinsam haben und einer von ihnen stirbt, tritt sein Kind an die Stelle des Vaters und behält das Gut mit den Vettern, wie es sein Vater hatte.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-32-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Solange sie es gemeinsam haben und einer von ihnen stirbt, tritt sein Kind an die Stelle des Vaters und behält das Gut mit den Vettern, wie es sein Vater hatte.",
+          "adressat": "rolle:kind",
+          "modalitaet": "darf",
+          "handlung": "im ungeteilten Lehen an die Stelle des Vaters treten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De wile se it to samene hebbet, sterft ir en, sin kind tred in des uader stad unde behalt dat göd mit den uedderen, als it sin uader hadde.",
+          "beleg": "lehnrecht-32 § 2",
+          "begriffe": [
+            "begriff:gesamthand",
+            "begriff:lehnserbrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-32-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Lnr. 32 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "117",
         "zeile": 1,
@@ -114,22 +284,73 @@
       },
       "text_ocr": "De wile se en god to samene hebbet, de to samene belent sint, ir nin ne mach ane den andren ninen del dar af lenen noch laten, dar bet deme andren mede nerne: wante des de man ninen del untfanghen ne heuet, des ne mach he ninen del noch lenen noch laten. Swat auer he dar af lent eder let, dat ne mach he suluen nicht breken, it ne breke der en, det mit eme ghemene heuet.",
       "text_original": {
-        "text": "De wile se en god to samene hebbet, de to samene belent sint, ir nin ne mach ane den andren ninen del dar af lenen noch laten, dar bet deme andren mede nerne: wante des de man ninen del untfanghen ne heuet, des ne mach he ninen del noch lenen noch laten. Swat auer he dar af lent eder let, dat ne mach he suluen nicht breken, it ne breke der en, det mit eme ghemene heuet.",
-        "provenienz": "quelle"
+        "text": "De wile se en god to samene hebbet, de to samene belent sint, ir nin ne mach ane den andren ninen del dar af lenen noch laten, dar het deme andren mede uerne; wante des de man ninen del untfanghen ne heuet, des ne mach he ninen del noch lenen noch laten. Swat auer he dar af lent eder let, dat ne mach he suluen nicht breken, it ne breke der en, det mit eme ghemene heuet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bet deme",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "het deme",
+          "beleg_druck": "Druckbild Lübben S. 117"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nerne:",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uerne;",
+          "beleg_druck": "Druckbild Lübben S. 117"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "del dar af",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 117",
+          "hinweis": "„dar“ kursiv, fehlt Hs. (Fn. 1); Fn. 2: Hs. men"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Solange die gemeinsam Belehnten ein Gut zusammen haben, kann keiner ohne den anderen einen Teil davon verleihen oder auflassen, wodurch er es dem anderen entzöge; denn woran der Mann keinen Teil empfangen hat, davon kann er auch keinen Teil verleihen oder auflassen. Was er aber davon verleiht oder auflässt, kann er selbst nicht brechen, sondern nur einer, der es mit ihm gemeinsam hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-32-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Solange die gemeinsam Belehnten ein Gut zusammen haben, kann keiner ohne den anderen einen Teil davon verleihen oder auflassen, wodurch er es dem anderen entzöge; denn woran der Mann keinen Teil empfangen hat, davon kann er auch keinen Teil verleihen oder auflassen.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf_nicht",
+          "handlung": "als Gesamthänder ohne die anderen Teile verleihen oder auflassen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De wile se en god to samene hebbet, de to samene belent sint, ir nin ne mach ane den andren ninen del dar af lenen noch laten, dar het deme andren mede uerne; wante des de man ninen del untfanghen ne heuet, des ne mach he ninen del noch lenen noch laten.",
+          "beleg": "lehnrecht-32 § 3",
+          "begriffe": [
+            "begriff:gesamthand",
+            "begriff:auflassung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-32-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Lnr. 32 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "117",
         "zeile": 8,
@@ -147,15 +368,77 @@
       },
       "text_ocr": "Ofte mer lüde den en mit ene gode belent sin, unde sint se umbescheden dar an, ir nin ne mach uolgben an enen andren herren, of ir berre sterft, wan erer en*",
       "text_original": {
-        "text": "Ofte mer lüde den en mit ene gode belent sin, unde sint se umbescheden dar an, ir nin ne mach uolgben an enen andren herren, of ir berre sterft, wan erer en*",
-        "provenienz": "quelle"
+        "text": "Ofte mer lüde den en mit ene göde belent sin, unde sint se umbescheden dar an, ir nin ne mach uolghen an enen andren herren, of ir herre sterft, wan erer en.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gode",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göde",
+          "beleg_druck": "Druckbild Lübben S. 117"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uolgben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uolghen",
+          "beleg_druck": "Druckbild Lübben S. 117"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre",
+          "beleg_druck": "Druckbild Lübben S. 117"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "en*",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "en.",
+          "beleg_druck": "Druckbild Lübben S. 117"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Sind mehrere Leute mit einem Gut belehnt und ist es unter ihnen ungeteilt, so kann keiner von ihnen an einen anderen Herrn folgen, wenn ihr Herr stirbt, außer einer von ihnen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-32-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Sind mehrere Leute mit einem Gut belehnt und ist es unter ihnen ungeteilt, so kann keiner von ihnen an einen anderen Herrn folgen, wenn ihr Herr stirbt, außer einer von ihnen.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "von ungeteilt Belehnten nur einer einem anderen Herrn folgen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ofte mer lüde den en mit ene göde belent sin, unde sint se umbescheden dar an, ir nin ne mach uolghen an enen andren herren, of ir herre sterft, wan erer en.",
+          "beleg": "lehnrecht-32 § 4",
+          "begriffe": [
+            "begriff:gesamthand",
+            "begriff:lehnsfolge"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

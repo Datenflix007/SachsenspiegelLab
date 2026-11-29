@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-62",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 62,
   "zitierform": "Lnr. 62",
@@ -17,21 +17,39 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:lehnsgewere",
+      "begriff:zeugenbeweis",
+      "begriff:lehnsfolge"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:amtmann",
+      "rolle:lehnsherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-13",
+      "art": "inhaltlich",
+      "grund": "Lehnsgewere",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-62-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 62 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "128",
         "zeile": 19,
@@ -50,21 +68,45 @@
       "text_ocr": "Nin man ne mach sime herren god mit der were untferen, des amman he is, of het eme to lene seghet, wante eme sin herre al sin god in sine were beuolen heuet.",
       "text_original": {
         "text": "Nin man ne mach sime herren god mit der were untferen, des amman he is, of het eme to lene seghet, wante eme sin herre al sin god in sine were beuolen heuet.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Niemand kann seinem Herrn, dessen Amtmann er ist, Gut mit der Gewere entziehen, wenn er es als sein Lehen ausgibt, denn sein Herr hat ihm all sein Gut in seine Gewere anvertraut.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-62-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Niemand kann seinem Herrn, dessen Amtmann er ist, Gut mit der Gewere entziehen, wenn er es als sein Lehen ausgibt, denn sein Herr hat ihm all sein Gut in seine Gewere anvertraut.",
+          "adressat": "rolle:amtmann",
+          "modalitaet": "darf_nicht",
+          "handlung": "anvertrautes Gut des Herrn als Lehen behaupten",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Nin man ne mach sime herren god mit der were untferen, des amman he is, of het eme to lene seghet, wante eme sin herre al sin god in sine were beuolen heuet.",
+          "beleg": "lehnrecht-62 § 1",
+          "begriffe": [
+            "begriff:lehnsgewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-62-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 62 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "128",
         "zeile": 22,
@@ -82,15 +124,70 @@
       },
       "text_ocr": "Lent eme auer de herre god, des he eme seder nicht ne bekaut, dat mot he tughen alse ghene, de der were daruet, mit den, det sagheu unde horden, unde ne mach deme gode nicht uolghen an eneu andren herren noch erneu an sinen sone binnen ammichte.",
       "text_original": {
-        "text": "Lent eme auer de herre god, des he eme seder nicht ne bekaut, dat mot he tughen alse ghene, de der were daruet, mit den, det sagheu unde horden, unde ne mach deme gode nicht uolghen an eneu andren herren noch erneu an sinen sone binnen ammichte.",
-        "provenienz": "quelle"
+        "text": "Lent eme auer de herre god, des he eme seder nicht ne bekant, dat mot he tughen alse ghene, de der were daruet, mit den, det saghen unde horden, unde ne mach deme gode nicht uolghen an enen andren herren noch eruen an sinen sone binnen ammichte.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bekaut,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bekant,",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sagheu",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "saghen",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eneu",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "enen",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "erneu",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eruen",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Verleiht ihm aber der Herr Gut, das er ihm später nicht anerkennt, so muss er es wie einer bezeugen, der der Gewere entbehrt, mit denen, die es sahen und hörten, und kann mit dem Gut während des Amtes weder einem anderen Herrn folgen noch es auf seinen Sohn vererben.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-62-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Verleiht ihm aber der Herr Gut, das er ihm später nicht anerkennt, so muss er es wie einer bezeugen, der der Gewere entbehrt, mit denen, die es sahen und hörten, und kann mit dem Gut während des Amtes weder einem anderen Herrn folgen noch es auf seinen Sohn vererben.",
+          "adressat": "rolle:amtmann",
+          "modalitaet": "muss",
+          "handlung": "geleugnete Belehnung wie einer ohne Gewere bezeugen und kann im Amt weder folgen noch vererben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Lent eme auer de herre god, des he eme seder nicht ne bekant, dat mot he tughen alse ghene, de der were daruet, mit den, det saghen unde horden, unde ne mach deme gode nicht uolghen an enen andren herren noch eruen an sinen sone binnen ammichte.",
+          "beleg": "lehnrecht-62 § 2",
+          "begriffe": [
+            "begriff:zeugenbeweis",
+            "begriff:lehnsfolge",
+            "begriff:lehnserbrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

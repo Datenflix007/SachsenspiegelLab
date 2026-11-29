@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-54",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 54,
   "zitierform": "Lnr. 54",
@@ -17,21 +17,41 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:heerschild",
+      "begriff:lehnsfolge",
+      "begriff:weisung",
+      "begriff:huldigung"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsherr",
+      "rolle:lehnsmann",
+      "rolle:oberherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-21",
+      "art": "inhaltlich",
+      "grund": "Heerschild des Sohnes",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-54-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 54 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "123",
         "zeile": 25,
@@ -49,22 +69,91 @@
       },
       "text_ocr": "Swan de herre sinen seilt mit manscap nederet, al siner manne len heuet he uorlorn, dat sin eghen nicht nis, unde de man seien ir göd uan deme oueren herren untfan, eder he sal se wisen an irs herren ghenot. Dat sulue do de man, of sin herre sin göd nederet unde uan enen andren herren untfeyt, dan het er hadde.",
       "text_original": {
-        "text": "Swan de herre sinen seilt mit manscap nederet, al siner manne len heuet he uorlorn, dat sin eghen nicht nis, unde de man seien ir göd uan deme oueren herren untfan, eder he sal se wisen an irs herren ghenot. Dat sulue do de man, of sin herre sin göd nederet unde uan enen andren herren untfeyt, dan het er hadde.",
-        "provenienz": "quelle"
+        "text": "Swan de herre sinen scilt mit manscap nederet, al siner manne len heuet he uorlorn, dat sin eghen nicht nis, unde de man solen ir göd uan deme oueren herren untfan, eder he sal se wisen an irs herren ghenot. Dat sulue do de man, of sin herre sin göd nederet unde uan enen andren herren untfeyt, dan het er hadde.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "seilt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "scilt",
+          "beleg_druck": "Druckbild Lübben S. 123"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "seien",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "solen",
+          "beleg_druck": "Druckbild Lübben S. 123"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wenn der Herr seinen Schild durch Mannschaft erniedrigt, hat er die Lehen all seiner Mannen verloren, soweit es nicht sein Eigen ist, und die Mannen sollen ihr Gut vom oberen Herrn empfangen, oder er soll sie an einen Ebenbürtigen ihres Herrn weisen. Ebenso tue der Mann, wenn sein Herr sein Gut erniedrigt und es von einem anderen Herrn empfängt als von dem, von dem er es vorher hatte.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-54-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wenn der Herr seinen Schild durch Mannschaft erniedrigt, hat er die Lehen all seiner Mannen verloren, soweit es nicht sein Eigen ist, und die Mannen sollen ihr Gut vom oberen Herrn empfangen, oder er soll sie an einen Ebenbürtigen ihres Herrn weisen.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "wird",
+          "handlung": "durch Schildminderung die Lehen seiner Mannen verlieren; sie folgen dem oberen Herrn",
+          "objekt": null,
+          "objekt_rolle": "rolle:oberherr",
+          "bedingung": null,
+          "ausnahme": "soweit es sein Eigen ist",
+          "wortlaut": "Swan de herre sinen scilt mit manscap nederet, al siner manne len heuet he uorlorn, dat sin eghen nicht nis, unde de man solen ir göd uan deme oueren herren untfan, eder he sal se wisen an irs herren ghenot.",
+          "beleg": "lehnrecht-54 § 1",
+          "begriffe": [
+            "begriff:heerschild",
+            "begriff:lehnsfolge"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-54-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Ebenso tue der Mann, wenn sein Herr sein Gut erniedrigt und es von einem anderen Herrn empfängt als von dem, von dem er es vorher hatte.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "ebenso dem oberen Herrn folgen, wenn sein Herr das Gut erniedrigt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Dat sulue do de man, of sin herre sin göd nederet unde uan enen andren herren untfeyt, dan het er hadde.",
+          "beleg": "lehnrecht-54 § 1",
+          "begriffe": [
+            "begriff:heerschild",
+            "begriff:lehnsfolge"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-54-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 54 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "123",
         "zeile": 31,
@@ -82,24 +171,46 @@
       },
       "text_ocr": "Doch nis des mannes hereschilt nicht ghenederet dar mede, of he sines ghenotes man wird unde den god uan eme untfeyt dorch dotslach, erste de manscap nicht gheerft ne werde. J) fehlt Hs. J)er §. fehlt im Text; es steht aber unten die Bemerkung:, sterft auer deest. In der Tafel stehen die Anfangsworte des §.: Sterft enes mannes herre. Andere Hss. nicht ne bekant. Andere Ess. er eme de herre dach to lenrechte b. lenes ghewere?",
       "text_original": {
-        "text": "Doch nis des mannes hereschilt nicht ghenederet dar mede, of he sines ghenotes man wird unde den god uan eme untfeyt dorch dotslach, erste de manscap nicht gheerft ne werde. J) fehlt Hs. J)er §. fehlt im Text; es steht aber unten die Bemerkung:, sterft auer deest. In der Tafel stehen die Anfangsworte des §.: Sterft enes mannes herre. Andere Hss. nicht ne bekant. Andere Ess. er eme de herre dach to lenrechte b. lenes ghewere?",
-        "provenienz": "quelle"
+        "text": "Doch nis des mannes hereschilt nicht ghenederet dar mede, of he sines ghenotes man wird unde den god uan eme untfeyt dorch dotslach, erste de manscap nicht gheerft ne werde.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": " J) fehlt Hs. J)er §. fehlt im Text; es steht aber unten die Bemerkung:, sterft auer deest. In der Tafel stehen die Anfangsworte des §.: Sterft enes mannes herre. Andere Hss. nicht ne bekant. Andere Ess. er eme de herre dach to lenrechte b. lenes ghewere?",
-          "lesung": "",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "werde. J) fehlt Hs. J)er §. fehlt im Text; es steht aber unten die Bemerkung:, sterft auer deest. In der Tafel stehen die Anfangsworte des §.: Sterft enes mannes herre. Andere Hss. nicht ne bekant. Andere Ess. er eme de herre dach to lenrechte b. lenes ghewere?",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "werde.",
+          "beleg_druck": "Druckbild Lübben S. 123"
         }
       ],
       "uebersetzung_frei": {
         "text": "Doch ist der Heerschild eines Mannes nicht erniedrigt, wenn er Mann seines Ebenbürtigen wird und das Gut von ihm wegen eines Totschlags (als Sühne) empfängt, sofern die Mannschaft nicht vererbt wird.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-54-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Doch ist der Heerschild eines Mannes nicht erniedrigt, wenn er Mann seines Ebenbürtigen wird und das Gut von ihm wegen eines Totschlags (als Sühne) empfängt, sofern die Mannschaft nicht vererbt wird.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "durch Mannschaft als Sühne für Totschlag den Heerschild nicht mindern",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "sofern die Mannschaft nicht vererbt wird",
+          "ausnahme": null,
+          "wortlaut": "Doch nis des mannes hereschilt nicht ghenederet dar mede, of he sines ghenotes man wird unde den god uan eme untfeyt dorch dotslach, erste de manscap nicht gheerft ne werde.",
+          "beleg": "lehnrecht-54 § 2",
+          "begriffe": [
+            "begriff:heerschild",
+            "begriff:suehne-urfehde",
+            "begriff:totschlag"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

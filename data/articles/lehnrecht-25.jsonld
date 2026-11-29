@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-25",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 25,
   "zitierform": "Lnr. 25",
@@ -17,21 +17,49 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:lehnsfolge",
+      "begriff:weisung",
+      "begriff:lehnsfrist",
+      "begriff:mutung",
+      "begriff:belehnung"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsmann",
+      "rolle:lehnsherr",
+      "rolle:oberherr",
+      "rolle:kind"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-15",
+      "art": "inhaltlich",
+      "grund": "Folge",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lehnrecht-26",
+      "art": "inhaltlich",
+      "grund": "Kinder",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-25-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 25 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": null,
       "handschrift": {
         "seiten": [
@@ -41,22 +69,93 @@
       },
       "text_ocr": "Alse hir uore gheredet is, also sal de man sinen göde an den oueren herren uolghen manscap to bedene, of de herre sterft eder sin göd nplet eder it eme uordelt wird, so bidde he den oueren herren, dat he eme dat god lene eder eme wise, dar het mit also groten eren hebbe, alse het hadde uan sinen ersten herren; wante it nis nicht recht, dat men iemene mit sinen göde nedere.",
       "text_original": {
-        "text": "Alse hir uore gheredet is, also sal de man sinen göde an den oueren herren uolghen manscap to bedene, of de herre sterft eder sin göd nplet eder it eme uordelt wird, so bidde he den oueren herren, dat he eme dat god lene eder eme wise, dar het mit also groten eren hebbe, alse het hadde uan sinen ersten herren; wante it nis nicht recht, dat men iemene mit sinen göde nedere.",
-        "provenienz": "quelle"
+        "text": "Alse hir uore gheredet is, also sal de man sinen göde an den oueren herren uolghen manscap to bedene, of de herre sterft eder sin göd uplet eder it eme uordelt wird, so bidde he den oueren herren, dat he eme dat god lene eder eme wise, dar het mit also groten eren hebbe, alse het hadde uan sinen ersten herren; wante it nis nicht recht, dat men iemene mit sinen göde nedere.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nplet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uplet",
+          "beleg_druck": "Druckbild Lübben S. 112–113"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "recht, dat men",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 112–113",
+          "hinweis": "„dat“ kursiv, fehlt Hs. (S. 113 Fn. 1)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wie hier vorher gesagt ist, so soll der Mann mit seinem Gut dem oberen Herrn folgen und ihm Mannschaft anbieten, wenn sein Herr stirbt oder sein Gut auflässt oder es ihm abgesprochen wird; dann bitte er den oberen Herrn, dass er ihm das Gut verleihe oder ihn dorthin weise, wo er es mit ebenso großen Ehren habe, wie er es von seinem ersten Herrn hatte; denn es ist nicht recht, dass man jemanden mit seinem Gut erniedrigt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-25-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wie hier vorher gesagt ist, so soll der Mann mit seinem Gut dem oberen Herrn folgen und ihm Mannschaft anbieten, wenn sein Herr stirbt oder sein Gut auflässt oder es ihm abgesprochen wird; dann bitte er den oberen Herrn, dass er ihm das Gut verleihe oder ihn dorthin weise, wo er es mit ebenso großen Ehren habe, wie er es von seinem ersten Herrn hatte; denn es ist nicht recht, dass man jemanden mit seinem Gut erniedrigt.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "dem oberen Herrn folgen und Mannschaft bieten, wenn sein Herr stirbt, auflässt oder verliert",
+          "objekt": null,
+          "objekt_rolle": "rolle:oberherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Alse hir uore gheredet is, also sal de man sinen göde an den oueren herren uolghen manscap to bedene, of de herre sterft eder sin göd uplet eder it eme uordelt wird, so bidde he den oueren herren, dat he eme dat god lene eder eme wise, dar het mit also groten eren hebbe, alse het hadde uan sinen ersten herren; wante it nis nicht recht, dat men iemene mit sinen göde nedere.",
+          "beleg": "lehnrecht-25 § 1",
+          "begriffe": [
+            "begriff:lehnsfolge",
+            "begriff:mutung",
+            "begriff:weisung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-25-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Es ist nicht recht, dass man jemanden mit seinem Gut erniedrigt: Der obere Herr soll ihn dahin weisen, wo er es mit gleichen Ehren hat.",
+          "adressat": "rolle:oberherr",
+          "modalitaet": "darf_nicht",
+          "handlung": "den Mann mit seinem Gut erniedrigen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "wante it nis nicht recht, dat men iemene mit sinen göde nedere.",
+          "beleg": "lehnrecht-25 § 1",
+          "begriffe": [
+            "begriff:weisung",
+            "begriff:heerschild"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-25-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 25 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "113",
         "zeile": 7,
@@ -74,22 +173,64 @@
       },
       "text_ocr": "Swene de herre binnen iare unde daghe nerghen ne wiset mit sinen munde, sint he heuet der wisinghe an eme ghegheret, den ne mot he sint nicht wisen unde sal eme clat göd suluen lenen.",
       "text_original": {
-        "text": "Swene de herre binnen iare unde daghe nerghen ne wiset mit sinen munde, sint he heuet der wisinghe an eme ghegheret, den ne mot he sint nicht wisen unde sal eme clat göd suluen lenen.",
-        "provenienz": "quelle"
+        "text": "Swene de herre binnen iare unde daghe nerghen ne wiset mit sinen munde, sint he heuet der wisinghe an eme ghegheret, den ne mot he sint nicht wisen unde sal eme dat göd suluen lenen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "clat",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dat",
+          "beleg_druck": "Druckbild Lübben S. 113"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wen der Herr binnen Jahr und Tag mit seinem Mund nirgendwohin weist, seit er die Zuweisung von ihm begehrt hat, den darf er danach nicht mehr weisen und soll ihm das Gut selbst verleihen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-25-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wen der Herr binnen Jahr und Tag mit seinem Mund nirgendwohin weist, seit er die Zuweisung von ihm begehrt hat, den darf er danach nicht mehr weisen und soll ihm das Gut selbst verleihen.",
+          "adressat": "rolle:oberherr",
+          "modalitaet": "muss",
+          "handlung": "das Gut selbst leihen, wenn er binnen Jahr und Tag nicht weist",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swene de herre binnen iare unde daghe nerghen ne wiset mit sinen munde, sint he heuet der wisinghe an eme ghegheret, den ne mot he sint nicht wisen unde sal eme dat göd suluen lenen.",
+          "beleg": "lehnrecht-25 § 2",
+          "begriffe": [
+            "begriff:weisung",
+            "begriff:lehnsfrist"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-25-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Lnr. 25 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXVI"
+      },
       "luebben": {
         "seite": "113",
         "zeile": 10,
@@ -107,22 +248,83 @@
       },
       "text_ocr": "Swen de herre sterft, de sone heuet, de man ne sal sines godes an den oueren herren nicht sinnen binnen des iuncheren iartale. Of dat kiiit sine iartale uersumet, de man heuet sine iartale dar na to uolghene sinen gode. Alse manich schilt, alse uan deme coninghe nederwart is, also manich iartale is to uolghene sime gode, manlikeme binnen ses weken unde enen iare.",
       "text_original": {
-        "text": "Swen de herre sterft, de sone heuet, de man ne sal sines godes an den oueren herren nicht sinnen binnen des iuncheren iartale. Of dat kiiit sine iartale uersumet, de man heuet sine iartale dar na to uolghene sinen gode. Alse manich schilt, alse uan deme coninghe nederwart is, also manich iartale is to uolghene sime gode, manlikeme binnen ses weken unde enen iare.",
-        "provenienz": "quelle"
+        "text": "Swen de herre sterft, de sone heuet, de man ne sal sines godes an den oueren herren nicht sinnen binnen des iüncheren iartale. Of dat kint sine iartale uersumet, de man heuet sine iartale dar na to uolghene sinen gode. Alse manich schilt, alse uan deme coninghe nederwart is, also manich iartale is to uolghene sime gode, manlikeme binnen ses weken unde enen iare.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "iuncheren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "iüncheren",
+          "beleg_druck": "Druckbild Lübben S. 113"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "kiiit",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "kint",
+          "beleg_druck": "Druckbild Lübben S. 113"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wenn der Herr stirbt, der einen Sohn hat, soll der Mann sein Gut nicht binnen der Jahresfrist des Junkers beim oberen Herrn muten. Versäumt das Kind seine Jahresfrist, so hat der Mann danach seine Jahresfrist, um seinem Gut zu folgen. So viele Schilde es vom König abwärts gibt, so viele Jahresfristen gibt es, seinem Gut zu folgen, jedem binnen sechs Wochen und einem Jahr.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-25-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wenn der Herr stirbt, der einen Sohn hat, soll der Mann sein Gut nicht binnen der Jahresfrist des Junkers beim oberen Herrn muten.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf_nicht",
+          "handlung": "während der Jahresfrist des Sohnes seines Herrn beim oberen Herrn muten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swen de herre sterft, de sone heuet, de man ne sal sines godes an den oueren herren nicht sinnen binnen des iüncheren iartale.",
+          "beleg": "lehnrecht-25 § 3",
+          "begriffe": [
+            "begriff:lehnsfrist",
+            "begriff:mutung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-25-s3-r2",
+          "typ": "Rechtssatz",
+          "satz": "Versäumt das Kind seine Jahresfrist, so hat der Mann danach seine Jahresfrist, um seinem Gut zu folgen. So viele Schilde es vom König abwärts gibt, so viele Jahresfristen gibt es, seinem Gut zu folgen, jedem binnen sechs Wochen und einem Jahr.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "nach versäumter Frist des Kindes binnen Jahr und sechs Wochen folgen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Of dat kint sine iartale uersumet, de man heuet sine iartale dar na to uolghene sinen gode. Alse manich schilt, alse uan deme coninghe nederwart is, also manich iartale is to uolghene sime gode, manlikeme binnen ses weken unde enen iare.",
+          "beleg": "lehnrecht-25 § 3",
+          "begriffe": [
+            "begriff:lehnsfrist",
+            "begriff:lehnsfolge"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-25-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Lnr. 25 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: I"
+      },
       "luebben": {
         "seite": "113",
         "zeile": 17,
@@ -141,22 +343,100 @@
       },
       "text_ocr": "Ieghelikes mannes iartale beghint in der tid, alse sin here wird belent mit deme gode, dat he uan eme sal hebben; wante it ne mach nin herre göd lenen, er it eme ghelent werde, is ne hebbe eme de herre mit unrechte ghewernet to lene. Is oc sin herre buten lande eder gheuanghen, dat he sines godes nicht sinnen ne mach, he dot dar lenrecht mede unde underwint is sie to siner nüt, als of it eme ghelent si, erste he to sinen iaren comen si.",
       "text_original": {
-        "text": "Ieghelikes mannes iartale beghint in der tid, alse sin here wird belent mit deme gode, dat he uan eme sal hebben; wante it ne mach nin herre göd lenen, er it eme ghelent werde, is ne hebbe eme de herre mit unrechte ghewernet to lene. Is oc sin herre buten lande eder gheuanghen, dat he sines godes nicht sinnen ne mach, he dot dar lenrecht mede unde underwint is sie to siner nüt, als of it eme ghelent si, erste he to sinen iaren comen si.",
-        "provenienz": "quelle"
+        "text": "Ieghelikes mannes iartale beghint in der tid, alse sin here wird belent mit deme gode, dat he uan eme sal hebben; wante it ne mach nin herre göd lenen, er it eme ghelent werde, is ne hebbe eme de herre mit unrechte ghewernet to lene. Is oc sin herre buten lande eder gheuanghen, dat he sines godes nicht sinnen ne mach, he dot dar lenrecht mede unde underwint is sic to siner nüt, als of it eme ghelent si, erste he to sinen iaren comen si.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 113"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghewernet",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 113",
+          "hinweis": "Fn. 2: = ghevernet? oder gheweygheret zu lesen nach andern Hss.?"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Jedes Mannes Jahresfrist beginnt zu der Zeit, da sein Herr mit dem Gut belehnt wird, das er von ihm haben soll; denn kein Herr kann Gut verleihen, bevor es ihm verliehen ist, es sei denn, sein Herr hat es ihm zu Unrecht verweigert. Ist sein Herr außer Landes oder gefangen, so dass er sein Gut nicht muten kann, so übt er doch Lehnrecht damit aus und nimmt es zu seinem Nutzen, als ob es ihm verliehen wäre, sofern er mündig ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-25-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Jedes Mannes Jahresfrist beginnt zu der Zeit, da sein Herr mit dem Gut belehnt wird, das er von ihm haben soll; denn kein Herr kann Gut verleihen, bevor es ihm verliehen ist, es sei denn, sein Herr hat es ihm zu Unrecht verweigert.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "die Jahresfrist ab der Belehnung seines Herrn haben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ieghelikes mannes iartale beghint in der tid, alse sin here wird belent mit deme gode, dat he uan eme sal hebben; wante it ne mach nin herre göd lenen, er it eme ghelent werde, is ne hebbe eme de herre mit unrechte ghewernet to lene.",
+          "beleg": "lehnrecht-25 § 4",
+          "begriffe": [
+            "begriff:lehnsfrist",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-25-s4-r2",
+          "typ": "Rechtssatz",
+          "satz": "Ist sein Herr außer Landes oder gefangen, so dass er sein Gut nicht muten kann, so übt er doch Lehnrecht damit aus und nimmt es zu seinem Nutzen, als ob es ihm verliehen wäre, sofern er mündig ist.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf",
+          "handlung": "außer Landes oder bei Gefangenschaft seines Herrn Lehnrecht üben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Is oc sin herre buten lande eder gheuanghen, dat he sines godes nicht sinnen ne mach, he dot dar lenrecht mede unde underwint is sic to siner nüt, als of it eme ghelent si, erste he to sinen iaren comen si.",
+          "beleg": "lehnrecht-25 § 4",
+          "begriffe": [
+            "begriff:belehnung",
+            "begriff:echte-not"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-25-s5",
       "typ": "Paragraph",
       "nr": 5,
       "zitierform": "Lnr. 25 § 5",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "II",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: III"
+      },
       "luebben": {
         "seite": "113",
         "zeile": 24,
@@ -174,15 +454,93 @@
       },
       "text_ocr": "Lent het auer, er het untfa, he sal it eme stede halden. Swelik herre en god enes untfeyt, of sin herre sterft eder of het nplet, iewelik man, de uan deine nederen herren göd heuet, mach sie keghen ene uoriaren, al ne hebbes de herre nicht uutfanghen anderwarue, de wile he sie nicht uoriaret ne heuet; wante he ne mach de wile nicht sime herren an deme gode uernen mit der leninghe, de he dot, an der he wird mit rechte to dwunghen.",
       "text_original": {
-        "text": "Lent het auer, er het untfa, he sal it eme stede halden. Swelik herre en god enes untfeyt, of sin herre sterft eder of het nplet, iewelik man, de uan deine nederen herren göd heuet, mach sie keghen ene uoriaren, al ne hebbes de herre nicht uutfanghen anderwarue, de wile he sie nicht uoriaret ne heuet; wante he ne mach de wile nicht sime herren an deme gode uernen mit der leninghe, de he dot, an der he wird mit rechte to dwunghen.",
-        "provenienz": "quelle"
+        "text": "Lent het auer, er het untfa, he sal it eme stede halden. Swelik herre en god enes untfeyt, of sin herre sterft eder of het uplet, iewelik man, de uan deme nederen herren göd heuet, mach sic keghen ene uoriaren, al ne hebbes de herre nicht untfanghen anderwarue, de wile he sic nicht uoriaret ne heuet; wante he ne mach de wile nicht sime herren an deme gode uernen mit der leninghe, de he dot, an der he wird mit rechte to dwunghen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nplet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uplet,",
+          "beleg_druck": "Druckbild Lübben S. 113"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deme",
+          "beleg_druck": "Druckbild Lübben S. 113"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie keghen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic keghen",
+          "beleg_druck": "Druckbild Lübben S. 113"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uutfanghen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "untfanghen",
+          "beleg_druck": "Druckbild Lübben S. 113"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie nicht",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic nicht",
+          "beleg_druck": "Druckbild Lübben S. 113"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deme gode uernen",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 113",
+          "hinweis": "„gode“ kursiv, fehlt Hs. (Fn. 1); Fn. 3: Hs. sine"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Verleiht er es aber, bevor er es empfängt, so soll er es ihm halten. Empfängt ein Herr ein Gut einmal, und stirbt sein Herr oder lässt er es auf, so kann jeder Mann, der vom niederen Herrn Gut hat, sich gegen ihn verschweigen, auch wenn der Herr es nicht ein zweites Mal empfangen hat, solange er sich nicht verschwiegen hat; denn er kann seinem Herrn das Gut nicht entziehen mit der Belehnung, die er vornimmt, wenn er dazu mit Recht gezwungen wurde.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-25-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Verleiht er es aber, bevor er es empfängt, so soll er es ihm halten.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "eine vor eigenem Empfang vorgenommene Belehnung halten",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Lent het auer, er het untfa, he sal it eme stede halden.",
+          "beleg": "lehnrecht-25 § 5",
+          "begriffe": [
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

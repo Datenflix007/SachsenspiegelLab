@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-1",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 1,
   "zitierform": "Lnr. 1",
@@ -17,21 +17,39 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:heerschild",
+      "begriff:lehnrecht"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:koenig",
+      "rolle:laienfuerst",
+      "rolle:lehnsmann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-3",
+      "art": "inhaltlich",
+      "grund": "Heerschildordnung",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-1-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 1 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "I",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "101",
         "zeile": 2,
@@ -49,15 +67,78 @@
       },
       "text_ocr": "Swe lenrecht cunnen wille, de uolghe desses bokes lere. Aller erst sole wi merken, dat de herschilt an den coninghe beghint unde in den seueden leut. Doch h ebbet de leyen herren den sesten schilt in den seilenden ghebracht, sint se der bischope man worden, des er nicht ne was.",
       "text_original": {
-        "text": "Swe lenrecht cunnen wille, de uolghe desses bokes lere. Aller erst sole wi merken, dat de herschilt an den coninghe beghint unde in den seueden leut. Doch h ebbet de leyen herren den sesten schilt in den seilenden ghebracht, sint se der bischope man worden, des er nicht ne was.",
-        "provenienz": "quelle"
+        "text": "Swe lenrecht cunnen wille, de uolghe desses bokes lere. Aller erst sole wi merken, dat de herschilt an den coninghe beghint unde in den seueden lent. Doch hebbet de leyen herren den sesten schilt in den seuenden ghebracht, sint se der bischope man worden, des er nicht ne was.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "leut.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lent.",
+          "beleg_druck": "Druckbild Lübben S. 101"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "h ebbet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hebbet",
+          "beleg_druck": "Druckbild Lübben S. 101"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "seilenden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "seuenden",
+          "beleg_druck": "Druckbild Lübben S. 101"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer Lehnrecht kennen will, folge der Lehre dieses Buches. Zuallererst sollen wir merken, dass der Heerschild beim König beginnt und im siebenten endet. Doch haben die Laienherren den sechsten Schild in den siebenten gebracht, seit sie Lehnsleute der Bischöfe geworden sind, was früher nicht so war.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-1-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Zuallererst sollen wir merken, dass der Heerschild beim König beginnt und im siebenten endet.",
+          "adressat": "rolle:koenig",
+          "modalitaet": "ist",
+          "handlung": "der erste im Heerschild, der im siebenten endet",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Aller erst sole wi merken, dat de herschilt an den coninghe beghint unde in den seueden lent.",
+          "beleg": "lehnrecht-1 § 1",
+          "begriffe": [
+            "begriff:heerschild"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-1-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Doch haben die Laienherren den sechsten Schild in den siebenten gebracht, seit sie Lehnsleute der Bischöfe geworden sind, was früher nicht so war.",
+          "adressat": "rolle:laienfuerst",
+          "modalitaet": "ist",
+          "handlung": "durch Mannschaft der Bischöfe vom sechsten in den siebenten Schild gerückt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Doch hebbet de leyen herren den sesten schilt in den seuenden ghebracht, sint se der bischope man worden, des er nicht ne was.",
+          "beleg": "lehnrecht-1 § 1",
+          "begriffe": [
+            "begriff:heerschild"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

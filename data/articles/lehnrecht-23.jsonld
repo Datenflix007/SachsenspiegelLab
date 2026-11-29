@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-23",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 23,
   "zitierform": "Lnr. 23",
@@ -17,21 +17,41 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:mutung",
+      "begriff:belehnung",
+      "begriff:heerschild",
+      "begriff:reichsacht",
+      "begriff:verfestung"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsherr",
+      "rolle:lehnsmann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-22",
+      "art": "inhaltlich",
+      "grund": "Mutung",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-23-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 23 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "IX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "110",
         "zeile": 26,
@@ -49,15 +69,142 @@
       },
       "text_ocr": "De herre ne sal oc nemenes manschap uorspreken ane des de des herscildes daruet, eder des de in des rikes achte si eder des% de in deme sulucn gerichte uoruest is, eder <>/'(<> en de sulue*) herre beclaghet hebbe uor des laudes riebtere dor ruf unde uniine andere*) uugbericbte unde eme mit ordelen ghedeghedinghet is. In den deghedjngben ne darf de berre ene to manne nicht untfan.",
       "text_original": {
-        "text": "De herre ne sal oc nemenes manschap uorspreken ane des de des herscildes daruet, eder des de in des rikes achte si eder des% de in deme sulucn gerichte uoruest is, eder <>/'(<> en de sulue*) herre beclaghet hebbe uor des laudes riebtere dor ruf unde uniine andere*) uugbericbte unde eme mit ordelen ghedeghedinghet is. In den deghedjngben ne darf de berre ene to manne nicht untfan.",
-        "provenienz": "quelle"
+        "text": "De herre ne sal oc nemenes manschap uorspreken ane des de des herscildes daruet, eder des de in des rikes achte si eder des, de in deme suluen gerichte uoruest is, eder ofte en de sulue herre beclaghet hebbe uor des landes richtere dor rof unde umme andere ungherichte unde eme mit ordelen ghedeghedinghet is. In den deghedinghen ne darf de herre ene to manne nicht untfan.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "des%",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "des,",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sulucn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "suluen",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "<>/'(<>",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ofte",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sulue*)",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sulue",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "laudes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "landes",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "riebtere",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "richtere",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ruf",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "rof",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uniine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "umme",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "andere*)",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "andere",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uugbericbte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ungherichte",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deghedjngben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deghedinghen",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gerichte uoruest is",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 110",
+          "hinweis": "„des“, „gerichte uoruest is, eder ofte en de sulue“ und „andere“ kursiv, fehlen Hs. (Fn. 4); Fn. 6: Hs. nemenes oc m.; Fn. 7: herren"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Herr soll niemandes Mannschaft ablehnen außer der dessen, der des Heerschilds entbehrt, oder der in des Reiches Acht ist, oder der in demselben Gericht verfestet ist, oder den derselbe Herr vor dem Landrichter wegen Raubes oder eines anderen Verbrechens verklagt hat und gegen den ein Verfahren mit Urteilen angesetzt ist. Während dieses Verfahrens braucht ihn der Herr nicht als Mann anzunehmen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-23-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Herr soll niemandes Mannschaft ablehnen außer der dessen, der des Heerschilds entbehrt, oder der in des Reiches Acht ist, oder der in demselben Gericht verfestet ist, oder den derselbe Herr vor dem Landrichter wegen Raubes oder eines anderen Verbrechens verklagt hat und gegen den ein Verfahren mit Urteilen angesetzt ist.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf_nicht",
+          "handlung": "die Mannschaft ablehnen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": "Heerschildlose, Reichsächter, Verfestete und von ihm wegen Ungerichts Beklagte",
+          "wortlaut": "De herre ne sal oc nemenes manschap uorspreken ane des de des herscildes daruet, eder des de in des rikes achte si eder des, de in deme suluen gerichte uoruest is, eder ofte en de sulue herre beclaghet hebbe uor des landes richtere dor rof unde umme andere ungherichte unde eme mit ordelen ghedeghedinghet is.",
+          "beleg": "lehnrecht-23 § 1",
+          "begriffe": [
+            "begriff:mutung",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-23-s2",
@@ -83,31 +230,73 @@
       },
       "text_ocr": "Swen auer de herre to manne un/uadp), he ne mach eme nicht wey- (f 1 gheren god to lenende, dat he mit rechte an ene bracht heuet, unde sine manscap vmme gheboden heuet.",
       "text_original": {
-        "text": "Swen auer de herre to manne un/uadp), he ne mach eme nicht wey- (f 1 gheren god to lenende, dat he mit rechte an ene bracht heuet, unde sine manscap vmme gheboden heuet.",
-        "provenienz": "quelle"
+        "text": "Swen auer de herre to manne untuad, he ne mach eme nicht weygheren god to lenende, dat he mit rechte an ene bracht heuet, unde sine manscap vmme gheboden heuet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
+          "ocr": "un/uadp),",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "untuad,",
+          "beleg_druck": "Druckbild Lübben S. 110–111"
+        },
+        {
+          "typ": "OcrHinweis",
           "ocr": "wey- (f 1 gheren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
           "lesung": "weygheren",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "beleg_druck": "Druckbild Lübben S. 110–111"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Swen",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 110–111",
+          "hinweis": "„untuad“: „t“ kursiv; Fn. 8: Hs. unuad; Fn. 9: Hs. nicht"
         }
       ],
       "uebersetzung_frei": {
         "text": "Wen aber der Herr als Mann annimmt, dem kann er nicht verweigern, das Gut zu verleihen, das er mit Recht an ihn gebracht und für das er seine Mannschaft angeboten hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-23-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wen aber der Herr als Mann annimmt, dem kann er nicht verweigern, das Gut zu verleihen, das er mit Recht an ihn gebracht und für das er seine Mannschaft angeboten hat.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf_nicht",
+          "handlung": "dem angenommenen Mann das rechtmäßig gemutete Gut verweigern",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swen auer de herre to manne untuad, he ne mach eme nicht weygheren god to lenende, dat he mit rechte an ene bracht heuet, unde sine manscap vmme gheboden heuet.",
+          "beleg": "lehnrecht-23 § 2",
+          "begriffe": [
+            "begriff:belehnung",
+            "begriff:mutung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-23-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Lnr. 23 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "X",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "111",
         "zeile": 2,
@@ -125,16 +314,33 @@
       },
       "text_ocr": "De herre sal sinen manne to aller tid vnde in allen Steden göd lenen, dar nie 11 ene des to rechte an gheret, wan allene in kerken eder in kerkhouen.",
       "text_original": {
-        "text": "De herre sal sinen manne to aller tid vnde in allen Steden göd lenen, dar nie 11 ene des to rechte an gheret, wan allene in kerken eder in kerkhouen.",
-        "provenienz": "quelle"
+        "text": "De herre sal sinen manne to aller tid vnde in allen steden göd lenen, dar men ene des to rechte an gheret, wan allene in kerken eder in kerkhouen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "dar nie 11 ene",
-          "lesung": "dar men ene",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
+          "ocr": "Steden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "steden",
+          "beleg_druck": "Druckbild Lübben S. 111"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nie 11",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "men",
+          "beleg_druck": "Druckbild Lübben S. 111"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
           "provenienz": "ki-entwurf"
         }
       ],
@@ -142,7 +348,26 @@
         "text": "Der Herr soll seinem Mann zu jeder Zeit und an allen Orten Gut verleihen, wo dieser es von Rechts wegen von ihm begehrt, außer in Kirchen oder auf Kirchhöfen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-23-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Herr soll seinem Mann zu jeder Zeit und an allen Orten Gut verleihen, wo dieser es von Rechts wegen von ihm begehrt, außer in Kirchen oder auf Kirchhöfen.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "zu jeder Zeit und an allen Orten leihen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": "in Kirchen und auf Kirchhöfen",
+          "wortlaut": "De herre sal sinen manne to aller tid vnde in allen steden göd lenen, dar men ene des to rechte an gheret, wan allene in kerken eder in kerkhouen.",
+          "beleg": "lehnrecht-23 § 3",
+          "begriffe": [
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

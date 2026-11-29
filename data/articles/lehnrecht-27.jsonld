@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-27",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 27,
   "zitierform": "Lnr. 27",
@@ -17,21 +17,40 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:lehnsfrist",
+      "begriff:lehnserbrecht",
+      "begriff:lehnsfolge"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:sohn",
+      "rolle:lehnsmann",
+      "rolle:lehnsherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-25",
+      "art": "inhaltlich",
+      "grund": "Jahresfristen",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-27-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 27 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "115",
         "zeile": 20,
@@ -50,22 +69,56 @@
       },
       "text_ocr": "Sterft en man, de sone heuet, in der iartale, dat he sin god untfan sal, dar mede nis deme sonen dat god nicht gheuernet, al ne had it de uader nicht untfanghen, de wile he sie nicht uoriaret ne hebbe.",
       "text_original": {
-        "text": "Sterft en man, de sone heuet, in der iartale, dat he sin god untfan sal, dar mede nis deme sonen dat god nicht gheuernet, al ne had it de uader nicht untfanghen, de wile he sie nicht uoriaret ne hebbe.",
-        "provenienz": "quelle"
+        "text": "Sterft en man, de sone heuet, in der iartale, dat he sin god untfan sal, dar mede nis deme sonen dat god nicht gheuernet, al ne had it de uader nicht untfanghen, de wile he sic nicht uoriaret ne hebbe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 115"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Stirbt ein Mann, der einen Sohn hat, in der Jahresfrist, in der er sein Gut empfangen soll, so wird dem Sohn das Gut dadurch nicht entzogen, auch wenn der Vater es nicht empfangen hatte, solange er sich nicht verschwiegen hatte.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-27-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Stirbt ein Mann, der einen Sohn hat, in der Jahresfrist, in der er sein Gut empfangen soll, so wird dem Sohn das Gut dadurch nicht entzogen, auch wenn der Vater es nicht empfangen hatte, solange er sich nicht verschwiegen hatte.",
+          "adressat": "rolle:sohn",
+          "modalitaet": "wird",
+          "handlung": "das Lehen nicht verlieren, wenn der Vater in der Jahresfrist stirbt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "solange dieser sich nicht versäumt hat",
+          "ausnahme": null,
+          "wortlaut": "Sterft en man, de sone heuet, in der iartale, dat he sin god untfan sal, dar mede nis deme sonen dat god nicht gheuernet, al ne had it de uader nicht untfanghen, de wile he sic nicht uoriaret ne hebbe.",
+          "beleg": "lehnrecht-27 § 1",
+          "begriffe": [
+            "begriff:lehnsfrist",
+            "begriff:lehnserbrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-27-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 27 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "115",
         "zeile": 23,
@@ -83,15 +136,78 @@
       },
       "text_ocr": "Sterft eues herren soue in der iartale, dat de man god uan ein untfan soldew, se uolghet eren gode, swar it hene uaret, unde ne uerleset dar mede nicht.",
       "text_original": {
-        "text": "Sterft eues herren soue in der iartale, dat de man god uan ein untfan soldew, se uolghet eren gode, swar it hene uaret, unde ne uerleset dar mede nicht.",
-        "provenienz": "quelle"
+        "text": "Sterft enes herren sone in der iartale, dat de man god uan em untfan solden, se uolghet eren gode, swar it hene uaret, unde ne uerleset dar mede nicht.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eues",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "enes",
+          "beleg_druck": "Druckbild Lübben S. 115"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "soue",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sone",
+          "beleg_druck": "Druckbild Lübben S. 115"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ein",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "em",
+          "beleg_druck": "Druckbild Lübben S. 115"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "soldew,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "solden,",
+          "beleg_druck": "Druckbild Lübben S. 115"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "untfan",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 115",
+          "hinweis": "„untfan solden“: „n“ kursiv; Fn. 5: Hs. solde"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Stirbt der Sohn eines Herrn in der Jahresfrist, in der der Mann das Gut von ihm empfangen sollte, so folgen die Mannen ihrem Gut, wohin es auch geht, und verlieren dadurch nichts.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-27-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Stirbt der Sohn eines Herrn in der Jahresfrist, in der der Mann das Gut von ihm empfangen sollte, so folgen die Mannen ihrem Gut, wohin es auch geht, und verlieren dadurch nichts.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "seinem Gut folgen, wenn der Sohn des Herrn in der Frist stirbt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sterft enes herren sone in der iartale, dat de man god uan em untfan solden, se uolghet eren gode, swar it hene uaret, unde ne uerleset dar mede nicht.",
+          "beleg": "lehnrecht-27 § 2",
+          "begriffe": [
+            "begriff:lehnsfolge",
+            "begriff:lehnsfrist"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

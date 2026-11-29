@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-19",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 19,
   "zitierform": "Lnr. 19",
@@ -17,21 +17,40 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:lehnsgericht",
+      "begriff:gewette",
+      "begriff:unschuldseid"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsmann",
+      "rolle:vorsprecher",
+      "rolle:lehnsherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-60",
+      "art": "inhaltlich",
+      "grund": "Vorsprecher",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-19-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 19 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "109",
         "zeile": 3,
@@ -49,22 +68,80 @@
       },
       "text_ocr": "Of en man an sines uorespraken wort nicht ne ied, unde of de herre den uorespraken sculdighet des, he mot darumme wedden, he ne swere dar uore, dat be anders nicht ghesproken ne hebbe, wen alse gbene bede, deme be to uorespraken gbegbeuen si.",
       "text_original": {
-        "text": "Of en man an sines uorespraken wort nicht ne ied, unde of de herre den uorespraken sculdighet des, he mot darumme wedden, he ne swere dar uore, dat be anders nicht ghesproken ne hebbe, wen alse gbene bede, deme be to uorespraken gbegbeuen si.",
-        "provenienz": "quelle"
+        "text": "Of en man an sines uorespraken wort nicht ne ied, unde of de herre den uorespraken sculdighet des, he mot darumme wedden, he ne swere dar uore, dat he anders nicht ghesproken ne hebbe, wen alse ghene bede, deme he to uorespraken ghegheuen si.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be anders",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he anders",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbene",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghene",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be to",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he to",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbegbeuen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghegheuen",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Bestätigt ein Mann das Wort seines Vorsprechers nicht und beschuldigt der Herr den Vorsprecher deswegen, so muss dieser dafür wetten, es sei denn, er schwört, dass er nichts anderes gesprochen habe, als was der ihn bat, dem er als Vorsprecher gegeben wurde.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-19-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Bestätigt ein Mann das Wort seines Vorsprechers nicht und beschuldigt der Herr den Vorsprecher deswegen, so muss dieser dafür wetten, es sei denn, er schwört, dass er nichts anderes gesprochen habe, als was der ihn bat, dem er als Vorsprecher gegeben wurde.",
+          "adressat": "rolle:vorsprecher",
+          "modalitaet": "muss",
+          "handlung": "wetten, wenn die Partei sein Wort nicht bestätigt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn der Herr ihn beschuldigt",
+          "ausnahme": "wenn er den Auftrag beschwört",
+          "wortlaut": "Of en man an sines uorespraken wort nicht ne ied, unde of de herre den uorespraken sculdighet des, he mot darumme wedden, he ne swere dar uore, dat he anders nicht ghesproken ne hebbe, wen alse ghene bede, deme he to uorespraken ghegheuen si.",
+          "beleg": "lehnrecht-19 § 1",
+          "begriffe": [
+            "begriff:lehnsgericht",
+            "begriff:gewette"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-19-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 19 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "109",
         "zeile": 8,
@@ -82,15 +159,69 @@
       },
       "text_ocr": "De man mach aller sculdegbingbe untgan mit unschult, de ninman tngben ene mach, dat se uor ghericbte gbeschen si.",
       "text_original": {
-        "text": "De man mach aller sculdegbingbe untgan mit unschult, de ninman tngben ene mach, dat se uor ghericbte gbeschen si.",
-        "provenienz": "quelle"
+        "text": "De man mach aller sculdeghinghe untgan mit unschult, de ninman tughen ene mach, dat se uor gherichte gheschen si.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sculdegbingbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sculdeghinghe",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tngben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tughen",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghericbte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gherichte",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbeschen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheschen",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Mann kann allen Beschuldigungen mit seinem Unschuldseid entgehen, von denen niemand bezeugen kann, dass sie vor Gericht geschehen sind.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-19-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Mann kann allen Beschuldigungen mit seinem Unschuldseid entgehen, von denen niemand bezeugen kann, dass sie vor Gericht geschehen sind.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "sich von nicht vor Gericht geschehenen Beschuldigungen mit Unschuldseid befreien",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De man mach aller sculdeghinghe untgan mit unschult, de ninman tughen ene mach, dat se uor gherichte gheschen si.",
+          "beleg": "lehnrecht-19 § 2",
+          "begriffe": [
+            "begriff:unschuldseid",
+            "begriff:lehnsgericht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

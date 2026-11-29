@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-63",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 63,
   "zitierform": "Lnr. 63",
@@ -17,21 +17,39 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:hofrecht",
+      "begriff:huldigung",
+      "begriff:mannlehen"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:dienstmann",
+      "rolle:lehnsherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-42",
+      "art": "inhaltlich",
+      "grund": "Dienstleute",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-63-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 63 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XVIII"
+      },
       "luebben": {
         "seite": "128",
         "zeile": 27,
@@ -50,22 +68,114 @@
       },
       "text_ocr": "Swelk god deme manne ane manscap ghelent wirt, dat ne het niu recht len, alse god, dat de herre sime denestmanue lent ane manscap to houereebte; dar sal he houerechtes af pleghcn unde nicht lenrechtes. Na houereebte sal iewelk denestman gheboren drozeete sin eder schenke eder kemerere eder marscbalc.",
       "text_original": {
-        "text": "Swelk god deme manne ane manscap ghelent wirt, dat ne het niu recht len, alse god, dat de herre sime denestmanue lent ane manscap to houereebte; dar sal he houerechtes af pleghcn unde nicht lenrechtes. Na houereebte sal iewelk denestman gheboren drozeete sin eder schenke eder kemerere eder marscbalc.",
-        "provenienz": "quelle"
+        "text": "Swelk god deme manne ane manscap ghelent wirt, dat ne het nin recht len, alse god, dat de herre sime denestmanne lent ane manscap to houerechte; dar sal he houerechtes af pleghen unde nicht lenrechtes. Na houerechte sal iewelk denestman gheboren drozeete sin eder schenke eder kemerere eder marschalc.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "niu",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nin",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "denestmanue",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "denestmanne",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "houereebte;",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "houerechte;",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "pleghcn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "pleghen",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "houereebte sal",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "houerechte sal",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "marscbalc.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "marschalc.",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Welches Gut dem Mann ohne Mannschaft verliehen wird, das heißt nicht rechtes Lehen, so wie Gut, das der Herr seinem Dienstmann ohne Mannschaft nach Hofrecht verleiht; davon soll dieser Hofrecht üben und nicht Lehnrecht. Nach Hofrecht soll jeder geborene Dienstmann Truchsess oder Schenk oder Kämmerer oder Marschall sein.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-63-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Welches Gut dem Mann ohne Mannschaft verliehen wird, das heißt nicht rechtes Lehen, so wie Gut, das der Herr seinem Dienstmann ohne Mannschaft nach Hofrecht verleiht; davon soll dieser Hofrecht üben und nicht Lehnrecht.",
+          "adressat": "rolle:dienstmann",
+          "modalitaet": "muss",
+          "handlung": "von ohne Mannschaft verliehenem Gut Hofrecht statt Lehnrecht leisten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swelk god deme manne ane manscap ghelent wirt, dat ne het nin recht len, alse god, dat de herre sime denestmanne lent ane manscap to houerechte; dar sal he houerechtes af pleghen unde nicht lenrechtes.",
+          "beleg": "lehnrecht-63 § 1",
+          "begriffe": [
+            "begriff:hofrecht",
+            "begriff:huldigung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-63-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Nach Hofrecht soll jeder geborene Dienstmann Truchsess oder Schenk oder Kämmerer oder Marschall sein.",
+          "adressat": "rolle:dienstmann",
+          "modalitaet": "ist",
+          "handlung": "geborener Truchsess, Schenk, Kämmerer oder Marschall",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Na houerechte sal iewelk denestman gheboren drozeete sin eder schenke eder kemerere eder marschalc.",
+          "beleg": "lehnrecht-63 § 1",
+          "begriffe": [
+            "begriff:hofrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-63-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 63 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "128",
         "zeile": 32,
@@ -83,15 +193,69 @@
       },
       "text_ocr": "Dor de manichualde twiuughe des rechtes so ne sprek ik uan irme rechte nicht uorbat, wante under ieweliken biscope unde abbate unde ebbedischen segghet en de denestmanue suuderlik recht to.",
       "text_original": {
-        "text": "Dor de manichualde twiuughe des rechtes so ne sprek ik uan irme rechte nicht uorbat, wante under ieweliken biscope unde abbate unde ebbedischen segghet en de denestmanue suuderlik recht to.",
-        "provenienz": "quelle"
+        "text": "Dor de manichualde twiunghe des rechtes so ne sprek ik uan irme rechte nicht uorbat, wante under ieweliken biscope unde abbate unde ebbedischen segghet en de denestmanne sunderlik recht to.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "twiuughe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "twiunghe",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "denestmanue",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "denestmanne",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "suuderlik",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sunderlik",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uorbat, wante",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 128",
+          "hinweis": "Fn. 4: Hs. wan de"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wegen der vielfältigen Verschiedenheit des Rechts spreche ich von ihrem Recht nicht weiter, denn unter jedem Bischof, Abt und jeder Äbtissin schreiben sich die Dienstleute ein besonderes Recht zu.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-63-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wegen der vielfältigen Verschiedenheit des Rechts spreche ich von ihrem Recht nicht weiter, denn unter jedem Bischof, Abt und jeder Äbtissin schreiben sich die Dienstleute ein besonderes Recht zu.",
+          "adressat": "rolle:dienstmann",
+          "modalitaet": "ist",
+          "handlung": "unter jedem Bischof, Abt und jeder Äbtissin in besonderem Recht",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Dor de manichualde twiunghe des rechtes so ne sprek ik uan irme rechte nicht uorbat, wante under ieweliken biscope unde abbate unde ebbedischen segghet en de denestmanne sunderlik recht to.",
+          "beleg": "lehnrecht-63 § 2",
+          "begriffe": [
+            "begriff:hofrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

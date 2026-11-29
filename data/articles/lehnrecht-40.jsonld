@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-40",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 40,
   "zitierform": "Lnr. 40",
@@ -17,21 +17,41 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:lehnsgewere",
+      "begriff:zeugenbeweis",
+      "begriff:gottesurteil",
+      "begriff:eid"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsmann",
+      "rolle:bauer",
+      "rolle:lehnsherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-21",
+      "art": "inhaltlich",
+      "grund": "Gleiche Ansprüche",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-40-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 40 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XVIII"
+      },
       "luebben": {
         "seite": "119",
         "zeile": 16,
@@ -50,16 +70,58 @@
       },
       "text_ocr": "Of se twene en god ghelike anspreket unde liken tuch bedet to behaldene de were, unde dat ir ne weder uan den andren ne heuet, men sal en beyden in dat dorp bescheden, dar dat göd leghet, de were to behaldene, unde sal uraghen de bure unde de umineseten umme de were. Swelik er de merren meninghe \"heuet an deme gode to tughe, de behalt de were. Desen tuch sal de herre hören eder twe sine man dar senden, de sie uor- 1| pleghen bi sinen hulden, welik ir de were behalden hebbe.",
       "text_original": {
-        "text": "Of se twene en god ghelike anspreket unde liken tuch bedet to behaldene de were, unde dat ir ne weder uan den andren ne heuet, men sal en beyden in dat dorp bescheden, dar dat göd leghet, de were to behaldene, unde sal uraghen de bure unde de umineseten umme de were. Swelik er de merren meninghe \"heuet an deme gode to tughe, de behalt de were. Desen tuch sal de herre hören eder twe sine man dar senden, de sie uor- 1| pleghen bi sinen hulden, welik ir de were behalden hebbe.",
-        "provenienz": "quelle"
+        "text": "Of se twene en god ghelike anspreket unde liken tuch bedet to behaldene de were, unde dat ir ne weder uan den andren ne heuet, men sal en beyden in dat dorp bescheden, dar dat göd leghet, de were to behaldene, unde sal uraghen de bure unde de ummeseten umme de were. Swelik er de merren meninghe heuet an deme gode to tughe, de behalt de were. Desen tuch sal de herre horen eder twe sine man dar senden, de sic uorpleghen bi sinen hulden, welik ir de were behalden hebbe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "uor- 1| pleghen",
-          "lesung": "uorpleghen",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
+          "ocr": "umineseten",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ummeseten",
+          "beleg_druck": "Druckbild Lübben S. 119"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "\"heuet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "heuet",
+          "beleg_druck": "Druckbild Lübben S. 119"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hören",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "horen",
+          "beleg_druck": "Druckbild Lübben S. 119"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie uor- 1| pleghen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic uorpleghen",
+          "beleg_druck": "Druckbild Lübben S. 119"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dar senden",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 119",
+          "hinweis": "Fn. 4: Hs. senneden; Fn. 5: Hs. se; „were“ fehlt Hs. (Fn. 2)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
           "provenienz": "ki-entwurf"
         }
       ],
@@ -67,14 +129,56 @@
         "text": "Sprechen zwei ein Gut gleichermaßen an und bieten gleiches Zeugnis an, um die Gewere zu behaupten, und hat keiner es vom anderen, so soll man beide in das Dorf verweisen, wo das Gut liegt, um die Gewere zu behaupten, und die Bauern und Nachbarn nach der Gewere fragen. Wer von beiden die größere Zahl als Zeugnis für das Gut hat, der behält die Gewere. Dieses Zeugnis soll der Herr anhören oder zwei seiner Mannen dorthin senden, die bei ihrer Huld für ihn bezeugen, wer von beiden die Gewere behauptet hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-40-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Sprechen zwei ein Gut gleichermaßen an und bieten gleiches Zeugnis an, um die Gewere zu behaupten, und hat keiner es vom anderen, so soll man beide in das Dorf verweisen, wo das Gut liegt, um die Gewere zu behaupten, und die Bauern und Nachbarn nach der Gewere fragen. Wer von beiden die größere Zahl als Zeugnis für das Gut hat, der behält die Gewere.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "gleiche Ansprüche auf die Gewere durch Befragung der Bauern und Umsassen entscheiden lassen",
+          "objekt": null,
+          "objekt_rolle": "rolle:bauer",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Of se twene en god ghelike anspreket unde liken tuch bedet to behaldene de were, unde dat ir ne weder uan den andren ne heuet, men sal en beyden in dat dorp bescheden, dar dat göd leghet, de were to behaldene, unde sal uraghen de bure unde de ummeseten umme de were.",
+          "beleg": "lehnrecht-40 § 1",
+          "begriffe": [
+            "begriff:lehnsgewere",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-40-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Dieses Zeugnis soll der Herr anhören oder zwei seiner Mannen dorthin senden, die bei ihrer Huld für ihn bezeugen, wer von beiden die Gewere behauptet hat.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "das Zeugnis anhören oder zwei Mannen senden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Desen tuch sal de herre horen eder twe sine man dar senden, de sic uorpleghen bi sinen hulden, welik ir de were behalden hebbe.",
+          "beleg": "lehnrecht-40 § 1",
+          "begriffe": [
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-40-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 40 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "119",
         "zeile": 24,
@@ -92,15 +196,71 @@
       },
       "text_ocr": "Swelike were men nicht bescheden ne mach dor de twiunghe der ummeseten eder dor ir unwi/scap, so sal men de sakeweldighen beten sweren, dat se wisen na rechte solik len, alse ere si. Swar se sie beyde to segghet unde ghelike uppen hilighen behalt, dat sal men ene like delen eder mit water ordel se bescheden.",
       "text_original": {
-        "text": "Swelike were men nicht bescheden ne mach dor de twiunghe der ummeseten eder dor ir unwi/scap, so sal men de sakeweldighen beten sweren, dat se wisen na rechte solik len, alse ere si. Swar se sie beyde to segghet unde ghelike uppen hilighen behalt, dat sal men ene like delen eder mit water ordel se bescheden.",
-        "provenienz": "quelle"
+        "text": "Swelike were men nicht bescheden ne mach dor de twiunghe der ummeseten eder dor ir unwitscap, so sal men de sakeweldighen heten sweren, dat se wisen na rechte solik len, alse ere si. Swar se sic beyde to segghet unde ghelike uppen hilighen behalt, dat sal men ene like delen eder mit water ordel se bescheden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "unwi/scap,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unwitscap,",
+          "beleg_druck": "Druckbild Lübben S. 119"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beten",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "heten",
+          "beleg_druck": "Druckbild Lübben S. 119"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 119"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Swelike",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 119",
+          "hinweis": "„unwitscap“: „t“ kursiv; Fn. 6: Hs. unwischap"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Welche Gewere man wegen der Uneinigkeit der Nachbarn oder ihrer Unkenntnis nicht entscheiden kann, da soll man die Streitparteien schwören lassen, dass sie es nach Recht als ihr Lehen ausweisen. Wo beide es sich zusprechen und gleichermaßen auf die Heiligen beschwören, soll man es ihnen gleich teilen oder sie mit dem Wasserurteil scheiden.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-40-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Welche Gewere man wegen der Uneinigkeit der Nachbarn oder ihrer Unkenntnis nicht entscheiden kann, da soll man die Streitparteien schwören lassen, dass sie es nach Recht als ihr Lehen ausweisen. Wo beide es sich zusprechen und gleichermaßen auf die Heiligen beschwören, soll man es ihnen gleich teilen oder sie mit dem Wasserurteil scheiden.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "bei Unkenntnis der Umsassen schwören; beschwören es beide, wird geteilt oder durch Wasserurteil entschieden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swelike were men nicht bescheden ne mach dor de twiunghe der ummeseten eder dor ir unwitscap, so sal men de sakeweldighen heten sweren, dat se wisen na rechte solik len, alse ere si. Swar se sic beyde to segghet unde ghelike uppen hilighen behalt, dat sal men ene like delen eder mit water ordel se bescheden.",
+          "beleg": "lehnrecht-40 § 2",
+          "begriffe": [
+            "begriff:eid",
+            "begriff:gottesurteil",
+            "begriff:lehnsgewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-40-s3",
@@ -126,14 +286,34 @@
       "text_ocr": "Godes ordel ne mot men nicht don, mer dar men der warheyt mit nyner witschap in cunde ne mach comen.",
       "text_original": {
         "text": "Godes ordel ne mot men nicht don, mer dar men der warheyt mit nyner witschap in cunde ne mach comen.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Ein Gottesurteil darf man nur dort vollziehen, wo man mit keinem Wissen sonst zur Wahrheit kommen kann.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-40-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Ein Gottesurteil darf man nur dort vollziehen, wo man mit keinem Wissen sonst zur Wahrheit kommen kann.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "Gottesurteil anwenden, solange die Wahrheit anders zu ermitteln ist",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Godes ordel ne mot men nicht don, mer dar men der warheyt mit nyner witschap in cunde ne mach comen.",
+          "beleg": "lehnrecht-40 § 3",
+          "begriffe": [
+            "begriff:gottesurteil"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

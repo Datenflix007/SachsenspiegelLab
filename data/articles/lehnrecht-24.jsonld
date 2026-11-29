@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-24",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 24,
   "zitierform": "Lnr. 24",
@@ -17,21 +17,47 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:lehnsgericht",
+      "begriff:mutung",
+      "begriff:zeugenbeweis",
+      "begriff:echte-not",
+      "begriff:ladung"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsherr",
+      "rolle:lehnsmann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-7",
+      "art": "inhaltlich",
+      "grund": "Echte Not",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lehnrecht-22",
+      "art": "inhaltlich",
+      "grund": "Mutung",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-24-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 24 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XII"
+      },
       "luebben": {
         "seite": "111",
         "zeile": 4,
@@ -49,22 +75,88 @@
       },
       "text_ocr": "Sweii, auer de herre ordeles uraget sine man, of ghene eme sine manscap also gheboden hebbe alse he ene mit rechte to manne sole untfan, wey gheret eme dan sine man ordel to uindene ane sine scult, unde moghen se des mit rechte vulcomen, de herre is ane scult keghen den man, XII. vnde de man irwerft mit deine sinnene nicht mer, wan of ene de herre dar na sculdeghet, dat he sie keghen ene uoriaret hebbe, dat he sin unschult dar uore deste warlikere don mach.",
       "text_original": {
-        "text": "Sweii, auer de herre ordeles uraget sine man, of ghene eme sine manscap also gheboden hebbe alse he ene mit rechte to manne sole untfan, wey gheret eme dan sine man ordel to uindene ane sine scult, unde moghen se des mit rechte vulcomen, de herre is ane scult keghen den man, XII. vnde de man irwerft mit deine sinnene nicht mer, wan of ene de herre dar na sculdeghet, dat he sie keghen ene uoriaret hebbe, dat he sin unschult dar uore deste warlikere don mach.",
-        "provenienz": "quelle"
+        "text": "Swen auer de herre ordeles uraget sine man, of ghene eme sine manscap also gheboden hebbe alse he ene mit rechte to manne sole untfan, weygheret eme dan sine man ordel to uindene ane sine scult, unde moghen se des mit rechte vulcomen, de herre is ane scult keghen den man, vnde de man irwerft mit deme sinnene nicht mer, wan of ene de herre dar na sculdeghet, dat he sic keghen ene uoriaret hebbe, dat he sin unschult dar uore deste warlikere don mach.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Sweii,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Swen",
+          "beleg_druck": "Druckbild Lübben S. 111"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wey gheret",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "weygheret",
+          "beleg_druck": "Druckbild Lübben S. 111"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "XII. vnde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vnde",
+          "beleg_druck": "Druckbild Lübben S. 111"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deme",
+          "beleg_druck": "Druckbild Lübben S. 111"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 111"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wenn aber der Herr seine Mannen um ein Urteil fragt, ob jener ihm seine Mannschaft so angeboten habe, wie er ihn von Rechts wegen als Mann annehmen solle, und verweigern ihm seine Mannen ohne seine Schuld das Urteil, und können sie das mit Recht durchsetzen, so ist der Herr gegenüber dem Mann ohne Schuld; und der Mann erreicht mit dem Muten nichts weiter, als dass er, wenn ihn der Herr danach beschuldigt, er habe sich gegen ihn verschwiegen, seinen Unschuldseid umso sicherer leisten kann.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-24-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wenn aber der Herr seine Mannen um ein Urteil fragt, ob jener ihm seine Mannschaft so angeboten habe, wie er ihn von Rechts wegen als Mann annehmen solle, und verweigern ihm seine Mannen ohne seine Schuld das Urteil, und können sie das mit Recht durchsetzen, so ist der Herr gegenüber dem Mann ohne Schuld; und der Mann erreicht mit dem Muten nichts weiter, als dass er, wenn ihn der Herr danach beschuldigt, er habe sich gegen ihn verschwiegen, seinen Unschuldseid umso sicherer leisten kann.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "ist",
+          "handlung": "ohne Schuld, wenn ihm die Mannen das Urteil über die Mutung verweigern",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swen auer de herre ordeles uraget sine man, of ghene eme sine manscap also gheboden hebbe alse he ene mit rechte to manne sole untfan, weygheret eme dan sine man ordel to uindene ane sine scult, unde moghen se des mit rechte vulcomen, de herre is ane scult keghen den man, vnde de man irwerft mit deme sinnene nicht mer, wan of ene de herre dar na sculdeghet, dat he sic keghen ene uoriaret hebbe, dat he sin unschult dar uore deste warlikere don mach.",
+          "beleg": "lehnrecht-24 § 1",
+          "begriffe": [
+            "begriff:lehnsgericht",
+            "begriff:mutung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-24-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 24 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "111",
         "zeile": 12,
@@ -82,15 +174,121 @@
       },
       "text_ocr": "Swan de herre deine manne göd lent, dat he mit rechte an ene bracht heuet, dat is he plichtich eme to haut to benomene, al dat lies wet; des he auer nicht ne wet, dat sal he eme beuomen ouer verteynacht; dar sal eme de herre deghedinghen uor sine man, swat he dar nicht ne benoniet, dar ne heuet he nicht rechtes mer an unde dat he eme benoniet, of is eme de herre nicht ne bekant, dat behalde he mit ghetughe altohant, of he mach; of he ne mach, so hebbe hes urist ouer verteynacht.",
       "text_original": {
-        "text": "Swan de herre deine manne göd lent, dat he mit rechte an ene bracht heuet, dat is he plichtich eme to haut to benomene, al dat lies wet; des he auer nicht ne wet, dat sal he eme beuomen ouer verteynacht; dar sal eme de herre deghedinghen uor sine man, swat he dar nicht ne benoniet, dar ne heuet he nicht rechtes mer an unde dat he eme benoniet, of is eme de herre nicht ne bekant, dat behalde he mit ghetughe altohant, of he mach; of he ne mach, so hebbe hes urist ouer verteynacht.",
-        "provenienz": "quelle"
+        "text": "Swan de herre deme manne göd lent, dat he mit rechte an ene bracht heuet, dat is he plichtich eme to hant to benomene, al dat hes wet; des he auer nicht ne wet, dat sal he eme benomen ouer verteynacht; dar sal eme de herre deghedinghen uor sine man, swat he dar nicht ne benomet, dar ne heuet he nicht rechtes mer an unde dat he eme benomet, of is eme de herre nicht ne bekant, dat behalde he mit ghetughe altohant, of he mach; of he ne mach, so hebbe hes urist ouer verteynacht.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deme",
+          "beleg_druck": "Druckbild Lübben S. 111"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "haut",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hant",
+          "beleg_druck": "Druckbild Lübben S. 111"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lies",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hes",
+          "beleg_druck": "Druckbild Lübben S. 111"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beuomen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "benomen",
+          "beleg_druck": "Druckbild Lübben S. 111"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "benoniet, dar",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "benomet, dar",
+          "beleg_druck": "Druckbild Lübben S. 111"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "benoniet, of",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "benomet, of",
+          "beleg_druck": "Druckbild Lübben S. 111"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dat",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 111",
+          "hinweis": "„al dat hes“: „al“ und „hes“ kursiv, fehlen Hs. (Fn. 1); Fn. 2: „dar“ steht doppelt"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wenn der Herr dem Mann das Gut verleiht, das er mit Recht an ihn gebracht hat, so ist er verpflichtet, ihm sofort alles zu benennen, was er weiß; was er nicht weiß, soll er ihm binnen vierzehn Nächten benennen; dazu soll ihm der Herr einen Termin vor seinen Mannen setzen. Was er dort nicht benennt, daran hat er kein Recht mehr; und was er ihm benennt, wenn der Herr es ihm nicht anerkennt, das behalte er sofort mit Zeugnis, wenn er kann; kann er nicht, so habe er Frist von vierzehn Nächten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-24-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Mann muss dem Herrn das rechtmäßig gemutete Gut sofort benennen, soweit er es kennt, das übrige binnen vierzehn Nächten.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "das geliehene Gut sofort, Unbekanntes binnen vierzehn Nächten benennen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swan de herre deme manne göd lent, dat he mit rechte an ene bracht heuet, dat is he plichtich eme to hant to benomene, al dat hes wet; des he auer nicht ne wet, dat sal he eme benomen ouer verteynacht;",
+          "beleg": "lehnrecht-24 § 2",
+          "begriffe": [
+            "begriff:belehnung",
+            "begriff:mutung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-24-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Was der Mann am Termin nicht benennt, daran hat er kein Recht mehr; was der Herr nicht anerkennt, muss er mit Zeugnis behaupten.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "das Recht an nicht benanntem Gut verlieren",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "swat he dar nicht ne benomet, dar ne heuet he nicht rechtes mer an unde dat he eme benomet, of is eme de herre nicht ne bekant, dat behalde he mit ghetughe altohant, of he mach; of he ne mach, so hebbe hes urist ouer verteynacht.",
+          "beleg": "lehnrecht-24 § 2",
+          "begriffe": [
+            "begriff:verschweigung",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-24-s3",
@@ -116,22 +314,65 @@
       },
       "text_ocr": "Sinen ghetucb sal auer he tohant benomen des herren manne also uele alse he wil; der sal de herre seuene bringhen, der de man gheret, unde nicht, der de herre wil.",
       "text_original": {
-        "text": "Sinen ghetucb sal auer he tohant benomen des herren manne also uele alse he wil; der sal de herre seuene bringhen, der de man gheret, unde nicht, der de herre wil.",
-        "provenienz": "quelle"
+        "text": "Sinen ghetuch sal auer he tohant benomen des herren manne also uele alse he wil; der sal de herre seuene bringhen, der de man gheret, unde nicht, der de herre wil.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghetucb",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghetuch",
+          "beleg_druck": "Druckbild Lübben S. 111"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "der sal de herre",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 111",
+          "hinweis": "Fn. 3: Hs. dar"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Sein Zeugnis soll er aber sofort benennen, Lehnsleute des Herrn, so viele er will; davon soll der Herr sieben bringen, die der Mann begehrt, nicht die, die der Herr will.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-24-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Sein Zeugnis soll er aber sofort benennen, Lehnsleute des Herrn, so viele er will; davon soll der Herr sieben bringen, die der Mann begehrt, nicht die, die der Herr will.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "sieben der vom Mann benannten Zeugen bringen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sinen ghetuch sal auer he tohant benomen des herren manne also uele alse he wil; der sal de herre seuene bringhen, der de man gheret, unde nicht, der de herre wil.",
+          "beleg": "lehnrecht-24 § 3",
+          "begriffe": [
+            "begriff:zeugenbeweis",
+            "begriff:lehnsgericht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-24-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Lnr. 24 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XV"
+      },
       "luebben": {
         "seite": "111",
         "zeile": 24,
@@ -149,22 +390,64 @@
       },
       "text_ocr": "Swelik desser seuene dar to ieghenwarde si, den ne darf de herre nicht bringhen, of he ene uraghet unime den tuch. Swelik er to deme daghe nicht ne cumpt, de de herre bringhen sal, mit deme heuet de man sinen tuch vulbracht keghen sinen herren. Ieghen sinen husghenot ne mach he dus mit tughe nicht vulcomen.",
       "text_original": {
-        "text": "Swelik desser seuene dar to ieghenwarde si, den ne darf de herre nicht bringhen, of he ene uraghet unime den tuch. Swelik er to deme daghe nicht ne cumpt, de de herre bringhen sal, mit deme heuet de man sinen tuch vulbracht keghen sinen herren. Ieghen sinen husghenot ne mach he dus mit tughe nicht vulcomen.",
-        "provenienz": "quelle"
+        "text": "Swelik desser seuene dar to ieghenwarde si, den ne darf de herre nicht bringhen, of he ene uraghet umme den tuch. Swelik er to deme daghe nicht ne cumpt, de de herre bringhen sal, mit deme heuet de man sinen tuch vulbracht keghen sinen herren. Ieghen sinen husghenot ne mach he dus mit tughe nicht vulcomen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "unime",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "umme",
+          "beleg_druck": "Druckbild Lübben S. 111"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Ieghen",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 111",
+          "hinweis": "Fn. 4: Taf. teghen"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer von diesen sieben anwesend ist, den braucht der Herr nicht zu bringen, wenn er ihn um das Zeugnis fragt. Wer von denen, die der Herr bringen soll, zum Termin nicht kommt, mit dem hat der Mann sein Zeugnis gegen seinen Herrn vollbracht. Gegen seinen Lehnsgenossen kann er auf diese Weise mit Zeugnis nicht durchdringen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-24-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer von denen, die der Herr bringen soll, zum Termin nicht kommt, mit dem hat der Mann sein Zeugnis gegen seinen Herrn vollbracht.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "mit jedem vom Herrn nicht gebrachten Zeugen den Beweis gegen ihn vollbringen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swelik er to deme daghe nicht ne cumpt, de de herre bringhen sal, mit deme heuet de man sinen tuch vulbracht keghen sinen herren.",
+          "beleg": "lehnrecht-24 § 4",
+          "begriffe": [
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-24-s5",
       "typ": "Paragraph",
       "nr": 5,
       "zitierform": "Lnr. 24 § 5",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "111",
         "zeile": 29,
@@ -182,31 +465,156 @@
       },
       "text_ocr": "Benimpt it eme auer echte not, dat he nicht ne cumpt, de de tuch wesen sal, unde wird de bescheneghet na rechte, dar ne uorluset de herre nicbt mede. Ladet auer de herre den benomeden tuch, den he bringhen sal, also recht is, unde ne cumpt be nicht, de herre sal ene deghedinghen uore to rechte, unde nordet eme lest sin god, dat he uan eme heuet; so is de herre ane scult l)- fehlt Hs. dar stellt doppelt. Bs. dar. Taf. teghen. also he recht is. Hs. uordeL unde ane senden, of de man nicht nc cumpt, de lie mit lenrechte nicht uorbat dwinghen ne mach. De man mach sie vtoI dan irhalen mit enen andren tughe.",
       "text_original": {
-        "text": "Benimpt it eme auer echte not, dat he nicht ne cumpt, de de tuch wesen sal, unde wird de bescheneghet na rechte, dar ne uorluset de herre nicbt mede. Ladet auer de herre den benomeden tuch, den he bringhen sal, also recht is, unde ne cumpt be nicht, de herre sal ene deghedinghen uore to rechte, unde nordet eme lest sin god, dat he uan eme heuet; so is de herre ane scult l)- fehlt Hs. dar stellt doppelt. Bs. dar. Taf. teghen. also he recht is. Hs. uordeL unde ane senden, of de man nicht nc cumpt, de lie mit lenrechte nicht uorbat dwinghen ne mach. De man mach sie vtoI dan irhalen mit enen andren tughe.",
-        "provenienz": "quelle"
+        "text": "Benimpt it eme auer echte not, dat he nicht ne cumpt, de de tuch wesen sal, unde wird de bescheneghet na rechte, dar ne uorluset de herre nicht mede. Ladet auer de herre den benomeden tuch, den he bringhen sal, also recht is, unde ne cumpt he nicht, de herre sal ene deghedinghen uore to rechte, unde uordele eme lest sin göd, dat he uan eme heuet; so is de herre ane scult unde ane scaden, of de man nicht ne cumpt, de he mit lenrechte nicht uorbat dwinghen ne mach. De man mach sic wol dan irhalen mit enen andren tughe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "so is de herre ane scult l)- fehlt Hs. dar stellt doppelt. Bs. dar. Taf. teghen. also he recht is. Hs. uordeL unde ane senden",
-          "lesung": "so is de herre ane scult unde ane senden",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "nicbt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nicht",
+          "beleg_druck": "Druckbild Lübben S. 111–112"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be nicht,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he nicht,",
+          "beleg_druck": "Druckbild Lübben S. 111–112"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nordet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uordele",
+          "beleg_druck": "Druckbild Lübben S. 111–112"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "god,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göd,",
+          "beleg_druck": "Druckbild Lübben S. 111–112"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "l)- fehlt Hs. dar stellt doppelt. Bs. dar. Taf. teghen. also he recht is. Hs. uordeL unde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 111–112"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "senden,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "scaden,",
+          "beleg_druck": "Druckbild Lübben S. 111–112"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ne",
+          "beleg_druck": "Druckbild Lübben S. 111–112"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he",
+          "beleg_druck": "Druckbild Lübben S. 111–112"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 111–112"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vtoI",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wol",
+          "beleg_druck": "Druckbild Lübben S. 111–112"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ne cumpt",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 111–112",
+          "hinweis": "„benomeden“ kursiv, fehlt Hs. (Fn. 1); Fn. 5: Hs. also he recht is; Fn. 6: Hs. uordel"
         }
       ],
       "uebersetzung_frei": {
-        "text": "Hindert aber den, der Zeuge sein soll, echte Not, so dass er nicht kommt, und wird diese nach Recht glaubhaft gemacht, so verliert der Herr dadurch nichts. Lädt aber der Herr den benannten Zeugen, den er bringen soll, wie es Recht ist, und kommt dieser nicht, so soll der Herr ihm einen Termin setzen und spricht ihm zuletzt sein Gut ab, das er von ihm hat; dann ist der Herr ohne Schuld und ohne weitere Pflicht zu senden, wenn der Mann nicht kommt, den er nach Lehnrecht nicht weiter zwingen kann. Der Mann kann sich dann mit einem anderen Zeugen behelfen.",
+        "text": "Hindert aber den, der Zeuge sein soll, echte Not, so dass er nicht kommt, und wird diese nach Recht glaubhaft gemacht, so verliert der Herr dadurch nichts. Lädt aber der Herr den benannten Zeugen, den er bringen soll, wie es Recht ist, und kommt dieser nicht, so soll der Herr ihn rechtmäßig vorladen und ihm zuletzt sein Gut absprechen, das er von ihm hat; dann ist der Herr ohne Schuld und ohne Schaden, wenn der Mann nicht kommt, den er nach Lehnrecht nicht weiter zwingen kann. Der Mann kann sich dann mit einem anderen Zeugen behelfen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-24-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Hindert aber den, der Zeuge sein soll, echte Not, so dass er nicht kommt, und wird diese nach Recht glaubhaft gemacht, so verliert der Herr dadurch nichts. Lädt aber der Herr den benannten Zeugen, den er bringen soll, wie es Recht ist, und kommt dieser nicht, so soll der Herr ihn rechtmäßig vorladen und ihm zuletzt sein Gut absprechen, das er von ihm hat; dann ist der Herr ohne Schuld und ohne Schaden, wenn der Mann nicht kommt, den er nach Lehnrecht nicht weiter zwingen kann.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "wird",
+          "handlung": "ohne Schuld bleiben, wenn echte Not den Zeugen hindert oder er den Säumigen rechtmäßig geladen hat",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Benimpt it eme auer echte not, dat he nicht ne cumpt, de de tuch wesen sal, unde wird de bescheneghet na rechte, dar ne uorluset de herre nicht mede. Ladet auer de herre den benomeden tuch, den he bringhen sal, also recht is, unde ne cumpt he nicht, de herre sal ene deghedinghen uore to rechte, unde uordele eme lest sin göd, dat he uan eme heuet; so is de herre ane scult unde ane scaden, of de man nicht ne cumpt, de he mit lenrechte nicht uorbat dwinghen ne mach.",
+          "beleg": "lehnrecht-24 § 5",
+          "begriffe": [
+            "begriff:echte-not",
+            "begriff:ladung",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-24-s5-r2",
+          "typ": "Rechtssatz",
+          "satz": "Der Mann kann sich dann mit einem anderen Zeugen behelfen.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "sich mit einem anderen Zeugen behelfen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De man mach sic wol dan irhalen mit enen andren tughe.",
+          "beleg": "lehnrecht-24 § 5",
+          "begriffe": [
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-24-s6",
       "typ": "Paragraph",
       "nr": 6,
       "zitierform": "Lnr. 24 § 6",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XVIII"
+      },
       "luebben": {
         "seite": "112",
         "zeile": 3,
@@ -225,22 +633,156 @@
       },
       "text_ocr": "Of de man enes herren man to tughe beuomet, des de herre nicht bekant, dat he göd uan eine hebbe, unde dat uppen hilghen beweret, den ne darf de herre nicht vraghen iirame ninen gbetuch noch to daghe bringhen. Sweret it de herre, dar de man to iegbenwarde is, de tuch wesen sal ane rechte wedersprake, swat he godes uan deine herren hadde, dat is deme herren ledich. Wil oc de herre tuch leden uppe den man unde ne truwet des de man nicht, dat gheue si also belent uan deine herren, alse he moghe tuch wesen, dat mot de tuch behalden uppen hilighen unde mot dat god henomen, dar he tuch af wesen wille.",
       "text_original": {
-        "text": "Of de man enes herren man to tughe beuomet, des de herre nicht bekant, dat he göd uan eine hebbe, unde dat uppen hilghen beweret, den ne darf de herre nicht vraghen iirame ninen gbetuch noch to daghe bringhen. Sweret it de herre, dar de man to iegbenwarde is, de tuch wesen sal ane rechte wedersprake, swat he godes uan deine herren hadde, dat is deme herren ledich. Wil oc de herre tuch leden uppe den man unde ne truwet des de man nicht, dat gheue si also belent uan deine herren, alse he moghe tuch wesen, dat mot de tuch behalden uppen hilighen unde mot dat god henomen, dar he tuch af wesen wille.",
-        "provenienz": "quelle"
+        "text": "Of de man enes herren man to tughe benomet, des de herre nicht bekant, dat he göd uan eme hebbe, unde dat uppen hilghen beweret, den ne darf de herre nicht vraghen umme ninen ghetuch noch to daghe bringhen. Sweret it de herre, dar de man to ieghenwarde is, de tuch wesen sal ane rechte wedersprake, swat he godes uan deme herren hadde, dat is deme herren ledich. Wil oc de herre tuch leden uppe den man unde ne truwet des de man nicht, dat ghene si also belent uan deme herren, alse he moghe tuch wesen, dat mot de tuch behalden uppen hilighen unde mot dat god benomen, dar he tuch af wesen wille.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beuomet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "benomet,",
+          "beleg_druck": "Druckbild Lübben S. 112"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eine hebbe,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme hebbe,",
+          "beleg_druck": "Druckbild Lübben S. 112"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "iirame",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "umme",
+          "beleg_druck": "Druckbild Lübben S. 112"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbetuch",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghetuch",
+          "beleg_druck": "Druckbild Lübben S. 112"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "iegbenwarde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ieghenwarde",
+          "beleg_druck": "Druckbild Lübben S. 112"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deine herren hadde,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deme herren hadde,",
+          "beleg_druck": "Druckbild Lübben S. 112"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gheue",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghene",
+          "beleg_druck": "Druckbild Lübben S. 112"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deine herren,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deme herren,",
+          "beleg_druck": "Druckbild Lübben S. 112"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "henomen,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "benomen,",
+          "beleg_druck": "Druckbild Lübben S. 112"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "swat he godes",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 112",
+          "hinweis": "Fn. 1: Hs. he auer"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Benennt der Mann einen Mann als Zeugen, von dem der Herr nicht anerkennt, dass er Gut von ihm habe, und beschwört der Herr das auf die Heiligen, so braucht der Herr ihn nicht um das Zeugnis zu fragen noch zum Termin zu bringen. Schwört es der Herr in Anwesenheit dessen, der Zeuge sein soll, ohne dessen rechten Widerspruch, so ist alles Gut, das dieser vom Herrn hatte, dem Herrn frei. Will auch der Herr einen Zeugen gegen den Mann aufbieten, und traut der Mann nicht, dass dieser so vom Herrn belehnt sei, dass er Zeuge sein könne, so muss der Zeuge das auf die Heiligen behaupten und das Gut benennen, von dem er Zeuge sein will.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-24-s6-r1",
+          "typ": "Rechtssatz",
+          "satz": "Benennt der Mann einen Mann als Zeugen, von dem der Herr nicht anerkennt, dass er Gut von ihm habe, und beschwört der Herr das auf die Heiligen, so braucht der Herr ihn nicht um das Zeugnis zu fragen noch zum Termin zu bringen.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf",
+          "handlung": "beschwören, dass der benannte Zeuge kein Gut von ihm hat",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Of de man enes herren man to tughe benomet, des de herre nicht bekant, dat he göd uan eme hebbe, unde dat uppen hilghen beweret, den ne darf de herre nicht vraghen umme ninen ghetuch noch to daghe bringhen.",
+          "beleg": "lehnrecht-24 § 6",
+          "begriffe": [
+            "begriff:zeugenbeweis",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-24-s6-r2",
+          "typ": "Rechtssatz",
+          "satz": "Will auch der Herr einen Zeugen gegen den Mann aufbieten, und traut der Mann nicht, dass dieser so vom Herrn belehnt sei, dass er Zeuge sein könne, so muss der Zeuge das auf die Heiligen behaupten und das Gut benennen, von dem er Zeuge sein will.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "als vom Herrn gestellter Zeuge auf Verlangen das Gut beschwören und benennen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wil oc de herre tuch leden uppe den man unde ne truwet des de man nicht, dat ghene si also belent uan deme herren, alse he moghe tuch wesen, dat mot de tuch behalden uppen hilighen unde mot dat god benomen, dar he tuch af wesen wille.",
+          "beleg": "lehnrecht-24 § 6",
+          "begriffe": [
+            "begriff:zeugenbeweis",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-24-s7",
       "typ": "Paragraph",
       "nr": 7,
       "zitierform": "Lnr. 24 § 7",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XX"
+      },
       "luebben": {
         "seite": "112",
         "zeile": 14,
@@ -258,22 +800,95 @@
       },
       "text_ocr": "To deme utghelegheden daghe sal de man kesen seuene, de men uraghe umnie sinen tuch, under al den de de herre bringher, unde he suluen. Vulcumpt de man mit twen under den allen, he behalt-, ne dot hes nicht, he uerluset. He uei luset oc, of he to deme lenrechte nicht ne cumpt. De man behalt oc dat god ane tuch, of de herre to lenrechte nicht ne cumpt. Doch mach ir ieweder echt not untschuldeghen: vanenisse, suke, des rikes denest unde des laudes not, of it cn ander land anvechtet unde he dar to gheladet wirt mit gheruchte.",
       "text_original": {
-        "text": "To deme utghelegheden daghe sal de man kesen seuene, de men uraghe umnie sinen tuch, under al den de de herre bringher, unde he suluen. Vulcumpt de man mit twen under den allen, he behalt-, ne dot hes nicht, he uerluset. He uei luset oc, of he to deme lenrechte nicht ne cumpt. De man behalt oc dat god ane tuch, of de herre to lenrechte nicht ne cumpt. Doch mach ir ieweder echt not untschuldeghen: vanenisse, suke, des rikes denest unde des laudes not, of it cn ander land anvechtet unde he dar to gheladet wirt mit gheruchte.",
-        "provenienz": "quelle"
+        "text": "To deme utghelegheden daghe sal de man kesen seuene, de men uraghe umme sinen tuch, under al den de de herre bringhet, unde he suluen. Vulcumpt de man mit twen under den allen, he behalt; ne dot hes nicht, he uerluset. He uerluset oc, of he to deme lenrechte nicht ne cumpt. De man behalt oc dat god ane tuch, of de herre to lenrechte nicht ne cumpt. Doch mach ir ieweder echt not untschuldeghen: vancnisse, suke, des rikes denest unde des landes not, of it en ander land anvechtet unde he dar to gheladet wirt mit gheruchte.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "To deme utghelegheden daghe sal de man kesen seuene, de men uraghe umnie sinen tuch, under al den de de herre bringher, unde he suluen. Vulcumpt de man mit twen under den allen, he behalt-, ne dot hes nicht, he uerluset. He uei luset oc, of he to deme lenrechte nicht ne cumpt. De man behalt oc dat god ane tuch, of de herre to lenrechte nicht ne cumpt. Doch mach ir ieweder echt not untschuldeghen: vanenisse, suke, des rikes denest unde des laudes not, of it cn ander land anvechtet unde he dar to gheladet wirt mit gheruchte.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "To deme utghelegheden daghe sal de man kesen seuene, de men uraghe umme sinen tuch, under al den de de herre bringhet, unde he suluen. Vulcumpt de man mit twen under den allen, he behalt; ne dot hes nicht, he uerluset. He uerluset oc, of he to deme lenrechte nicht ne cumpt. De man behalt oc dat god ane tuch, of de herre to lenrechte nicht ne cumpt. Doch mach ir ieweder echt not untschuldeghen: vancnisse, suke, des rikes denest unde des landes not, of it en ander land anvechtet unde he dar to gheladet wirt mit gheruchte.",
+          "beleg_druck": "Druckbild Lübben S. 112",
+          "hinweis": "Gesamter Paragraph am Druck neu gelesen"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Am angesetzten Termin soll der Mann sieben wählen, die man um sein Zeugnis fragt, unter allen, die der Herr bringt, und unter seinen eigenen. Dringt der Mann mit zweien unter ihnen allen durch, so behält er; tut er das nicht, so verliert er. Er verliert auch, wenn er zum Lehngericht nicht kommt. Der Mann behält das Gut auch ohne Zeugnis, wenn der Herr zum Lehngericht nicht kommt. Doch kann jeder von beiden echte Not geltend machen: Gefangenschaft, Krankheit, Reichsdienst und Landesnot, wenn ein anderes Land angreift und er dazu mit dem Gerüfte gerufen wird.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-24-s7-r1",
+          "typ": "Rechtssatz",
+          "satz": "Am angesetzten Termin soll der Mann sieben wählen, die man um sein Zeugnis fragt, unter allen, die der Herr bringt, und unter seinen eigenen. Dringt der Mann mit zweien unter ihnen allen durch, so behält er; tut er das nicht, so verliert er.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "sieben Zeugen wählen und mit zweien durchdringen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "To deme utghelegheden daghe sal de man kesen seuene, de men uraghe umme sinen tuch, under al den de de herre bringhet, unde he suluen. Vulcumpt de man mit twen under den allen, he behalt; ne dot hes nicht, he uerluset.",
+          "beleg": "lehnrecht-24 § 7",
+          "begriffe": [
+            "begriff:zeugenbeweis",
+            "begriff:lehnsgericht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-24-s7-r2",
+          "typ": "Rechtssatz",
+          "satz": "Er verliert auch, wenn er zum Lehngericht nicht kommt. Der Mann behält das Gut auch ohne Zeugnis, wenn der Herr zum Lehngericht nicht kommt.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "verlieren, wenn er ausbleibt, und behalten, wenn der Herr ausbleibt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "He uerluset oc, of he to deme lenrechte nicht ne cumpt.",
+          "beleg": "lehnrecht-24 § 7",
+          "begriffe": [
+            "begriff:lehnsgericht",
+            "begriff:ladung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-24-s7-r3",
+          "typ": "Rechtssatz",
+          "satz": "Doch kann jeder von beiden echte Not geltend machen: Gefangenschaft, Krankheit, Reichsdienst und Landesnot, wenn ein anderes Land angreift und er dazu mit dem Gerüfte gerufen wird.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "sich mit echter Not entschuldigen: Gefangenschaft, Krankheit, Reichsdienst, Landesnot",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Doch mach ir ieweder echt not untschuldeghen: vancnisse, suke, des rikes denest unde des landes not, of it en ander land anvechtet unde he dar to gheladet wirt mit gheruchte.",
+          "beleg": "lehnrecht-24 § 7",
+          "begriffe": [
+            "begriff:echte-not",
+            "begriff:lehnsgericht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-24-s8",
       "typ": "Paragraph",
       "nr": 8,
       "zitierform": "Lnr. 24 § 8",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "112",
         "zeile": 23,
@@ -291,22 +906,89 @@
       },
       "text_ocr": "Swera echte not irret, dat he to lenrechte nicht ne cumpt, de sende dar sine boden, de sine not oc dar bescheneghen uppen hilghen. Of de herre nicht ne truwe, dat ghene des mannes recht bode si unde uan eine ghesand si, dat mot de bode weren uppen hilghen; he si eghen eder vri, men ne mach ene nicht uorlegghen. Doch stad in des herren core, wer he des boden recht tohant nenie eder des mannes to daghe, deme dat echte not benimpt, dat he nicht eomen ne mach.",
       "text_original": {
-        "text": "Swera echte not irret, dat he to lenrechte nicht ne cumpt, de sende dar sine boden, de sine not oc dar bescheneghen uppen hilghen. Of de herre nicht ne truwe, dat ghene des mannes recht bode si unde uan eine ghesand si, dat mot de bode weren uppen hilghen; he si eghen eder vri, men ne mach ene nicht uorlegghen. Doch stad in des herren core, wer he des boden recht tohant nenie eder des mannes to daghe, deme dat echte not benimpt, dat he nicht eomen ne mach.",
-        "provenienz": "quelle"
+        "text": "Swen echte not irret, dat he to lenrechte nicht ne cumpt, de sende dar sine boden, de sine not oc dar bescheneghen uppen hilghen. Of de herre nicht ne truwe, dat ghene des mannes recht bode si unde uan eme ghesand si, dat mot de bode weren uppen hilghen; he si eghen eder vri, men ne mach ene nicht uorlegghen. Doch stad in des herren core, wer he des boden recht tohant neme eder des mannes to daghe, deme dat echte not benimpt, dat he nicht comen ne mach.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Swera",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Swen",
+          "beleg_druck": "Druckbild Lübben S. 112"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme",
+          "beleg_druck": "Druckbild Lübben S. 112"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nenie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "neme",
+          "beleg_druck": "Druckbild Lübben S. 112"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eomen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "comen",
+          "beleg_druck": "Druckbild Lübben S. 112"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "echte",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 112",
+          "hinweis": "„Swen echte“: „n“ kursiv; Fn. 2: Hs. Swe; „dat he nicht comen ne mach“ fehlt Hs. (Fn. 3)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wen echte Not hindert, zum Lehngericht zu kommen, der sende seine Boten dorthin, die seine Not auf die Heiligen glaubhaft machen. Traut der Herr nicht, dass jener der rechte Bote des Mannes und von ihm gesandt sei, so muss der Bote das auf die Heiligen beschwören; ob er unfrei oder frei ist, man kann ihn nicht abweisen. Doch steht es in der Wahl des Herrn, ob er sofort den Eid des Boten nehmen will oder den des Mannes an einem Tag, an dem ihn echte Not nicht hindert zu kommen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-24-s8-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wen echte Not hindert, zum Lehngericht zu kommen, der sende seine Boten dorthin, die seine Not auf die Heiligen glaubhaft machen.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "bei echter Not Boten senden, die sie beschwören",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swen echte not irret, dat he to lenrechte nicht ne cumpt, de sende dar sine boden, de sine not oc dar bescheneghen uppen hilghen.",
+          "beleg": "lehnrecht-24 § 8",
+          "begriffe": [
+            "begriff:echte-not",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-24-s9",
       "typ": "Paragraph",
       "nr": 9,
       "zitierform": "Lnr. 24 § 9",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "112",
         "zeile": 31,
@@ -325,15 +1007,78 @@
       },
       "text_ocr": "Of uanenisse den man irret, dat he nicht ne cumpt to daghe noch boden ne sant, to deme nesten daghe, de eine gheleghet wird mit ordelen uan der tid, dat he ledich wird van uaugnisse, den sal he soken, als he ghenen solde, den eine echte not benamz).",
       "text_original": {
-        "text": "Of uanenisse den man irret, dat he nicht ne cumpt to daghe noch boden ne sant, to deme nesten daghe, de eine gheleghet wird mit ordelen uan der tid, dat he ledich wird van uaugnisse, den sal he soken, als he ghenen solde, den eine echte not benamz).",
-        "provenienz": "quelle"
+        "text": "Of uanenisse den man irret, dat he nicht ne cumpt to daghe noch boden ne sant, to deme nesten daghe, de eme gheleghet wird mit ordelen uan der tid, dat he ledich wird van uangnisse, den sal he soken, als he ghenen solde, den eme echte not benam.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eine gheleghet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme gheleghet",
+          "beleg_druck": "Druckbild Lübben S. 112"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uaugnisse,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uangnisse,",
+          "beleg_druck": "Druckbild Lübben S. 112"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eine echte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme echte",
+          "beleg_druck": "Druckbild Lübben S. 112"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "benamz).",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "benam.",
+          "beleg_druck": "Druckbild Lübben S. 112"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "solde,",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 112",
+          "hinweis": "„solde, den eme“: „den eme echte not benam“ kursiv, fehlt Hs. (Fn. 3)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Hindert Gefangenschaft den Mann, so dass er nicht zum Termin kommt und keine Boten sendet, so soll er den nächsten Termin wahrnehmen, der ihm mit Urteilen von der Zeit an gesetzt wird, da er aus der Gefangenschaft frei wird, so wie er den hätte wahrnehmen sollen, den ihm echte Not nahm.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-24-s9-r1",
+          "typ": "Rechtssatz",
+          "satz": "Hindert Gefangenschaft den Mann, so dass er nicht zum Termin kommt und keine Boten sendet, so soll er den nächsten Termin wahrnehmen, der ihm mit Urteilen von der Zeit an gesetzt wird, da er aus der Gefangenschaft frei wird, so wie er den hätte wahrnehmen sollen, den ihm echte Not nahm.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "nach der Gefangenschaft den nächsten gesetzten Tag wahrnehmen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Of uanenisse den man irret, dat he nicht ne cumpt to daghe noch boden ne sant, to deme nesten daghe, de eme gheleghet wird mit ordelen uan der tid, dat he ledich wird van uangnisse, den sal he soken, als he ghenen solde, den eme echte not benam.",
+          "beleg": "lehnrecht-24 § 9",
+          "begriffe": [
+            "begriff:echte-not",
+            "begriff:ladung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

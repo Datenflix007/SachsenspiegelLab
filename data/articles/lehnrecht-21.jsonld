@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-21",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 21,
   "zitierform": "Lnr. 21",
@@ -17,21 +17,39 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:heerschild",
+      "begriff:lehnserbrecht",
+      "begriff:ebenbuertigkeit"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:sohn",
+      "rolle:vater"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-3",
+      "art": "inhaltlich",
+      "grund": "Heerschilde",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-21-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 21 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "III",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "109",
         "zeile": 30,
@@ -49,22 +67,97 @@
       },
       "text_ocr": "De sone bebalt des uader seilt to lenrechte, de eme euenbordicA is, de wile he sie mit manscap nicht ne uornederer.",
       "text_original": {
-        "text": "De sone bebalt des uader seilt to lenrechte, de eme euenbordicA is, de wile he sie mit manscap nicht ne uornederer.",
-        "provenienz": "quelle"
+        "text": "De sone behalt des uader scilt to lenrechte, de eme euenbordich is, de wile he sic mit manscap nicht ne uornederet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bebalt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "behalt",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "seilt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "scilt",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "euenbordicA",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "euenbordich",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uornederer.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uornederet.",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "De",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 109",
+          "hinweis": "„euenbordich“: „h“ kursiv; Fn. 3: Hs. euenbordic"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Sohn behält den Schild des Vaters im Lehnrecht, wenn er ihm ebenbürtig ist, solange er sich nicht durch Mannschaft erniedrigt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-21-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Sohn behält den Schild des Vaters im Lehnrecht, wenn er ihm ebenbürtig ist, solange er sich nicht durch Mannschaft erniedrigt.",
+          "adressat": "rolle:sohn",
+          "modalitaet": "darf",
+          "handlung": "als Ebenbürtiger den Heerschild des Vaters behalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "solange er ihn nicht durch Mannschaft mindert",
+          "ausnahme": null,
+          "wortlaut": "De sone behalt des uader scilt to lenrechte, de eme euenbordich is, de wile he sic mit manscap nicht ne uornederet.",
+          "beleg": "lehnrecht-21 § 1",
+          "begriffe": [
+            "begriff:heerschild",
+            "begriff:ebenbuertigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-21-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 21 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "IIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "109",
         "zeile": 32,
@@ -82,15 +175,79 @@
       },
       "text_ocr": "Of de sone in des uader stad ne wil nicht man werden, dar mede nis sin seilt ne hoghet. It ne hoghet nicht des mannes seilt wan uanlen, of it eme ghelent wird. It ne erft niman nin len wan de uader uppen sone. &",
       "text_original": {
-        "text": "Of de sone in des uader stad ne wil nicht man werden, dar mede nis sin seilt ne hoghet. It ne hoghet nicht des mannes seilt wan uanlen, of it eme ghelent wird. It ne erft niman nin len wan de uader uppen sone. &",
-        "provenienz": "quelle"
+        "text": "Of de sone in des uader stad ne wil nicht man werden, dar mede nis sin scilt ne hoghet. It ne hoghet nicht des mannes scilt wan uanlen, of it eme ghelent wird. It ne erft niman nin len wan de uader uppen sone.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "seilt ne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "scilt ne",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "seilt wan",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "scilt wan",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sone. &",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sone.",
+          "beleg_druck": "Druckbild Lübben S. 109"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Will der Sohn an Stelle des Vaters nicht Mann werden, so wird sein Schild dadurch nicht erhöht. Nichts erhöht den Schild eines Mannes außer einem Fahnenlehen, wenn es ihm verliehen wird. Niemand vererbt ein Lehen außer dem Vater auf den Sohn.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-21-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Nichts erhöht den Schild eines Mannes außer einem Fahnenlehen, wenn es ihm verliehen wird.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "nur durch Fahnenlehen im Heerschild erhöht",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "It ne hoghet nicht des mannes scilt wan uanlen, of it eme ghelent wird.",
+          "beleg": "lehnrecht-21 § 2",
+          "begriffe": [
+            "begriff:heerschild",
+            "begriff:gerichtsleihe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-21-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Niemand vererbt ein Lehen außer dem Vater auf den Sohn.",
+          "adressat": "rolle:vater",
+          "modalitaet": "darf",
+          "handlung": "allein ein Lehen vererben, und nur auf den Sohn",
+          "objekt": null,
+          "objekt_rolle": "rolle:sohn",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "It ne erft niman nin len wan de uader uppen sone.",
+          "beleg": "lehnrecht-21 § 2",
+          "begriffe": [
+            "begriff:lehnserbrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

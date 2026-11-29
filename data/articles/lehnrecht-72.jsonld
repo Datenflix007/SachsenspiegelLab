@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-72",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 72,
   "zitierform": "Lnr. 72",
@@ -17,21 +17,52 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:burgrecht",
+      "begriff:burglehen",
+      "begriff:lehnstag",
+      "begriff:ladung",
+      "begriff:burg",
+      "begriff:ausziehen",
+      "begriff:gebaeude"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:burgmann",
+      "rolle:lehnsherr",
+      "rolle:koenig",
+      "rolle:fuerst",
+      "rolle:oberherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-71",
+      "art": "inhaltlich",
+      "grund": "Burglehen",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lehnrecht-65",
+      "art": "inhaltlich",
+      "grund": "Lehnstag",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-72-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 72 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXVII, XXVIII"
+      },
       "luebben": {
         "seite": "141",
         "zeile": 27,
@@ -47,31 +78,102 @@
       },
       "text_ocr": "De Art. coninch mot wol deghedinghen to lenrechte enen uorsten ouer ses weken mit sime breue unde mit sime ingheseghele in ene beschedene stad. Nine wort ne bedarf he benomen in sinen deghedinghen, mer, war he openbare dinghet, dar is de hof. De borchdoren solen open sin, dar de herre to borchrechte inne deghedinghet. In beslotenen wenden unde under dake ne darf nin man ordel uinden.",
       "text_original": {
-        "text": "De Art. coninch mot wol deghedinghen to lenrechte enen uorsten ouer ses weken mit sime breue unde mit sime ingheseghele in ene beschedene stad. Nine wort ne bedarf he benomen in sinen deghedinghen, mer, war he openbare dinghet, dar is de hof. De borchdoren solen open sin, dar de herre to borchrechte inne deghedinghet. In beslotenen wenden unde under dake ne darf nin man ordel uinden.",
-        "provenienz": "quelle"
+        "text": "De coninch mot wol deghedinghen to lenrechte enen uorsten ouer ses weken mit sime breue unde mit sime ingheseghele in ene beschedene stad. Nine wort ne bedarf he benomen in sinen deghedinghen, mer, war he openbare dinghet, dar is de hof. De borchdoren solen open sin, dar de herre to borchrechte inne deghedinghet. In beslotenen wenden unde under dake ne darf nin man ordel uinden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "De Art. coninch",
-          "lesung": "De coninch",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "Art. coninch",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "coninch",
+          "beleg_druck": "Druckbild Lübben S. 141–142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dar is de hof",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 141–142",
+          "hinweis": "Fn. 3: Die anderen Hss. haben noch: Binnen ghebundenen daghen unde in allen steden, ane in kerken, mot de koningh sin lenrecht wol halden."
         }
       ],
       "uebersetzung_frei": {
         "text": "Der König kann einen Fürsten mit seinem Brief und seinem Siegel über sechs Wochen an einen bestimmten Ort zum Lehngericht laden. Er braucht in seinen Ladungen keinen Ort zu benennen, sondern wo er öffentlich Gericht hält, da ist der Hof. Die Burgtore sollen offen sein, wo der Herr nach Burgrecht Gericht hält. In geschlossenen Wänden und unter Dach braucht niemand Urteil zu finden.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-72-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der König kann einen Fürsten mit seinem Brief und seinem Siegel über sechs Wochen an einen bestimmten Ort zum Lehngericht laden.",
+          "adressat": "rolle:koenig",
+          "modalitaet": "darf",
+          "handlung": "einen Fürsten mit Brief und Siegel über sechs Wochen zum Lehngericht laden",
+          "objekt": null,
+          "objekt_rolle": "rolle:fuerst",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De coninch mot wol deghedinghen to lenrechte enen uorsten ouer ses weken mit sime breue unde mit sime ingheseghele in ene beschedene stad.",
+          "beleg": "lehnrecht-72 § 1",
+          "begriffe": [
+            "begriff:lehnstag",
+            "begriff:ladung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-72-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Die Burgtore sollen offen sein, wo der Herr nach Burgrecht Gericht hält.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "beim Burggericht die Burgtore offen halten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De borchdoren solen open sin, dar de herre to borchrechte inne deghedinghet.",
+          "beleg": "lehnrecht-72 § 1",
+          "begriffe": [
+            "begriff:burgrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-72-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "In geschlossenen Wänden und unter Dach braucht niemand Urteil zu finden.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "in geschlossenen Wänden und unter Dach das Urteilfinden verweigern",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "In beslotenen wenden unde under dake ne darf nin man ordel uinden.",
+          "beleg": "lehnrecht-72 § 1",
+          "begriffe": [
+            "begriff:burgrecht",
+            "begriff:lehnsgericht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-72-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 72 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "142",
         "zeile": 1,
@@ -89,22 +191,130 @@
       },
       "text_ocr": "Niehl wan dor dre sake mach de herre deghedinghen sime borghere: of he sie noruntruet keghen ene eder of he der horch, dar he borgbere is, a/swich dot oder of en borgbere uppen andren claghet unime borcblen.",
       "text_original": {
-        "text": "Niehl wan dor dre sake mach de herre deghedinghen sime borghere: of he sie noruntruet keghen ene eder of he der horch, dar he borgbere is, a/swich dot oder of en borgbere uppen andren claghet unime borcblen.",
-        "provenienz": "quelle"
+        "text": "Nicht wan dor dre sake mach de herre deghedinghen sime borghere: of he sic uoruntruet keghen ene eder of he der borch, dar he borghere is, afswich dot oder of en borghere uppen andren claghet umme borchlen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Niehl",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Nicht",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "noruntruet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uoruntruet",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "horch,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borch,",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "borgbere is,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borghere is,",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "a/swich",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "afswich",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "borgbere uppen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borghere uppen",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "unime",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "umme",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "borcblen.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borchlen.",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Niehl",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 142",
+          "hinweis": "„afswich“: „f“ kursiv; Fn. 1: Hs. aswich"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Nur um dreier Sachen willen kann der Herr seinen Burgmann laden: wenn er ihm gegenüber untreu handelt, wenn er die Burg, deren Burgmann er ist, im Stich lässt, oder wenn ein Burgmann gegen einen anderen um Burglehen klagt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-72-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Nur um dreier Sachen willen kann der Herr seinen Burgmann laden: wenn er ihm gegenüber untreu handelt, wenn er die Burg, deren Burgmann er ist, im Stich lässt, oder wenn ein Burgmann gegen einen anderen um Burglehen klagt.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf",
+          "handlung": "den Burgmann nur wegen Untreue, Verlassen der Burg oder Klage um Burglehen laden",
+          "objekt": null,
+          "objekt_rolle": "rolle:burgmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Nicht wan dor dre sake mach de herre deghedinghen sime borghere: of he sic uoruntruet keghen ene eder of he der borch, dar he borghere is, afswich dot oder of en borghere uppen andren claghet umme borchlen.",
+          "beleg": "lehnrecht-72 § 2",
+          "begriffe": [
+            "begriff:burgrecht",
+            "begriff:ladung",
+            "begriff:treue"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-72-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Lnr. 72 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "142",
         "zeile": 5,
@@ -122,22 +332,137 @@
       },
       "text_ocr": "Of de herre sirne borghere deghedingbet to borchrechte ummc dese schult, lie suluen eder sin bode sal emc cundegben dat ^ghedinch, eme suluen eder in sinen hof, dar it twe sine borghere boren; so sal he eine uolghcn mit borchrechte an enen beschedenen hof, also dat lenrecht hir uore lert.",
       "text_original": {
-        "text": "Of de herre sirne borghere deghedingbet to borchrechte ummc dese schult, lie suluen eder sin bode sal emc cundegben dat ^ghedinch, eme suluen eder in sinen hof, dar it twe sine borghere boren; so sal he eine uolghcn mit borchrechte an enen beschedenen hof, also dat lenrecht hir uore lert.",
-        "provenienz": "quelle"
+        "text": "Of de herre sime borghere deghedinghet to borchrechte umme dese schult, he suluen eder sin bode sal eme cundeghen dat deghedinch, eme suluen eder in sinen hof, dar it twe sine borghere horen; so sal he eme uolghen mit borchrechte an enen beschedenen hof, also dat lenrecht hir uore lert.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sirne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sime",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deghedingbet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deghedinghet",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ummc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "umme",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "emc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "cundegben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "cundeghen",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "^ghedinch,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deghedinch,",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "boren;",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "horen;",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uolghcn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uolghen",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dat",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 142",
+          "hinweis": "„dat deghedinch“: „de“ kursiv; Fn. 2: Hs. ghedinc"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Lädt der Herr seinen Burgmann nach Burgrecht wegen dieser Schuld, so soll er selbst oder sein Bote ihm die Ladung ankündigen, ihm selbst oder in seinem Hof, so dass es zwei seiner Burgmannen hören; dann soll er gegen ihn nach Burgrecht an einem bestimmten Hof verfahren, wie es das Lehnrecht hier zuvor lehrt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-72-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Lädt der Herr seinen Burgmann nach Burgrecht wegen dieser Schuld, so soll er selbst oder sein Bote ihm die Ladung ankündigen, ihm selbst oder in seinem Hof, so dass es zwei seiner Burgmannen hören; dann soll er gegen ihn nach Burgrecht an einem bestimmten Hof verfahren, wie es das Lehnrecht hier zuvor lehrt.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "dem Burgmann die Ladung vor zwei Burgmannen künden",
+          "objekt": null,
+          "objekt_rolle": "rolle:burgmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Of de herre sime borghere deghedinghet to borchrechte umme dese schult, he suluen eder sin bode sal eme cundeghen dat deghedinch, eme suluen eder in sinen hof, dar it twe sine borghere horen; so sal he eme uolghen mit borchrechte an enen beschedenen hof, also dat lenrecht hir uore lert.",
+          "beleg": "lehnrecht-72 § 3",
+          "begriffe": [
+            "begriff:burgrecht",
+            "begriff:ladung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-72-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Lnr. 72 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXXI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "142",
         "zeile": 10,
@@ -155,22 +480,72 @@
       },
       "text_ocr": "Vordclt auer de berre sime borghere sin borchlen, dat sal he binnen ses weken utten eder men uordelt emc alle ansprake dar an.",
       "text_original": {
-        "text": "Vordclt auer de berre sime borghere sin borchlen, dat sal he binnen ses weken utten eder men uordelt emc alle ansprake dar an.",
-        "provenienz": "quelle"
+        "text": "Vordelt auer de herre sime borghere sin borchlen, dat sal he binnen ses weken utten eder men uordelt eme alle ansprake dar an.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Vordclt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Vordelt",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "emc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Spricht aber der Herr seinem Burgmann sein Burglehen ab, so soll er es binnen sechs Wochen herausziehen, oder man spricht ihm jeden Anspruch daran ab.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-72-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Spricht aber der Herr seinem Burgmann sein Burglehen ab, so soll er es binnen sechs Wochen herausziehen, oder man spricht ihm jeden Anspruch daran ab.",
+          "adressat": "rolle:burgmann",
+          "modalitaet": "muss",
+          "handlung": "abgesprochenes Burglehen binnen sechs Wochen ausziehen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vordelt auer de herre sime borghere sin borchlen, dat sal he binnen ses weken utten eder men uordelt eme alle ansprake dar an.",
+          "beleg": "lehnrecht-72 § 4",
+          "begriffe": [
+            "begriff:burglehen",
+            "begriff:ausziehen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-72-s5",
       "typ": "Paragraph",
       "nr": 5,
       "zitierform": "Lnr. 72 § 5",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXXII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXXIII"
+      },
       "luebben": {
         "seite": "142",
         "zeile": 12,
@@ -189,22 +564,157 @@
       },
       "text_ocr": "Is en borghere mit ghesinde uan der horch gheuaren, unde but eme de berre weder up to uarene unde wirt eme dat ghecundcghcl in sinen hof, dar it twe siner borgbere boret, ne uaret he hinnen ses weken nicht weder up, men uordelt eme sin borchlen, it ne neme eme echtnot. Kumpt auer de borghere up binnen ses weken, unde blift he ene nacht dar uppe, men ne mach eme nicht uordelen sin borchlen. Brinct auer ene de herre mit ordeien up, so ne mot he nicht afuaren mit ghesinde ane des berren orlof.",
       "text_original": {
-        "text": "Is en borghere mit ghesinde uan der horch gheuaren, unde but eme de berre weder up to uarene unde wirt eme dat ghecundcghcl in sinen hof, dar it twe siner borgbere boret, ne uaret he hinnen ses weken nicht weder up, men uordelt eme sin borchlen, it ne neme eme echtnot. Kumpt auer de borghere up binnen ses weken, unde blift he ene nacht dar uppe, men ne mach eme nicht uordelen sin borchlen. Brinct auer ene de herre mit ordeien up, so ne mot he nicht afuaren mit ghesinde ane des berren orlof.",
-        "provenienz": "quelle"
+        "text": "Is en borghere mit ghesinde uan der borch gheuaren, unde but eme de herre weder up to uarene unde wirt eme dat ghecundeghet in sinen hof, dar it twe siner borghere horet, ne uaret he binnen ses weken nicht weder up, men uordelt eme sin borchlen, it ne neme eme echtnot. Kumpt auer de borghere up binnen ses weken, unde blift he ene nacht dar uppe, men ne mach eme nicht uordelen sin borchlen. Brinct auer ene de herre mit ordelen up, so ne mot he nicht afuaren mit ghesinde ane des herren orlof.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "horch",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borch",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre weder",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre weder",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghecundcghcl",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghecundeghet",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "borgbere",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borghere",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "boret,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "horet,",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hinnen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "binnen",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ordeien",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ordelen",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herren",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "weder up to",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 142",
+          "hinweis": "„up“ kursiv, fehlt Hs. (Fn. 3)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Ist ein Burgmann mit seinem Gesinde von der Burg gezogen und gebietet ihm der Herr, wieder hinaufzuziehen, und wird ihm das in seinem Hof angekündigt, so dass es zwei seiner Burgmannen hören, und zieht er nicht binnen sechs Wochen wieder hinauf, so spricht man ihm sein Burglehen ab, es sei denn, echte Not hindert ihn. Kommt aber der Burgmann binnen sechs Wochen hinauf und bleibt eine Nacht oben, so kann man ihm sein Burglehen nicht absprechen. Bringt ihn aber der Herr mit Urteilen hinauf, so darf er nicht ohne Erlaubnis des Herrn mit Gesinde wegziehen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-72-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Ist ein Burgmann mit seinem Gesinde von der Burg gezogen und gebietet ihm der Herr, wieder hinaufzuziehen, und wird ihm das in seinem Hof angekündigt, so dass es zwei seiner Burgmannen hören, und zieht er nicht binnen sechs Wochen wieder hinauf, so spricht man ihm sein Burglehen ab, es sei denn, echte Not hindert ihn.",
+          "adressat": "rolle:burgmann",
+          "modalitaet": "muss",
+          "handlung": "auf Gebot binnen sechs Wochen auf die Burg zurückkehren, sonst verliert er das Burglehen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": "echte Not",
+          "wortlaut": "Is en borghere mit ghesinde uan der borch gheuaren, unde but eme de herre weder up to uarene unde wirt eme dat ghecundeghet in sinen hof, dar it twe siner borghere horet, ne uaret he binnen ses weken nicht weder up, men uordelt eme sin borchlen, it ne neme eme echtnot.",
+          "beleg": "lehnrecht-72 § 5",
+          "begriffe": [
+            "begriff:burglehen",
+            "begriff:ladung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-72-s5-r2",
+          "typ": "Rechtssatz",
+          "satz": "Kommt aber der Burgmann binnen sechs Wochen hinauf und bleibt eine Nacht oben, so kann man ihm sein Burglehen nicht absprechen.",
+          "adressat": "rolle:burgmann",
+          "modalitaet": "darf",
+          "handlung": "das Burglehen behalten, wenn er binnen sechs Wochen eine Nacht auf der Burg bleibt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Kumpt auer de borghere up binnen ses weken, unde blift he ene nacht dar uppe, men ne mach eme nicht uordelen sin borchlen.",
+          "beleg": "lehnrecht-72 § 5",
+          "begriffe": [
+            "begriff:burglehen"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-72-s5-r3",
+          "typ": "Rechtssatz",
+          "satz": "Bringt ihn aber der Herr mit Urteilen hinauf, so darf er nicht ohne Erlaubnis des Herrn mit Gesinde wegziehen.",
+          "adressat": "rolle:burgmann",
+          "modalitaet": "darf_nicht",
+          "handlung": "nach Rückführung durch Urteil ohne Erlaubnis mit Gesinde abziehen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Brinct auer ene de herre mit ordelen up, so ne mot he nicht afuaren mit ghesinde ane des herren orlof.",
+          "beleg": "lehnrecht-72 § 5",
+          "begriffe": [
+            "begriff:burglehen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-72-s6",
       "typ": "Paragraph",
       "nr": 6,
       "zitierform": "Lnr. 72 § 6",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXXIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "142",
         "zeile": 21,
@@ -222,22 +732,65 @@
       },
       "text_ocr": "Recht len unde borchlen mach en man mit euer leninghe untfan, erste he beyder leninghe sunderliken tuch bebbe.",
       "text_original": {
-        "text": "Recht len unde borchlen mach en man mit euer leninghe untfan, erste he beyder leninghe sunderliken tuch bebbe.",
-        "provenienz": "quelle"
+        "text": "Recht len unde borchlen mach en man mit ener leninghe untfan, erste he beyder leninghe sunderliken tuch hebbe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "euer",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ener",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bebbe.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hebbe.",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Rechtes Lehen und Burglehen kann ein Mann mit einer Belehnung empfangen, sofern er für beide Belehnungen gesondert Zeugnis hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-72-s6-r1",
+          "typ": "Rechtssatz",
+          "satz": "Rechtes Lehen und Burglehen kann ein Mann mit einer Belehnung empfangen, sofern er für beide Belehnungen gesondert Zeugnis hat.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "rechtes Lehen und Burglehen mit einer Belehnung empfangen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er für beide gesondert Zeugnis hat",
+          "ausnahme": null,
+          "wortlaut": "Recht len unde borchlen mach en man mit ener leninghe untfan, erste he beyder leninghe sunderliken tuch hebbe.",
+          "beleg": "lehnrecht-72 § 6",
+          "begriffe": [
+            "begriff:burglehen",
+            "begriff:mannlehen",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-72-s7",
       "typ": "Paragraph",
       "nr": 7,
       "zitierform": "Lnr. 72 § 7",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXXV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "142",
         "zeile": 23,
@@ -255,22 +808,156 @@
       },
       "text_ocr": "Wirt en horch mit walt ghebroken, eder let se de herre togan, eder wirt se brohen dor unrecht, dar de borghere unschuldech an is, he ne sal sines borchlenes dor dat nicht daruen. Dat borchlen si de wilc sin rechte len, bet de horch werde weder gbebowet mit muren eder mit planken also uerre, dat men se mit euer doren moghe beschütten. Doch ne mot men nine horch weder bowen, de mit ordeien ghebroken wirt.",
       "text_original": {
-        "text": "Wirt en horch mit walt ghebroken, eder let se de herre togan, eder wirt se brohen dor unrecht, dar de borghere unschuldech an is, he ne sal sines borchlenes dor dat nicht daruen. Dat borchlen si de wilc sin rechte len, bet de horch werde weder gbebowet mit muren eder mit planken also uerre, dat men se mit euer doren moghe beschütten. Doch ne mot men nine horch weder bowen, de mit ordeien ghebroken wirt.",
-        "provenienz": "quelle"
+        "text": "Wirt en borch mit walt ghebroken, eder let se de herre togan, eder wirt se broken dor unrecht, dar de borghere unschuldech an is, he ne sal sines borchlenes dor dat nicht daruen. Dat borchlen si de wile sin rechte len, bet de borch werde weder ghebowet mit muren eder mit planken also uerre, dat men se mit ener doren moghe beschutten. Doch ne mot men nine borch weder bowen, de mit ordelen ghebroken wirt.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "horch mit",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borch mit",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "brohen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "broken",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wilc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wile",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "horch werde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borch werde",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbebowet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghebowet",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "euer",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ener",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beschütten.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "beschutten.",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "horch weder",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borch weder",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ordeien",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ordelen",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "se de herre togan",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 142",
+          "hinweis": "„eder let se de herre togan, eder wirt se broken“ kursiv, fehlt Hs. (Fn. 3)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wird eine Burg mit Gewalt gebrochen oder lässt der Herr sie verfallen oder wird sie zu Unrecht gebrochen, woran der Burgmann unschuldig ist, so soll er deswegen seines Burglehens nicht entbehren. Das Burglehen sei so lange sein rechtes Lehen, bis die Burg mit Mauern oder Planken so weit wieder aufgebaut ist, dass man sie mit einem Tor verschließen kann. Doch darf man keine Burg wieder aufbauen, die mit Urteilen gebrochen wurde.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-72-s7-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wird eine Burg mit Gewalt gebrochen oder lässt der Herr sie verfallen oder wird sie zu Unrecht gebrochen, woran der Burgmann unschuldig ist, so soll er deswegen seines Burglehens nicht entbehren. Das Burglehen sei so lange sein rechtes Lehen, bis die Burg mit Mauern oder Planken so weit wieder aufgebaut ist, dass man sie mit einem Tor verschließen kann.",
+          "adressat": "rolle:burgmann",
+          "modalitaet": "wird",
+          "handlung": "bei schuldlos gebrochener oder verfallener Burg das Burglehen als rechtes Lehen behalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wirt en borch mit walt ghebroken, eder let se de herre togan, eder wirt se broken dor unrecht, dar de borghere unschuldech an is, he ne sal sines borchlenes dor dat nicht daruen. Dat borchlen si de wile sin rechte len, bet de borch werde weder ghebowet mit muren eder mit planken also uerre, dat men se mit ener doren moghe beschutten.",
+          "beleg": "lehnrecht-72 § 7",
+          "begriffe": [
+            "begriff:burglehen",
+            "begriff:burg"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-72-s7-r2",
+          "typ": "Rechtssatz",
+          "satz": "Doch darf man keine Burg wieder aufbauen, die mit Urteilen gebrochen wurde.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "eine mit Urteil gebrochene Burg wieder aufbauen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Doch ne mot men nine borch weder bowen, de mit ordelen ghebroken wirt.",
+          "beleg": "lehnrecht-72 § 7",
+          "begriffe": [
+            "begriff:burg",
+            "begriff:befestigung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-72-s8",
       "typ": "Paragraph",
       "nr": 8,
       "zitierform": "Lnr. 72 § 8",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXXVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "142",
         "zeile": 30,
@@ -288,22 +975,136 @@
       },
       "text_ocr": "Of en horch unde borchlen nicht in ene walt ne boret unde na des berren dode sunderliken berren ledich werdet, unde dat borchlen twict wird uan der horch, de bordiere volghcn cren borchlene, dar dat höret, wante it is dan ir rechte len, sint se der borchsate dar af ledich sin.",
       "text_original": {
-        "text": "Of en horch unde borchlen nicht in ene walt ne boret unde na des berren dode sunderliken berren ledich werdet, unde dat borchlen twict wird uan der horch, de bordiere volghcn cren borchlene, dar dat höret, wante it is dan ir rechte len, sint se der borchsate dar af ledich sin.",
-        "provenienz": "quelle"
+        "text": "Of en borch unde borchlen nicht in ene walt ne horet unde na des herren dode sunderliken herren ledich werdet, unde dat borchlen twiet wird uan der borch, de borchere volghen eren borchlene, dar dat horet, wante it is dan ir rechte len, sint se der borchsate dar af ledich sin.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "horch unde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borch unde",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "boret",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "horet",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berren dode",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herren dode",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berren ledich",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herren ledich",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "twict",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "twiet",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "horch,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borch,",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bordiere",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borchere",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "volghcn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "volghen",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "cren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eren",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "höret,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "horet,",
+          "beleg_druck": "Druckbild Lübben S. 142"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Gehören Burg und Burglehen nicht in eine Hand und werden sie nach dem Tod des Herrn verschiedenen Herren frei, und wird das Burglehen von der Burg getrennt, so folgen die Burgmannen ihrem Burglehen, wohin es gehört, denn es ist dann ihr rechtes Lehen, da sie des Burgsitzes ledig sind.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-72-s8-r1",
+          "typ": "Rechtssatz",
+          "satz": "Gehören Burg und Burglehen nicht in eine Hand und werden sie nach dem Tod des Herrn verschiedenen Herren frei, und wird das Burglehen von der Burg getrennt, so folgen die Burgmannen ihrem Burglehen, wohin es gehört, denn es ist dann ihr rechtes Lehen, da sie des Burgsitzes ledig sind.",
+          "adressat": "rolle:burgmann",
+          "modalitaet": "darf",
+          "handlung": "bei Trennung von Burg und Burglehen dem Burglehen als rechtem Lehen folgen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Of en borch unde borchlen nicht in ene walt ne horet unde na des herren dode sunderliken herren ledich werdet, unde dat borchlen twiet wird uan der borch, de borchere volghen eren borchlene, dar dat horet, wante it is dan ir rechte len, sint se der borchsate dar af ledich sin.",
+          "beleg": "lehnrecht-72 § 8",
+          "begriffe": [
+            "begriff:burglehen",
+            "begriff:lehnsfolge"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-72-s9",
       "typ": "Paragraph",
       "nr": 9,
       "zitierform": "Lnr. 72 § 9",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXXVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": null,
       "handschrift": {
         "seiten": [
@@ -313,22 +1114,67 @@
       },
       "text_ocr": "Vntsegbet de herre sinen borghere sin len, it si sin rechte len ane sinen hof uppe der borch, unde uolghe darmede in den oueren herren, alse hir uore redet is; den sal men eme sin ghebow ghelden.",
       "text_original": {
-        "text": "Vntsegbet de herre sinen borghere sin len, it si sin rechte len ane sinen hof uppe der borch, unde uolghe darmede in den oueren herren, alse hir uore redet is; den sal men eme sin ghebow ghelden.",
-        "provenienz": "quelle"
+        "text": "Vntseghet de herre sinen borghere sin len, it si sin rechte len ane sinen hof uppe der borch, unde uolghe darmede in den oueren herren, alse hir uore redet is; den sal men eme sin ghebow ghelden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Vntsegbet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Vntseghet",
+          "beleg_druck": "Druckbild Lübben S. 142–143"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "den sal men",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 142–143",
+          "hinweis": "Fn. 1: Hs. sel"
+        }
+      ],
       "uebersetzung_frei": {
-        "text": "Spricht der Herr seinem Burgmann sein Lehen ab, so sei es sein rechtes Lehen außer seinem Hof auf der Burg, und er folge damit dem oberen Herrn, wie hier zuvor gesagt ist; den Bau soll man ihm bezahlen.",
+        "text": "Sagt der Herr seinem Burgmann sein Lehen auf, so sei es sein rechtes Lehen außer seinem Hof auf der Burg, und er folge damit dem oberen Herrn, wie hier zuvor gesagt ist; dann soll man ihm seinen Bau bezahlen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-72-s9-r1",
+          "typ": "Rechtssatz",
+          "satz": "Sagt der Herr seinem Burgmann sein Lehen auf, so sei es sein rechtes Lehen außer seinem Hof auf der Burg, und er folge damit dem oberen Herrn, wie hier zuvor gesagt ist; dann soll man ihm seinen Bau bezahlen.",
+          "adressat": "rolle:burgmann",
+          "modalitaet": "darf",
+          "handlung": "nach Absage des Herrn sein Lehen als rechtes Lehen behalten und dem oberen Herrn folgen; sein Gebäude wird bezahlt",
+          "objekt": null,
+          "objekt_rolle": "rolle:oberherr",
+          "bedingung": null,
+          "ausnahme": "Hof auf der Burg",
+          "wortlaut": "Vntseghet de herre sinen borghere sin len, it si sin rechte len ane sinen hof uppe der borch, unde uolghe darmede in den oueren herren, alse hir uore redet is; den sal men eme sin ghebow ghelden.",
+          "beleg": "lehnrecht-72 § 9",
+          "begriffe": [
+            "begriff:burglehen",
+            "begriff:absage",
+            "begriff:lehnsfolge",
+            "begriff:gebaeude"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-72-s10",
       "typ": "Paragraph",
       "nr": 10,
       "zitierform": "Lnr. 72 § 10",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXXVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "143",
         "zeile": 4,
@@ -347,24 +1193,63 @@
       },
       "text_ocr": "Nin man ne mach recht len up ener borch be- §.io. reden, dar de herre dore Warden unde wachtere becosteghet.",
       "text_original": {
-        "text": "Nin man ne mach recht len up ener borch be- §.io. reden, dar de herre dore Warden unde wachtere becosteghet.",
-        "provenienz": "quelle"
+        "text": "Nin man ne mach recht len up ener borch bereden, dar de herre dorewarden unde wachtere becosteghet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "borch be- §.io. reden",
-          "lesung": "borch bereden",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "be- §.io. reden,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bereden,",
+          "beleg_druck": "Druckbild Lübben S. 143"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dore Warden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dorewarden",
+          "beleg_druck": "Druckbild Lübben S. 143"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mach recht len",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 143",
+          "hinweis": "„len“ kursiv, fehlt Hs. (Fn. 2); Fn. 3: Hs. becosteghē"
         }
       ],
       "uebersetzung_frei": {
         "text": "Niemand kann rechtes Lehen auf einer Burg beweisen, auf der der Herr Torwächter und Wächter verköstigt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-72-s10-r1",
+          "typ": "Rechtssatz",
+          "satz": "Niemand kann rechtes Lehen auf einer Burg beweisen, auf der der Herr Torwächter und Wächter verköstigt.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "rechtes Lehen an einer Burg behaupten, deren Torwächter und Wächter der Herr verköstigt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Nin man ne mach recht len up ener borch bereden, dar de herre dorewarden unde wachtere becosteghet.",
+          "beleg": "lehnrecht-72 § 10",
+          "begriffe": [
+            "begriff:burglehen",
+            "begriff:mannlehen",
+            "begriff:burg"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

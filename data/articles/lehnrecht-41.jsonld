@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-41",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 41,
   "zitierform": "Lnr. 41",
@@ -17,21 +17,38 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:lehnsgewere",
+      "begriff:zeugenbeweis"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsmann",
+      "rolle:lehnsherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-13",
+      "art": "inhaltlich",
+      "grund": "Beweis der Lehnsgewere",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-41-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 41 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "119",
         "zeile": 32,
@@ -50,14 +67,44 @@
       "text_ocr": "Of de herre unde de man enes gödes were en to seghet unde dat bedet to tughende, des mannes tuch gha uort, wente he den herren des gödes nicht untseghet, al heuet het uan eme to lene.",
       "text_original": {
         "text": "Of de herre unde de man enes gödes were en to seghet unde dat bedet to tughende, des mannes tuch gha uort, wente he den herren des gödes nicht untseghet, al heuet het uan eme to lene.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Sprechen Herr und Mann sich die Gewere eines Gutes zu und bieten beide an, es zu bezeugen, so geht das Zeugnis des Mannes vor, weil er dem Herrn das Gut nicht abspricht, auch wenn er es von ihm zu Lehen hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-41-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Sprechen Herr und Mann sich die Gewere eines Gutes zu und bieten beide an, es zu bezeugen, so geht das Zeugnis des Mannes vor, weil er dem Herrn das Gut nicht abspricht, auch wenn er es von ihm zu Lehen hat.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "im Streit um die Gewere mit seinem Zeugnis dem Herrn vorgehen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Of de herre unde de man enes gödes were en to seghet unde dat bedet to tughende, des mannes tuch gha uort, wente he den herren des gödes nicht untseghet, al heuet het uan eme to lene.",
+          "beleg": "lehnrecht-41 § 1",
+          "begriffe": [
+            "begriff:lehnsgewere",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

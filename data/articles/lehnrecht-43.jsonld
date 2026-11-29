@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-43",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 43,
   "zitierform": "Lnr. 43",
@@ -17,21 +17,42 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:lehnsgericht",
+      "begriff:lehnsgewere",
+      "begriff:ausziehen",
+      "begriff:echte-not",
+      "begriff:lehnsfrist"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsherr",
+      "rolle:lehnsmann",
+      "rolle:klaeger"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-44",
+      "art": "inhaltlich",
+      "grund": "Ausziehen",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-43-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 43 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "120",
         "zeile": 9,
@@ -49,15 +70,69 @@
       },
       "text_ocr": "Vordelt de herre sinen manne göd dor enes andren mannes claghe, den clagbere sal de herre wiseu in de were des godes, de er ghenes was, dem it uordelt is*",
       "text_original": {
-        "text": "Vordelt de herre sinen manne göd dor enes andren mannes claghe, den clagbere sal de herre wiseu in de were des godes, de er ghenes was, dem it uordelt is*",
-        "provenienz": "quelle"
+        "text": "Vordelt de herre sinen manne göd dor enes andren mannes claghe, den claghere sal de herre wisen in de were des godes, de er ghenes was, dem it uordelt is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "clagbere",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "claghere",
+          "beleg_druck": "Druckbild Lübben S. 120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wiseu",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wisen",
+          "beleg_druck": "Druckbild Lübben S. 120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "is*",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "is.",
+          "beleg_druck": "Druckbild Lübben S. 120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Spricht der Herr seinem Mann Gut auf die Klage eines anderen Mannes hin ab, so soll der Herr den Kläger in die Gewere des Gutes weisen, die vorher dem gehörte, dem es abgesprochen ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-43-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Spricht der Herr seinem Mann Gut auf die Klage eines anderen Mannes hin ab, so soll der Herr den Kläger in die Gewere des Gutes weisen, die vorher dem gehörte, dem es abgesprochen ist.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "den siegreichen Kläger in die Gewere weisen",
+          "objekt": null,
+          "objekt_rolle": "rolle:klaeger",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vordelt de herre sinen manne göd dor enes andren mannes claghe, den claghere sal de herre wisen in de were des godes, de er ghenes was, dem it uordelt is.",
+          "beleg": "lehnrecht-43 § 1",
+          "begriffe": [
+            "begriff:lehnsgewere",
+            "begriff:zuweisung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-43-s2",
@@ -82,15 +157,156 @@
       },
       "text_ocr": "Doch heuet ghene sine iartale ut to tendc sin god Tut bet auer ut, de herre sal eme degbedinghen uor sine man unde sal dat efoghedinc demc clagbere cundeghen uerteynacht uore» Cumpt ghene uore unde de clagbere nicht, men delt ene ledich, it ne beneme eme echt not; wirt de bewist, so ne uorluset he nicht.",
       "text_original": {
-        "text": "Doch heuet ghene sine iartale ut to tendc sin god Tut bet auer ut, de herre sal eme degbedinghen uor sine man unde sal dat efoghedinc demc clagbere cundeghen uerteynacht uore» Cumpt ghene uore unde de clagbere nicht, men delt ene ledich, it ne beneme eme echt not; wirt de bewist, so ne uorluset he nicht.",
-        "provenienz": "quelle"
+        "text": "Doch heuet ghene sine iartale ut to tende sin god. Tut het auer ut, de herre sal eme deghedinghen uor sine man unde sal dat deghedinc deme claghere cundeghen uerteynacht uore. Cumpt ghene uore unde de claghere nicht, men delt ene ledich, it ne beneme eme echt not; wirt de bewist, so ne uorluset he nicht.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tendc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tende",
+          "beleg_druck": "Druckbild Lübben S. 120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "god",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "god.",
+          "beleg_druck": "Druckbild Lübben S. 120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "het",
+          "beleg_druck": "Druckbild Lübben S. 120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "degbedinghen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deghedinghen",
+          "beleg_druck": "Druckbild Lübben S. 120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "efoghedinc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deghedinc",
+          "beleg_druck": "Druckbild Lübben S. 120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "demc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deme",
+          "beleg_druck": "Druckbild Lübben S. 120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "clagbere cundeghen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "claghere cundeghen",
+          "beleg_druck": "Druckbild Lübben S. 120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uore»",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uore.",
+          "beleg_druck": "Druckbild Lübben S. 120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "clagbere nicht,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "claghere nicht,",
+          "beleg_druck": "Druckbild Lübben S. 120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dat",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 120",
+          "hinweis": "„dat deghedinc“: „de“ kursiv; Fn. 5: Hs. ghedinc"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Doch hat jener seine Jahresfrist, sein Gut herauszuziehen. Zieht er es heraus, so soll der Herr ihm vor seinen Mannen einen Gerichtstag setzen und diesen dem Kläger vierzehn Nächte vorher ankündigen. Kommt jener und der Kläger nicht, so spricht man ihn frei, es sei denn, echte Not hindert den Kläger; wird diese nachgewiesen, so verliert er nichts.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-43-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Doch hat jener seine Jahresfrist, sein Gut herauszuziehen.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "das abgesprochene Gut binnen Jahresfrist ausziehen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Doch heuet ghene sine iartale ut to tende sin god.",
+          "beleg": "lehnrecht-43 § 2",
+          "begriffe": [
+            "begriff:ausziehen",
+            "begriff:lehnsfrist"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-43-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Zieht er es heraus, so soll der Herr ihm vor seinen Mannen einen Gerichtstag setzen und diesen dem Kläger vierzehn Nächte vorher ankündigen.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "nach dem Ausziehen Termin setzen und dem Kläger vierzehn Nächte vorher künden",
+          "objekt": null,
+          "objekt_rolle": "rolle:klaeger",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Tut het auer ut, de herre sal eme deghedinghen uor sine man unde sal dat deghedinc deme claghere cundeghen uerteynacht uore.",
+          "beleg": "lehnrecht-43 § 2",
+          "begriffe": [
+            "begriff:ausziehen",
+            "begriff:ladung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-43-s2-r3",
+          "typ": "Rechtssatz",
+          "satz": "Kommt jener und der Kläger nicht, so spricht man ihn frei, es sei denn, echte Not hindert den Kläger; wird diese nachgewiesen, so verliert er nichts.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "frei, wenn der Kläger ohne echte Not ausbleibt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Cumpt ghene uore unde de claghere nicht, men delt ene ledich, it ne beneme eme echt not; wirt de bewist, so ne uorluset he nicht.",
+          "beleg": "lehnrecht-43 § 2",
+          "begriffe": [
+            "begriff:ausziehen",
+            "begriff:echte-not"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }
