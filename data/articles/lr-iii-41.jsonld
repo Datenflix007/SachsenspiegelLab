@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-41",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 41,
   "zitierform": "Ldr. III 41",
@@ -17,21 +17,42 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:buergschaft",
+      "begriff:suehne-urfehde",
+      "begriff:eid",
+      "begriff:klage",
+      "begriff:nachlassschulden"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:gefangener",
+      "rolle:klaeger",
+      "rolle:schuldner"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-34",
+      "art": "inhaltlich",
+      "grund": "Gefangene",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-41-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 41 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "75",
         "zeile": 21,
@@ -49,24 +70,97 @@
       },
       "text_ocr": "Iewelkes gheuanghenen dat unde louede sal dor recht nicht stede sin, dat he in uangnisse louet. Let rnen ene auer uppe sine truwe riden to daghe, he (f, sal dorch recht weder comen unde sine truwe ledeghen. Gelt he eder wirt he ane gelt ledech, swelike orueyde he louet eder sweret, de sal he dor recht lesten, anders nine louede, de he in uangnisse louet eder dot.",
       "text_original": {
-        "text": "Iewelkes gheuanghenen dat unde louede sal dor recht nicht stede sin, dat he in uangnisse louet. Let rnen ene auer uppe sine truwe riden to daghe, he (f, sal dorch recht weder comen unde sine truwe ledeghen. Gelt he eder wirt he ane gelt ledech, swelike orueyde he louet eder sweret, de sal he dor recht lesten, anders nine louede, de he in uangnisse louet eder dot.",
-        "provenienz": "quelle"
+        "text": "Iewelkes gheuanghenen dat unde louede sal dor recht nicht stede sin, dat he in uangnisse louet. Let men ene auer uppe sine truwe riden to daghe, he sal dorch recht weder comen unde sine truwe ledeghen. Gelt he eder wirt he ane gelt ledech, swelike orueyde he louet eder sweret, de sal he dor recht lesten, anders nine louede, de he in uangnisse louet eder dot.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "he (f, sal",
-          "lesung": "he sal",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "rnen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "men",
+          "beleg_druck": "Druckbild Lübben S. 75"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "(f, sal",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sal",
+          "beleg_druck": "Druckbild Lübben S. 75"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Iewelkes",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 75",
+          "hinweis": "Fn. 2: Hs. Sewelkes"
         }
       ],
       "uebersetzung_frei": {
         "text": "Die Tat und das Gelöbnis jedes Gefangenen, das er in der Gefangenschaft gelobt, sollen von Rechts wegen nicht bindend sein. Lässt man ihn aber auf seine Treue zu einem Tag reiten, so soll er von Rechts wegen zurückkommen und seine Treue einlösen. Zahlt er oder wird er ohne Geld frei, so soll er die Urfehde, die er gelobt oder schwört, von Rechts wegen leisten, sonst aber kein Gelöbnis, das er in der Gefangenschaft gelobt oder tut.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-41-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Die Tat und das Gelöbnis jedes Gefangenen, das er in der Gefangenschaft gelobt, sollen von Rechts wegen nicht bindend sein.",
+          "adressat": "rolle:gefangener",
+          "modalitaet": "darf",
+          "handlung": "Gelöbnisse aus der Gefangenschaft unerfüllt lassen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Iewelkes gheuanghenen dat unde louede sal dor recht nicht stede sin, dat he in uangnisse louet.",
+          "beleg": "lr-iii-41 § 1",
+          "begriffe": [
+            "begriff:buergschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-41-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Lässt man ihn aber auf seine Treue zu einem Tag reiten, so soll er von Rechts wegen zurückkommen und seine Treue einlösen.",
+          "adressat": "rolle:gefangener",
+          "modalitaet": "muss",
+          "handlung": "auf Treue entlassen zurückkommen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Let men ene auer uppe sine truwe riden to daghe, he sal dorch recht weder comen unde sine truwe ledeghen.",
+          "beleg": "lr-iii-41 § 1",
+          "begriffe": [
+            "begriff:buergschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-41-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Zahlt er oder wird er ohne Geld frei, so soll er die Urfehde, die er gelobt oder schwört, von Rechts wegen leisten, sonst aber kein Gelöbnis, das er in der Gefangenschaft gelobt oder tut.",
+          "adressat": "rolle:gefangener",
+          "modalitaet": "muss",
+          "handlung": "nach der Freilassung die gelobte Urfehde leisten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Gelt he eder wirt he ane gelt ledech, swelike orueyde he louet eder sweret, de sal he dor recht lesten, anders nine louede, de he in uangnisse louet eder dot.",
+          "beleg": "lr-iii-41 § 1",
+          "begriffe": [
+            "begriff:suehne-urfehde"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-41-s2",
@@ -92,21 +186,47 @@
       "text_ocr": "Swat en man sweret unde in truwen louet sin lif eder sine sunt mede to uerstende, al ne mach hes nicht halden, it ne schadet eme to sinen rechte nicht.",
       "text_original": {
         "text": "Swat en man sweret unde in truwen louet sin lif eder sine sunt mede to uerstende, al ne mach hes nicht halden, it ne schadet eme to sinen rechte nicht.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
-        "text": "Was ein Mann schwört und in Treue gelobt, wobei er sein Leben oder seine Gesundheit verpfändet, das schadet ihm an seinem Recht nicht, auch wenn er es nicht halten kann.",
-        "provenienz": "ki-entwurf"
+        "text": "Was ein Mann schwört und in Treue gelobt, um damit sein Leben oder seine Gesundheit zu retten, das schadet ihm an seinem Recht nicht, auch wenn er es nicht halten kann.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "„sin lif eder sine sunt mede to uerstende“: als „zu schützen, zu retten“ gelesen; frühere Übertragung „verpfändet“."
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-41-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Was ein Mann schwört und in Treue gelobt, um damit sein Leben oder seine Gesundheit zu retten, das schadet ihm an seinem Recht nicht, auch wenn er es nicht halten kann.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "an seinem Recht nicht geschädigt, wenn er ein zur Rettung von Leib oder Gesundheit gegebenes Gelöbnis bricht",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swat en man sweret unde in truwen louet sin lif eder sine sunt mede to uerstende, al ne mach hes nicht halden, it ne schadet eme to sinen rechte nicht.",
+          "beleg": "lr-iii-41 § 2",
+          "begriffe": [
+            "begriff:eid",
+            "begriff:buergschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-41-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. III 41 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "75",
         "zeile": 30,
@@ -125,21 +245,46 @@
       "text_ocr": "Swar men den man untruweliken veyt, let he ene riden uppe sine truwe, de ene dar gheuanghen heuet, eder let he ene sweren eder andere dinch in truwen louen, he ne darf es nicht lesten, mach het vulnbringhen, dat he ene untruwelike to der louede dwungen hebbe.",
       "text_original": {
         "text": "Swar men den man untruweliken veyt, let he ene riden uppe sine truwe, de ene dar gheuanghen heuet, eder let he ene sweren eder andere dinch in truwen louen, he ne darf es nicht lesten, mach het vulnbringhen, dat he ene untruwelike to der louede dwungen hebbe.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Wo man einen Mann treulos fängt, und lässt ihn der, der ihn gefangen hat, auf seine Treue reiten oder schwören oder anderes in Treue geloben, so braucht er es nicht zu leisten, wenn er beweisen kann, dass jener ihn treulos zu dem Gelöbnis gezwungen hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-41-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wo man einen Mann treulos fängt, und lässt ihn der, der ihn gefangen hat, auf seine Treue reiten oder schwören oder anderes in Treue geloben, so braucht er es nicht zu leisten, wenn er beweisen kann, dass jener ihn treulos zu dem Gelöbnis gezwungen hat.",
+          "adressat": "rolle:gefangener",
+          "modalitaet": "darf",
+          "handlung": "ein treulos erzwungenes Gelöbnis unerfüllt lassen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er den Zwang beweist",
+          "ausnahme": null,
+          "wortlaut": "Swar men den man untruweliken veyt, let he ene riden uppe sine truwe, de ene dar gheuanghen heuet, eder let he ene sweren eder andere dinch in truwen louen, he ne darf es nicht lesten, mach het vulnbringhen, dat he ene untruwelike to der louede dwungen hebbe.",
+          "beleg": "lr-iii-41 § 3",
+          "begriffe": [
+            "begriff:buergschaft",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-41-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Ldr. III 41 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": null,
       "handschrift": {
         "seiten": [
@@ -149,15 +294,94 @@
       },
       "text_ocr": "Swelik man uor gherichte gelt uorderet, uraghet gbcne, war af men it eme scbuldich si, be Rai dorch recht segghen, wer he uan loucde edcr uan erue, dat he untfanghen hebbe, schuldicb si.",
       "text_original": {
-        "text": "Swelik man uor gherichte gelt uorderet, uraghet gbcne, war af men it eme scbuldich si, be Rai dorch recht segghen, wer he uan loucde edcr uan erue, dat he untfanghen hebbe, schuldicb si.",
-        "provenienz": "quelle"
+        "text": "Swelik man uor gherichte gelt uorderet, uraghet ghene, war af men it eme schuldich si, he sal dorch recht segghen, wer he uan louede eder uan erue, dat he untfanghen hebbe, schuldich si.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbcne,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghene,",
+          "beleg_druck": "Druckbild Lübben S. 75–76"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "scbuldich",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schuldich",
+          "beleg_druck": "Druckbild Lübben S. 75–76"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be Rai",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he sal",
+          "beleg_druck": "Druckbild Lübben S. 75–76"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "loucde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "louede",
+          "beleg_druck": "Druckbild Lübben S. 75–76"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "edcr",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eder",
+          "beleg_druck": "Druckbild Lübben S. 75–76"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "schuldicb",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schuldich",
+          "beleg_druck": "Druckbild Lübben S. 75–76"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wer he uan",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 75–76",
+          "hinweis": "Fn. 1: Hs. het; Fn. 2: „dat he“ fehlt Hs."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Fordert jemand vor Gericht Geld und fragt der andere, woher man es ihm schulde, so soll er von Rechts wegen sagen, ob er es aus Gelöbnis oder aus empfangenem Erbe schuldig sei.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-41-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Fordert jemand vor Gericht Geld und fragt der andere, woher man es ihm schulde, so soll er von Rechts wegen sagen, ob er es aus Gelöbnis oder aus empfangenem Erbe schuldig sei.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "muss",
+          "handlung": "bei Geldforderung den Schuldgrund nennen: Gelöbnis oder Erbe",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swelik man uor gherichte gelt uorderet, uraghet ghene, war af men it eme schuldich si, he sal dorch recht segghen, wer he uan louede eder uan erue, dat he untfanghen hebbe, schuldich si.",
+          "beleg": "lr-iii-41 § 4",
+          "begriffe": [
+            "begriff:klage",
+            "begriff:nachlassschulden"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

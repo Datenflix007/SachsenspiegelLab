@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-1",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 1,
   "zitierform": "Ldr. II 1",
@@ -17,14 +17,27 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:eid",
+      "begriff:reich"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:fuerst",
+      "rolle:freier-herr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-57",
+      "art": "inhaltlich",
+      "grund": "Reich und Königswahl",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-1-s1",
@@ -49,15 +62,70 @@
       },
       "text_ocr": "War uorsten eder heren mit eden sie to semende sekeret, se ne bescheden dat rike dar unbuten, so hebhet se weder dat rike dam",
       "text_original": {
-        "text": "War uorsten eder heren mit eden sie to semende sekeret, se ne bescheden dat rike dar unbuten, so hebhet se weder dat rike dam",
-        "provenienz": "quelle"
+        "text": "War uorsten eder heren mit eden sic to semende sekeret, se ne bescheden dat rike dar unbuten, so hebbet se weder dat rike dan.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 38"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hebhet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hebbet",
+          "beleg_druck": "Druckbild Lübben S. 38"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dam",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dan.",
+          "beleg_druck": "Druckbild Lübben S. 38"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "rike",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 38",
+          "hinweis": "„rike dan“: Fn. 4 (S. 38): Hs. riken"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wenn Fürsten oder Herren sich mit Eiden gegenseitig Sicherheit geloben und dabei das Reich nicht ausnehmen, so haben sie damit gegen das Reich gehandelt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-1-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wenn Fürsten oder Herren sich mit Eiden gegenseitig Sicherheit geloben und dabei das Reich nicht ausnehmen, so haben sie damit gegen das Reich gehandelt.",
+          "adressat": "rolle:fuerst",
+          "modalitaet": "darf_nicht",
+          "handlung": "sich eidlich verbünden, ohne das Reich auszunehmen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "War uorsten eder heren mit eden sic to semende sekeret, se ne bescheden dat rike dar unbuten, so hebbet se weder dat rike dan.",
+          "beleg": "lr-ii-1 § 1",
+          "begriffe": [
+            "begriff:eid",
+            "begriff:reich"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

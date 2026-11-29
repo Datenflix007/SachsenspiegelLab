@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-48",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 48,
   "zitierform": "Ldr. III 48",
@@ -17,21 +17,48 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:tierwergeld",
+      "begriff:schadensersatz",
+      "begriff:busse-wergeld",
+      "begriff:notwehr",
+      "begriff:eid"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:taeter",
+      "rolle:geschaedigter",
+      "rolle:tierhalter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-51",
+      "art": "inhaltlich",
+      "grund": "Wergeld der Tiere",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-ii-62",
+      "art": "inhaltlich",
+      "grund": "Gefährliche Tiere",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-48-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 48 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXVII"
+      },
       "luebben": {
         "seite": "79",
         "zeile": 28,
@@ -49,22 +76,82 @@
       },
       "text_ocr": "Swe des andren ue dodet, dat men eten mach, dankes eder Undankes, de mot it ghelden mit sinen satten wereghelde. Belemet het, he ghilt it mit den haluen dele, dar to behalt ghene sin ue, des it er was.",
       "text_original": {
-        "text": "Swe des andren ue dodet, dat men eten mach, dankes eder Undankes, de mot it ghelden mit sinen satten wereghelde. Belemet het, he ghilt it mit den haluen dele, dar to behalt ghene sin ue, des it er was.",
-        "provenienz": "quelle"
+        "text": "Swe des andren ue dodet, dat men eten mach, dankes eder undankes, de mot it ghelden mit sinen satten wereghelde. Belemet het, he ghilt it mit den haluen dele, dar to behalt ghene sin ue, des it er was.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Undankes,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "undankes,",
+          "beleg_druck": "Druckbild Lübben S. 79"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dele",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 79",
+          "hinweis": "„dele dar to“: Fn. 5: In den andern Hss. noch: unde ane bote; das nach dem folg. §, wo es heißt: unde mit bote, wol nicht fehlen darf."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer eines anderen Vieh tötet, das man essen kann, willentlich oder unwillentlich, der muss es mit seinem festgesetzten Wergeld bezahlen. Lähmt er es, so bezahlt er die Hälfte; dazu behält jener sein Vieh, dem es gehörte.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-48-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer eines anderen Vieh tötet, das man essen kann, willentlich oder unwillentlich, der muss es mit seinem festgesetzten Wergeld bezahlen.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "muss",
+          "handlung": "getötetes essbares Vieh mit gesetztem Wergeld zahlen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe des andren ue dodet, dat men eten mach, dankes eder undankes, de mot it ghelden mit sinen satten wereghelde.",
+          "beleg": "lr-iii-48 § 1",
+          "begriffe": [
+            "begriff:tierwergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-48-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Lähmt er es, so bezahlt er die Hälfte; dazu behält jener sein Vieh, dem es gehörte.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "muss",
+          "handlung": "gelähmtes essbares Vieh mit der Hälfte zahlen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Belemet het, he ghilt it mit den haluen dele, dar to behalt ghene sin ue, des it er was.",
+          "beleg": "lr-iii-48 § 1",
+          "begriffe": [
+            "begriff:tierwergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-48-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. III 48 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "79",
         "zeile": 32,
@@ -82,16 +169,57 @@
       },
       "text_ocr": "Swe auer dankes unde ane not dodet eder lernet in ene uote en ue, dat men nicht eten ne mot, Iis. twel. fehlt in der Hs.; das dazu gehörige Bild ist aber neben gezeichnet. Ergänzt nach dem cod. gloss. Hs. dure. fehlt Hs. In den andern Hss. noch: unde ane böte; das nach dem folg. §., tvo es heisst: unde mit böte, wol nicht fehlen darf. Ii e sal it ghelden mit vullen weregbelde unde mit böte. Belemet het auer in enen oghen, he ghelt it mit den baluen dele.",
       "text_original": {
-        "text": "Swe auer dankes unde ane not dodet eder lernet in ene uote en ue, dat men nicht eten ne mot, Iis. twel. fehlt in der Hs.; das dazu gehörige Bild ist aber neben gezeichnet. Ergänzt nach dem cod. gloss. Hs. dure. fehlt Hs. In den andern Hss. noch: unde ane böte; das nach dem folg. §., tvo es heisst: unde mit böte, wol nicht fehlen darf. Ii e sal it ghelden mit vullen weregbelde unde mit böte. Belemet het auer in enen oghen, he ghelt it mit den baluen dele.",
-        "provenienz": "quelle"
+        "text": "Swe auer dankes unde ane not dodet eder lemet in ene uote en ue, dat men nicht eten ne mot, he sal it ghelden mit vullen wereghelde unde mit bote. Belemet het auer in enen oghen, he ghelt it mit den haluen dele.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "Iis. twel. fehlt in der Hs.; das dazu gehörige Bild ist aber neben gezeichnet. Ergänzt nach dem cod. gloss. Hs. dure. fehlt Hs. In den andern Hss. noch: unde ane böte; das nach dem folg. §., tvo es heisst: unde mit böte, wol nicht fehlen darf. Ii e sal",
-          "lesung": "he sal",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
+          "ocr": "lernet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lemet",
+          "beleg_druck": "Druckbild Lübben S. 79–80"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Iis. twel. fehlt in der Hs.; das dazu gehörige Bild ist aber neben gezeichnet. Ergänzt nach dem cod. gloss. Hs. dure. fehlt Hs. In den andern Hss. noch: unde ane böte; das nach dem folg. §., tvo es heisst: unde mit böte, wol nicht fehlen darf. Ii e",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he",
+          "beleg_druck": "Druckbild Lübben S. 79–80"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "weregbelde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wereghelde",
+          "beleg_druck": "Druckbild Lübben S. 79–80"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote.",
+          "beleg_druck": "Druckbild Lübben S. 79–80"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "baluen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "haluen",
+          "beleg_druck": "Druckbild Lübben S. 79–80"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
           "provenienz": "ki-entwurf"
         }
       ],
@@ -99,14 +227,38 @@
         "text": "Wer aber willentlich und ohne Not ein Vieh, das man nicht essen darf, tötet oder an einem Fuß lähmt, der soll es mit vollem Wergeld und mit Buße bezahlen. Lähmt er es aber an einem Auge, so bezahlt er die Hälfte.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-48-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer aber willentlich und ohne Not ein Vieh, das man nicht essen darf, tötet oder an einem Fuß lähmt, der soll es mit vollem Wergeld und mit Buße bezahlen. Lähmt er es aber an einem Auge, so bezahlt er die Hälfte.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "muss",
+          "handlung": "mutwillig getötetes oder gelähmtes, nicht essbares Vieh mit vollem Wergeld und Buße zahlen, am Auge halb",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe auer dankes unde ane not dodet eder lemet in ene uote en ue, dat men nicht eten ne mot, he sal it ghelden mit vullen wereghelde unde mit bote. Belemet het auer in enen oghen, he ghelt it mit den haluen dele.",
+          "beleg": "lr-iii-48 § 2",
+          "begriffe": [
+            "begriff:tierwergeld",
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-48-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. III 48 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "80",
         "zeile": 3,
@@ -124,15 +276,87 @@
       },
       "text_ocr": "Blift auer en ue dot eder lam uan enes mannes schult unde doch ane sinen willen, unde dot he dar sinen cd to, lie ghelt it ane böte, alse hir uore gheredet is",
       "text_original": {
-        "text": "Blift auer en ue dot eder lam uan enes mannes schult unde doch ane sinen willen, unde dot he dar sinen cd to, lie ghelt it ane böte, alse hir uore gheredet is",
-        "provenienz": "quelle"
+        "text": "Blift auer en ue dot eder lam uan enes mannes schult unde doch ane sinen willen, unde dot he dar sinen ed to, he ghelt it ane bote, alse hir uore gheredet is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "cd",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ed",
+          "beleg_druck": "Druckbild Lübben S. 80"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he",
+          "beleg_druck": "Druckbild Lübben S. 80"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote,",
+          "beleg_druck": "Druckbild Lübben S. 80"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "is",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "is.",
+          "beleg_druck": "Druckbild Lübben S. 80"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gheredet is",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 80",
+          "hinweis": "Fn. 1: Hs. it is"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Bleibt aber ein Vieh durch eines Mannes Schuld, doch ohne seinen Willen, tot oder lahm, und leistet er darauf seinen Eid, so bezahlt er es ohne Buße, wie hier vorher gesagt ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-48-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Bleibt aber ein Vieh durch eines Mannes Schuld, doch ohne seinen Willen, tot oder lahm, und leistet er darauf seinen Eid, so bezahlt er es ohne Buße, wie hier vorher gesagt ist.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "muss",
+          "handlung": "ohne Willen verschuldeten Tod oder Lähmung von Vieh ohne Buße zahlen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Blift auer en ue dot eder lam uan enes mannes schult unde doch ane sinen willen, unde dot he dar sinen ed to, he ghelt it ane bote, alse hir uore gheredet is.",
+          "beleg": "lr-iii-48 § 3",
+          "begriffe": [
+            "begriff:tierwergeld",
+            "begriff:eid",
+            "begriff:fahrlaessigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-48-s4",
@@ -157,15 +381,78 @@
       },
       "text_ocr": "Belemel auer en man enen hunt eder sleyd he ene, dor dat he ene biten wil, eder dar he sin ue upper strafe eder uppen uelde bit, he blift is ane wandel, sweret het Uppen hilighen, dat lie enie anders nicht sturen ne cunde.",
       "text_original": {
-        "text": "Belemel auer en man enen hunt eder sleyd he ene, dor dat he ene biten wil, eder dar he sin ue upper strafe eder uppen uelde bit, he blift is ane wandel, sweret het Uppen hilighen, dat lie enie anders nicht sturen ne cunde.",
-        "provenienz": "quelle"
+        "text": "Belemet auer en man enen hunt eder sleyd he ene, dor dat he ene biten wil, eder dar he sin ue upper strate eder uppen uelde bit, he blift is ane wandel, sweret het uppen hilighen, dat he eme anders nicht sturen ne cunde.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Belemel",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Belemet",
+          "beleg_druck": "Druckbild Lübben S. 80"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "strafe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "strate",
+          "beleg_druck": "Druckbild Lübben S. 80"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Uppen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uppen",
+          "beleg_druck": "Druckbild Lübben S. 80"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he",
+          "beleg_druck": "Druckbild Lübben S. 80"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "enie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme",
+          "beleg_druck": "Druckbild Lübben S. 80"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Lähmt aber ein Mann einen Hund oder erschlägt ihn, weil er ihn beißen will oder weil er sein Vieh auf der Straße oder auf dem Feld beißt, so bleibt er ohne Wandel, wenn er auf die Heiligen schwört, dass er ihn nicht anders abwehren konnte.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-48-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Lähmt aber ein Mann einen Hund oder erschlägt ihn, weil er ihn beißen will oder weil er sein Vieh auf der Straße oder auf dem Feld beißt, so bleibt er ohne Wandel, wenn er auf die Heiligen schwört, dass er ihn nicht anders abwehren konnte.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "für Abwehr eines beißenden Hundes ohne Wandel bleiben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Belemet auer en man enen hunt eder sleyd he ene, dor dat he ene biten wil, eder dar he sin ue upper strate eder uppen uelde bit, he blift is ane wandel, sweret het uppen hilighen, dat he eme anders nicht sturen ne cunde.",
+          "beleg": "lr-iii-48 § 4",
+          "begriffe": [
+            "begriff:notwehr",
+            "begriff:tierschaden",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

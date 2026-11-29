@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-8",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 8,
   "zitierform": "Ldr. II 8",
@@ -17,21 +17,40 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:klage",
+      "begriff:gewette",
+      "begriff:busse-wergeld"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:klaeger",
+      "rolle:beklagter",
+      "rolle:richter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-62",
+      "art": "inhaltlich",
+      "grund": "Verfolgung der Klage",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-8-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 8 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "40",
         "zeile": 4,
@@ -49,15 +68,169 @@
       },
       "text_ocr": "Swe so ungherichte clagbet up enen, de dar nicbt to ]) iegbenwart nis, cumpt he seder uore, unde ne clagbet ghene up ene nicbt, be mot deme ricbtere wedden vnde gbenen boten, oc delt men gbenen der clagbe los. Vuluorderet auer gbene sine clagbe, al untgat he eme mit rechte, be ne lidet dar nine not umme, he ne hebbe ene campliken uoreladet.",
       "text_original": {
-        "text": "Swe so ungherichte clagbet up enen, de dar nicbt to ]) iegbenwart nis, cumpt he seder uore, unde ne clagbet ghene up ene nicbt, be mot deme ricbtere wedden vnde gbenen boten, oc delt men gbenen der clagbe los. Vuluorderet auer gbene sine clagbe, al untgat he eme mit rechte, be ne lidet dar nine not umme, he ne hebbe ene campliken uoreladet.",
-        "provenienz": "quelle"
+        "text": "Swe so ungherichte claghet up enen, de dar nicht to ieghenwart nis, cumpt he seder uore, unde ne claghet ghene up ene nicht, he mot deme richtere wedden vnde ghenen boten, oc delt men ghenen der claghe los. Vuluorderet auer ghene sine claghe, al untgat he eme mit rechte, he ne lidet dar nine not umme, he ne hebbe ene campliken uoreladet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "clagbet up",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "claghet up",
+          "beleg_druck": "Druckbild Lübben S. 40"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nicbt to",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nicht to",
+          "beleg_druck": "Druckbild Lübben S. 40"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "]) iegbenwart",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ieghenwart",
+          "beleg_druck": "Druckbild Lübben S. 40"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "clagbet ghene",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "claghet ghene",
+          "beleg_druck": "Druckbild Lübben S. 40"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nicbt,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nicht,",
+          "beleg_druck": "Druckbild Lübben S. 40"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be mot",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he mot",
+          "beleg_druck": "Druckbild Lübben S. 40"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ricbtere",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "richtere",
+          "beleg_druck": "Druckbild Lübben S. 40"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbenen boten,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghenen boten,",
+          "beleg_druck": "Druckbild Lübben S. 40"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbenen der",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghenen der",
+          "beleg_druck": "Druckbild Lübben S. 40"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "clagbe los.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "claghe los.",
+          "beleg_druck": "Druckbild Lübben S. 40"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbene sine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghene sine",
+          "beleg_druck": "Druckbild Lübben S. 40"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "clagbe,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "claghe,",
+          "beleg_druck": "Druckbild Lübben S. 40"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be ne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he ne",
+          "beleg_druck": "Druckbild Lübben S. 40"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "to",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 40",
+          "hinweis": "„to ieghenwart“: „to“ kursiv, fehlt Hs. (Fn. 1)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer wegen eines Verbrechens gegen jemanden klagt, der nicht anwesend ist, und wenn dieser später erscheint, die Klage aber nicht gegen ihn erhebt, so muss er dem Richter Gewette und jenem Buße zahlen, und man spricht jenen von der Klage frei. Verfolgt er aber seine Klage zu Ende, so leidet er dafür keine Not, auch wenn ihm der andere mit Recht entgeht, es sei denn, er hätte ihn zum Kampf geladen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-8-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer wegen eines Verbrechens gegen jemanden klagt, der nicht anwesend ist, und wenn dieser später erscheint, die Klage aber nicht gegen ihn erhebt, so muss er dem Richter Gewette und jenem Buße zahlen, und man spricht jenen von der Klage frei.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "muss",
+          "handlung": "Gewette und Buße zahlen, wenn er die Klage gegen den Erschienenen nicht erhebt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe so ungherichte claghet up enen, de dar nicht to ieghenwart nis, cumpt he seder uore, unde ne claghet ghene up ene nicht, he mot deme richtere wedden vnde ghenen boten, oc delt men ghenen der claghe los.",
+          "beleg": "lr-ii-8 § 1",
+          "begriffe": [
+            "begriff:klage",
+            "begriff:gewette",
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-8-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Verfolgt er aber seine Klage zu Ende, so leidet er dafür keine Not, auch wenn ihm der andere mit Recht entgeht, es sei denn, er hätte ihn zum Kampf geladen.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "wird",
+          "handlung": "ohne Not bleiben, wenn er die Klage verfolgt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn er ihn zum Kampf geladen hat",
+          "wortlaut": "Vuluorderet auer ghene sine claghe, al untgat he eme mit rechte, he ne lidet dar nine not umme, he ne hebbe ene campliken uoreladet.",
+          "beleg": "lr-ii-8 § 1",
+          "begriffe": [
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

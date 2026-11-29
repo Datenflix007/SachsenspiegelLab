@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-6",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 6,
   "zitierform": "Ldr. III 6",
@@ -17,21 +17,39 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:dienst-lohn",
+      "begriff:fahrende-habe",
+      "begriff:schadensersatz"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:gesinde",
+      "rolle:dienstherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-32",
+      "art": "inhaltlich",
+      "grund": "Dienst und Lohn",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-6-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 6 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "66",
         "zeile": 26,
@@ -49,15 +67,69 @@
       },
       "text_ocr": "Vordobelet en knecht sines herren god eder uoreoft eder uorsat het, de herre mach it wol weder uorderen mit rechte, erste he sie dar to the, alse recht is,",
       "text_original": {
-        "text": "Vordobelet en knecht sines herren god eder uoreoft eder uorsat het, de herre mach it wol weder uorderen mit rechte, erste he sie dar to the, alse recht is,",
-        "provenienz": "quelle"
+        "text": "Vordobelet en knecht sines herren göd eder uorcoft eder uorsat het, de herre mach it wol weder uorderen mit rechte, erste he sic dar to the, alse recht is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "god",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göd",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uoreoft",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uorcoft",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "is,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "is.",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Verspielt ein Knecht das Gut seines Herrn oder verkauft oder verpfändet er es, so kann der Herr es mit Recht zurückfordern, sofern er sein Recht daran nachweist, wie es Recht ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-6-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Verspielt ein Knecht das Gut seines Herrn oder verkauft oder verpfändet er es, so kann der Herr es mit Recht zurückfordern, sofern er sein Recht daran nachweist, wie es Recht ist.",
+          "adressat": "rolle:dienstherr",
+          "modalitaet": "darf",
+          "handlung": "vom Knecht verspieltes, verkauftes oder versetztes Gut zurückfordern",
+          "objekt": null,
+          "objekt_rolle": "rolle:gesinde",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vordobelet en knecht sines herren göd eder uorcoft eder uorsat het, de herre mach it wol weder uorderen mit rechte, erste he sic dar to the, alse recht is.",
+          "beleg": "lr-iii-6 § 1",
+          "begriffe": [
+            "begriff:dienst-lohn",
+            "begriff:fahrende-habe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-6-s2",
@@ -82,22 +154,97 @@
       },
       "text_ocr": "Vordobelet he auer sines sulues god, eder uorsat het eder uoreoft het, eder to welcher wis he des loset, de herre ne mach dar nicht up uorderen, mer he nis it eine nicht plichtich to geldende, al hebbe he eme sin uorles besät: also nis men eme io nicht plichtich to antwordene.",
       "text_original": {
-        "text": "Vordobelet he auer sines sulues god, eder uorsat het eder uoreoft het, eder to welcher wis he des loset, de herre ne mach dar nicht up uorderen, mer he nis it eine nicht plichtich to geldende, al hebbe he eme sin uorles besät: also nis men eme io nicht plichtich to antwordene.",
-        "provenienz": "quelle"
+        "text": "Vordobelet he auer sines sulues göd, eder uorsat het eder uorcoft het, eder to welcker wis he des loset, de herre ne mach dar nicht up uorderen, mer he nis it eme nicht plichtich to geldende, al hebbe he eme sin uorles besat; also nis men eme io nicht plichtich to antwordene.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "god,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göd,",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uoreoft",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uorcoft",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "welcher",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "welcker",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "besät:",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "besat;",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "herre ne mach",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 66",
+          "hinweis": "Fn. 5: Hs. ne mach ne mot"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Verspielt er aber sein eigenes Gut oder verpfändet oder verkauft er es oder verliert es auf welche Weise auch immer, so kann der Herr nichts darauf fordern; er ist aber auch nicht verpflichtet, es ihm zu ersetzen, selbst wenn er ihm seinen Verlust zugesagt hat; ebenso wenig muss man ihm dafür antworten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-6-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Verspielt er aber sein eigenes Gut oder verpfändet oder verkauft er es oder verliert es auf welche Weise auch immer, so kann der Herr nichts darauf fordern; er ist aber auch nicht verpflichtet, es ihm zu ersetzen, selbst wenn er ihm seinen Verlust zugesagt hat; ebenso wenig muss man ihm dafür antworten.",
+          "adressat": "rolle:dienstherr",
+          "modalitaet": "darf_nicht",
+          "handlung": "vom Knecht verspieltes eigenes Gut fordern, muss es aber auch nicht ersetzen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vordobelet he auer sines sulues göd, eder uorsat het eder uorcoft het, eder to welcker wis he des loset, de herre ne mach dar nicht up uorderen, mer he nis it eme nicht plichtich to geldende, al hebbe he eme sin uorles besat; also nis men eme io nicht plichtich to antwordene.",
+          "beleg": "lr-iii-6 § 2",
+          "begriffe": [
+            "begriff:dienst-lohn",
+            "begriff:fahrende-habe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-6-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. III 6 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXXI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "66",
         "zeile": 34,
@@ -115,15 +262,79 @@
       },
       "text_ocr": "Wirt auer eme sin pert eder ander sin göd duflike eder roflike gbenomen in des herren deneste ane des Unechtes schult, dat niot de herre ghelden; dar uore mot men oc den herren antworden I, ofte he dar up claghet.",
       "text_original": {
-        "text": "Wirt auer eme sin pert eder ander sin göd duflike eder roflike gbenomen in des herren deneste ane des Unechtes schult, dat niot de herre ghelden; dar uore mot men oc den herren antworden I, ofte he dar up claghet.",
-        "provenienz": "quelle"
+        "text": "Wirt auer eme sin pert eder ander sin göd duflike eder roflike ghenomen in des herren deneste ane des knechtes schult, dat mot de herre ghelden; dar uore mot men oc den herren antworden, ofte he dar up claghet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbenomen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghenomen",
+          "beleg_druck": "Druckbild Lübben S. 66–67"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Unechtes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "knechtes",
+          "beleg_druck": "Druckbild Lübben S. 66–67"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "niot",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mot",
+          "beleg_druck": "Druckbild Lübben S. 66–67"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "antworden I,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "antworden,",
+          "beleg_druck": "Druckbild Lübben S. 66–67"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wird ihm aber sein Pferd oder anderes Gut im Dienst des Herrn ohne Schuld des Knechts diebisch oder räuberisch genommen, so muss der Herr es ersetzen; dafür muss man dann auch dem Herrn antworten, wenn er darauf klagt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-6-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wird ihm aber sein Pferd oder anderes Gut im Dienst des Herrn ohne Schuld des Knechts diebisch oder räuberisch genommen, so muss der Herr es ersetzen; dafür muss man dann auch dem Herrn antworten, wenn er darauf klagt.",
+          "adressat": "rolle:dienstherr",
+          "modalitaet": "muss",
+          "handlung": "dem Knecht im Dienst schuldlos Gestohlenes oder Geraubtes ersetzen",
+          "objekt": null,
+          "objekt_rolle": "rolle:gesinde",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wirt auer eme sin pert eder ander sin göd duflike eder roflike ghenomen in des herren deneste ane des knechtes schult, dat mot de herre ghelden; dar uore mot men oc den herren antworden, ofte he dar up claghet.",
+          "beleg": "lr-iii-6 § 3",
+          "begriffe": [
+            "begriff:dienst-lohn",
+            "begriff:schadensersatz",
+            "begriff:diebstahl",
+            "begriff:raub"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

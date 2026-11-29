@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-40",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 40,
   "zitierform": "Ldr. II 40",
@@ -17,21 +17,47 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:tierschaden",
+      "begriff:schadensersatz",
+      "begriff:busse-wergeld",
+      "begriff:pfaendung"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:tierhalter",
+      "rolle:gesinde",
+      "rolle:geschaedigter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-38",
+      "art": "inhaltlich",
+      "grund": "Fahrlässiger Schaden",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-ii-62",
+      "art": "inhaltlich",
+      "grund": "Gefährliche Tiere",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-40-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 40 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "III",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "53",
         "zeile": 17,
@@ -49,22 +75,57 @@
       },
       "text_ocr": "Swes hunt, her eder osse, eder wellekerhande ue dat si, enen man dodet eder belemet eder en ue, sin herre sal den schaden na rechten weregelde eder na sinen werde beteren, ofte het weder in sine were nimpt, na des dat het ireschet.",
       "text_original": {
-        "text": "Swes hunt, her eder osse, eder wellekerhande ue dat si, enen man dodet eder belemet eder en ue, sin herre sal den schaden na rechten weregelde eder na sinen werde beteren, ofte het weder in sine were nimpt, na des dat het ireschet.",
-        "provenienz": "quelle"
+        "text": "Swes hunt, ber eder osse, eder wellekerhande ue dat si, enen man dodet eder belemet eder en ue, sin herre sal den schaden na rechten weregelde eder na sinen werde beteren, ofte het weder in sine were nimpt, na des dat het ireschet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "her eder",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ber eder",
+          "beleg_druck": "Druckbild Lübben S. 53"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Tötet oder verletzt jemandes Hund, Eber, Ochse oder Vieh welcher Art auch immer einen Menschen oder ein Tier, so soll sein Herr den Schaden nach rechtem Wergeld oder nach dem Wert ersetzen, wenn er es wieder in seine Gewere nimmt, nachdem er davon erfahren hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-40-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Tötet oder verletzt jemandes Hund, Eber, Ochse oder Vieh welcher Art auch immer einen Menschen oder ein Tier, so soll sein Herr den Schaden nach rechtem Wergeld oder nach dem Wert ersetzen, wenn er es wieder in seine Gewere nimmt, nachdem er davon erfahren hat.",
+          "adressat": "rolle:tierhalter",
+          "modalitaet": "muss",
+          "handlung": "Schaden durch sein Tier nach Wergeld oder Wert ersetzen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er es wieder in seine Gewere nimmt",
+          "ausnahme": null,
+          "wortlaut": "Swes hunt, ber eder osse, eder wellekerhande ue dat si, enen man dodet eder belemet eder en ue, sin herre sal den schaden na rechten weregelde eder na sinen werde beteren, ofte het weder in sine were nimpt, na des dat het ireschet.",
+          "beleg": "lr-ii-40 § 1",
+          "begriffe": [
+            "begriff:tierschaden",
+            "begriff:schadensersatz",
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-40-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. II 40 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "IIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "53",
         "zeile": 21,
@@ -82,24 +143,52 @@
       },
       "text_ocr": "Sleyt auer het ut unde ne houet £.2. it noch ne huset it noch ne ettet noch ne drenct it, so is he unschuldich des scaden, so underwindes sie uor sinen scaden ghene, ofte he wille.",
       "text_original": {
-        "text": "Sleyt auer het ut unde ne houet £.2. it noch ne huset it noch ne ettet noch ne drenct it, so is he unschuldich des scaden, so underwindes sie uor sinen scaden ghene, ofte he wille.",
-        "provenienz": "quelle"
+        "text": "Sleyt auer het ut unde ne houet it noch ne huset it noch ne ettet noch ne drenct it, so is he unschuldich des scaden, so underwindes sic uor sinen scaden ghene, ofte he wille.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "houet £.2. it",
-          "lesung": "houet it",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "£.2. it",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "it",
+          "beleg_druck": "Druckbild Lübben S. 53"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 53"
         }
       ],
       "uebersetzung_frei": {
         "text": "Treibt er es aber aus und behält es nicht, beherbergt es nicht, füttert und tränkt es nicht, so ist er am Schaden unschuldig; dann mag der Geschädigte sich des Tieres für seinen Schaden bemächtigen, wenn er will.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-40-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Treibt er es aber aus und behält es nicht, beherbergt es nicht, füttert und tränkt es nicht, so ist er am Schaden unschuldig; dann mag der Geschädigte sich des Tieres für seinen Schaden bemächtigen, wenn er will.",
+          "adressat": "rolle:tierhalter",
+          "modalitaet": "wird",
+          "handlung": "unschuldig, wenn er das Tier austreibt und nicht hält, füttert oder tränkt",
+          "objekt": null,
+          "objekt_rolle": "rolle:geschaedigter",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sleyt auer het ut unde ne houet it noch ne huset it noch ne ettet noch ne drenct it, so is he unschuldich des scaden, so underwindes sic uor sinen scaden ghene, ofte he wille.",
+          "beleg": "lr-ii-40 § 2",
+          "begriffe": [
+            "begriff:tierschaden"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-40-s3",
@@ -125,21 +214,46 @@
       "text_ocr": "Nin ue uerboret nin wedde den richtere an siner dat.",
       "text_original": {
         "text": "Nin ue uerboret nin wedde den richtere an siner dat.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Kein Tier verwirkt dem Richter durch seine Tat ein Gewette.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-40-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Kein Tier verwirkt dem Richter durch seine Tat ein Gewette.",
+          "adressat": "rolle:richter",
+          "modalitaet": "darf_nicht",
+          "handlung": "Gewette für die Tat eines Tieres nehmen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Nin ue uerboret nin wedde den richtere an siner dat.",
+          "beleg": "lr-ii-40 § 3",
+          "begriffe": [
+            "begriff:tierschaden",
+            "begriff:gewette"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-40-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Ldr. II 40 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "V",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "53",
         "zeile": 25,
@@ -158,22 +272,75 @@
       },
       "text_ocr": "Sweliken scaden auer ienes mannes perde dot eder ue in sines knechtes eder ghesinnes hode, dar sal de uore antworden, in des hode it was. Wirt auer de afrennich, vnde werdet des mannes perde eder ossen unde waghen bestedighet in der hanthaften dat unde magh men dat tughen, de man mot beteren, des dat ue unde waghen is, ofte het nicht untreden ne can also uerre alse sin waghen nnde perde eder ander sin ue werd is, dat dar up ghehalden is, eder he mot des unberen; so behalt it ghene uor sinen scaden.",
       "text_original": {
-        "text": "Sweliken scaden auer ienes mannes perde dot eder ue in sines knechtes eder ghesinnes hode, dar sal de uore antworden, in des hode it was. Wirt auer de afrennich, vnde werdet des mannes perde eder ossen unde waghen bestedighet in der hanthaften dat unde magh men dat tughen, de man mot beteren, des dat ue unde waghen is, ofte het nicht untreden ne can also uerre alse sin waghen nnde perde eder ander sin ue werd is, dat dar up ghehalden is, eder he mot des unberen; so behalt it ghene uor sinen scaden.",
-        "provenienz": "quelle"
+        "text": "Sweliken scaden auer ienes mannes perde dot eder ue in sines knechtes eder ghesinnes hode, dar sal de uore antworden, in des hode it was. Wirt auer de afrennich, vnde werdet des mannes perde eder ossen unde waghen bestedighet in der hanthaften dat unde magh men dat tughen, de man mot beteren, des dat ue unde waghen is, ofte het nicht untreden ne can also uerre alse sin waghen unde perde eder ander sin ue werd is, dat dar up ghehalden is, eder he mot des unberen; so behalt it ghene uor sinen scaden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nnde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 53"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Welchen Schaden aber jemandes Pferde oder Vieh unter der Hut seines Knechtes oder Gesindes anrichten, dafür soll der haften, in dessen Hut es war. Läuft dieser aber davon, und werden die Pferde oder Ochsen und der Wagen des Mannes bei handhafter Tat festgehalten und kann man das bezeugen, so muss der Mann, dem Vieh und Wagen gehören, den Schaden ersetzen, wenn er sich nicht davon reinigen kann, bis zur Höhe des Wertes von Wagen und Pferden oder des anderen festgehaltenen Viehs, oder er muss darauf verzichten; dann behält es der Geschädigte für seinen Schaden.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-40-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Welchen Schaden aber jemandes Pferde oder Vieh unter der Hut seines Knechtes oder Gesindes anrichten, dafür soll der haften, in dessen Hut es war.",
+          "adressat": "rolle:gesinde",
+          "modalitaet": "muss",
+          "handlung": "für Schaden durch Vieh unter seiner Hut haften",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sweliken scaden auer ienes mannes perde dot eder ue in sines knechtes eder ghesinnes hode, dar sal de uore antworden, in des hode it was.",
+          "beleg": "lr-ii-40 § 4",
+          "begriffe": [
+            "begriff:tierschaden",
+            "begriff:schadensersatz"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-40-s4-r2",
+          "typ": "Rechtssatz",
+          "satz": "Läuft dieser aber davon, und werden die Pferde oder Ochsen und der Wagen des Mannes bei handhafter Tat festgehalten und kann man das bezeugen, so muss der Mann, dem Vieh und Wagen gehören, den Schaden ersetzen, wenn er sich nicht davon reinigen kann, bis zur Höhe des Wertes von Wagen und Pferden oder des anderen festgehaltenen Viehs, oder er muss darauf verzichten; dann behält es der Geschädigte für seinen Schaden.",
+          "adressat": "rolle:tierhalter",
+          "modalitaet": "muss",
+          "handlung": "bei Flucht des Hüters bis zum Wert des festgehaltenen Viehs und Wagens haften",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wirt auer de afrennich, vnde werdet des mannes perde eder ossen unde waghen bestedighet in der hanthaften dat unde magh men dat tughen, de man mot beteren, des dat ue unde waghen is, ofte het nicht untreden ne can also uerre alse sin waghen unde perde eder ander sin ue werd is, dat dar up ghehalden is, eder he mot des unberen; so behalt it ghene uor sinen scaden.",
+          "beleg": "lr-ii-40 § 4",
+          "begriffe": [
+            "begriff:tierschaden",
+            "begriff:schadensersatz"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-40-s5",
       "typ": "Paragraph",
       "nr": 5,
       "zitierform": "Ldr. II 40 § 5",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "53",
         "zeile": 34,
@@ -192,14 +359,35 @@
       "text_ocr": "Vrettet auer en man siner bure corn eder ander ir sad mit swinen eder mit gensen, de men nicht panden ne mach, hizzet men se dan mit hunden, bitet se de hunde dot eder wundet se se, men blift des ane wandel.",
       "text_original": {
         "text": "Vrettet auer en man siner bure corn eder ander ir sad mit swinen eder mit gensen, de men nicht panden ne mach, hizzet men se dan mit hunden, bitet se de hunde dot eder wundet se se, men blift des ane wandel.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Fressen aber Schweine oder Gänse, die man nicht pfänden kann, das Korn oder andere Saat der Nachbarn ab und hetzt man sie dann mit Hunden, und beißen die Hunde sie tot oder verwunden sie, so bleibt man ohne Wandel.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-40-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Fressen aber Schweine oder Gänse, die man nicht pfänden kann, das Korn oder andere Saat der Nachbarn ab und hetzt man sie dann mit Hunden, und beißen die Hunde sie tot oder verwunden sie, so bleibt man ohne Wandel.",
+          "adressat": "rolle:geschaedigter",
+          "modalitaet": "darf",
+          "handlung": "nicht pfändbare Schweine und Gänse mit Hunden hetzen, ohne Wandel zu schulden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vrettet auer en man siner bure corn eder ander ir sad mit swinen eder mit gensen, de men nicht panden ne mach, hizzet men se dan mit hunden, bitet se de hunde dot eder wundet se se, men blift des ane wandel.",
+          "beleg": "lr-ii-40 § 5",
+          "begriffe": [
+            "begriff:tierschaden",
+            "begriff:pfaendung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

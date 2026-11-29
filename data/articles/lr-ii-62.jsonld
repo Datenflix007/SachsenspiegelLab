@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-62",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 62,
   "zitierform": "Ldr. II 62",
@@ -17,21 +17,40 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:tierschaden",
+      "begriff:schadensersatz",
+      "begriff:notwehr",
+      "begriff:jagd"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:tierhalter",
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-40",
+      "art": "inhaltlich",
+      "grund": "Tierhalterhaftung",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-62-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 62 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "61",
         "zeile": 12,
@@ -49,22 +68,81 @@
       },
       "text_ocr": "Swe halt enen glumenden himt eder tarnen wulf eder hert eder beren, apen, wat de to scaden dot, dat sal he gelden; wil he ere utenen na den scaden, dar mede nis he nicht uuschuldich, ofte men dat tughen mach de man sulf derde, dat he se gbehalden hebbe bet an de tid, dat se den scaden deden.",
       "text_original": {
-        "text": "Swe halt enen glumenden himt eder tarnen wulf eder hert eder beren, apen, wat de to scaden dot, dat sal he gelden; wil he ere utenen na den scaden, dar mede nis he nicht uuschuldich, ofte men dat tughen mach de man sulf derde, dat he se gbehalden hebbe bet an de tid, dat se den scaden deden.",
-        "provenienz": "quelle"
+        "text": "Swe halt enen glumenden hunt eder tamen wulf eder hert eder beren, apen, wat de to scaden dot, dat sal he gelden; wil he ere utenen na den scaden, dar mede nis he nicht unschuldich, ofte men dat tughen mach de man sulf derde, dat he se ghehalden hebbe bet an de tid, dat se den scaden deden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "himt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hunt",
+          "beleg_druck": "Druckbild Lübben S. 61"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tarnen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tamen",
+          "beleg_druck": "Druckbild Lübben S. 61"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uuschuldich,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unschuldich,",
+          "beleg_druck": "Druckbild Lübben S. 61"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbehalden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghehalden",
+          "beleg_druck": "Druckbild Lübben S. 61"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer einen bissigen Hund oder einen zahmen Wolf oder Hirsch oder Bären oder Affen hält, der muss ersetzen, was sie an Schaden anrichten. Will er sich ihrer nach dem Schaden entledigen, so ist er damit nicht unschuldig, wenn man selbdritt bezeugen kann, dass er sie bis zu der Zeit gehalten hat, als sie den Schaden anrichteten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-62-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer einen bissigen Hund oder einen zahmen Wolf oder Hirsch oder Bären oder Affen hält, der muss ersetzen, was sie an Schaden anrichten. Will er sich ihrer nach dem Schaden entledigen, so ist er damit nicht unschuldig, wenn man selbdritt bezeugen kann, dass er sie bis zu der Zeit gehalten hat, als sie den Schaden anrichteten.",
+          "adressat": "rolle:tierhalter",
+          "modalitaet": "muss",
+          "handlung": "Schaden bissiger Hunde oder gehaltener Wildtiere ersetzen, auch wenn er sie danach weggibt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe halt enen glumenden hunt eder tamen wulf eder hert eder beren, apen, wat de to scaden dot, dat sal he gelden; wil he ere utenen na den scaden, dar mede nis he nicht unschuldich, ofte men dat tughen mach de man sulf derde, dat he se ghehalden hebbe bet an de tid, dat se den scaden deden.",
+          "beleg": "lr-ii-62 § 1",
+          "begriffe": [
+            "begriff:tierschaden",
+            "begriff:schadensersatz",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-62-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. II 62 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "61",
         "zeile": 17,
@@ -83,21 +161,47 @@
       "text_ocr": "Sleyt en man enen hunt dot eder ber eder en ander der, under des it eme scaden wil, he blift es ane wandel, ofte het gheweret uppen hilghen, dat he notwere dede.",
       "text_original": {
         "text": "Sleyt en man enen hunt dot eder ber eder en ander der, under des it eme scaden wil, he blift es ane wandel, ofte het gheweret uppen hilghen, dat he notwere dede.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Erschlägt ein Mann einen Hund, Eber oder ein anderes Tier, während es ihm schaden will, so bleibt er ohne Wandel, wenn er auf die Heiligen schwört, dass er in Notwehr handelte.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-62-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Erschlägt ein Mann einen Hund, Eber oder ein anderes Tier, während es ihm schaden will, so bleibt er ohne Wandel, wenn er auf die Heiligen schwört, dass er in Notwehr handelte.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "für die Tötung eines angreifenden Tieres ohne Wandel bleiben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er Notwehr beschwört",
+          "ausnahme": null,
+          "wortlaut": "Sleyt en man enen hunt dot eder ber eder en ander der, under des it eme scaden wil, he blift es ane wandel, ofte het gheweret uppen hilghen, dat he notwere dede.",
+          "beleg": "lr-ii-62 § 2",
+          "begriffe": [
+            "begriff:tierschaden",
+            "begriff:notwehr",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-62-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. II 62 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "61",
         "zeile": 20,
@@ -116,14 +220,34 @@
       "text_ocr": "Swe wilde der heghen wil buten banuorsten, de sal se an sinen bewrochten weren hebben.",
       "text_original": {
         "text": "Swe wilde der heghen wil buten banuorsten, de sal se an sinen bewrochten weren hebben.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Wer wilde Tiere außerhalb der Bannforste hegen will, soll sie in seiner eingezäunten Gewere halten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-62-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer wilde Tiere außerhalb der Bannforste hegen will, soll sie in seiner eingezäunten Gewere halten.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "wilde Tiere außerhalb der Bannforste in umzäunter Gewere halten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe wilde der heghen wil buten banuorsten, de sal se an sinen bewrochten weren hebben.",
+          "beleg": "lr-ii-62 § 3",
+          "begriffe": [
+            "begriff:jagd"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

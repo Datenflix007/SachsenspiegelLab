@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-3",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 3,
   "zitierform": "Ldr. II 3",
@@ -17,14 +17,36 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:ladung",
+      "begriff:eigen",
+      "begriff:lehen",
+      "begriff:zweikampf"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:beklagter",
+      "rolle:schoeffenbarfreier",
+      "rolle:dienstmann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-67",
+      "art": "inhaltlich",
+      "grund": "Ladung",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-63",
+      "art": "inhaltlich",
+      "grund": "Kampf",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-3-s1",
@@ -50,14 +72,37 @@
       "text_ocr": "Beclaghet men enen man in siner ieghenwarde vm eghen eder vmme len, dat he in rechten weren heuet, men sal eme deghedinghen to den nesten dinghe, ofte he sprekt: mi nis hir umme her nicht ghedeghedinghet; to der anderen claghe bidde he des dinghes; dat sal men eme gheuen, sint sal he antworden.",
       "text_original": {
         "text": "Beclaghet men enen man in siner ieghenwarde vm eghen eder vmme len, dat he in rechten weren heuet, men sal eme deghedinghen to den nesten dinghe, ofte he sprekt: mi nis hir umme her nicht ghedeghedinghet; to der anderen claghe bidde he des dinghes; dat sal men eme gheuen, sint sal he antworden.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Verklagt man einen Mann in seiner Anwesenheit um Eigen oder Lehen, das er in rechter Gewere hat, so soll man ihm einen Termin zum nächsten Ding setzen, wenn er sagt: „Hierfür bin ich nicht hierher geladen worden.“ Bei der zweiten Klage bitte er um den Termin; den soll man ihm gewähren, danach soll er antworten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-3-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Verklagt man einen Mann in seiner Anwesenheit um Eigen oder Lehen, das er in rechter Gewere hat, so soll man ihm einen Termin zum nächsten Ding setzen, wenn er sagt: „Hierfür bin ich nicht hierher geladen worden.“ Bei der zweiten Klage bitte er um den Termin; den soll man ihm gewähren, danach soll er antworten.",
+          "adressat": "rolle:beklagter",
+          "modalitaet": "darf",
+          "handlung": "bei Klage um Eigen oder Lehen Aufschub bis zum nächsten Ding verlangen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er nicht dafür geladen war",
+          "ausnahme": null,
+          "wortlaut": "Beclaghet men enen man in siner ieghenwarde vm eghen eder vmme len, dat he in rechten weren heuet, men sal eme deghedinghen to den nesten dinghe, ofte he sprekt: mi nis hir umme her nicht ghedeghedinghet; to der anderen claghe bidde he des dinghes; dat sal men eme gheuen, sint sal he antworden.",
+          "beleg": "lr-ii-3 § 1",
+          "begriffe": [
+            "begriff:ladung",
+            "begriff:eigen",
+            "begriff:lehen",
+            "begriff:gewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-3-s2",
@@ -82,15 +127,81 @@
       },
       "text_ocr": "Grot men enen man to campe, de unghewarnet dar comen is vnde eme vmme de sake dar nicht ghedeghedinghet nis, he sal dach hebben na siner bort, ofte hes biddet, dat he sie dar to warne, wenne de camp ghelouet is und er nicht. De vri schepenbare man ouer ses weken, de denestman ouer verteynacht unde andere vrie lüde.",
       "text_original": {
-        "text": "Grot men enen man to campe, de unghewarnet dar comen is vnde eme vmme de sake dar nicht ghedeghedinghet nis, he sal dach hebben na siner bort, ofte hes biddet, dat he sie dar to warne, wenne de camp ghelouet is und er nicht. De vri schepenbare man ouer ses weken, de denestman ouer verteynacht unde andere vrie lüde.",
-        "provenienz": "quelle"
+        "text": "Grot men enen man to campe, de unghewarnet dar comen is vnde eme vmme de sake dar nicht ghedeghedinghet nis, he sal dach hebben na siner bort, ofte hes biddet, dat he sic dar to warne, wenne de camp ghelouet is und er nicht. De vri schepenbare man ouer ses weken, de denestman ouer verteynacht unde andere vrie lüde.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 38"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "schepenbare man",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 38",
+          "hinweis": "Fn. 5: Hs. schepene; cod. gloss.: de scepenbare vrie"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Fordert man einen Mann zum Kampf, der unvorbereitet gekommen ist und dem für diese Sache dort kein Termin gesetzt war, so soll er, wenn er darum bittet, eine Frist nach seinem Stand erhalten, um sich darauf vorzubereiten – erst wenn der Kampf gelobt ist, nicht vorher: der freie schöffenbare Mann sechs Wochen, der Dienstmann vierzehn Nächte, ebenso andere freie Leute.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-3-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wird ein freier schöffenbarer Mann unvorbereitet zum Kampf gefordert, erhält er auf Bitte sechs Wochen Frist, nachdem der Kampf gelobt ist.",
+          "adressat": "rolle:schoeffenbarfreier",
+          "modalitaet": "darf",
+          "handlung": "sechs Wochen Frist zur Vorbereitung auf den Kampf verlangen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Grot men enen man to campe, de unghewarnet dar comen is vnde eme vmme de sake dar nicht ghedeghedinghet nis, he sal dach hebben na siner bort, ofte hes biddet, dat he sic dar to warne, wenne de camp ghelouet is und er nicht. De vri schepenbare man ouer ses weken",
+          "beleg": "lr-ii-3 § 2",
+          "begriffe": [
+            "begriff:zweikampf",
+            "begriff:ladung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-3-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Dienstmann und andere freie Leute erhalten vierzehn Nächte Frist zum Kampf.",
+          "adressat": "rolle:dienstmann",
+          "modalitaet": "darf",
+          "handlung": "vierzehn Nächte Frist zur Vorbereitung auf den Kampf verlangen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "de denestman ouer verteynacht unde andere vrie lüde",
+          "beleg": "lr-ii-3 § 2",
+          "begriffe": [
+            "begriff:zweikampf",
+            "begriff:ladung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-3-s3",
@@ -116,14 +227,44 @@
       "text_ocr": "Vmme alle andere sake, dar men den man vmme schuldeghet, sal he antworden to hant, eder beseken eder bekennen.",
       "text_original": {
         "text": "Vmme alle andere sake, dar men den man vmme schuldeghet, sal he antworden to hant, eder beseken eder bekennen.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "antworden",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 38",
+          "hinweis": "„t“ kursiv; Fn. 6: Hs. anworden"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "In allen anderen Sachen, deretwegen man den Mann beschuldigt, soll er sofort antworten, indem er leugnet oder bekennt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-3-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "In allen anderen Sachen, deretwegen man den Mann beschuldigt, soll er sofort antworten, indem er leugnet oder bekennt.",
+          "adressat": "rolle:beklagter",
+          "modalitaet": "muss",
+          "handlung": "in allen anderen Sachen sofort antworten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vmme alle andere sake, dar men den man vmme schuldeghet, sal he antworden to hant, eder beseken eder bekennen.",
+          "beleg": "lr-ii-3 § 3",
+          "begriffe": [
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

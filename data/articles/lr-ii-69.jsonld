@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-69",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 69,
   "zitierform": "Ldr. II 69",
@@ -17,21 +17,40 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:friedensbruch",
+      "begriff:totschlag",
+      "begriff:zeugenbeweis",
+      "begriff:handhafte-tat"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:person",
+      "rolle:taeter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-14",
+      "art": "inhaltlich",
+      "grund": "Notwehr",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-69-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 69 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "IX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "63",
         "zeile": 22,
@@ -49,15 +68,46 @@
       },
       "text_ocr": "Swe dodet eder wundet enen uredebrekere, he bli.t des ane wandel, ofte het sulf seuede tughen mach, dat he ene wundede in der vlucht eder in der dat, dar he den urede breke.",
       "text_original": {
-        "text": "Swe dodet eder wundet enen uredebrekere, he bli.t des ane wandel, ofte het sulf seuede tughen mach, dat he ene wundede in der vlucht eder in der dat, dar he den urede breke.",
-        "provenienz": "quelle"
+        "text": "Swe dodet eder wundet enen uredebrekere, he blift des ane wandel, ofte het sulf seuede tughen mach, dat he ene wundede in der vlucht eder in der dat, dar he den urede breke.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bli.t",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "blift",
+          "beleg_druck": "Druckbild Lübben S. 63"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer einen Friedensbrecher tötet oder verwundet, bleibt ohne Wandel, wenn er selbsiebt bezeugen kann, dass er ihn auf der Flucht oder bei der Tat verwundete, als er den Frieden brach.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-69-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer einen Friedensbrecher tötet oder verwundet, bleibt ohne Wandel, wenn er selbsiebt bezeugen kann, dass er ihn auf der Flucht oder bei der Tat verwundete, als er den Frieden brach.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "für Tötung oder Verwundung eines Friedensbrechers ohne Wandel bleiben",
+          "objekt": null,
+          "objekt_rolle": "rolle:taeter",
+          "bedingung": "wenn er selbsiebt bezeugt, dass es auf der Flucht oder bei der Tat geschah",
+          "ausnahme": null,
+          "wortlaut": "Swe dodet eder wundet enen uredebrekere, he blift des ane wandel, ofte het sulf seuede tughen mach, dat he ene wundede in der vlucht eder in der dat, dar he den urede breke.",
+          "beleg": "lr-ii-69 § 1",
+          "begriffe": [
+            "begriff:friedensbruch",
+            "begriff:totschlag",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

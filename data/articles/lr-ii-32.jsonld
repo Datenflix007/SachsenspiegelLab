@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-32",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 32,
   "zitierform": "Ldr. II 32",
@@ -17,14 +17,33 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:dienst-lohn",
+      "begriff:buergschaft"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:dienstherr",
+      "rolle:gesinde"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-33",
+      "art": "inhaltlich",
+      "grund": "Dienstende",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-ii-34",
+      "art": "inhaltlich",
+      "grund": "Gewalt gegen Knechte",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-32-s1",
@@ -49,22 +68,64 @@
       },
       "text_ocr": "Niman nis oc plichtich uor sinen knecht to antwordene uorbat mer alse sin Ion wäret, he ne werde sin borghe.",
       "text_original": {
-        "text": "Niman nis oc plichtich uor sinen knecht to antwordene uorbat mer alse sin Ion wäret, he ne werde sin borghe.",
-        "provenienz": "quelle"
+        "text": "Niman nis oc plichtich uor sinen knecht to antwordene uorbat mer alse sin lon waret, he ne werde sin borghe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Ion",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lon",
+          "beleg_druck": "Druckbild Lübben S. 53"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wäret,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "waret,",
+          "beleg_druck": "Druckbild Lübben S. 53"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Niemand ist verpflichtet, für seinen Knecht weiter zu haften, als dessen Lohn reicht, es sei denn, er ist sein Bürge geworden.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-32-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Niemand ist verpflichtet, für seinen Knecht weiter zu haften, als dessen Lohn reicht, es sei denn, er ist sein Bürge geworden.",
+          "adressat": "rolle:dienstherr",
+          "modalitaet": "darf_nicht",
+          "handlung": "für seinen Knecht weiter haftbar gemacht werden, als der Lohn reicht",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn er sein Bürge geworden ist",
+          "wortlaut": "Niman nis oc plichtich uor sinen knecht to antwordene uorbat mer alse sin lon waret, he ne werde sin borghe.",
+          "beleg": "lr-ii-32 § 1",
+          "begriffe": [
+            "begriff:dienst-lohn",
+            "begriff:buergschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-32-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. II 32 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "I",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "53",
         "zeile": 8,
@@ -82,15 +143,44 @@
       },
       "text_ocr": "Vordrift auer de herre den knecht, he sal eme vul Ion gheuen.",
       "text_original": {
-        "text": "Vordrift auer de herre den knecht, he sal eme vul Ion gheuen.",
-        "provenienz": "quelle"
+        "text": "Vordrift auer de herre den knecht, he sal eme vul lon gheuen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Ion",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lon",
+          "beleg_druck": "Druckbild Lübben S. 53"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Vertreibt aber der Herr den Knecht, so soll er ihm vollen Lohn geben.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-32-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Vertreibt aber der Herr den Knecht, so soll er ihm vollen Lohn geben.",
+          "adressat": "rolle:dienstherr",
+          "modalitaet": "muss",
+          "handlung": "dem vertriebenen Knecht vollen Lohn geben",
+          "objekt": null,
+          "objekt_rolle": "rolle:gesinde",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vordrift auer de herre den knecht, he sal eme vul lon gheuen.",
+          "beleg": "lr-ii-32 § 2",
+          "begriffe": [
+            "begriff:dienst-lohn"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-32-s3",
@@ -116,14 +206,34 @@
       "text_ocr": "Vntgat de knecht den herren uan motwillen, he sal den herren also uele gheuen, als eme de herre ghelouet hadde; unde wat eme uorgulden is, dat sal he twigulde weder gheuen.",
       "text_original": {
         "text": "Vntgat de knecht den herren uan motwillen, he sal den herren also uele gheuen, als eme de herre ghelouet hadde; unde wat eme uorgulden is, dat sal he twigulde weder gheuen.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Entläuft der Knecht dem Herrn aus Mutwillen, so soll er dem Herrn so viel geben, wie ihm der Herr versprochen hatte; und was ihm schon bezahlt ist, soll er doppelt zurückgeben.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-32-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Entläuft der Knecht dem Herrn aus Mutwillen, so soll er dem Herrn so viel geben, wie ihm der Herr versprochen hatte; und was ihm schon bezahlt ist, soll er doppelt zurückgeben.",
+          "adressat": "rolle:gesinde",
+          "modalitaet": "muss",
+          "handlung": "bei mutwilligem Entlaufen den versprochenen Lohn zahlen und Erhaltenes doppelt zurückgeben",
+          "objekt": null,
+          "objekt_rolle": "rolle:dienstherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vntgat de knecht den herren uan motwillen, he sal den herren also uele gheuen, als eme de herre ghelouet hadde; unde wat eme uorgulden is, dat sal he twigulde weder gheuen.",
+          "beleg": "lr-ii-32 § 3",
+          "begriffe": [
+            "begriff:dienst-lohn"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

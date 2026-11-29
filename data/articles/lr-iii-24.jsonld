@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-24",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 24,
   "zitierform": "Ldr. III 24",
@@ -17,14 +17,27 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:verfestung",
+      "begriff:gerichtsstand"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:verfesteter",
+      "rolle:richter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-71",
+      "art": "inhaltlich",
+      "grund": "Grafenverfestung und Königsacht",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-24-s1",
@@ -49,15 +62,157 @@
       },
       "text_ocr": "Men ne mach nemendc mit niner uestingbe uorwinnen in enen andren richte. Swe in den hoghesten richte uoruest wirt, de is in allen richten oc uoruest, de in dat richte boret. We auer in den nederen richte uoruest is, he nis in den hogheren nicht uoruest, hc ne werde dar redeliken in ghebracht De nederc richtere ne mot nicht richten de uestinghe, de de ouere richtere gbedan heuet, se ne si eme also witlik, dat he ir suluen tuch wille wesen in des hogheren lichteres stad.",
       "text_original": {
-        "text": "Men ne mach nemendc mit niner uestingbe uorwinnen in enen andren richte. Swe in den hoghesten richte uoruest wirt, de is in allen richten oc uoruest, de in dat richte boret. We auer in den nederen richte uoruest is, he nis in den hogheren nicht uoruest, hc ne werde dar redeliken in ghebracht De nederc richtere ne mot nicht richten de uestinghe, de de ouere richtere gbedan heuet, se ne si eme also witlik, dat he ir suluen tuch wille wesen in des hogheren lichteres stad.",
-        "provenienz": "quelle"
+        "text": "Men ne mach nemende mit niner uestinghe uorwinnen in enen andren richte. Swe in den hoghesten richte uoruest wirt, de is in allen richten oc uoruest, de in dat richte horet. We auer in den nederen richte uoruest is, he nis in den hogheren nicht uoruest, he ne werde dar redeliken in ghebracht. De nedere richtere ne mot nicht richten de uestinghe, de de ouere richtere ghedan heuet, se ne si eme also witlik, dat he ir suluen tuch wille wesen in des hogheren richteres stad.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nemendc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nemende",
+          "beleg_druck": "Druckbild Lübben S. 70–71"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uestingbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uestinghe",
+          "beleg_druck": "Druckbild Lübben S. 70–71"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "boret.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "horet.",
+          "beleg_druck": "Druckbild Lübben S. 70–71"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he",
+          "beleg_druck": "Druckbild Lübben S. 70–71"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghebracht",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghebracht.",
+          "beleg_druck": "Druckbild Lübben S. 70–71"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nederc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nedere",
+          "beleg_druck": "Druckbild Lübben S. 70–71"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbedan",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghedan",
+          "beleg_druck": "Druckbild Lübben S. 70–71"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lichteres",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "richteres",
+          "beleg_druck": "Druckbild Lübben S. 70–71"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Man kann niemanden mit einer Verfestung in einem anderen Gericht überwinden. Wer im höchsten Gericht verfestet wird, ist auch in allen Gerichten verfestet, die zu diesem Gericht gehören. Wer aber im niederen Gericht verfestet ist, ist im höheren nicht verfestet, es sei denn, er wird dort ordnungsgemäß hineingebracht. Der niedere Richter darf die Verfestung, die der obere Richter verhängt hat, nicht vollstrecken, es sei denn, sie ist ihm so bekannt, dass er selbst an Stelle des höheren Richters Zeuge dafür sein will.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-24-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer im höchsten Gericht verfestet wird, ist auch in allen Gerichten verfestet, die zu diesem Gericht gehören.",
+          "adressat": "rolle:verfesteter",
+          "modalitaet": "ist",
+          "handlung": "im höchsten Gericht verfestet auch in allen zugehörigen verfestet",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe in den hoghesten richte uoruest wirt, de is in allen richten oc uoruest, de in dat richte horet.",
+          "beleg": "lr-iii-24 § 1",
+          "begriffe": [
+            "begriff:verfestung",
+            "begriff:gerichtsstand"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-24-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wer aber im niederen Gericht verfestet ist, ist im höheren nicht verfestet, es sei denn, er wird dort ordnungsgemäß hineingebracht.",
+          "adressat": "rolle:verfesteter",
+          "modalitaet": "ist",
+          "handlung": "im niederen Gericht verfestet nicht auch im höheren",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "We auer in den nederen richte uoruest is, he nis in den hogheren nicht uoruest, he ne werde dar redeliken in ghebracht.",
+          "beleg": "lr-iii-24 § 1",
+          "begriffe": [
+            "begriff:verfestung",
+            "begriff:gerichtsstand"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-24-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Man kann niemanden mit einer Verfestung in einem anderen Gericht überwinden.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "mit einer Verfestung in einem anderen Gericht überwunden werden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Men ne mach nemende mit niner uestinghe uorwinnen in enen andren richte.",
+          "beleg": "lr-iii-24 § 1",
+          "begriffe": [
+            "begriff:verfestung",
+            "begriff:gerichtsstand"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-24-s1-r4",
+          "typ": "Rechtssatz",
+          "satz": "Der niedere Richter darf die Verfestung, die der obere Richter verhängt hat, nicht vollstrecken, es sei denn, sie ist ihm so bekannt, dass er selbst an Stelle des höheren Richters Zeuge dafür sein will.",
+          "adressat": "rolle:richter",
+          "modalitaet": "darf_nicht",
+          "handlung": "als niederer Richter die Verfestung des oberen vollstrecken",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn er selbst Zeuge an Stelle des höheren Richters sein will",
+          "wortlaut": "De nedere richtere ne mot nicht richten de uestinghe, de de ouere richtere ghedan heuet, se ne si eme also witlik, dat he ir suluen tuch wille wesen in des hogheren richteres stad.",
+          "beleg": "lr-iii-24 § 1",
+          "begriffe": [
+            "begriff:verfestung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

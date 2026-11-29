@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-39",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 39,
   "zitierform": "Ldr. II 39",
@@ -17,21 +17,45 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:diebstahl",
+      "begriff:strafe",
+      "begriff:schadensersatz"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:taeter",
+      "rolle:reisender"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-28",
+      "art": "inhaltlich",
+      "grund": "Holz- und Grasdiebstahl",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-ii-68",
+      "art": "inhaltlich",
+      "grund": "Futter für das Pferd des Reisenden",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-39-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 39 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": null,
       "handschrift": {
         "seiten": [
@@ -41,22 +65,56 @@
       },
       "text_ocr": "Swe Ii, 39, nachtes corn stelet, de verschult der galghen. Stelet het des daghes, it gad em in den hals.",
       "text_original": {
-        "text": "Swe Ii, 39, nachtes corn stelet, de verschult der galghen. Stelet het des daghes, it gad em in den hals.",
-        "provenienz": "quelle"
+        "text": "Swe nachtes corn stelet, de verschult der galghen. Stelet het des daghes, it gad em in den hals.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Ii, 39, nachtes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nachtes",
+          "beleg_druck": "Druckbild Lübben S. 53"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer nachts Korn stiehlt, verdient den Galgen. Stiehlt er es bei Tag, so geht es ihm an den Hals.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-39-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer nachts Korn stiehlt, verdient den Galgen. Stiehlt er es bei Tag, so geht es ihm an den Hals.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "wird",
+          "handlung": "für nächtlichen Korndiebstahl gehängt, bei Tag am Hals gestraft",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe nachtes corn stelet, de verschult der galghen. Stelet het des daghes, it gad em in den hals.",
+          "beleg": "lr-ii-39 § 1",
+          "begriffe": [
+            "begriff:diebstahl",
+            "begriff:strafe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-39-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. II 39 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": null,
       "handschrift": {
         "seiten": [
@@ -66,15 +124,60 @@
       },
       "text_ocr": "Swelich wechuerdich man corn uppen lande urettet nnde it nerghene ne north, de gelde den schaden na sinen werde*",
       "text_original": {
-        "text": "Swelich wechuerdich man corn uppen lande urettet nnde it nerghene ne north, de gelde den schaden na sinen werde*",
-        "provenienz": "quelle"
+        "text": "Swelich wechuerdich man corn uppen lande urettet unde it nerghene ne uorth, de gelde den schaden na sinen werde.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nnde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 53"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "north,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uorth,",
+          "beleg_druck": "Druckbild Lübben S. 53"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "werde*",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "werde.",
+          "beleg_druck": "Druckbild Lübben S. 53"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Welcher Reisende Korn auf dem Feld verfüttert und es nirgends wegführt, der ersetze den Schaden nach dessen Wert.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-39-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Welcher Reisende Korn auf dem Feld verfüttert und es nirgends wegführt, der ersetze den Schaden nach dessen Wert.",
+          "adressat": "rolle:reisender",
+          "modalitaet": "muss",
+          "handlung": "verfüttertes Korn nach Wert ersetzen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swelich wechuerdich man corn uppen lande urettet unde it nerghene ne uorth, de gelde den schaden na sinen werde.",
+          "beleg": "lr-ii-39 § 2",
+          "begriffe": [
+            "begriff:schadensersatz"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

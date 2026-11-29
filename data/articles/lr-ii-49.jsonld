@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-49",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 49,
   "zitierform": "Ldr. II 49",
@@ -17,21 +17,43 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:nachbarrecht",
+      "begriff:schadensersatz"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-50",
+      "art": "inhaltlich",
+      "grund": "Grenzzeichen",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-ii-51",
+      "art": "inhaltlich",
+      "grund": "Abstände",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-49-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 49 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "57",
         "zeile": 12,
@@ -50,14 +72,34 @@
       "text_ocr": "It ne mot niman sine ouese henghen in enes andren mannes hof.",
       "text_original": {
         "text": "It ne mot niman sine ouese henghen in enes andren mannes hof.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Niemand darf seine Dachtraufe in den Hof eines anderen Mannes hängen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-49-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Niemand darf seine Dachtraufe in den Hof eines anderen Mannes hängen.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "seine Traufe in den Hof eines anderen hängen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "It ne mot niman sine ouese henghen in enes andren mannes hof.",
+          "beleg": "lr-ii-49 § 1",
+          "begriffe": [
+            "begriff:nachbarrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-49-s2",
@@ -83,14 +125,35 @@
       "text_ocr": "Manlik sal oc bewerken sinen del des houes, de des nicht ne dot, schut dar schade af, he sal ene beteren. He blift es oc ane wandel, schud eme schade.",
       "text_original": {
         "text": "Manlik sal oc bewerken sinen del des houes, de des nicht ne dot, schut dar schade af, he sal ene beteren. He blift es oc ane wandel, schud eme schade.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Jeder soll auch seinen Teil des Hofes einfrieden; wer das nicht tut, soll den Schaden bessern, der daraus entsteht. Er bleibt aber ohne Wandel, wenn ihm selbst Schaden entsteht.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-49-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Jeder soll auch seinen Teil des Hofes einfrieden; wer das nicht tut, soll den Schaden bessern, der daraus entsteht. Er bleibt aber ohne Wandel, wenn ihm selbst Schaden entsteht.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "seinen Teil des Hofes einfrieden, sonst den Schaden ersetzen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Manlik sal oc bewerken sinen del des houes, de des nicht ne dot, schut dar schade af, he sal ene beteren. He blift es oc ane wandel, schud eme schade.",
+          "beleg": "lr-ii-49 § 2",
+          "begriffe": [
+            "begriff:nachbarrecht",
+            "begriff:schadensersatz"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

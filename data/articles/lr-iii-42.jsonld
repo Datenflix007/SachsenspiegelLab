@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-42",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 42,
   "zitierform": "Ldr. III 42",
@@ -13,25 +13,44 @@
     "provenienz": "ki-entwurf"
   },
   "beschreibung_modern": {
-    "text": "Berühmte Kritik Eikes an der Unfreiheit – einer der bekanntesten Texte des Sachsenspiegels.",
+    "text": "Gott hat alle Menschen gleich geschaffen und erlöst; anfangs waren alle frei. Eike verwirft die biblischen Herleitungen der Unfreiheit von Kain, Ham, Ismael und Esau und führt Sabbatjahr und Zinsgroschen dagegen an: Unfreiheit stammt aus Zwang, Gefangenschaft und unrechter Gewalt, die man nun für Recht hält.",
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:unfreiheit",
+      "begriff:freilassung"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:person",
+      "rolle:eigenmann",
+      "rolle:dienstmann",
+      "rolle:koenig"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-32",
+      "art": "inhaltlich",
+      "grund": "Freiheit und Eigenschaft im Beweis",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-42-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 42 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "76",
         "zeile": 3,
@@ -49,22 +68,71 @@
       },
       "text_ocr": "Gol heuet den man na eme suluen ghebeldct linde mit siner martere ghelost, den enen also den anderen, eme is de arme also beswas alse de rike.",
       "text_original": {
-        "text": "Gol heuet den man na eme suluen ghebeldct linde mit siner martere ghelost, den enen also den anderen, eme is de arme also beswas alse de rike.",
-        "provenienz": "quelle"
+        "text": "Got heuet den man na eme suluen ghebeldet unde mit siner martere ghelost, den enen also den anderen, eme is de arme also beswas alse de rike.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Gol",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Got",
+          "beleg_druck": "Druckbild Lübben S. 76"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghebeldct",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghebeldet",
+          "beleg_druck": "Druckbild Lübben S. 76"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "linde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 76"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Gott hat den Menschen nach sich selbst gebildet und mit seiner Marter erlöst, den einen wie den anderen; ihm ist der Arme so nah wie der Reiche.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-42-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Gott hat den Menschen nach sich selbst gebildet und mit seiner Marter erlöst, den einen wie den anderen; ihm ist der Arme so nah wie der Reiche.",
+          "adressat": "rolle:person",
+          "modalitaet": "ist",
+          "handlung": "nach Gottes Bild geschaffen und erlöst, arm wie reich",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Got heuet den man na eme suluen ghebeldet unde mit siner martere ghelost, den enen also den anderen, eme is de arme also beswas alse de rike.",
+          "beleg": "lr-iii-42 § 1",
+          "begriffe": [
+            "begriff:unfreiheit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-42-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. III 42 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "76",
         "zeile": 6,
@@ -82,22 +150,88 @@
       },
       "text_ocr": "Nu ne latet gikz) nicht wunderen, dat dit bok so luttel segnet uan dcnestlude rechte, wan it so raanicbualt is, dat es nin man to ende comen ne can. Vnder iewelikeme bischope unde abbete unde ebbedischen hebbet de denestlude sunderlic recht, des ne can ik nicht bescheden.",
       "text_original": {
-        "text": "Nu ne latet gikz) nicht wunderen, dat dit bok so luttel segnet uan dcnestlude rechte, wan it so raanicbualt is, dat es nin man to ende comen ne can. Vnder iewelikeme bischope unde abbete unde ebbedischen hebbet de denestlude sunderlic recht, des ne can ik nicht bescheden.",
-        "provenienz": "quelle"
+        "text": "Nu ne latet gik nicht wunderen, dat dit bok so luttel seghet uan denestlüde rechte, wan it so manichualt is, dat es nin man to ende comen ne can. Vnder iewelikeme bischope unde abbete unde ebbedischen hebbet de denestlude sunderlic recht, des ne can ik nicht bescheden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gikz)",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gik",
+          "beleg_druck": "Druckbild Lübben S. 76"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "segnet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "seghet",
+          "beleg_druck": "Druckbild Lübben S. 76"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dcnestlude",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "denestlüde",
+          "beleg_druck": "Druckbild Lübben S. 76"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "raanicbualt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "manichualt",
+          "beleg_druck": "Druckbild Lübben S. 76"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "latet gik",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 76",
+          "hinweis": "Fn. 3: Hs. ir; der cod. gloss.: gik"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Nun lasst euch nicht wundern, dass dieses Buch so wenig vom Recht der Dienstleute sagt; denn es ist so vielfältig, dass niemand es zu Ende bringen kann. Unter jedem Bischof, Abt und jeder Äbtissin haben die Dienstleute besonderes Recht; darum kann ich es nicht darlegen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-42-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Unter jedem Bischof, Abt und jeder Äbtissin haben die Dienstleute besonderes Recht; darum kann ich es nicht darlegen.",
+          "adressat": "rolle:dienstmann",
+          "modalitaet": "ist",
+          "handlung": "je nach Bischof, Abt oder Äbtissin unter besonderem Recht",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vnder iewelikeme bischope unde abbete unde ebbedischen hebbet de denestlude sunderlic recht, des ne can ik nicht bescheden.",
+          "beleg": "lr-iii-42 § 2",
+          "begriffe": [
+            "begriff:lehnrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-42-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. III 42 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "I",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: II, III, IIII"
+      },
       "luebben": {
         "seite": "76",
         "zeile": 11,
@@ -116,22 +250,163 @@
       },
       "text_ocr": "Do men erst recht satte, do ne was nin denestman, alle lüde waren uri. An minen sinne can ich is nicht upnemen na warheyt, dat ieman sole des anderen sin, oc ne hebbe wis nin orcunde. Doch segget somelike lüde, de der warheyt irre uaret, dat sie eghenschap irhoue an cayne, de sinen broder sloch; kaynes siechte wart uordeleghet, do de werlt mit watere toghinc, dat es nicht ne blef. Oc segget summe lüde, dat eghenschap queme uan cam, noes sone. Noe seghende twe sine sonen, an deme derden ne woch he niner eghenschap. Cam besatte affricam mit sinen siechte, seth blef in asya, iaphet, unse uordere, besatte europam; dus ne blef er nin des anderen. So segget summe lüde, eghenschap queme uanysmahele; de hilghe scrift het ysmahele der dernen sone, anders ne ludet se niner eghenschap uan eme. So segget summe lüde, se queme uan esan. Iacob wart gheseghenet uan sinen uadere unde het ene here wesen siner brodere-, esau ne uorulokede he nicht, noch eghenschap ne woch he nicht Wy hebbet oc noch an unsen rechte, dat sie nin man to eghene suluen gheuen ne mach, it ne wedderlegge wol sin erue. Wo mochte do j| noe eder ysaac enen andren to eghene gheuen, sint sie suluen niman to eghene gheuen ne mach?",
       "text_original": {
-        "text": "Do men erst recht satte, do ne was nin denestman, alle lüde waren uri. An minen sinne can ich is nicht upnemen na warheyt, dat ieman sole des anderen sin, oc ne hebbe wis nin orcunde. Doch segget somelike lüde, de der warheyt irre uaret, dat sie eghenschap irhoue an cayne, de sinen broder sloch; kaynes siechte wart uordeleghet, do de werlt mit watere toghinc, dat es nicht ne blef. Oc segget summe lüde, dat eghenschap queme uan cam, noes sone. Noe seghende twe sine sonen, an deme derden ne woch he niner eghenschap. Cam besatte affricam mit sinen siechte, seth blef in asya, iaphet, unse uordere, besatte europam; dus ne blef er nin des anderen. So segget summe lüde, eghenschap queme uanysmahele; de hilghe scrift het ysmahele der dernen sone, anders ne ludet se niner eghenschap uan eme. So segget summe lüde, se queme uan esan. Iacob wart gheseghenet uan sinen uadere unde het ene here wesen siner brodere-, esau ne uorulokede he nicht, noch eghenschap ne woch he nicht Wy hebbet oc noch an unsen rechte, dat sie nin man to eghene suluen gheuen ne mach, it ne wedderlegge wol sin erue. Wo mochte do j| noe eder ysaac enen andren to eghene gheuen, sint sie suluen niman to eghene gheuen ne mach?",
-        "provenienz": "quelle"
+        "text": "Do men erst recht satte, do ne was nin denestman, alle lüde waren uri. An minen sinne can ich is nicht upnemen na warheyt, dat ieman sole des anderen sin, oc ne hebbe wis nin orcunde. Doch segget somelike lüde, de der warheyt irre uaret, dat sic eghenschap irhoue an cayne, de sinen broder sloch; kaynes slechte wart uordeleghet, do de werlt mit watere toghinc, dat es nicht ne blef. Oc segget summe lüde, dat eghenschap queme uan cam, noes sone. Noe seghende twe sine sonen, an deme derden ne woch he niner eghenschap. Cam besatte affricam mit sinen slechte, seth blef in asya, iaphet, unse uordere, besatte europam; dus ne blef er nin des anderen. So segget summe lüde, eghenschap queme uan ysmahele; de hilghe scrift het ysmahele der dernen sone, anders ne ludet se niner eghenschap uan eme. So segget summe lüde, se queme uan esau. Iacob wart gheseghenet uan sinen uadere unde het ene here wesen siner brodere; esau ne uorulokede he nicht, noch eghenschap ne woch he nicht. Wy hebbet oc noch an unsen rechte, dat sic nin man to eghene suluen gheuen ne mach, it ne wedderlegge wol sin erue. Wo mochte do noe eder ysaac enen andren to eghene gheuen, sint sic suluen niman to eghene gheuen ne mach?",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie eghenschap",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic eghenschap",
+          "beleg_druck": "Druckbild Lübben S. 76"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "siechte wart",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "slechte wart",
+          "beleg_druck": "Druckbild Lübben S. 76"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "siechte,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "slechte,",
+          "beleg_druck": "Druckbild Lübben S. 76"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uanysmahele;",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uan ysmahele;",
+          "beleg_druck": "Druckbild Lübben S. 76"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "esan.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "esau.",
+          "beleg_druck": "Druckbild Lübben S. 76"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "brodere-,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "brodere;",
+          "beleg_druck": "Druckbild Lübben S. 76"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nicht Wy",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nicht. Wy",
+          "beleg_druck": "Druckbild Lübben S. 76"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie nin",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic nin",
+          "beleg_druck": "Druckbild Lübben S. 76"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "j| noe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "noe",
+          "beleg_druck": "Druckbild Lübben S. 76"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie suluen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic suluen",
+          "beleg_druck": "Druckbild Lübben S. 76"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ne woch he",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 76",
+          "hinweis": "„he“ kursiv, fehlt Hs. (Fn. 2); Fn. 4: Hs. eghenschep"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Als man zuerst Recht setzte, gab es keinen Dienstmann; alle Leute waren frei. Nach meinem Verstand kann ich es nicht als Wahrheit annehmen, dass jemand dem anderen gehören solle; auch haben wir dafür kein Zeugnis. Doch sagen manche Leute, die von der Wahrheit abirren, die Eigenschaft habe mit Kain begonnen, der seinen Bruder erschlug; Kains Geschlecht wurde aber vertilgt, als die Welt im Wasser unterging, so dass nichts davon übrig blieb. Auch sagen manche, die Eigenschaft komme von Ham, Noahs Sohn. Noah segnete zwei seiner Söhne, über den dritten sprach er keine Eigenschaft aus. Ham besiedelte Afrika mit seinem Geschlecht, Sem blieb in Asien, Japhet, unser Vorfahr, besiedelte Europa; so blieb keiner von ihnen des anderen. Ebenso sagen manche, die Eigenschaft komme von Ismael; die Heilige Schrift nennt Ismael den Sohn der Magd, von einer Eigenschaft sagt sie nichts. Ebenso sagen manche, sie komme von Esau. Jakob wurde von seinem Vater gesegnet und geheißen, Herr seiner Brüder zu sein; Esau verfluchte er nicht und sprach ihm auch keine Eigenschaft zu. Wir haben auch noch in unserem Recht, dass sich niemand selbst zu eigen geben kann, ohne dass sein Erbe es widersprechen könnte. Wie hätten da Noah oder Isaak einen anderen zu eigen geben können, da sich doch niemand selbst zu eigen geben kann?",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-42-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Als man zuerst Recht setzte, gab es keinen Dienstmann; alle Leute waren frei. Nach meinem Verstand kann ich es nicht als Wahrheit annehmen, dass jemand dem anderen gehören solle; auch haben wir dafür kein Zeugnis.",
+          "adressat": "rolle:person",
+          "modalitaet": "ist",
+          "handlung": "ursprünglich frei; niemand gehört nach wahrem Recht einem anderen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Do men erst recht satte, do ne was nin denestman, alle lüde waren uri. An minen sinne can ich is nicht upnemen na warheyt, dat ieman sole des anderen sin, oc ne hebbe wis nin orcunde.",
+          "beleg": "lr-iii-42 § 3",
+          "begriffe": [
+            "begriff:unfreiheit"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-42-s3-r2",
+          "typ": "Rechtssatz",
+          "satz": "Nach geltendem Recht kann sich niemand selbst zu eigen geben, ohne dass sein Erbe es widerlegen darf.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "sich selbst zu eigen geben, ohne dass der Erbe widersprechen kann",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wy hebbet oc noch an unsen rechte, dat sic nin man to eghene suluen gheuen ne mach, it ne wedderlegge wol sin erue.",
+          "beleg": "lr-iii-42 § 3",
+          "begriffe": [
+            "begriff:unfreiheit",
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-42-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Ldr. III 42 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "V",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: VI, VII"
+      },
       "luebben": {
         "seite": "76",
         "zeile": 32,
@@ -150,22 +425,120 @@
       },
       "text_ocr": "Oc hebbe wi orcundes mer. Got rowede in den seilenden dach. De seilende weken bot he oc to haldene, also he den ioden de e gaf unde uns den heylighen gest. VI« Den scueden manet bot he oc to haldene unde dat seilende iar; dat het dat iar der losinghe; so solde inen ledich laten uncle vri al de gheuanghen weren unde in eghenschap ghetoghen, mit al soleken rechte, alse men se uench, of se ledich unde uri wesen wolden. Ouer seuen warnen seuen iar den quam dat uiftegeste iar, dat het dat iar der urouwede, so moste aller manlich ledich sin unde vri, he wolde eder he nc wolde.",
       "text_original": {
-        "text": "Oc hebbe wi orcundes mer. Got rowede in den seilenden dach. De seilende weken bot he oc to haldene, also he den ioden de e gaf unde uns den heylighen gest. VI« Den scueden manet bot he oc to haldene unde dat seilende iar; dat het dat iar der losinghe; so solde inen ledich laten uncle vri al de gheuanghen weren unde in eghenschap ghetoghen, mit al soleken rechte, alse men se uench, of se ledich unde uri wesen wolden. Ouer seuen warnen seuen iar den quam dat uiftegeste iar, dat het dat iar der urouwede, so moste aller manlich ledich sin unde vri, he wolde eder he nc wolde.",
-        "provenienz": "quelle"
+        "text": "Oc hebbe wi orcundes mer. Got rowede in den seuenden dach. De seuende weken bot he oc to haldene, also he den ioden de e gaf unde uns den heylighen gest. Den seueden manet bot he oc to haldene unde dat seuende iar; dat het dat iar der losinghe; so solde men ledich laten unde vri al de gheuanghen weren unde in eghenschap ghetoghen, mit al soleken rechte, alse men se uench, of se ledich unde uri wesen wolden. Ouer seuen waruen seuen iar den quam dat uiftegeste iar, dat het dat iar der urouwede, so moste aller manlich ledich sin unde vri, he wolde eder he ne wolde.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "seilenden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "seuenden",
+          "beleg_druck": "Druckbild Lübben S. 76–77"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "seilende weken",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "seuende weken",
+          "beleg_druck": "Druckbild Lübben S. 76–77"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "VI« Den",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Den",
+          "beleg_druck": "Druckbild Lübben S. 76–77"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "scueden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "seueden",
+          "beleg_druck": "Druckbild Lübben S. 76–77"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "seilende iar;",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "seuende iar;",
+          "beleg_druck": "Druckbild Lübben S. 76–77"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "inen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "men",
+          "beleg_druck": "Druckbild Lübben S. 76–77"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uncle",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 76–77"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "warnen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "waruen",
+          "beleg_druck": "Druckbild Lübben S. 76–77"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nc wolde.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ne wolde.",
+          "beleg_druck": "Druckbild Lübben S. 76–77"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wir haben noch mehr Zeugnis. Gott ruhte am siebenten Tag. Die siebente Woche gebot er ebenfalls zu halten, als er den Juden das Gesetz und uns den Heiligen Geist gab. Den siebenten Monat gebot er ebenfalls zu halten und das siebente Jahr; das heißt das Jahr der Lösung; da sollte man alle freilassen, die gefangen und in Eigenschaft gezogen waren, mit demselben Recht, mit dem man sie fing, wenn sie frei sein wollten. Über sieben mal sieben Jahre kam dann das fünfzigste Jahr, das heißt das Jahr der Freude; da musste jedermann frei und ledig sein, ob er wollte oder nicht.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-42-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Gott gebot im siebenten Jahr (Jahr der Lösung) die Freilassung der Gefangenen und Unfreien, die es wollten; im fünfzigsten Jahr wurde jeder frei.",
+          "adressat": "rolle:person",
+          "modalitaet": "ist",
+          "handlung": "im siebenten und fünfzigsten Jahr nach Gottes Gebot freizulassen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Den seueden manet bot he oc to haldene unde dat seuende iar; dat het dat iar der losinghe; so solde men ledich laten unde vri al de gheuanghen weren unde in eghenschap ghetoghen, mit al soleken rechte, alse men se uench, of se ledich unde uri wesen wolden. Ouer seuen waruen seuen iar den quam dat uiftegeste iar, dat het dat iar der urouwede, so moste aller manlich ledich sin unde vri, he wolde eder he ne wolde.",
+          "beleg": "lr-iii-42 § 4",
+          "begriffe": [
+            "begriff:freilassung",
+            "begriff:unfreiheit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-42-s5",
       "typ": "Paragraph",
       "nr": 5,
       "zitierform": "Ldr. III 42 § 5",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "77",
         "zeile": 7,
@@ -183,22 +556,113 @@
       },
       "text_ocr": "Oc gaf uns got orcunde mer an enen peninghe, dar men ene medc besochte, do he sprak: latet den keyser sin beiden, unde godes beiden gheuet gode. An desen worden is uns knndich, dat de minsche godes beiden wesen sal, unde svve ene anders ieraende to seghet ane gode, det dot weder got.",
       "text_original": {
-        "text": "Oc gaf uns got orcunde mer an enen peninghe, dar men ene medc besochte, do he sprak: latet den keyser sin beiden, unde godes beiden gheuet gode. An desen worden is uns knndich, dat de minsche godes beiden wesen sal, unde svve ene anders ieraende to seghet ane gode, det dot weder got.",
-        "provenienz": "quelle"
+        "text": "Oc gaf uns got orcunde mer an enen peninghe, dar men ene mede besochte, do he sprak: latet den keyser sin belden, unde godes belden gheuet gode. An desen worden is uns kundich, dat de minsche godes belden wesen sal, unde swe ene anders iemende to seghet ane gode, det dot weder got.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "medc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mede",
+          "beleg_druck": "Druckbild Lübben S. 77"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beiden,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "belden,",
+          "beleg_druck": "Druckbild Lübben S. 77"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beiden gheuet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "belden gheuet",
+          "beleg_druck": "Druckbild Lübben S. 77"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "knndich,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "kundich,",
+          "beleg_druck": "Druckbild Lübben S. 77"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beiden wesen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "belden wesen",
+          "beleg_druck": "Druckbild Lübben S. 77"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "svve",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "swe",
+          "beleg_druck": "Druckbild Lübben S. 77"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ieraende",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "iemende",
+          "beleg_druck": "Druckbild Lübben S. 77"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "det dot",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 77",
+          "hinweis": "S. 77 Fn. 1: de dot it?"
+        }
+      ],
       "uebersetzung_frei": {
-        "text": "Auch gab uns Gott weiteres Zeugnis an einem Pfennig, mit dem man ihn versuchte, als er sprach: „Lasst dem Kaiser das Seine, und gebt Gott, was Gottes ist.“ An diesen Worten ist uns kundgetan, dass der Mensch Gottes sein soll, und wer ihn jemand anderem als Gott zuspricht, der handelt gegen Gott.",
-        "provenienz": "ki-entwurf"
+        "text": "Auch gab uns Gott weiteres Zeugnis an einem Pfennig, mit dem man ihn versuchte, als er sprach: „Lasst dem Kaiser sein Bild, und Gottes Bild gebt Gott.“ An diesen Worten ist uns kundgetan, dass der Mensch Gottes Bild sein soll, und wer ihn jemand anderem als Gott zuspricht, der handelt gegen Gott.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "„belden“ = Bild (OCR „beiden“); frühere Übertragung am Druck berichtigt."
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-42-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "An diesen Worten ist uns kundgetan, dass der Mensch Gottes Bild sein soll, und wer ihn jemand anderem als Gott zuspricht, der handelt gegen Gott.",
+          "adressat": "rolle:person",
+          "modalitaet": "ist",
+          "handlung": "Gottes Bild; wer ihn einem anderen zuspricht, handelt gegen Gott",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "An desen worden is uns kundich, dat de minsche godes belden wesen sal, unde swe ene anders iemende to seghet ane gode, det dot weder got.",
+          "beleg": "lr-iii-42 § 5",
+          "begriffe": [
+            "begriff:unfreiheit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-42-s6",
       "typ": "Paragraph",
       "nr": 6,
       "zitierform": "Ldr. III 42 § 6",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "IX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "77",
         "zeile": 12,
@@ -216,15 +680,52 @@
       },
       "text_ocr": "Na rechter warheyt so heuet eghenscap beginn uan dwanghe, uan uancnisse unde uan unrechter walt, de men uan aldere an unrechte wonheyt ghetoghen henet, unde nu uor recht hebben wil.",
       "text_original": {
-        "text": "Na rechter warheyt so heuet eghenscap beginn uan dwanghe, uan uancnisse unde uan unrechter walt, de men uan aldere an unrechte wonheyt ghetoghen henet, unde nu uor recht hebben wil.",
-        "provenienz": "quelle"
+        "text": "Na rechter warheyt so heuet eghenscap beghin uan dwanghe, uan uancnisse unde uan unrechter walt, de men uan aldere an unrechte wonheyt ghetoghen heuet, unde nu uor recht hebben wil.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beginn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "beghin",
+          "beleg_druck": "Druckbild Lübben S. 77"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "henet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "heuet,",
+          "beleg_druck": "Druckbild Lübben S. 77"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Nach rechter Wahrheit hat die Eigenschaft ihren Ursprung in Zwang, Gefangenschaft und unrechter Gewalt, die man von alters her zu unrechter Gewohnheit gemacht hat und nun für Recht halten will.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-42-s6-r1",
+          "typ": "Rechtssatz",
+          "satz": "Nach rechter Wahrheit hat die Eigenschaft ihren Ursprung in Zwang, Gefangenschaft und unrechter Gewalt, die man von alters her zu unrechter Gewohnheit gemacht hat und nun für Recht halten will.",
+          "adressat": "rolle:person",
+          "modalitaet": "ist",
+          "handlung": "nicht von Natur unfrei: Unfreiheit stammt aus Zwang, Gefangenschaft und unrechter Gewalt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Na rechter warheyt so heuet eghenscap beghin uan dwanghe, uan uancnisse unde uan unrechter walt, de men uan aldere an unrechte wonheyt ghetoghen heuet, unde nu uor recht hebben wil.",
+          "beleg": "lr-iii-42 § 6",
+          "begriffe": [
+            "begriff:unfreiheit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

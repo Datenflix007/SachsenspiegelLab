@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-37",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 37,
   "zitierform": "Ldr. III 37",
@@ -17,21 +17,42 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:koerperverletzung",
+      "begriff:gewette",
+      "begriff:busse-wergeld",
+      "begriff:zeugenbeweis",
+      "begriff:weide"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:taeter",
+      "rolle:person",
+      "rolle:bauer"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-16",
+      "art": "inhaltlich",
+      "grund": "Verletzungen",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-37-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 37 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "74",
         "zeile": 6,
@@ -49,22 +70,105 @@
       },
       "text_ocr": "Swe den anderen sleyt eder roft ane uleswunden, wirt be begrepen mit ghenichte unde uor gberiebte bracht, it ne gad eme nicht an sinen bals noch an sine sunt, mer wedde unde böte uorboret be dar an.",
       "text_original": {
-        "text": "Swe den anderen sleyt eder roft ane uleswunden, wirt be begrepen mit ghenichte unde uor gberiebte bracht, it ne gad eme nicht an sinen bals noch an sine sunt, mer wedde unde böte uorboret be dar an.",
-        "provenienz": "quelle"
+        "text": "Swe den anderen sleyt eder roft ane uleswunden, wirt he begrepen mit gheruchte unde uor gherichte bracht, it ne gad eme nicht an sinen hals noch an sine sunt, mer wedde unde bote uorboret he dar an.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be begrepen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he begrepen",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghenichte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheruchte",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gberiebte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gherichte",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bals",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hals",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be dar",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he dar",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer einen anderen schlägt oder rauft ohne Fleischwunde und wird mit dem Gerüfte ergriffen und vor Gericht gebracht, dem geht es nicht an Hals oder Gesundheit, sondern er verwirkt Gewette und Buße.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-37-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer einen anderen schlägt oder rauft ohne Fleischwunde und wird mit dem Gerüfte ergriffen und vor Gericht gebracht, dem geht es nicht an Hals oder Gesundheit, sondern er verwirkt Gewette und Buße.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "muss",
+          "handlung": "für Schlagen oder Raufen ohne Fleischwunde Gewette und Buße zahlen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe den anderen sleyt eder roft ane uleswunden, wirt he begrepen mit gheruchte unde uor gherichte bracht, it ne gad eme nicht an sinen hals noch an sine sunt, mer wedde unde bote uorboret he dar an.",
+          "beleg": "lr-iii-37 § 1",
+          "begriffe": [
+            "begriff:koerperverletzung",
+            "begriff:gewette",
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-37-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. III 37 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "74",
         "zeile": 10,
@@ -82,22 +186,95 @@
       },
       "text_ocr": "Swe sie uor gherichte to tughe but, er lies gheuraghet werde na reebte, be si uan gbetughe uorleghet",
       "text_original": {
-        "text": "Swe sie uor gherichte to tughe but, er lies gheuraghet werde na reebte, be si uan gbetughe uorleghet",
-        "provenienz": "quelle"
+        "text": "Swe sic uor gherichte to tughe but, er hes gheuraghet werde na rechte, he si uan ghetughe uorleghet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lies",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hes",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "reebte,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "rechte,",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be si",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he si",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbetughe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghetughe",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uorleghet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uorleghet.",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer sich vor Gericht als Zeuge anbietet, bevor er nach Recht gefragt wird, der ist vom Zeugnis ausgeschlossen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-37-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer sich vor Gericht als Zeuge anbietet, bevor er nach Recht gefragt wird, der ist vom Zeugnis ausgeschlossen.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "Zeuge sein, wenn er sich ungefragt anbietet",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe sic uor gherichte to tughe but, er hes gheuraghet werde na rechte, he si uan ghetughe uorleghet.",
+          "beleg": "lr-iii-37 § 2",
+          "begriffe": [
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-37-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. III 37 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "74",
         "zeile": 12,
@@ -115,22 +292,55 @@
       },
       "text_ocr": "De man ne missedot nicht, of he sines bures ve mit sinen ut unde in drift, erste bes nicht ne uorseke noch nine nut dar af ne neme.",
       "text_original": {
-        "text": "De man ne missedot nicht, of he sines bures ve mit sinen ut unde in drift, erste bes nicht ne uorseke noch nine nut dar af ne neme.",
-        "provenienz": "quelle"
+        "text": "De man ne missedot nicht, of he sines bures ve mit sinen ut unde in drift, erste hes nicht ne uorseke noch nine nut dar af ne neme.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hes",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Mann vergeht sich nicht, wenn er das Vieh seines Nachbarn mit dem seinen aus- und eintreibt, sofern er es nicht leugnet und keinen Nutzen davon nimmt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-37-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Mann vergeht sich nicht, wenn er das Vieh seines Nachbarn mit dem seinen aus- und eintreibt, sofern er es nicht leugnet und keinen Nutzen davon nimmt.",
+          "adressat": "rolle:bauer",
+          "modalitaet": "darf",
+          "handlung": "das Vieh des Nachbarn mit aus- und eintreiben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "sofern er es nicht leugnet und keinen Nutzen nimmt",
+          "ausnahme": null,
+          "wortlaut": "De man ne missedot nicht, of he sines bures ve mit sinen ut unde in drift, erste hes nicht ne uorseke noch nine nut dar af ne neme.",
+          "beleg": "lr-iii-37 § 3",
+          "begriffe": [
+            "begriff:weide"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-37-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Ldr. III 37 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "74",
         "zeile": 14,
@@ -148,15 +358,109 @@
       },
       "text_ocr": "Swe enes anderen mannes ripe com snit, so dat be weilt, dat dat com sin si eder sines berren, den he denet, be ne missedot nicht, erste lies nicht af J) ne uore; men sal eme dan sines arebeydes Ionen.",
       "text_original": {
-        "text": "Swe enes anderen mannes ripe com snit, so dat be weilt, dat dat com sin si eder sines berren, den he denet, be ne missedot nicht, erste lies nicht af J) ne uore; men sal eme dan sines arebeydes Ionen.",
-        "provenienz": "quelle"
+        "text": "Swe enes anderen mannes ripe corn snit, so dat he went, dat dat corn sin si eder sines herren, den he denet, he ne missedot nicht, erste hes nicht af ne uore; men sal eme dan sines arebeydes lonen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "com snit,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "corn snit,",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be weilt,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he went,",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "com sin",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "corn sin",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berren,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herren,",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be ne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he ne",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lies",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hes",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "J) ne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ne",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Ionen.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lonen.",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nicht",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 74",
+          "hinweis": "„nicht af ne uore“: „af“ kursiv, fehlt Hs. (Fn. 1)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer eines anderen reifes Korn schneidet im Glauben, das Korn gehöre ihm oder seinem Herrn, dem er dient, der vergeht sich nicht, sofern er nichts davon wegführt; man soll ihm dann seine Arbeit lohnen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-37-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer eines anderen reifes Korn schneidet im Glauben, das Korn gehöre ihm oder seinem Herrn, dem er dient, der vergeht sich nicht, sofern er nichts davon wegführt; man soll ihm dann seine Arbeit lohnen.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "irrtümlich fremdes Korn schneiden, ohne sich zu vergehen, und erhält Lohn",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "sofern er nichts wegführt",
+          "ausnahme": null,
+          "wortlaut": "Swe enes anderen mannes ripe corn snit, so dat he went, dat dat corn sin si eder sines herren, den he denet, he ne missedot nicht, erste hes nicht af ne uore; men sal eme dan sines arebeydes lonen.",
+          "beleg": "lr-iii-37 § 4",
+          "begriffe": [
+            "begriff:ackerbau"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

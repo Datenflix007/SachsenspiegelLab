@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-7",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 7,
   "zitierform": "Ldr. III 7",
@@ -17,21 +17,50 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:judenrecht",
+      "begriff:friedensbruch",
+      "begriff:diebstahl",
+      "begriff:gewaehrschaft",
+      "begriff:zeugenbeweis",
+      "begriff:strafe"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:jude",
+      "rolle:christ",
+      "rolle:gewaehrsmann",
+      "rolle:taeter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-66",
+      "art": "inhaltlich",
+      "grund": "Alter Friede",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-ii-36",
+      "art": "inhaltlich",
+      "grund": "Anefang",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-7-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 7 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXXII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "67",
         "zeile": 3,
@@ -49,15 +78,45 @@
       },
       "text_ocr": "De iode ne rnot des kerstenen mannes werre nicht sin, he ne wille antworden in kerstenes mannes stad.",
       "text_original": {
-        "text": "De iode ne rnot des kerstenen mannes werre nicht sin, he ne wille antworden in kerstenes mannes stad.",
-        "provenienz": "quelle"
+        "text": "De iode ne mot des kerstenen mannes werre nicht sin, he ne wille antworden in kerstenes mannes stad.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "rnot",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mot",
+          "beleg_druck": "Druckbild Lübben S. 67"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Jude kann nicht Gewährsmann eines Christen sein, es sei denn, er will an Stelle eines Christen antworten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-7-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Jude kann nicht Gewährsmann eines Christen sein, es sei denn, er will an Stelle eines Christen antworten.",
+          "adressat": "rolle:jude",
+          "modalitaet": "darf_nicht",
+          "handlung": "Gewährsmann eines Christen sein",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn er an Stelle eines Christen antworten will",
+          "wortlaut": "De iode ne mot des kerstenen mannes werre nicht sin, he ne wille antworden in kerstenes mannes stad.",
+          "beleg": "lr-iii-7 § 1",
+          "begriffe": [
+            "begriff:judenrecht",
+            "begriff:gewaehrschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-7-s2",
@@ -82,22 +141,66 @@
       },
       "text_ocr": "Sleyt de iode enen kerstenen man, eder dot he ungherichtc, dar he mede begrepen wirt, men richtet ouer ene alse ouer enen kerstenen.",
       "text_original": {
-        "text": "Sleyt de iode enen kerstenen man, eder dot he ungherichtc, dar he mede begrepen wirt, men richtet ouer ene alse ouer enen kerstenen.",
-        "provenienz": "quelle"
+        "text": "Sleyt de iode enen kerstenen man, eder dot he ungherichte, dar he mede begrepen wirt, men richtet ouer ene alse ouer enen kerstenen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ungherichtc,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ungherichte,",
+          "beleg_druck": "Druckbild Lübben S. 67"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dar he mede",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 67",
+          "hinweis": "Fn. 1: Hs. de"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Erschlägt der Jude einen Christen oder begeht er ein Verbrechen, bei dem er ergriffen wird, so richtet man über ihn wie über einen Christen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-7-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Erschlägt der Jude einen Christen oder begeht er ein Verbrechen, bei dem er ergriffen wird, so richtet man über ihn wie über einen Christen.",
+          "adressat": "rolle:jude",
+          "modalitaet": "wird",
+          "handlung": "für Totschlag oder Ungericht an einem Christen wie ein Christ gerichtet",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sleyt de iode enen kerstenen man, eder dot he ungherichte, dar he mede begrepen wirt, men richtet ouer ene alse ouer enen kerstenen.",
+          "beleg": "lr-iii-7 § 2",
+          "begriffe": [
+            "begriff:judenrecht",
+            "begriff:strafe",
+            "begriff:totschlag"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-7-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. III 7 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "I",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "67",
         "zeile": 7,
@@ -115,22 +218,74 @@
       },
       "text_ocr": "Sleyt oc de kerstene enen ioden eder dot he ungherichte an eme, men richtet ouer ene dor des coninghes urede, den he ghebroken heuet. Desen urede irwarf iosephus weder den coningh uespasianum, do he siuen soneu tytum sunt makede uan der icht.",
       "text_original": {
-        "text": "Sleyt oc de kerstene enen ioden eder dot he ungherichte an eme, men richtet ouer ene dor des coninghes urede, den he ghebroken heuet. Desen urede irwarf iosephus weder den coningh uespasianum, do he siuen soneu tytum sunt makede uan der icht.",
-        "provenienz": "quelle"
+        "text": "Sleyt oc de kerstene enen ioden eder dot he ungherichte an eme, men richtet ouer ene dor des coninghes urede, den he ghebroken heuet. Desen urede irwarf iosephus weder den coningh uespasianum, do he sinen sonen tytum sunt makede uan der icht.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "siuen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sinen",
+          "beleg_druck": "Druckbild Lübben S. 67"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "soneu",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sonen",
+          "beleg_druck": "Druckbild Lübben S. 67"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "icht",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 67",
+          "hinweis": "Fn. 2: d. i. jicht (oder gicht)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Erschlägt aber ein Christ einen Juden oder begeht er ein Verbrechen an ihm, so richtet man über ihn wegen des Königsfriedens, den er gebrochen hat. Diesen Frieden erwarb Josephus vom König Vespasian, als er dessen Sohn Titus von der Gicht heilte.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-7-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Erschlägt aber ein Christ einen Juden oder begeht er ein Verbrechen an ihm, so richtet man über ihn wegen des Königsfriedens, den er gebrochen hat.",
+          "adressat": "rolle:christ",
+          "modalitaet": "wird",
+          "handlung": "für Totschlag oder Ungericht an einem Juden wegen Bruchs des Königsfriedens gerichtet",
+          "objekt": null,
+          "objekt_rolle": "rolle:jude",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sleyt oc de kerstene enen ioden eder dot he ungherichte an eme, men richtet ouer ene dor des coninghes urede, den he ghebroken heuet.",
+          "beleg": "lr-iii-7 § 3",
+          "begriffe": [
+            "begriff:judenrecht",
+            "begriff:friedensbruch",
+            "begriff:strafe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-7-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Ldr. III 7 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "II",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "67",
         "zeile": 11,
@@ -149,24 +304,82 @@
       },
       "text_ocr": "Coft §-4. de iode eder nimpt he to wedde keleke, boke eder gherwe, dar he ninen weren an ne heuet, vint men it an sinen gheweren, men richtet ouer eme als ouer enen def. Swat he coft anders dinghes unuorholen unde unuorstolen bi daghes lechte unde nicht in beslotenen huse, mach het tughen sulf derde, he behalt sine penninghe dar an, de he dar umme gaf eder dar up dede, mit sinen ede, oft it wol uerstolen is; briet em an den tughe, he uerlust siue penninghe.",
       "text_original": {
-        "text": "Coft §-4. de iode eder nimpt he to wedde keleke, boke eder gherwe, dar he ninen weren an ne heuet, vint men it an sinen gheweren, men richtet ouer eme als ouer enen def. Swat he coft anders dinghes unuorholen unde unuorstolen bi daghes lechte unde nicht in beslotenen huse, mach het tughen sulf derde, he behalt sine penninghe dar an, de he dar umme gaf eder dar up dede, mit sinen ede, oft it wol uerstolen is; briet em an den tughe, he uerlust siue penninghe.",
-        "provenienz": "quelle"
+        "text": "Coft de iode eder nimpt he to wedde keleke, boke eder gherwe, dar he ninen weren an ne heuet, vint men it an sinen gheweren, men richtet ouer eme als ouer enen def. Swat he coft anders dinghes unuorholen unde unuorstolen bi daghes lechte unde nicht in beslotenen huse, mach het tughen sulf derde, he behalt sine penninghe dar an, de he dar umme gaf eder dar up dede, mit sinen ede, oft it wol uerstolen is; brict em an den tughe, he uerlust sine penninghe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "Coft §-4. de iode",
-          "lesung": "Coft de iode",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "§-4. de",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "de",
+          "beleg_druck": "Druckbild Lübben S. 67"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "briet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "brict",
+          "beleg_druck": "Druckbild Lübben S. 67"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "siue",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sine",
+          "beleg_druck": "Druckbild Lübben S. 67"
         }
       ],
       "uebersetzung_frei": {
         "text": "Kauft der Jude Kelche, Bücher oder Messgewänder oder nimmt er sie zum Pfand, ohne dafür einen Gewährsmann zu haben, und findet man sie in seiner Gewere, so richtet man über ihn wie über einen Dieb. Was er an anderen Dingen offen und unverstohlen bei Tageslicht und nicht in verschlossenem Haus kauft, das behält er, wenn er es selbdritt bezeugen kann: seine Pfennige, die er dafür gab oder darauf lieh, behält er mit seinem Eid, auch wenn es gestohlen ist. Fehlt ihm das Zeugnis, so verliert er seine Pfennige.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-7-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Kauft der Jude Kelche, Bücher oder Messgewänder oder nimmt er sie zum Pfand, ohne dafür einen Gewährsmann zu haben, und findet man sie in seiner Gewere, so richtet man über ihn wie über einen Dieb.",
+          "adressat": "rolle:jude",
+          "modalitaet": "wird",
+          "handlung": "für Kelche, Bücher oder Messgewand ohne Gewährsmann wie ein Dieb gerichtet",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Coft de iode eder nimpt he to wedde keleke, boke eder gherwe, dar he ninen weren an ne heuet, vint men it an sinen gheweren, men richtet ouer eme als ouer enen def.",
+          "beleg": "lr-iii-7 § 4",
+          "begriffe": [
+            "begriff:judenrecht",
+            "begriff:diebstahl"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-7-s4-r2",
+          "typ": "Rechtssatz",
+          "satz": "Was er an anderen Dingen offen und unverstohlen bei Tageslicht und nicht in verschlossenem Haus kauft, das behält er, wenn er es selbdritt bezeugen kann: seine Pfennige, die er dafür gab oder darauf lieh, behält er mit seinem Eid, auch wenn es gestohlen ist.",
+          "adressat": "rolle:jude",
+          "modalitaet": "darf",
+          "handlung": "für offen bei Tageslicht Gekauftes sein Geld behalten, auch wenn es gestohlen war",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er es selbdritt bezeugt",
+          "ausnahme": null,
+          "wortlaut": "Swat he coft anders dinghes unuorholen unde unuorstolen bi daghes lechte unde nicht in beslotenen huse, mach het tughen sulf derde, he behalt sine penninghe dar an, de he dar umme gaf eder dar up dede, mit sinen ede, oft it wol uerstolen is",
+          "beleg": "lr-iii-7 § 4",
+          "begriffe": [
+            "begriff:judenrecht",
+            "begriff:zeugenbeweis",
+            "begriff:eid",
+            "begriff:kauf"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-13",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 13,
   "zitierform": "Ldr. III 13",
@@ -17,21 +17,41 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:klage",
+      "begriff:buergschaft",
+      "begriff:ladung",
+      "begriff:ungericht"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:klaeger",
+      "rolle:beklagter",
+      "rolle:richter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-67",
+      "art": "inhaltlich",
+      "grund": "Ladung",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-13-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 13 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "68",
         "zeile": 27,
@@ -50,15 +70,118 @@
       },
       "text_ocr": "Wirt en man uor gherichtc dor unghe richte beclaghet, dar hc nicht to antworde nis, unde wirt eme uore ghedeghedinghet, cnmpt den de claghere binnen den deghedinghen an, he mot ene wol bestedigben to rechte limine sine scbuldcghinghe, also langhe bot hc borghen sette uore to comende, wante de richtere weret vrede glienen, de dar claghet unde nicht den, den men an sine ieghenwarde uore ladet.",
       "text_original": {
-        "text": "Wirt en man uor gherichtc dor unghe richte beclaghet, dar hc nicht to antworde nis, unde wirt eme uore ghedeghedinghet, cnmpt den de claghere binnen den deghedinghen an, he mot ene wol bestedigben to rechte limine sine scbuldcghinghe, also langhe bot hc borghen sette uore to comende, wante de richtere weret vrede glienen, de dar claghet unde nicht den, den men an sine ieghenwarde uore ladet.",
-        "provenienz": "quelle"
+        "text": "Wirt en man uor gherichte dor ungherichte beclaghet, dar he nicht to antworde nis, unde wirt eme uore ghedeghedinghet, cumpt den de claghere binnen den deghedinghen an, he mot ene wol bestedighen to rechte umme sine schuldeghinghe, also langhe bet he borghen sette uore to comende, wante de richtere weret vrede ghenen, de dar claghet unde nicht den, den men an sine ieghenwarde uore ladet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gherichtc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gherichte",
+          "beleg_druck": "Druckbild Lübben S. 68"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "unghe richte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ungherichte",
+          "beleg_druck": "Druckbild Lübben S. 68"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hc nicht",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he nicht",
+          "beleg_druck": "Druckbild Lübben S. 68"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "cnmpt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "cumpt",
+          "beleg_druck": "Druckbild Lübben S. 68"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bestedigben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bestedighen",
+          "beleg_druck": "Druckbild Lübben S. 68"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "limine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "umme",
+          "beleg_druck": "Druckbild Lübben S. 68"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "scbuldcghinghe,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schuldeghinghe,",
+          "beleg_druck": "Druckbild Lübben S. 68"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bot",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bet",
+          "beleg_druck": "Druckbild Lübben S. 68"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hc borghen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he borghen",
+          "beleg_druck": "Druckbild Lübben S. 68"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "glienen,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghenen,",
+          "beleg_druck": "Druckbild Lübben S. 68"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wird ein Mann vor Gericht wegen eines Verbrechens verklagt, bei dem er nicht anwesend ist, und wird ihm ein Termin gesetzt, und trifft ihn dann der Kläger innerhalb der Fristen an, so darf er ihn wegen seiner Beschuldigung nach Recht festhalten, so lange, bis er Bürgen stellt, vor Gericht zu erscheinen; denn der Richter gewährt dem Kläger Frieden und nicht dem, den man in seiner Anwesenheit vorlädt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-13-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wird ein Mann vor Gericht wegen eines Verbrechens verklagt, bei dem er nicht anwesend ist, und wird ihm ein Termin gesetzt, und trifft ihn dann der Kläger innerhalb der Fristen an, so darf er ihn wegen seiner Beschuldigung nach Recht festhalten, so lange, bis er Bürgen stellt, vor Gericht zu erscheinen; denn der Richter gewährt dem Kläger Frieden und nicht dem, den man in seiner Anwesenheit vorlädt.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "darf",
+          "handlung": "den geladenen Beklagten bis zur Bürgenstellung festhalten",
+          "objekt": null,
+          "objekt_rolle": "rolle:beklagter",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wirt en man uor gherichte dor ungherichte beclaghet, dar he nicht to antworde nis, unde wirt eme uore ghedeghedinghet, cumpt den de claghere binnen den deghedinghen an, he mot ene wol bestedighen to rechte umme sine schuldeghinghe, also langhe bet he borghen sette uore to comende, wante de richtere weret vrede ghenen, de dar claghet unde nicht den, den men an sine ieghenwarde uore ladet.",
+          "beleg": "lr-iii-13 § 1",
+          "begriffe": [
+            "begriff:klage",
+            "begriff:buergschaft",
+            "begriff:ladung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

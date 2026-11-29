@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-51",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 51,
   "zitierform": "Ldr. III 51",
@@ -17,21 +17,39 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:tierwergeld",
+      "begriff:schadensersatz",
+      "begriff:eid"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:taeter",
+      "rolle:geschaedigter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-48",
+      "art": "inhaltlich",
+      "grund": "Tötung fremden Viehs",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-51-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 51 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "II",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "80",
         "zeile": 15,
@@ -49,15 +67,120 @@
       },
       "text_ocr": "Nu uornemet umme uoghele unde dem wereghelt. Dat hon ghelt men mit enen haluen penninghe, de anet also. De gans mit enen penninghe, de brotgans unde de brothenne mit dren penningben binnen erer brottid, unde de stelanet; dat sulue dot men dat uerken unde dat zickelen binnen eren soghe unde de catten. Dat lam uor uere; dat calf uor sesse. Den uolen uor enen schillinch binnen sinen soghe, unde den hofwart also. Den hunt, den men schaperode het, mit dren schillinghen unde dat swert unde dat iarighe swin. Dat rint mit uer schillinghen. De soghe, de uerkene dreghet eder soghet, mit vif schillinghen. Den vulwassen her also unde den esel; den und unde den tochossen unde de ueltsteiken mit achte schillinghen. Andere ueltperde, de to vulleu arbeyde doghen, mit twelf schillinghen. De auer beneden eren iaren sin, de ghelt men, als eme na eren eldere boret. Dat ridende pert, dar de ridene man sinen herren uppe denet, dat ghelt men | mit enen punde.",
       "text_original": {
-        "text": "Nu uornemet umme uoghele unde dem wereghelt. Dat hon ghelt men mit enen haluen penninghe, de anet also. De gans mit enen penninghe, de brotgans unde de brothenne mit dren penningben binnen erer brottid, unde de stelanet; dat sulue dot men dat uerken unde dat zickelen binnen eren soghe unde de catten. Dat lam uor uere; dat calf uor sesse. Den uolen uor enen schillinch binnen sinen soghe, unde den hofwart also. Den hunt, den men schaperode het, mit dren schillinghen unde dat swert unde dat iarighe swin. Dat rint mit uer schillinghen. De soghe, de uerkene dreghet eder soghet, mit vif schillinghen. Den vulwassen her also unde den esel; den und unde den tochossen unde de ueltsteiken mit achte schillinghen. Andere ueltperde, de to vulleu arbeyde doghen, mit twelf schillinghen. De auer beneden eren iaren sin, de ghelt men, als eme na eren eldere boret. Dat ridende pert, dar de ridene man sinen herren uppe denet, dat ghelt men | mit enen punde.",
-        "provenienz": "quelle"
+        "text": "Nu uornemet umme uoghele unde dere wereghelt. Dat hon ghelt men mit enen haluen penninghe, de anet also. De gans mit enen penninghe, de brotgans unde de brothenne mit dren penninghen binnen erer brottid, unde de stelanet; dat sulue dot men dat uerken unde dat zickelen binnen eren soghe unde de catten. Dat lam uor uere; dat calf uor sesse. Den uolen uor enen schillinch binnen sinen soghe, unde den hofwart also. Den hunt, den men schaperode het, mit dren schillinghen unde dat swert unde dat iarighe swin. Dat rint mit uer schillinghen. De soghe, de uerkene dreghet eder soghet, mit vif schillinghen. Den vulwassen ber also unde den esel; den mul unde den tochossen unde de ueltsterken mit achte schillinghen. Andere ueltperde, de to vullen arbeyde doghen, mit twelf schillinghen. De auer beneden eren iaren sin, de ghelt men, als eme na eren eldere boret. Dat ridende pert, dar de ridene man sinen herren uppe denet, dat ghelt men mit enen punde.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dem",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dere",
+          "beleg_druck": "Druckbild Lübben S. 80"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "penningben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "penninghen",
+          "beleg_druck": "Druckbild Lübben S. 80"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "her also",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ber also",
+          "beleg_druck": "Druckbild Lübben S. 80"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "und unde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mul unde",
+          "beleg_druck": "Druckbild Lübben S. 80"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ueltsteiken",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ueltsterken",
+          "beleg_druck": "Druckbild Lübben S. 80"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vulleu",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vullen",
+          "beleg_druck": "Druckbild Lübben S. 80"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "| mit",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mit",
+          "beleg_druck": "Druckbild Lübben S. 80"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wereghelt",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 80",
+          "hinweis": "„dere wereghelt“: „d“ kursiv; Fn. 2: Hs. ere; Fn. 3: Hs. honuart; Fn. 4: „Den vulwassen ber … mul unde“ fehlt Hs."
+        }
+      ],
       "uebersetzung_frei": {
-        "text": "Nun hört von den Vögeln und Tieren und ihrem Wergeld. Das Huhn bezahlt man mit einem halben Pfennig, die Ente ebenso. Die Gans mit einem Pfennig, die Brutgans und die Bruthenne mit drei Pfennigen während ihrer Brutzeit, ebenso die Lockente; dasselbe gilt für das Ferkel und das Zicklein während der Säugezeit und für die Katze. Das Lamm für vier, das Kalb für sechs. Das Fohlen für einen Schilling während der Säugezeit, den Hofhund ebenso. Den Hund, den man Schäferhund nennt, mit drei Schillingen, ebenso den Wallach und das jährige Schwein. Das Rind mit vier Schillingen. Die Sau, die Ferkel trägt oder säugt, mit fünf Schillingen. Den ausgewachsenen Eber ebenso und den Esel; den Stier, den Zugochsen und den Feldhengst mit acht Schillingen. Andere Feldpferde, die zur vollen Arbeit taugen, mit zwölf Schillingen. Die aber unter ihren Jahren sind, bezahlt man nach dem, was ihnen ihrem Alter nach zusteht. Das Reitpferd, auf dem der berittene Mann seinem Herrn dient, bezahlt man mit einem Pfund.",
-        "provenienz": "ki-entwurf"
+        "text": "Nun hört von den Vögeln und Tieren und ihrem Wergeld. Das Huhn bezahlt man mit einem halben Pfennig, die Ente ebenso. Die Gans mit einem Pfennig, die Brutgans und die Bruthenne mit drei Pfennigen während ihrer Brutzeit, ebenso die Lockente; dasselbe gilt für das Ferkel und das Zicklein während der Säugezeit und für die Katze. Das Lamm für vier, das Kalb für sechs. Das Fohlen für einen Schilling während der Säugezeit, den Hofhund ebenso. Den Hund, den man Schäferhund nennt, mit drei Schillingen, ebenso „dat swert“ und das jährige Schwein. Das Rind mit vier Schillingen. Die Sau, die Ferkel trägt oder säugt, mit fünf Schillingen. Den ausgewachsenen Eber ebenso und den Esel; das Maultier, den Zugochsen und die Feldstute mit acht Schillingen. Andere Feldpferde, die zur vollen Arbeit taugen, mit zwölf Schillingen. Die aber unter ihren Jahren sind, bezahlt man nach dem, was ihnen ihrem Alter nach zusteht. Das Reitpferd, auf dem der berittene Mann seinem Herrn dient, bezahlt man mit einem Pfund.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "„den mul“ = Maultier (frühere Übertragung „Stier“); „dat swert“ ist im Druck unklar, „ueltsterken“ als Feldstute gelesen (unsicher)."
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-51-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Das Huhn bezahlt man mit einem halben Pfennig, die Ente ebenso. Die Gans mit einem Pfennig, die Brutgans und die Bruthenne mit drei Pfennigen während ihrer Brutzeit, ebenso die Lockente; dasselbe gilt für das Ferkel und das Zicklein während der Säugezeit und für die Katze. Das Lamm für vier, das Kalb für sechs.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "muss",
+          "handlung": "Geflügel und Kleintiere mit festen Pfennigsätzen bezahlen: Huhn und Ente einen halben, Gans einen, Lamm vier, Kalb sechs Pfennige",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Dat hon ghelt men mit enen haluen penninghe, de anet also. De gans mit enen penninghe, de brotgans unde de brothenne mit dren penninghen binnen erer brottid, unde de stelanet; dat sulue dot men dat uerken unde dat zickelen binnen eren soghe unde de catten. Dat lam uor uere; dat calf uor sesse.",
+          "beleg": "lr-iii-51 § 1",
+          "begriffe": [
+            "begriff:tierwergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-51-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Ein Rind kostet vier Schillinge, eine trächtige oder säugende Sau fünf, Maultier, Zugochse und Feldstute acht, ein volles Arbeitspferd zwölf Schillinge, das Reitpferd eines Dienstmanns ein Pfund.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "muss",
+          "handlung": "Großvieh mit festen Schillingsätzen bezahlen: Rind vier, Sau fünf, Zugochse acht, Arbeitspferd zwölf Schillinge, Reitpferd ein Pfund",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Dat rint mit uer schillinghen. De soghe, de uerkene dreghet eder soghet, mit vif schillinghen. Den vulwassen ber also unde den esel; den mul unde den tochossen unde de ueltsterken mit achte schillinghen. Andere ueltperde, de to vullen arbeyde doghen, mit twelf schillinghen. De auer beneden eren iaren sin, de ghelt men, als eme na eren eldere boret. Dat ridende pert, dar de ridene man sinen herren uppe denet, dat ghelt men mit enen punde.",
+          "beleg": "lr-iii-51 § 1",
+          "begriffe": [
+            "begriff:tierwergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-51-s2",
@@ -82,15 +205,63 @@
       },
       "text_ocr": "Riddere perdevi, orsen, telderen unde runtziden nis nin wereghelt ghesat, noch mesteswinen; dar umme sal men se unde alle aarende haue wedergheuen eder ghelden na der werderinghe des, de se uorlos, ghene ne minnere se mit sinene ede, de se ghelden sal.",
       "text_original": {
-        "text": "Riddere perdevi, orsen, telderen unde runtziden nis nin wereghelt ghesat, noch mesteswinen; dar umme sal men se unde alle aarende haue wedergheuen eder ghelden na der werderinghe des, de se uorlos, ghene ne minnere se mit sinene ede, de se ghelden sal.",
-        "provenienz": "quelle"
+        "text": "Riddere perden, orsen, telderen unde runtziden nis nin wereghelt ghesat, noch mesteswinen; dar umme sal men se unde alle uarende haue wedergheuen eder ghelden na der werderinghe des, de se uorlos, ghene ne minnere se mit sinene ede, de se ghelden sal.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "perdevi,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "perden,",
+          "beleg_druck": "Druckbild Lübben S. 80"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "aarende",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uarende",
+          "beleg_druck": "Druckbild Lübben S. 80"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Riddere",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 80",
+          "hinweis": "„Riddere perden“: „n“ kursiv; Fn. 5: Hs. perde"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Für Ritterpferde, Rosse, Zelter und Rösser ist kein Wergeld festgesetzt, ebenso wenig für Mastschweine; darum soll man sie und alle fahrende Habe zurückgeben oder nach der Schätzung dessen bezahlen, der sie verlor, sofern der Zahlungspflichtige sie nicht mit seinem Eid mindert.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-51-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Für Ritterpferde, Rosse, Zelter und Rösser ist kein Wergeld festgesetzt, ebenso wenig für Mastschweine; darum soll man sie und alle fahrende Habe zurückgeben oder nach der Schätzung dessen bezahlen, der sie verlor, sofern der Zahlungspflichtige sie nicht mit seinem Eid mindert.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "muss",
+          "handlung": "Ritterpferde, Zelter und Mastschweine zurückgeben oder nach Schätzung zahlen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn er die Schätzung mit Eid mindert",
+          "wortlaut": "Riddere perden, orsen, telderen unde runtziden nis nin wereghelt ghesat, noch mesteswinen; dar umme sal men se unde alle uarende haue wedergheuen eder ghelden na der werderinghe des, de se uorlos, ghene ne minnere se mit sinene ede, de se ghelden sal.",
+          "beleg": "lr-iii-51 § 2",
+          "begriffe": [
+            "begriff:tierwergeld",
+            "begriff:schadensersatz",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

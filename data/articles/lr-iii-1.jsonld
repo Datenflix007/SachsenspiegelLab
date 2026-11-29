@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-1",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 1,
   "zitierform": "Ldr. III 1",
@@ -17,21 +17,49 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:notzucht",
+      "begriff:gebaeude",
+      "begriff:gerueftefolge",
+      "begriff:strafe"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:richter",
+      "rolle:frau",
+      "rolle:maget",
+      "rolle:taeter",
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-64",
+      "art": "inhaltlich",
+      "grund": "Klage der Notzucht",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-iii-46",
+      "art": "inhaltlich",
+      "grund": "Notzucht",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-1-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 1 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XX"
+      },
       "luebben": {
         "seite": "65",
         "zeile": 13,
@@ -49,24 +77,140 @@
       },
       "text_ocr": "Vinme niner hande ungherichte sal men uphowen dorp-IH, 1, ghebow, it ne si dat dar mnghet eder wif inne ghenodeghet werde eder ghenodeghet ingheuort si, dar sal men ouer richten eder men mitredet mit rechte. Wirt dar auer er ouer gheiichtet, den ghene uore come unde sie der not untredet, men ne ghelt es eme nicht, wante men it nicht untredede, er dar gherichte ouer ghinch. Al leuendich dinch, dat in der notnunfte was, sal men honenden.",
       "text_original": {
-        "text": "Vinme niner hande ungherichte sal men uphowen dorp-IH, 1, ghebow, it ne si dat dar mnghet eder wif inne ghenodeghet werde eder ghenodeghet ingheuort si, dar sal men ouer richten eder men mitredet mit rechte. Wirt dar auer er ouer gheiichtet, den ghene uore come unde sie der not untredet, men ne ghelt es eme nicht, wante men it nicht untredede, er dar gherichte ouer ghinch. Al leuendich dinch, dat in der notnunfte was, sal men honenden.",
-        "provenienz": "quelle"
+        "text": "Vmme niner hande ungherichte sal men uphowen dorpghebow, it ne si dat dar maghet eder wif inne ghenodeghet werde eder ghenodeghet ingheuort si, dar sal men ouer richten eder men untredet mit rechte. Wirt dar auer er ouer gherichtet, den ghene uore come unde sic der not untredet, men ne ghelt es eme nicht, wante men it nicht untredede, er dar gherichte ouer ghinch. Al leuendich dinch, dat in der notnunfte was, sal men houenden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "dorp-IH, 1, ghebow",
-          "lesung": "dorpghebow",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "Vinme",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Vmme",
+          "beleg_druck": "Druckbild Lübben S. 65"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dorp-IH, 1, ghebow,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dorpghebow,",
+          "beleg_druck": "Druckbild Lübben S. 65"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mnghet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "maghet",
+          "beleg_druck": "Druckbild Lübben S. 65"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mitredet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "untredet",
+          "beleg_druck": "Druckbild Lübben S. 65"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gheiichtet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gherichtet,",
+          "beleg_druck": "Druckbild Lübben S. 65"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 65"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "honenden.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "houenden.",
+          "beleg_druck": "Druckbild Lübben S. 65"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Vinme",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 65",
+          "hinweis": "„houenden“: Fn. 4 (S. 65): d. i. hoveden"
         }
       ],
       "uebersetzung_frei": {
         "text": "Wegen keines Verbrechens soll man Gebäude im Dorf niederreißen, es sei denn, dass darin eine Jungfrau oder Frau vergewaltigt oder vergewaltigt hineingebracht wurde; darüber soll man richten oder man reinigt es mit Recht. Wird aber darüber gerichtet, bevor jener vorkommt und sich von der Not reinigt, so ersetzt man es ihm nicht, weil man es nicht gereinigt hat, bevor das Gericht darüber erging. Alles Lebendige, das bei der Notzucht war, soll man enthaupten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-1-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wegen keines Verbrechens soll man Gebäude im Dorf niederreißen, es sei denn, dass darin eine Jungfrau oder Frau vergewaltigt oder vergewaltigt hineingebracht wurde; darüber soll man richten oder man reinigt es mit Recht.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "Dorfgebäude wegen eines Ungerichts niederreißen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn darin eine Frau genotzüchtigt oder genotzüchtigt hineingebracht wurde",
+          "wortlaut": "Vmme niner hande ungherichte sal men uphowen dorpghebow, it ne si dat dar maghet eder wif inne ghenodeghet werde eder ghenodeghet ingheuort si, dar sal men ouer richten eder men untredet mit rechte.",
+          "beleg": "lr-iii-1 § 1",
+          "begriffe": [
+            "begriff:gebaeude",
+            "begriff:notzucht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-1-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wird aber darüber gerichtet, bevor jener vorkommt und sich von der Not reinigt, so ersetzt man es ihm nicht, weil man es nicht gereinigt hat, bevor das Gericht darüber erging.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "keinen Ersatz erhalten, wenn er sich erst nach dem Gericht von der Not reinigt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wirt dar auer er ouer gherichtet, den ghene uore come unde sic der not untredet, men ne ghelt es eme nicht, wante men it nicht untredede, er dar gherichte ouer ghinch.",
+          "beleg": "lr-iii-1 § 1",
+          "begriffe": [
+            "begriff:gebaeude",
+            "begriff:notzucht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-1-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Alles Lebendige, das bei der Notzucht war, soll man enthaupten.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "Alles Lebendige, das bei der Notzucht war, wird enthauptet",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Al leuendich dinch, dat in der notnunfte was, sal men houenden.",
+          "beleg": "lr-iii-1 § 1",
+          "begriffe": [
+            "begriff:notzucht",
+            "begriff:strafe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-1-s2",
@@ -91,15 +235,54 @@
       },
       "text_ocr": "Alle de deme ruchte uolghet, haldet se uppe den claghere unde den uredebrekere, dennoch he nicht uorwunnen ne wirt, se ne lidet dar umme nine not, erste se ene uor richte brineghen.",
       "text_original": {
-        "text": "Alle de deme ruchte uolghet, haldet se uppe den claghere unde den uredebrekere, dennoch he nicht uorwunnen ne wirt, se ne lidet dar umme nine not, erste se ene uor richte brineghen.",
-        "provenienz": "quelle"
+        "text": "Alle de deme ruchte uolghet, haldet se uppe den claghere unde den uredebrekere, dennoch he nicht uorwunnen ne wirt, se ne lidet dar umme nine not, erste se ene uor richte brincghen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "brineghen.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "brincghen.",
+          "beleg_druck": "Druckbild Lübben S. 65"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dennoch he",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 65",
+          "hinweis": "Fn. 5: Hs. de noch"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Alle, die dem Gerüfte folgen und den Kläger und den Friedensbrecher festhalten, leiden deswegen keine Not, auch wenn dieser nicht überführt wird, sofern sie ihn vor Gericht bringen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-1-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Alle, die dem Gerüfte folgen und den Kläger und den Friedensbrecher festhalten, leiden deswegen keine Not, auch wenn dieser nicht überführt wird, sofern sie ihn vor Gericht bringen.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "beim Gerüfte Kläger und Täter festhalten, ohne dafür zu leiden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er sie vor Gericht bringt",
+          "ausnahme": null,
+          "wortlaut": "Alle de deme ruchte uolghet, haldet se uppe den claghere unde den uredebrekere, dennoch he nicht uorwunnen ne wirt, se ne lidet dar umme nine not, erste se ene uor richte brincghen.",
+          "beleg": "lr-iii-1 § 2",
+          "begriffe": [
+            "begriff:gerueftefolge",
+            "begriff:geruefte"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

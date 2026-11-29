@@ -1,6 +1,6 @@
 {
-  "anzahl": 58,
-  "ok": 58,
+  "anzahl": 89,
+  "ok": 89,
   "abweichungen": 0,
   "ergebnisse": [
     {
@@ -23,11 +23,13 @@
       "kategorie": "rolle",
       "erwartet": [
         "lr-i-42",
-        "lr-i-45"
+        "lr-i-45",
+        "lr-iii-45"
       ],
       "ergebnis": [
         "lr-i-42",
-        "lr-i-45"
+        "lr-i-45",
+        "lr-iii-45"
       ],
       "status": "ok"
     },
@@ -37,11 +39,13 @@
       "kategorie": "verbot",
       "erwartet": [
         "lr-i-31",
-        "lr-i-45"
+        "lr-i-45",
+        "lr-iii-38"
       ],
       "ergebnis": [
         "lr-i-31",
-        "lr-i-45"
+        "lr-i-45",
+        "lr-iii-38"
       ],
       "status": "ok"
     },
@@ -294,10 +298,12 @@
       "frage": "Wem hat Gott das weltliche Schwert gegeben?",
       "kategorie": "begriff",
       "erwartet": [
-        "lr-i-1"
+        "lr-i-1",
+        "lr-iii-44"
       ],
       "ergebnis": [
-        "lr-i-1"
+        "lr-i-1",
+        "lr-iii-44"
       ],
       "status": "ok"
     },
@@ -335,7 +341,14 @@
         "lr-i-47",
         "lr-i-5",
         "lr-i-51",
-        "lr-i-52"
+        "lr-i-52",
+        "lr-ii-21",
+        "lr-ii-23",
+        "lr-ii-63",
+        "lr-ii-64",
+        "lr-iii-3",
+        "lr-iii-38",
+        "lr-iii-45"
       ],
       "ergebnis": [
         "lr-i-11",
@@ -355,7 +368,14 @@
         "lr-i-47",
         "lr-i-5",
         "lr-i-51",
-        "lr-i-52"
+        "lr-i-52",
+        "lr-ii-21",
+        "lr-ii-23",
+        "lr-ii-63",
+        "lr-ii-64",
+        "lr-iii-3",
+        "lr-iii-38",
+        "lr-iii-45"
       ],
       "status": "ok"
     },
@@ -644,10 +664,28 @@
       "frage": "Wann muss man dem Richter Gewette zahlen?",
       "kategorie": "pflicht",
       "erwartet": [
-        "lr-i-53"
+        "lr-i-53",
+        "lr-ii-11",
+        "lr-ii-12",
+        "lr-ii-22",
+        "lr-ii-29",
+        "lr-ii-42",
+        "lr-ii-5",
+        "lr-ii-61",
+        "lr-iii-15",
+        "lr-iii-23"
       ],
       "ergebnis": [
-        "lr-i-53"
+        "lr-i-53",
+        "lr-ii-11",
+        "lr-ii-12",
+        "lr-ii-22",
+        "lr-ii-29",
+        "lr-ii-42",
+        "lr-ii-5",
+        "lr-ii-61",
+        "lr-iii-15",
+        "lr-iii-23"
       ],
       "status": "ok"
     },
@@ -730,10 +768,14 @@
       "frage": "Was geschieht mit einem Verfesteten, der ungefangen vor Gericht erscheint?",
       "kategorie": "verfahren",
       "erwartet": [
-        "lr-i-68"
+        "lr-i-68",
+        "lr-ii-4",
+        "lr-iii-17"
       ],
       "ergebnis": [
-        "lr-i-68"
+        "lr-i-68",
+        "lr-ii-4",
+        "lr-iii-17"
       ],
       "status": "ok"
     },
@@ -742,10 +784,406 @@
       "frage": "Was muss der Bürge zahlen, wenn er den Verklagten nicht vor Gericht bringt?",
       "kategorie": "pflicht",
       "erwartet": [
-        "lr-i-65"
+        "lr-i-65",
+        "lr-iii-9"
       ],
       "ergebnis": [
-        "lr-i-65"
+        "lr-i-65",
+        "lr-iii-9"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-61",
+      "frage": "Welche Gründe gelten als echte Not?",
+      "kategorie": "begriff",
+      "erwartet": [
+        "lr-ii-7"
+      ],
+      "ergebnis": [
+        "lr-ii-7"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-62",
+      "frage": "Welche Strafe bekommt ein Dieb?",
+      "kategorie": "verfahren",
+      "erwartet": [
+        "lr-ii-13",
+        "lr-ii-28",
+        "lr-ii-39"
+      ],
+      "ergebnis": [
+        "lr-ii-13",
+        "lr-ii-28",
+        "lr-ii-39"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-63",
+      "frage": "Was geschieht, wenn jemand einen anderen in Not erschlägt?",
+      "kategorie": "verfahren",
+      "erwartet": [
+        "lr-ii-14"
+      ],
+      "ergebnis": [
+        "lr-ii-14"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-64",
+      "frage": "Wohin zieht man ein gescholtenes Urteil?",
+      "kategorie": "verfahren",
+      "erwartet": [
+        "lr-ii-12"
+      ],
+      "ergebnis": [
+        "lr-ii-12"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-65",
+      "frage": "Wie viel ist für einen abgeschlagenen Finger zu zahlen?",
+      "kategorie": "pflicht",
+      "erwartet": [
+        "lr-ii-16"
+      ],
+      "ergebnis": [
+        "lr-ii-16"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-66",
+      "frage": "Wer haftet, wenn ein Hund oder Ochse jemanden verletzt?",
+      "kategorie": "pflicht",
+      "erwartet": [
+        "lr-ii-40",
+        "lr-ii-47",
+        "lr-ii-54",
+        "lr-ii-62",
+        "lr-iii-49"
+      ],
+      "ergebnis": [
+        "lr-ii-40",
+        "lr-ii-47",
+        "lr-ii-54",
+        "lr-ii-62",
+        "lr-iii-49"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-67",
+      "frage": "Was geschieht mit einem Münzmeister, der falsche Pfennige ausgibt?",
+      "kategorie": "verfahren",
+      "erwartet": [
+        "lr-ii-26"
+      ],
+      "ergebnis": [
+        "lr-ii-26"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-68",
+      "frage": "Wer ist vom Zoll befreit?",
+      "kategorie": "recht",
+      "erwartet": [
+        "lr-ii-27"
+      ],
+      "ergebnis": [
+        "lr-ii-27"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-69",
+      "frage": "Wie bekomme ich mein gestohlenes Gut von einem Käufer zurück?",
+      "kategorie": "verfahren",
+      "erwartet": [
+        "lr-ii-36"
+      ],
+      "ergebnis": [
+        "lr-ii-36"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-70",
+      "frage": "Was bekommt ein Knecht, den der Herr vertreibt?",
+      "kategorie": "recht",
+      "erwartet": [
+        "lr-ii-32"
+      ],
+      "ergebnis": [
+        "lr-ii-32"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-71",
+      "frage": "Was muss man mit gefundenen Sachen tun?",
+      "kategorie": "pflicht",
+      "erwartet": [
+        "lr-ii-29",
+        "lr-ii-37"
+      ],
+      "ergebnis": [
+        "lr-ii-29",
+        "lr-ii-37"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-72",
+      "frage": "Was muss der Dorfhirte ersetzen?",
+      "kategorie": "pflicht",
+      "erwartet": [
+        "lr-ii-48",
+        "lr-ii-54"
+      ],
+      "ergebnis": [
+        "lr-ii-48",
+        "lr-ii-54"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-73",
+      "frage": "Kann die Minderheit im Dorf einem Beschluss widersprechen?",
+      "kategorie": "recht",
+      "erwartet": [
+        "lr-ii-55"
+      ],
+      "ergebnis": [
+        "lr-ii-55"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-74",
+      "frage": "Wie weit müssen Ofen und Schweinestall vom Zaun entfernt sein?",
+      "kategorie": "pflicht",
+      "erwartet": [
+        "lr-ii-49",
+        "lr-ii-50",
+        "lr-ii-51"
+      ],
+      "ergebnis": [
+        "lr-ii-49",
+        "lr-ii-50",
+        "lr-ii-51"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-75",
+      "frage": "Wann hat man an einem Gut rechte Gewere?",
+      "kategorie": "begriff",
+      "erwartet": [
+        "lr-ii-44"
+      ],
+      "ergebnis": [
+        "lr-ii-44"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-76",
+      "frage": "Wer muss den Damm gegen die Flut befestigen?",
+      "kategorie": "pflicht",
+      "erwartet": [
+        "lr-ii-56"
+      ],
+      "ergebnis": [
+        "lr-ii-56"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-77",
+      "frage": "Wer weicht auf der Straße wem aus?",
+      "kategorie": "pflicht",
+      "erwartet": [
+        "lr-ii-59"
+      ],
+      "ergebnis": [
+        "lr-ii-59"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-78",
+      "frage": "Darf eine Frau Vorsprecherin vor Gericht sein?",
+      "kategorie": "recht",
+      "erwartet": [
+        "lr-ii-63"
+      ],
+      "ergebnis": [
+        "lr-ii-63"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-79",
+      "frage": "Kann ein Kind wegen einer Tat sein Leben verwirken?",
+      "kategorie": "recht",
+      "erwartet": [
+        "lr-ii-65"
+      ],
+      "ergebnis": [
+        "lr-ii-65"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-80",
+      "frage": "Welche Orte und Personen stehen unter dem alten Frieden?",
+      "kategorie": "begriff",
+      "erwartet": [
+        "lr-ii-66"
+      ],
+      "ergebnis": [
+        "lr-ii-66"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-81",
+      "frage": "Wann wird eine Burg verfestet?",
+      "kategorie": "verfahren",
+      "erwartet": [
+        "lr-ii-72"
+      ],
+      "ergebnis": [
+        "lr-ii-72"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-82",
+      "frage": "In welchen Wäldern ist das Jagen verboten?",
+      "kategorie": "begriff",
+      "erwartet": [
+        "lr-ii-61"
+      ],
+      "ergebnis": [
+        "lr-ii-61"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-83",
+      "frage": "Wie wird eine schwangere Frau bestraft?",
+      "kategorie": "verfahren",
+      "erwartet": [
+        "lr-iii-3"
+      ],
+      "ergebnis": [
+        "lr-iii-3"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-84",
+      "frage": "Was gilt, wenn ein Jude gestohlene Sachen gekauft hat?",
+      "kategorie": "recht",
+      "erwartet": [
+        "lr-iii-7"
+      ],
+      "ergebnis": [
+        "lr-iii-7"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-85",
+      "frage": "Muss der Verwahrer gestohlenes Gut ersetzen?",
+      "kategorie": "recht",
+      "erwartet": [
+        "lr-iii-5"
+      ],
+      "ergebnis": [
+        "lr-iii-5"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-86",
+      "frage": "Woher kommt nach Eike von Repgow die Unfreiheit?",
+      "kategorie": "begriff",
+      "erwartet": [
+        "lr-iii-42"
+      ],
+      "ergebnis": [
+        "lr-iii-42"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-87",
+      "frage": "Wie viel Wergeld hat ein Schöffenbarfreier?",
+      "kategorie": "begriff",
+      "erwartet": [
+        "lr-iii-45"
+      ],
+      "ergebnis": [
+        "lr-iii-45"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-88",
+      "frage": "Welche Buße bekommt ein Spielmann?",
+      "kategorie": "begriff",
+      "erwartet": [
+        "lr-iii-45"
+      ],
+      "ergebnis": [
+        "lr-iii-45"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-89",
+      "frage": "Wer ist Richter über den Kaiser?",
+      "kategorie": "verfahren",
+      "erwartet": [
+        "lr-iii-52"
+      ],
+      "ergebnis": [
+        "lr-iii-52"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-90",
+      "frage": "Was geschieht mit einem Schuldner, der nicht zahlen kann?",
+      "kategorie": "verfahren",
+      "erwartet": [
+        "lr-iii-39"
+      ],
+      "ergebnis": [
+        "lr-iii-39"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-91",
+      "frage": "Was kostet ein getötetes Huhn?",
+      "kategorie": "pflicht",
+      "erwartet": [
+        "lr-iii-48",
+        "lr-iii-51"
+      ],
+      "ergebnis": [
+        "lr-iii-48",
+        "lr-iii-51"
       ],
       "status": "ok"
     }

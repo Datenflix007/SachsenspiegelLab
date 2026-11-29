@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-16",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 16,
   "zitierform": "Ldr. II 16",
@@ -17,14 +17,38 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:koerperverletzung",
+      "begriff:busse-wergeld",
+      "begriff:strafe",
+      "begriff:zweikampf",
+      "begriff:gewaehrschaft",
+      "begriff:gewette"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:taeter",
+      "rolle:fronbote",
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-13",
+      "art": "inhaltlich",
+      "grund": "Strafen",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-68",
+      "art": "inhaltlich",
+      "grund": "Verfestung wegen Wunden",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-16-s1",
@@ -49,31 +73,65 @@
       },
       "text_ocr": "Ghewere sal iewelik IT, 16, man dem umme dotslach unde lemnisse vnde umme wunden uor sinen heren, den he bestad, unde uor sinen swertmaghe.",
       "text_original": {
-        "text": "Ghewere sal iewelik IT, 16, man dem umme dotslach unde lemnisse vnde umme wunden uor sinen heren, den he bestad, unde uor sinen swertmaghe.",
-        "provenienz": "quelle"
+        "text": "Ghewere sal iewelik man don umme dotslach unde lemnisse vnde umme wunden uor sinen heren, den he bestad, unde uor sinen swertmaghe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "IT, 16, ",
-          "lesung": "",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "IT, 16, man",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "man",
+          "beleg_druck": "Druckbild Lübben S. 45"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dem",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "don",
+          "beleg_druck": "Druckbild Lübben S. 45"
         }
       ],
       "uebersetzung_frei": {
         "text": "Gewähr soll jeder Mann für Totschlag, Lähmung und Wunden leisten gegenüber dem Herrn, bei dem er im Dienst steht, und gegenüber seinem Schwertmagen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-16-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Gewähr soll jeder Mann für Totschlag, Lähmung und Wunden leisten gegenüber dem Herrn, bei dem er im Dienst steht, und gegenüber seinem Schwertmagen.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "für Totschlag, Lähmung und Wunden Gewähr leisten vor Herrn und Schwertmagen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ghewere sal iewelik man don umme dotslach unde lemnisse vnde umme wunden uor sinen heren, den he bestad, unde uor sinen swertmaghe.",
+          "beleg": "lr-ii-16 § 1",
+          "begriffe": [
+            "begriff:gewaehrschaft",
+            "begriff:totschlag",
+            "begriff:koerperverletzung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-16-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. II 16 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "45",
         "zeile": 5,
@@ -91,15 +149,64 @@
       },
       "text_ocr": "Swe den andren lemed eder wundet, wirt hes beredet, men sleyt eme de hant af. Swelich ungherichte inen auer uppen man beredet mit campe, dat gad eme in dat lif.",
       "text_original": {
-        "text": "Swe den andren lemed eder wundet, wirt hes beredet, men sleyt eme de hant af. Swelich ungherichte inen auer uppen man beredet mit campe, dat gad eme in dat lif.",
-        "provenienz": "quelle"
+        "text": "Swe den andren lemed eder wundet, wirt hes beredet, men sleyt eme de hant af. Swelich ungherichte men auer uppen man beredet mit campe, dat gad eme in dat lif.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "inen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "men",
+          "beleg_druck": "Druckbild Lübben S. 45"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer einen anderen lähmt oder verwundet und dessen überführt wird, dem schlägt man die Hand ab. Welches Verbrechen man aber gegen einen Mann mit Kampf erweist, das geht ihm an den Leib.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-16-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer einen anderen lähmt oder verwundet und dessen überführt wird, dem schlägt man die Hand ab.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "wird",
+          "handlung": "für Lähmung oder Verwundung die Hand verlieren",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe den andren lemed eder wundet, wirt hes beredet, men sleyt eme de hant af.",
+          "beleg": "lr-ii-16 § 2",
+          "begriffe": [
+            "begriff:strafe",
+            "begriff:koerperverletzung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-16-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Welches Verbrechen man aber gegen einen Mann mit Kampf erweist, das geht ihm an den Leib.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "wird",
+          "handlung": "bei Überführung im Kampf am Leib gestraft",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swelich ungherichte men auer uppen man beredet mit campe, dat gad eme in dat lif.",
+          "beleg": "lr-ii-16 § 2",
+          "begriffe": [
+            "begriff:strafe",
+            "begriff:zweikampf"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-16-s3",
@@ -124,22 +231,72 @@
       },
       "text_ocr": "lewelich man heuet böte na siner bort, he ne hebbe se uorwracht.",
       "text_original": {
-        "text": "lewelich man heuet böte na siner bort, he ne hebbe se uorwracht.",
-        "provenienz": "quelle"
+        "text": "Iewelich man heuet bote na siner bort, he ne hebbe se uorwracht.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lewelich",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Iewelich",
+          "beleg_druck": "Druckbild Lübben S. 45"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote",
+          "beleg_druck": "Druckbild Lübben S. 45"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Jeder Mann hat Buße nach seiner Geburt, es sei denn, er hat sie verwirkt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-16-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Jeder Mann hat Buße nach seiner Geburt, es sei denn, er hat sie verwirkt.",
+          "adressat": "rolle:person",
+          "modalitaet": "ist",
+          "handlung": "zu Buße nach seiner Geburt berechtigt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn er sie verwirkt hat",
+          "wortlaut": "Iewelich man heuet bote na siner bort, he ne hebbe se uorwracht.",
+          "beleg": "lr-ii-16 § 3",
+          "begriffe": [
+            "begriff:busse-wergeld",
+            "begriff:geburtsrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-16-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Ldr. II 16 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "45",
         "zeile": 9,
@@ -157,22 +314,55 @@
       },
       "text_ocr": "Swen de urone boc!e deme richtere weddet, dor dat he ene an sinen richte uorsumet hebbe, so weddet he des coninghes malder, dat sint twe unde dertich slaghe mit ener gronen ekenen gart, de twier dum elen lanc si.",
       "text_original": {
-        "text": "Swen de urone boc!e deme richtere weddet, dor dat he ene an sinen richte uorsumet hebbe, so weddet he des coninghes malder, dat sint twe unde dertich slaghe mit ener gronen ekenen gart, de twier dum elen lanc si.",
-        "provenienz": "quelle"
+        "text": "Swen de urone bode deme richtere weddet, dor dat he ene an sinen richte uorsumet hebbe, so weddet he des coninghes malder, dat sint twe unde dertich slaghe mit ener gronen ekenen gart, de twier dum elen lanc si.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "boc!e",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bode",
+          "beleg_druck": "Druckbild Lübben S. 45"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wenn der Fronbote dem Richter Gewette schuldet, weil er ihn in seinem Gericht versäumt hat, so verwettet er des Königs Malter, das sind zweiunddreißig Schläge mit einer grünen Eichengerte, die zwei Ellen lang ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-16-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wenn der Fronbote dem Richter Gewette schuldet, weil er ihn in seinem Gericht versäumt hat, so verwettet er des Königs Malter, das sind zweiunddreißig Schläge mit einer grünen Eichengerte, die zwei Ellen lang ist.",
+          "adressat": "rolle:fronbote",
+          "modalitaet": "muss",
+          "handlung": "für Versäumnis des Gerichts des Königs Malter erleiden: 32 Schläge",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swen de urone bode deme richtere weddet, dor dat he ene an sinen richte uorsumet hebbe, so weddet he des coninghes malder, dat sint twe unde dertich slaghe mit ener gronen ekenen gart, de twier dum elen lanc si.",
+          "beleg": "lr-ii-16 § 4",
+          "begriffe": [
+            "begriff:gewette"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-16-s5",
       "typ": "Paragraph",
       "nr": 5,
       "zitierform": "Ldr. II 16 § 5",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "45",
         "zeile": 12,
@@ -190,22 +380,56 @@
       },
       "text_ocr": "Swelich man an munde, an nesen, an oghen, an tunghen, an oren, an banden, an uoten unde an des mannes maght desser iewelich belemet wirt, unde sal men eme beteren, men mot it eme ghelden mit enen haluen weregelde.",
       "text_original": {
-        "text": "Swelich man an munde, an nesen, an oghen, an tunghen, an oren, an banden, an uoten unde an des mannes maght desser iewelich belemet wirt, unde sal men eme beteren, men mot it eme ghelden mit enen haluen weregelde.",
-        "provenienz": "quelle"
+        "text": "Swelich man an munde, an nesen, an oghen, an tunghen, an oren, an handen, an uoten unde an des mannes maght desser iewelich belemet wirt, unde sal men eme beteren, men mot it eme ghelden mit enen haluen weregelde.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "banden,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "handen,",
+          "beleg_druck": "Druckbild Lübben S. 45"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wird ein Mann an Mund, Nase, Augen, Zunge, Ohren, Händen, Füßen oder am Glied verletzt, so dass er eines davon verliert, und soll man es ihm bessern, so muss man es mit einem halben Wergeld bezahlen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-16-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wird ein Mann an Mund, Nase, Augen, Zunge, Ohren, Händen, Füßen oder am Glied verletzt, so dass er eines davon verliert, und soll man es ihm bessern, so muss man es mit einem halben Wergeld bezahlen.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "muss",
+          "handlung": "für Lähmung an Mund, Nase, Augen, Zunge, Ohren, Händen, Füßen oder Gemächt ein halbes Wergeld zahlen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swelich man an munde, an nesen, an oghen, an tunghen, an oren, an handen, an uoten unde an des mannes maght desser iewelich belemet wirt, unde sal men eme beteren, men mot it eme ghelden mit enen haluen weregelde.",
+          "beleg": "lr-ii-16 § 5",
+          "begriffe": [
+            "begriff:koerperverletzung",
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-16-s6",
       "typ": "Paragraph",
       "nr": 6,
       "zitierform": "Ldr. II 16 § 6",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "45",
         "zeile": 16,
@@ -223,15 +447,63 @@
       },
       "text_ocr": "Iewelik uingher unde tene heuet sine sunderliken böte, na den dat eme an dem weregelde boret, sin tegede del.",
       "text_original": {
-        "text": "Iewelik uingher unde tene heuet sine sunderliken böte, na den dat eme an dem weregelde boret, sin tegede del.",
-        "provenienz": "quelle"
+        "text": "Iewelik uingher unde tene heuet sine sunderliken bote, na den dat eme an dem weregelde boret, sin tegede del.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote,",
+          "beleg_druck": "Druckbild Lübben S. 45"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Iewelik uingher",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 45",
+          "hinweis": "Fn. 1: Hs. Sewelik"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
-        "text": "Jeder Finger und Zahn hat seine besondere Buße, nach dem, was ihm vom Wergeld zusteht, den zehnten Teil.",
-        "provenienz": "ki-entwurf"
+        "text": "Jeder Finger und jede Zehe hat ihre besondere Buße, nach dem, was ihm vom Wergeld zusteht, den zehnten Teil.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "„tene“ als Zehe gelesen; frühere Übertragung „Zahn“."
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-16-s6-r1",
+          "typ": "Rechtssatz",
+          "satz": "Jeder Finger und jede Zehe hat ihre besondere Buße, den zehnten Teil dessen, was vom Wergeld zukommt.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "muss",
+          "handlung": "für Finger und Zehen je den zehnten Teil des Wergelds zahlen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Iewelik uingher unde tene heuet sine sunderliken bote, na den dat eme an dem weregelde boret, sin tegede del.",
+          "beleg": "lr-ii-16 § 6",
+          "begriffe": [
+            "begriff:koerperverletzung",
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-16-s7",
@@ -256,22 +528,56 @@
       },
       "text_ocr": "De wile de man nicht ne sterft, swo dicke men ene wundet eder lernet in ener dat, men beteret ene mit enen haluen weregelde. Wo dicke men auer enen lamen man anderwaruen belemet in enen andren lede, also dicke sal men eme beteren mit enen haluen weregelde.",
       "text_original": {
-        "text": "De wile de man nicht ne sterft, swo dicke men ene wundet eder lernet in ener dat, men beteret ene mit enen haluen weregelde. Wo dicke men auer enen lamen man anderwaruen belemet in enen andren lede, also dicke sal men eme beteren mit enen haluen weregelde.",
-        "provenienz": "quelle"
+        "text": "De wile de man nicht ne sterft, swo dicke men ene wundet eder lemet in ener dat, men beteret ene mit enen haluen weregelde. Wo dicke men auer enen lamen man anderwaruen belemet in enen andren lede, also dicke sal men eme beteren mit enen haluen weregelde.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lernet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lemet",
+          "beleg_druck": "Druckbild Lübben S. 45"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Solange der Mann nicht stirbt, bessert man ihn, wie oft man ihn auch in einer Tat verwundet oder lähmt, mit einem halben Wergeld. Wie oft man aber einen gelähmten Mann ein weiteres Mal an einem anderen Glied lähmt, so oft soll man ihm mit einem halben Wergeld Buße leisten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-16-s7-r1",
+          "typ": "Rechtssatz",
+          "satz": "Solange der Mann nicht stirbt, bessert man ihn, wie oft man ihn auch in einer Tat verwundet oder lähmt, mit einem halben Wergeld. Wie oft man aber einen gelähmten Mann ein weiteres Mal an einem anderen Glied lähmt, so oft soll man ihm mit einem halben Wergeld Buße leisten.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "muss",
+          "handlung": "für mehrere Wunden in einer Tat ein halbes Wergeld zahlen, für jede spätere Lähmung eines anderen Glieds erneut",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "solange der Verletzte lebt",
+          "ausnahme": null,
+          "wortlaut": "De wile de man nicht ne sterft, swo dicke men ene wundet eder lemet in ener dat, men beteret ene mit enen haluen weregelde. Wo dicke men auer enen lamen man anderwaruen belemet in enen andren lede, also dicke sal men eme beteren mit enen haluen weregelde.",
+          "beleg": "lr-ii-16 § 7",
+          "begriffe": [
+            "begriff:koerperverletzung",
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-16-s8",
       "typ": "Paragraph",
       "nr": 8,
       "zitierform": "Ldr. II 16 § 8",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "45",
         "zeile": 23,
@@ -289,15 +595,53 @@
       },
       "text_ocr": "Swen men ane vleschwunden sleyt eder scelt loghenere, den sal men böte gheuen na siner bort.",
       "text_original": {
-        "text": "Swen men ane vleschwunden sleyt eder scelt loghenere, den sal men böte gheuen na siner bort.",
-        "provenienz": "quelle"
+        "text": "Swen men ane vleschwunden sleyt eder scelt loghenere, den sal men bote gheuen na siner bort.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote",
+          "beleg_druck": "Druckbild Lübben S. 45"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wenn man jemanden ohne Fleischwunde schlägt oder ihn einen Lügner schilt, dem soll man Buße nach seiner Geburt geben.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-16-s8-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wenn man jemanden ohne Fleischwunde schlägt oder ihn einen Lügner schilt, dem soll man Buße nach seiner Geburt geben.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "muss",
+          "handlung": "für Schläge ohne Fleischwunde oder den Vorwurf der Lüge Buße nach Geburt zahlen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swen men ane vleschwunden sleyt eder scelt loghenere, den sal men bote gheuen na siner bort.",
+          "beleg": "lr-ii-16 § 8",
+          "begriffe": [
+            "begriff:koerperverletzung",
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-16-s9",
@@ -323,15 +667,53 @@
       },
       "text_ocr": "Wundet men enen man an en lid, dat eme uergulden is uor gherichte, hout men it eme suuer af, he ne mach dar nin hogher gelt an uorderen den sine böte.",
       "text_original": {
-        "text": "Wundet men enen man an en lid, dat eme uergulden is uor gherichte, hout men it eme suuer af, he ne mach dar nin hogher gelt an uorderen den sine böte.",
-        "provenienz": "quelle"
+        "text": "Wundet men enen man an en lid, dat eme uergulden is uor gherichte, hout men it eme suuer af, he ne mach dar nin hogher gelt an uorderen den sine bote.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote.",
+          "beleg_druck": "Druckbild Lübben S. 45"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Verwundet man einen Mann an einem Glied, das ihm vor Gericht schon vergolten ist, und haut es ihm sogar ab, so kann er dafür kein höheres Geld fordern als seine Buße.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-16-s9-r1",
+          "typ": "Rechtssatz",
+          "satz": "Verwundet man einen Mann an einem Glied, das ihm vor Gericht schon vergolten ist, und haut es ihm sogar ab, so kann er dafür kein höheres Geld fordern als seine Buße.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "für ein bereits vergoltenes Glied mehr als seine Buße fordern",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wundet men enen man an en lid, dat eme uergulden is uor gherichte, hout men it eme suuer af, he ne mach dar nin hogher gelt an uorderen den sine bote.",
+          "beleg": "lr-ii-16 § 9",
+          "begriffe": [
+            "begriff:koerperverletzung",
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

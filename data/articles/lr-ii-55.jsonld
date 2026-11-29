@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-55",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 55,
   "zitierform": "Ldr. II 55",
@@ -17,14 +17,32 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:gemeinde"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:bauermeister",
+      "rolle:bauer"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-54",
+      "art": "inhaltlich",
+      "grund": "Dorfhirte",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-iii-86",
+      "art": "inhaltlich",
+      "grund": "Dorfrecht",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-55-s1",
@@ -49,15 +67,68 @@
       },
       "text_ocr": "Swat so de burmester sebipt des dorpes uromen mit wileore der inerren menigbe der bure, dat ne mach de minre del nicht wederreden.",
       "text_original": {
-        "text": "Swat so de burmester sebipt des dorpes uromen mit wileore der inerren menigbe der bure, dat ne mach de minre del nicht wederreden.",
-        "provenienz": "quelle"
+        "text": "Swat so de burmester schipt des dorpes uromen mit wilcore der merren menighe der bure, dat ne mach de minre del nicht wederreden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sebipt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schipt",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wileore",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wilcore",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "inerren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "merren",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "menigbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "menighe",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Was der Bauermeister zum Nutzen des Dorfes mit Zustimmung der Mehrheit der Bauern anordnet, dem kann der kleinere Teil nicht widersprechen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-55-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Was der Bauermeister zum Nutzen des Dorfes mit Zustimmung der Mehrheit der Bauern anordnet, dem kann der kleinere Teil nicht widersprechen.",
+          "adressat": "rolle:bauer",
+          "modalitaet": "darf_nicht",
+          "handlung": "als Minderheit dem mit der Mehrheit Beschlossenen widersprechen",
+          "objekt": null,
+          "objekt_rolle": "rolle:bauermeister",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swat so de burmester schipt des dorpes uromen mit wilcore der merren menighe der bure, dat ne mach de minre del nicht wederreden.",
+          "beleg": "lr-ii-55 § 1",
+          "begriffe": [
+            "begriff:gemeinde"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

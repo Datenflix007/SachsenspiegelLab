@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-51",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 51,
   "zitierform": "Ldr. II 51",
@@ -17,21 +17,37 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:nachbarrecht",
+      "begriff:fahrlaessigkeit"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-49",
+      "art": "inhaltlich",
+      "grund": "Traufe und Zaun",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-51-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 51 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "57",
         "zeile": 18,
@@ -50,14 +66,34 @@
       "text_ocr": "Ouene unde ganghe unde swinecouen solen dre uote stan uan den tune.",
       "text_original": {
         "text": "Ouene unde ganghe unde swinecouen solen dre uote stan uan den tune.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Öfen, Aborte und Schweinekoben sollen drei Fuß vom Zaun entfernt stehen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-51-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Öfen, Aborte und Schweinekoben sollen drei Fuß vom Zaun entfernt stehen.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "Ofen, Abort und Schweinekoben drei Fuß vom Zaun entfernt halten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ouene unde ganghe unde swinecouen solen dre uote stan uan den tune.",
+          "beleg": "lr-ii-51 § 1",
+          "begriffe": [
+            "begriff:nachbarrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-51-s2",
@@ -82,15 +118,45 @@
       },
       "text_ocr": "Manlik sal oc beschuren sicen ouen unde sine muren, dat de sparken nicht ne uaren in enes andren mannes hof eme to schaden.",
       "text_original": {
-        "text": "Manlik sal oc beschuren sicen ouen unde sine muren, dat de sparken nicht ne uaren in enes andren mannes hof eme to schaden.",
-        "provenienz": "quelle"
+        "text": "Manlik sal oc beschuren sinen ouen unde sine muren, dat de sparken nicht ne uaren in enes andren mannes hof eme to schaden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sicen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sinen",
+          "beleg_druck": "Druckbild Lübben S. 57"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Jeder soll auch seinen Ofen und seine Mauern so abschirmen, dass die Funken nicht zum Schaden eines anderen in dessen Hof fliegen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-51-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Jeder soll auch seinen Ofen und seine Mauern so abschirmen, dass die Funken nicht zum Schaden eines anderen in dessen Hof fliegen.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "Ofen und Mauern gegen Funkenflug abschirmen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Manlik sal oc beschuren sinen ouen unde sine muren, dat de sparken nicht ne uaren in enes andren mannes hof eme to schaden.",
+          "beleg": "lr-ii-51 § 2",
+          "begriffe": [
+            "begriff:nachbarrecht",
+            "begriff:fahrlaessigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-51-s3",
@@ -116,14 +182,34 @@
       "text_ocr": "Ganghe sal men oc werken bet an de erden, de keghen enes andren mannes hof stat.",
       "text_original": {
         "text": "Ganghe sal men oc werken bet an de erden, de keghen enes andren mannes hof stat.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Aborte soll man auch bis auf die Erde verbauen, wenn sie zum Hof eines anderen hin stehen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-51-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Aborte soll man auch bis auf die Erde verbauen, wenn sie zum Hof eines anderen hin stehen.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "zum Nachbarhof gelegene Aborte bis auf die Erde verbauen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ganghe sal men oc werken bet an de erden, de keghen enes andren mannes hof stat.",
+          "beleg": "lr-ii-51 § 3",
+          "begriffe": [
+            "begriff:nachbarrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-54",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 54,
   "zitierform": "Ldr. II 54",
@@ -17,21 +17,49 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:weide",
+      "begriff:gemeinde",
+      "begriff:schadensersatz",
+      "begriff:eid",
+      "begriff:zeugenbeweis",
+      "begriff:dienst-lohn"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:hirte",
+      "rolle:bauer",
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-48",
+      "art": "inhaltlich",
+      "grund": "Hirtenhaftung",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-ii-47",
+      "art": "inhaltlich",
+      "grund": "Weideschaden",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-54-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 54 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "I",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "57",
         "zeile": 33,
@@ -50,21 +78,45 @@
       "text_ocr": "De man ne sal sin ue to hus nicht laten, dat den herden uolghen mach, ane soghe, de uerkene ted; de suluen sal men oc bewaren, dat se nicht ne schaden.",
       "text_original": {
         "text": "De man ne sal sin ue to hus nicht laten, dat den herden uolghen mach, ane soghe, de uerkene ted; de suluen sal men oc bewaren, dat se nicht ne schaden.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Der Mann soll sein Vieh, das dem Hirten folgen kann, nicht zu Hause lassen, außer Säuen, die Ferkel säugen; diese soll man aber so verwahren, dass sie keinen Schaden anrichten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-54-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Mann soll sein Vieh, das dem Hirten folgen kann, nicht zu Hause lassen, außer Säuen, die Ferkel säugen; diese soll man aber so verwahren, dass sie keinen Schaden anrichten.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "Vieh, das dem Hirten folgen kann, mit diesem austreiben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "säugende Säue, die zu verwahren sind",
+          "wortlaut": "De man ne sal sin ue to hus nicht laten, dat den herden uolghen mach, ane soghe, de uerkene ted; de suluen sal men oc bewaren, dat se nicht ne schaden.",
+          "beleg": "lr-ii-54 § 1",
+          "begriffe": [
+            "begriff:weide"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-54-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. II 54 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "II",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "57",
         "zeile": 35,
@@ -82,15 +134,77 @@
       },
       "text_ocr": "Niman ne mot ok sunderliken berde hebben, dar he den menen beiden sin Ion mede minnere, he ne hebbe dre houe eder raer, de sin eghen eder sin len sin, de mot sunderliken sebapeherden hebben.",
       "text_original": {
-        "text": "Niman ne mot ok sunderliken berde hebben, dar he den menen beiden sin Ion mede minnere, he ne hebbe dre houe eder raer, de sin eghen eder sin len sin, de mot sunderliken sebapeherden hebben.",
-        "provenienz": "quelle"
+        "text": "Niman ne mot ok sunderliken herde hebben, dar he den menen herden sin lon mede minnere, he ne hebbe dre houe eder mer, de sin eghen eder sin len sin, de mot sunderliken schapeherden hebben.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herde",
+          "beleg_druck": "Druckbild Lübben S. 57–58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beiden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herden",
+          "beleg_druck": "Druckbild Lübben S. 57–58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Ion",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lon",
+          "beleg_druck": "Druckbild Lübben S. 57–58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "raer,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mer,",
+          "beleg_druck": "Druckbild Lübben S. 57–58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sebapeherden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schapeherden",
+          "beleg_druck": "Druckbild Lübben S. 57–58"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Niemand darf auch einen eigenen Hirten haben, durch den er dem gemeinsamen Hirten seinen Lohn mindert, es sei denn, er hat drei Hufen oder mehr, die sein Eigen oder Lehen sind; der darf einen eigenen Schafhirten haben.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-54-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Niemand darf auch einen eigenen Hirten haben, durch den er dem gemeinsamen Hirten seinen Lohn mindert, es sei denn, er hat drei Hufen oder mehr, die sein Eigen oder Lehen sind; der darf einen eigenen Schafhirten haben.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "einen eigenen Hirten halten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wer drei oder mehr Hufen hat, einen Schafhirten",
+          "wortlaut": "Niman ne mot ok sunderliken herde hebben, dar he den menen herden sin lon mede minnere, he ne hebbe dre houe eder mer, de sin eghen eder sin len sin, de mot sunderliken schapeherden hebben.",
+          "beleg": "lr-ii-54 § 2",
+          "begriffe": [
+            "begriff:weide",
+            "begriff:gemeinde"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-54-s3",
@@ -115,15 +229,119 @@
       },
       "text_ocr": "SWar men aaer den berden Ion louet uau der hone unde niebt nan den ue, dat Ion ne mot niman unthalden, dor dat dat dorp nicht herdelos ne bliue.",
       "text_original": {
-        "text": "SWar men aaer den berden Ion louet uau der hone unde niebt nan den ue, dat Ion ne mot niman unthalden, dor dat dat dorp nicht herdelos ne bliue.",
-        "provenienz": "quelle"
+        "text": "Swar men auer den herden lon louet uan der houe unde nicht uan den ue, dat lon ne mot niman unthalden, dor dat dat dorp nicht herdelos ne bliue.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "SWar",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Swar",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "aaer",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "auer",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herden",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Ion louet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lon louet",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uau",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uan",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hone",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "houe",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "niebt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nicht",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nan",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uan",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Ion ne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lon ne",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "men",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 58",
+          "hinweis": "„Swar men auer“: Fn. 1: Hs. ouer"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wo man dem Hirten den Lohn von der Hufe und nicht vom Vieh verspricht, darf niemand den Lohn vorenthalten, damit das Dorf nicht ohne Hirten bleibt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-54-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wo man dem Hirten den Lohn von der Hufe und nicht vom Vieh verspricht, darf niemand den Lohn vorenthalten, damit das Dorf nicht ohne Hirten bleibt.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "den nach Hufen versprochenen Hirtenlohn zahlen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swar men auer den herden lon louet uan der houe unde nicht uan den ue, dat lon ne mot niman unthalden, dor dat dat dorp nicht herdelos ne bliue.",
+          "beleg": "lr-ii-54 § 3",
+          "begriffe": [
+            "begriff:weide",
+            "begriff:gemeinde",
+            "begriff:dienst-lohn"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-54-s4",
@@ -148,22 +366,148 @@
       },
       "text_ocr": "Swat men uor den berden drift, ne brinct lies nicht weder in dat dorp, he mot it gelden. Swat so auer eine de wulue nemet eder de rouere, l)lift be ungheuanghen unde ne beschreit he se nicht mit den ruclite, so dat he des tücb hebben mogbc, he mot it gelden.",
       "text_original": {
-        "text": "Swat men uor den berden drift, ne brinct lies nicht weder in dat dorp, he mot it gelden. Swat so auer eine de wulue nemet eder de rouere, l)lift be ungheuanghen unde ne beschreit he se nicht mit den ruclite, so dat he des tücb hebben mogbc, he mot it gelden.",
-        "provenienz": "quelle"
+        "text": "Swat men uor den herden drift, ne brinct hes nicht weder in dat dorp, he mot it gelden. Swat so auer eme de wulue nemet eder de rouere, blift he ungheuanghen unde ne beschreyt he se nicht mit den ruchte, so dat he des tüch hebben moghe, he mot it gelden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herden",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lies",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hes",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "l)lift",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "blift",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be ungheuanghen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he ungheuanghen",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beschreit",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "beschreyt",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ruclite,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ruchte,",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tücb",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tüch",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mogbc,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "moghe,",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Was man vor den Hirten treibt und er nicht wieder ins Dorf bringt, das muss er ersetzen. Was ihm aber die Wölfe oder Räuber nehmen, wenn er nicht gefangen wird und sie nicht mit dem Gerüfte beschreit, so dass er dafür Zeugen haben kann, das muss er ersetzen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-54-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Was man vor den Hirten treibt und er nicht wieder ins Dorf bringt, das muss er ersetzen.",
+          "adressat": "rolle:hirte",
+          "modalitaet": "muss",
+          "handlung": "nicht zurückgebrachtes Vieh ersetzen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swat men uor den herden drift, ne brinct hes nicht weder in dat dorp, he mot it gelden.",
+          "beleg": "lr-ii-54 § 4",
+          "begriffe": [
+            "begriff:weide",
+            "begriff:schadensersatz"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-54-s4-r2",
+          "typ": "Rechtssatz",
+          "satz": "Was ihm aber die Wölfe oder Räuber nehmen, wenn er nicht gefangen wird und sie nicht mit dem Gerüfte beschreit, so dass er dafür Zeugen haben kann, das muss er ersetzen.",
+          "adressat": "rolle:hirte",
+          "modalitaet": "muss",
+          "handlung": "von Wölfen oder Räubern genommenes Vieh ersetzen, wenn er sie nicht mit dem Gerüfte beschreit",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swat so auer eme de wulue nemet eder de rouere, blift he ungheuanghen unde ne beschreyt he se nicht mit den ruchte, so dat he des tüch hebben moghe, he mot it gelden.",
+          "beleg": "lr-ii-54 § 4",
+          "begriffe": [
+            "begriff:weide",
+            "begriff:schadensersatz",
+            "begriff:geruefte"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-54-s5",
       "typ": "Paragraph",
       "nr": 5,
       "zitierform": "Ldr. II 54 § 5",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "III",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "58",
         "zeile": 11,
@@ -182,22 +526,126 @@
       },
       "text_ocr": "Belemet en ue dat andere uor den herden, eder wirt it ghetret eder ghebettet, unde echuldeghet men den herden dar umme, be mot benomen dat, dat den schaden heuet ghedan, unde mot darto svvcrcn. So sal gbene, des dat ue is, halden dat wundedet ue in siner plaghe, bet it wol to uelde mogbe gan. Sterft it, be mot it gelden na sinen setten weregelde.",
       "text_original": {
-        "text": "Belemet en ue dat andere uor den herden, eder wirt it ghetret eder ghebettet, unde echuldeghet men den herden dar umme, be mot benomen dat, dat den schaden heuet ghedan, unde mot darto svvcrcn. So sal gbene, des dat ue is, halden dat wundedet ue in siner plaghe, bet it wol to uelde mogbe gan. Sterft it, be mot it gelden na sinen setten weregelde.",
-        "provenienz": "quelle"
+        "text": "Belemet en ue dat andere uor den herden, eder wirt it ghetret eder ghebettet, unde schuldeghet men den herden dar umme, he mot benomen dat, dat den schaden heuet ghedan, unde mot darto sweren. So sal ghene, des dat ue is, halden dat wundedet ue in siner plaghe, bet it wol to uelde moghe gan. Sterft it, he mot it gelden na sinen setten weregelde.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "echuldeghet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schuldeghet",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be mot benomen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he mot benomen",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "svvcrcn.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sweren.",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbene,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghene,",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mogbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "moghe",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be mot it",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he mot it",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghebettet",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 58",
+          "hinweis": "Fn. 2: ghebetten? Doch die Lpz. Hs. hat auch „gebeizet“. Fn. 3: wundede?"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Verletzt ein Tier vor dem Hirten das andere, oder wird es zertreten oder gebissen, und beschuldigt man den Hirten deswegen, so muss er das Tier benennen, das den Schaden angerichtet hat, und darauf schwören. Dann soll derjenige, dem das Tier gehört, das verwundete Tier in seiner Pflege halten, bis es wieder aufs Feld gehen kann. Stirbt es, so muss er es nach seinem festgesetzten Wert ersetzen.",
-        "provenienz": "ki-entwurf"
+        "provenienz": "ki-entwurf",
+        "hinweis": "„ghene, des dat ue is“: gemeint ist wohl der Herr des schädigenden Tieres (er hält das verwundete in seiner Pflege)."
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-54-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Verletzt ein Tier vor dem Hirten das andere, oder wird es zertreten oder gebissen, und beschuldigt man den Hirten deswegen, so muss er das Tier benennen, das den Schaden angerichtet hat, und darauf schwören.",
+          "adressat": "rolle:hirte",
+          "modalitaet": "muss",
+          "handlung": "das schädigende Tier benennen und beschwören",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Belemet en ue dat andere uor den herden, eder wirt it ghetret eder ghebettet, unde schuldeghet men den herden dar umme, he mot benomen dat, dat den schaden heuet ghedan, unde mot darto sweren.",
+          "beleg": "lr-ii-54 § 5",
+          "begriffe": [
+            "begriff:weide",
+            "begriff:eid",
+            "begriff:tierschaden"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-54-s5-r2",
+          "typ": "Rechtssatz",
+          "satz": "Dann soll derjenige, dem das Tier gehört, das verwundete Tier in seiner Pflege halten, bis es wieder aufs Feld gehen kann. Stirbt es, so muss er es nach seinem festgesetzten Wert ersetzen.",
+          "adressat": "rolle:tierhalter",
+          "modalitaet": "muss",
+          "handlung": "das verletzte Tier pflegen und bei dessen Tod nach gesetztem Wert zahlen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "So sal ghene, des dat ue is, halden dat wundedet ue in siner plaghe, bet it wol to uelde moghe gan. Sterft it, he mot it gelden na sinen setten weregelde.",
+          "beleg": "lr-ii-54 § 5",
+          "begriffe": [
+            "begriff:tierschaden",
+            "begriff:schadensersatz"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-54-s6",
       "typ": "Paragraph",
       "nr": 6,
       "zitierform": "Ldr. II 54 § 6",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "IIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "58",
         "zeile": 17,
@@ -215,15 +663,157 @@
       },
       "text_ocr": "Sebuldegbet men den herden, dat he en ue nicht ne hebbe to dorpe bracht, dar he sine unschult dar to don, he is ledicb dar af. Swe auer sines ues misset unde to bant to den herden gad unde ene dar umme sebuldegbet mit orcunde twier manne, so ne mnch de berde dar nicht uore sweren, wante he mot eme sin ue gelden. Segbe auer de herde, dat it uor eme nicht ghedreuen ne si, dat mot de man bet tughen mit twen mannen, det sngben, dat men it in sine hode dreue, dan es de berde unschuldicb werden mote.",
       "text_original": {
-        "text": "Sebuldegbet men den herden, dat he en ue nicht ne hebbe to dorpe bracht, dar he sine unschult dar to don, he is ledicb dar af. Swe auer sines ues misset unde to bant to den herden gad unde ene dar umme sebuldegbet mit orcunde twier manne, so ne mnch de berde dar nicht uore sweren, wante he mot eme sin ue gelden. Segbe auer de herde, dat it uor eme nicht ghedreuen ne si, dat mot de man bet tughen mit twen mannen, det sngben, dat men it in sine hode dreue, dan es de berde unschuldicb werden mote.",
-        "provenienz": "quelle"
+        "text": "Schuldeghet men den herden, dat he en ue nicht ne hebbe to dorpe bracht, dar he sine unschult dar to don, he is ledich dar af. Swe auer sines ues misset unde to hant to den herden gad unde ene dar umme schuldeghet mit orcunde twier manne, so ne mach de herde dar nicht uore sweren, wante he mot eme sin ue gelden. Seghe auer de herde, dat it uor eme nicht ghedreuen ne si, dat mot de man bet tughen mit twen mannen, det saghen, dat men it in sine hode dreue, dan es de herde unschuldich werden mote.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Sebuldegbet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Schuldeghet",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ledicb",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ledich",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bant",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hant",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sebuldegbet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schuldeghet",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mnch",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mach",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berde dar",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herde dar",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Segbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Seghe",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sngben,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "saghen,",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berde unschuldicb",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herde unschuldich",
+          "beleg_druck": "Druckbild Lübben S. 58"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ues misset",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 58",
+          "hinweis": "Fn. 4: Hs. messet"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Beschuldigt man den Hirten, er habe ein Tier nicht ins Dorf gebracht, und leistet er seinen Unschuldseid, so ist er davon frei. Wer aber sein Tier vermisst, sofort zum Hirten geht und ihn mit dem Zeugnis zweier Männer beschuldigt, dagegen kann der Hirte nicht schwören, sondern muss ihm das Tier ersetzen. Sagt aber der Hirte, es sei ihm nicht vorgetrieben worden, so kann der Mann mit zwei Männern, die sahen, dass man es in seine Hut trieb, eher beweisen, als der Hirte sich freischwören kann.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-54-s6-r1",
+          "typ": "Rechtssatz",
+          "satz": "Beschuldigt man den Hirten, er habe ein Tier nicht ins Dorf gebracht, und leistet er seinen Unschuldseid, so ist er davon frei.",
+          "adressat": "rolle:hirte",
+          "modalitaet": "darf",
+          "handlung": "sich durch Eid von der Beschuldigung befreien",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Schuldeghet men den herden, dat he en ue nicht ne hebbe to dorpe bracht, dar he sine unschult dar to don, he is ledich dar af.",
+          "beleg": "lr-ii-54 § 6",
+          "begriffe": [
+            "begriff:weide",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-54-s6-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wer aber sein Tier vermisst, sofort zum Hirten geht und ihn mit dem Zeugnis zweier Männer beschuldigt, dagegen kann der Hirte nicht schwören, sondern muss ihm das Tier ersetzen.",
+          "adressat": "rolle:hirte",
+          "modalitaet": "muss",
+          "handlung": "das Vieh ersetzen, wenn der Eigner sofort mit zwei Zeugen beschuldigt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe auer sines ues misset unde to hant to den herden gad unde ene dar umme schuldeghet mit orcunde twier manne, so ne mach de herde dar nicht uore sweren, wante he mot eme sin ue gelden.",
+          "beleg": "lr-ii-54 § 6",
+          "begriffe": [
+            "begriff:weide",
+            "begriff:zeugenbeweis",
+            "begriff:schadensersatz"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-54-s6-r3",
+          "typ": "Rechtssatz",
+          "satz": "Sagt aber der Hirte, es sei ihm nicht vorgetrieben worden, so kann der Mann mit zwei Männern, die sahen, dass man es in seine Hut trieb, eher beweisen, als der Hirte sich freischwören kann.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "mit zwei Zeugen beweisen, dass das Vieh in die Hut getrieben wurde",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Seghe auer de herde, dat it uor eme nicht ghedreuen ne si, dat mot de man bet tughen mit twen mannen, det saghen, dat men it in sine hode dreue, dan es de herde unschuldich werden mote.",
+          "beleg": "lr-ii-54 § 6",
+          "begriffe": [
+            "begriff:weide",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-5",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 5,
   "zitierform": "Ldr. II 5",
@@ -17,21 +17,47 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:buergschaft",
+      "begriff:busse-wergeld",
+      "begriff:gewette",
+      "begriff:nachlassschulden"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:beklagter",
+      "rolle:richter",
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-61",
+      "art": "inhaltlich",
+      "grund": "Bürgen",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-65",
+      "art": "inhaltlich",
+      "grund": "Zahlung",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-5-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 5 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": null,
       "handschrift": {
         "seiten": [
@@ -41,22 +67,57 @@
       },
       "text_ocr": "Swe oc eghenes also nele heuet, dat beter is den sin weregelt, de ne darf ninen borghen setten, ofte men ene umme vngherichte beclaghet.",
       "text_original": {
-        "text": "Swe oc eghenes also nele heuet, dat beter is den sin weregelt, de ne darf ninen borghen setten, ofte men ene umme vngherichte beclaghet.",
-        "provenienz": "quelle"
+        "text": "Swe oc eghenes also uele heuet, dat beter is den sin weregelt, de ne darf ninen borghen setten, ofte men ene umme vngherichte beclaghet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nele",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uele",
+          "beleg_druck": "Druckbild Lübben S. 39"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer so viel Eigen hat, dass es mehr wert ist als sein Wergeld, der braucht keinen Bürgen zu stellen, wenn man ihn wegen eines Verbrechens verklagt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-5-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer so viel Eigen hat, dass es mehr wert ist als sein Wergeld, der braucht keinen Bürgen zu stellen, wenn man ihn wegen eines Verbrechens verklagt.",
+          "adressat": "rolle:beklagter",
+          "modalitaet": "darf",
+          "handlung": "ohne Bürgen bleiben, wenn sein Eigen sein Wergeld übersteigt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe oc eghenes also uele heuet, dat beter is den sin weregelt, de ne darf ninen borghen setten, ofte men ene umme vngherichte beclaghet.",
+          "beleg": "lr-ii-5 § 1",
+          "begriffe": [
+            "begriff:buergschaft",
+            "begriff:eigen",
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-5-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. II 5 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "IX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: X"
+      },
       "luebben": null,
       "handschrift": {
         "seiten": [
@@ -66,15 +127,96 @@
       },
       "text_ocr": "Ouer verteynaebt sal men schult gelden, de men wint uor gherichte, ghewedde ouer ses weken, böte na deme wedde ouer uerteynacht. Wint auer en man sine böte er den wedde, men sal se lesten ouer ses weken vnde dat ghewedde dar na ouer verteynacht. To des hus sal men dat gelden, den men dat schuldich is, bi sunnen schine, ofte he hus in deme richte heuet, eder to des lichteres hus, ofte ghene dar vngehused is.",
       "text_original": {
-        "text": "Ouer verteynaebt sal men schult gelden, de men wint uor gherichte, ghewedde ouer ses weken, böte na deme wedde ouer uerteynacht. Wint auer en man sine böte er den wedde, men sal se lesten ouer ses weken vnde dat ghewedde dar na ouer verteynacht. To des hus sal men dat gelden, den men dat schuldich is, bi sunnen schine, ofte he hus in deme richte heuet, eder to des lichteres hus, ofte ghene dar vngehused is.",
-        "provenienz": "quelle"
+        "text": "Ouer verteynacht sal men schult gelden, de men wint uor gherichte, ghewedde ouer ses weken, bote na deme wedde ouer uerteynacht. Wint auer en man sine bote er den wedde, men sal se lesten ouer ses weken vnde dat ghewedde dar na ouer verteynacht. To des hus sal men dat gelden, den men dat schuldich is, bi sunnen schine, ofte he hus in deme richte heuet, eder to des richteres hus, ofte ghene dar vngehused is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "verteynaebt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "verteynacht",
+          "beleg_druck": "Druckbild Lübben S. 39"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte na",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote na",
+          "beleg_druck": "Druckbild Lübben S. 39"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte er",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote er",
+          "beleg_druck": "Druckbild Lübben S. 39"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lichteres",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "richteres",
+          "beleg_druck": "Druckbild Lübben S. 39"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Eine vor Gericht zuerkannte Schuld soll man binnen vierzehn Nächten bezahlen, das Gewette binnen sechs Wochen, die Buße nach dem Gewette binnen vierzehn Nächten. Erhält aber jemand seine Buße vor dem Gewette, so soll man sie binnen sechs Wochen leisten und das Gewette danach binnen vierzehn Nächten. Bezahlen soll man am Haus dessen, dem man es schuldet, bei Sonnenschein, wenn er im Gerichtsbezirk ein Haus hat, sonst am Haus des Richters, wenn jener dort kein Haus hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-5-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Eine vor Gericht zuerkannte Schuld soll man binnen vierzehn Nächten bezahlen, das Gewette binnen sechs Wochen, die Buße nach dem Gewette binnen vierzehn Nächten.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "Schuld binnen vierzehn Nächten, Gewette binnen sechs Wochen, Buße danach binnen vierzehn Nächten zahlen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ouer verteynacht sal men schult gelden, de men wint uor gherichte, ghewedde ouer ses weken, bote na deme wedde ouer uerteynacht.",
+          "beleg": "lr-ii-5 § 2",
+          "begriffe": [
+            "begriff:nachlassschulden",
+            "begriff:gewette",
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-5-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Bezahlen soll man am Haus dessen, dem man es schuldet, bei Sonnenschein, wenn er im Gerichtsbezirk ein Haus hat, sonst am Haus des Richters, wenn jener dort kein Haus hat.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "am Haus des Gläubigers oder des Richters bei Sonnenschein zahlen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "To des hus sal men dat gelden, den men dat schuldich is, bi sunnen schine, ofte he hus in deme richte heuet, eder to des richteres hus, ofte ghene dar vngehused is.",
+          "beleg": "lr-ii-5 § 2",
+          "begriffe": [
+            "begriff:nachlassschulden"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

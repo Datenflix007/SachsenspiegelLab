@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-25",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 25,
   "zitierform": "Ldr. II 25",
@@ -17,21 +17,42 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:raub",
+      "begriff:gewere",
+      "begriff:handhafte-tat",
+      "begriff:geruefte"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:richter",
+      "rolle:klaeger",
+      "rolle:koenig",
+      "rolle:taeter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-24",
+      "art": "inhaltlich",
+      "grund": "Schutz der Gewere",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-25-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 25 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "III",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "48",
         "zeile": 14,
@@ -50,22 +71,93 @@
       },
       "text_ocr": "\"Wirt auer en man beclaghet umme roflike were, dar men de hanthaften dat bewisen mach, unde wirt de lichtere mit gheruchte dar to gheladet, he sal volghen to hant unde richten den claghere umme den rof unde ouer den rouere unde ouer sinen unrechten vullest alrest. Dar na sal he ene weldeghen siner were, oft it ghene, uppe dene de claghe gad, nicht weder ne redet mit rechte.",
       "text_original": {
-        "text": "\"Wirt auer en man beclaghet umme roflike were, dar men de hanthaften dat bewisen mach, unde wirt de lichtere mit gheruchte dar to gheladet, he sal volghen to hant unde richten den claghere umme den rof unde ouer den rouere unde ouer sinen unrechten vullest alrest. Dar na sal he ene weldeghen siner were, oft it ghene, uppe dene de claghe gad, nicht weder ne redet mit rechte.",
-        "provenienz": "quelle"
+        "text": "Wirt auer en man beclaghet umme roflike were, dar men de hanthaften dat bewisen mach, unde wirt de richtere mit gheruchte dar to gheladet, he sal volghen to hant unde richten den claghere umme den rof unde ouer den rouere unde ouer sinen unrechten vullest alrest. Dar na sal he ene weldeghen siner were, oft it ghene, uppe dene de claghe gad, nicht weder ne redet mit rechte.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "\"Wirt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Wirt",
+          "beleg_druck": "Druckbild Lübben S. 48"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lichtere",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "richtere",
+          "beleg_druck": "Druckbild Lübben S. 48"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "he sal volghen",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 48",
+          "hinweis": "Fn. 2: Hs. se"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wird ein Mann wegen räuberischer Gewere verklagt, bei der man die handhafte Tat nachweisen kann, und wird der Richter mit dem Gerüfte dazu gerufen, so soll er sofort folgen und dem Kläger wegen des Raubes Recht schaffen, zuerst über den Räuber und seine unrechten Helfer. Danach soll er den Kläger wieder in seine Gewere einsetzen, sofern derjenige, gegen den die Klage geht, dem nicht mit Recht widerspricht.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-25-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wird ein Mann wegen räuberischer Gewere verklagt, bei der man die handhafte Tat nachweisen kann, und wird der Richter mit dem Gerüfte dazu gerufen, so soll er sofort folgen und dem Kläger wegen des Raubes Recht schaffen, zuerst über den Räuber und seine unrechten Helfer.",
+          "adressat": "rolle:richter",
+          "modalitaet": "muss",
+          "handlung": "bei räuberischer Gewere dem Gerüfte folgen und über Raub, Räuber und Helfer richten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wirt auer en man beclaghet umme roflike were, dar men de hanthaften dat bewisen mach, unde wirt de richtere mit gheruchte dar to gheladet, he sal volghen to hant unde richten den claghere umme den rof unde ouer den rouere unde ouer sinen unrechten vullest alrest.",
+          "beleg": "lr-ii-25 § 1",
+          "begriffe": [
+            "begriff:raub",
+            "begriff:gewere",
+            "begriff:geruefte",
+            "begriff:handhafte-tat"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-25-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Danach soll er den Kläger wieder in seine Gewere einsetzen, sofern derjenige, gegen den die Klage geht, dem nicht mit Recht widerspricht.",
+          "adressat": "rolle:richter",
+          "modalitaet": "muss",
+          "handlung": "den Kläger wieder in die Gewere einsetzen",
+          "objekt": null,
+          "objekt_rolle": "rolle:klaeger",
+          "bedingung": null,
+          "ausnahme": "wenn der Beklagte mit Recht widerspricht",
+          "wortlaut": "Dar na sal he ene weldeghen siner were, oft it ghene, uppe dene de claghe gad, nicht weder ne redet mit rechte.",
+          "beleg": "lr-ii-25 § 1",
+          "begriffe": [
+            "begriff:gewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-25-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. II 25 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "IIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "48",
         "zeile": 20,
@@ -84,14 +176,43 @@
       "text_ocr": "Swar eme de richtere nicht ne richtet noch nicht vulrichten mach, dar sal eme de coningh richten, so he erst cumpt uppe sassesche art, ofte men der claghe tüch heuet.",
       "text_original": {
         "text": "Swar eme de richtere nicht ne richtet noch nicht vulrichten mach, dar sal eme de coningh richten, so he erst cumpt uppe sassesche art, ofte men der claghe tüch heuet.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wo ihm der Richter kein Recht schafft oder es nicht vollständig kann, dort soll ihm der König Recht schaffen, sobald er auf sächsisches Gebiet kommt, sofern man für die Klage Zeugen hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-25-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wo ihm der Richter kein Recht schafft oder es nicht vollständig kann, dort soll ihm der König Recht schaffen, sobald er auf sächsisches Gebiet kommt, sofern man für die Klage Zeugen hat.",
+          "adressat": "rolle:koenig",
+          "modalitaet": "muss",
+          "handlung": "Recht schaffen, wo der Richter nicht richtet",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "sobald er auf sächsisches Gebiet kommt und es Zeugen gibt",
+          "ausnahme": null,
+          "wortlaut": "Swar eme de richtere nicht ne richtet noch nicht vulrichten mach, dar sal eme de coningh richten, so he erst cumpt uppe sassesche art, ofte men der claghe tüch heuet.",
+          "beleg": "lr-ii-25 § 2",
+          "begriffe": [
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

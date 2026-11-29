@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-17",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 17,
   "zitierform": "Ldr. III 17",
@@ -17,21 +17,39 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:verfestung",
+      "begriff:buergschaft"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:verfesteter",
+      "rolle:richter",
+      "rolle:buerge"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-4",
+      "art": "inhaltlich",
+      "grund": "Lösung aus der Verfestung",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-17-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 17 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "69",
         "zeile": 21,
@@ -49,15 +67,77 @@
       },
       "text_ocr": "En uoruestet man mot sie wol litten in allen Steden binnen den richte, dar he inne uoruestet is. Tho gheliker wis alse men de claghe irhebben mot in allen Steden, also mot wol en man sie litten in allen Steden.",
       "text_original": {
-        "text": "En uoruestet man mot sie wol litten in allen Steden binnen den richte, dar he inne uoruestet is. Tho gheliker wis alse men de claghe irhebben mot in allen Steden, also mot wol en man sie litten in allen Steden.",
-        "provenienz": "quelle"
+        "text": "En uoruestet man mot sic wol utten in allen steden binnen den richte, dar he inne uoruestet is. Tho gheliker wis alse men de claghe irhebben mot in allen steden, also mot wol en man sic utten in allen steden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie wol",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic wol",
+          "beleg_druck": "Druckbild Lübben S. 69"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "litten in allen Steden binnen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "utten in allen steden binnen",
+          "beleg_druck": "Druckbild Lübben S. 69"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Steden,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "steden,",
+          "beleg_druck": "Druckbild Lübben S. 69"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie litten in allen Steden.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic utten in allen steden.",
+          "beleg_druck": "Druckbild Lübben S. 69"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "also mot",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 69",
+          "hinweis": "Fn. 1: Hs. mot se wol"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Ein verfesteter Mann kann sich an allen Stätten innerhalb des Gerichts, in dem er verfestet ist, herausziehen. So wie man die Klage überall erheben kann, so kann sich ein Mann auch überall herausziehen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-17-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Ein verfesteter Mann kann sich an allen Stätten innerhalb des Gerichts, in dem er verfestet ist, herausziehen. So wie man die Klage überall erheben kann, so kann sich ein Mann auch überall herausziehen.",
+          "adressat": "rolle:verfesteter",
+          "modalitaet": "darf",
+          "handlung": "sich überall im Gericht aus der Verfestung ziehen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "En uoruestet man mot sic wol utten in allen steden binnen den richte, dar he inne uoruestet is. Tho gheliker wis alse men de claghe irhebben mot in allen steden, also mot wol en man sic utten in allen steden.",
+          "beleg": "lr-iii-17 § 1",
+          "begriffe": [
+            "begriff:verfestung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-17-s2",
@@ -82,15 +162,54 @@
       },
       "text_ocr": "Borghen sal he auer setten, dat he uore come, ne he:.et he des borghen nicht, de richtere sal ene behalden, bet he rechtes pleghe.",
       "text_original": {
-        "text": "Borghen sal he auer setten, dat he uore come, ne he:.et he des borghen nicht, de richtere sal ene behalden, bet he rechtes pleghe.",
-        "provenienz": "quelle"
+        "text": "Borghen sal he auer setten, dat he uore come, ne heuet he des borghen nicht, de richtere sal ene behalden, bet he rechtes pleghe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "he:.et",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "heuet",
+          "beleg_druck": "Druckbild Lübben S. 69"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "he auer setten",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 69",
+          "hinweis": "Fn. 2: Hs. ouer"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Bürgen soll er aber stellen, dass er erscheint; hat er keine Bürgen, so soll ihn der Richter festhalten, bis er Recht leistet.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-17-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Bürgen soll er aber stellen, dass er erscheint; hat er keine Bürgen, so soll ihn der Richter festhalten, bis er Recht leistet.",
+          "adressat": "rolle:verfesteter",
+          "modalitaet": "muss",
+          "handlung": "Bürgen für sein Erscheinen stellen, sonst hält ihn der Richter fest",
+          "objekt": null,
+          "objekt_rolle": "rolle:richter",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Borghen sal he auer setten, dat he uore come, ne heuet he des borghen nicht, de richtere sal ene behalden, bet he rechtes pleghe.",
+          "beleg": "lr-iii-17 § 2",
+          "begriffe": [
+            "begriff:verfestung",
+            "begriff:buergschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

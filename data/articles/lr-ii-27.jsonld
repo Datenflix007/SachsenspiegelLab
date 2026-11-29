@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-27",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 27,
   "zitierform": "Ldr. II 27",
@@ -17,21 +17,43 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:zoll",
+      "begriff:geleit",
+      "begriff:pfaendung",
+      "begriff:schadensersatz"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:person",
+      "rolle:priester",
+      "rolle:ritterbuertiger",
+      "rolle:gesinde",
+      "rolle:reisender"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-28",
+      "art": "inhaltlich",
+      "grund": "Holz, Gras, Fischerei",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-27-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 27 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "IX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "49",
         "zeile": 9,
@@ -50,22 +72,109 @@
       },
       "text_ocr": "Swe oc bruggentolne afte watertolne untfort, de sal ene vervalt gelden. Swe so markettolne untfort, de sal dertich schillinghe gheuen» Ver uotginghere gheuet enen penningh, en ridende man enen haluen, en gheladen waghen uere, uord unde weder to uarende; dit gift men to watertolne; to bruggentolne den haluen deL",
       "text_original": {
-        "text": "Swe oc bruggentolne afte watertolne untfort, de sal ene vervalt gelden. Swe so markettolne untfort, de sal dertich schillinghe gheuen» Ver uotginghere gheuet enen penningh, en ridende man enen haluen, en gheladen waghen uere, uord unde weder to uarende; dit gift men to watertolne; to bruggentolne den haluen deL",
-        "provenienz": "quelle"
+        "text": "Swe oc bruggentolne afte watertolne untfort, de sal ene vervalt gelden. Swe so markettolne untfort, de sal dertich schillinghe gheuen. Ver uotginghere gheuet enen penningh, en ridende man enen haluen, en gheladen waghen uere, uord unde weder to uarende; dit gift men to watertolne; to bruggentolne den haluen del.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gheuen»",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheuen.",
+          "beleg_druck": "Druckbild Lübben S. 49"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deL",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "del.",
+          "beleg_druck": "Druckbild Lübben S. 49"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "untfort",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 49",
+          "hinweis": "„untfort de sal“: „de sal ene vervalt gelden. Swe so markettolne untfort, de sal“ kursiv, fehlt Hs.; „man“ fehlt Hs. (Fn. 1)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer Brückenzoll oder Wasserzoll hinterzieht, soll ihn vierfach zahlen. Wer Marktzoll hinterzieht, soll dreißig Schillinge geben. Vier Fußgänger geben einen Pfennig, ein Reiter einen halben, ein beladener Wagen vier, hin und zurück; das gibt man als Wasserzoll, als Brückenzoll die Hälfte.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-27-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer Brückenzoll oder Wasserzoll hinterzieht, soll ihn vierfach zahlen.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "hinterzogenen Brücken- oder Wasserzoll vierfach zahlen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe oc bruggentolne afte watertolne untfort, de sal ene vervalt gelden.",
+          "beleg": "lr-ii-27 § 1",
+          "begriffe": [
+            "begriff:zoll"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-27-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wer Marktzoll hinterzieht, soll dreißig Schillinge geben.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "für hinterzogenen Marktzoll dreißig Schillinge geben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe so markettolne untfort, de sal dertich schillinghe gheuen.",
+          "beleg": "lr-ii-27 § 1",
+          "begriffe": [
+            "begriff:zoll",
+            "begriff:markt"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-27-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Vier Fußgänger geben einen Pfennig, ein Reiter einen halben, ein beladener Wagen vier, hin und zurück; das gibt man als Wasserzoll, als Brückenzoll die Hälfte.",
+          "adressat": "rolle:reisender",
+          "modalitaet": "muss",
+          "handlung": "Wasserzoll zahlen: vier Fußgänger einen, Reiter einen halben, beladener Wagen vier Pfennige; Brückenzoll die Hälfte",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ver uotginghere gheuet enen penningh, en ridende man enen haluen, en gheladen waghen uere, uord unde weder to uarende; dit gift men to watertolne; to bruggentolne den haluen del.",
+          "beleg": "lr-ii-27 § 1",
+          "begriffe": [
+            "begriff:zoll"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-27-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. II 27 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "X",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "49",
         "zeile": 15,
@@ -83,22 +192,117 @@
       },
       "text_ocr": "Papen, riddere unde ere ghesinne solen sin tolnen vri. lewelich man sal oc wesen tolnen vri, he uare eder ride eder ga, war he schepes eder bruggen nicht ne bedarf, unde dor recht sz he leydes vri, war he gödes eder liues ghenenden wil. Swen he auer gheleyde gift, de sal den schaden bewaren binnen sinen gheleyde, eder he sal ene gelden.",
       "text_original": {
-        "text": "Papen, riddere unde ere ghesinne solen sin tolnen vri. lewelich man sal oc wesen tolnen vri, he uare eder ride eder ga, war he schepes eder bruggen nicht ne bedarf, unde dor recht sz he leydes vri, war he gödes eder liues ghenenden wil. Swen he auer gheleyde gift, de sal den schaden bewaren binnen sinen gheleyde, eder he sal ene gelden.",
-        "provenienz": "quelle"
+        "text": "Papen, riddere unde ere ghesinne solen sin tolnen vri. Iewelich man sal oc wesen tolnen vri, he uare eder ride eder ga, war he schepes eder bruggen nicht ne bedarf, unde dor recht si he leydes vri, war he gödes eder liues ghenenden wil. Swen he auer gheleyde gift, de sal den schaden bewaren binnen sinen gheleyde, eder he sal ene gelden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lewelich",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Iewelich",
+          "beleg_druck": "Druckbild Lübben S. 49"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sz",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "si",
+          "beleg_druck": "Druckbild Lübben S. 49"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "leydes",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 49",
+          "hinweis": "„si he leydes“: Fn. 2: Hs. se"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Priester, Ritter und ihr Gesinde sollen zollfrei sein. Auch jeder andere soll zollfrei sein, ob er fährt, reitet oder geht, wenn er kein Schiff und keine Brücke braucht, und von Rechts wegen ist er geleitfrei, wo er sein Gut oder Leben wagen will. Wer aber Geleit gibt, soll den Schaden innerhalb seines Geleits verhüten oder ersetzen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-27-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Priester, Ritter und ihr Gesinde sollen zollfrei sein.",
+          "adressat": "rolle:priester",
+          "modalitaet": "ist",
+          "handlung": "ebenso wie Ritter und ihr Gesinde zollfrei",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Papen, riddere unde ere ghesinne solen sin tolnen vri.",
+          "beleg": "lr-ii-27 § 2",
+          "begriffe": [
+            "begriff:zoll"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-27-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Auch jeder andere soll zollfrei sein, ob er fährt, reitet oder geht, wenn er kein Schiff und keine Brücke braucht, und von Rechts wegen ist er geleitfrei, wo er sein Gut oder Leben wagen will.",
+          "adressat": "rolle:person",
+          "modalitaet": "ist",
+          "handlung": "ohne Gebrauch von Schiff oder Brücke zollfrei",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Iewelich man sal oc wesen tolnen vri, he uare eder ride eder ga, war he schepes eder bruggen nicht ne bedarf",
+          "beleg": "lr-ii-27 § 2",
+          "begriffe": [
+            "begriff:zoll"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-27-s2-r3",
+          "typ": "Rechtssatz",
+          "satz": "Wer aber Geleit gibt, soll den Schaden innerhalb seines Geleits verhüten oder ersetzen.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "als Geleitgeber Schaden verhüten oder ersetzen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swen he auer gheleyde gift, de sal den schaden bewaren binnen sinen gheleyde, eder he sal ene gelden.",
+          "beleg": "lr-ii-27 § 2",
+          "begriffe": [
+            "begriff:geleit",
+            "begriff:schadensersatz"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-27-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. II 27 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "49",
         "zeile": 20,
@@ -117,21 +321,45 @@
       "text_ocr": "En ydel waghen gift haluen tolne keghen enen gheladenen, de halue waghen den haluen del.",
       "text_original": {
         "text": "En ydel waghen gift haluen tolne keghen enen gheladenen, de halue waghen den haluen del.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Ein leerer Wagen gibt halben Zoll gegenüber einem beladenen, ein halb beladener die Hälfte.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-27-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Ein leerer Wagen gibt halben Zoll gegenüber einem beladenen, ein halb beladener die Hälfte.",
+          "adressat": "rolle:reisender",
+          "modalitaet": "muss",
+          "handlung": "für einen leeren Wagen halben Zoll zahlen, halb beladen die Hälfte davon",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "En ydel waghen gift haluen tolne keghen enen gheladenen, de halue waghen den haluen del.",
+          "beleg": "lr-ii-27 § 3",
+          "begriffe": [
+            "begriff:zoll"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-27-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Ldr. II 27 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "49",
         "zeile": 22,
@@ -150,14 +378,55 @@
       "text_ocr": "Swe unrechten wech sleyt ouer ghewunnen lant, uor iewelich rat gift he enen penninch, de ridene man enen haluen, unde solen den schaden beteren, ofte dar sad vppe stad; dar uore mot men se wol panden. Weret se dat pant weder recht, men bestedeghet se mit den ruchte, so moten se dat ruchte beteren mit dren schillinghen unde moten doch pandes recht don.",
       "text_original": {
         "text": "Swe unrechten wech sleyt ouer ghewunnen lant, uor iewelich rat gift he enen penninch, de ridene man enen haluen, unde solen den schaden beteren, ofte dar sad vppe stad; dar uore mot men se wol panden. Weret se dat pant weder recht, men bestedeghet se mit den ruchte, so moten se dat ruchte beteren mit dren schillinghen unde moten doch pandes recht don.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Wer einen unrechten Weg über bebautes Land schlägt, gibt für jedes Rad einen Pfennig, ein Reiter einen halben, und sie sollen den Schaden ersetzen, wenn Saat darauf steht; dafür darf man sie pfänden. Wehren sie sich gegen das Pfand zu Unrecht, so hält man sie mit dem Gerüfte fest; dann müssen sie das Gerüfte mit drei Schillingen bessern und dennoch das Pfandrecht erfüllen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-27-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer einen unrechten Weg über bebautes Land schlägt, gibt für jedes Rad einen Pfennig, ein Reiter einen halben, und sie sollen den Schaden ersetzen, wenn Saat darauf steht; dafür darf man sie pfänden.",
+          "adressat": "rolle:reisender",
+          "modalitaet": "muss",
+          "handlung": "für Fahren über bebautes Land je Rad einen Pfennig zahlen und Schaden ersetzen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe unrechten wech sleyt ouer ghewunnen lant, uor iewelich rat gift he enen penninch, de ridene man enen haluen, unde solen den schaden beteren, ofte dar sad vppe stad; dar uore mot men se wol panden.",
+          "beleg": "lr-ii-27 § 4",
+          "begriffe": [
+            "begriff:schadensersatz",
+            "begriff:pfaendung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-27-s4-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wehren sie sich gegen das Pfand zu Unrecht, so hält man sie mit dem Gerüfte fest; dann müssen sie das Gerüfte mit drei Schillingen bessern und dennoch das Pfandrecht erfüllen.",
+          "adressat": "rolle:reisender",
+          "modalitaet": "muss",
+          "handlung": "bei unrechter Pfandwehr das Gerüfte mit drei Schillingen bessern",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Weret se dat pant weder recht, men bestedeghet se mit den ruchte, so moten se dat ruchte beteren mit dren schillinghen unde moten doch pandes recht don.",
+          "beleg": "lr-ii-27 § 4",
+          "begriffe": [
+            "begriff:pfaendung",
+            "begriff:geruefte",
+            "begriff:gewette"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

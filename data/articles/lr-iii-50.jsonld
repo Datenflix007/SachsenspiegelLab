@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-50",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 50,
   "zitierform": "Ldr. III 50",
@@ -17,21 +17,38 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:strafe",
+      "begriff:gewette",
+      "begriff:busse-wergeld"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:taeter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-65",
+      "art": "inhaltlich",
+      "grund": "Ablösung der Leibesstrafe",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-50-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 50 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "I",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "80",
         "zeile": 13,
@@ -50,15 +67,62 @@
       },
       "text_ocr": "Swar de dudesche man lif eder haut uorwerket mit ungherichte, he lose se eder ne do, dar ne darf he wedde noch böte to gheuen.",
       "text_original": {
-        "text": "Swar de dudesche man lif eder haut uorwerket mit ungherichte, he lose se eder ne do, dar ne darf he wedde noch böte to gheuen.",
-        "provenienz": "quelle"
+        "text": "Swar de dudesche man lif eder hant uorwerket mit ungherichte, he lose se eder ne do, dar ne darf he wedde noch bote to gheuen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "haut",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hant",
+          "beleg_druck": "Druckbild Lübben S. 80"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote",
+          "beleg_druck": "Druckbild Lübben S. 80"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wo der deutsche Mann Leib oder Hand durch ein Verbrechen verwirkt, ob er sie löst oder nicht, da muss er weder Gewette noch Buße geben.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-50-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wo der deutsche Mann Leib oder Hand durch ein Verbrechen verwirkt, ob er sie löst oder nicht, da muss er weder Gewette noch Buße geben.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "darf",
+          "handlung": "Gewette und Buße schuldig bleiben, wenn er als Deutscher Leib oder Hand verwirkt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swar de dudesche man lif eder hant uorwerket mit ungherichte, he lose se eder ne do, dar ne darf he wedde noch bote to gheuen.",
+          "beleg": "lr-iii-50 § 1",
+          "begriffe": [
+            "begriff:strafe",
+            "begriff:gewette",
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

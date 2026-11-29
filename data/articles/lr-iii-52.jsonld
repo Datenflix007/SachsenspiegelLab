@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-52",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 52,
   "zitierform": "Ldr. III 52",
@@ -17,21 +17,59 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:koenigswahl",
+      "begriff:gerichtsleihe",
+      "begriff:reich",
+      "begriff:lehen",
+      "begriff:echtes-ding"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:koenig",
+      "rolle:kaiser",
+      "rolle:papst",
+      "rolle:fuerst",
+      "rolle:graf",
+      "rolle:schultheiss",
+      "rolle:pfalzgraf",
+      "rolle:burggraf"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-57",
+      "art": "inhaltlich",
+      "grund": "Wähler des Königs",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-iii-53",
+      "art": "inhaltlich",
+      "grund": "Fahnenlehen",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-59",
+      "art": "inhaltlich",
+      "grund": "Graf und Schultheiß",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-52-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 52 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "III",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: IIII"
+      },
       "luebben": {
         "seite": "81",
         "zeile": 1,
@@ -50,15 +88,99 @@
       },
       "text_ocr": "De dudeschen solen dorcb recht kesen den koninch. Swen de ghewiet Wirt uan den bischopen, de dar to ghesat sin, unde uppen stol cumpt to aken, so heuet he coninclike walt unde coningliken namen. Swan ene de paues wiet, so heuet he des rikes walt unde keyserliken namen.",
       "text_original": {
-        "text": "De dudeschen solen dorcb recht kesen den koninch. Swen de ghewiet Wirt uan den bischopen, de dar to ghesat sin, unde uppen stol cumpt to aken, so heuet he coninclike walt unde coningliken namen. Swan ene de paues wiet, so heuet he des rikes walt unde keyserliken namen.",
-        "provenienz": "quelle"
+        "text": "De dudeschen solen dorch recht kesen den koninch. Swen de ghewiet wirt uan den bischopen, de dar to ghesat sin, unde uppen stol cumpt to aken, so heuet he coninclike walt unde coningliken namen. Swan ene de paues wiet, so heuet he des rikes walt unde keyserliken namen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dorcb",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dorch",
+          "beleg_druck": "Druckbild Lübben S. 81"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Wirt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wirt",
+          "beleg_druck": "Druckbild Lübben S. 81"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghewiet",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 81",
+          "hinweis": "fehlt Hs. (Fn. 1)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Die Deutschen sollen von Rechts wegen den König wählen. Wenn er von den dazu bestimmten Bischöfen geweiht wird und auf den Stuhl zu Aachen kommt, so hat er königliche Gewalt und königlichen Namen. Wenn ihn der Papst weiht, so hat er die Gewalt des Reiches und den kaiserlichen Namen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-52-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Die Deutschen sollen von Rechts wegen den König wählen.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "als Deutscher von Rechts wegen den König wählen",
+          "objekt": null,
+          "objekt_rolle": "rolle:koenig",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De dudeschen solen dorch recht kesen den koninch.",
+          "beleg": "lr-iii-52 § 1",
+          "begriffe": [
+            "begriff:koenigswahl"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-52-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wenn er von den dazu bestimmten Bischöfen geweiht wird und auf den Stuhl zu Aachen kommt, so hat er königliche Gewalt und königlichen Namen.",
+          "adressat": "rolle:koenig",
+          "modalitaet": "wird",
+          "handlung": "durch Weihe und Thronsetzung zu Aachen König",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swen de ghewiet wirt uan den bischopen, de dar to ghesat sin, unde uppen stol cumpt to aken, so heuet he coninclike walt unde coningliken namen.",
+          "beleg": "lr-iii-52 § 1",
+          "begriffe": [
+            "begriff:koenigswahl",
+            "begriff:reich"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-52-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Wenn ihn der Papst weiht, so hat er die Gewalt des Reiches und den kaiserlichen Namen.",
+          "adressat": "rolle:kaiser",
+          "modalitaet": "wird",
+          "handlung": "durch die Weihe des Papstes Kaiser",
+          "objekt": null,
+          "objekt_rolle": "rolle:papst",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swan ene de paues wiet, so heuet he des rikes walt unde keyserliken namen.",
+          "beleg": "lr-iii-52 § 1",
+          "begriffe": [
+            "begriff:koenigswahl",
+            "begriff:reich"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-52-s2",
@@ -83,22 +205,107 @@
       },
       "text_ocr": "Den coning » keset men to richtere ouer eghen, ouer len unde ouer iewelkes mannes lif. De keyser ne mach in allen landen nicht sin unde al unghericbte nicht richten to aller tid, dor dat lent lie den uorsten uanenlen unde de uorsten den greuen grafschap unde de greuen den schütteten schultedom.",
       "text_original": {
-        "text": "Den coning » keset men to richtere ouer eghen, ouer len unde ouer iewelkes mannes lif. De keyser ne mach in allen landen nicht sin unde al unghericbte nicht richten to aller tid, dor dat lent lie den uorsten uanenlen unde de uorsten den greuen grafschap unde de greuen den schütteten schultedom.",
-        "provenienz": "quelle"
+        "text": "Den coning keset men to richtere ouer eghen, ouer len unde ouer iewelkes mannes lif. De keyser ne mach in allen landen nicht sin unde al ungherichte nicht richten to aller tid, dor dat lent he den uorsten uanenlen unde de uorsten den greuen grafschap unde de greuen den schulteten schultedom.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "» keset",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "keset",
+          "beleg_druck": "Druckbild Lübben S. 81"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "unghericbte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ungherichte",
+          "beleg_druck": "Druckbild Lübben S. 81"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he",
+          "beleg_druck": "Druckbild Lübben S. 81"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "schütteten",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schulteten",
+          "beleg_druck": "Druckbild Lübben S. 81"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Den König wählt man zum Richter über Eigen, über Lehen und über das Leben jedes Mannes. Der Kaiser kann nicht in allen Ländern sein und nicht alle Verbrechen zu jeder Zeit richten; darum verleiht er den Fürsten Fahnenlehen und die Fürsten den Grafen Grafschaften und die Grafen den Schultheißen das Schultheißenamt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-52-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Den König wählt man zum Richter über Eigen, über Lehen und über das Leben jedes Mannes.",
+          "adressat": "rolle:koenig",
+          "modalitaet": "ist",
+          "handlung": "gekorener Richter über Eigen, Lehen und Leben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Den coning keset men to richtere ouer eghen, ouer len unde ouer iewelkes mannes lif.",
+          "beleg": "lr-iii-52 § 2",
+          "begriffe": [
+            "begriff:koenigswahl",
+            "begriff:gerichtsstand"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-52-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Der Kaiser kann nicht in allen Ländern sein und nicht alle Verbrechen zu jeder Zeit richten; darum verleiht er den Fürsten Fahnenlehen und die Fürsten den Grafen Grafschaften und die Grafen den Schultheißen das Schultheißenamt.",
+          "adressat": "rolle:kaiser",
+          "modalitaet": "darf",
+          "handlung": "Fürsten Fahnenlehen verleihen, diese den Grafen Grafschaften, diese den Schultheißen das Schultheißenamt",
+          "objekt": null,
+          "objekt_rolle": "rolle:fuerst",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De keyser ne mach in allen landen nicht sin unde al ungherichte nicht richten to aller tid, dor dat lent he den uorsten uanenlen unde de uorsten den greuen grafschap unde de greuen den schulteten schultedom.",
+          "beleg": "lr-iii-52 § 2",
+          "begriffe": [
+            "begriff:gerichtsleihe",
+            "begriff:lehen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-52-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. III 52 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "V",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "81",
         "zeile": 10,
@@ -116,15 +323,148 @@
       },
       "text_ocr": "In de uerden haut ne sal nin len comen, dat gherichte si ouer hals unde ouer bant, mer schultedom al ene in der grafschap, dor dat nin greue ne mach echt dinch hebbeu ane schulteten; wente claghet men ouer den greuen, he sal antworden uor den schulteten, wente de schultete is riehtcr siner schult; also is de palenzgreue ouer den keyser, eder de borcAgreue ouer den ma?kgreuen.",
       "text_original": {
-        "text": "In de uerden haut ne sal nin len comen, dat gherichte si ouer hals unde ouer bant, mer schultedom al ene in der grafschap, dor dat nin greue ne mach echt dinch hebbeu ane schulteten; wente claghet men ouer den greuen, he sal antworden uor den schulteten, wente de schultete is riehtcr siner schult; also is de palenzgreue ouer den keyser, eder de borcAgreue ouer den ma?kgreuen.",
-        "provenienz": "quelle"
+        "text": "In de uerden hant ne sal nin len comen, dat gherichte si ouer hals unde ouer hant, mer schultedom al ene in der grafschap, dor dat nin greue ne mach echt dinch hebben ane schulteten; wente claghet men ouer den greuen, he sal antworden uor den schulteten, wente de schultete is richter siner schult; also is de palenzgreue ouer den keyser, eder de borchgreue ouer den markgreuen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "haut",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hant",
+          "beleg_druck": "Druckbild Lübben S. 81"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bant,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hant,",
+          "beleg_druck": "Druckbild Lübben S. 81"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hebbeu",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hebben",
+          "beleg_druck": "Druckbild Lübben S. 81"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "riehtcr",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "richter",
+          "beleg_druck": "Druckbild Lübben S. 81"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "borcAgreue",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borchgreue",
+          "beleg_druck": "Druckbild Lübben S. 81"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ma?kgreuen.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "markgreuen.",
+          "beleg_druck": "Druckbild Lübben S. 81"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ouer den keyser",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 81",
+          "hinweis": "Fn. 2: Hs. eder de; Fn. 3: Hs. borgreue; Fn. 4: Hs. makgreuen"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "In die vierte Hand soll kein Lehen kommen, das Gericht über Hals und Hand ist, sondern nur das Schultheißenamt in der Grafschaft, weil kein Graf echtes Ding ohne Schultheißen halten kann; denn klagt man über den Grafen, so soll er vor dem Schultheißen antworten, weil der Schultheiß Richter über seine Schuld ist; ebenso ist der Pfalzgraf über den Kaiser, oder der Burggraf über den Markgrafen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-52-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Gericht über Hals und Hand soll als Lehen nicht in die vierte Hand kommen, ausgenommen das Schultheißenamt in der Grafschaft, weil kein Graf ohne Schultheiß echtes Ding halten kann.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "Gerichtslehen über Hals und Hand in vierter Hand haben, außer das Schultheißenamt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "In de uerden hant ne sal nin len comen, dat gherichte si ouer hals unde ouer hant, mer schultedom al ene in der grafschap, dor dat nin greue ne mach echt dinch hebben ane schulteten;",
+          "beleg": "lr-iii-52 § 3",
+          "begriffe": [
+            "begriff:gerichtsleihe",
+            "begriff:echtes-ding"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-52-s3-r2",
+          "typ": "Rechtssatz",
+          "satz": "Klagt man über den Grafen, soll er vor dem Schultheißen antworten, denn dieser ist Richter über seine Schuld.",
+          "adressat": "rolle:schultheiss",
+          "modalitaet": "ist",
+          "handlung": "Richter über den Grafen",
+          "objekt": null,
+          "objekt_rolle": "rolle:graf",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "wente claghet men ouer den greuen, he sal antworden uor den schulteten, wente de schultete is richter siner schult",
+          "beleg": "lr-iii-52 § 3",
+          "begriffe": [
+            "begriff:gerichtsstand"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-52-s3-r3",
+          "typ": "Rechtssatz",
+          "satz": "Der Pfalzgraf ist Richter über den Kaiser.",
+          "adressat": "rolle:pfalzgraf",
+          "modalitaet": "ist",
+          "handlung": "Richter über den Kaiser",
+          "objekt": null,
+          "objekt_rolle": "rolle:kaiser",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "also is de palenzgreue ouer den keyser",
+          "beleg": "lr-iii-52 § 3",
+          "begriffe": [
+            "begriff:gerichtsstand"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-52-s3-r4",
+          "typ": "Rechtssatz",
+          "satz": "Der Burggraf ist Richter über den Markgrafen.",
+          "adressat": "rolle:burggraf",
+          "modalitaet": "ist",
+          "handlung": "Richter über den Markgrafen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "de borchgreue ouer den markgreuen.",
+          "beleg": "lr-iii-52 § 3",
+          "begriffe": [
+            "begriff:gerichtsstand"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

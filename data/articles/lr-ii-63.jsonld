@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-63",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 63,
   "zitierform": "Ldr. II 63",
@@ -17,21 +17,50 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:vormundschaft",
+      "begriff:klage",
+      "begriff:reichsacht",
+      "begriff:verfestung",
+      "begriff:zeugenbeweis"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:frau",
+      "rolle:vorsprecher",
+      "rolle:vormund",
+      "rolle:verfesteter",
+      "rolle:mann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-46",
+      "art": "inhaltlich",
+      "grund": "Frauen brauchen Vormund",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-61",
+      "art": "inhaltlich",
+      "grund": "Vorsprecher",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-63-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 63 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "61",
         "zeile": 22,
@@ -49,15 +78,62 @@
       },
       "text_ocr": "It ne mach nin wif uoresprake sin noch ane uoremunden clagben; dat uorlos eme allen calefurnia, de uor deme rike misseberde uan torne, do ir wille uan uorespreÄ^ne nicht ne moste uortghan.",
       "text_original": {
-        "text": "It ne mach nin wif uoresprake sin noch ane uoremunden clagben; dat uorlos eme allen calefurnia, de uor deme rike misseberde uan torne, do ir wille uan uorespreÄ^ne nicht ne moste uortghan.",
-        "provenienz": "quelle"
+        "text": "It ne mach nin wif uoresprake sin noch ane uoremunden claghen; dat uorlos eme allen calefurnia, de uor deme rike misseberde uan torne, do ir wille uan uorsprekene nicht ne moste uortghan.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "clagben;",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "claghen;",
+          "beleg_druck": "Druckbild Lübben S. 61"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uorespreÄ^ne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uorsprekene",
+          "beleg_druck": "Druckbild Lübben S. 61"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uorespreÄ^ne",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 61",
+          "hinweis": "„ke“ kursiv; Fn. 2: Hs. uoresprene"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Keine Frau darf Vorsprecherin sein oder ohne Vormund klagen; das verwirkte ihnen allen Calefurnia, die sich vor dem Reich im Zorn unziemlich benahm, als ihr Wille ohne Vorsprecher nicht vorankommen durfte.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-63-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Keine Frau darf Vorsprecherin sein oder ohne Vormund klagen; das verwirkte ihnen allen Calefurnia, die sich vor dem Reich im Zorn unziemlich benahm, als ihr Wille ohne Vorsprecher nicht vorankommen durfte.",
+          "adressat": "rolle:frau",
+          "modalitaet": "darf_nicht",
+          "handlung": "Vorsprecherin sein oder ohne Vormund klagen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "It ne mach nin wif uoresprake sin noch ane uoremunden claghen; dat uorlos eme allen calefurnia, de uor deme rike misseberde uan torne, do ir wille uan uorsprekene nicht ne moste uortghan.",
+          "beleg": "lr-ii-63 § 1",
+          "begriffe": [
+            "begriff:vormundschaft",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-63-s2",
@@ -82,15 +158,105 @@
       },
       "text_ocr": "lewelich man de mot wol uoresprake sin unde tücb, unde clagben unde antworden ane binnen den richte, dar he inne uoruested is, eder ofte he in des rikes achte is. Uor gestlike richte ne mot lies auer nicht don, ofte he to banne is.",
       "text_original": {
-        "text": "lewelich man de mot wol uoresprake sin unde tücb, unde clagben unde antworden ane binnen den richte, dar he inne uoruested is, eder ofte he in des rikes achte is. Uor gestlike richte ne mot lies auer nicht don, ofte he to banne is.",
-        "provenienz": "quelle"
+        "text": "Iewelich man de mot wol uoresprake sin unde tüch, unde claghen unde antworden ane binnen den richte, dar he inne uoruested is, eder ofte he in des rikes achte is. Uor gestlike richte ne mot hes auer nicht don, ofte he to banne is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lewelich",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Iewelich",
+          "beleg_druck": "Druckbild Lübben S. 61"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tücb,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tüch,",
+          "beleg_druck": "Druckbild Lübben S. 61"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "clagben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "claghen",
+          "beleg_druck": "Druckbild Lübben S. 61"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lies",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hes",
+          "beleg_druck": "Druckbild Lübben S. 61"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "man",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 61",
+          "hinweis": "„Iewelich man“: Fn. 3: Hs. swelich; Fn. 4: „nicht“ fehlt Hs."
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Jeder Mann darf Vorsprecher und Zeuge sein, klagen und antworten, außer in dem Gericht, in dem er verfestet ist, oder wenn er in der Acht des Reiches ist. Vor geistlichem Gericht darf er es aber nicht tun, wenn er im Bann ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-63-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Jeder Mann darf Vorsprecher und Zeuge sein, klagen und antworten, außer in dem Gericht, in dem er verfestet ist, oder wenn er in der Acht des Reiches ist.",
+          "adressat": "rolle:mann",
+          "modalitaet": "darf",
+          "handlung": "Vorsprecher und Zeuge sein, klagen und antworten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "Verfestete in ihrem Gericht und Reichsächter",
+          "wortlaut": "Iewelich man de mot wol uoresprake sin unde tüch, unde claghen unde antworden ane binnen den richte, dar he inne uoruested is, eder ofte he in des rikes achte is.",
+          "beleg": "lr-ii-63 § 2",
+          "begriffe": [
+            "begriff:klage",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-63-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Vor geistlichem Gericht darf er es aber nicht tun, wenn er im Bann ist.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "im Bann vor geistlichem Gericht klagen, zeugen oder vorsprechen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Uor gestlike richte ne mot hes auer nicht don, ofte he to banne is.",
+          "beleg": "lr-ii-63 § 2",
+          "begriffe": [
+            "begriff:klage",
+            "begriff:zwei-schwerter"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

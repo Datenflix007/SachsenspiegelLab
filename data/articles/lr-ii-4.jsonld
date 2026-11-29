@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-4",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 4,
   "zitierform": "Ldr. II 4",
@@ -17,21 +17,48 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:verfestung",
+      "begriff:buergschaft",
+      "begriff:eid",
+      "begriff:echte-not"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:verfesteter",
+      "rolle:richter",
+      "rolle:buerge",
+      "rolle:klaeger"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-68",
+      "art": "inhaltlich",
+      "grund": "Verfestung",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-ii-7",
+      "art": "inhaltlich",
+      "grund": "Echte Not",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-4-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 4 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "38",
         "zeile": 32,
@@ -50,31 +77,202 @@
       },
       "text_ocr": "Swe sie ut der uestinghe ten wil, deme sal de richtere urede wrerken uore to comende, ofte mes uan sinent haluen gheret Wanne he sie uppen hilghen ut tut, so sal ene de richtere unde dat lant utlaten mit F. 38^. (8.38. uiugheren unde mit tunghen, alse men ene in de uestinghe dede. Weygheret men eme des mit vnrechte unde tut he sie ut uppen hilghen, he is en unuoruest man. So sal men oc eme urede werken, so sal he borghen setten uore to comende to dren dirjghen, ofte men it uan eme eschet, dar sal he sie to antworde beden, ofte ieman ouer eme claghen wille. Ne claghet niman ouer ene binnen dren dinghen, so delt men ene ledich uan der claghe*",
       "text_original": {
-        "text": "Swe sie ut der uestinghe ten wil, deme sal de richtere urede wrerken uore to comende, ofte mes uan sinent haluen gheret Wanne he sie uppen hilghen ut tut, so sal ene de richtere unde dat lant utlaten mit F. 38^. (8.38. uiugheren unde mit tunghen, alse men ene in de uestinghe dede. Weygheret men eme des mit vnrechte unde tut he sie ut uppen hilghen, he is en unuoruest man. So sal men oc eme urede werken, so sal he borghen setten uore to comende to dren dirjghen, ofte men it uan eme eschet, dar sal he sie to antworde beden, ofte ieman ouer eme claghen wille. Ne claghet niman ouer ene binnen dren dinghen, so delt men ene ledich uan der claghe*",
-        "provenienz": "quelle"
+        "text": "Swe sic ut der uestinghe ten wil, deme sal de richtere urede werken uore to comende, ofte mes uan sinent haluen gheret. Wanne he sic uppen hilghen ut tüt, so sal ene de richtere unde dat lant utlaten mit uingheren unde mit tunghen, alse men ene in de uestinghe dede. Weygheret men eme des mit vnrechte unde tüt he sic ut uppen hilghen, he is en unuoruest man. So sal men oc eme urede werken, so sal he borghen setten uore to comende to dren dinghen, ofte men it uan eme eschet, dar sal he sic to antworde beden, ofte ieman ouer eme claghen wille. Ne claghet niman ouer ene binnen dren dinghen, so delt men ene ledich uan der claghe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "mit F. 38^. (8.38. uiugheren",
-          "lesung": "mit uingheren",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "F. 38^. (8.38.",
+          "provenienz": "ki-entwurf",
+          "art": "apparat",
+          "lesung": "",
+          "beleg_druck": "Druckbild Lübben S. 38–39",
+          "hinweis": "Blattangabe der Hs. und Seitenzahl"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie ut der",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic ut der",
+          "beleg_druck": "Druckbild Lübben S. 38–39"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wrerken",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "werken",
+          "beleg_druck": "Druckbild Lübben S. 38–39"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gheret Wanne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheret. Wanne",
+          "beleg_druck": "Druckbild Lübben S. 38–39"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie uppen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic uppen",
+          "beleg_druck": "Druckbild Lübben S. 38–39"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tut,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tüt,",
+          "beleg_druck": "Druckbild Lübben S. 38–39"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uiugheren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uingheren",
+          "beleg_druck": "Druckbild Lübben S. 38–39"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tut he",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tüt he",
+          "beleg_druck": "Druckbild Lübben S. 38–39"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie ut uppen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic ut uppen",
+          "beleg_druck": "Druckbild Lübben S. 38–39"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dirjghen,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dinghen,",
+          "beleg_druck": "Druckbild Lübben S. 38–39"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie to",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic to",
+          "beleg_druck": "Druckbild Lübben S. 38–39"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "claghe*",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "claghe.",
+          "beleg_druck": "Druckbild Lübben S. 38–39"
         }
       ],
       "uebersetzung_frei": {
         "text": "Wer sich aus der Verfestung lösen will, dem soll der Richter Frieden (Geleit) gewähren, damit er vor Gericht kommen kann, wenn man das für ihn begehrt. Wenn er sich mit Eid auf die Heiligen herauszieht, sollen ihn der Richter und das Land mit Fingern und Zungen wieder herauslassen, so wie man ihn in die Verfestung gebracht hat. Verweigert man ihm das zu Unrecht und zieht er sich mit Eid heraus, so ist er ein unverfesteter Mann. Dann soll man ihm ebenfalls Frieden gewähren, und er soll Bürgen stellen, zu drei Dingen zu erscheinen, wenn man es von ihm fordert; dort soll er sich zur Antwort erbieten, falls jemand gegen ihn klagen will. Klagt binnen drei Dingen niemand gegen ihn, so spricht man ihn von der Klage frei.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-4-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer sich aus der Verfestung lösen will, dem soll der Richter Frieden (Geleit) gewähren, damit er vor Gericht kommen kann, wenn man das für ihn begehrt.",
+          "adressat": "rolle:richter",
+          "modalitaet": "muss",
+          "handlung": "dem, der sich aus der Verfestung lösen will, Frieden gewähren",
+          "objekt": null,
+          "objekt_rolle": "rolle:verfesteter",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe sic ut der uestinghe ten wil, deme sal de richtere urede werken uore to comende, ofte mes uan sinent haluen gheret.",
+          "beleg": "lr-ii-4 § 1",
+          "begriffe": [
+            "begriff:verfestung",
+            "begriff:friedensbruch"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-4-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wenn er sich mit Eid auf die Heiligen herauszieht, sollen ihn der Richter und das Land mit Fingern und Zungen wieder herauslassen, so wie man ihn in die Verfestung gebracht hat. Verweigert man ihm das zu Unrecht und zieht er sich mit Eid heraus, so ist er ein unverfesteter Mann.",
+          "adressat": "rolle:verfesteter",
+          "modalitaet": "darf",
+          "handlung": "sich mit Eid aus der Verfestung lösen, auch wenn man es ihm verweigert",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wanne he sic uppen hilghen ut tüt, so sal ene de richtere unde dat lant utlaten mit uingheren unde mit tunghen, alse men ene in de uestinghe dede. Weygheret men eme des mit vnrechte unde tüt he sic ut uppen hilghen, he is en unuoruest man.",
+          "beleg": "lr-ii-4 § 1",
+          "begriffe": [
+            "begriff:verfestung",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-4-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Dann soll man ihm ebenfalls Frieden gewähren, und er soll Bürgen stellen, zu drei Dingen zu erscheinen, wenn man es von ihm fordert; dort soll er sich zur Antwort erbieten, falls jemand gegen ihn klagen will.",
+          "adressat": "rolle:verfesteter",
+          "modalitaet": "muss",
+          "handlung": "Bürgen stellen, zu drei Dingen zu erscheinen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "So sal men oc eme urede werken, so sal he borghen setten uore to comende to dren dinghen, ofte men it uan eme eschet, dar sal he sic to antworde beden, ofte ieman ouer eme claghen wille.",
+          "beleg": "lr-ii-4 § 1",
+          "begriffe": [
+            "begriff:verfestung",
+            "begriff:buergschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-4-s1-r4",
+          "typ": "Rechtssatz",
+          "satz": "Klagt binnen drei Dingen niemand gegen ihn, so spricht man ihn von der Klage frei.",
+          "adressat": "rolle:verfesteter",
+          "modalitaet": "wird",
+          "handlung": "von der Klage frei, wenn binnen drei Dingen niemand klagt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ne claghet niman ouer ene binnen dren dinghen, so delt men ene ledich uan der claghe.",
+          "beleg": "lr-ii-4 § 1",
+          "begriffe": [
+            "begriff:verfestung",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-4-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. II 4 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "39",
         "zeile": 8,
@@ -92,22 +290,81 @@
       },
       "text_ocr": "Tüt sie auer en man ut der uestinghe; dar de claghere to antworde nicht nis, unde louet eder set he borghen uore to comende to rechte, vnde ne cumpt he nicht, dat borghetoch heuet de richtere wunnen unde nicht de claghere, ofte he ene weder in de uestinghe dot, alse he to rechte sal.",
       "text_original": {
-        "text": "Tüt sie auer en man ut der uestinghe; dar de claghere to antworde nicht nis, unde louet eder set he borghen uore to comende to rechte, vnde ne cumpt he nicht, dat borghetoch heuet de richtere wunnen unde nicht de claghere, ofte he ene weder in de uestinghe dot, alse he to rechte sal.",
-        "provenienz": "quelle"
+        "text": "Tüt sic auer en man ut der uestinghe, dar de claghere to antworde nicht nis, unde louet eder set he borghen uore to comende to rechte, vnde ne cumpt he nicht, dat borghetoch heuet de richtere wunnen unde nicht de claghere, ofte he ene weder in de uestinghe dot, alse he to rechte sal.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 39"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uestinghe;",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uestinghe,",
+          "beleg_druck": "Druckbild Lübben S. 39"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "alse he to rechte",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 39",
+          "hinweis": "„he“ kursiv, fehlt Hs. (Fn. 1); Fn. 2: § 3 fehlt hier, steht aber am Schlusse des Art. 7."
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Zieht sich aber jemand aus der Verfestung, wenn der Kläger nicht anwesend ist, und gelobt er oder stellt er Bürgen, zu Recht zu erscheinen, und kommt dann nicht, so hat der Richter die Bürgschaft gewonnen und nicht der Kläger, sofern er ihn wieder in die Verfestung bringt, wie er es von Rechts wegen soll.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-4-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Zieht sich aber jemand aus der Verfestung, wenn der Kläger nicht anwesend ist, und gelobt er oder stellt er Bürgen, zu Recht zu erscheinen, und kommt dann nicht, so hat der Richter die Bürgschaft gewonnen und nicht der Kläger, sofern er ihn wieder in die Verfestung bringt, wie er es von Rechts wegen soll.",
+          "adressat": "rolle:richter",
+          "modalitaet": "wird",
+          "handlung": "die verfallene Bürgschaft gewinnen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Tüt sic auer en man ut der uestinghe, dar de claghere to antworde nicht nis, unde louet eder set he borghen uore to comende to rechte, vnde ne cumpt he nicht, dat borghetoch heuet de richtere wunnen unde nicht de claghere, ofte he ene weder in de uestinghe dot, alse he to rechte sal.",
+          "beleg": "lr-ii-4 § 2",
+          "begriffe": [
+            "begriff:verfestung",
+            "begriff:buergschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-4-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. II 4 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "40",
         "zeile": 1,
@@ -125,15 +382,86 @@
       },
       "text_ocr": "Swe auer borgten sat uore to comende, nimpt it echtenot, dat be nicbt vore comen ne mach, de echte not sal sin borghe bcnomen vnde bebolden vppen hilgben vnd anders nin sin bode,",
       "text_original": {
-        "text": "Swe auer borgten sat uore to comende, nimpt it echtenot, dat be nicbt vore comen ne mach, de echte not sal sin borghe bcnomen vnde bebolden vppen hilgben vnd anders nin sin bode,",
-        "provenienz": "quelle"
+        "text": "Swe auer borghen sat uore to comende, nimpt it echtenot, dat he nicht vore comen ne mach, de echte not sal sin borghe benomen vnde beholden vppen hilghen vnd anders nin sin bode.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "borgten",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borghen",
+          "beleg_druck": "Druckbild Lübben S. 40"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be nicbt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he nicht",
+          "beleg_druck": "Druckbild Lübben S. 40"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bcnomen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "benomen",
+          "beleg_druck": "Druckbild Lübben S. 40"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bebolden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "beholden",
+          "beleg_druck": "Druckbild Lübben S. 40"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hilgben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hilghen",
+          "beleg_druck": "Druckbild Lübben S. 40"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bode,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bode.",
+          "beleg_druck": "Druckbild Lübben S. 40"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer aber Bürgen gestellt hat, zu erscheinen, und durch echte Not verhindert ist, vor Gericht zu kommen, dessen echte Not soll sein Bürge benennen und auf die Heiligen beschwören, und kein anderer Bote.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-4-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer aber Bürgen gestellt hat, zu erscheinen, und durch echte Not verhindert ist, vor Gericht zu kommen, dessen echte Not soll sein Bürge benennen und auf die Heiligen beschwören, und kein anderer Bote.",
+          "adressat": "rolle:buerge",
+          "modalitaet": "muss",
+          "handlung": "die echte Not des Verbürgten benennen und beschwören",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe auer borghen sat uore to comende, nimpt it echtenot, dat he nicht vore comen ne mach, de echte not sal sin borghe benomen vnde beholden vppen hilghen vnd anders nin sin bode.",
+          "beleg": "lr-ii-4 § 3",
+          "begriffe": [
+            "begriff:echte-not",
+            "begriff:buergschaft",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

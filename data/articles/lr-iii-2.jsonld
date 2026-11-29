@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-2",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 2,
   "zitierform": "Ldr. III 2",
@@ -17,21 +17,39 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:waffen",
+      "begriff:alter-friede",
+      "begriff:busse-wergeld"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:priester",
+      "rolle:jude"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-66",
+      "art": "inhaltlich",
+      "grund": "Alter Friede",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-2-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 2 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "65",
         "zeile": 23,
@@ -50,15 +68,54 @@
       },
       "text_ocr": "Papen unde ioden, de wapen uoret unde nicht bescorn ne sin na eren rechte, dot men eme walt, men sal eme betören als enen leyen, wante se ne solen nine wapen uoren, de mit des coninghes daghelekes urede begrepen sin.",
       "text_original": {
-        "text": "Papen unde ioden, de wapen uoret unde nicht bescorn ne sin na eren rechte, dot men eme walt, men sal eme betören als enen leyen, wante se ne solen nine wapen uoren, de mit des coninghes daghelekes urede begrepen sin.",
-        "provenienz": "quelle"
+        "text": "Papen unde ioden, de wapen uoret unde nicht bescorn ne sin na eren rechte, dot men eme walt, men sal eme beteren als enen leyen, wante se ne solen nine wapen uoren, de mit des coninghes daghelekes urede begrepen sin.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "betören",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "beteren",
+          "beleg_druck": "Druckbild Lübben S. 65"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Priester und Juden, die Waffen führen und nicht nach ihrem Recht geschoren sind, denen bessert man Gewalt, die man ihnen antut, wie einem Laien; denn sie sollen keine Waffen führen, da sie in den täglichen Frieden des Königs eingeschlossen sind.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-2-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Priester und Juden, die Waffen führen und nicht nach ihrem Recht geschoren sind, denen bessert man Gewalt, die man ihnen antut, wie einem Laien; denn sie sollen keine Waffen führen, da sie in den täglichen Frieden des Königs eingeschlossen sind.",
+          "adressat": "rolle:priester",
+          "modalitaet": "wird",
+          "handlung": "ebenso wie Juden, wenn bewaffnet und ungeschoren, bei Gewalt nur wie ein Laie gebessert",
+          "objekt": null,
+          "objekt_rolle": "rolle:jude",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Papen unde ioden, de wapen uoret unde nicht bescorn ne sin na eren rechte, dot men eme walt, men sal eme beteren als enen leyen, wante se ne solen nine wapen uoren, de mit des coninghes daghelekes urede begrepen sin.",
+          "beleg": "lr-iii-2 § 1",
+          "begriffe": [
+            "begriff:waffen",
+            "begriff:alter-friede",
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

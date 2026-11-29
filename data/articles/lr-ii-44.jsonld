@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-44",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 44,
   "zitierform": "Ldr. II 44",
@@ -17,21 +17,47 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:rechte-gewere",
+      "begriff:gewere",
+      "begriff:klage",
+      "begriff:zeugenbeweis",
+      "begriff:eigen"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:person",
+      "rolle:schoeffenbarfreier"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-42",
+      "art": "inhaltlich",
+      "grund": "Streit um Lehnsgut",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-ii-24",
+      "art": "inhaltlich",
+      "grund": "Schutz der Gewere",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-44-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 44 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "55",
         "zeile": 1,
@@ -49,16 +75,41 @@
       },
       "text_ocr": "lewelich man, de en göd in weren heuet iar unde dach (f 54b) ane rechte weddersprake, he heuet dar an ene rechte were. De wile men auer en göd under ene manne heclaghet na rechte, wo langhe het halt dar bouen mit ghewalt, nimber ne wint he dar rechte were an, de wile men de rechten claghe ghetughen mach.",
       "text_original": {
-        "text": "lewelich man, de en göd in weren heuet iar unde dach (f 54b) ane rechte weddersprake, he heuet dar an ene rechte were. De wile men auer en göd under ene manne heclaghet na rechte, wo langhe het halt dar bouen mit ghewalt, nimber ne wint he dar rechte were an, de wile men de rechten claghe ghetughen mach.",
-        "provenienz": "quelle"
+        "text": "Iewelich man, de en göd in weren heuet iar unde dach ane rechte weddersprake, he heuet dar an ene rechte were. De wile men auer en göd under ene manne beclaghet na rechte, wo langhe het halt dar bouen mit ghewalt, nimber ne wint he dar rechte were an, de wile men de rechten claghe ghetughen mach.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": " (f 54b)",
-          "lesung": "",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
+          "ocr": "lewelich",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Iewelich",
+          "beleg_druck": "Druckbild Lübben S. 55"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "(f 54b) ane",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ane",
+          "beleg_druck": "Druckbild Lübben S. 55"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "heclaghet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "beclaghet",
+          "beleg_druck": "Druckbild Lübben S. 55"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
           "provenienz": "ki-entwurf"
         }
       ],
@@ -66,7 +117,45 @@
         "text": "Jeder, der ein Gut Jahr und Tag ohne rechten Widerspruch in seiner Gewere hat, hat daran eine rechte Gewere. Solange man aber gegen jemanden wegen eines Gutes nach Recht klagt, gewinnt er daran niemals eine rechte Gewere, wie lange er es auch mit Gewalt darüber hinaus hält, solange man die rechte Klage bezeugen kann.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-44-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Jeder, der ein Gut Jahr und Tag ohne rechten Widerspruch in seiner Gewere hat, hat daran eine rechte Gewere.",
+          "adressat": "rolle:person",
+          "modalitaet": "ist",
+          "handlung": "nach Jahr und Tag ohne rechten Widerspruch in rechter Gewere",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Iewelich man, de en göd in weren heuet iar unde dach ane rechte weddersprake, he heuet dar an ene rechte were.",
+          "beleg": "lr-ii-44 § 1",
+          "begriffe": [
+            "begriff:rechte-gewere"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-44-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Solange man aber gegen jemanden wegen eines Gutes nach Recht klagt, gewinnt er daran niemals eine rechte Gewere, wie lange er es auch mit Gewalt darüber hinaus hält, solange man die rechte Klage bezeugen kann.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "rechte Gewere gewinnen, solange nach Recht geklagt wird",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De wile men auer en göd under ene manne beclaghet na rechte, wo langhe het halt dar bouen mit ghewalt, nimber ne wint he dar rechte were an, de wile men de rechten claghe ghetughen mach.",
+          "beleg": "lr-ii-44 § 1",
+          "begriffe": [
+            "begriff:rechte-gewere",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-44-s2",
@@ -91,22 +180,79 @@
       },
       "text_ocr": "Swe auer god in weren heuet, dat ene an irstoruen is, eder eme ghegheuen eder ghelent is, unde he dat suluen neinane ne nimpt, des ne darf he nicht wedergheuen, des he dar ut niinpt, oft eme dat göd afghewuimen wirt, de wile he dar af nines rechtes ne weygheret.",
       "text_original": {
-        "text": "Swe auer god in weren heuet, dat ene an irstoruen is, eder eme ghegheuen eder ghelent is, unde he dat suluen neinane ne nimpt, des ne darf he nicht wedergheuen, des he dar ut niinpt, oft eme dat göd afghewuimen wirt, de wile he dar af nines rechtes ne weygheret.",
-        "provenienz": "quelle"
+        "text": "Swe auer god in weren heuet, dat ene an irstoruen is, eder eme ghegheuen eder ghelent is, unde he dat suluen nemane ne nimpt, des ne darf he nicht wedergheuen, des he dar ut nimpt, oft eme dat göd afghewunnen wirt, de wile he dar af nines rechtes ne weygheret.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "neinane",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nemane",
+          "beleg_druck": "Druckbild Lübben S. 55"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "niinpt,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nimpt,",
+          "beleg_druck": "Druckbild Lübben S. 55"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "afghewuimen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "afghewunnen",
+          "beleg_druck": "Druckbild Lübben S. 55"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer aber ein Gut in Gewere hat, das ihm angefallen, geschenkt oder verliehen ist, und es niemandem selbst genommen hat, der muss nicht zurückgeben, was er daraus gezogen hat, wenn ihm das Gut abgewonnen wird, solange er kein Recht daran verweigert hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-44-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer aber ein Gut in Gewere hat, das ihm angefallen, geschenkt oder verliehen ist, und es niemandem selbst genommen hat, der muss nicht zurückgeben, was er daraus gezogen hat, wenn ihm das Gut abgewonnen wird, solange er kein Recht daran verweigert hat.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "Nutzungen behalten, wenn ihm angefallenes, geschenktes oder verliehenes Gut abgewonnen wird",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "solange er kein Recht verweigert",
+          "ausnahme": null,
+          "wortlaut": "Swe auer god in weren heuet, dat ene an irstoruen is, eder eme ghegheuen eder ghelent is, unde he dat suluen nemane ne nimpt, des ne darf he nicht wedergheuen, des he dar ut nimpt, oft eme dat göd afghewunnen wirt, de wile he dar af nines rechtes ne weygheret.",
+          "beleg": "lr-ii-44 § 2",
+          "begriffe": [
+            "begriff:gewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-44-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. II 44 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "55",
         "zeile": 11,
@@ -124,15 +270,55 @@
       },
       "text_ocr": "Swe an sine?* lene eder an lifghedinghe siner moder eder nichtelen en eghen seghet, he mot de eghenlike were mit ses schepenbare vry mannen ghetughen, eder eme wirt dar borst an.",
       "text_original": {
-        "text": "Swe an sine?* lene eder an lifghedinghe siner moder eder nichtelen en eghen seghet, he mot de eghenlike were mit ses schepenbare vry mannen ghetughen, eder eme wirt dar borst an.",
-        "provenienz": "quelle"
+        "text": "Swe an sinen lene eder an lifghedinghe siner moder eder nichtelen en eghen seghet, he mot de eghenlike were mit ses schepenbare vry mannen ghetughen, eder eme wirt dar borst an.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sine?*",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sinen",
+          "beleg_druck": "Druckbild Lübben S. 55"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lene",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 55",
+          "hinweis": "„an sinen lene“: „n“ kursiv; Fn. 1: Hs. sine. Tafel: Swe in sime lene eder in liftucht"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer an seinem Lehen oder an der Leibzucht seiner Mutter oder Nichte ein Eigen behauptet, der muss die eigene Gewere mit sechs schöffenbaren freien Männern bezeugen, sonst fehlt es ihm daran.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-44-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer an seinem Lehen oder an der Leibzucht seiner Mutter oder Nichte ein Eigen behauptet, der muss die eigene Gewere mit sechs schöffenbaren freien Männern bezeugen, sonst fehlt es ihm daran.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "behauptetes Eigen an Lehen oder Leibzucht mit sechs Schöffenbarfreien bezeugen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe an sinen lene eder an lifghedinghe siner moder eder nichtelen en eghen seghet, he mot de eghenlike were mit ses schepenbare vry mannen ghetughen, eder eme wirt dar borst an.",
+          "beleg": "lr-ii-44 § 3",
+          "begriffe": [
+            "begriff:eigen",
+            "begriff:leibzucht",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

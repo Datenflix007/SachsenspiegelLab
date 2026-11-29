@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-27",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 27,
   "zitierform": "Ldr. III 27",
@@ -17,21 +17,40 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:ehe",
+      "begriff:scheidung",
+      "begriff:ehelichkeit"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:kind",
+      "rolle:ehemann",
+      "rolle:ehefrau"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-51",
+      "art": "inhaltlich",
+      "grund": "Eheliche Kinder",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-27-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 27 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "71",
         "zeile": 21,
@@ -49,15 +68,63 @@
       },
       "text_ocr": "Swe en wif to echte nimpt unw^ende, der he nicht hebben ne mot, unde hindere bi er wint, werdet se seder ghesceden mit rechte, it ne schadet den kinderen nicht to eren rechte, de er der schedinghe boren sin, noch deme, dat de moder dreghet.",
       "text_original": {
-        "text": "Swe en wif to echte nimpt unw^ende, der he nicht hebben ne mot, unde hindere bi er wint, werdet se seder ghesceden mit rechte, it ne schadet den kinderen nicht to eren rechte, de er der schedinghe boren sin, noch deme, dat de moder dreghet.",
-        "provenienz": "quelle"
+        "text": "Swe en wif to echte nimpt unwetende, der he nicht hebben ne mot, unde kindere bi er wint, werdet se seder ghesceden mit rechte, it ne schadet den kinderen nicht to eren rechte, de er der schedinghe boren sin, noch deme, dat de moder dreghet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "unw^ende,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unwetende,",
+          "beleg_druck": "Druckbild Lübben S. 71"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hindere",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "kindere",
+          "beleg_druck": "Druckbild Lübben S. 71"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Swe",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 71",
+          "hinweis": "„unwetende“: „et“ kursiv; Fn. 6: Hs. unwende"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Nimmt einer unwissentlich eine Frau zur Ehe, die er nicht haben darf, und gewinnt Kinder mit ihr, und werden sie später mit Recht geschieden, so schadet es den Kindern an ihrem Recht nicht, die vor der Scheidung geboren sind, und auch nicht dem, das die Mutter trägt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-27-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Nimmt einer unwissentlich eine Frau zur Ehe, die er nicht haben darf, und gewinnt Kinder mit ihr, und werden sie später mit Recht geschieden, so schadet es den Kindern an ihrem Recht nicht, die vor der Scheidung geboren sind, und auch nicht dem, das die Mutter trägt.",
+          "adressat": "rolle:kind",
+          "modalitaet": "wird",
+          "handlung": "sein Recht behalten, wenn es vor der Scheidung einer unwissentlich ungültigen Ehe geboren oder gezeugt ist",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe en wif to echte nimpt unwetende, der he nicht hebben ne mot, unde kindere bi er wint, werdet se seder ghesceden mit rechte, it ne schadet den kinderen nicht to eren rechte, de er der schedinghe boren sin, noch deme, dat de moder dreghet.",
+          "beleg": "lr-iii-27 § 1",
+          "begriffe": [
+            "begriff:scheidung",
+            "begriff:ehelichkeit",
+            "begriff:ehe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

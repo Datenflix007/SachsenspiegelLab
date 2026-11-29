@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-38",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 38,
   "zitierform": "Ldr. II 38",
@@ -17,21 +17,45 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:fahrlaessigkeit",
+      "begriff:schadensersatz",
+      "begriff:busse-wergeld"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:person",
+      "rolle:geschaedigter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-40",
+      "art": "inhaltlich",
+      "grund": "Tierschaden",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-ii-65",
+      "art": "inhaltlich",
+      "grund": "Verletzung durch Kinder",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-38-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 38 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": null,
       "handschrift": {
         "seiten": [
@@ -41,15 +65,90 @@
       },
       "text_ocr": "De man de gbelt den schaden, de uan siner warlose schud andren luden, it si uan brande eder uan hörnen, de he nicht bewracht ne heuet enes knes ho bouen der erden, eder ofte he schut ofte werpt enen man eder ue, alse he ramet enes uogheles. Hir umme ne uerdelt men ene noch lif noch sunt, ofte de man wol sterft, mer he mot ene gelden alse sin weregelt stad.",
       "text_original": {
-        "text": "De man de gbelt den schaden, de uan siner warlose schud andren luden, it si uan brande eder uan hörnen, de he nicht bewracht ne heuet enes knes ho bouen der erden, eder ofte he schut ofte werpt enen man eder ue, alse he ramet enes uogheles. Hir umme ne uerdelt men ene noch lif noch sunt, ofte de man wol sterft, mer he mot ene gelden alse sin weregelt stad.",
-        "provenienz": "quelle"
+        "text": "De man de ghelt den schaden, de uan siner warlose schud andren luden, it si uan brande eder uan bornen, de he nicht bewracht ne heuet enes knes ho bouen der erden, eder ofte he schut ofte werpt enen man eder ue, alse he ramet enes uogheles. Hir umme ne uerdelt men ene noch lif noch sunt, ofte de man wol sterft, mer he mot ene gelden alse sin weregelt stad.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbelt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghelt",
+          "beleg_druck": "Druckbild Lübben S. 52–53"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hörnen,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bornen,",
+          "beleg_druck": "Druckbild Lübben S. 52–53"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "man",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 52–53",
+          "hinweis": "„De man de ghelt“: Fn. 6: Taf. de man sal ghelden"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Mann ersetzt den Schaden, der anderen Leuten durch seine Unachtsamkeit entsteht, sei es durch Brand oder durch Brunnen, die er nicht kniehoch über der Erde eingefasst hat, oder wenn er einen Menschen oder ein Tier anschießt oder bewirft, während er auf einen Vogel zielt. Deswegen spricht man ihm weder Leben noch Gesundheit ab, auch wenn der Mensch stirbt; er muss ihn aber mit seinem Wergeld bezahlen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-38-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Mann ersetzt den Schaden, der anderen Leuten durch seine Unachtsamkeit entsteht, sei es durch Brand oder durch Brunnen, die er nicht kniehoch über der Erde eingefasst hat, oder wenn er einen Menschen oder ein Tier anschießt oder bewirft, während er auf einen Vogel zielt.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "fahrlässig verursachten Schaden ersetzen, etwa durch Brand, ungesicherte Brunnen oder Fehlschuss",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De man de ghelt den schaden, de uan siner warlose schud andren luden, it si uan brande eder uan bornen, de he nicht bewracht ne heuet enes knes ho bouen der erden, eder ofte he schut ofte werpt enen man eder ue, alse he ramet enes uogheles.",
+          "beleg": "lr-ii-38 § 1",
+          "begriffe": [
+            "begriff:fahrlaessigkeit",
+            "begriff:schadensersatz"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-38-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Deswegen spricht man ihm weder Leben noch Gesundheit ab, auch wenn der Mensch stirbt; er muss ihn aber mit seinem Wergeld bezahlen.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "fahrlässige Tötung mit dem Wergeld bezahlen, ohne Strafe an Leib oder Gesundheit",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Hir umme ne uerdelt men ene noch lif noch sunt, ofte de man wol sterft, mer he mot ene gelden alse sin weregelt stad.",
+          "beleg": "lr-ii-38 § 1",
+          "begriffe": [
+            "begriff:fahrlaessigkeit",
+            "begriff:busse-wergeld",
+            "begriff:totschlag"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

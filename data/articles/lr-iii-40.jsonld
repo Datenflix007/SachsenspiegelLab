@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-40",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 40,
   "zitierform": "Ldr. III 40",
@@ -17,21 +17,46 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:zahlung",
+      "begriff:muenze",
+      "begriff:nachlassschulden"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:schuldner",
+      "rolle:glaeubiger",
+      "rolle:richter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-65",
+      "art": "inhaltlich",
+      "grund": "Zahlung",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-ii-5",
+      "art": "inhaltlich",
+      "grund": "Zahlungsfristen",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-40-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 40 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "75",
         "zeile": 11,
@@ -49,22 +74,63 @@
       },
       "text_ocr": "Swen men icht geldcn sal, de mot is Warden, bet de sunne under gad, in sines sulues eder in den nesten huse des richteres, dar dat gelt ghewunnen is.",
       "text_original": {
-        "text": "Swen men icht geldcn sal, de mot is Warden, bet de sunne under gad, in sines sulues eder in den nesten huse des richteres, dar dat gelt ghewunnen is.",
-        "provenienz": "quelle"
+        "text": "Swen men icht gelden sal, de mot is warden, bet de sunne under gad, in sines sulues eder in den nesten huse des richteres, dar dat gelt ghewunnen is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "geldcn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gelden",
+          "beleg_druck": "Druckbild Lübben S. 75"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Warden,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "warden,",
+          "beleg_druck": "Druckbild Lübben S. 75"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer etwas empfangen soll, muss darauf warten, bis die Sonne untergeht, in seinem eigenen Haus oder im nächsten Haus des Richters, wo das Geld zuerkannt wurde.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-40-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer etwas empfangen soll, muss darauf warten, bis die Sonne untergeht, in seinem eigenen Haus oder im nächsten Haus des Richters, wo das Geld zuerkannt wurde.",
+          "adressat": "rolle:glaeubiger",
+          "modalitaet": "muss",
+          "handlung": "auf die Zahlung bis Sonnenuntergang im eigenen Haus oder dem des Richters warten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swen men icht gelden sal, de mot is warden, bet de sunne under gad, in sines sulues eder in den nesten huse des richteres, dar dat gelt ghewunnen is.",
+          "beleg": "lr-iii-40 § 1",
+          "begriffe": [
+            "begriff:zahlung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-40-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. III 40 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "75",
         "zeile": 13,
@@ -82,15 +148,52 @@
       },
       "text_ocr": "8we so penningbe eder suluer gelden sal, but he dar pande uore, he nis dar mede nicht ledich, ir ghelouede ne stunde also.",
       "text_original": {
-        "text": "8we so penningbe eder suluer gelden sal, but he dar pande uore, he nis dar mede nicht ledich, ir ghelouede ne stunde also.",
-        "provenienz": "quelle"
+        "text": "Swe so penninghe eder suluer gelden sal, but he dar pande uore, he nis dar mede nicht ledich, ir ghelouede ne stunde also.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "8we",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Swe",
+          "beleg_druck": "Druckbild Lübben S. 75"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "penningbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "penninghe",
+          "beleg_druck": "Druckbild Lübben S. 75"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer Pfennige oder Silber zahlen soll und dafür Pfänder anbietet, der ist damit nicht frei, es sei denn, ihre Abrede lautete so.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-40-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer Pfennige oder Silber zahlen soll und dafür Pfänder anbietet, der ist damit nicht frei, es sei denn, ihre Abrede lautete so.",
+          "adressat": "rolle:schuldner",
+          "modalitaet": "darf_nicht",
+          "handlung": "sich statt mit Geld mit Pfändern befreien",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "bei entsprechender Abrede",
+          "wortlaut": "Swe so penninghe eder suluer gelden sal, but he dar pande uore, he nis dar mede nicht ledich, ir ghelouede ne stunde also.",
+          "beleg": "lr-iii-40 § 2",
+          "begriffe": [
+            "begriff:zahlung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-40-s3",
@@ -117,21 +220,45 @@
       "text_ocr": "Men mot suluer wol gelden mit boden. Ninen boden sal men it ouerantworden, he ne si bescheden dar to uor gherichte uan gheneme, deme dat suluer sal.",
       "text_original": {
         "text": "Men mot suluer wol gelden mit boden. Ninen boden sal men it ouerantworden, he ne si bescheden dar to uor gherichte uan gheneme, deme dat suluer sal.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Man darf Silber auch durch Boten zahlen. Keinem Boten soll man es aber übergeben, der nicht vor Gericht von dem, dem das Silber zusteht, dazu bestimmt ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-40-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Man darf Silber auch durch Boten zahlen. Keinem Boten soll man es aber übergeben, der nicht vor Gericht von dem, dem das Silber zusteht, dazu bestimmt ist.",
+          "adressat": "rolle:schuldner",
+          "modalitaet": "darf",
+          "handlung": "Silber durch vor Gericht bestimmte Boten zahlen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Men mot suluer wol gelden mit boden. Ninen boden sal men it ouerantworden, he ne si bescheden dar to uor gherichte uan gheneme, deme dat suluer sal.",
+          "beleg": "lr-iii-40 § 3",
+          "begriffe": [
+            "begriff:zahlung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-40-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Ldr. III 40 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "75",
         "zeile": 18,
@@ -149,15 +276,54 @@
       },
       "text_ocr": "Sodane penninghe eder suluer alse de man louet, dat sal he gelden. Nis dar auer nicht an bescheden, so sal men suluer gelden ane inredent alse ghinge unde geue is an deme richte danne.",
       "text_original": {
-        "text": "Sodane penninghe eder suluer alse de man louet, dat sal he gelden. Nis dar auer nicht an bescheden, so sal men suluer gelden ane inredent alse ghinge unde geue is an deme richte danne.",
-        "provenienz": "quelle"
+        "text": "Sodane penninghe eder suluer alse de man louet, dat sal he gelden. Nis dar auer nicht an bescheden, so sal men suluer gelden ane inredent, alse ghinge unde geue is an deme richte danne.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "inredent",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "inredent,",
+          "beleg_druck": "Druckbild Lübben S. 75"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "inredent",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 75",
+          "hinweis": "Fn. 1: Es scheint erst „inrident“ gestanden zu haben; es ist aber corrigiert in „inredent“."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Solche Pfennige oder solches Silber, wie der Mann gelobt, soll er zahlen. Ist dazu nichts bestimmt, so soll man Silber ohne Einrede zahlen, wie es dann im Gericht gang und gäbe ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-40-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Solche Pfennige oder solches Silber, wie der Mann gelobt, soll er zahlen. Ist dazu nichts bestimmt, so soll man Silber ohne Einrede zahlen, wie es dann im Gericht gang und gäbe ist.",
+          "adressat": "rolle:schuldner",
+          "modalitaet": "muss",
+          "handlung": "in der versprochenen, sonst in der gängigen Währung zahlen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sodane penninghe eder suluer alse de man louet, dat sal he gelden. Nis dar auer nicht an bescheden, so sal men suluer gelden ane inredent, alse ghinge unde geue is an deme richte danne.",
+          "beleg": "lr-iii-40 § 4",
+          "begriffe": [
+            "begriff:zahlung",
+            "begriff:muenze"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

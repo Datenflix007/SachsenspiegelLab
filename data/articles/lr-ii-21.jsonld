@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-21",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 21,
   "zitierform": "Ldr. II 21",
@@ -17,21 +17,51 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:gebaeude",
+      "begriff:zins",
+      "begriff:lehen",
+      "begriff:leibzucht",
+      "begriff:morgengabe",
+      "begriff:erbe"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:zinsmann",
+      "rolle:ehefrau",
+      "rolle:lehnsherr",
+      "rolle:sohn",
+      "rolle:ritterbuertiger"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-20",
+      "art": "inhaltlich",
+      "grund": "Morgengabe",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-54",
+      "art": "inhaltlich",
+      "grund": "Zinsleute",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-21-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 21 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "46",
         "zeile": 18,
@@ -49,15 +79,54 @@
       },
       "text_ocr": "De tinsman, we he si, he erft sin buwe uppe sinen eruen uppe tinsgöde, it ne si en man uan ridderes art, de dat sinen wiue to morghengaue hebbe gheueu.",
       "text_original": {
-        "text": "De tinsman, we he si, he erft sin buwe uppe sinen eruen uppe tinsgöde, it ne si en man uan ridderes art, de dat sinen wiue to morghengaue hebbe gheueu.",
-        "provenienz": "quelle"
+        "text": "De tinsman, we he si, he erft sin buwe uppe sinen eruen uppe tinsgöde, it ne si en man uan ridderes art, de dat sinen wiue to morghengaue hebbe gheuen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gheueu.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheuen.",
+          "beleg_druck": "Druckbild Lübben S. 46"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Zinsmann, wer er auch sei, vererbt sein Gebäude auf Zinsgut an seine Erben, es sei denn, ein Mann von ritterlicher Art hat es seiner Frau als Morgengabe gegeben.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-21-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Zinsmann, wer er auch sei, vererbt sein Gebäude auf Zinsgut an seine Erben, es sei denn, ein Mann von ritterlicher Art hat es seiner Frau als Morgengabe gegeben.",
+          "adressat": "rolle:zinsmann",
+          "modalitaet": "darf",
+          "handlung": "sein Gebäude auf Zinsgut vererben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn ein Mann von ritterlicher Art es seiner Frau als Morgengabe gegeben hat",
+          "wortlaut": "De tinsman, we he si, he erft sin buwe uppe sinen eruen uppe tinsgöde, it ne si en man uan ridderes art, de dat sinen wiue to morghengaue hebbe gheuen.",
+          "beleg": "lr-ii-21 § 1",
+          "begriffe": [
+            "begriff:gebaeude",
+            "begriff:zins",
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-21-s2",
@@ -83,22 +152,56 @@
       },
       "text_ocr": "Wirt it oc leclich enen herren, he nimpt dat buwe mit sament deme lene, de man ne hebbe wif, der het to morghengaue hebbe gheuen.",
       "text_original": {
-        "text": "Wirt it oc leclich enen herren, he nimpt dat buwe mit sament deme lene, de man ne hebbe wif, der het to morghengaue hebbe gheuen.",
-        "provenienz": "quelle"
+        "text": "Wirt it oc ledich enen herren, he nimpt dat buwe mit sament deme lene, de man ne hebbe wif, der het to morghengaue hebbe gheuen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "leclich",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ledich",
+          "beleg_druck": "Druckbild Lübben S. 46"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wird das Gut einem Herrn ledig, so nimmt er das Gebäude zusammen mit dem Lehen, es sei denn, der Mann hat eine Frau, der er es als Morgengabe gegeben hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-21-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wird das Gut einem Herrn ledig, so nimmt er das Gebäude zusammen mit dem Lehen, es sei denn, der Mann hat eine Frau, der er es als Morgengabe gegeben hat.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf",
+          "handlung": "das Gebäude mit dem ledigen Lehen nehmen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn es der Frau als Morgengabe gegeben ist",
+          "wortlaut": "Wirt it oc ledich enen herren, he nimpt dat buwe mit sament deme lene, de man ne hebbe wif, der het to morghengaue hebbe gheuen.",
+          "beleg": "lr-ii-21 § 2",
+          "begriffe": [
+            "begriff:gebaeude",
+            "begriff:lehen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-21-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. II 21 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "46",
         "zeile": 22,
@@ -116,15 +219,82 @@
       },
       "text_ocr": "Heuet oc en wif liftucht an eghene eder an lene, wat se buwes dar uppe heuet, wan se sterft, dat ne erft se nicht an eren mach; it nimpt de, den ir göd ledich wirt, wente iewelich man mot wol sin buwe beteren unde ergeren uppe sinen lene wedder sines herren willen, also mot de urowe up erer liftucht»",
       "text_original": {
-        "text": "Heuet oc en wif liftucht an eghene eder an lene, wat se buwes dar uppe heuet, wan se sterft, dat ne erft se nicht an eren mach; it nimpt de, den ir göd ledich wirt, wente iewelich man mot wol sin buwe beteren unde ergeren uppe sinen lene wedder sines herren willen, also mot de urowe up erer liftucht»",
-        "provenienz": "quelle"
+        "text": "Heuet oc en wif liftucht an eghene eder an lene, wat se buwes dar uppe heuet, wan se sterft, dat ne erft se nicht an eren mach: it nimpt de, den ir göd ledich wirt, wente iewelich man mot wol sin buwe beteren unde ergeren uppe sinen lene wedder sines herren willen, also mot de urowe up erer liftucht.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mach;",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mach:",
+          "beleg_druck": "Druckbild Lübben S. 46"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "liftucht»",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "liftucht.",
+          "beleg_druck": "Druckbild Lübben S. 46"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Hat eine Frau Leibzucht an Eigen oder Lehen, so vererbt sie das Gebäude, das sie darauf hat, nicht an ihre Verwandten, wenn sie stirbt; es nimmt der, dem ihr Gut ledig wird. Denn jeder Mann darf sein Gebäude auf seinem Lehen gegen den Willen seines Herrn verbessern und verschlechtern; ebenso darf es die Frau auf ihrer Leibzucht.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-21-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Hat eine Frau Leibzucht an Eigen oder Lehen, so vererbt sie das Gebäude, das sie darauf hat, nicht an ihre Verwandten, wenn sie stirbt; es nimmt der, dem ihr Gut ledig wird.",
+          "adressat": "rolle:frau",
+          "modalitaet": "darf_nicht",
+          "handlung": "das Gebäude auf ihrer Leibzucht an ihre Verwandten vererben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Heuet oc en wif liftucht an eghene eder an lene, wat se buwes dar uppe heuet, wan se sterft, dat ne erft se nicht an eren mach: it nimpt de, den ir göd ledich wirt",
+          "beleg": "lr-ii-21 § 3",
+          "begriffe": [
+            "begriff:gebaeude",
+            "begriff:leibzucht",
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-21-s3-r2",
+          "typ": "Rechtssatz",
+          "satz": "Denn jeder Mann darf sein Gebäude auf seinem Lehen gegen den Willen seines Herrn verbessern und verschlechtern; ebenso darf es die Frau auf ihrer Leibzucht.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "sein Gebäude auf Lehen gegen den Willen des Herrn verbessern oder verschlechtern, ebenso die Frau auf ihrer Leibzucht",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "wente iewelich man mot wol sin buwe beteren unde ergeren uppe sinen lene wedder sines herren willen, also mot de urowe up erer liftucht.",
+          "beleg": "lr-ii-21 § 3",
+          "begriffe": [
+            "begriff:gebaeude",
+            "begriff:lehen",
+            "begriff:leibzucht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-21-s4",
@@ -150,21 +320,47 @@
       "text_ocr": "Heuet oc en man enen sone, de sin lenerue is, nicht sin erue na lantrechte, he behalt doch sines uader buwe uppe sinen lene mit merren rechte, den de, de sin erue is na lantrechte.",
       "text_original": {
         "text": "Heuet oc en man enen sone, de sin lenerue is, nicht sin erue na lantrechte, he behalt doch sines uader buwe uppe sinen lene mit merren rechte, den de, de sin erue is na lantrechte.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Hat ein Mann einen Sohn, der sein Lehnserbe ist, nicht aber sein Erbe nach Landrecht, so behält dieser doch das Gebäude seines Vaters auf dem Lehen mit besserem Recht als der, der sein Erbe nach Landrecht ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-21-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Hat ein Mann einen Sohn, der sein Lehnserbe ist, nicht aber sein Erbe nach Landrecht, so behält dieser doch das Gebäude seines Vaters auf dem Lehen mit besserem Recht als der, der sein Erbe nach Landrecht ist.",
+          "adressat": "rolle:sohn",
+          "modalitaet": "darf",
+          "handlung": "als Lehnserbe das Gebäude des Vaters auf dem Lehen behalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Heuet oc en man enen sone, de sin lenerue is, nicht sin erue na lantrechte, he behalt doch sines uader buwe uppe sinen lene mit merren rechte, den de, de sin erue is na lantrechte.",
+          "beleg": "lr-ii-21 § 4",
+          "begriffe": [
+            "begriff:gebaeude",
+            "begriff:lehen",
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-21-s5",
       "typ": "Paragraph",
       "nr": 5,
       "zitierform": "Ldr. II 21 § 5",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "46",
         "zeile": 31,
@@ -182,15 +378,53 @@
       },
       "text_ocr": "Lent oc en herre en göd enen manne ane undersched, wat dar buwes up is, dat is des raannes al mit den gode, als it des herren was, he ne bedinghet ut.",
       "text_original": {
-        "text": "Lent oc en herre en göd enen manne ane undersched, wat dar buwes up is, dat is des raannes al mit den gode, als it des herren was, he ne bedinghet ut.",
-        "provenienz": "quelle"
+        "text": "Lent oc en herre en göd enen manne ane undersched, wat dar buwes up is, dat is des mannes al mit den gode, als it des herren was, he ne bedinghet ut.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "raannes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mannes",
+          "beleg_druck": "Druckbild Lübben S. 46"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Verleiht ein Herr einem Mann ein Gut ohne Vorbehalt, so gehört alles, was an Gebäuden darauf ist, mit dem Gut dem Mann, so wie es dem Herrn gehörte, es sei denn, er hat es ausdrücklich ausgenommen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-21-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Verleiht ein Herr einem Mann ein Gut ohne Vorbehalt, so gehört alles, was an Gebäuden darauf ist, mit dem Gut dem Mann, so wie es dem Herrn gehörte, es sei denn, er hat es ausdrücklich ausgenommen.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "mit dem ohne Vorbehalt verliehenen Gut auch die Gebäude erhalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn der Herr sie ausgenommen hat",
+          "wortlaut": "Lent oc en herre en göd enen manne ane undersched, wat dar buwes up is, dat is des mannes al mit den gode, als it des herren was, he ne bedinghet ut.",
+          "beleg": "lr-ii-21 § 5",
+          "begriffe": [
+            "begriff:gebaeude",
+            "begriff:lehen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

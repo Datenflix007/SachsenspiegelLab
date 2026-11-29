@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-20",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 20,
   "zitierform": "Ldr. III 20",
@@ -17,21 +17,38 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:ackerbau",
+      "begriff:pfaendung",
+      "begriff:schadensersatz"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-46",
+      "art": "inhaltlich",
+      "grund": "Pflügen und Säen",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-20-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 20 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "70",
         "zeile": 4,
@@ -49,15 +66,95 @@
       },
       "text_ocr": "Swe des andren Lant unwetende eret, dar ne uolgbet nin wandel na, Swc auer lant eret, dat be eme to seghet, wirt it eme afghewunnen mit rechte, he mot it beteren.",
       "text_original": {
-        "text": "Swe des andren Lant unwetende eret, dar ne uolgbet nin wandel na, Swc auer lant eret, dat be eme to seghet, wirt it eme afghewunnen mit rechte, he mot it beteren.",
-        "provenienz": "quelle"
+        "text": "Swe des andren lant unwetende eret, dar ne uolghet nin wandel na. Swe auer lant eret, dat he eme to seghet, wirt it eme afghewunnen mit rechte, he mot it beteren.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Lant",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lant",
+          "beleg_druck": "Druckbild Lübben S. 70"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uolgbet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uolghet",
+          "beleg_druck": "Druckbild Lübben S. 70"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "na,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "na.",
+          "beleg_druck": "Druckbild Lübben S. 70"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Swc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Swe",
+          "beleg_druck": "Druckbild Lübben S. 70"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be eme",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he eme",
+          "beleg_druck": "Druckbild Lübben S. 70"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer eines anderen Land unwissentlich pflügt, dem folgt kein Wandel. Wer aber Land pflügt, das er für sich beansprucht, und wird es ihm mit Recht abgewonnen, so muss er es bessern.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-20-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer eines anderen Land unwissentlich pflügt, dem folgt kein Wandel.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "für unwissentliches Pflügen ohne Wandel bleiben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe des andren lant unwetende eret, dar ne uolghet nin wandel na.",
+          "beleg": "lr-iii-20 § 1",
+          "begriffe": [
+            "begriff:ackerbau"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-20-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wer aber Land pflügt, das er für sich beansprucht, und wird es ihm mit Recht abgewonnen, so muss er es bessern.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "Pflügen des für sich beanspruchten, ihm abgewonnenen Landes bessern",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe auer lant eret, dat he eme to seghet, wirt it eme afghewunnen mit rechte, he mot it beteren.",
+          "beleg": "lr-iii-20 § 1",
+          "begriffe": [
+            "begriff:ackerbau",
+            "begriff:schadensersatz"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-20-s2",
@@ -82,15 +179,53 @@
       },
       "text_ocr": "He mot oc wol panden uppe simc lande den, det eret, ane des richteres orlof, dor dat he rechtes mede hecome.",
       "text_original": {
-        "text": "He mot oc wol panden uppe simc lande den, det eret, ane des richteres orlof, dor dat he rechtes mede hecome.",
-        "provenienz": "quelle"
+        "text": "He mot oc wol panden uppe sime lande den, det eret, ane des richteres orlof, dor dat he rechtes mede become.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "simc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sime",
+          "beleg_druck": "Druckbild Lübben S. 70"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hecome.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "become.",
+          "beleg_druck": "Druckbild Lübben S. 70"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Eigentümer darf auch ohne Erlaubnis des Richters den, der auf seinem Land pflügt, pfänden, damit er dadurch zu seinem Recht kommt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-20-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Eigentümer darf auch ohne Erlaubnis des Richters den, der auf seinem Land pflügt, pfänden, damit er dadurch zu seinem Recht kommt.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "den Pflüger auf seinem Land ohne Richter pfänden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "He mot oc wol panden uppe sime lande den, det eret, ane des richteres orlof, dor dat he rechtes mede become.",
+          "beleg": "lr-iii-20 § 2",
+          "begriffe": [
+            "begriff:ackerbau",
+            "begriff:pfaendung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-20-s3",
@@ -115,15 +250,69 @@
       },
       "text_ocr": "Mit erende ne mach nin man lif noch sunt uorwerken, eme ne si danne dat Lant nor gherichte uordelt nnde urede dar oner ghewracht.",
       "text_original": {
-        "text": "Mit erende ne mach nin man lif noch sunt uorwerken, eme ne si danne dat Lant nor gherichte uordelt nnde urede dar oner ghewracht.",
-        "provenienz": "quelle"
+        "text": "Mit erende ne mach nin man lif noch sunt uorwerken, eme ne si danne dat lant uor gherichte uordelt unde urede dar ouer ghewracht.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Lant",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lant",
+          "beleg_druck": "Druckbild Lübben S. 70"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nor",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uor",
+          "beleg_druck": "Druckbild Lübben S. 70"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nnde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 70"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "oner",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ouer",
+          "beleg_druck": "Druckbild Lübben S. 70"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Durch Pflügen kann niemand Leben oder Gesundheit verwirken, es sei denn, das Land wurde ihm vor Gericht abgesprochen und Frieden darüber gewirkt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-20-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Durch Pflügen kann niemand Leben oder Gesundheit verwirken, es sei denn, das Land wurde ihm vor Gericht abgesprochen und Frieden darüber gewirkt.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "durch Pflügen Leben oder Gesundheit verwirken",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn ihm das Land abgesprochen und Frieden gewirkt ist",
+          "wortlaut": "Mit erende ne mach nin man lif noch sunt uorwerken, eme ne si danne dat lant uor gherichte uordelt unde urede dar ouer ghewracht.",
+          "beleg": "lr-iii-20 § 3",
+          "begriffe": [
+            "begriff:ackerbau",
+            "begriff:strafe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

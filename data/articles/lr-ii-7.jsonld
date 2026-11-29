@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-7",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 7,
   "zitierform": "Ldr. II 7",
@@ -17,21 +17,38 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:echte-not",
+      "begriff:ladung",
+      "begriff:gerichtspflicht"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-4",
+      "art": "inhaltlich",
+      "grund": "Beweis der echten Not durch den Bürgen",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-7-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 7 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": null,
       "handschrift": {
         "seiten": [
@@ -42,15 +59,71 @@
       },
       "text_ocr": "Ver sake hetet echte not: vanenisse, suke, godes denest buten lande vnde des rikes denest Wellik desser sake den man erret, dat he to dinghe nicht ne cumpt, wirt se bescheneghet alse recht is van enen sinen boden, we he si, he blift des ane schaden vnde wint dach bet in dat neste dinch, alse he van der echtenot ledich is.",
       "text_original": {
-        "text": "Ver sake hetet echte not: vanenisse, suke, godes denest buten lande vnde des rikes denest Wellik desser sake den man erret, dat he to dinghe nicht ne cumpt, wirt se bescheneghet alse recht is van enen sinen boden, we he si, he blift des ane schaden vnde wint dach bet in dat neste dinch, alse he van der echtenot ledich is.",
-        "provenienz": "quelle"
+        "text": "Ver sake hetet echte not: vancnisse, suke, godes denest buten lande vnde des rikes denest. Wellik desser sake den man erret, dat he to dinghe nicht ne cumpt, wirt se bescheneghet alse recht is van enen sinen boden, we he si, he blift des ane schaden vnde wint dach bet in dat neste dinch, alse he van der echtenot ledich is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vanenisse,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vancnisse,",
+          "beleg_druck": "Druckbild Lübben S. 39–40"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "denest Wellik",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "denest. Wellik",
+          "beleg_druck": "Druckbild Lübben S. 39–40"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Vier Dinge nennt man echte Not: Gefangenschaft, Krankheit, Gottesdienst außer Landes und Reichsdienst. Hindert eine dieser Sachen einen Mann daran, zum Ding zu kommen, und wird das durch einen seiner Boten, wer es auch sei, nach Recht glaubhaft gemacht, so bleibt er ohne Schaden und erhält Aufschub bis zum nächsten Ding, nachdem er von der echten Not frei ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-7-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Vier Dinge nennt man echte Not: Gefangenschaft, Krankheit, Gottesdienst außer Landes und Reichsdienst.",
+          "adressat": "rolle:person",
+          "modalitaet": "ist",
+          "handlung": "durch Gefangenschaft, Krankheit, Gottesdienst außer Landes oder Reichsdienst mit echter Not entschuldigt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ver sake hetet echte not: vancnisse, suke, godes denest buten lande vnde des rikes denest.",
+          "beleg": "lr-ii-7 § 1",
+          "begriffe": [
+            "begriff:echte-not"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-7-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Hindert eine dieser Sachen einen Mann daran, zum Ding zu kommen, und wird das durch einen seiner Boten, wer es auch sei, nach Recht glaubhaft gemacht, so bleibt er ohne Schaden und erhält Aufschub bis zum nächsten Ding, nachdem er von der echten Not frei ist.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "bei glaubhaft gemachter echter Not ohne Schaden bleiben und Aufschub erhalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wellik desser sake den man erret, dat he to dinghe nicht ne cumpt, wirt se bescheneghet alse recht is van enen sinen boden, we he si, he blift des ane schaden vnde wint dach bet in dat neste dinch, alse he van der echtenot ledich is.",
+          "beleg": "lr-ii-7 § 1",
+          "begriffe": [
+            "begriff:echte-not",
+            "begriff:ladung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

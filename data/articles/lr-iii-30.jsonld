@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-30",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 30,
   "zitierform": "Ldr. III 30",
@@ -17,14 +17,28 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:klage",
+      "begriff:urteilsschelte"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:richter",
+      "rolle:vorsprecher",
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-60",
+      "art": "inhaltlich",
+      "grund": "Vorsprecher",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-30-s1",
@@ -49,24 +63,88 @@
       },
       "text_ocr": "Vorespreken sal he daruen, de suluen antwordet heuet. De wile sie de man weret antwordes mit ordelen unde mit %.2. rechte, so ne heuet lie nicht gheantwordet.",
       "text_original": {
-        "text": "Vorespreken sal he daruen, de suluen antwordet heuet. De wile sie de man weret antwordes mit ordelen unde mit %.2. rechte, so ne heuet lie nicht gheantwordet.",
-        "provenienz": "quelle"
+        "text": "Vorespreken sal he daruen, de suluen antwordet heuet. De wile sic de man weret antwordes mit ordelen unde mit rechte, so ne heuet he nicht gheantwordet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "mit %.2. rechte",
-          "lesung": "mit rechte",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "%.2.",
+          "provenienz": "ki-entwurf",
+          "art": "apparat",
+          "lesung": "",
+          "beleg_druck": "Druckbild Lübben S. 72",
+          "hinweis": "Randzahl „§. 2.“ im Text"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 72"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he",
+          "beleg_druck": "Druckbild Lübben S. 72"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "man",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 72",
+          "hinweis": "„sic de man“: „de“ kursiv, fehlt Hs. (Fn. 1)"
         }
       ],
       "uebersetzung_frei": {
         "text": "Den Vorsprecher kann der entbehren, der selbst geantwortet hat. Solange sich der Mann mit Urteilen und mit Recht der Antwort erwehrt, hat er nicht geantwortet.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-30-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Den Vorsprecher kann der entbehren, der selbst geantwortet hat.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "keinen Vorsprecher mehr haben, wenn er selbst geantwortet hat",
+          "objekt": null,
+          "objekt_rolle": "rolle:vorsprecher",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vorespreken sal he daruen, de suluen antwordet heuet.",
+          "beleg": "lr-iii-30 § 1",
+          "begriffe": [
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-30-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Solange sich der Mann mit Urteilen und mit Recht der Antwort erwehrt, hat er nicht geantwortet.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "nicht als antwortend gelten, solange er sich der Antwort mit Urteil und Recht erwehrt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De wile sic de man weret antwordes mit ordelen unde mit rechte, so ne heuet he nicht gheantwordet.",
+          "beleg": "lr-iii-30 § 1",
+          "begriffe": [
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-30-s2",
@@ -91,15 +169,70 @@
       },
       "text_ocr": "De richtete sal lik richtere sin allen luden; ordel ne sal he uinden eder scheiden.",
       "text_original": {
-        "text": "De richtete sal lik richtere sin allen luden; ordel ne sal he uinden eder scheiden.",
-        "provenienz": "quelle"
+        "text": "De richtere sal lik richtere sin allen luden; ordel ne sal he uinden eder schelden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "richtete",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "richtere",
+          "beleg_druck": "Druckbild Lübben S. 72"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "scheiden.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schelden.",
+          "beleg_druck": "Druckbild Lübben S. 72"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Richter soll allen Leuten ein gleicher Richter sein; Urteile soll er weder finden noch schelten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-30-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Richter soll allen Leuten ein gleicher Richter sein.",
+          "adressat": "rolle:richter",
+          "modalitaet": "muss",
+          "handlung": "allen ein gleicher Richter sein",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De richtere sal lik richtere sin allen luden",
+          "beleg": "lr-iii-30 § 2",
+          "begriffe": [
+            "begriff:urteilsschelte"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-30-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Der Richter soll Urteile weder finden noch schelten.",
+          "adressat": "rolle:richter",
+          "modalitaet": "darf_nicht",
+          "handlung": "Urteil finden oder schelten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "ordel ne sal he uinden eder schelden.",
+          "beleg": "lr-iii-30 § 2",
+          "begriffe": [
+            "begriff:urteilsschelte"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-23",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 23,
   "zitierform": "Ldr. II 23",
@@ -17,21 +17,39 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:ehe",
+      "begriff:ehelichkeit",
+      "begriff:erbe"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:mann",
+      "rolle:frau"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-21",
+      "art": "inhaltlich",
+      "grund": "Ehe und Leibzucht",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-23-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 23 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "47",
         "zeile": 29,
@@ -49,15 +67,73 @@
       },
       "text_ocr": "De wile en man ane wif nicht wesen ne wil eder ne mach, so mot he wol eghte wif nemen, allen ne si eme dre wif eder uere dot eder mer. To der suluen wis nimpt dat wif man unde wint echte kindere bi den lesten, alse bi den ersten, vnde beerft se mit eren rechte unde mit eren gode.",
       "text_original": {
-        "text": "De wile en man ane wif nicht wesen ne wil eder ne mach, so mot he wol eghte wif nemen, allen ne si eme dre wif eder uere dot eder mer. To der suluen wis nimpt dat wif man unde wint echte kindere bi den lesten, alse bi den ersten, vnde beerft se mit eren rechte unde mit eren gode.",
-        "provenienz": "quelle"
+        "text": "De wile en man ane wif nicht wesen ne wil eder ne mach, so mot he wol eghte wif nemen, allen ne si eme dre wif eder uere dot eder mer. To der suluen wis nimpt dat wif man unde wint echte kindere bi den lesten, alse bi den ersten, vnde beerft se mit eren rechte unde mit eren göde.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gode.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göde.",
+          "beleg_druck": "Druckbild Lübben S. 47"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "en man ane wif",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 47",
+          "hinweis": "Fn. 4: Taf. de; Fn. 5: Hs. nich; Fn. 6: Hs. se"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Solange ein Mann nicht ohne Frau sein will oder kann, darf er eine Ehefrau nehmen, auch wenn ihm drei oder vier Frauen oder mehr gestorben sind. Ebenso nimmt die Frau einen Mann und bekommt mit dem letzten ebenso eheliche Kinder wie mit dem ersten, und sie beerben sie nach ihrem Recht und an ihrem Gut.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-23-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Solange ein Mann nicht ohne Frau sein will oder kann, darf er eine Ehefrau nehmen, auch wenn ihm drei oder vier Frauen oder mehr gestorben sind.",
+          "adressat": "rolle:mann",
+          "modalitaet": "darf",
+          "handlung": "auch nach dem Tod mehrerer Frauen wieder eine Ehefrau nehmen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De wile en man ane wif nicht wesen ne wil eder ne mach, so mot he wol eghte wif nemen, allen ne si eme dre wif eder uere dot eder mer.",
+          "beleg": "lr-ii-23 § 1",
+          "begriffe": [
+            "begriff:ehe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-23-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Ebenso nimmt die Frau einen Mann und bekommt mit dem letzten ebenso eheliche Kinder wie mit dem ersten, und sie beerben sie nach ihrem Recht und an ihrem Gut.",
+          "adressat": "rolle:frau",
+          "modalitaet": "darf",
+          "handlung": "wieder heiraten und eheliche, erbberechtigte Kinder haben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "To der suluen wis nimpt dat wif man unde wint echte kindere bi den lesten, alse bi den ersten, vnde beerft se mit eren rechte unde mit eren göde.",
+          "beleg": "lr-ii-23 § 1",
+          "begriffe": [
+            "begriff:ehe",
+            "begriff:ehelichkeit",
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

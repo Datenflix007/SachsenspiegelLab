@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-12",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 12,
   "zitierform": "Ldr. II 12",
@@ -17,14 +17,42 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:urteilsschelte",
+      "begriff:koenigsbann",
+      "begriff:gewette",
+      "begriff:busse-wergeld",
+      "begriff:ebenbuertigkeit",
+      "begriff:zweikampf"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:urteilsfinder",
+      "rolle:schoeffenbarfreier",
+      "rolle:richter",
+      "rolle:koenig",
+      "rolle:sachse",
+      "rolle:schwabe",
+      "rolle:schoeffe"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-18",
+      "art": "inhaltlich",
+      "grund": "Urteilsschelte der Sachsen",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-29",
+      "art": "inhaltlich",
+      "grund": "Schwaben",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-12-s1",
@@ -50,14 +78,36 @@
       "text_ocr": "Ordel ne mot oc niman uinden ouer sinen heren vnde ouer sinen man unde ouer sinen mach, dar it eme an ir lif eder an ere eder an sunt gha.",
       "text_original": {
         "text": "Ordel ne mot oc niman uinden ouer sinen heren vnde ouer sinen man unde ouer sinen mach, dar it eme an ir lif eder an ere eder an sunt gha.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Niemand darf ein Urteil über seinen Herrn, seinen Lehnsmann oder seinen Verwandten finden, wenn es an Leib, Ehre oder Gesundheit geht.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-12-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Niemand darf ein Urteil über seinen Herrn, seinen Lehnsmann oder seinen Verwandten finden, wenn es an Leib, Ehre oder Gesundheit geht.",
+          "adressat": "rolle:urteilsfinder",
+          "modalitaet": "darf_nicht",
+          "handlung": "über Herrn, Mann oder Verwandten an Leib, Ehre oder Gesundheit urteilen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ordel ne mot oc niman uinden ouer sinen heren vnde ouer sinen man unde ouer sinen mach, dar it eme an ir lif eder an ere eder an sunt gha.",
+          "beleg": "lr-ii-12 § 1",
+          "begriffe": [
+            "begriff:urteilsschelte",
+            "begriff:lehnrecht",
+            "begriff:sippe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-12-s2",
@@ -82,22 +132,91 @@
       },
       "text_ocr": "Schepenbare vrie lüde moten wol ordel uinden ouer ieweliken man. It ne mot auer vppe se niman ordel uinden, dat an ir lif eder an ir ere eder an ir erue gha, noch ir ordel scheiden he ne si eme euenbordich.",
       "text_original": {
-        "text": "Schepenbare vrie lüde moten wol ordel uinden ouer ieweliken man. It ne mot auer vppe se niman ordel uinden, dat an ir lif eder an ir ere eder an ir erue gha, noch ir ordel scheiden he ne si eme euenbordich.",
-        "provenienz": "quelle"
+        "text": "Schepenbare vrie lüde moten wol ordel uinden ouer ieweliken man. It ne mot auer vppe se niman ordel uinden, dat an ir lif eder an ir ere eder an ir erue gha, noch ir ordel schelden, he ne si eme euenbordich.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "scheiden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schelden,",
+          "beleg_druck": "Druckbild Lübben S. 41"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Schepenbare",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 41",
+          "hinweis": "„schelden“: „n“ kursiv; Fn. 1: Hs. scheldel"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Schöffenbare freie Leute dürfen über jeden Mann Urteile finden. Über sie aber darf niemand ein Urteil finden, das an Leib, Ehre oder Erbe geht, und auch ihr Urteil nicht schelten, wenn er ihnen nicht ebenbürtig ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-12-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Schöffenbare freie Leute dürfen über jeden Mann Urteile finden.",
+          "adressat": "rolle:schoeffenbarfreier",
+          "modalitaet": "darf",
+          "handlung": "über jeden Mann Urteil finden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Schepenbare vrie lüde moten wol ordel uinden ouer ieweliken man.",
+          "beleg": "lr-ii-12 § 2",
+          "begriffe": [
+            "begriff:urteilsschelte"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-12-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Über sie aber darf niemand ein Urteil finden, das an Leib, Ehre oder Erbe geht, und auch ihr Urteil nicht schelten, wenn er ihnen nicht ebenbürtig ist.",
+          "adressat": "rolle:urteilsfinder",
+          "modalitaet": "darf_nicht",
+          "handlung": "als Unebenbürtiger über Schöffenbarfreie an Leib, Ehre oder Erbe urteilen oder ihr Urteil schelten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "It ne mot auer vppe se niman ordel uinden, dat an ir lif eder an ir ere eder an ir erue gha, noch ir ordel schelden, he ne si eme euenbordich.",
+          "beleg": "lr-ii-12 § 2",
+          "begriffe": [
+            "begriff:urteilsschelte",
+            "begriff:ebenbuertigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-12-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. II 12 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "41",
         "zeile": 23,
@@ -115,22 +234,56 @@
       },
       "text_ocr": "Buten coninghes banne mot iewelik man ouer den andren ordel uinden unde ordel scheiden, de vulcomen is an sinen rechte um alsodane sake, de men ane coninghes ban richten mach.",
       "text_original": {
-        "text": "Buten coninghes banne mot iewelik man ouer den andren ordel uinden unde ordel scheiden, de vulcomen is an sinen rechte um alsodane sake, de men ane coninghes ban richten mach.",
-        "provenienz": "quelle"
+        "text": "Buten coninghes banne mot iewelik man ouer den andren ordel uinden unde ordel schelden, de vulcomen is an sinen rechte um alsodane sake, de men ane coninghes ban richten mach.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "scheiden,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schelden,",
+          "beleg_druck": "Druckbild Lübben S. 41"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Außerhalb des Königsbanns darf jeder Mann, der an seinem Recht vollkommen ist, über den anderen Urteile finden und schelten, in solchen Sachen, die man ohne Königsbann richten kann.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-12-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Außerhalb des Königsbanns darf jeder Mann, der an seinem Recht vollkommen ist, über den anderen Urteile finden und schelten, in solchen Sachen, die man ohne Königsbann richten kann.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "außerhalb des Königsbanns Urteil finden und schelten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er an seinem Recht vollkommen ist",
+          "ausnahme": null,
+          "wortlaut": "Buten coninghes banne mot iewelik man ouer den andren ordel uinden unde ordel schelden, de vulcomen is an sinen rechte um alsodane sake, de men ane coninghes ban richten mach.",
+          "beleg": "lr-ii-12 § 3",
+          "begriffe": [
+            "begriff:urteilsschelte",
+            "begriff:koenigsbann"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-12-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Ldr. II 12 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXV"
+      },
       "luebben": {
         "seite": "41",
         "zeile": 26,
@@ -149,22 +302,205 @@
       },
       "text_ocr": "Scheit men en ordel, des sal men ten in den hogheren richtere, to lesten uor den coninch; dar sal de richtere sine boden to gheuen, de dar boren, wellic ere vulcome uor den coninghe, De boden solen wesen schepenbare vri, oft it in ener grafschap schut. Schut it auer in ener marke, so moghet wesen allerhande lüde, wo se sin vulcomen an eren rechte. De sal de richtere becosten; brodes unde beres sal he em ennogh gheuen unde dre richte to den etende, de des daghes tidich sint, vnde enen beker wines; twe richte sal men knechten gheuen* Vif garuen iewelikem pcrdc ]) und er dach im de linder nacht, vnde men sal se uore beslan. Sessc solcn der knechte sin, achte der perde. So wanne se den coninch erst eschet binnen sassescher art, so solen se to hone iiaren, vnde dar na 011er ses weken dat ordel weder bringben,",
       "text_original": {
-        "text": "Scheit men en ordel, des sal men ten in den hogheren richtere, to lesten uor den coninch; dar sal de richtere sine boden to gheuen, de dar boren, wellic ere vulcome uor den coninghe, De boden solen wesen schepenbare vri, oft it in ener grafschap schut. Schut it auer in ener marke, so moghet wesen allerhande lüde, wo se sin vulcomen an eren rechte. De sal de richtere becosten; brodes unde beres sal he em ennogh gheuen unde dre richte to den etende, de des daghes tidich sint, vnde enen beker wines; twe richte sal men knechten gheuen* Vif garuen iewelikem pcrdc ]) und er dach im de linder nacht, vnde men sal se uore beslan. Sessc solcn der knechte sin, achte der perde. So wanne se den coninch erst eschet binnen sassescher art, so solen se to hone iiaren, vnde dar na 011er ses weken dat ordel weder bringben,",
-        "provenienz": "quelle"
+        "text": "Schelt men en ordel, des sal men ten in den hogheren richtere, to lesten uor den coninch; dar sal de richtere sine boden to gheuen, de dar horen, wellic ere vulcome uor den coninghe. De boden solen wesen schepenbare vri, oft it in ener grafschap schut. Schut it auer in ener marke, so moghet wesen allerhande lüde, wo se sin vulcomen an eren rechte. De sal de richtere becosten; brodes unde beres sal he em ennogh gheuen unde dre richte to den etende, de des daghes tidich sint, vnde enen beker wines; twe richte sal men knechten gheuen. Vif garuen iewelikem perde under dach unde under nacht, vnde men sal se uore beslan. Sesse solen der knechte sin, achte der perde. So wanne se den coninch erst eschet binnen sassescher art, so solen se to houe uaren, vnde dar na ouer ses weken dat ordel weder bringhen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Scheit",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Schelt",
+          "beleg_druck": "Druckbild Lübben S. 41–42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "boren,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "horen,",
+          "beleg_druck": "Druckbild Lübben S. 41–42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "coninghe,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "coninghe.",
+          "beleg_druck": "Druckbild Lübben S. 41–42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gheuen*",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheuen.",
+          "beleg_druck": "Druckbild Lübben S. 41–42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "pcrdc ]) und er",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "perde under",
+          "beleg_druck": "Druckbild Lübben S. 41–42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "im de linder",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde under",
+          "beleg_druck": "Druckbild Lübben S. 41–42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Sessc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Sesse",
+          "beleg_druck": "Druckbild Lübben S. 41–42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "solcn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "solen",
+          "beleg_druck": "Druckbild Lübben S. 41–42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hone",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "houe",
+          "beleg_druck": "Druckbild Lübben S. 41–42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "iiaren,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uaren,",
+          "beleg_druck": "Druckbild Lübben S. 41–42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "011er",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ouer",
+          "beleg_druck": "Druckbild Lübben S. 41–42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bringben,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bringhen.",
+          "beleg_druck": "Druckbild Lübben S. 41–42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "in ener grafschap",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 41–42",
+          "hinweis": "„n“ kursiv; S. 41 Fn. 2: Hs. erer"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "iewelikem",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 41–42",
+          "hinweis": "„iewelikem perde“: S. 42 Fn. 1: Hs. perden; Fn. 2: Taf. wesen; Fn. 3: Hs. de; Fn. 4: Hs. houen"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Schilt man ein Urteil, so soll man es an den höheren Richter ziehen, zuletzt vor den König; dazu soll der Richter seine Boten mitgeben, die hören, wer von beiden vor dem König obsiegt. Die Boten sollen schöffenbar frei sein, wenn es in einer Grafschaft geschieht. Geschieht es aber in einer Mark, so können es Leute jeder Art sein, sofern sie an ihrem Recht vollkommen sind. Sie soll der Richter verköstigen: Brot und Bier soll er ihnen genug geben und drei Gerichte zum Essen, die an diesem Tag üblich sind, und einen Becher Wein; zwei Gerichte soll man den Knechten geben, fünf Garben jedem Pferd für Tag und Nacht, und man soll die Pferde vorher beschlagen. Sechs Knechte sollen es sein, acht Pferde. Sobald sie den König innerhalb sächsischen Landes antreffen, sollen sie zu Hof fahren und danach binnen sechs Wochen das Urteil zurückbringen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-12-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Schilt man ein Urteil, so soll man es an den höheren Richter ziehen, zuletzt vor den König; dazu soll der Richter seine Boten mitgeben, die hören, wer von beiden vor dem König obsiegt.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "ein gescholtenes Urteil an den höheren Richter, zuletzt vor den König ziehen",
+          "objekt": null,
+          "objekt_rolle": "rolle:koenig",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Schelt men en ordel, des sal men ten in den hogheren richtere, to lesten uor den coninch; dar sal de richtere sine boden to gheuen, de dar horen, wellic ere vulcome uor den coninghe.",
+          "beleg": "lr-ii-12 § 4",
+          "begriffe": [
+            "begriff:urteilsschelte"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-12-s4-r2",
+          "typ": "Rechtssatz",
+          "satz": "Der Richter soll die Boten mit Brot, Bier, drei Gerichten und einem Becher Wein, die Knechte mit zwei Gerichten und die Pferde mit fünf Garben versorgen; sechs Knechte und acht Pferde sollen es sein.",
+          "adressat": "rolle:richter",
+          "modalitaet": "muss",
+          "handlung": "die Boten zum König verköstigen und ausrüsten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De sal de richtere becosten; brodes unde beres sal he em ennogh gheuen unde dre richte to den etende, de des daghes tidich sint, vnde enen beker wines; twe richte sal men knechten gheuen. Vif garuen iewelikem perde under dach unde under nacht, vnde men sal se uore beslan. Sesse solen der knechte sin, achte der perde.",
+          "beleg": "lr-ii-12 § 4",
+          "begriffe": [
+            "begriff:urteilsschelte"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-12-s4-r3",
+          "typ": "Rechtssatz",
+          "satz": "Sobald die Boten den König auf sächsischem Boden antreffen, sollen sie zu Hof fahren und das Urteil danach binnen sechs Wochen zurückbringen.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "das Urteil binnen sechs Wochen nach der Hoffahrt zurückbringen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "So wanne se den coninch erst eschet binnen sassescher art, so solen se to houe uaren, vnde dar na ouer ses weken dat ordel weder bringhen.",
+          "beleg": "lr-ii-12 § 4",
+          "begriffe": [
+            "begriff:urteilsschelte"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-12-s5",
       "typ": "Paragraph",
       "nr": 5,
       "zitierform": "Ldr. II 12 § 5",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "42",
         "zeile": 5,
@@ -182,24 +518,95 @@
       },
       "text_ocr": "De dat ordel schelt, ne vulcumpt he des nicht, he mot dar vrnme wedden den richtere unde gheneme sine hote gheucn, des ordel he he* schulden heuet, vnde den richtere sine cost gel den, de he mit §. G. den hoden uordan heuet.",
       "text_original": {
-        "text": "De dat ordel schelt, ne vulcumpt he des nicht, he mot dar vrnme wedden den richtere unde gheneme sine hote gheucn, des ordel he he* schulden heuet, vnde den richtere sine cost gel den, de he mit §. G. den hoden uordan heuet.",
-        "provenienz": "quelle"
+        "text": "De dat ordel schelt, ne vulcumpt he des nicht, he mot dar vmme wedden den richtere unde gheneme sine bote gheuen, des ordel he beschulden heuet, vnde den richtere sine cost gelden, de he mit den boden uordan heuet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "mit §. G. den hoden",
-          "lesung": "mit den hoden",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "§. G.",
+          "provenienz": "ki-entwurf",
+          "art": "apparat",
+          "lesung": "",
+          "beleg_druck": "Druckbild Lübben S. 42",
+          "hinweis": "Randzahl „§. 6.“ im Text"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vrnme",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vmme",
+          "beleg_druck": "Druckbild Lübben S. 42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hote",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote",
+          "beleg_druck": "Druckbild Lübben S. 42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gheucn,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheuen,",
+          "beleg_druck": "Druckbild Lübben S. 42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "he* schulden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "beschulden",
+          "beleg_druck": "Druckbild Lübben S. 42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gel den,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gelden,",
+          "beleg_druck": "Druckbild Lübben S. 42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hoden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "boden",
+          "beleg_druck": "Druckbild Lübben S. 42"
         }
       ],
       "uebersetzung_frei": {
         "text": "Wer das Urteil schilt und damit nicht durchdringt, muss dem Richter Gewette zahlen, dem, dessen Urteil er gescholten hat, Buße geben und dem Richter die Kosten ersetzen, die er mit den Boten aufgewendet hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-12-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer das Urteil schilt und damit nicht durchdringt, muss dem Richter Gewette zahlen, dem, dessen Urteil er gescholten hat, Buße geben und dem Richter die Kosten ersetzen, die er mit den Boten aufgewendet hat.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "Gewette, Buße und Kosten zahlen, wenn er mit der Urteilsschelte nicht durchdringt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De dat ordel schelt, ne vulcumpt he des nicht, he mot dar vmme wedden den richtere unde gheneme sine bote gheuen, des ordel he beschulden heuet, vnde den richtere sine cost gelden, de he mit den boden uordan heuet.",
+          "beleg": "lr-ii-12 § 5",
+          "begriffe": [
+            "begriff:urteilsschelte",
+            "begriff:gewette",
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-12-s6",
@@ -224,22 +631,123 @@
       },
       "text_ocr": "Nynes beschuldenen ordeles ne mot men ten ut ener grafschap in ene marke, cd Jiebbe de greve de <traf seli« p nan den margrauen. Dit is 6J clor dat, dat in der marke nin coninges ban nis unde ir recht twiet; dar dat sal men des üor dat ri&e ten.",
       "text_original": {
-        "text": "Nynes beschuldenen ordeles ne mot men ten ut ener grafschap in ene marke, cd Jiebbe de greve de <traf seli« p nan den margrauen. Dit is 6J clor dat, dat in der marke nin coninges ban nis unde ir recht twiet; dar dat sal men des üor dat ri&e ten.",
-        "provenienz": "quelle"
+        "text": "Nynes beschuldenen ordeles ne mot men ten ut ener grafschap in ene marke, al hebbe de greve de grafschap uan den margrauen. Dit is dor dat, dat in der marke nin coninges ban nis unde ir recht twiet; dur dat sal men des uor dat rike ten.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "cd",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "al",
+          "beleg_druck": "Druckbild Lübben S. 42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Jiebbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hebbe",
+          "beleg_druck": "Druckbild Lübben S. 42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "<traf seli« p nan",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "grafschap uan",
+          "beleg_druck": "Druckbild Lübben S. 42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "6J clor",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dor",
+          "beleg_druck": "Druckbild Lübben S. 42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dar",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dur",
+          "beleg_druck": "Druckbild Lübben S. 42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "üor",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uor",
+          "beleg_druck": "Druckbild Lübben S. 42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ri&e",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "rike",
+          "beleg_druck": "Druckbild Lübben S. 42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "in ene marke",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 42",
+          "hinweis": "„in ene marke, al hebbe de greve de grafschap“ kursiv, fehlt Hs. (Fn. 5); Fn. 6: Hs. er; Fn. 7: Hs. richte"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
-        "text": "Kein gescholtenes Urteil darf man aus einer Grafschaft in eine Mark ziehen, es sei denn, der Graf hat die Grafschaft vom Markgrafen. Das ist so, weil es in der Mark keinen Königsbann gibt und ihr Recht abweicht; deshalb soll man es vor das Reich ziehen.",
-        "provenienz": "ki-entwurf"
+        "text": "Kein gescholtenes Urteil darf man aus einer Grafschaft in eine Mark ziehen, auch wenn der Graf die Grafschaft vom Markgrafen hat. Das ist so, weil es in der Mark keinen Königsbann gibt und ihr Recht abweicht; deshalb soll man es vor das Reich ziehen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "„al hebbe …“ konzessiv gelesen („auch wenn“); frühere Fassung „es sei denn“ beruhte auf verderbtem OCR. Die Stelle ist Besserung Lübbens (fehlt Hs.)."
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-12-s6-r1",
+          "typ": "Rechtssatz",
+          "satz": "Kein gescholtenes Urteil darf man aus einer Grafschaft in eine Mark ziehen, auch wenn der Graf die Grafschaft vom Markgrafen hat. Das ist so, weil es in der Mark keinen Königsbann gibt und ihr Recht abweicht; deshalb soll man es vor das Reich ziehen.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "ein gescholtenes Urteil aus der Grafschaft in die Mark ziehen, sondern vor das Reich",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Nynes beschuldenen ordeles ne mot men ten ut ener grafschap in ene marke, al hebbe de greve de grafschap uan den margrauen. Dit is dor dat, dat in der marke nin coninges ban nis unde ir recht twiet; dur dat sal men des uor dat rike ten.",
+          "beleg": "lr-ii-12 § 6",
+          "begriffe": [
+            "begriff:urteilsschelte",
+            "begriff:koenigsbann",
+            "begriff:reich"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-12-s7",
       "typ": "Paragraph",
       "nr": 7,
       "zitierform": "Ldr. II 12 § 7",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "42",
         "zeile": 13,
@@ -257,22 +765,72 @@
       },
       "text_ocr": "Swe ordeles uragbet wirt unde des nicht uinden ne can, dar he sin recht dar to don, dat lies nicht uinden ne cunne, so mot men es vraghen enen anderen, dar na den derden unde den uerden, de leste wint des dach also langhe, alse ghenen ghedeghedinghet is, iippe den dat ordel geyt.",
       "text_original": {
-        "text": "Swe ordeles uragbet wirt unde des nicht uinden ne can, dar he sin recht dar to don, dat lies nicht uinden ne cunne, so mot men es vraghen enen anderen, dar na den derden unde den uerden, de leste wint des dach also langhe, alse ghenen ghedeghedinghet is, iippe den dat ordel geyt.",
-        "provenienz": "quelle"
+        "text": "Swe ordeles uraghet wirt unde des nicht uinden ne can, dar he sin recht dar to don, dat hes nicht uinden ne cunne, so mot men es vraghen enen anderen, dar na den derden unde den uerden, de leste wint des dach also langhe, alse ghenen ghedeghedinghet is, uppe den dat ordel geyt.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uragbet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uraghet",
+          "beleg_druck": "Druckbild Lübben S. 42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lies",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hes",
+          "beleg_druck": "Druckbild Lübben S. 42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "iippe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uppe",
+          "beleg_druck": "Druckbild Lübben S. 42"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer um ein Urteil gefragt wird und es nicht finden kann, muss darauf schwören, dass er es nicht finden kann; dann fragt man einen anderen, danach den dritten und vierten; der letzte erhält so lange Aufschub, wie der Partei, um deren Urteil es geht, ein Termin gesetzt ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-12-s7-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer um ein Urteil gefragt wird und es nicht finden kann, muss darauf schwören, dass er es nicht finden kann; dann fragt man einen anderen, danach den dritten und vierten; der letzte erhält so lange Aufschub, wie der Partei, um deren Urteil es geht, ein Termin gesetzt ist.",
+          "adressat": "rolle:urteilsfinder",
+          "modalitaet": "muss",
+          "handlung": "schwören, dass er das Urteil nicht finden kann",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er um ein Urteil gefragt wird und es nicht finden kann",
+          "ausnahme": null,
+          "wortlaut": "Swe ordeles uraghet wirt unde des nicht uinden ne can, dar he sin recht dar to don, dat hes nicht uinden ne cunne, so mot men es vraghen enen anderen, dar na den derden unde den uerden, de leste wint des dach also langhe, alse ghenen ghedeghedinghet is, uppe den dat ordel geyt.",
+          "beleg": "lr-ii-12 § 7",
+          "begriffe": [
+            "begriff:urteilsschelte",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-12-s8",
       "typ": "Paragraph",
       "nr": 8,
       "zitierform": "Ldr. II 12 § 8",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "42",
         "zeile": 18,
@@ -290,22 +848,133 @@
       },
       "text_ocr": "Scheit en sasse en ordel unde thut lies an sine norderen hant unde in de merren menie, he mot darumme ueghten sulf seuede weder andere seuene siner ghcnot.cn; war de merre menie ghesighet, de behalt dat ordel. Iewelik uorsigbet man weddet den richtere vnde gift oc deme hote, de up enc heuet gheuochten. Vm ordel ne mot neman nerghen uechten wen vor den rike.",
       "text_original": {
-        "text": "Scheit en sasse en ordel unde thut lies an sine norderen hant unde in de merren menie, he mot darumme ueghten sulf seuede weder andere seuene siner ghcnot.cn; war de merre menie ghesighet, de behalt dat ordel. Iewelik uorsigbet man weddet den richtere vnde gift oc deme hote, de up enc heuet gheuochten. Vm ordel ne mot neman nerghen uechten wen vor den rike.",
-        "provenienz": "quelle"
+        "text": "Schelt en sasse en ordel unde thut hes an sine uorderen hant unde in de merren menie, he mot darumme ueghten sulf seuede weder andere seuene siner ghenoten; war de merre menie ghesighet, de behalt dat ordel. Iewelik uorsighet man weddet den richtere vnde gift oc deme bote, de up ene heuet gheuochten. Vm ordel ne mot neman nerghen uechten wen vor den rike.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Scheit",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Schelt",
+          "beleg_druck": "Druckbild Lübben S. 42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lies",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hes",
+          "beleg_druck": "Druckbild Lübben S. 42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "norderen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uorderen",
+          "beleg_druck": "Druckbild Lübben S. 42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghcnot.cn;",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghenoten;",
+          "beleg_druck": "Druckbild Lübben S. 42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uorsigbet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uorsighet",
+          "beleg_druck": "Druckbild Lübben S. 42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hote,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote,",
+          "beleg_druck": "Druckbild Lübben S. 42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "enc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ene",
+          "beleg_druck": "Druckbild Lübben S. 42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Iewelik",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 42",
+          "hinweis": "„Iewelik uorsighet“: Fn. 8: Hs. Sewelik"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Schilt ein Sachse ein Urteil und zieht es an seine vordere Hand und an die größere Zahl, so muss er darum selbsiebt gegen sieben andere seiner Genossen kämpfen; wo die größere Zahl siegt, die behält das Urteil. Jeder Besiegte zahlt dem Richter Gewette und gibt dem Buße, der gegen ihn gekämpft hat. Um ein Urteil darf man nirgends kämpfen außer vor dem Reich.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-12-s8-r1",
+          "typ": "Rechtssatz",
+          "satz": "Schilt ein Sachse ein Urteil und zieht es an seine vordere Hand und an die größere Zahl, so muss er darum selbsiebt gegen sieben andere seiner Genossen kämpfen; wo die größere Zahl siegt, die behält das Urteil.",
+          "adressat": "rolle:sachse",
+          "modalitaet": "muss",
+          "handlung": "um ein gescholtenes Urteil selbsiebt gegen sieben Genossen kämpfen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Schelt en sasse en ordel unde thut hes an sine uorderen hant unde in de merren menie, he mot darumme ueghten sulf seuede weder andere seuene siner ghenoten; war de merre menie ghesighet, de behalt dat ordel.",
+          "beleg": "lr-ii-12 § 8",
+          "begriffe": [
+            "begriff:urteilsschelte",
+            "begriff:zweikampf"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-12-s8-r2",
+          "typ": "Rechtssatz",
+          "satz": "Um ein Urteil darf man nirgends kämpfen außer vor dem Reich.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "um ein Urteil anderswo als vor dem Reich kämpfen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vm ordel ne mot neman nerghen uechten wen vor den rike.",
+          "beleg": "lr-ii-12 § 8",
+          "begriffe": [
+            "begriff:urteilsschelte",
+            "begriff:zweikampf",
+            "begriff:reich"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-12-s9",
       "typ": "Paragraph",
       "nr": 9,
       "zitierform": "Ldr. II 12 § 9",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "42",
         "zeile": 24,
@@ -323,15 +992,44 @@
       },
       "text_ocr": "Vraghet men enen man ordeles vnde vint het na sinen sinne, also het rechtest wet, he ne lidet dar nine not vrnme, al ist wal unrecht.",
       "text_original": {
-        "text": "Vraghet men enen man ordeles vnde vint het na sinen sinne, also het rechtest wet, he ne lidet dar nine not vrnme, al ist wal unrecht.",
-        "provenienz": "quelle"
+        "text": "Vraghet men enen man ordeles vnde vint het na sinen sinne, also het rechtest wet, he ne lidet dar nine not vmme, al ist wal unrecht.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vrnme,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vmme,",
+          "beleg_druck": "Druckbild Lübben S. 42"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Fragt man einen Mann um ein Urteil und findet er es nach seinem Verständnis, so wie er es am rechtesten weiß, so leidet er dafür keine Not, auch wenn es Unrecht ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-12-s9-r1",
+          "typ": "Rechtssatz",
+          "satz": "Fragt man einen Mann um ein Urteil und findet er es nach seinem Verständnis, so wie er es am rechtesten weiß, so leidet er dafür keine Not, auch wenn es Unrecht ist.",
+          "adressat": "rolle:urteilsfinder",
+          "modalitaet": "wird",
+          "handlung": "für ein nach bestem Wissen gefundenes Urteil nicht bestraft",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vraghet men enen man ordeles vnde vint het na sinen sinne, also het rechtest wet, he ne lidet dar nine not vmme, al ist wal unrecht.",
+          "beleg": "lr-ii-12 § 9",
+          "begriffe": [
+            "begriff:urteilsschelte"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-12-s10",
@@ -357,22 +1055,64 @@
       },
       "text_ocr": "Wedersprekt en de vulbort vnde vint he en ander ordel, welic ere de merren uolghe heuet, de behalt sin ordel, vnde bliuet des beyde ane wedde, wante ir nin des anderen ordel beschulden ne lieft.",
       "text_original": {
-        "text": "Wedersprekt en de vulbort vnde vint he en ander ordel, welic ere de merren uolghe heuet, de behalt sin ordel, vnde bliuet des beyde ane wedde, wante ir nin des anderen ordel beschulden ne lieft.",
-        "provenienz": "quelle"
+        "text": "Wedersprekt en de vulbort vnde vint he en ander ordel, welic ere de merren uolghe heuet, de behalt sin ordel, vnde bliuet des beyde ane wedde, wante ir nin des anderen ordel beschulden ne heft.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lieft.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "heft.",
+          "beleg_druck": "Druckbild Lübben S. 42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vint he",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 42",
+          "hinweis": "Fn. 9: Hs. wint"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Widerspricht einer der Zustimmung und findet ein anderes Urteil, so behält derjenige sein Urteil, dessen Urteil die größere Gefolgschaft hat, und beide bleiben ohne Gewette, weil keiner das Urteil des anderen gescholten hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-12-s10-r1",
+          "typ": "Rechtssatz",
+          "satz": "Widerspricht einer der Zustimmung und findet ein anderes Urteil, so behält derjenige sein Urteil, dessen Urteil die größere Gefolgschaft hat, und beide bleiben ohne Gewette, weil keiner das Urteil des anderen gescholten hat.",
+          "adressat": "rolle:urteilsfinder",
+          "modalitaet": "wird",
+          "handlung": "sein Urteil behalten, wenn er die größere Gefolgschaft hat",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wedersprekt en de vulbort vnde vint he en ander ordel, welic ere de merren uolghe heuet, de behalt sin ordel, vnde bliuet des beyde ane wedde, wante ir nin des anderen ordel beschulden ne heft.",
+          "beleg": "lr-ii-12 § 10",
+          "begriffe": [
+            "begriff:urteilsschelte"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-12-s11",
       "typ": "Paragraph",
       "nr": 11,
       "zitierform": "Ldr. II 12 § 11",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "42",
         "zeile": 30,
@@ -390,22 +1130,63 @@
       },
       "text_ocr": "Swe en ordel heschelt, de spreke aldus: dat ordel, dat de man ghevunden heuet, dat is unrecht, dat scheldich unde te des, dar ich des to rechte ten sah",
       "text_original": {
-        "text": "Swe en ordel heschelt, de spreke aldus: dat ordel, dat de man ghevunden heuet, dat is unrecht, dat scheldich unde te des, dar ich des to rechte ten sah",
-        "provenienz": "quelle"
+        "text": "Swe en ordel beschelt, de spreke aldus: dat ordel, dat de man ghevunden heuet, dat is unrecht, dat scheldich unde te des, dar ich des to rechte ten sal.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "heschelt,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "beschelt,",
+          "beleg_druck": "Druckbild Lübben S. 42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sah",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sal.",
+          "beleg_druck": "Druckbild Lübben S. 42"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer ein Urteil schilt, soll so sprechen: „Das Urteil, das der Mann gefunden hat, ist unrecht; das schelte ich und ziehe es dorthin, wohin ich es von Rechts wegen ziehen soll.“",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-12-s11-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer ein Urteil schilt, soll so sprechen: „Das Urteil, das der Mann gefunden hat, ist unrecht; das schelte ich und ziehe es dorthin, wohin ich es von Rechts wegen ziehen soll.“",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "ein Urteil mit festen Worten schelten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe en ordel beschelt, de spreke aldus: dat ordel, dat de man ghevunden heuet, dat is unrecht, dat scheldich unde te des, dar ich des to rechte ten sal.",
+          "beleg": "lr-ii-12 § 11",
+          "begriffe": [
+            "begriff:urteilsschelte"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-12-s12",
       "typ": "Paragraph",
       "nr": 12,
       "zitierform": "Ldr. II 12 § 12",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXXI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "42",
         "zeile": 33,
@@ -421,22 +1202,96 @@
       },
       "text_ocr": "Scheit de 10J swaue des sassen ordel oder de snsse ghenes, dat moten sc uor den coningh hescheden, alse hir uore gheredet is.",
       "text_original": {
-        "text": "Scheit de 10J swaue des sassen ordel oder de snsse ghenes, dat moten sc uor den coningh hescheden, alse hir uore gheredet is.",
-        "provenienz": "quelle"
+        "text": "Schelt de swaue des sassen ordel oder de sasse ghenes, dat moten se uor den coningh bescheden, alse hir uore gheredet is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Scheit",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Schelt",
+          "beleg_druck": "Druckbild Lübben S. 42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "10J swaue",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "swaue",
+          "beleg_druck": "Druckbild Lübben S. 42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "snsse",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sasse",
+          "beleg_druck": "Druckbild Lübben S. 42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sc uor",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "se uor",
+          "beleg_druck": "Druckbild Lübben S. 42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hescheden,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bescheden,",
+          "beleg_druck": "Druckbild Lübben S. 42"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "swaue",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 42",
+          "hinweis": "„de swaue“: Fn. 10: „de“ steht doppelt, am Schluss der einen und am Anfang der anderen Zeile."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Schilt ein Schwabe das Urteil eines Sachsen oder ein Sachse das eines Schwaben, so müssen sie es vor dem König entscheiden lassen, wie hier vorher gesagt ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-12-s12-r1",
+          "typ": "Rechtssatz",
+          "satz": "Schilt ein Schwabe das Urteil eines Sachsen oder ein Sachse das eines Schwaben, so müssen sie es vor dem König entscheiden lassen, wie hier vorher gesagt ist.",
+          "adressat": "rolle:schwabe",
+          "modalitaet": "muss",
+          "handlung": "Urteilsschelte gegen einen Sachsen vor dem König entscheiden lassen, und umgekehrt",
+          "objekt": null,
+          "objekt_rolle": "rolle:koenig",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Schelt de swaue des sassen ordel oder de sasse ghenes, dat moten se uor den coningh bescheden, alse hir uore gheredet is.",
+          "beleg": "lr-ii-12 § 12",
+          "begriffe": [
+            "begriff:urteilsschelte"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-12-s13",
       "typ": "Paragraph",
       "nr": 13,
       "zitierform": "Ldr. II 12 § 13",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXXII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "43",
         "zeile": 1,
@@ -454,15 +1309,89 @@
       },
       "text_ocr": "Stande schelt men ordel, sittende vint J) men ordel under ooninghes banne, manlik uppe sinen stole. De auer to den benken nicht gheborn nis, de sal des stoles bidden mid ordelen en ander ordel to vindende. So sal gbene eme den stol rumen, det erste ordel vant.",
       "text_original": {
-        "text": "Stande schelt men ordel, sittende vint J) men ordel under ooninghes banne, manlik uppe sinen stole. De auer to den benken nicht gheborn nis, de sal des stoles bidden mid ordelen en ander ordel to vindende. So sal gbene eme den stol rumen, det erste ordel vant.",
-        "provenienz": "quelle"
+        "text": "Stande schelt men ordel, sittende vint men ordel under coninghes banne, manlik uppe sinen stole. De auer to den benken nicht gheborn nis, de sal des stoles bidden mid ordelen en ander ordel to vindende. So sal ghene eme den stol rumen, det erste ordel vant.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "J) men",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "men",
+          "beleg_druck": "Druckbild Lübben S. 43"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ooninghes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "coninghes",
+          "beleg_druck": "Druckbild Lübben S. 43"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbene",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghene",
+          "beleg_druck": "Druckbild Lübben S. 43"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vint",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 43",
+          "hinweis": "„vint men“: Fn. 1: Hs. wint; Fn. 2: Hs. doppelt: ordel"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Stehend schilt man ein Urteil, sitzend findet man es unter Königsbann, jeder auf seinem Stuhl. Wer aber nicht zu den Bänken geboren ist, der soll durch Urteil um den Stuhl bitten, um ein anderes Urteil zu finden. Dann soll derjenige, der das erste Urteil gefunden hat, ihm den Stuhl räumen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-12-s13-r1",
+          "typ": "Rechtssatz",
+          "satz": "Stehend schilt man ein Urteil, sitzend findet man es unter Königsbann, jeder auf seinem Stuhl.",
+          "adressat": "rolle:schoeffe",
+          "modalitaet": "muss",
+          "handlung": "unter Königsbann Urteil sitzend finden; gescholten wird stehend",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Stande schelt men ordel, sittende vint men ordel under coninghes banne, manlik uppe sinen stole.",
+          "beleg": "lr-ii-12 § 13",
+          "begriffe": [
+            "begriff:urteilsschelte",
+            "begriff:koenigsbann"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-12-s13-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wer aber nicht zu den Bänken geboren ist, der soll durch Urteil um den Stuhl bitten, um ein anderes Urteil zu finden.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "durch Urteil um den Stuhl bitten, wenn er nicht zu den Bänken geboren ist",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De auer to den benken nicht gheborn nis, de sal des stoles bidden mid ordelen en ander ordel to vindende.",
+          "beleg": "lr-ii-12 § 13",
+          "begriffe": [
+            "begriff:urteilsschelte",
+            "begriff:ebenbuertigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-12-s14",
@@ -487,22 +1416,79 @@
       },
       "text_ocr": "Swelik ordel gbene dan vint, dat bede be to behaldende na rechte vnde tes, dar lies dur recht ten sal unde bidde der boden dar to. Vm en beschulden ordel ne sal men niner vulbort uraghen. Det oc ghevunden heuet, de ne mot dar nicht aflaten ane ghenes willen, den it ghevunden is to sinen uro men.",
       "text_original": {
-        "text": "Swelik ordel gbene dan vint, dat bede be to behaldende na rechte vnde tes, dar lies dur recht ten sal unde bidde der boden dar to. Vm en beschulden ordel ne sal men niner vulbort uraghen. Det oc ghevunden heuet, de ne mot dar nicht aflaten ane ghenes willen, den it ghevunden is to sinen uro men.",
-        "provenienz": "quelle"
+        "text": "Swelik ordel ghene dan vint, dat bede he to behaldende na rechte vnde tes, dar hes dur recht ten sal unde bidde der boden dar to. Vm en beschulden ordel ne sal men niner vulbort uraghen. Det oc ghevunden heuet, de ne mot dar nicht aflaten ane ghenes willen, den it ghevunden is to sinen uromen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbene",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghene",
+          "beleg_druck": "Druckbild Lübben S. 43"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be to",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he to",
+          "beleg_druck": "Druckbild Lübben S. 43"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lies",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hes",
+          "beleg_druck": "Druckbild Lübben S. 43"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uro men.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uromen.",
+          "beleg_druck": "Druckbild Lübben S. 43"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Welches Urteil jener dann findet, das erbiete er sich nach Recht zu behaupten und ziehe es dorthin, wohin er es von Rechts wegen ziehen soll, und bitte um die Boten dazu. Bei einem gescholtenen Urteil soll man nicht nach Zustimmung fragen. Wer es gefunden hat, darf davon nicht ohne den Willen dessen ablassen, zu dessen Nutzen es gefunden ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-12-s14-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer es gefunden hat, darf davon nicht ohne den Willen dessen ablassen, zu dessen Nutzen es gefunden ist.",
+          "adressat": "rolle:urteilsfinder",
+          "modalitaet": "darf_nicht",
+          "handlung": "ohne Willen der begünstigten Partei vom gefundenen Urteil ablassen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Det oc ghevunden heuet, de ne mot dar nicht aflaten ane ghenes willen, den it ghevunden is to sinen uromen.",
+          "beleg": "lr-ii-12 § 14",
+          "begriffe": [
+            "begriff:urteilsschelte"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-12-s15",
       "typ": "Paragraph",
       "nr": 15,
       "zitierform": "Ldr. II 12 § 15",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXXIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "43",
         "zeile": 11,
@@ -520,15 +1506,46 @@
       },
       "text_ocr": "Wirt en man dor vngherichte gheuanghen unde vor richte bracht, he ne mot nin ordel scheiden, noch de man, de uechten sal, sint he in den warf cumpt.",
       "text_original": {
-        "text": "Wirt en man dor vngherichte gheuanghen unde vor richte bracht, he ne mot nin ordel scheiden, noch de man, de uechten sal, sint he in den warf cumpt.",
-        "provenienz": "quelle"
+        "text": "Wirt en man dor vngherichte gheuanghen unde vor richte bracht, he ne mot nin ordel schelden, noch de man, de uechten sal, sint he in den warf cumpt.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "scheiden,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schelden,",
+          "beleg_druck": "Druckbild Lübben S. 43"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wird ein Mann wegen eines Verbrechens gefangen und vor Gericht gebracht, so darf er kein Urteil schelten, ebenso wenig der Mann, der kämpfen soll, sobald er in den Kampfring kommt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-12-s15-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wird ein Mann wegen eines Verbrechens gefangen und vor Gericht gebracht, so darf er kein Urteil schelten, ebenso wenig der Mann, der kämpfen soll, sobald er in den Kampfring kommt.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "als wegen Ungerichts Gefangener oder im Kampfring ein Urteil schelten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wirt en man dor vngherichte gheuanghen unde vor richte bracht, he ne mot nin ordel schelden, noch de man, de uechten sal, sint he in den warf cumpt.",
+          "beleg": "lr-ii-12 § 15",
+          "begriffe": [
+            "begriff:urteilsschelte",
+            "begriff:ungericht",
+            "begriff:zweikampf"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

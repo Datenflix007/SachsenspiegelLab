@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-35",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 35,
   "zitierform": "Ldr. II 35",
@@ -17,21 +17,44 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:handhafte-tat",
+      "begriff:diebstahl",
+      "begriff:raub"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:taeter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-66",
+      "art": "inhaltlich",
+      "grund": "Überführung",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-ii-36",
+      "art": "inhaltlich",
+      "grund": "Anefang",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-35-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 35 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": null,
       "handschrift": {
         "seiten": [
@@ -42,14 +65,45 @@
       "text_ocr": "De hanthafte dat is, dar men enen man in der dat begript eder in der vlucht der dat eder düue eder rof in sinen weren heuet, dar he den slotel to droghet suluen.",
       "text_original": {
         "text": "De hanthafte dat is, dar men enen man in der dat begript eder in der vlucht der dat eder düue eder rof in sinen weren heuet, dar he den slotel to droghet suluen.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Handhafte Tat liegt vor, wenn man einen Mann bei der Tat oder auf der Flucht von der Tat ergreift, oder wenn er Diebes- oder Raubgut in seiner Gewere hat, zu der er selbst den Schlüssel trägt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-35-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Handhafte Tat liegt vor, wenn man einen Mann bei der Tat oder auf der Flucht von der Tat ergreift, oder wenn er Diebes- oder Raubgut in seiner Gewere hat, zu der er selbst den Schlüssel trägt.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "ist",
+          "handlung": "handhaft, wenn er bei der Tat, auf der Flucht oder mit Diebes- oder Raubgut unter eigenem Schlüssel ergriffen wird",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De hanthafte dat is, dar men enen man in der dat begript eder in der vlucht der dat eder düue eder rof in sinen weren heuet, dar he den slotel to droghet suluen.",
+          "beleg": "lr-ii-35 § 1",
+          "begriffe": [
+            "begriff:handhafte-tat",
+            "begriff:diebstahl",
+            "begriff:raub"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

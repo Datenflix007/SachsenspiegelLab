@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-33",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 33,
   "zitierform": "Ldr. III 33",
@@ -17,21 +17,39 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:gerichtsstand",
+      "begriff:eigen",
+      "begriff:zweikampf"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:koenig",
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-26",
+      "art": "inhaltlich",
+      "grund": "König als Richter",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-33-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 33 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "IX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": null,
       "handschrift": {
         "seiten": [
@@ -41,15 +59,53 @@
       },
       "text_ocr": "lewelik man heuet sin recht uor deme coninghe.",
       "text_original": {
-        "text": "lewelik man heuet sin recht uor deme coninghe.",
-        "provenienz": "quelle"
+        "text": "Iewelik man heuet sin recht uor deme coninghe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lewelik",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Iewelik",
+          "beleg_druck": "Druckbild Lübben S. 73"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lewelik",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 73",
+          "hinweis": "„Iewelik“: Fn. 2: Hs. Sewelik"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Jeder Mann hat sein Recht vor dem König.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-33-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Jeder Mann hat sein Recht vor dem König.",
+          "adressat": "rolle:person",
+          "modalitaet": "ist",
+          "handlung": "vor dem König in seinem Recht",
+          "objekt": null,
+          "objekt_rolle": "rolle:koenig",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Iewelik man heuet sin recht uor deme coninghe.",
+          "beleg": "lr-iii-33 § 1",
+          "begriffe": [
+            "begriff:gerichtsstand"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-33-s2",
@@ -74,15 +130,61 @@
       },
       "text_ocr": "lewelich man mot oc antworden uor deme coninghe in allen Steden na sinen rechte, nicht na des clagers rechte.",
       "text_original": {
-        "text": "lewelich man mot oc antworden uor deme coninghe in allen Steden na sinen rechte, nicht na des clagers rechte.",
-        "provenienz": "quelle"
+        "text": "Iewelich man mot oc antworden uor deme coninghe in allen steden na sinen rechte, nicht na des clagers rechte.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lewelich",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Iewelich",
+          "beleg_druck": "Druckbild Lübben S. 73"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Steden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "steden",
+          "beleg_druck": "Druckbild Lübben S. 73"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "na sinen rechte",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 73",
+          "hinweis": "„sinen“ kursiv, fehlt Hs. (Fn. 1)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Jeder Mann muss auch vor dem König an allen Stätten nach seinem eigenen Recht antworten, nicht nach dem Recht des Klägers.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-33-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Jeder Mann muss auch vor dem König an allen Stätten nach seinem eigenen Recht antworten, nicht nach dem Recht des Klägers.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "vor dem König nach eigenem Recht antworten",
+          "objekt": null,
+          "objekt_rolle": "rolle:koenig",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Iewelich man mot oc antworden uor deme coninghe in allen steden na sinen rechte, nicht na des clagers rechte.",
+          "beleg": "lr-iii-33 § 2",
+          "begriffe": [
+            "begriff:gerichtsstand"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-33-s3",
@@ -108,14 +210,35 @@
       "text_ocr": "He mot antworden umme alle claghe, der men ene schuldeghet, ane of men ene to campe ansprect, des mach he wol weygheren to antwordene, ane uppe der art, dar he ut gheboren is.",
       "text_original": {
         "text": "He mot antworden umme alle claghe, der men ene schuldeghet, ane of men ene to campe ansprect, des mach he wol weygheren to antwordene, ane uppe der art, dar he ut gheboren is.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Er muss auf jede Klage antworten, deren man ihn beschuldigt, außer wenn man ihn zum Kampf anspricht; das darf er verweigern, außer in dem Stamm, aus dem er geboren ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-33-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Er muss auf jede Klage antworten, deren man ihn beschuldigt, außer wenn man ihn zum Kampf anspricht; das darf er verweigern, außer in dem Stamm, aus dem er geboren ist.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "die Antwort zum Kampf außerhalb seines Geburtslandes verweigern",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "He mot antworden umme alle claghe, der men ene schuldeghet, ane of men ene to campe ansprect, des mach he wol weygheren to antwordene, ane uppe der art, dar he ut gheboren is.",
+          "beleg": "lr-iii-33 § 3",
+          "begriffe": [
+            "begriff:gerichtsstand",
+            "begriff:zweikampf"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-33-s4",
@@ -140,22 +263,56 @@
       },
       "text_ocr": "Sprict men oc sin eghen an? dar ne darf he nicht uore antworden den in deme lande, dar it inne gheleghen is.",
       "text_original": {
-        "text": "Sprict men oc sin eghen an? dar ne darf he nicht uore antworden den in deme lande, dar it inne gheleghen is.",
-        "provenienz": "quelle"
+        "text": "Sprict men oc sin eghen an, dar ne darf he nicht uore antworden den in deme lande, dar it inne gheleghen is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "an?",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "an,",
+          "beleg_druck": "Druckbild Lübben S. 73"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Spricht man auch sein Eigen an, so braucht er dafür nur in dem Land zu antworten, in dem es liegt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-33-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Spricht man auch sein Eigen an, so braucht er dafür nur in dem Land zu antworten, in dem es liegt.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "für sein Eigen nur in dem Land antworten, in dem es liegt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sprict men oc sin eghen an, dar ne darf he nicht uore antworden den in deme lande, dar it inne gheleghen is.",
+          "beleg": "lr-iii-33 § 4",
+          "begriffe": [
+            "begriff:gerichtsstand",
+            "begriff:eigen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-33-s5",
       "typ": "Paragraph",
       "nr": 5,
       "zitierform": "Ldr. III 33 § 5",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "X",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "73",
         "zeile": 16,
@@ -173,15 +330,45 @@
       },
       "text_ocr": "De coninch sal oc richten umme eghen nicht na des mannes rechte, mer na des landes, dar it inne leghet,",
       "text_original": {
-        "text": "De coninch sal oc richten umme eghen nicht na des mannes rechte, mer na des landes, dar it inne leghet,",
-        "provenienz": "quelle"
+        "text": "De coninch sal oc richten umme eghen nicht na des mannes rechte, mer na des landes, dar it inne leghet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "leghet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "leghet.",
+          "beleg_druck": "Druckbild Lübben S. 73"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der König soll auch über Eigen nicht nach dem Recht des Mannes richten, sondern nach dem des Landes, in dem es liegt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-33-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der König soll auch über Eigen nicht nach dem Recht des Mannes richten, sondern nach dem des Landes, in dem es liegt.",
+          "adressat": "rolle:koenig",
+          "modalitaet": "muss",
+          "handlung": "über Eigen nach dem Recht des Landes richten, in dem es liegt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De coninch sal oc richten umme eghen nicht na des mannes rechte, mer na des landes, dar it inne leghet.",
+          "beleg": "lr-iii-33 § 5",
+          "begriffe": [
+            "begriff:gerichtsstand",
+            "begriff:eigen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

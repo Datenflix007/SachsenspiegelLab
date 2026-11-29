@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-25",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 25,
   "zitierform": "Ldr. III 25",
@@ -17,21 +17,41 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:zeugenbeweis",
+      "begriff:gerichtsstand",
+      "begriff:markt",
+      "begriff:ungericht"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:richter",
+      "rolle:schoeffe",
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-26",
+      "art": "inhaltlich",
+      "grund": "Gerichtsstand",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-25-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 25 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "71",
         "zeile": 4,
@@ -49,22 +69,55 @@
       },
       "text_ocr": "Sterft en richtere, wat bi sinen tiden gheschen is, des sal sin nacomelinch an deine richte tuch wesen, alne seghe is he nicht, alse he mit der schepenen tughe der warheyt gheinneret wirt.",
       "text_original": {
-        "text": "Sterft en richtere, wat bi sinen tiden gheschen is, des sal sin nacomelinch an deine richte tuch wesen, alne seghe is he nicht, alse he mit der schepenen tughe der warheyt gheinneret wirt.",
-        "provenienz": "quelle"
+        "text": "Sterft en richtere, wat bi sinen tiden gheschen is, des sal sin nacomelinch an deme richte tuch wesen, alne seghe is he nicht, alse he mit der schepenen tughe der warheyt gheinneret wirt.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deme",
+          "beleg_druck": "Druckbild Lübben S. 71"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Stirbt ein Richter, so soll sein Nachfolger im Gericht Zeuge dessen sein, was zu dessen Zeiten geschehen ist, auch wenn er es nicht gesehen hat, sobald er mit dem Zeugnis der Schöffen an die Wahrheit erinnert wird.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-25-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Stirbt ein Richter, so soll sein Nachfolger im Gericht Zeuge dessen sein, was zu dessen Zeiten geschehen ist, auch wenn er es nicht gesehen hat, sobald er mit dem Zeugnis der Schöffen an die Wahrheit erinnert wird.",
+          "adressat": "rolle:richter",
+          "modalitaet": "muss",
+          "handlung": "als Nachfolger Zeuge für das unter dem Vorgänger Geschehene sein",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn ihn die Schöffen daran erinnern",
+          "ausnahme": null,
+          "wortlaut": "Sterft en richtere, wat bi sinen tiden gheschen is, des sal sin nacomelinch an deme richte tuch wesen, alne seghe is he nicht, alse he mit der schepenen tughe der warheyt gheinneret wirt.",
+          "beleg": "lr-iii-25 § 1",
+          "begriffe": [
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-25-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. III 25 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "71",
         "zeile": 7,
@@ -82,15 +135,53 @@
       },
       "text_ocr": "Binnen markete noch in utwendinghen richte ne darf niman antworden, he ne hebbe dar woninghe eder god binnen, he ne uorwerke sie mit ungherichte dar binnen, eder he ne uorborghe sie dar inne.",
       "text_original": {
-        "text": "Binnen markete noch in utwendinghen richte ne darf niman antworden, he ne hebbe dar woninghe eder god binnen, he ne uorwerke sie mit ungherichte dar binnen, eder he ne uorborghe sie dar inne.",
-        "provenienz": "quelle"
+        "text": "Binnen markete noch in utwendinghen richte ne darf niman antworden, he ne hebbe dar woninghe eder god binnen, he ne uorwerke sic mit ungherichte dar binnen, eder he ne uorborghe sic dar inne.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie mit",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic mit",
+          "beleg_druck": "Druckbild Lübben S. 71"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie dar",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic dar",
+          "beleg_druck": "Druckbild Lübben S. 71"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Innerhalb eines Marktes oder in einem auswärtigen Gericht braucht niemand zu antworten, der dort keine Wohnung oder kein Gut hat, es sei denn, er verwirkt sich dort mit einem Verbrechen oder verbürgt sich dort.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-25-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Innerhalb eines Marktes oder in einem auswärtigen Gericht braucht niemand zu antworten, der dort keine Wohnung oder kein Gut hat, es sei denn, er verwirkt sich dort mit einem Verbrechen oder verbürgt sich dort.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "in Markt oder auswärtigem Gericht die Antwort verweigern",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wer dort Wohnung oder Gut hat, ein Ungericht begeht oder sich verbürgt",
+          "wortlaut": "Binnen markete noch in utwendinghen richte ne darf niman antworden, he ne hebbe dar woninghe eder god binnen, he ne uorwerke sic mit ungherichte dar binnen, eder he ne uorborghe sic dar inne.",
+          "beleg": "lr-iii-25 § 2",
+          "begriffe": [
+            "begriff:gerichtsstand",
+            "begriff:markt"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-25-s3",
@@ -115,15 +206,44 @@
       },
       "text_ocr": "Wat baten deme richte schut, des ne darf men dar inne io nicht antworden.",
       "text_original": {
-        "text": "Wat baten deme richte schut, des ne darf men dar inne io nicht antworden.",
-        "provenienz": "quelle"
+        "text": "Wat buten deme richte schut, des ne darf men dar inne io nicht antworden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "baten",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "buten",
+          "beleg_druck": "Druckbild Lübben S. 71"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Was außerhalb des Gerichts geschieht, dafür braucht man darin nicht zu antworten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-25-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Was außerhalb des Gerichts geschieht, dafür braucht man darin nicht zu antworten.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "die Antwort für außerhalb des Gerichts Geschehenes verweigern",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wat buten deme richte schut, des ne darf men dar inne io nicht antworden.",
+          "beleg": "lr-iii-25 § 3",
+          "begriffe": [
+            "begriff:gerichtsstand"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

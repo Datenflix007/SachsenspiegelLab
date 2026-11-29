@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-4",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 4,
   "zitierform": "Ldr. III 4",
@@ -17,21 +17,48 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:kauf",
+      "begriff:fahrende-habe",
+      "begriff:zeugenbeweis",
+      "begriff:gewaehrschaft",
+      "begriff:diebstahl"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:veraeusserer",
+      "rolle:erwerber",
+      "rolle:gewaehrsmann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-9",
+      "art": "inhaltlich",
+      "grund": "Verkauf",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-ii-36",
+      "art": "inhaltlich",
+      "grund": "Anefang",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-4-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 4 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "65",
         "zeile": 31,
@@ -49,22 +76,93 @@
       },
       "text_ocr": "Swe so weder eschet, dat he uorgheuen eder uoreoft heuet an uarender haue unde hesect he der copinghe eder der ghift, ghene, de se under eme heuet, mot se sulf derde wol behalden dere, det saghen. Mit duschedanen tughe ne mach auer en man den andren to gheweren nicht winnen, oft en andere man dat god under eme aneuanghen heuet, wente he untgat eme mit siner unschult.",
       "text_original": {
-        "text": "Swe so weder eschet, dat he uorgheuen eder uoreoft heuet an uarender haue unde hesect he der copinghe eder der ghift, ghene, de se under eme heuet, mot se sulf derde wol behalden dere, det saghen. Mit duschedanen tughe ne mach auer en man den andren to gheweren nicht winnen, oft en andere man dat god under eme aneuanghen heuet, wente he untgat eme mit siner unschult.",
-        "provenienz": "quelle"
+        "text": "Swe so weder eschet, dat he uorgheuen eder uorcoft heuet an uarender haue unde besect he der copinghe eder der ghift, ghene, de se under eme heuet, mot se sulf derde wol behalden dere, det saghen. Mit duschedanen tughe ne mach auer en man den andren to gheweren nicht winnen, oft en andere man dat göd under eme aneuanghen heuet, wente he untgat eme mit siner unschult.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uoreoft",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uorcoft",
+          "beleg_druck": "Druckbild Lübben S. 65–66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hesect",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "besect",
+          "beleg_druck": "Druckbild Lübben S. 65–66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "god",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göd",
+          "beleg_druck": "Druckbild Lübben S. 65–66"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer zurückfordert, was er an fahrender Habe verschenkt oder verkauft hat, und den Kauf oder die Gabe leugnet, gegen den kann der, der sie besitzt, sie selbdritt mit Leuten behaupten, die es gesehen haben. Mit solchen Zeugen kann aber ein Mann einen anderen nicht zum Gewährsmann gewinnen, wenn ein Dritter das Gut bei ihm angefasst hat; denn jener entgeht ihm mit seinem Unschuldseid.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-4-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer zurückfordert, was er an fahrender Habe verschenkt oder verkauft hat, und den Kauf oder die Gabe leugnet, gegen den kann der, der sie besitzt, sie selbdritt mit Leuten behaupten, die es gesehen haben.",
+          "adressat": "rolle:erwerber",
+          "modalitaet": "darf",
+          "handlung": "geleugneten Kauf oder Gabe selbdritt behaupten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe so weder eschet, dat he uorgheuen eder uorcoft heuet an uarender haue unde besect he der copinghe eder der ghift, ghene, de se under eme heuet, mot se sulf derde wol behalden dere, det saghen.",
+          "beleg": "lr-iii-4 § 1",
+          "begriffe": [
+            "begriff:kauf",
+            "begriff:zeugenbeweis",
+            "begriff:fahrende-habe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-4-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Mit solchen Zeugen kann aber ein Mann einen anderen nicht zum Gewährsmann gewinnen, wenn ein Dritter das Gut bei ihm angefasst hat; denn jener entgeht ihm mit seinem Unschuldseid.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "mit solchen Zeugen einen anderen zum Gewährsmann gewinnen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Mit duschedanen tughe ne mach auer en man den andren to gheweren nicht winnen, oft en andere man dat göd under eme aneuanghen heuet, wente he untgat eme mit siner unschult.",
+          "beleg": "lr-iii-4 § 1",
+          "begriffe": [
+            "begriff:gewaehrschaft",
+            "begriff:anefang",
+            "begriff:unschuldseid"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-4-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. III 4 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "66",
         "zeile": 3,
@@ -82,15 +180,111 @@
       },
       "text_ocr": "Svve so copingbe becant, de sal dor recht gbewere sin, des lie uoreoft heuet, wente he is eder def eder deues ghenot, de der copingbe l)ecant unde de der ghewere beseet, he ne hebbe sc ntbescheden mit ghetughe, do he sc uoreofte.",
       "text_original": {
-        "text": "Svve so copingbe becant, de sal dor recht gbewere sin, des lie uoreoft heuet, wente he is eder def eder deues ghenot, de der copingbe l)ecant unde de der ghewere beseet, he ne hebbe sc ntbescheden mit ghetughe, do he sc uoreofte.",
-        "provenienz": "quelle"
+        "text": "Swe so copinghe becant, de sal dor recht ghewere sin, des he uorcoft heuet, wente he is eder def eder deues ghenot, de der copinghe becant unde de der ghewere beseet, he ne hebbe se utbescheden mit ghetughe, do he se uorcofte.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Svve",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Swe",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "copingbe becant,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "copinghe becant,",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbewere",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghewere",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uoreoft heuet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uorcoft heuet,",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "copingbe l)ecant",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "copinghe becant",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sc ntbescheden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "se utbescheden",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sc uoreofte.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "se uorcofte.",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghetughe",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 66",
+          "hinweis": "Fn. 1: Hs. am Schlusse der einen Zeile: ghetu-, am Anfange der andern: ghetughe"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer einen Kauf bekennt, soll von Rechts wegen Gewährsmann sein für das, was er verkauft hat; denn wer den Kauf bekennt und die Gewähr leugnet, ist entweder Dieb oder Diebesgenosse, es sei denn, er hat sich mit Zeugen abgesichert, als er es verkaufte.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-4-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer einen Kauf bekennt, soll von Rechts wegen Gewährsmann sein für das, was er verkauft hat; denn wer den Kauf bekennt und die Gewähr leugnet, ist entweder Dieb oder Diebesgenosse, es sei denn, er hat sich mit Zeugen abgesichert, als er es verkaufte.",
+          "adressat": "rolle:veraeusserer",
+          "modalitaet": "muss",
+          "handlung": "nach bekanntem Kauf Gewährsmann sein",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn er sie beim Verkauf mit Zeugen ausgenommen hat",
+          "wortlaut": "Swe so copinghe becant, de sal dor recht ghewere sin, des he uorcoft heuet, wente he is eder def eder deues ghenot, de der copinghe becant unde de der ghewere beseet, he ne hebbe se utbescheden mit ghetughe, do he se uorcofte.",
+          "beleg": "lr-iii-4 § 2",
+          "begriffe": [
+            "begriff:kauf",
+            "begriff:gewaehrschaft",
+            "begriff:diebstahl"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

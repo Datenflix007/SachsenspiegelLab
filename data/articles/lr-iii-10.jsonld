@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-10",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 10,
   "zitierform": "Ldr. III 10",
@@ -17,21 +17,40 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:buergschaft",
+      "begriff:nachlassschulden",
+      "begriff:zeugenbeweis"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:buerge",
+      "rolle:beklagter",
+      "rolle:erbe"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-9",
+      "art": "inhaltlich",
+      "grund": "Bürgschaft",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-10-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 10 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "68",
         "zeile": 9,
@@ -49,15 +68,69 @@
       },
       "text_ocr": "Sal en man to beschedener tid uore bringhen enen, de dor nngherichte bcelaghet is, sterft he under des, he bringbe ene dot uore unde si ledieb.",
       "text_original": {
-        "text": "Sal en man to beschedener tid uore bringhen enen, de dor nngherichte bcelaghet is, sterft he under des, he bringbe ene dot uore unde si ledieb.",
-        "provenienz": "quelle"
+        "text": "Sal en man to beschedener tid uore bringhen enen, de dor ungherichte beclaghet is, sterft he under des, he bringhe ene dot uore unde si ledich.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nngherichte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ungherichte",
+          "beleg_druck": "Druckbild Lübben S. 68"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bcelaghet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "beclaghet",
+          "beleg_druck": "Druckbild Lübben S. 68"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bringbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bringhe",
+          "beleg_druck": "Druckbild Lübben S. 68"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ledieb.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ledich.",
+          "beleg_druck": "Druckbild Lübben S. 68"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Soll ein Mann zu einer bestimmten Zeit jemanden vorführen, der wegen eines Verbrechens beklagt ist, und stirbt dieser inzwischen, so bringe er ihn tot vor und sei frei.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-10-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Soll ein Mann zu einer bestimmten Zeit jemanden vorführen, der wegen eines Verbrechens beklagt ist, und stirbt dieser inzwischen, so bringe er ihn tot vor und sei frei.",
+          "adressat": "rolle:buerge",
+          "modalitaet": "wird",
+          "handlung": "frei, wenn er den gestorbenen Beklagten tot vorbringt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sal en man to beschedener tid uore bringhen enen, de dor ungherichte beclaghet is, sterft he under des, he bringhe ene dot uore unde si ledich.",
+          "beleg": "lr-iii-10 § 1",
+          "begriffe": [
+            "begriff:buergschaft",
+            "begriff:ungericht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-10-s2",
@@ -82,22 +155,91 @@
       },
       "text_ocr": "Is he auer dor schult bcelaghet, de noch nicht up ene bracht nis, sterft he binnen den daghe, men sal nicht ene uore bringhen; mach de borghe sinen dot sulf derde tughen, so is de borghe ledich; sin eruc sal auer antworden uor de schult",
       "text_original": {
-        "text": "Is he auer dor schult bcelaghet, de noch nicht up ene bracht nis, sterft he binnen den daghe, men sal nicht ene uore bringhen; mach de borghe sinen dot sulf derde tughen, so is de borghe ledich; sin eruc sal auer antworden uor de schult",
-        "provenienz": "quelle"
+        "text": "Is he auer dor schult beclaghet, de noch nicht up ene bracht nis, sterft he binnen den daghe, men sal nicht ene uore bringhen; mach de borghe sinen dot sulf derde tughen, so is de borghe ledich; sin erue sal auer antworden uor de schult.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bcelaghet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "beclaghet,",
+          "beleg_druck": "Druckbild Lübben S. 68"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eruc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "erue",
+          "beleg_druck": "Druckbild Lübben S. 68"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "de schult",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "de schult.",
+          "beleg_druck": "Druckbild Lübben S. 68"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Ist er aber wegen einer Schuld beklagt, die noch nicht gegen ihn erwiesen ist, und stirbt er vor dem Termin, so braucht man ihn nicht vorzuführen; kann der Bürge seinen Tod selbdritt bezeugen, so ist er frei; sein Erbe soll aber für die Schuld antworten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-10-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Ist er aber wegen einer Schuld beklagt, die noch nicht gegen ihn erwiesen ist, und stirbt er vor dem Termin, so braucht man ihn nicht vorzuführen; kann der Bürge seinen Tod selbdritt bezeugen, so ist er frei; sein Erbe soll aber für die Schuld antworten.",
+          "adressat": "rolle:buerge",
+          "modalitaet": "wird",
+          "handlung": "frei, wenn er den Tod des Schuldners selbdritt bezeugt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Is he auer dor schult beclaghet, de noch nicht up ene bracht nis, sterft he binnen den daghe, men sal nicht ene uore bringhen; mach de borghe sinen dot sulf derde tughen, so is de borghe ledich;",
+          "beleg": "lr-iii-10 § 2",
+          "begriffe": [
+            "begriff:buergschaft",
+            "begriff:zeugenbeweis",
+            "begriff:nachlassschulden"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-10-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Der Erbe des gestorbenen Schuldners muss für die Schuld antworten.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "muss",
+          "handlung": "für die Schuld antworten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "sin erue sal auer antworden uor de schult",
+          "beleg": "lr-iii-10 § 2",
+          "begriffe": [
+            "begriff:nachlassschulden"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-10-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. III 10 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "IX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "68",
         "zeile": 16,
@@ -115,15 +257,52 @@
       },
       "text_ocr": "Sterft perd eder ue, dat men uore bringhen sal, de borghe bringbe de bud uore unde si ledich.",
       "text_original": {
-        "text": "Sterft perd eder ue, dat men uore bringhen sal, de borghe bringbe de bud uore unde si ledich.",
-        "provenienz": "quelle"
+        "text": "Sterft perd eder ue, dat men uore bringhen sal, de borghe bringhe de hud uore unde si ledich.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bringbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bringhe",
+          "beleg_druck": "Druckbild Lübben S. 68"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bud",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hud",
+          "beleg_druck": "Druckbild Lübben S. 68"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Stirbt ein Pferd oder Vieh, das man vorführen soll, so bringe der Bürge die Haut vor und sei frei.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-10-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Stirbt ein Pferd oder Vieh, das man vorführen soll, so bringe der Bürge die Haut vor und sei frei.",
+          "adressat": "rolle:buerge",
+          "modalitaet": "wird",
+          "handlung": "frei, wenn er die Haut des gestorbenen Viehs vorbringt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sterft perd eder ue, dat men uore bringhen sal, de borghe bringhe de hud uore unde si ledich.",
+          "beleg": "lr-iii-10 § 3",
+          "begriffe": [
+            "begriff:buergschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

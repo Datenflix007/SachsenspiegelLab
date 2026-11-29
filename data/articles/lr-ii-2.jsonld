@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-2",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 2,
   "zitierform": "Ldr. II 2",
@@ -17,14 +17,28 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:echtes-ding",
+      "begriff:klage",
+      "begriff:ungericht"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:graf",
+      "rolle:klaeger"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-67",
+      "art": "inhaltlich",
+      "grund": "Ladung",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-2-s1",
@@ -49,15 +63,72 @@
       },
       "text_ocr": "Vorsinnet de greue sin eghte diueh, dat uerluset allene de clagere. Versumet he der dinch ienich, de dor ungherichte ut gheleghet werdet, men mot der claghe beghinnen al uan uoren.",
       "text_original": {
-        "text": "Vorsinnet de greue sin eghte diueh, dat uerluset allene de clagere. Versumet he der dinch ienich, de dor ungherichte ut gheleghet werdet, men mot der claghe beghinnen al uan uoren.",
-        "provenienz": "quelle"
+        "text": "Vorsumet de greue sin eghte dinch, dat uerluset allene de clagere. Versumet he der dinch ienich, de dor ungherichte ut gheleghet werdet, men mot der claghe beghinnen al uan uoren.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Vorsinnet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Vorsumet",
+          "beleg_druck": "Druckbild Lübben S. 38"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "diueh,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dinch,",
+          "beleg_druck": "Druckbild Lübben S. 38"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Versäumt der Graf sein echtes Ding, so verliert dadurch allein der Kläger. Versäumt er eines der Dinge, die wegen eines Verbrechens angesetzt werden, so muss man mit der Klage ganz von vorn beginnen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-2-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Versäumt der Graf sein echtes Ding, so verliert dadurch allein der Kläger.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "wird",
+          "handlung": "durch das versäumte echte Ding des Grafen allein den Schaden haben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vorsumet de greue sin eghte dinch, dat uerluset allene de clagere.",
+          "beleg": "lr-ii-2 § 1",
+          "begriffe": [
+            "begriff:echtes-ding",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-2-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Versäumt er eines der Dinge, die wegen eines Verbrechens angesetzt werden, so muss man mit der Klage ganz von vorn beginnen.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "muss",
+          "handlung": "nach versäumtem Ding über Ungericht die Klage von vorn beginnen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Versumet he der dinch ienich, de dor ungherichte ut gheleghet werdet, men mot der claghe beghinnen al uan uoren.",
+          "beleg": "lr-ii-2 § 1",
+          "begriffe": [
+            "begriff:ungericht",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

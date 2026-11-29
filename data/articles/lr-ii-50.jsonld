@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-50",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 50,
   "zitierform": "Ldr. II 50",
@@ -17,14 +17,25 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:nachbarrecht"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-49",
+      "art": "inhaltlich",
+      "grund": "Traufe und Zaun",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-50-s1",
@@ -50,24 +61,62 @@
       },
       "text_ocr": "Swe malbome IT, 50. eder markstene set, de sal den dar an hebben, de in ander sit lant heuet. Swe so tunt, de sal de este keren an sinen hof.",
       "text_original": {
-        "text": "Swe malbome IT, 50. eder markstene set, de sal den dar an hebben, de in ander sit lant heuet. Swe so tunt, de sal de este keren an sinen hof.",
-        "provenienz": "quelle"
+        "text": "Swe malbome eder markstene set, de sal den dar an hebben, de in ander sit lant heuet. Swe so tunt, de sal de este keren an sinen hof.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "Swe malbome IT, 50. eder",
-          "lesung": "Swe malbome eder",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "IT, 50. eder",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eder",
+          "beleg_druck": "Druckbild Lübben S. 57"
         }
       ],
       "uebersetzung_frei": {
         "text": "Wer Grenzbäume oder Marksteine setzt, der soll den dabeihaben, der auf der anderen Seite Land hat. Wer einen Zaun flicht, soll die Äste zu seinem eigenen Hof kehren.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-50-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer Grenzbäume oder Marksteine setzt, der soll den dabeihaben, der auf der anderen Seite Land hat.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "beim Setzen von Grenzzeichen den Nachbarn beiziehen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe malbome eder markstene set, de sal den dar an hebben, de in ander sit lant heuet.",
+          "beleg": "lr-ii-50 § 1",
+          "begriffe": [
+            "begriff:nachbarrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-50-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wer einen Zaun flicht, soll die Äste zu seinem eigenen Hof kehren.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "beim Zäunen die Äste zum eigenen Hof kehren",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe so tunt, de sal de este keren an sinen hof.",
+          "beleg": "lr-ii-50 § 1",
+          "begriffe": [
+            "begriff:nachbarrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

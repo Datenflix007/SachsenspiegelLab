@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-67",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 67,
   "zitierform": "Ldr. II 67",
@@ -17,21 +17,38 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:waffen",
+      "begriff:klage",
+      "begriff:ungericht"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:beklagter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-71",
+      "art": "inhaltlich",
+      "grund": "Waffenverbot",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-67-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 67 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "63",
         "zeile": 16,
@@ -49,15 +66,53 @@
       },
       "text_ocr": "Swe dorch ungherichte beclaghet wiit, he ne mot nicht mer wen drittich man uoren uor gherichte, alse he uore cumpt; de ne solen ninerhande wapen dreghen ane swert",
       "text_original": {
-        "text": "Swe dorch ungherichte beclaghet wiit, he ne mot nicht mer wen drittich man uoren uor gherichte, alse he uore cumpt; de ne solen ninerhande wapen dreghen ane swert",
-        "provenienz": "quelle"
+        "text": "Swe dorch ungherichte beclaghet wirt, he ne mot nicht mer wen drittich man uoren uor gherichte, alse he uore cumpt; de ne solen ninerhande wapen dreghen ane swert.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wiit,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wirt,",
+          "beleg_druck": "Druckbild Lübben S. 63"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "swert",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "swert.",
+          "beleg_druck": "Druckbild Lübben S. 63"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer wegen eines Verbrechens beklagt wird, darf nicht mehr als dreißig Mann vor Gericht mitbringen, wenn er erscheint; diese sollen keinerlei Waffen außer Schwertern tragen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-67-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer wegen eines Verbrechens beklagt wird, darf nicht mehr als dreißig Mann vor Gericht mitbringen, wenn er erscheint; diese sollen keinerlei Waffen außer Schwertern tragen.",
+          "adressat": "rolle:beklagter",
+          "modalitaet": "darf_nicht",
+          "handlung": "mehr als dreißig Mann vor Gericht führen; sie tragen nur Schwerter",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe dorch ungherichte beclaghet wirt, he ne mot nicht mer wen drittich man uoren uor gherichte, alse he uore cumpt; de ne solen ninerhande wapen dreghen ane swert.",
+          "beleg": "lr-ii-67 § 1",
+          "begriffe": [
+            "begriff:waffen",
+            "begriff:ungericht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

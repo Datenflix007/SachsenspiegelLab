@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-26",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 26,
   "zitierform": "Ldr. II 26",
@@ -17,21 +17,48 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:muenze",
+      "begriff:markt",
+      "begriff:strafe",
+      "begriff:gewaehrschaft"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:muenzmeister",
+      "rolle:koenig",
+      "rolle:richter",
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-13",
+      "art": "inhaltlich",
+      "grund": "Strafen",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-iii-53",
+      "art": "inhaltlich",
+      "grund": "Gerichtsbarkeit",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-26-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 26 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "V",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "48",
         "zeile": 23,
@@ -49,31 +76,63 @@
       },
       "text_ocr": "Penninghe sal men uor nyen, alse en nye herre cumpt",
       "text_original": {
-        "text": "Penninghe sal men uor nyen, alse en nye herre cumpt",
-        "provenienz": "quelle"
+        "text": "Penninghe sal men uornyen, alse en nye herre cumpt.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "uor nyen",
-          "lesung": "uornyen",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "uor nyen,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uornyen,",
+          "beleg_druck": "Druckbild Lübben S. 48"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "cumpt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "cumpt.",
+          "beleg_druck": "Druckbild Lübben S. 48"
         }
       ],
       "uebersetzung_frei": {
         "text": "Pfennige soll man erneuern, wenn ein neuer Herr kommt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-26-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Pfennige soll man erneuern, wenn ein neuer Herr kommt.",
+          "adressat": "rolle:muenzmeister",
+          "modalitaet": "muss",
+          "handlung": "beim Antritt eines neuen Herrn die Pfennige erneuern",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Penninghe sal men uornyen, alse en nye herre cumpt.",
+          "beleg": "lr-ii-26 § 1",
+          "begriffe": [
+            "begriff:muenze"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-26-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. II 26 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "48",
         "zeile": 24,
@@ -91,22 +150,121 @@
       },
       "text_ocr": "But de muntere enen ualschen penningh^) ut, so dat he dar mede copen wille, it gad eme in den hals* Swe sin recht uorwrocht heuet mit düue eder mit roue, vint men under eme uerdenhaluen penninch, it gad eme in de hant, he ne moghe er gheweren hebben. Swe an sinen rechte vulcomen is, vint men bi eme enen schillinch ualscher penninghe, de penninghe heuet he uorlorn unde nicht mer. Heuet he er auer mer, it gad eme in de hant, he ne moghe er gheweren hebben.",
       "text_original": {
-        "text": "But de muntere enen ualschen penningh^) ut, so dat he dar mede copen wille, it gad eme in den hals* Swe sin recht uorwrocht heuet mit düue eder mit roue, vint men under eme uerdenhaluen penninch, it gad eme in de hant, he ne moghe er gheweren hebben. Swe an sinen rechte vulcomen is, vint men bi eme enen schillinch ualscher penninghe, de penninghe heuet he uorlorn unde nicht mer. Heuet he er auer mer, it gad eme in de hant, he ne moghe er gheweren hebben.",
-        "provenienz": "quelle"
+        "text": "But de muntere enen ualschen penningh ut, so dat he dar mede copen wille, it gad eme in den hals. Swe sin recht uorwrocht heuet mit düue eder mit roue, vint men under eme uerdenhaluen penninch, it gad eme in de hant, he ne moghe er gheweren hebben. Swe an sinen rechte vulcomen is, vint men bi eme enen schillinch ualscher penninghe, de penninghe heuet he uorlorn unde nicht mer. Heuet he er auer mer, it gad eme in de hant, he ne moghe er gheweren hebben.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "penningh^)",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "penningh",
+          "beleg_druck": "Druckbild Lübben S. 48"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hals*",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hals.",
+          "beleg_druck": "Druckbild Lübben S. 48"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "penningh",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 48",
+          "hinweis": "fehlt Hs. (Fn. 3)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
-        "text": "Gibt der Münzmeister einen falschen Pfennig aus, um damit zu kaufen, so geht es ihm an den Hals. Wer sein Recht durch Diebstahl oder Raub verwirkt hat und bei dem man fünfzehn falsche Pfennige findet, dem geht es an die Hand, es sei denn, er hat dafür einen Gewährsmann. Wer an seinem Recht vollkommen ist und bei dem man einen Schilling falscher Pfennige findet, der hat die Pfennige verloren und nichts weiter. Hat er aber mehr davon, so geht es ihm an die Hand, es sei denn, er hat dafür einen Gewährsmann.",
-        "provenienz": "ki-entwurf"
+        "text": "Gibt der Münzmeister einen falschen Pfennig aus, um damit zu kaufen, so geht es ihm an den Hals. Wer sein Recht durch Diebstahl oder Raub verwirkt hat und bei dem man dreieinhalb falsche Pfennige findet, dem geht es an die Hand, es sei denn, er hat dafür einen Gewährsmann. Wer an seinem Recht vollkommen ist und bei dem man einen Schilling falscher Pfennige findet, der hat die Pfennige verloren und nichts weiter. Hat er aber mehr davon, so geht es ihm an die Hand, es sei denn, er hat dafür einen Gewährsmann.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "„uerdenhaluen penninch“ = dreieinhalb Pfennige (viertehalb); frühere Übertragung „fünfzehn“ berichtigt."
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-26-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Gibt der Münzmeister einen falschen Pfennig aus, um damit zu kaufen, so geht es ihm an den Hals.",
+          "adressat": "rolle:muenzmeister",
+          "modalitaet": "wird",
+          "handlung": "für das Ausgeben falscher Pfennige am Hals gestraft",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "But de muntere enen ualschen penningh ut, so dat he dar mede copen wille, it gad eme in den hals.",
+          "beleg": "lr-ii-26 § 2",
+          "begriffe": [
+            "begriff:muenze",
+            "begriff:strafe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-26-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wer sein Recht durch Diebstahl oder Raub verwirkt hat und bei dem man dreieinhalb falsche Pfennige findet, dem geht es an die Hand, es sei denn, er hat dafür einen Gewährsmann.",
+          "adressat": "rolle:rechtloser",
+          "modalitaet": "wird",
+          "handlung": "für dreieinhalb falsche Pfennige die Hand verlieren",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn er einen Gewährsmann hat",
+          "wortlaut": "Swe sin recht uorwrocht heuet mit düue eder mit roue, vint men under eme uerdenhaluen penninch, it gad eme in de hant, he ne moghe er gheweren hebben.",
+          "beleg": "lr-ii-26 § 2",
+          "begriffe": [
+            "begriff:muenze",
+            "begriff:strafe",
+            "begriff:rechtlosigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-26-s2-r3",
+          "typ": "Rechtssatz",
+          "satz": "Wer an seinem Recht vollkommen ist und bei dem man einen Schilling falscher Pfennige findet, der hat die Pfennige verloren und nichts weiter. Hat er aber mehr davon, so geht es ihm an die Hand, es sei denn, er hat dafür einen Gewährsmann.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "für einen Schilling falscher Pfennige diese verlieren, für mehr die Hand",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn er einen Gewährsmann hat",
+          "wortlaut": "Swe an sinen rechte vulcomen is, vint men bi eme enen schillinch ualscher penninghe, de penninghe heuet he uorlorn unde nicht mer. Heuet he er auer mer, it gad eme in de hant, he ne moghe er gheweren hebben.",
+          "beleg": "lr-ii-26 § 2",
+          "begriffe": [
+            "begriff:muenze",
+            "begriff:strafe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-26-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. II 26 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "48",
         "zeile": 32,
@@ -122,22 +280,106 @@
       },
       "text_ocr": "VII* Valschet de muntere sine penninghe unde ne halt he se nicht na eren rechte, de wile ne mach he nemene ualsches tyen, dar ghene wandel umme don dorue. Penninghe sal de muntere haldin pwefreh unde even swar nnde ghelike wit maken.",
       "text_original": {
-        "text": "VII* Valschet de muntere sine penninghe unde ne halt he se nicht na eren rechte, de wile ne mach he nemene ualsches tyen, dar ghene wandel umme don dorue. Penninghe sal de muntere haldin pwefreh unde even swar nnde ghelike wit maken.",
-        "provenienz": "quelle"
+        "text": "Valschet de muntere sine penninghe unde ne halt he se nicht na eren rechte, de wile ne mach he nemene ualsches tyen, dar ghene wandel umme don dorue. Penninghe sal de muntere halden pundich unde even swar unde ghelike wit maken.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "VII* Valschet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Valschet",
+          "beleg_druck": "Druckbild Lübben S. 48"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "haldin",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "halden",
+          "beleg_druck": "Druckbild Lübben S. 48"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "pwefreh",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "pundich",
+          "beleg_druck": "Druckbild Lübben S. 48"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nnde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 48"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "VII*",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 48",
+          "hinweis": "„halden pundich“: „en pund“ kursiv (Besserung Lübbens); Fn. 4: Hs. haldich"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Fälscht der Münzmeister seine Pfennige und hält sie nicht nach ihrem Recht, so kann er solange niemanden der Fälschung bezichtigen, der dafür Wandel leisten müsste. Pfennige soll der Münzmeister von gleichem Gewicht, gleich schwer und gleich weiß machen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-26-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Pfennige soll der Münzmeister von gleichem Gewicht, gleich schwer und gleich weiß machen.",
+          "adressat": "rolle:muenzmeister",
+          "modalitaet": "muss",
+          "handlung": "Pfennige gleich schwer und gleich weiß halten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Penninghe sal de muntere halden pundich unde even swar unde ghelike wit maken.",
+          "beleg": "lr-ii-26 § 3",
+          "begriffe": [
+            "begriff:muenze"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-26-s3-r2",
+          "typ": "Rechtssatz",
+          "satz": "Fälscht der Münzmeister seine Pfennige und hält sie nicht nach ihrem Recht, so kann er solange niemanden der Fälschung bezichtigen, der dafür Wandel leisten müsste.",
+          "adressat": "rolle:muenzmeister",
+          "modalitaet": "darf_nicht",
+          "handlung": "andere der Fälschung bezichtigen, solange er selbst fälscht",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Valschet de muntere sine penninghe unde ne halt he se nicht na eren rechte, de wile ne mach he nemene ualsches tyen, dar ghene wandel umme don dorue.",
+          "beleg": "lr-ii-26 § 3",
+          "begriffe": [
+            "begriff:muenze"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-26-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Ldr. II 26 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "49",
         "zeile": 1,
@@ -156,14 +398,53 @@
       "text_ocr": "Niman ne mot market noch munte hebben ane des richters willen, in des richte it leghet. Oc sal de coningh dor recht sinen hantschen dar senden to wisende, dat it sin wille si.",
       "text_original": {
         "text": "Niman ne mot market noch munte hebben ane des richters willen, in des richte it leghet. Oc sal de coningh dor recht sinen hantschen dar senden to wisende, dat it sin wille si.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Niemand darf Markt oder Münze haben ohne den Willen des Richters, in dessen Gericht es liegt. Auch soll der König von Rechts wegen seinen Handschuh dorthin senden, um zu zeigen, dass es sein Wille ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-26-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Niemand darf Markt oder Münze haben ohne den Willen des Richters, in dessen Gericht es liegt.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "Markt oder Münze ohne Willen des Richters haben",
+          "objekt": null,
+          "objekt_rolle": "rolle:richter",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Niman ne mot market noch munte hebben ane des richters willen, in des richte it leghet.",
+          "beleg": "lr-ii-26 § 4",
+          "begriffe": [
+            "begriff:markt",
+            "begriff:muenze"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-26-s4-r2",
+          "typ": "Rechtssatz",
+          "satz": "Auch soll der König von Rechts wegen seinen Handschuh dorthin senden, um zu zeigen, dass es sein Wille ist.",
+          "adressat": "rolle:koenig",
+          "modalitaet": "muss",
+          "handlung": "zum Zeichen seines Willens seinen Handschuh zum Markt senden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Oc sal de coningh dor recht sinen hantschen dar senden to wisende, dat it sin wille si.",
+          "beleg": "lr-ii-26 § 4",
+          "begriffe": [
+            "begriff:markt"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-26-s5",
@@ -189,14 +470,34 @@
       "text_ocr": "Nin man ne mot oc penninghe slan andren penninghen lik, se ne hebben sunderlik sched.",
       "text_original": {
         "text": "Nin man ne mot oc penninghe slan andren penninghen lik, se ne hebben sunderlik sched.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Niemand darf Pfennige schlagen, die anderen Pfennigen gleichen, wenn sie sich nicht besonders unterscheiden.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-26-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Niemand darf Pfennige schlagen, die anderen Pfennigen gleichen, wenn sie sich nicht besonders unterscheiden.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "Pfennige schlagen, die anderen gleichen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn sie sich besonders unterscheiden",
+          "wortlaut": "Nin man ne mot oc penninghe slan andren penninghen lik, se ne hebben sunderlik sched.",
+          "beleg": "lr-ii-26 § 5",
+          "begriffe": [
+            "begriff:muenze"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-26-s6",
@@ -221,15 +522,70 @@
       },
       "text_ocr": "Swenne men de penninghe uorbut, uerteynackt dar na mot men wol mit den penninghen gelden tmde pant losen. We dar mede coft ouer rechte tid, de muntere mot se wol tobreken, he sal se auer eme weder gheuen.",
       "text_original": {
-        "text": "Swenne men de penninghe uorbut, uerteynackt dar na mot men wol mit den penninghen gelden tmde pant losen. We dar mede coft ouer rechte tid, de muntere mot se wol tobreken, he sal se auer eme weder gheuen.",
-        "provenienz": "quelle"
+        "text": "Swenne men de penninghe uorbut, uerteynacht dar na mot men wol mit den penninghen gelden unde pant losen. We dar mede coft ouer rechte tid, de muntere mot se wol tobreken, he sal se auer eme weder gheuen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uerteynackt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uerteynacht",
+          "beleg_druck": "Druckbild Lübben S. 49"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tmde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 49"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wenn man die Pfennige verruft, darf man noch vierzehn Nächte danach mit diesen Pfennigen zahlen und Pfänder lösen. Wer nach dieser Frist damit kauft, dem darf der Münzmeister sie zerbrechen, muss sie ihm aber zurückgeben.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-26-s6-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wenn man die Pfennige verruft, darf man noch vierzehn Nächte danach mit diesen Pfennigen zahlen und Pfänder lösen.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "noch vierzehn Nächte mit verrufenen Pfennigen zahlen und Pfänder lösen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swenne men de penninghe uorbut, uerteynacht dar na mot men wol mit den penninghen gelden unde pant losen.",
+          "beleg": "lr-ii-26 § 6",
+          "begriffe": [
+            "begriff:muenze"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-26-s6-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wer nach dieser Frist damit kauft, dem darf der Münzmeister sie zerbrechen, muss sie ihm aber zurückgeben.",
+          "adressat": "rolle:muenzmeister",
+          "modalitaet": "darf",
+          "handlung": "danach gebrauchte Pfennige zerbrechen, muss sie aber zurückgeben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "We dar mede coft ouer rechte tid, de muntere mot se wol tobreken, he sal se auer eme weder gheuen.",
+          "beleg": "lr-ii-26 § 6",
+          "begriffe": [
+            "begriff:muenze"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

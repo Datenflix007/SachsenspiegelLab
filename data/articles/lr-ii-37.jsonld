@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-37",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 37,
   "zitierform": "Ldr. II 37",
@@ -17,21 +17,41 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:fund",
+      "begriff:diebstahl",
+      "begriff:raub",
+      "begriff:zeugenbeweis"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:person",
+      "rolle:richter",
+      "rolle:geschaedigter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-29",
+      "art": "inhaltlich",
+      "grund": "Angeschwemmte Habe",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-37-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 37 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": null,
       "handschrift": {
         "seiten": [
@@ -42,15 +62,120 @@
       },
       "text_ocr": "Swat de man uint eder denen eder roueren afiaghet, dat sal he up beden uor sinen buren unde to der kerken-, cumpt ghene binnen ses weken, den dat hört, he sal sie dar to ten sulf derde unde gelde*) de cost, de ghene dar mede hat heuet, oft it pert eder ue is*",
       "text_original": {
-        "text": "Swat de man uint eder denen eder roueren afiaghet, dat sal he up beden uor sinen buren unde to der kerken-, cumpt ghene binnen ses weken, den dat hört, he sal sie dar to ten sulf derde unde gelde*) de cost, de ghene dar mede hat heuet, oft it pert eder ue is*",
-        "provenienz": "quelle"
+        "text": "Swat de man uint eder deuen eder roueren afiaghet, dat sal he up beden uor sinen buren unde to der kerken; cumpt ghene binnen ses weken, den dat hort, he sal sic dar to ten sulf derde unde gelde de cost, de ghene dar mede hat heuet, oft it pert eder ue is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "denen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deuen",
+          "beleg_druck": "Druckbild Lübben S. 52"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "kerken-,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "kerken;",
+          "beleg_druck": "Druckbild Lübben S. 52"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hört,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hort,",
+          "beleg_druck": "Druckbild Lübben S. 52"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 52"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gelde*)",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gelde",
+          "beleg_druck": "Druckbild Lübben S. 52"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "is*",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "is.",
+          "beleg_druck": "Druckbild Lübben S. 52"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gelde",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 52",
+          "hinweis": "„gelde de cost“: „gelde“ kursiv, fehlt Hs. (Fn. 4). Im Druck beginnt § 2 erst bei „Is auer ghene“."
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Was jemand findet oder Dieben oder Räubern abjagt, das soll er vor seinen Nachbarn und in der Kirche aufbieten. Kommt binnen sechs Wochen der, dem es gehört, so soll er sein Recht daran selbdritt nachweisen und die Kosten ersetzen, die jener damit hatte, wenn es ein Pferd oder Vieh ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-37-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Was jemand findet oder Dieben oder Räubern abjagt, das soll er vor seinen Nachbarn und in der Kirche aufbieten.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "Gefundenes oder Dieben Abgejagtes vor Nachbarn und in der Kirche aufbieten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swat de man uint eder deuen eder roueren afiaghet, dat sal he up beden uor sinen buren unde to der kerken;",
+          "beleg": "lr-ii-37 § 1",
+          "begriffe": [
+            "begriff:fund"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-37-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Kommt binnen sechs Wochen der, dem es gehört, so soll er sein Recht daran selbdritt nachweisen und die Kosten ersetzen, die jener damit hatte, wenn es ein Pferd oder Vieh ist.",
+          "adressat": "rolle:geschaedigter",
+          "modalitaet": "muss",
+          "handlung": "sich binnen sechs Wochen selbdritt zu dem Gut ziehen und Kosten ersetzen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "cumpt ghene binnen ses weken, den dat hort, he sal sic dar to ten sulf derde unde gelde de cost, de ghene dar mede hat heuet, oft it pert eder ue is.",
+          "beleg": "lr-ii-37 § 1",
+          "begriffe": [
+            "begriff:fund",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-37-s2",
@@ -67,15 +192,52 @@
       },
       "text_ocr": "Is auer ghene uan enen andren richte, des dat god is, so behalt hes den derden del, det den deuen eder den roueren afgheiaghet heuet",
       "text_original": {
-        "text": "Is auer ghene uan enen andren richte, des dat god is, so behalt hes den derden del, det den deuen eder den roueren afgheiaghet heuet",
-        "provenienz": "quelle"
+        "text": "Is auer ghene uan enen andren richte, des dat göd is, so behalt hes den derden del, det den deuen eder den roueren afgheiaghet heuet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "god",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göd",
+          "beleg_druck": "Druckbild Lübben S. 52"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "heuet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "heuet.",
+          "beleg_druck": "Druckbild Lübben S. 52"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Ist aber derjenige, dem das Gut gehört, aus einem anderen Gerichtsbezirk, so behält der den dritten Teil, der es den Dieben oder Räubern abgejagt hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-37-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Ist aber derjenige, dem das Gut gehört, aus einem anderen Gerichtsbezirk, so behält der den dritten Teil, der es den Dieben oder Räubern abgejagt hat.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "ein Drittel des Abgejagten behalten, wenn der Eigentümer aus anderem Gericht ist",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Is auer ghene uan enen andren richte, des dat göd is, so behalt hes den derden del, det den deuen eder den roueren afgheiaghet heuet.",
+          "beleg": "lr-ii-37 § 2",
+          "begriffe": [
+            "begriff:fund"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-37-s3",
@@ -92,15 +254,53 @@
       },
       "text_ocr": "Ne cumpt auer niman na binnen ses weken, de sie dar to te, so nimpt de richtere twe del unde ghene behalt den derden del.",
       "text_original": {
-        "text": "Ne cumpt auer niman na binnen ses weken, de sie dar to te, so nimpt de richtere twe del unde ghene behalt den derden del.",
-        "provenienz": "quelle"
+        "text": "Ne cumpt auer niman na binnen ses weken, de sic dar to te, so nimpt de richtere twe del unde ghene behalt den derden del.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 52"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "niman na",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 52",
+          "hinweis": "Fn. 5: „na“ zu streichen?"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Kommt aber binnen sechs Wochen niemand, der sein Recht daran nachweist, so nimmt der Richter zwei Teile, und jener behält den dritten Teil.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-37-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Kommt aber binnen sechs Wochen niemand, der sein Recht daran nachweist, so nimmt der Richter zwei Teile, und jener behält den dritten Teil.",
+          "adressat": "rolle:richter",
+          "modalitaet": "darf",
+          "handlung": "nach sechs Wochen zwei Teile des Fundes nehmen, der Finder den dritten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ne cumpt auer niman na binnen ses weken, de sic dar to te, so nimpt de richtere twe del unde ghene behalt den derden del.",
+          "beleg": "lr-ii-37 § 3",
+          "begriffe": [
+            "begriff:fund"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }
