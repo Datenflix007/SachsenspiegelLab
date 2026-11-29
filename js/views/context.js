@@ -23,13 +23,16 @@ function heerschild(data) {
   return html`<section class="diagram" id="heerschild" aria-labelledby="dA">
     <div class="diagram__head"><h2 id="dA">A · Lehnrecht / Heerschilde</h2><span class="flag flag--heuristic">schematisch</span></div>
     <p class="diagram__sub">Rang im Lehensverband – nicht Bevölkerungspyramide</p>
+    <p class="ladder__explanation">Von oben nach unten werden die Lehnsbeziehungen nachgeordnet. Die Einrückung veranschaulicht schematisch, dass der Spielraum zum Weiterverleihen mit jeder Stufe enger wird; sie steht nicht für eine genaue Menge an Land oder Lehen.</p>
     <div class="ladder" role="list">
       ${steps.map(
-        ([t, n], i) => html`<div class="ladder__step${i === steps.length - 1 ? " is-last is-open" : ""}" role="listitem">${i + 1} ${t}</div><div class="ladder__note">${n}</div>`
+        ([t, n], i) => html`<div class="ladder__row" style="--level:${i}" role="listitem">
+          <div class="ladder__step${i === steps.length - 1 ? " is-last is-open" : ""}"><span class="ladder__number">${i + 1}</span><span>${t}</span></div>
+          <p class="ladder__note">${n}</p>
+        </div>`
       )}
       <div class="ladder__foot">Lehen / Treue / Dienste: Herr-Mann-Beziehung</div>
     </div>
-    <p class="meta-source">Pfeile: lehnrechtliche Rangfolge (schematisch).</p>
     <figure style="margin:18px 0 0">
       <a href="#page/16" aria-label="Seite 16 (Bl. 4v) mit den sieben Heerschilden im Viewer öffnen">
         <img src="${shields.imageServiceUrl}/pct:5,63,68,30/900,/0/default.jpg" alt="Die sieben Heerschilde im Bildstreifen der Dresdner Bilderhandschrift, Bl. 4v: Adler, Bischof, Löwe; Andreaskreuz, Löwe mit Schrägbalken, rot-silberner Schild, leerer Schild" loading="lazy" style="border-radius:12px;border:1px solid var(--line);max-width:640px;width:100%" />
@@ -233,11 +236,14 @@ export function renderContext(ctx, anchor) {
   const { data } = ctx;
   const nav = [["heerschild", "A · Heerschilde"], ["grenzen", "Grenzen"], ["landrecht", "B · Landrecht"], ["freiheit", "Tabelle LR I 2"], ["heck", "Heck"], ["gesamtmodell", "Gesamtmodell"], ["netz", "Netzdiagramm"]];
   const view = html`<div class="page">
-    <div class="section-head" style="margin-top:0">
-      <h2>Kontext: Schaubilder</h2>
-      <p>Nach den Tafelbildern, als HTML/SVG nachgebaut. Kennzeichnungen beachten.</p>
-    </div>
-    <nav class="art-tools" aria-label="Schaubilder">${nav.map(([id, l]) => html`<a class="chip chip--link" href="#context/${id}">${l}</a>`)}</nav>
+    <header class="context-intro">
+      <span class="eyebrow">Einordnung und Lesehilfe</span>
+      <h1>Kontext: Rechtsordnungen und soziale Stellung</h1>
+      <p class="context-intro__lead">Die Schaubilder zeigen verschiedene rechtliche Blickwinkel – keine einzige Rangliste, die alle Menschen des Mittelalters einordnet.</p>
+      <p>Am Anfang steht die Heerschildordnung: Sie beschreibt Rang und Bindungen im Lehensverband. Danach geht es um die landrechtliche Freiheit und die zugehörigen Gerichte. Hecks Deutungsmodell ist eine spätere Forschungsperspektive, nicht Eikes eigener Wortlaut. Das Gesamtmodell und das Netzdiagramm führen diese Aspekte zusammen, ohne sie gleichzusetzen. Eine Person kann mehreren Ordnungen zugleich angehören.</p>
+      <p class="context-intro__note">Die Kennzeichnungen unterscheiden schematische Darstellungen, Rekonstruktionen aus dem Text und Forschungsdeutungen. So bleibt sichtbar, was im Sachsenspiegel steht – und was eine erklärende Einordnung ist.</p>
+    </header>
+    <nav class="art-tools" aria-label="Zu den Schaubildern">${nav.map(([id, l]) => html`<a class="chip chip--link" href="#context/${id}">${l}</a>`)}</nav>
     <div class="diagram-list">
       ${heerschild(data)}${grenzen(data)}${landrecht(data)}${freiheitTabelle(data)}${heck(data)}${gesamt(data)}${radar(data)}
     </div>

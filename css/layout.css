@@ -185,7 +185,7 @@ main { outline: none; }
 .viewer-side { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
 
 /* ---------- Kontext ---------- */
-.diagram-list { display: grid; gap: 26px; }
+.diagram-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 26px; }
 
 /* ---------- Fußzeile ---------- */
 .app-footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .84rem; }
