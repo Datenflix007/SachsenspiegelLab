@@ -6,7 +6,7 @@
   "embedding": "Xenova/multilingual-e5-small",
   "fragen": 114,
   "retrieval": {
-    "recallMittel": 0.891,
+    "recallMittel": 0.893,
     "ersterTrefferAufRang1": 89,
     "ohneTreffer": [
       "cq-25",
@@ -31,7 +31,7 @@ Erwartet: lr-i-23, lr-i-45 · Treffer: 1
 ## cq-02: Wer ist Vormund einer Ehefrau?
 
 Erkannte Konzepte: rolle:ehefrau, rolle:vormund  
-Belege: Ldr. I 45 § 1 · Ldr. I 23 § 2 · Ldr. I 42 § 2 · Ldr. I 41 § 1 · Ldr. III 45 § 3 · Ldr. I 47 § 1 · Begriff: Ehefrau (begriff) · Begriff: Vormund (begriff) · Begriff: Ehemann (begriff)  
+Belege: Ldr. I 45 § 1 · Ldr. III 45 § 3 · Ldr. I 23 § 2 · Ldr. I 42 § 2 · Ldr. I 41 § 1 · Ldr. I 47 § 1 · Begriff: Ehefrau (begriff) · Begriff: Vormund (begriff) · Begriff: Ehemann (begriff)  
 Erwartet: lr-i-42, lr-i-45, lr-iii-45 · Treffer: 1
 
 ## cq-03: Was darf eine Ehefrau ohne Zustimmung ihres Mannes nicht tun?
@@ -61,13 +61,13 @@ Erwartet: lr-i-41 · Treffer: 1
 ## cq-07: Was geschieht mit einem Vormund, der nach dreimaliger Ladung nicht vor Gericht erscheint?
 
 Erkannte Konzepte: rolle:vormund, begriff:ladung  
-Belege: Ldr. I 41 § 1 · Ldr. I 63 § 5 · Ldr. I 67 § 2 · Ldr. III 25 § 3 · Ldr. II 9 § 1 · Ldr. II 67 § 1 · Ldr. I 44 § 1 (querverweis von Ldr. I 41) · Ldr. I 45 § 2 (querverweis von Ldr. I 41) · Begriff: Vormund (begriff) · Begriff: Ladung vor Gericht (begriff) · Begriff: Jungfrau (Maget) (begriff) · Begriff: Klage (begriff)  
+Belege: Ldr. I 41 § 1 · Ldr. I 63 § 5 · Ldr. I 67 § 2 · Ldr. II 9 § 1 · Ldr. II 67 § 1 · Ldr. I 65 § 1 · Ldr. I 44 § 1 (querverweis von Ldr. I 41) · Ldr. I 45 § 2 (querverweis von Ldr. I 41) · Begriff: Vormund (begriff) · Begriff: Ladung vor Gericht (begriff) · Begriff: Jungfrau (Maget) (begriff) · Begriff: Klage (begriff)  
 Erwartet: lr-i-41 · Treffer: 1
 
 ## cq-08: Wann wird der Richter selbst Vormund einer Frau?
 
 Erkannte Konzepte: rolle:frau, rolle:vormund, rolle:richter  
-Belege: Ldr. I 41 § 1 · Ldr. I 43 § 1 · Ldr. I 47 § 2 · Ldr. I 44 § 1 · Ldr. I 47 § 1 · Ldr. I 23 § 2 · Begriff: Frau (begriff) · Begriff: Vormund (begriff) · Begriff: Richter (begriff) · Begriff: Jungfrau (Maget) (begriff) · Begriff: Klage (begriff) · Begriff: Eigen (begriff) · Begriff: Lehen (begriff)  
+Belege: Ldr. I 41 § 1 · Ldr. I 43 § 1 · Ldr. I 44 § 1 · Ldr. I 47 § 2 · Ldr. I 47 § 1 · Ldr. I 23 § 2 · Begriff: Frau (begriff) · Begriff: Vormund (begriff) · Begriff: Richter (begriff) · Begriff: Jungfrau (Maget) (begriff) · Begriff: Klage (begriff) · Begriff: Eigen (begriff) · Begriff: Lehen (begriff)  
 Erwartet: lr-i-41 · Treffer: 1
 
 ## cq-09: Wann darf oder muss der Richter einer Frau einen Vormund geben?
@@ -103,25 +103,25 @@ Erwartet: lr-i-47 · Treffer: 1
 ## cq-14: Wer muss für eine Frau die Gewähr geloben und leisten?
 
 Erkannte Konzepte: rolle:frau, begriff:gewaehrschaft  
-Belege: Ldr. I 47 § 1 · Ldr. I 47 § 2 · Ldr. II 15 § 1 · Ldr. II 15 § 2 · Lnr. 75 § 3 · Lnr. 33 § 2 · Ldr. I 43 § 1 (querverweis von Ldr. I 47) · Begriff: Frau (begriff) · Begriff: Gewähr (Gewährschaft) (begriff) · Begriff: Eid (begriff) · Begriff: Vormund (begriff) · Begriff: Rechter (natürlicher) Vormund (begriff) · Begriff: Vom Gericht bestellter Vormund (begriff)  
+Belege: Ldr. I 47 § 1 · Ldr. I 47 § 2 · Ldr. II 15 § 1 · Lnr. 75 § 3 · Ldr. II 15 § 2 · Ldr. III 85 § 1 · Ldr. I 43 § 1 (querverweis von Ldr. I 47) · Begriff: Frau (begriff) · Begriff: Gewähr (Gewährschaft) (begriff) · Begriff: Eid (begriff) · Begriff: Vormund (begriff) · Begriff: Rechter (natürlicher) Vormund (begriff)  
 Erwartet: lr-i-47 · Treffer: 1
 
 ## cq-15: Ab welchem Alter ist ein Mann mündig?
 
 Erkannte Konzepte: rolle:mann, begriff:muendigkeit  
-Belege: Ldr. I 42 § 1 · Ldr. II 65 § 1 · Lnr. 26 § 3 · Lnr. 29 § 5 · Lnr. 26 § 1 · Lnr. 29 § 2 · Begriff: Mann (begriff) · Begriff: Mündigkeit (zu seinen Tagen kommen) (begriff) · Begriff: Vormundschaft (begriff)  
+Belege: Ldr. I 42 § 1 · Ldr. II 65 § 1 · Lnr. 26 § 3 · Wissen: Mittelalterliche Gesellschaft und Ständepyramide (wissen) · Wissen: Mündigkeit: Jahre und Tage (wissen) · Lnr. 26 § 1 · Begriff: Mann (begriff) · Begriff: Mündigkeit (zu seinen Tagen kommen) (begriff) · Begriff: Vormundschaft (begriff) · Begriff: Klage (begriff) · Begriff: Buße und Wergeld (begriff) · Begriff: Kind / Minderjähriger (begriff) · Begriff: Leibes- und Lebensstrafe (begriff)  
 Erwartet: lr-i-42 · Treffer: 1
 
 ## cq-16: Verliert ein alter Mann Buße oder Wergeld, wenn er einen Vormund nimmt?
 
 Erkannte Konzepte: rolle:mann, rolle:vormund, begriff:muendigkeit, begriff:busse-wergeld  
-Belege: Ldr. I 42 § 1 · Ldr. II 65 § 1 · Ldr. I 23 § 2 · Ldr. I 42 § 2 · Ldr. III 2 § 1 · Ldr. II 16 § 5 · Begriff: Mann (begriff) · Begriff: Vormund (begriff) · Begriff: Mündigkeit (zu seinen Tagen kommen) (begriff)  
+Belege: Ldr. I 42 § 1 · Ldr. II 65 § 1 · Ldr. I 23 § 2 · Ldr. I 42 § 2 · Ldr. II 20 § 3 · Ldr. II 16 § 5 · Begriff: Mann (begriff) · Begriff: Vormund (begriff) · Begriff: Mündigkeit (zu seinen Tagen kommen) (begriff) · Begriff: Buße und Wergeld (begriff)  
 Erwartet: lr-i-42 · Treffer: 1
 
 ## cq-17: Woran erkennt man, ob jemand mündig ist, wenn sein Alter unbekannt ist?
 
 Erkannte Konzepte: begriff:muendigkeit  
-Belege: Ldr. I 42 § 1 · Lnr. 26 § 3 · Lnr. 26 § 1 · Ldr. I 23 § 1 · Lnr. 26 § 2 · Ldr. I 25 § 2 · Begriff: Mündigkeit (zu seinen Tagen kommen) (begriff) · Begriff: Mann (begriff) · Begriff: Vormundschaft (begriff) · Begriff: Klage (begriff)  
+Belege: Ldr. I 42 § 1 · Lnr. 26 § 3 · Ldr. I 23 § 1 · Lnr. 26 § 1 · Wissen: Mündigkeit: Jahre und Tage (wissen) · Lnr. 26 § 2 · Begriff: Mündigkeit (zu seinen Tagen kommen) (begriff) · Begriff: Mann (begriff) · Begriff: Vormundschaft (begriff) · Begriff: Klage (begriff) · Begriff: Buße und Wergeld (begriff)  
 Erwartet: lr-i-42 · Treffer: 1
 
 ## cq-18: Wer hat die Gewere am Gut der Ehefrau?
@@ -133,13 +133,13 @@ Erwartet: lr-i-31 · Treffer: 1
 ## cq-19: Was vererbt eine Frau, die vor ihrem Mann stirbt?
 
 Erkannte Konzepte: rolle:mann, rolle:frau, rolle:ehemann, rolle:ehefrau  
-Belege: Ldr. I 31 § 1 · Ldr. III 38 § 3 · Ldr. I 27 § 1 · Ldr. I 11 § 1 · Ldr. I 20 § 7 · Ldr. I 31 § 2 · Ldr. I 45 § 1 (querverweis von Ldr. I 31) · Ldr. I 44 § 1 (querverweis von Ldr. I 31) · Begriff: Mann (begriff) · Begriff: Frau (begriff) · Begriff: Ehemann (begriff) · Begriff: Ehefrau (begriff)  
+Belege: Ldr. I 31 § 1 · Ldr. III 38 § 3 · Ldr. I 27 § 1 · Ldr. I 11 § 1 · Ldr. I 20 § 7 · Ldr. II 21 § 3 · Ldr. I 45 § 1 (querverweis von Ldr. I 31) · Ldr. I 44 § 1 (querverweis von Ldr. I 31) · Begriff: Mann (begriff) · Begriff: Frau (begriff) · Begriff: Ehemann (begriff) · Begriff: Ehefrau (begriff)  
 Erwartet: lr-i-20, lr-i-31 · Treffer: 1
 
 ## cq-20: In welches Recht fällt eine Witwe nach dem Tod ihres Mannes zurück?
 
 Erkannte Konzepte: rolle:mann, rolle:witwe  
-Belege: Ldr. III 76 § 3 · Ldr. I 45 § 1 · Ldr. I 20 § 3 · Ldr. I 20 § 2 · Ldr. I 20 § 7 · Lnr. 26 § 10 · Ldr. I 20 § 4 (querverweis von Ldr. III 76) · Begriff: Mann (begriff) · Begriff: Witwe (begriff) · Begriff: Ehemann (begriff) · Begriff: Ackerbau auf fremdem Land (begriff)  
+Belege: Ldr. III 76 § 3 · Ldr. I 45 § 1 · Ldr. I 20 § 3 · Ldr. I 20 § 2 · Ldr. I 20 § 7 · Ldr. I 27 § 1 · Ldr. I 20 § 4 (querverweis von Ldr. III 76) · Ldr. II 58 § 1 (querverweis von Ldr. III 76) · Begriff: Mann (begriff) · Begriff: Witwe (begriff) · Begriff: Ehemann (begriff) · Begriff: Ackerbau auf fremdem Land (begriff) · Begriff: Verdientes Gut (begriff)  
 Erwartet: lr-i-45 · Treffer: 1
 
 ## cq-21: Welche Gerichte müssen die Pfleghaften besuchen?
@@ -157,19 +157,19 @@ Erwartet: lr-i-2 · Treffer: 1
 ## cq-23: Wer hat den ersten Heerschild?
 
 Erkannte Konzepte: begriff:heerschild  
-Belege: Lnr. 1 § 1 · Ldr. I 3 § 2 · Lnr. 54 § 2 · Lnr. 2 § 5 · Lnr. 69 § 1 · Lnr. 2 § 6 · Ldr. I 3 § 1 (querverweis von Lnr. 1) · Begriff: Heerschild (begriff) · Begriff: König (begriff) · Begriff: Laienfürst (begriff) · Begriff: Geistliche (Bischöfe, Äbte, Äbtissinnen) (begriff) · Begriff: Freier Herr (begriff) · Begriff: Schöffenbarfreier (begriff) · Begriff: Lehnsmann (Mann) (begriff)  
+Belege: Lnr. 1 § 1 · Ldr. I 3 § 2 · Lnr. 2 § 5 · Lnr. 54 § 2 · Lnr. 69 § 1 · Lnr. 2 § 6 · Ldr. I 3 § 1 (querverweis von Lnr. 1) · Begriff: Heerschild (begriff) · Begriff: König (begriff) · Begriff: Laienfürst (begriff) · Begriff: Geistliche (Bischöfe, Äbte, Äbtissinnen) (begriff) · Begriff: Freier Herr (begriff) · Begriff: Schöffenbarfreier (begriff) · Begriff: Lehnsfähigkeit (begriff)  
 Erwartet: lehnrecht-1, lehnrecht-69, lr-i-3 · Treffer: 1
 
 ## cq-24: Wem hat Gott das weltliche Schwert gegeben?
 
 Erkannte Konzepte: begriff:waffen  
-Belege: Ldr. I 1 § 1 · Ldr. III 63 § 1 · Ldr. III 44 § 1 · Lnr. 69 § 12 · Lnr. 67 § 1 · Ldr. III 87 § 1 · Begriff: Waffen (begriff) · Begriff: Papst (begriff) · Begriff: Zwei-Schwerter-Lehre (begriff) · Begriff: Kaiser (begriff)  
+Belege: Ldr. I 1 § 1 · Ldr. III 63 § 1 · Wissen: Zwei Schwerter (wissen) · Ldr. III 44 § 1 · Lnr. 69 § 12 · Lnr. 67 § 1 · Begriff: Waffen (begriff) · Begriff: Papst (begriff) · Begriff: Zwei-Schwerter-Lehre (begriff) · Begriff: Kaiser (begriff) · Begriff: Geistliche (Bischöfe, Äbte, Äbtissinnen) (begriff)  
 Erwartet: lr-i-1, lr-iii-44 · Treffer: 1
 
 ## cq-25: Wer erbt zuerst, wenn mehrere Verwandte vorhanden sind?
 
 Erkannte Konzepte: –  
-Belege: Lnr. 49 § 2 · Ldr. III 46 § 2 · Ldr. I 22 § 5 · Ldr. III 76 § 1 · Ldr. I 9 § 2 · Ldr. II 36 § 6 · Lnr. 65 § 4 (querverweis von Lnr. 49) · Ldr. II 64 § 4 (querverweis von Ldr. III 46) · Begriff: Lehnsmann (Mann) (begriff) · Begriff: Gedinge (Anwartschaftslehen) (begriff) · Begriff: Belehnung (begriff) · Begriff: Kläger (begriff) · Begriff: Körperverletzung (begriff) · Begriff: Klage (begriff) · Begriff: Schwertmage (begriff) · Begriff: Heergewäte (begriff)  
+Belege: Lnr. 49 § 2 · Wissen: Erbrecht und Sippe (wissen) · Ldr. III 46 § 2 · Ldr. I 9 § 2 · Ldr. I 22 § 5 · Ldr. III 76 § 1 · Lnr. 65 § 4 (querverweis von Lnr. 49) · Begriff: Lehnsmann (Mann) (begriff) · Begriff: Gedinge (Anwartschaftslehen) (begriff) · Begriff: Belehnung (begriff) · Begriff: Kläger (begriff) · Begriff: Körperverletzung (begriff) · Begriff: Klage (begriff) · Begriff: Veräußerer (Verkäufer) (begriff) · Begriff: Erbe (begriff)  
 Erwartet: lr-i-3 · Treffer: 0
 
 ## cq-26: Welche Regeln gelten für Frauen (einschließlich Ehefrauen, Witwen und Jungfrauen)?
@@ -181,7 +181,7 @@ Erwartet: lehnrecht-31, lehnrecht-34, lehnrecht-56, lehnrecht-75, lr-i-11, lr-i-
 ## cq-27: Welche Artikel verweisen auf Ldr. I 45?
 
 Erkannte Konzepte: –  
-Belege: Lnr. 40 § 1 · Wissen: Aufbau: Landrecht und Lehnrecht (wissen) · Wissen: Kirchliche Kritik (wissen) · Ldr. III 15 § 4 · Lnr. 45 § 4 · Ldr. III 45 § 11 · Ldr. III 21 § 2 (querverweis von Lnr. 40) · Begriff: Bauer (begriff) · Begriff: Lehnsgewere (begriff) · Begriff: Zeugenbeweis (Gerichtszeugnis) (begriff) · Begriff: Lehnsherr (Herr) (begriff) · Begriff: Heergewäte (begriff) · Begriff: Sippe (Verwandtschaftsgrade) (begriff) · Begriff: Lehnsmann (Mann) (begriff) · Begriff: Ausziehen abgesprochenen Gutes (begriff)  
+Belege: Wissen: Kirchliche Kritik (wissen) · Lnr. 40 § 1 · Wissen: Aufbau: Landrecht und Lehnrecht (wissen) · Ldr. III 15 § 4 · Lnr. 45 § 4 · Ldr. I 25 § 4 · Ldr. III 21 § 2 (querverweis von Lnr. 40) · Begriff: Bauer (begriff) · Begriff: Lehnsgewere (begriff) · Begriff: Zeugenbeweis (Gerichtszeugnis) (begriff) · Begriff: Lehnsherr (Herr) (begriff) · Begriff: Heergewäte (begriff) · Begriff: Sippe (Verwandtschaftsgrade) (begriff) · Begriff: Lehnsmann (Mann) (begriff) · Begriff: Ausziehen abgesprochenen Gutes (begriff)  
 Erwartet: lr-i-23, lr-i-31, lr-i-41, lr-i-42 · Treffer: 0
 
 ## cq-28: Darf eine Witwe wieder heiraten?
@@ -193,25 +193,25 @@ Erwartet: (keine Aussage) · Treffer: –
 ## cq-29: Welche Strafe steht auf Diebstahl?
 
 Erkannte Konzepte: begriff:diebstahl  
-Belege: Ldr. II 13 § 1 · Ldr. II 13 § 6 · Ldr. II 13 § 2 · Ldr. II 13 § 8 · Ldr. II 13 § 3 · Ldr. II 13 § 4 · Ldr. II 14 § 1 (querverweis von Ldr. II 13) · Ldr. II 16 § 1 (querverweis von Ldr. II 13) · Begriff: Diebstahl (begriff) · Begriff: Täter (Verbrecher) (begriff) · Begriff: Leibes- und Lebensstrafe (begriff) · Begriff: Bauermeister (begriff) · Begriff: Rechtlosigkeit (begriff) · Begriff: Raub (begriff)  
+Belege: Ldr. II 13 § 1 · Ldr. II 13 § 6 · Ldr. II 13 § 3 · Ldr. II 13 § 8 · Ldr. II 13 § 2 · Ldr. III 9 § 5 · Ldr. II 14 § 1 (querverweis von Ldr. II 13) · Ldr. II 16 § 1 (querverweis von Ldr. II 13) · Begriff: Diebstahl (begriff) · Begriff: Täter (Verbrecher) (begriff) · Begriff: Leibes- und Lebensstrafe (begriff) · Begriff: Bauermeister (begriff)  
 Erwartet: lr-ii-13 · Treffer: 1
 
 ## cq-30: Was darf ein Mann seiner Frau als Morgengabe geben?
 
 Erkannte Konzepte: rolle:mann, rolle:frau, rolle:ehemann, rolle:ehefrau, begriff:morgengabe  
-Belege: Ldr. I 20 § 8 · Ldr. I 20 § 1 · Ldr. III 38 § 3 · Ldr. I 20 § 9 · Ldr. I 20 § 4 · Ldr. I 20 § 6 · Ldr. I 21 § 1 (querverweis von Ldr. I 20) · Ldr. I 22 § 4 (querverweis von Ldr. I 20) · Ldr. I 24 § 1 (querverweis von Ldr. I 20) · Begriff: Mann (begriff) · Begriff: Frau (begriff) · Begriff: Ehemann (begriff) · Begriff: Ehefrau (begriff) · Begriff: Morgengabe (begriff) · Begriff: Mann von ritterlicher Art (begriff)  
+Belege: Ldr. I 20 § 8 · Ldr. I 20 § 1 · Ldr. I 20 § 9 · Ldr. III 38 § 3 · Ldr. I 20 § 4 · Ldr. I 20 § 6 · Ldr. I 21 § 1 (querverweis von Ldr. I 20) · Ldr. I 22 § 4 (querverweis von Ldr. I 20) · Ldr. I 24 § 1 (querverweis von Ldr. I 20) · Begriff: Mann (begriff) · Begriff: Frau (begriff) · Begriff: Ehemann (begriff) · Begriff: Ehefrau (begriff) · Begriff: Morgengabe (begriff) · Begriff: Mann von ritterlicher Art (begriff)  
 Erwartet: lr-i-20 · Treffer: 1
 
 ## cq-31: Wie lange dauert der Mutterschutz?
 
 Erkannte Konzepte: –  
-Belege: Ldr. I 47 § 2 · Ldr. III 75 § 3 · Lnr. 68 § 13 · Ldr. III 63 § 3 · Ldr. I 62 § 9 · Ldr. II 12 § 7 · Ldr. I 43 § 1 (querverweis von Ldr. I 47) · Ldr. I 21 § 1 (querverweis von Ldr. III 75) · Begriff: Vom Gericht bestellter Vormund (begriff) · Begriff: Frau (begriff) · Begriff: Gewähr (Gewährschaft) (begriff) · Begriff: Vormundschaft (begriff) · Begriff: Richter (begriff) · Begriff: Lehen (begriff) · Begriff: Lehnsmann (Mann) (begriff) · Begriff: Lehnsgericht (begriff)  
+Belege: Ldr. I 47 § 2 · Ldr. III 75 § 3 · Wissen: Heerschildordnung (wissen) · Lnr. 68 § 13 · Ldr. III 63 § 3 · Ldr. I 62 § 9 · Ldr. I 43 § 1 (querverweis von Ldr. I 47) · Ldr. I 21 § 1 (querverweis von Ldr. III 75) · Begriff: Vom Gericht bestellter Vormund (begriff) · Begriff: Frau (begriff) · Begriff: Gewähr (Gewährschaft) (begriff) · Begriff: Vormundschaft (begriff) · Begriff: Richter (begriff) · Begriff: Lehen (begriff) · Begriff: Lehnsmann (Mann) (begriff) · Begriff: Lehnsgericht (begriff)  
 Erwartet: (keine Aussage) · Treffer: –
 
 ## cq-32: Was regelt der Sachsenspiegel zum Buchdruck?
 
 Erkannte Konzepte: –  
-Belege: Ldr. I 61 § 4 · Ldr. III 70 § 1 · Ldr. I 18 § 3 · Ldr. III 70 § 2 · Ldr. I 18 § 1 · Ldr. III 62 § 2 · Ldr. I 60 § 3 (querverweis von Ldr. I 61) · Ldr. I 62 § 7 (querverweis von Ldr. I 61) · Ldr. III 71 § 2 (querverweis von Ldr. III 70) · Begriff: Klage (begriff) · Begriff: Vorsprecher (begriff) · Begriff: Bürgschaft und Gelöbnis (begriff) · Begriff: Gewette (begriff) · Begriff: Buße und Wergeld (begriff)  
+Belege: Wissen: Aufbau: Landrecht und Lehnrecht (wissen) · Wissen: Dorfgemeinde (wissen) · Ldr. I 61 § 4 · Ldr. I 18 § 3 · Ldr. III 70 § 1 · Ldr. III 70 § 2 · Begriff: Klage (begriff) · Begriff: Vorsprecher (begriff) · Begriff: Bürgschaft und Gelöbnis (begriff) · Begriff: Gewette (begriff) · Begriff: Buße und Wergeld (begriff) · Begriff: Sachse (begriff) · Begriff: Urteilsschelte (begriff) · Begriff: Gerichtlicher Zweikampf (begriff)  
 Erwartet: (keine Aussage) · Treffer: –
 
 ## cq-33: Was darf ein Mann von ritterlicher Art seiner Frau als Morgengabe geben?
@@ -235,7 +235,7 @@ Erwartet: lr-i-18 · Treffer: 1
 ## cq-36: Können Schwaben von der weiblichen Seite erben?
 
 Erkannte Konzepte: rolle:erbe, begriff:erbe, rolle:schwabe  
-Belege: Ldr. I 17 § 2 · Ldr. I 27 § 1 · Ldr. I 19 § 1 · Ldr. I 29 § 1 · Ldr. I 19 § 2 · Ldr. III 53 § 1 · Ldr. I 3 § 2 (querverweis von Ldr. I 17) · Begriff: Erbe (begriff) · Begriff: Erbe (Nachlass) (begriff) · Begriff: Schwabe (begriff) · Begriff: Frau (begriff) · Begriff: Gerade (begriff) · Begriff: Sippe (Verwandtschaftsgrade) (begriff) · Begriff: Heergewäte (begriff)  
+Belege: Ldr. I 17 § 2 · Ldr. I 27 § 1 · Wissen: Sachsen, Thüringer und Schwaben (wissen) · Ldr. I 19 § 1 · Ldr. I 29 § 1 · Ldr. I 19 § 2 · Ldr. I 3 § 2 (querverweis von Ldr. I 17) · Ldr. I 5 § 2 (querverweis von Ldr. I 17) · Begriff: Erbe (begriff) · Begriff: Erbe (Nachlass) (begriff) · Begriff: Schwabe (begriff) · Begriff: Frau (begriff) · Begriff: Gerade (begriff)  
 Erwartet: lr-i-17 · Treffer: 1
 
 ## cq-37: Was muss ein Vater seinen Kindern nach dem Tod der Mutter herausgeben?
@@ -247,7 +247,7 @@ Erwartet: lr-i-11 · Treffer: 1
 ## cq-38: Muss ein Bruder den Schaden mittragen, wenn sein Bruder das gemeinsame Gut verspielt?
 
 Erkannte Konzepte: rolle:bruder, begriff:gemeinschaftsgut  
-Belege: Ldr. I 12 § 1 · Lnr. 32 § 2 · Lnr. 32 § 3 · Lnr. 8 § 1 · Ldr. III 76 § 2 · Lnr. 32 § 1 · Ldr. I 13 § 1 (querverweis von Ldr. I 12) · Begriff: Bruder (begriff) · Begriff: Gemeinsames Gut (begriff) · Begriff: Ehemann (begriff) · Begriff: Kind / Minderjähriger (begriff) · Begriff: Gesamthandslehen (begriff)  
+Belege: Ldr. I 12 § 1 · Lnr. 32 § 2 · Lnr. 32 § 3 · Lnr. 8 § 1 · Lnr. 32 § 1 · Ldr. III 76 § 2 · Ldr. I 13 § 1 (querverweis von Ldr. I 12) · Begriff: Bruder (begriff) · Begriff: Gemeinsames Gut (begriff) · Begriff: Ehemann (begriff) · Begriff: Kind / Minderjähriger (begriff) · Begriff: Gesamthandslehen (begriff)  
 Erwartet: lr-i-12 · Treffer: 1
 
 ## cq-39: Was muss die Witwe als Heergewäte herausgeben?
@@ -265,7 +265,7 @@ Erwartet: lr-i-21, lr-iii-74 · Treffer: 1
 ## cq-41: Was geschieht mit einem Nachlass, für den es keinen Erben gibt?
 
 Erkannte Konzepte: rolle:erbe, begriff:erbe  
-Belege: Ldr. I 6 § 1 · Ldr. I 6 § 4 · Ldr. I 5 § 3 · Ldr. II 58 § 1 · Ldr. I 6 § 2 · Ldr. I 3 § 3 · Begriff: Erbe (begriff) · Begriff: Erbe (Nachlass) (begriff) · Begriff: Nachlassschulden (Erbenhaftung) (begriff) · Begriff: Zeugenbeweis (Gerichtszeugnis) (begriff) · Begriff: Priester (Pfaffe) (begriff) · Begriff: Gerade (begriff) · Begriff: Eigen (begriff)  
+Belege: Ldr. I 6 § 1 · Ldr. I 6 § 4 · Ldr. II 58 § 1 · Ldr. I 5 § 3 · Ldr. I 6 § 2 · Ldr. I 3 § 3 · Begriff: Erbe (begriff) · Begriff: Erbe (Nachlass) (begriff) · Begriff: Nachlassschulden (Erbenhaftung) (begriff) · Begriff: Zeugenbeweis (Gerichtszeugnis) (begriff) · Begriff: Verdientes Gut (begriff) · Begriff: Lehen (begriff)  
 Erwartet: lr-i-28, lr-iii-56, lr-iii-80 · Treffer: 0
 
 ## cq-42: Verliert ein Mann sein Lehen, wenn er ins Kloster geht?
@@ -277,7 +277,7 @@ Erwartet: lr-i-25 · Treffer: 1
 ## cq-43: Muss der Vormund dem Erben des Kindes Rechenschaft ablegen?
 
 Erkannte Konzepte: rolle:vormund, rolle:erbe, begriff:erbe  
-Belege: Ldr. I 23 § 2 · Ldr. I 45 § 2 · Ldr. I 11 § 1 · Ldr. I 23 § 1 · Lnr. 26 § 1 · Begriff: Vormund (begriff) · Begriff: Erbe (begriff) · Begriff: Erbe (Nachlass) (begriff) · Begriff: Rechter (natürlicher) Vormund (begriff) · Begriff: Kind / Minderjähriger (begriff)  
+Belege: Ldr. I 23 § 2 · Ldr. I 45 § 2 · Ldr. I 11 § 1 · Ldr. I 23 § 1 · Ldr. II 65 § 1 · Begriff: Vormund (begriff) · Begriff: Erbe (begriff) · Begriff: Erbe (Nachlass) (begriff) · Begriff: Rechter (natürlicher) Vormund (begriff) · Begriff: Kind / Minderjähriger (begriff)  
 Erwartet: lr-i-23 · Treffer: 1
 
 ## cq-44: Was gehört zur Gerade einer Frau?
@@ -289,13 +289,13 @@ Erwartet: lr-i-24 · Treffer: 1
 ## cq-45: Wem gehört ein Schatz, der in der Erde gefunden wird?
 
 Erkannte Konzepte: –  
-Belege: Ldr. I 35 § 1 · Ldr. I 20 § 2 · Ldr. III 66 § 3 · Ldr. II 38 § 1 · Ldr. III 47 § 1 · Ldr. II 12 § 14 · Begriff: König (begriff) · Begriff: Schatzfund (begriff) · Begriff: Witwe (begriff) · Begriff: Befestigung (begriff)  
+Belege: Ldr. I 35 § 1 · Ldr. I 20 § 2 · Ldr. II 38 § 1 · Ldr. III 66 § 3 · Ldr. III 47 § 1 · Ldr. II 12 § 14 · Begriff: König (begriff) · Begriff: Schatzfund (begriff) · Begriff: Witwe (begriff) · Begriff: Fahrlässigkeit (Warlose) (begriff) · Begriff: Schadensersatz (begriff) · Begriff: Buße und Wergeld (begriff) · Begriff: Totschlag (begriff)  
 Erwartet: lr-i-35 · Treffer: 1
 
 ## cq-46: Wer ist nach dem Sachsenspiegel rechtlos?
 
 Erkannte Konzepte: rolle:rechtloser, begriff:rechtlosigkeit  
-Belege: Ldr. I 38 § 1 · Ldr. I 38 § 2 · Ldr. I 48 § 1 · Ldr. II 18 § 2 · Ldr. I 51 § 1 · Ldr. II 13 § 1 · Ldr. I 39 § 1 (querverweis von Ldr. I 38) · Begriff: Rechtloser (begriff) · Begriff: Rechtlosigkeit (begriff) · Begriff: Eheliche Geburt (begriff)  
+Belege: Ldr. I 38 § 1 · Ldr. I 38 § 2 · Ldr. I 48 § 1 · Ldr. I 51 § 1 · Ldr. II 18 § 2 · Ldr. I 65 § 2 · Ldr. I 39 § 1 (querverweis von Ldr. I 38) · Ldr. I 16 § 1 (querverweis von Ldr. I 38) · Begriff: Rechtloser (begriff) · Begriff: Rechtlosigkeit (begriff)  
 Erwartet: lr-i-38 · Treffer: 1
 
 ## cq-47: Wie kann sich ein Rechtloser gegen den Vorwurf des Diebstahls verteidigen?
@@ -325,7 +325,7 @@ Erwartet: lr-i-34 · Treffer: 1
 ## cq-51: Bis wann darf ein Mann seine fahrende Habe ohne Zustimmung der Erben verschenken?
 
 Erkannte Konzepte: rolle:mann, rolle:erbe, begriff:fahrende-habe, begriff:erbe  
-Belege: Ldr. I 52 § 1 · Ldr. I 52 § 2 · Ldr. I 25 § 4 · Ldr. I 34 § 1 · Ldr. I 25 § 5 · Ldr. I 6 § 2 · Ldr. I 34 § 2 (querverweis von Ldr. I 52) · Begriff: Mann (begriff) · Begriff: Erbe (begriff) · Begriff: Fahrende Habe (begriff) · Begriff: Erbe (Nachlass) (begriff) · Begriff: Veräußerer (Verkäufer) (begriff)  
+Belege: Ldr. I 52 § 1 · Ldr. I 52 § 2 · Ldr. I 25 § 4 · Ldr. I 34 § 1 · Ldr. I 6 § 2 · Ldr. I 25 § 5 · Ldr. I 34 § 2 (querverweis von Ldr. I 52) · Begriff: Mann (begriff) · Begriff: Erbe (begriff) · Begriff: Fahrende Habe (begriff) · Begriff: Erbe (Nachlass) (begriff) · Begriff: Veräußerer (Verkäufer) (begriff)  
 Erwartet: lr-i-52 · Treffer: 1
 
 ## cq-52: Wann muss man dem Richter Gewette zahlen?
@@ -337,7 +337,7 @@ Erwartet: lr-i-53, lr-ii-11, lr-ii-12, lr-ii-22, lr-ii-29, lr-ii-42, lr-ii-5, lr
 ## cq-53: Was passiert, wenn ein Zinsmann seinen Zins nicht rechtzeitig zahlt?
 
 Erkannte Konzepte: rolle:zinsmann, begriff:zins  
-Belege: Ldr. I 54 § 2 · Lnr. 60 § 2 · Ldr. I 54 § 3 · Ldr. I 54 § 1 · Ldr. II 59 § 1 · Ldr. II 59 § 2 · Ldr. I 53 § 1 (querverweis von Ldr. I 54) · Begriff: Zinsmann (begriff) · Begriff: Zins (begriff) · Begriff: Zinsgut (begriff) · Begriff: Mühle (begriff) · Begriff: Münzrecht (begriff) · Begriff: Zoll (begriff)  
+Belege: Ldr. I 54 § 2 · Lnr. 60 § 2 · Ldr. I 54 § 3 · Ldr. II 59 § 1 · Ldr. I 54 § 1 · Ldr. II 59 § 2 · Ldr. I 53 § 1 (querverweis von Ldr. I 54) · Begriff: Zinsmann (begriff) · Begriff: Zins (begriff) · Begriff: Zinsgut (begriff) · Begriff: Mühle (begriff) · Begriff: Münzrecht (begriff) · Begriff: Zoll (begriff)  
 Erwartet: lr-i-54 · Treffer: 1
 
 ## cq-54: Wer wählt den Gografen?
@@ -355,19 +355,19 @@ Erwartet: lr-i-59 · Treffer: 1
 ## cq-56: Darf ein Rechtloser heiraten und eheliche Kinder haben?
 
 Erkannte Konzepte: rolle:rechtloser, begriff:ehelichkeit, begriff:ehe  
-Belege: Ldr. II 23 § 1 · Ldr. I 51 § 1 · Ldr. I 38 § 3 · Ldr. III 27 § 1 · Ldr. III 72 § 1 · Ldr. I 51 § 2 · Ldr. I 21 § 2 (querverweis von Ldr. II 23) · Begriff: Rechtloser (begriff) · Begriff: Eheliche Geburt (begriff) · Begriff: Ehe (begriff) · Begriff: Mann (begriff) · Begriff: Frau (begriff)  
+Belege: Ldr. II 23 § 1 · Ldr. I 51 § 1 · Ldr. I 38 § 3 · Ldr. III 27 § 1 · Ldr. I 51 § 2 · Ldr. III 72 § 1 · Ldr. I 21 § 2 (querverweis von Ldr. II 23) · Begriff: Rechtloser (begriff) · Begriff: Eheliche Geburt (begriff) · Begriff: Ehe (begriff) · Begriff: Mann (begriff) · Begriff: Frau (begriff)  
 Erwartet: lr-i-51 · Treffer: 1
 
 ## cq-57: Wann muss ein Vorsprecher Bürgen stellen?
 
 Erkannte Konzepte: rolle:buerge, rolle:vorsprecher, begriff:burg  
-Belege: Ldr. I 61 § 4 · Ldr. I 61 § 5 · Ldr. I 61 § 1 · Lnr. 67 § 5 · Ldr. I 61 § 3 · Lnr. 69 § 2 · Ldr. I 60 § 2 (querverweis von Ldr. I 61) · Begriff: Bürge (begriff) · Begriff: Vorsprecher (begriff) · Begriff: Burg (begriff) · Begriff: Klage (begriff) · Begriff: Bürgschaft und Gelöbnis (begriff) · Begriff: Gewette (begriff)  
+Belege: Ldr. I 61 § 4 · Ldr. I 61 § 1 · Ldr. I 61 § 5 · Ldr. I 61 § 3 · Lnr. 67 § 5 · Lnr. 69 § 2 · Ldr. I 60 § 2 (querverweis von Ldr. I 61) · Begriff: Bürge (begriff) · Begriff: Vorsprecher (begriff) · Begriff: Burg (begriff) · Begriff: Klage (begriff) · Begriff: Bürgschaft und Gelöbnis (begriff) · Begriff: Gewette (begriff)  
 Erwartet: lr-i-61 · Treffer: 1
 
 ## cq-58: Wann wird jemand verfestet?
 
 Erkannte Konzepte: rolle:verfesteter  
-Belege: Ldr. I 68 § 5 · Ldr. I 66 § 2 · Ldr. I 68 § 1 · Ldr. II 10 § 1 · Ldr. III 17 § 1 · Ldr. III 23 § 1 · Ldr. I 67 § 2 (querverweis von Ldr. I 68) · Ldr. I 66 § 1 (querverweis von Ldr. I 68) · Ldr. I 67 § 1 (querverweis von Ldr. I 66) · Begriff: Verfesteter (begriff) · Begriff: Verfestung (begriff) · Begriff: Zeugenbeweis (Gerichtszeugnis) (begriff) · Begriff: Klage (begriff)  
+Belege: Ldr. I 68 § 5 · Ldr. II 10 § 1 · Ldr. I 66 § 2 · Ldr. I 68 § 1 · Ldr. III 17 § 1 · Ldr. III 23 § 1 · Ldr. I 67 § 2 (querverweis von Ldr. I 68) · Ldr. I 66 § 1 (querverweis von Ldr. I 68) · Ldr. II 11 § 1 (querverweis von Ldr. II 10) · Begriff: Verfesteter (begriff) · Begriff: Verfestung (begriff) · Begriff: Gebundene Tage (begriff) · Begriff: Zeugenbeweis (Gerichtszeugnis) (begriff)  
 Erwartet: lr-i-67 · Treffer: 1
 
 ## cq-59: Was geschieht mit einem Verfesteten, der ungefangen vor Gericht erscheint?
@@ -385,13 +385,13 @@ Erwartet: lr-i-65, lr-iii-9 · Treffer: 0.5
 ## cq-61: Welche Gründe gelten als echte Not?
 
 Erkannte Konzepte: begriff:echte-not, begriff:notzucht  
-Belege: Ldr. II 7 § 1 · Lnr. 24 § 8 · Lnr. 24 § 7 · Ldr. II 4 § 3 · Lnr. 24 § 9 · Lnr. 43 § 2 · Ldr. II 4 § 2 (querverweis von Ldr. II 7) · Begriff: Echte Not (begriff) · Begriff: Notzucht (begriff) · Begriff: Ladung vor Gericht (begriff)  
+Belege: Ldr. II 7 § 1 · Lnr. 24 § 8 · Lnr. 24 § 7 · Ldr. II 4 § 3 · Lnr. 24 § 9 · Lnr. 79 § 2 · Ldr. II 4 § 2 (querverweis von Ldr. II 7) · Begriff: Echte Not (begriff) · Begriff: Notzucht (begriff) · Begriff: Ladung vor Gericht (begriff) · Begriff: Lehnsmann (Mann) (begriff)  
 Erwartet: lr-ii-7 · Treffer: 1
 
 ## cq-62: Welche Strafe bekommt ein Dieb?
 
 Erkannte Konzepte: begriff:diebstahl, rolle:taeter  
-Belege: Ldr. II 13 § 1 · Ldr. II 13 § 6 · Ldr. II 64 § 2 · Ldr. III 35 § 1 · Ldr. III 9 § 5 · Ldr. II 31 § 2 · Ldr. II 14 § 1 (querverweis von Ldr. II 13) · Ldr. II 16 § 2 (querverweis von Ldr. II 13) · Begriff: Diebstahl (begriff) · Begriff: Täter (Verbrecher) (begriff) · Begriff: Leibes- und Lebensstrafe (begriff) · Begriff: Bauermeister (begriff)  
+Belege: Ldr. II 13 § 1 · Ldr. II 13 § 6 · Ldr. III 35 § 1 · Ldr. II 64 § 2 · Wissen: Strafen (wissen) · Ldr. III 9 § 5 · Ldr. II 14 § 1 (querverweis von Ldr. II 13) · Ldr. II 16 § 2 (querverweis von Ldr. II 13) · Begriff: Diebstahl (begriff) · Begriff: Täter (Verbrecher) (begriff) · Begriff: Leibes- und Lebensstrafe (begriff) · Begriff: Bauermeister (begriff) · Begriff: Rechtlosigkeit (begriff) · Begriff: Raub (begriff)  
 Erwartet: lr-ii-13, lr-ii-28, lr-ii-39 · Treffer: 0.3333333333333333
 
 ## cq-63: Was geschieht, wenn jemand einen anderen in Not erschlägt?
@@ -415,8 +415,8 @@ Erwartet: lr-ii-16 · Treffer: 1
 ## cq-66: Wer haftet, wenn ein Hund oder Ochse jemanden verletzt?
 
 Erkannte Konzepte: rolle:geschaedigter, begriff:tierschaden  
-Belege: Ldr. II 40 § 1 · Ldr. II 40 § 5 · Ldr. II 40 § 4 · Ldr. III 49 § 1 · Ldr. II 62 § 1 · Ldr. II 62 § 2 · Ldr. II 38 § 1 (querverweis von Ldr. II 40) · Ldr. II 62 § 3 (querverweis von Ldr. II 40) · Begriff: Geschädigter (begriff) · Begriff: Tierschaden (begriff) · Begriff: Tierhalter (begriff) · Begriff: Schadensersatz (begriff) · Begriff: Buße und Wergeld (begriff)  
-Erwartet: lr-ii-40, lr-ii-47, lr-ii-54, lr-ii-62, lr-iii-49 · Treffer: 0.6
+Belege: Ldr. II 40 § 1 · Ldr. II 40 § 5 · Ldr. II 40 § 4 · Ldr. III 49 § 1 · Ldr. II 62 § 1 · Ldr. II 54 § 5 · Ldr. II 38 § 1 (querverweis von Ldr. II 40) · Begriff: Geschädigter (begriff) · Begriff: Tierschaden (begriff) · Begriff: Tierhalter (begriff) · Begriff: Schadensersatz (begriff) · Begriff: Buße und Wergeld (begriff)  
+Erwartet: lr-ii-40, lr-ii-47, lr-ii-54, lr-ii-62, lr-iii-49 · Treffer: 0.8
 
 ## cq-67: Was geschieht mit einem Münzmeister, der falsche Pfennige ausgibt?
 
@@ -427,7 +427,7 @@ Erwartet: lr-ii-26 · Treffer: 1
 ## cq-68: Wer ist vom Zoll befreit?
 
 Erkannte Konzepte: begriff:zoll  
-Belege: Ldr. II 27 § 1 · Ldr. II 27 § 2 · Lnr. 11 § 3 · Ldr. II 27 § 3 · Lnr. 60 § 2 · Ldr. III 60 § 2 · Ldr. II 28 § 1 (querverweis von Ldr. II 27) · Ldr. II 28 § 2 (querverweis von Ldr. II 27) · Begriff: Zoll (begriff) · Begriff: Markt (begriff) · Begriff: Reisender (begriff) · Begriff: Priester (Pfaffe) (begriff) · Begriff: Geleit (begriff) · Begriff: Schadensersatz (begriff)  
+Belege: Ldr. II 27 § 2 · Ldr. II 27 § 1 · Lnr. 11 § 3 · Ldr. II 27 § 3 · Lnr. 60 § 2 · Ldr. III 60 § 2 · Ldr. II 28 § 2 (querverweis von Ldr. II 27) · Ldr. II 28 § 1 (querverweis von Ldr. II 27) · Begriff: Zoll (begriff) · Begriff: Priester (Pfaffe) (begriff) · Begriff: Geleit (begriff) · Begriff: Schadensersatz (begriff) · Begriff: Markt (begriff) · Begriff: Reisender (begriff)  
 Erwartet: lr-ii-27 · Treffer: 1
 
 ## cq-69: Wie bekomme ich mein gestohlenes Gut von einem Käufer zurück?
@@ -439,13 +439,13 @@ Erwartet: lr-ii-36 · Treffer: 0
 ## cq-70: Was bekommt ein Knecht, den der Herr vertreibt?
 
 Erkannte Konzepte: rolle:lehnsherr, rolle:dienstherr  
-Belege: Ldr. II 32 § 2 · Ldr. III 6 § 1 · Ldr. III 6 § 3 · Ldr. II 32 § 3 · Ldr. II 34 § 1 · Ldr. II 33 § 1 · Ldr. II 34 § 2 (querverweis von Ldr. II 32) · Ldr. II 32 § 1 (querverweis von Ldr. III 6) · Begriff: Lehnsherr (Herr) (begriff) · Begriff: Dienstherr (begriff) · Begriff: Gesinde (begriff) · Begriff: Dienst und Lohn (begriff) · Begriff: Fahrende Habe (begriff) · Begriff: Schadensersatz (begriff)  
+Belege: Ldr. II 32 § 2 · Ldr. III 6 § 1 · Ldr. II 32 § 3 · Ldr. III 6 § 3 · Ldr. II 34 § 1 · Ldr. II 33 § 1 · Ldr. II 34 § 2 (querverweis von Ldr. II 32) · Ldr. II 32 § 1 (querverweis von Ldr. III 6) · Begriff: Lehnsherr (Herr) (begriff) · Begriff: Dienstherr (begriff) · Begriff: Gesinde (begriff) · Begriff: Dienst und Lohn (begriff) · Begriff: Fahrende Habe (begriff)  
 Erwartet: lr-ii-32 · Treffer: 1
 
 ## cq-71: Was muss man mit gefundenen Sachen tun?
 
 Erkannte Konzepte: begriff:nachbarrecht  
-Belege: Ldr. II 37 § 1 · Ldr. II 12 § 14 · Ldr. II 31 § 2 · Ldr. II 12 § 9 · Ldr. III 47 § 2 · Ldr. I 18 § 3 · Ldr. II 29 § 1 (querverweis von Ldr. II 37) · Begriff: Nachbarrecht (begriff) · Begriff: Fund (begriff) · Begriff: Geschädigter (begriff) · Begriff: Zeugenbeweis (Gerichtszeugnis) (begriff) · Begriff: Urteilsfinder (begriff)  
+Belege: Ldr. II 37 § 1 · Ldr. II 12 § 14 · Ldr. II 31 § 2 · Ldr. II 12 § 9 · Ldr. I 18 § 3 · Ldr. III 47 § 2 · Ldr. II 29 § 1 (querverweis von Ldr. II 37) · Begriff: Nachbarrecht (begriff) · Begriff: Fund (begriff) · Begriff: Geschädigter (begriff) · Begriff: Zeugenbeweis (Gerichtszeugnis) (begriff) · Begriff: Urteilsfinder (begriff)  
 Erwartet: lr-ii-29, lr-ii-37 · Treffer: 1
 
 ## cq-72: Was muss der Dorfhirte ersetzen?
@@ -457,7 +457,7 @@ Erwartet: lr-ii-48, lr-ii-54 · Treffer: 1
 ## cq-73: Kann die Minderheit im Dorf einem Beschluss widersprechen?
 
 Erkannte Konzepte: –  
-Belege: Ldr. II 55 § 1 · Lnr. 80 § 1 · Ldr. III 82 § 2 · Ldr. I 52 § 4 · Ldr. III 42 § 3 · Ldr. II 6 § 4 · Begriff: Bauer (begriff) · Begriff: Bauermeister (begriff) · Begriff: Dorfgemeinde (begriff) · Begriff: Lehnsmann (Mann) (begriff)  
+Belege: Ldr. II 55 § 1 · Wissen: Dorfgemeinde (wissen) · Lnr. 80 § 1 · Ldr. III 82 § 2 · Ldr. III 42 § 3 · Ldr. I 52 § 4 · Begriff: Bauer (begriff) · Begriff: Bauermeister (begriff) · Begriff: Dorfgemeinde (begriff) · Begriff: Lehnsmann (Mann) (begriff) · Begriff: Oberster Herr (Oberlehnsherr) (begriff)  
 Erwartet: lr-ii-55 · Treffer: 1
 
 ## cq-74: Wie weit müssen Ofen und Schweinestall vom Zaun entfernt sein?
@@ -475,13 +475,13 @@ Erwartet: lr-ii-44 · Treffer: 1
 ## cq-76: Wer muss den Damm gegen die Flut befestigen?
 
 Erkannte Konzepte: begriff:deich, begriff:burg, begriff:befestigung  
-Belege: Ldr. II 56 § 1 · Ldr. II 56 § 2 · Ldr. III 66 § 3 · Ldr. III 66 § 2 · Ldr. III 66 § 4 · Lnr. 72 § 7 · Ldr. II 55 § 1 (querverweis von Ldr. II 56) · Begriff: Deich- und Wasserrecht (begriff) · Begriff: Burg (begriff) · Begriff: Befestigung (begriff) · Begriff: Bauer (begriff) · Begriff: Dorfgemeinde (begriff) · Begriff: Gerüfte (begriff)  
+Belege: Ldr. II 56 § 1 · Ldr. II 56 § 2 · Ldr. III 66 § 2 · Ldr. III 66 § 3 · Ldr. III 66 § 4 · Lnr. 72 § 7 · Ldr. II 55 § 1 (querverweis von Ldr. II 56) · Begriff: Deich- und Wasserrecht (begriff) · Begriff: Burg (begriff) · Begriff: Befestigung (begriff) · Begriff: Bauer (begriff) · Begriff: Dorfgemeinde (begriff) · Begriff: Gerüfte (begriff)  
 Erwartet: lr-ii-56 · Treffer: 1
 
 ## cq-77: Wer weicht auf der Straße wem aus?
 
 Erkannte Konzepte: –  
-Belege: Ldr. II 59 § 3 · Ldr. III 48 § 4 · Ldr. II 36 § 8 · Lnr. 67 § 1 · Lnr. 39 § 1 · Ldr. I 24 § 4 · Ldr. I 54 § 3 (querverweis von Ldr. II 59) · Begriff: Straße und Vorfahrt (begriff) · Begriff: Reisender (begriff) · Begriff: Notwehr (begriff) · Begriff: Tierschaden (begriff)  
+Belege: Wissen: Mühle, Straße und Wasser (wissen) · Ldr. II 59 § 3 · Ldr. III 48 § 4 · Ldr. II 36 § 8 · Lnr. 67 § 1 · Ldr. I 24 § 4 · Ldr. I 54 § 3 (querverweis von Ldr. II 59) · Begriff: Straße und Vorfahrt (begriff) · Begriff: Reisender (begriff) · Begriff: Notwehr (begriff) · Begriff: Tierschaden (begriff) · Begriff: Eid (begriff) · Begriff: Beklagter (begriff)  
 Erwartet: lr-ii-59 · Treffer: 1
 
 ## cq-78: Darf eine Frau Vorsprecherin vor Gericht sein?
@@ -493,37 +493,37 @@ Erwartet: lr-ii-63 · Treffer: 1
 ## cq-79: Kann ein Kind wegen einer Tat sein Leben verwirken?
 
 Erkannte Konzepte: –  
-Belege: Ldr. III 84 § 2 · Ldr. II 65 § 1 · Ldr. II 31 § 3 · Ldr. III 20 § 3 · Ldr. III 84 § 3 · Ldr. III 56 § 2 · Ldr. III 78 § 3 (querverweis von Ldr. III 84) · Ldr. II 14 § 1 (querverweis von Ldr. III 84) · Begriff: Lehnsherr (Herr) (begriff) · Begriff: Totschlag (begriff) · Begriff: Treue (begriff) · Begriff: Lehen (begriff)  
+Belege: Ldr. III 84 § 2 · Ldr. II 65 § 1 · Ldr. II 31 § 3 · Ldr. III 20 § 3 · Ldr. III 84 § 3 · Ldr. II 61 § 1 · Ldr. III 78 § 3 (querverweis von Ldr. III 84) · Ldr. II 14 § 1 (querverweis von Ldr. III 84) · Begriff: Lehnsherr (Herr) (begriff) · Begriff: Totschlag (begriff) · Begriff: Treue (begriff) · Begriff: Lehen (begriff)  
 Erwartet: lr-ii-65 · Treffer: 1
 
 ## cq-80: Welche Orte und Personen stehen unter dem alten Frieden?
 
 Erkannte Konzepte: begriff:friedensbruch  
-Belege: Ldr. II 66 § 1 · Ldr. II 66 § 2 · Ldr. III 8 § 1 · Ldr. II 71 § 1 · Ldr. III 9 § 2 · Ldr. II 10 § 4 · Ldr. II 10 § 3 (querverweis von Ldr. II 66) · Begriff: Friedensbruch (begriff) · Begriff: Geistliche (Bischöfe, Äbte, Äbtissinnen) (begriff) · Begriff: Alter Friede (begriff) · Begriff: Straße und Vorfahrt (begriff) · Begriff: Mühle (begriff)  
+Belege: Ldr. II 66 § 1 · Ldr. II 66 § 2 · Wissen: Fehde und Landfrieden (wissen) · Wissen: Gewohnheitsrecht (wissen) · Ldr. III 8 § 1 · Ldr. II 71 § 1 · Ldr. II 10 § 4 (querverweis von Ldr. II 66) · Begriff: Friedensbruch (begriff) · Begriff: Geistliche (Bischöfe, Äbte, Äbtissinnen) (begriff) · Begriff: Alter Friede (begriff) · Begriff: Straße und Vorfahrt (begriff) · Begriff: Mühle (begriff)  
 Erwartet: lr-ii-66 · Treffer: 1
 
 ## cq-81: Wann wird eine Burg verfestet?
 
 Erkannte Konzepte: rolle:buerge, rolle:verfesteter, begriff:burg  
-Belege: Ldr. II 72 § 1 · Ldr. II 72 § 2 · Ldr. III 17 § 2 · Ldr. III 66 § 4 · Ldr. I 68 § 5 · Ldr. II 72 § 4 · Ldr. II 71 § 4 (querverweis von Ldr. II 72) · Begriff: Bürge (begriff) · Begriff: Verfesteter (begriff) · Begriff: Burg (begriff) · Begriff: Burgherr (begriff)  
+Belege: Ldr. II 72 § 1 · Ldr. II 72 § 2 · Ldr. III 17 § 2 · Ldr. III 66 § 4 · Ldr. II 72 § 4 · Ldr. I 68 § 5 · Ldr. II 71 § 4 (querverweis von Ldr. II 72) · Begriff: Bürge (begriff) · Begriff: Verfesteter (begriff) · Begriff: Burg (begriff) · Begriff: Burgherr (begriff)  
 Erwartet: lr-ii-72 · Treffer: 1
 
 ## cq-82: In welchen Wäldern ist das Jagen verboten?
 
 Erkannte Konzepte: –  
-Belege: Ldr. II 61 § 5 · Ldr. II 61 § 1 · Ldr. II 61 § 4 · Ldr. II 61 § 2 · Ldr. II 28 § 2 · Ldr. II 28 § 1 · Ldr. II 62 § 3 (querverweis von Ldr. II 61) · Ldr. II 28 § 4 (querverweis von Ldr. II 61) · Ldr. II 62 § 1 (querverweis von Ldr. II 61) · Begriff: Jagd und Bannforst (begriff) · Begriff: Ackerbau auf fremdem Land (begriff) · Begriff: Wald-, Wasser- und Weidenutzung (begriff)  
+Belege: Ldr. II 61 § 5 · Ldr. II 61 § 1 · Ldr. II 61 § 4 · Ldr. II 61 § 2 · Wissen: Mühle, Straße und Wasser (wissen) · Ldr. II 28 § 2 · Ldr. II 62 § 3 (querverweis von Ldr. II 61) · Ldr. II 28 § 1 (querverweis von Ldr. II 61) · Ldr. II 62 § 1 (querverweis von Ldr. II 61) · Begriff: Jagd und Bannforst (begriff) · Begriff: Ackerbau auf fremdem Land (begriff) · Begriff: Wald-, Wasser- und Weidenutzung (begriff)  
 Erwartet: lr-ii-61 · Treffer: 1
 
 ## cq-83: Wie wird eine schwangere Frau bestraft?
 
 Erkannte Konzepte: rolle:frau, rolle:schwangere  
-Belege: Ldr. III 3 § 1 · Ldr. III 38 § 2 · Ldr. III 38 § 5 · Ldr. III 38 § 1 · Ldr. III 38 § 3 · Ldr. III 38 § 4 · Ldr. II 65 § 2 (querverweis von Ldr. III 3) · Ldr. I 4 § 1 (querverweis von Ldr. III 3) · Ldr. I 20 § 7 (querverweis von Ldr. III 38) · Begriff: Frau (begriff) · Begriff: Schwangere (begriff) · Begriff: Leibes- und Lebensstrafe (begriff) · Begriff: Unzurechnungsfähiger (begriff)  
+Belege: Ldr. III 3 § 1 · Ldr. III 38 § 2 · Ldr. III 38 § 5 · Ldr. III 38 § 3 · Ldr. III 38 § 4 · Ldr. III 38 § 1 · Ldr. II 65 § 2 (querverweis von Ldr. III 3) · Ldr. I 4 § 1 (querverweis von Ldr. III 3) · Ldr. I 20 § 7 (querverweis von Ldr. III 38) · Begriff: Frau (begriff) · Begriff: Schwangere (begriff) · Begriff: Leibes- und Lebensstrafe (begriff) · Begriff: Unzurechnungsfähiger (begriff)  
 Erwartet: lr-iii-3 · Treffer: 1
 
 ## cq-84: Was gilt, wenn ein Jude gestohlene Sachen gekauft hat?
 
 Erkannte Konzepte: rolle:jude  
-Belege: Ldr. III 7 § 4 · Ldr. III 7 § 2 · Ldr. III 7 § 3 · Ldr. II 36 § 1 · Ldr. III 7 § 1 · Ldr. II 36 § 4 · Ldr. II 66 § 1 (querverweis von Ldr. III 7) · Begriff: Jude (begriff) · Begriff: Recht der Juden (begriff) · Begriff: Diebstahl (begriff) · Begriff: Zeugenbeweis (Gerichtszeugnis) (begriff) · Begriff: Eid (begriff)  
+Belege: Ldr. III 7 § 4 · Ldr. III 7 § 2 · Ldr. II 36 § 1 · Ldr. III 7 § 3 · Ldr. III 7 § 1 · Ldr. II 36 § 4 · Ldr. II 66 § 1 (querverweis von Ldr. III 7) · Begriff: Jude (begriff) · Begriff: Recht der Juden (begriff) · Begriff: Diebstahl (begriff) · Begriff: Zeugenbeweis (Gerichtszeugnis) (begriff) · Begriff: Eid (begriff)  
 Erwartet: lr-iii-7 · Treffer: 1
 
 ## cq-85: Muss der Verwahrer gestohlenes Gut ersetzen?
@@ -535,25 +535,25 @@ Erwartet: lr-iii-5 · Treffer: 1
 ## cq-86: Woher kommt nach Eike von Repgow die Unfreiheit?
 
 Erkannte Konzepte: rolle:eigenmann, begriff:unfreiheit  
-Belege: Wissen: Eike von Repgow (wissen) · Ldr. III 42 § 6 · Ldr. III 42 § 1 · Ldr. III 42 § 4 · Ldr. III 32 § 2 · Ldr. III 42 § 5 · Ldr. III 32 § 7 (querverweis von Ldr. III 42) · Ldr. I 16 § 1 (gleiche Rolle) · Ldr. III 32 § 4 (gleiche Rolle) · Begriff: Eigenmann (Unfreier) (begriff) · Begriff: Unfreiheit (Eigenschaft) (begriff) · Begriff: Freilassung (begriff)  
+Belege: Wissen: Eike von Repgow (wissen) · Wissen: Pfleghafte und Biergelden (wissen) · Ldr. III 42 § 6 · Ldr. III 42 § 1 · Ldr. III 42 § 4 · Ldr. III 42 § 5 · Ldr. I 16 § 1 (gleiche Rolle) · Ldr. III 32 § 4 (gleiche Rolle) · Ldr. III 32 § 3 (gleiche Rolle) · Begriff: Eigenmann (Unfreier) (begriff) · Begriff: Unfreiheit (Eigenschaft) (begriff) · Begriff: Freilassung (begriff)  
 Erwartet: lr-iii-42 · Treffer: 1
 
 ## cq-87: Wie viel Wergeld hat ein Schöffenbarfreier?
 
 Erkannte Konzepte: rolle:schoeffenbarfreier, begriff:busse-wergeld  
-Belege: Ldr. III 45 § 1 · Ldr. I 51 § 4 · Ldr. I 2 § 2 · Ldr. III 45 § 11 · Ldr. III 26 § 2 · Ldr. II 5 § 1 · Ldr. I 3 § 2 (querverweis von Ldr. III 45) · Begriff: Schöffenbarfreier (begriff) · Begriff: Buße und Wergeld (begriff) · Begriff: Fürst (begriff) · Begriff: Hantgemal (begriff) · Begriff: Gerichtlicher Zweikampf (begriff)  
+Belege: Ldr. III 45 § 1 · Ldr. I 51 § 4 · Ldr. I 2 § 2 · Ldr. III 26 § 2 · Ldr. III 45 § 11 · Ldr. III 73 § 1 · Begriff: Schöffenbarfreier (begriff) · Begriff: Buße und Wergeld (begriff) · Begriff: Fürst (begriff) · Begriff: Hantgemal (begriff) · Begriff: Gerichtlicher Zweikampf (begriff) · Begriff: Gerichtspflicht (Dingpflicht) (begriff) · Begriff: Ungericht (Straftat) (begriff) · Begriff: Eigen (begriff)  
 Erwartet: lr-iii-45 · Treffer: 1
 
 ## cq-88: Welche Buße bekommt ein Spielmann?
 
 Erkannte Konzepte: begriff:busse-wergeld, rolle:spielmann  
-Belege: Ldr. III 45 § 9 · Ldr. III 45 § 2 · Ldr. III 45 § 1 · Ldr. III 45 § 8 · Ldr. III 45 § 4 · Ldr. I 50 § 2 · Begriff: Buße und Wergeld (begriff) · Begriff: Spielmann (begriff) · Begriff: Rechtloser (begriff) · Begriff: Scheinbuße (begriff) · Begriff: Eheliche Geburt (begriff) · Begriff: Kämpe (Lohnkämpfer) (begriff) · Begriff: Rechtlosigkeit (begriff) · Begriff: Ehefrau (begriff)  
+Belege: Ldr. III 45 § 9 · Ldr. III 45 § 1 · Ldr. III 45 § 4 · Ldr. III 45 § 2 · Ldr. III 45 § 8 · Ldr. I 50 § 2 · Begriff: Buße und Wergeld (begriff) · Begriff: Spielmann (begriff) · Begriff: Rechtloser (begriff) · Begriff: Scheinbuße (begriff) · Begriff: Eheliche Geburt (begriff) · Begriff: Kämpe (Lohnkämpfer) (begriff) · Begriff: Rechtlosigkeit (begriff) · Begriff: Fürst (begriff)  
 Erwartet: lr-iii-45 · Treffer: 1
 
 ## cq-89: Wer ist Richter über den Kaiser?
 
 Erkannte Konzepte: rolle:richter, rolle:kaiser  
-Belege: Ldr. III 52 § 3 · Ldr. I 1 § 1 · Ldr. III 52 § 2 · Ldr. III 60 § 1 · Ldr. III 52 § 1 · Ldr. III 60 § 2 · Ldr. III 57 § 1 (querverweis von Ldr. III 52) · Begriff: Richter (begriff) · Begriff: Kaiser (begriff) · Begriff: Gerichtsleihe (begriff) · Begriff: Echtes Ding (begriff) · Begriff: Schultheiß (begriff)  
+Belege: Ldr. III 52 § 3 · Ldr. I 1 § 1 · Ldr. III 52 § 2 · Ldr. III 60 § 1 · Ldr. III 60 § 2 · Ldr. III 52 § 1 · Ldr. III 57 § 1 (querverweis von Ldr. III 52) · Begriff: Richter (begriff) · Begriff: Kaiser (begriff) · Begriff: Gerichtsleihe (begriff) · Begriff: Echtes Ding (begriff) · Begriff: Schultheiß (begriff)  
 Erwartet: lr-iii-52 · Treffer: 1
 
 ## cq-90: Was geschieht mit einem Schuldner, der nicht zahlen kann?
@@ -565,7 +565,7 @@ Erwartet: lr-iii-39 · Treffer: 1
 ## cq-91: Was kostet ein getötetes Huhn?
 
 Erkannte Konzepte: –  
-Belege: Ldr. III 51 § 1 · Ldr. II 48 § 5 · Ldr. III 48 § 2 · Ldr. III 48 § 1 · Ldr. II 40 § 1 · Ldr. II 40 § 5 · Ldr. III 48 § 3 (querverweis von Ldr. III 51) · Begriff: Täter (Verbrecher) (begriff) · Begriff: Wergeld der Tiere (begriff) · Begriff: Zehnt (begriff) · Begriff: Buße und Wergeld (begriff)  
+Belege: Ldr. III 51 § 1 · Ldr. II 48 § 5 · Ldr. III 48 § 2 · Ldr. III 48 § 1 · Wissen: Wergeld, Buße und Gewette (wissen) · Wissen: Münze und Markt (wissen) · Ldr. III 48 § 3 (querverweis von Ldr. III 51) · Ldr. II 54 § 5 (querverweis von Ldr. II 48) · Begriff: Täter (Verbrecher) (begriff) · Begriff: Wergeld der Tiere (begriff) · Begriff: Zehnt (begriff) · Begriff: Buße und Wergeld (begriff)  
 Erwartet: lr-iii-48, lr-iii-51 · Treffer: 1
 
 ## cq-92: Wer wählt den König?
@@ -583,25 +583,25 @@ Erwartet: lr-iii-54 · Treffer: 1
 ## cq-94: Aus welchen Gründen darf der Papst den Kaiser bannen?
 
 Erkannte Konzepte: rolle:papst, rolle:kaiser, begriff:koenigsbann, begriff:kirchenbann  
-Belege: Ldr. III 57 § 1 · Ldr. III 63 § 1 · Ldr. I 1 § 1 · Ldr. III 63 § 2 · Ldr. III 52 § 1 · Ldr. III 57 § 2 · Begriff: Papst (begriff) · Begriff: Kaiser (begriff) · Begriff: Königsbann (begriff) · Begriff: Kirchenbann (begriff) · Begriff: Richter (begriff)  
+Belege: Ldr. III 57 § 1 · Ldr. I 1 § 1 · Ldr. III 63 § 1 · Ldr. III 63 § 2 · Ldr. III 52 § 1 · Ldr. III 57 § 2 · Begriff: Papst (begriff) · Begriff: Kaiser (begriff) · Begriff: Königsbann (begriff) · Begriff: Kirchenbann (begriff) · Begriff: Zwei-Schwerter-Lehre (begriff)  
 Erwartet: lr-iii-57 · Treffer: 1
 
 ## cq-95: Darf man ohne Erlaubnis eine Burg bauen?
 
 Erkannte Konzepte: rolle:buerge, begriff:burg  
-Belege: Ldr. III 66 § 4 · Ldr. III 66 § 2 · Ldr. III 66 § 3 · Ldr. III 66 § 1 · Lnr. 72 § 5 · Ldr. III 67 § 1 · Ldr. II 72 § 3 (querverweis von Ldr. III 66) · Begriff: Bürge (begriff) · Begriff: Burg (begriff) · Begriff: Richter (begriff) · Begriff: Befestigung (begriff) · Begriff: Burgherr (begriff)  
+Belege: Ldr. III 66 § 2 · Ldr. III 66 § 4 · Ldr. III 66 § 3 · Ldr. III 66 § 1 · Lnr. 72 § 5 · Ldr. III 67 § 1 · Ldr. II 72 § 3 (querverweis von Ldr. III 66) · Begriff: Bürge (begriff) · Begriff: Burg (begriff) · Begriff: Richter (begriff) · Begriff: Befestigung (begriff) · Begriff: Burgherr (begriff)  
 Erwartet: lehnrecht-72, lr-iii-66 · Treffer: 1
 
 ## cq-96: Welche Pfalzen gibt es in Sachsen?
 
 Erkannte Konzepte: rolle:sachse, begriff:hoftag, begriff:reichsgliederung  
-Belege: Ldr. III 62 § 1 · Ldr. III 62 § 2 · Ldr. III 62 § 3 · Ldr. I 18 § 1 · Ldr. I 18 § 3 · Ldr. III 70 § 2 · Ldr. III 64 § 2 (querverweis von Ldr. III 62) · Ldr. III 53 § 1 (querverweis von Ldr. III 62) · Begriff: Sachse (begriff) · Begriff: Hoftag und Reichsdienst (begriff) · Begriff: Pfalzen, Fahnenlehen und Bistümer in Sachsen (begriff) · Begriff: König (begriff)  
+Belege: Ldr. III 62 § 1 · Ldr. III 62 § 2 · Ldr. III 62 § 3 · Ldr. I 18 § 1 · Ldr. I 18 § 3 · Wissen: Pfalzen, Fahnenlehen und Bistümer in Sachsen (wissen) · Ldr. III 64 § 2 (querverweis von Ldr. III 62) · Ldr. III 53 § 1 (querverweis von Ldr. III 62) · Begriff: Sachse (begriff) · Begriff: Hoftag und Reichsdienst (begriff) · Begriff: Pfalzen, Fahnenlehen und Bistümer in Sachsen (begriff) · Begriff: König (begriff) · Begriff: Gerichtsleihe (begriff)  
 Erwartet: lr-iii-62 · Treffer: 1
 
 ## cq-97: Darf man dem König oder Richter Widerstand leisten?
 
 Erkannte Konzepte: rolle:richter, rolle:koenig, begriff:widerstand  
-Belege: Ldr. III 78 § 1 · Ldr. III 78 § 2 · Ldr. I 58 § 2 · Ldr. III 26 § 1 · Ldr. II 12 § 4 · Ldr. III 78 § 3 · Ldr. II 71 § 2 (querverweis von Ldr. III 78) · Ldr. III 84 § 2 (querverweis von Ldr. III 78) · Begriff: Richter (begriff) · Begriff: König (begriff) · Begriff: Widerstandsrecht (begriff) · Begriff: Treue (begriff)  
+Belege: Ldr. III 78 § 1 · Ldr. III 78 § 2 · Wissen: Treue und Widerstandsrecht (wissen) · Ldr. I 58 § 2 · Ldr. III 26 § 1 · Ldr. II 12 § 4 · Ldr. II 71 § 2 (querverweis von Ldr. III 78) · Ldr. III 84 § 2 (querverweis von Ldr. III 78) · Ldr. II 71 § 1 (querverweis von Ldr. III 78) · Begriff: Richter (begriff) · Begriff: König (begriff) · Begriff: Widerstandsrecht (begriff) · Begriff: Treue (begriff)  
 Erwartet: lr-iii-78 · Treffer: 1
 
 ## cq-98: Was behält eine geschiedene Frau?
@@ -625,7 +625,7 @@ Erwartet: lr-iii-84 · Treffer: 0
 ## cq-101: Darf der Richter dem Land neue Abgaben auferlegen?
 
 Erkannte Konzepte: rolle:richter, begriff:zins, begriff:landesbewilligung  
-Belege: Ldr. III 91 § 3 · Ldr. III 79 § 1 · Ldr. III 77 § 1 · Ldr. I 28 § 1 · Ldr. III 76 § 5 · Ldr. III 76 § 3 · Ldr. I 2 § 4 (querverweis von Ldr. III 91) · Begriff: Richter (begriff) · Begriff: Zins (begriff) · Begriff: Bewilligung des Landes (begriff) · Begriff: Dorfherr (begriff)  
+Belege: Ldr. III 91 § 3 · Ldr. III 79 § 1 · Ldr. III 77 § 1 · Ldr. I 28 § 1 · Wissen: Ostsiedlung und neue Dörfer (wissen) · Wissen: Schreiber und Auftraggeber des Oldenburger Codex (wissen) · Ldr. I 2 § 4 (querverweis von Ldr. III 91) · Ldr. II 55 § 1 (querverweis von Ldr. III 79) · Begriff: Richter (begriff) · Begriff: Zins (begriff) · Begriff: Bewilligung des Landes (begriff) · Begriff: Dorfherr (begriff)  
 Erwartet: lr-iii-91 · Treffer: 1
 
 ## cq-102: Wer hat kein Lehnrecht?
@@ -637,13 +637,13 @@ Erwartet: lehnrecht-2 · Treffer: 0
 ## cq-103: Wie lange muss ein Lehnsmann dem Reich auf eigene Kosten dienen?
 
 Erkannte Konzepte: begriff:reich, rolle:lehnsmann  
-Belege: Lnr. 4 § 5 · Lnr. 4 § 1 · Lnr. 4 § 4 · Lnr. 11 § 4 · Lnr. 68 § 11 · Lnr. 67 § 10 · Begriff: Reich (begriff) · Begriff: Lehnsmann (Mann) (begriff) · Begriff: Lehnsherr (Herr) (begriff) · Begriff: Reichsdienst und Heerfahrt (begriff) · Begriff: Schadensersatz (begriff) · Begriff: Rechtsverweigerung (begriff) · Begriff: Lehnsgericht (begriff)  
+Belege: Lnr. 4 § 1 · Lnr. 4 § 5 · Lnr. 4 § 4 · Wissen: Reichsdienst und Romfahrt (wissen) · Lnr. 11 § 4 · Lnr. 67 § 10 · Begriff: Reich (begriff) · Begriff: Lehnsmann (Mann) (begriff) · Begriff: Reichsdienst und Heerfahrt (begriff) · Begriff: Lehnsherr (Herr) (begriff) · Begriff: Schadensersatz (begriff) · Begriff: Rechtsverweigerung (begriff) · Begriff: Lehnsgericht (begriff) · Begriff: Gebundene Tage (begriff)  
 Erwartet: lehnrecht-4 · Treffer: 1
 
 ## cq-104: Was ist ein Gedinge im Lehnrecht?
 
 Erkannte Konzepte: begriff:lehnrecht, begriff:gedinge  
-Belege: Lnr. 71 § 4 · Lnr. 57 § 1 · Lnr. 5 § 1 · Lnr. 71 § 8 · Lnr. 71 § 1 · Lnr. 56 § 5 · Ldr. III 52 § 2 (querverweis von Lnr. 71) · Ldr. III 58 § 1 (querverweis von Lnr. 71) · Lnr. 72 § 3 (querverweis von Lnr. 71) · Begriff: Lehnrecht (begriff) · Begriff: Gedinge (Anwartschaftslehen) (begriff) · Begriff: Gerichtsleihe (begriff) · Begriff: Gesamthandslehen (begriff)  
+Belege: Lnr. 71 § 4 · Lnr. 57 § 1 · Lnr. 71 § 1 · Lnr. 56 § 5 · Lnr. 71 § 8 · Lnr. 5 § 1 · Ldr. III 52 § 2 (querverweis von Lnr. 71) · Ldr. III 58 § 1 (querverweis von Lnr. 71) · Lnr. 72 § 3 (querverweis von Lnr. 71) · Begriff: Lehnrecht (begriff) · Begriff: Gedinge (Anwartschaftslehen) (begriff) · Begriff: Gerichtsleihe (begriff) · Begriff: Gesamthandslehen (begriff)  
 Erwartet: lehnrecht-5, lehnrecht-10 · Treffer: 0.5
 
 ## cq-105: Was muss ein Lehnsmann seinem Herrn schwören?
@@ -655,37 +655,37 @@ Erwartet: lehnrecht-3 · Treffer: 1
 ## cq-106: Innerhalb welcher Frist muss ein Sohn sein Lehen beim Herrn muten?
 
 Erkannte Konzepte: begriff:lehen, rolle:sohn, rolle:lehnsherr, rolle:dienstherr  
-Belege: Lnr. 18 § 1 · Lnr. 13 § 2 · Lnr. 48 § 2 · Lnr. 71 § 10 · Lnr. 50 § 1 · Begriff: Lehen (begriff) · Begriff: Sohn (begriff) · Begriff: Lehnsherr (Herr) (begriff) · Begriff: Dienstherr (begriff) · Begriff: Lehnsmann (Mann) (begriff) · Begriff: Lehnsgericht (begriff) · Begriff: Klage (begriff)  
+Belege: Lnr. 18 § 1 · Lnr. 13 § 2 · Lnr. 48 § 2 · Lnr. 57 § 3 · Lnr. 50 § 1 · Begriff: Lehen (begriff) · Begriff: Sohn (begriff) · Begriff: Lehnsherr (Herr) (begriff) · Begriff: Dienstherr (begriff) · Begriff: Lehnsmann (Mann) (begriff)  
 Erwartet: lehnrecht-22 · Treffer: 0
 
 ## cq-107: Wann darf der Herr die Mannschaft ablehnen?
 
 Erkannte Konzepte: rolle:lehnsherr, rolle:dienstherr, begriff:huldigung  
-Belege: Lnr. 23 § 1 · Lnr. 77 § 1 · Lnr. 64 § 2 · Lnr. 22 § 1 · Lnr. 55 § 6 · Ldr. I 60 § 2 · Begriff: Lehnsherr (Herr) (begriff) · Begriff: Dienstherr (begriff) · Begriff: Huldigung und Mannschaft (begriff) · Begriff: Lehnsmann (Mann) (begriff) · Begriff: Mutung (Sinnen) (begriff) · Begriff: Belehnung (begriff) · Begriff: Bauermeister (begriff) · Begriff: Lehnserbrecht (begriff)  
+Belege: Lnr. 23 § 1 · Lnr. 77 § 1 · Lnr. 64 § 2 · Lnr. 22 § 1 · Lnr. 55 § 6 · Lnr. 22 § 3 · Lnr. 22 § 2 (querverweis von Lnr. 23) · Begriff: Lehnsherr (Herr) (begriff) · Begriff: Dienstherr (begriff) · Begriff: Huldigung und Mannschaft (begriff) · Begriff: Lehnsmann (Mann) (begriff)  
 Erwartet: lehnrecht-23 · Treffer: 1
 
 ## cq-108: Was passiert mit dem Lehen, wenn der Herr dem Mann die Treue aufsagt?
 
 Erkannte Konzepte: rolle:mann, begriff:lehen, rolle:lehnsherr, rolle:dienstherr, begriff:treue, rolle:lehnsmann, begriff:satzung  
-Belege: Lnr. 55 § 6 · Lnr. 13 § 3 · Lnr. 20 § 4 · Lnr. 55 § 1 · Lnr. 55 § 4 · Lnr. 55 § 7 · Begriff: Mann (begriff) · Begriff: Lehen (begriff) · Begriff: Lehnsherr (Herr) (begriff) · Begriff: Dienstherr (begriff) · Begriff: Treue (begriff) · Begriff: Lehnsmann (Mann) (begriff)  
+Belege: Lnr. 55 § 6 · Lnr. 20 § 4 · Lnr. 13 § 3 · Lnr. 55 § 1 · Lnr. 55 § 4 · Lnr. 55 § 7 · Begriff: Mann (begriff) · Begriff: Lehen (begriff) · Begriff: Lehnsherr (Herr) (begriff) · Begriff: Dienstherr (begriff) · Begriff: Treue (begriff) · Begriff: Lehnsmann (Mann) (begriff)  
 Erwartet: lehnrecht-76 · Treffer: 0
 
 ## cq-109: Muss ein Burgmann Heerfahrt leisten?
 
 Erkannte Konzepte: rolle:burgherr, begriff:reichsdienst, rolle:burgmann  
-Belege: Lnr. 71 § 18 · Lnr. 4 § 1 · Lnr. 4 § 3 · Lnr. 4 § 5 · Lnr. 46 § 2 · Lnr. 69 § 8 · Begriff: Burgherr (begriff) · Begriff: Reichsdienst und Heerfahrt (begriff) · Begriff: Burgmann (begriff) · Begriff: Lehnsherr (Herr) (begriff) · Begriff: Burglehen (begriff) · Begriff: Burgrecht (Burggericht) (begriff)  
+Belege: Lnr. 71 § 18 · Lnr. 71 § 16 · Lnr. 71 § 9 · Lnr. 71 § 14 · Lnr. 72 § 4 · Lnr. 4 § 1 · Begriff: Burgherr (begriff) · Begriff: Reichsdienst und Heerfahrt (begriff) · Begriff: Burgmann (begriff) · Begriff: Lehnsherr (Herr) (begriff)  
 Erwartet: lehnrecht-71 · Treffer: 1
 
 ## cq-110: Was ist ein Fluchtsal?
 
 Erkannte Konzepte: begriff:fluchtsal  
-Belege: Lnr. 58 § 2 · Lnr. 58 § 1 · Lnr. 7 § 1 · Ldr. III 78 § 9 · Ldr. III 84 § 2 · Lnr. 20 § 4 · Begriff: Fluchtsal (begriff) · Begriff: Lehnsmann (Mann) (begriff) · Begriff: Lehnsherr (Herr) (begriff) · Begriff: Gewette (begriff) · Begriff: Treue (begriff) · Begriff: Kind / Minderjähriger (begriff)  
+Belege: Lnr. 58 § 2 · Lnr. 58 § 1 · Lnr. 7 § 1 · Wissen: Gedinge und Anwartschaft (wissen) · Ldr. III 78 § 9 · Ldr. III 84 § 2 · Lnr. 26 § 5 (querverweis von Lnr. 58) · Begriff: Fluchtsal (begriff) · Begriff: Lehnsmann (Mann) (begriff) · Begriff: Lehnsherr (Herr) (begriff)  
 Erwartet: lehnrecht-58 · Treffer: 1
 
 ## cq-111: Darf der Lehnsherr im Haus oder in einer Burg Lehngericht halten?
 
 Erkannte Konzepte: rolle:lehnsherr, rolle:buerge, begriff:gebaeude, begriff:burg  
-Belege: Lnr. 65 § 17 · Lnr. 50 § 3 · Lnr. 68 § 10 · Lnr. 71 § 19 · Lnr. 72 § 1 · Ldr. I 54 § 2 · Lnr. 66 § 5 (querverweis von Lnr. 65) · Lnr. 67 § 3 (querverweis von Lnr. 65) · Begriff: Lehnsherr (Herr) (begriff) · Begriff: Bürge (begriff) · Begriff: Gebäude (begriff) · Begriff: Burg (begriff) · Begriff: Lehnsgericht (begriff) · Begriff: Lehnsmann (Mann) (begriff) · Begriff: Mutung (Sinnen) (begriff) · Begriff: Jahresfrist im Lehnrecht (begriff)  
+Belege: Lnr. 65 § 17 · Lnr. 50 § 3 · Lnr. 68 § 10 · Wissen: Lehnsgericht (wissen) · Lnr. 71 § 19 · Lnr. 72 § 1 · Lnr. 66 § 5 (querverweis von Lnr. 65) · Lnr. 67 § 3 (querverweis von Lnr. 65) · Lnr. 25 § 4 (querverweis von Lnr. 50) · Begriff: Lehnsherr (Herr) (begriff) · Begriff: Bürge (begriff) · Begriff: Gebäude (begriff) · Begriff: Burg (begriff) · Begriff: Lehnsgericht (begriff) · Begriff: Lehnsmann (Mann) (begriff)  
 Erwartet: lehnrecht-65 · Treffer: 1
 
 ## cq-112: Ab welchem Alter ist ein Kind im Lehnrecht mündig?
@@ -697,7 +697,7 @@ Erwartet: lehnrecht-26 · Treffer: 1
 ## cq-113: Wie viel Gewette zahlt ein Lehnsmann seinem Herrn?
 
 Erkannte Konzepte: rolle:lehnsherr, begriff:gewette, rolle:dienstherr, rolle:lehnsmann  
-Belege: Ldr. II 42 § 4 · Lnr. 68 § 1 · Lnr. 55 § 2 · Lnr. 65 § 6 · Lnr. 65 § 1 · Lnr. 68 § 8 · Ldr. II 44 § 3 (querverweis von Ldr. II 42) · Ldr. II 43 § 1 (querverweis von Ldr. II 42) · Lnr. 65 § 8 (querverweis von Lnr. 68) · Begriff: Lehnsherr (Herr) (begriff) · Begriff: Gewette (begriff) · Begriff: Dienstherr (begriff) · Begriff: Lehnsmann (Mann) (begriff)  
+Belege: Ldr. II 42 § 4 · Lnr. 68 § 1 · Lnr. 55 § 2 · Lnr. 65 § 1 · Lnr. 65 § 6 · Lnr. 68 § 8 · Ldr. II 44 § 3 (querverweis von Ldr. II 42) · Ldr. II 43 § 1 (querverweis von Ldr. II 42) · Lnr. 65 § 8 (querverweis von Lnr. 68) · Begriff: Lehnsherr (Herr) (begriff) · Begriff: Gewette (begriff) · Begriff: Dienstherr (begriff) · Begriff: Lehnsmann (Mann) (begriff)  
 Erwartet: lehnrecht-68 · Treffer: 1
 
 ## cq-114: Können Brüder ein Lehen gemeinsam empfangen?

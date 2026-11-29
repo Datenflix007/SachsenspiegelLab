@@ -74,6 +74,15 @@ test("LR I 1 uses manually aligned physical manuscript rows", () => {
   assert.ok(marks.every((m) => m.x === Math.round(line[0] * page.width) && m.w === Math.round(line[2] * page.width) && m.h === Math.round(line[3] * page.height)));
 });
 
+test("LR I 20 uses the complete checked row sequence on Bl. 9v", () => {
+  const rows = data.lineRegions["26"].lines;
+  assert.equal(rows.length, 31);
+  assert.deepEqual(rows[16], [0.511, 0.462025, 0.381, 0.019778]);
+  assert.deepEqual(rows.at(-1), [0.515, 0.807753, 0.363, 0.024525]);
+  assert.ok(rows.every(([x, y, w, h]) => x >= 0 && y >= 0 && w > 0 && h > 0 && x + w <= 1 && y + h <= 1));
+  assert.ok(rows.every((row, index) => index === 0 || row[1] > rows[index - 1][1]));
+});
+
 test("shared manuscript rows are never split into image boxes", () => {
   const line = data.lineRegions["15"].lines[21];
   const shared = linesForPage(data, 15).filter((l) => l.sectionId.startsWith("lr-i-2-") && l.physicalRect[1] === line[1]);
