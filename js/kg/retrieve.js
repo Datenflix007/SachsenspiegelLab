@@ -174,6 +174,39 @@ export function createRetriever({ chunks, concepts, articles, wissen = [], vecto
   return { chunks, concepts, articles, wissenIndex, vectors, dim, matcher, bm, sectionIndex };
 }
 
+/** Fundstellen in einem Text: „Ldr. I 18, II 12, Lnr. 69“ → [{articleId, section}] */
+export function zitateIn(text) {
+  const out = [];
+  let recht = null;
+  for (const m of String(text).matchAll(/\b(Ldr|Lnr|Landrecht|Lehnrecht)\b\.?|(?:\b(III|II|I)\s+)?\b(\d{1,2})\b(?:,?\s*§\s*(\d{1,2}))?|[;:()]/g)) {
+    if (m[1]) recht = /^L(nr|ehn)/.test(m[1]) ? "lehnrecht" : "ldr";
+    else if (!m[3]) recht = null; // neue Quelle: Zahlen danach sind keine Artikel
+    else if (recht === "lehnrecht" && !m[2]) out.push({ articleId: `lehnrecht-${m[3]}`, section: m[4] ? Number(m[4]) : null });
+    else if (recht === "ldr" && m[2]) out.push({ articleId: `lr-${m[2].toLowerCase()}-${m[3]}`, section: m[4] ? Number(m[4]) : null });
+  }
+  return out;
+}
+
+// Allerweltswörter der Fragen, die keinen Abschnitt auswählen sollen
+const TITEL_STOP = new Set(["eike", "bleib", "mann", "heut", "jahr", "recht", "sach", "vergleich"].map(stem));
+
+/** knowledge.md-Abschnitte, deren Titel ein Fachwort der Frage enthält (auch als Wortteil: Widerstand ~ Widerstandsrecht). */
+export function wissenNachTitel(R, question) {
+  const q = [...new Set(tokens(question))].filter((t) => t.length >= 4 && !TITEL_STOP.has(t));
+  const idf = (t) => Math.log(1 + R.bm.N / ((R.bm.df.get(t) || 0) + 1));
+  const gleich = (a, b) => a === b || (Math.min(a.length, b.length) >= 5 && (a.startsWith(b) || b.startsWith(a)));
+  return [...R.wissenIndex.values()]
+    .map((w) => {
+      const tt = [...new Set(tokens(w.titel))];
+      const treffer = q.filter((t) => tt.some((x) => gleich(t, x)));
+      const s = treffer.reduce((a, t) => a + idf(t), 0);
+      return { id: w.id, s: s * (0.7 + (0.3 * treffer.length) / Math.max(1, tt.length)) };
+    })
+    .filter((x) => x.s >= 2.6)
+    .sort((a, b) => b.s - a.s)
+    .map((x) => x.id);
+}
+
 /**
  * Suche. qvec: normierter Frage-Vektor (oder null → nur lexikal + Graph).
  * Rückgabe: { concepts, sections:[{sectionId, score, via, chunks:[…]}], ranking:[…] }
@@ -244,6 +277,39 @@ export function search(R, question, qvec, { topSections = 6, expand = 3, maxWiss
     }
     primary.push(e);
   }
+  // Hintergrundwissen, dessen Titel die Frage trifft, gehört immer dazu – mit den Paragraphen, auf die es sich stützt.
+  const bySid = new Map(secs.map((e) => [e.sectionId, e]));
+  const titel = wissenNachTitel(R, question).slice(0, maxWissen);
+  if (titel.length) {
+    for (let i = primary.length - 1; i >= 0; i--) if (isWissen(primary[i]) && !titel.includes(primary[i].sectionId) && nW + titel.length > maxWissen) (primary.splice(i, 1), nW--);
+    const neu = titel.filter((id) => !primary.some((e) => e.sectionId === id)).slice(0, Math.max(0, maxWissen - primary.filter(isWissen).length));
+    const gestuetzt = [];
+    for (const z of zitateIn(R.wissenIndex.get(titel[0])?.quellen || "")) {
+      const e = z.section ? bySid.get(`${z.articleId}-s${z.section}`) : secs.find((x) => !isWissen(x) && x.sectionId.startsWith(`${z.articleId}-s`));
+      if (e && gestuetzt.length < 2 && !primary.slice(0, 3).includes(e)) gestuetzt.push({ ...e, via: "Grundlage des Hintergrundwissens" });
+    }
+    const ids = new Set(gestuetzt.map((e) => e.sectionId));
+    const rest = primary.filter((e) => !ids.has(e.sectionId));
+    primary.length = 0;
+    primary.push(...rest.slice(0, 2), ...neu.map((id) => bySid.get(id) || { sectionId: id, score: 0, via: "wissen", chunks: [] }), ...gestuetzt, ...rest.slice(2));
+  }
+  // In der Frage genannte Fundstellen („Was regelt Ldr. II 13 § 7?“) stehen immer vorn.
+  const direkt = [];
+  for (const z of zitateIn(question)) {
+    const art = R.articles[z.articleId];
+    if (!art) {
+      const id = "wissen-nicht-vorhandene-artikel";
+      if (R.wissenIndex.has(id)) direkt.push({ sectionId: id, score: 1, via: "wissen", chunks: [] });
+      continue;
+    }
+    for (const par of art.paragraphen.filter((x) => !z.section || x.id.endsWith(`-s${z.section}`)).slice(0, 5)) direkt.push({ ...(bySid.get(par.id) || { sectionId: par.id, score: 1, chunks: [] }), via: "suche" });
+  }
+  if (direkt.length) {
+    const ids = new Set(direkt.map((e) => e.sectionId));
+    const rest = primary.filter((e) => !ids.has(e.sectionId));
+    primary.length = 0;
+    primary.push(...direkt, ...rest.slice(0, 3));
+  }
   const chosen = new Set(primary.map((s) => s.sectionId));
 
   // Graph-Erweiterung 1: Querverweise der beiden besten Artikel
@@ -274,6 +340,9 @@ export function search(R, question, qvec, { topSections = 6, expand = 3, maxWiss
 // ---------------- Belegpaket ----------------
 const MOD = { darf: "darf", muss: "muss", darf_nicht: "darf nicht / kann nicht", ist: "ist", wird: "wird" };
 
+/** „(Ldr. I 18 § 3 und I 19 § 2)“ in Definitionen weglassen: kleine Modelle zitieren sie, obwohl sie nicht im Belegpaket liegen. */
+const ohneFundstellen = (t) => t.replace(/\s*\((?:vgl\. |siehe |z\. B\. )?(?:Ldr|Lnr)\.[^)]*\)/g, "");
+
 /**
  * Belegpaket für den Prompt; maxChars begrenzt die Länge (ca. 3,5 Zeichen je Token).
  * begriffe: Definitionen der erkannten Konzepte und der Begriffe aus den besten Belegen anhängen (max. maxBegriffe),
@@ -282,11 +351,14 @@ const MOD = { darf: "darf", muss: "muss", darf_nicht: "darf nicht / kann nicht",
 export function buildEvidence(R, result, { maxChars = 7600, begriffe = true, maxBegriffe = 8 } = {}) {
   const blocks = [];
   let used = 0;
+  // Platz für das Hintergrundwissen freihalten, sonst fällt es bei langen Paragraphen heraus
+  let frei = result.sections.reduce((n, s) => n + (R.wissenIndex?.get(s.sectionId)?.text.length + 120 || 0), 0);
   for (const s of result.sections) {
     const w = R.wissenIndex?.get(s.sectionId);
     if (w) {
-      const block = `[Wissen: ${w.titel}] – Hintergrundwissen aus knowledge.md (${w.status}), KEIN Sachsenspiegel-Text
+      const block = `[Wissen: ${w.titel}] – Hintergrundwissen, KEIN Sachsenspiegel-Text
 ${w.text}`;
+      frei -= w.text.length + 120;
       if (used + block.length > maxChars && blocks.length) continue;
       used += block.length;
       blocks.push({ sectionId: w.id, zitierform: `Wissen: ${w.titel}`, via: "wissen", wissen: true, text: block });
@@ -302,8 +374,8 @@ ${w.text}`;
     ];
     const orig = `Original (mittelniederdeutsch): ${p.text_original.text}`;
     let block = [...lines, orig].join("\n");
-    if (used + block.length > maxChars) block = lines.join("\n");
-    if (used + block.length > maxChars && blocks.length) break;
+    if (used + block.length > maxChars - frei) block = lines.join("\n");
+    if (used + block.length > maxChars - frei && blocks.length) continue;
     used += block.length;
     blocks.push({ sectionId: p.id, zitierform: p.zitierform, via: s.via, text: block });
   }
@@ -317,8 +389,8 @@ ${w.text}`;
     }
     for (const id of ids.filter((x) => x !== "rolle:person").slice(0, maxBegriffe)) {
       const c = R.matcher.byId.get(id);
-      const block = `[Begriff: ${c.label}] – Begriffserklärung des SachsenspiegelLab (${c.provenienz === "geprüft" ? "geprüft" : "KI-Entwurf"}), KEIN Sachsenspiegel-Text
-${c.definition.text}${c.formen_original?.length ? ` Im Text: ${c.formen_original.join(", ")}.` : ""}`;
+      const block = `[Begriff: ${c.label}] – Begriffserklärung, KEIN Sachsenspiegel-Text
+${ohneFundstellen(c.definition.text)}${c.formen_original?.length ? ` Im Text: ${c.formen_original.join(", ")}.` : ""}`;
       if (used + block.length > maxChars + 900) break;
       used += block.length;
       blocks.push({ sectionId: c.id, zitierform: `Begriff: ${c.label}`, via: "begriff", begriff: true, aliase: [c.label, c.label.replace(/\s*\(.*?\)\s*/g, " ").trim(), ...(c.alt_labels || []), ...(c.formen_original || [])], text: block });

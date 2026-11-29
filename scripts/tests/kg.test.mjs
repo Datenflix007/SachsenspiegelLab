@@ -111,7 +111,7 @@ test("knowledge.md: Abschnitte, Zitat [Wissen: …] und Auswahl nur bei Wortbezu
   assert.equal(ohne.urteil, "teilweise-unbelegt");
   assert.equal(ohne.ohneErklaerung.length, 1);
   assert.equal(pruefeZitate("Nur ein Begriff [Begriff: Gerade].", [], bt).urteil, "verworfen");
-  // Suche: Hintergrundfrage → Wissen; Rechtsfrage → kein Wissen
+  // Suche: Hintergrundfrage → Wissen; Rechtsfrage → zuerst der Text
   const kg = JSON.parse(await readFile(p("build/kg.json"), "utf8"));
   const idx = JSON.parse(await readFile(p("build/search-index.json"), "utf8"));
   const R = createRetriever({ chunks: idx.chunks, concepts: kg.concepts, articles: kg.articles, wissen: kg.wissen });
@@ -119,7 +119,7 @@ test("knowledge.md: Abschnitte, Zitat [Wissen: …] und Auswahl nur bei Wortbezu
   assert.equal(eike[0].zitierform, "Wissen: Eike von Repgow");
   assert.ok(eike.filter((b) => b.wissen).length <= 2);
   const witwe = buildEvidence(R, search(R, "Wer ist Vormund einer Witwe?", null));
-  assert.ok(!witwe.some((b) => b.wissen), "Rechtsfragen bekommen kein Hintergrundwissen");
+  assert.ok(!witwe.slice(0, 2).some((b) => b.wissen), "Bei Rechtsfragen steht der Sachsenspiegel-Text vor dem Hintergrundwissen");
   assert.ok(witwe[0].text.startsWith("[Ldr."));
 });
 
@@ -130,4 +130,56 @@ test("Prompt: Rückfrage enthält den Verlauf, Wissen-Regel", async () => {
   assert.match(m[1].content, /Bisheriger Verlauf/);
   assert.match(m[1].content, /Rückfrage: Und bei Kampf\?/);
   assert.match(m[1].content, /Wer ist Vormund einer Witwe\?/);
+});
+
+test("Fragen-Seite: geschlossene Fragen, Rückfragen, Fundstellen, Wiederholungen", async () => {
+  const { istGeschlossen, istRueckfrage, ohneWiederholung, buildMessages, ABLEHNUNG } = await import("../../js/kg/prompt.js");
+  const { zitateIn } = await import("../../js/kg/retrieve.js");
+  assert.ok(istGeschlossen("Darf ich meinem König Widerstand leisten?"));
+  assert.ok(istGeschlossen("Mein Pferd wurde verkauft. Kann ich es vom Käufer fordern?"));
+  assert.ok(!istGeschlossen("Wer gehört zu den Kurfürsten?"));
+  assert.ok(istRueckfrage("Und bei Kampf?"));
+  assert.ok(istRueckfrage("Gilt das auch für Witwen?"));
+  assert.ok(!istRueckfrage("Darf ich meinem König Widerstand leisten, ohne die Treue zu brechen?"));
+  assert.ok(!istRueckfrage("Was regelt Ldr. II 19?"));
+  assert.deepEqual(zitateIn("Ssp. Ldr. I 18, II 12 § 4, Lnr. 69; Seminar 17.11.2026").map((z) => `${z.articleId}/${z.section}`), ["lr-i-18/null", "lr-ii-12/4", "lehnrecht-69/null"]);
+  assert.equal(ohneWiederholung("Der Nachbar darf die Äste nicht abschneiden. Der Nachbar darf die Äste nicht abschneiden."), "Der Nachbar darf die Äste nicht abschneiden.");
+  const m = buildMessages("Und bei Kampf?", [], { verlauf: [{ frage: "Was gilt?", antwort: ABLEHNUNG }] });
+  assert.ok(!m[1].content.includes(ABLEHNUNG), "frühere Ablehnungen gehören nicht in den Prompt");
+});
+
+test("Nachbereitung: falsches Zitat wird berichtigt, geschlossene Frage bekommt immer ihr Nein", async () => {
+  const { nachbereiten, istGeschlossen } = await import("../../js/kg/prompt.js");
+  const { pruefeZitate } = await import("../../js/kg/cite.js");
+  const ev = [{ sectionId: "lr-ii-12-s15", zitierform: "Ldr. II 12 § 15", text: "[Ldr. II 12 § 15] – Urteilsschelte\nÜbersetzung: Wird ein Mann wegen eines Verbrechens gefangen und vor Gericht gebracht, so darf er kein Urteil schelten." }];
+  const check = (t) => pruefeZitate(t, ["lr-ii-12-s15"]);
+  const q = "Darf jemand, der wegen eines Verbrechens gefangen vor Gericht steht, ein Urteil schelten?";
+  for (const f of ["Macht sich ein Urteiler strafbar?", "Bricht ein Mann die Treue?", "Wird er frei?"]) assert.ok(istGeschlossen(f), f);
+  const a = await nachbereiten(q, ev, "Ein Mann, der wegen eines Verbrechens gefangen und vor Gericht gebracht wird, darf kein Urteil schelten [Ldr. II 12 § 1].", { stil: "erklaerend", check, chat: async () => "Nein" });
+  assert.match(a.text, /^Nein\. .*\[Ldr\. II 12 § 15\]/);
+  assert.equal(a.check.urteil, "ok");
+  const b = await nachbereiten(q, ev, "Das regelt die Gerichtsordnung der Grafen von Anhalt [Ldr. I 99 § 1].", { stil: "kurz", check, chat: async () => "Beleg 1: Nein" });
+  assert.match(b.text, /^Nein\. Entscheidend ist: „Wird ein Mann/);
+  assert.equal(b.check.urteil, "ok");
+  const u = await nachbereiten(q, ev, "Erfunden [Ldr. I 99 § 1].", { stil: "kurz", check, chat: async () => "Beleg 1: Unklar" });
+  assert.equal(u.check.urteil, "verworfen");
+});
+
+test("Deutung: allgemeine Frage findet den Rechtskontext, nur Graph-Begriffe zählen", async () => {
+  const { parseDeutung, sucheMitDeutung } = await import("../../js/kg/deuten.js");
+  const { richteZitate } = await import("../../js/kg/prompt.js");
+  const kg = JSON.parse(await readFile(p("build/kg.json"), "utf8"));
+  const idx = JSON.parse(await readFile(p("build/search-index.json"), "utf8"));
+  const R = createRetriever({ chunks: idx.chunks, concepts: kg.concepts, articles: kg.articles, wissen: kg.wissen });
+  const text = "Rechtsfragen: Was gilt für die Unfreiheit? | Woher kommt die Unfreiheit?\nBegriffe: Unfreiheit; Erfundenes\nStichwörter: frei; Gewalt";
+  assert.deepEqual(parseDeutung(text, kg.concepts).begriffe.map((c) => c.label), ["Unfreiheit (Eigenschaft)"]);
+  const opt = { embed: async () => null, chat: async () => text };
+  const r = await sucheMitDeutung(R, "Fand Eike Leibeigenschaft gerecht?", opt);
+  assert.ok(r.sections.some((s) => s.sectionId.startsWith("lr-iii-42-s")));
+  assert.equal((await sucheMitDeutung(R, "Was regelt Ldr. II 52?", opt)).deutung, null);
+  const ohne = await sucheMitDeutung(R, "Was gilt für Hopfen?", { ...opt, chat: async () => { throw new Error("weg"); } });
+  assert.ok(ohne.sections.length, "ohne Deutung wird normal gesucht");
+  const ev = [{ zitierform: "Begriff: Nachbarrecht", begriff: true, text: "" }];
+  assert.equal(richteZitate("Es geht um Nachbarn [Wissen: Nachbarrecht].", ev), "Es geht um Nachbarn [Begriff: Nachbarrecht].");
+  assert.equal(richteZitate("[Ldr. II 52 § 1] besagt, dass der Hopfen geteilt wird.", []), "Es gilt, dass der Hopfen geteilt wird [Ldr. II 52 § 1].");
 });

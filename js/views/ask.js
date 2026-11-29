@@ -276,12 +276,16 @@ export function renderAsk(ctx) {
         input.focus();
       } else if (del) {
         chats = chats.filter((c) => c.id !== del.dataset.del);
-        if (current?.id === del.dataset.del) current = null;
+        if (current?.id === del.dataset.del) {
+          current = null;
+          showAllExamples = false;
+        }
         saveChats(chats);
         renderSide();
         renderThread();
       } else if (e.target.closest("[data-new]")) {
         current = null;
+        showAllExamples = false;
         renderSide();
         renderThread();
         input.focus();
@@ -331,7 +335,7 @@ export function renderAsk(ctx) {
         <div class="chat-a">
           ${r.pending ? `<div class="ask-answer__text is-streaming" data-stream>${r.streamText ? formatAnswer(r.streamText, null) : `<p class="meta-source">${esc(r.pending)}</p>`}</div>` : answer}
           ${conceptLine(r)}
-          ${r.belege?.length ? `<details class="chat-ev" ${latest ? "open" : ""}><summary>Belege (${r.belege.filter((b) => !b.begriff).length}${r.belege.some((b) => b.begriff) ? ` + ${r.belege.filter((b) => b.begriff).length} Begriffe` : ""})</summary>${evidenceHtml(r)}</details>` : ""}
+          ${r.belege?.length ? `<details class="chat-ev"><summary>Belege (${r.belege.filter((b) => !b.begriff).length}${r.belege.some((b) => b.begriff) ? ` + ${r.belege.filter((b) => b.begriff).length} Begriffe` : ""})</summary>${evidenceHtml(r)}</details>` : ""}
           ${r.pending ? "" : feedbackHtml(r)}
         </div>
       </article>`;
@@ -365,17 +369,18 @@ export function renderAsk(ctx) {
         chats.unshift(current);
       }
       const verlauf = current.runden.filter((r) => r.antwort).map((r) => ({ frage: r.frage, antwort: r.antwort, belege: r.belege.map((b) => b.sectionId) }));
-      const r = { id: newId(), frage: q, pending: "Suche Belege …", belege: [] };
+      const r = { id: newId(), frage: q, pending: engine.ready ? "Frage wird gedeutet, Belege werden gesucht …" : "Suche Belege …", belege: [] };
       current.runden.push(r);
       current.geaendert = new Date().toISOString();
       renderSide();
       renderThread();
-      scrollToEnd();
+      scrollToRound();
       try {
         const res = await engine.retrieve(q, { verlauf });
         Object.assign(r, {
           konzepte: res.concepts,
           modalitaet: res.modality,
+          deutung: res.deutung?.begriffe || [],
           semantisch: res.dense,
           belege: res.evidence.map((b) => ({ sectionId: b.sectionId, zitierform: b.zitierform, via: b.via, wissen: !!b.wissen, begriff: !!b.begriff })),
         });
@@ -386,7 +391,7 @@ export function renderAsk(ctx) {
             r.streamText = t;
             const el = $(`[data-round="${CSS.escape(r.id)}"] [data-stream]`, root);
             if (el) el.innerHTML = formatAnswer(t, null);
-          }, { verlauf });
+          }, { verlauf, deutung: res.deutung });
           Object.assign(r, { antwort: a.text, ms: a.ms, modell: engine.modelId, urteil: a.check.urteil, gueltig: a.check.gueltig.map((z) => z.raw), ungueltig: a.check.ungueltig.map((z) => z.raw), ohneErklaerung: (a.check.ohneErklaerung || []).map((z) => z.raw), unbelegtTeile: a.check.unbelegt.length });
         }
       } catch (e) {
@@ -397,11 +402,11 @@ export function renderAsk(ctx) {
       saveChats(chats);
       busy = false;
       $("[data-send]", root).disabled = false;
-      renderThread();
-      scrollToEnd();
+      renderThread(); // nicht scrollen: die Antwort soll von oben lesbar sein
       return r;
     }
-    const scrollToEnd = () => thread.lastElementChild?.scrollIntoView({ block: "end", behavior: "smooth" });
+    /** Neue Frage an den oberen Rand holen (nur beim Absenden, nie nach der Antwort). */
+    const scrollToRound = () => thread.lastElementChild?.scrollIntoView({ block: "start", behavior: "smooth" });
 
     // ---------- Rückmeldung / Wissensbeiträge ----------
     root.addEventListener("click", (e) => {
@@ -551,7 +556,7 @@ function answerHtml(r) {
   const text = formatAnswer(r.antwort, r);
   return `<div class="ask-verdict ask-verdict--${verdict[0]}">${esc(verdict[1])}</div>
     ${r.urteil === "verworfen" ? `<details><summary>Verworfene Antwort trotzdem anzeigen</summary><div class="ask-answer__text">${text}</div></details>` : `<div class="ask-answer__text">${text}</div>`}
-    <p class="chat-meta">${esc(String(r.modell || "").replace(/^ollama:/, ""))} · ${((r.ms || 0) / 1000).toFixed(1)} s</p>`;
+    <p class="chat-meta">${esc(String(r.modell || "").replace(/^ollama:/, ""))} · ${((r.ms || 0) / 1000).toFixed(1)} s${r.deutung?.length ? ` · gesucht auch unter: ${esc(r.deutung.join(", "))}` : ""}</p>`;
 }
 
 function feedbackHtml(r) {
