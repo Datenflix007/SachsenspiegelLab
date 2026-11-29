@@ -17,6 +17,7 @@ const SHIELD_INFO = [
   ["Rot-silberner Schild", "Die Farbteilung markiert im Bild einen weiteren Schild. Ohne gesicherte Quelle wird daraus keine konkrete Familienzugehörigkeit abgeleitet."],
   ["Leerer Schild", "Der leere Schild passt zur in LR I 3 nicht eindeutig besetzten siebten Stufe. Ob das Bild absichtlich offen lässt oder nur vereinfacht, ist ungewiss."],
 ];
+const RANK_HUES = [210, 245, 280, 315, 350, 25, 60];
 // ---------- A · Lehnrecht / Heerschilde ----------
 function heerschild(data) {
   const steps = [
@@ -80,7 +81,7 @@ function heerschild(data) {
         </tr></thead>
         <tbody>
           ${steps.map(
-            (step, i) => html`<tr class="ladder__row" style="--level:${i}">
+            (step, i) => html`<tr class="ladder__row" style="--level:${i};--tier-hue:${RANK_HUES[i]}">
               <th scope="row">
                 <div class="ladder__rank">
                   <div class="ladder__step${i === steps.length - 1 ? " is-last is-open" : ""}"><span class="ladder__number">${i + 1}</span><span>${step.title}</span></div>

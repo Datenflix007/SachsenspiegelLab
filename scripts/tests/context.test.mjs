@@ -23,7 +23,7 @@ for (const [key, file] of Object.entries(FILES)) raw[key] = JSON.parse(await rea
 
 test("Kontextansicht erklärt die Modelle und staffelt die Heerschildstufen", () => {
   const markup = toHtml(renderContext({ data: buildData(raw) }).html);
-  const levels = [...markup.matchAll(/class="ladder__row" style="--level:(\d+)"/g)].map((match) => Number(match[1]));
+  const levels = [...markup.matchAll(/class="ladder__row" style="--level:(\d+);--tier-hue:\d+"/g)].map((match) => Number(match[1]));
   const heerschild = markup.slice(markup.indexOf('<section class="diagram" id="heerschild"'), markup.indexOf('<section class="diagram" id="grenzen"'));
 
   assert.match(markup, /verschiedene rechtliche Blickwinkel/);
