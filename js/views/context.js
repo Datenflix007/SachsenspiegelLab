@@ -8,22 +8,32 @@ const art = (data, id, label) => {
 };
 const links = (data, items) => html`<div class="diagram__links"><span>Zum Text:</span>${items.map(([id, l]) => art(data, id, l))}</div>`;
 
+const SHIELD_INFO = [
+  ["Adler", "Der Adler kann als Zeichen königlicher Herrschaft gelesen werden. Die Identifizierung bleibt eine Deutung des Bildmotivs, nicht eine sichere Wappenbestimmung."],
+  ["Bischof", "Die geistliche Figur verweist wahrscheinlich auf den geistlichen Fürstenstand. Sie zeigt eine Rolle, kein individuelles Wappen."],
+  ["Löwe", "Der Löwe lässt sich als Herrschafts- oder Rangzeichen verstehen. Eine eindeutige Zuordnung zu einem bestimmten Fürsten ist hier nicht belegt."],
+  ["Andreaskreuz", "Das Kreuzmotiv kann eine Rangstufe im Lehnsverband markieren. Eine konkrete Familie oder ein festes Wappen lässt sich daraus nicht sicher ableiten."],
+  ["Löwe mit Schrägbalken", "Die veränderte Löwenfigur könnte eine nachgeordnete oder unterschiedene Stufe anzeigen. Die genaue heraldische Bedeutung bleibt offen."],
+  ["Rot-silberner Schild", "Die Farbteilung markiert im Bild einen weiteren Schild. Ohne gesicherte Quelle wird daraus keine konkrete Familienzugehörigkeit abgeleitet."],
+  ["Leerer Schild", "Der leere Schild passt zur in LR I 3 nicht eindeutig besetzten siebten Stufe. Ob das Bild absichtlich offen lässt oder nur vereinfacht, ist ungewiss."],
+];
+
 // ---------- A · Lehnrecht / Heerschilde ----------
 function heerschild(data) {
   const steps = [
     ["König", "Spitze der lehnrechtlichen Ordnung"],
-    ["Geistliche Fürsten", "z. B. Bischöfe, Äbte, Äbtissinnen"],
+    ["Geistliche Fürsten", "Bischöfe, Äbte und Äbtissinnen mit Heerschild"],
     ["Weltliche Fürsten", "weltliche Fürsten des Reichs"],
     ["Freie Herren", "edelfreie Herren unterhalb der Fürsten"],
-    ["Mannen freier Herren", "Vasallen freier Herren; teils mit Schöffenbarfreien verbunden"],
+    ["Schöffenbarfreie", "Mannen freier Herren; ihre Stellung berührt sich mit dem fünften Schild"],
     ["Deren Mannen", "weitere nachgeordnete Lehnsleute"],
-    ["Stufe nicht eindeutig besetzt", "in der Quelle nicht klar einer festen Gruppe zugewiesen"],
+    ["Siebter Schild", "in der Quelle nicht eindeutig einer festen Gruppe zugewiesen"],
   ];
   const shields = data.pageByNumber.get(16);
   return html`<section class="diagram" id="heerschild" aria-labelledby="dA">
     <div class="diagram__head"><h2 id="dA">A · Lehnrecht / Heerschilde</h2><span class="flag flag--heuristic">schematisch</span></div>
     <p class="diagram__sub">Rang im Lehensverband – nicht Bevölkerungspyramide</p>
-    <p class="ladder__explanation">Von oben nach unten werden die Lehnsbeziehungen nachgeordnet. Die Einrückung veranschaulicht schematisch, dass der Spielraum zum Weiterverleihen mit jeder Stufe enger wird; sie steht nicht für eine genaue Menge an Land oder Lehen.</p>
+    <p class="diagram__prose">Der Sachsenspiegel ordnet hier, wer im Lehnsrecht wem ebenbürtig ist und vor wessen Mannen Zeugnis ablegen oder Urteil finden kann. Die Stufen sind deshalb eine Rangfolge innerhalb von Lehnsbeziehungen, keine vollständige Einteilung aller Menschen. Die Einrückung zeigt schematisch den engeren Spielraum zum Weiterverleihen; sie misst weder Landbesitz noch tatsächliche Macht.</p>
     <div class="ladder" role="list">
       ${steps.map(
         ([t, n], i) => html`<div class="ladder__row" style="--level:${i}" role="listitem">
@@ -39,6 +49,36 @@ function heerschild(data) {
       </a>
       <figcaption class="meta-source">Die Heerschilde in der Dresdner Bilderhandschrift, Bl. 4v (S. 16) – mit Markierungen im <a href="#page/16">Viewer</a>.</figcaption>
     </figure>
+    <div class="shield-explorer">
+      <h3>Bildmotive erkunden</h3>
+      <p class="meta-source">Wählen Sie einen Schild. Die Bezeichnung folgt dem sichtbaren Motiv; die vermutete Bedeutung bleibt ausdrücklich vorsichtig.</p>
+      <div class="shield-explorer__choices" role="group" aria-label="Heerschild und Bildmotiv auswählen">
+        ${SHIELD_INFO.map(([motif], i) => html`<button type="button" class="shield-choice" data-shield-choice="${i}" aria-pressed="${i === 0}">
+          <span class="shield-choice__number">Schild ${i + 1}</span><b>${steps[i][0]}</b><span>${motif}</span>
+        </button>`)}
+      </div>
+      <div class="shield-explorer__detail" aria-live="polite">
+        <b data-shield-name>Schild 1 · ${steps[0][0]} – ${SHIELD_INFO[0][0]}</b>
+        <p data-shield-description>${SHIELD_INFO[0][1]}</p>
+      </div>
+      <p class="meta-source">Die Abfolge orientiert sich am Bildstreifen der Dresdner Bilderhandschrift. Bildzeichen sind keine sichere Identifikation eines konkreten Wappens; auch die Deutung des siebten Schildes bleibt offen.</p>
+    </div>
+    <div class="diagram__section">
+      <h3>Was wird verliehen – und was erhält der Lehnsherr?</h3>
+      <p class="diagram__prose">Ein Lehen konnte ein Gut, ein Recht oder ein Amt umfassen. Der Mann erhielt daran eine rechtlich geregelte Nutzung und schuldete dem Herrn im Gegenzug Bindung und Pflichten. Umfang und Ertrag hingen vom jeweiligen Lehen ab – eine einheitliche „Rente“ für alle Stufen gab es nicht.</p>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th scope="col">Rang / Rolle</th><th scope="col">Mögliche Verleihung</th><th scope="col">Gegenleistung oder Ertrag</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">König</th><td>Reichsgut und Fahnenlehen; daran konnten weitere Lehen und Ämter anknüpfen.</td><td>Treue, Heerfahrt und Reichsdienst. Die konkrete Pflicht hing von Art und Bedingungen des Lehens ab.</td></tr>
+            <tr><th scope="row">Geistliche Fürsten</th><td>Nach Empfang des Fürstenlehens konnten Bischöfe, Äbte und Äbtissinnen im Rahmen ihrer Herrschaftsgüter weiterverleihen. Lehnrecht 1 nennt für Priester unter anderem Burglehen, Kirchen und dienstfreie Lehen.</td><td>Treue und die jeweils vereinbarten Dienste der Mannen; Einkünfte aus verliehenen Rechten oder Gütern nur, wenn diese im konkreten Fall vorgesehen waren.</td></tr>
+            <tr><th scope="row">Weltliche Fürsten und freie Herren</th><td>Güter und Rechte, über die sie selbst verfügten; die Weitergabe war an die eigene Lehnsbindung und die konkrete Rechtsform gebunden.</td><td>Huldigung, Dienst, Heerfahrt oder Gerichtspflichten. Nicht jedes Lehen brachte dieselben Leistungen oder Abgaben ein.</td></tr>
+            <tr><th scope="row">Nachgeordnete Mannen</th><td>Eine Weitergabe war nicht automatisch frei möglich; sie setzte ausreichende Lehnsgewere und die Regeln des Oberherrn voraus.</td><td>Der Lehnsherr erhielt vor allem Treue und Dienste. Zins oder andere Einnahmen sind für einzelne Rechte und Güter möglich, aber keine allgemeine „Lehensrente“.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="meta-source">Quellenhinweise: Ldr. III 52–53 zur Weitergabe von Fahnenlehen und Grafschaften; Lnr. 1 zu geistlichen Lehen; Lnr. 3–4 zu Huldigung und Reichsdienst; Lnr. 7 zu Grenzen der Weitergabe. Die Beispiele erklären Rechtsformen, nicht eine für alle Lehen geltende Abgabenordnung.</p>
+    </div>
     ${links(data, [["lr-i-3", "LR I 3"], ["lehnrecht-1", "Lehnrecht 1"], ["lehnrecht-2", "Lehnrecht 2"]])}
   </section>`;
 }
@@ -48,9 +88,13 @@ function grenzen(data) {
     <div class="diagram__head"><h2 id="dG">Grenzen der Heerschildordnung</h2></div>
     <p class="diagram__sub">Lehnsrechtliche Rangordnung – keine vollständige Sozialordnung</p>
     <div class="box-grid">
-      <div class="box box--lehn"><h3>Die Heerschilde erfassen vor allem:</h3><ul><li>den Lehensverband</li><li>König, geistliche und weltliche Fürsten</li><li>freie Herren und ihre Lehnsleute</li><li>Rangbeziehungen im Lehnrecht</li></ul></div>
-      <div class="box box--lehn"><h3>Nur begrenzt oder gar nicht erfasst:</h3><ul><li>Frauen</li><li>Juden</li><li>Bauern und grundherrlich Abhängige</li><li>städtische Handwerker und Kaufleute</li><li>Patrizier / Ratsfamilien</li></ul></div>
-      <div class="box box--key"><h3>Kernaussage</h3><p>Die Heerschildordnung bildet nur einen Teil der mittelalterlichen Gesellschaft ab. Für soziale Schichtung müssen auch Landrecht, Freiheit, Grundherrschaft, Religion und Stadt-Land-Unterschiede berücksichtigt werden.</p></div>
+      <div class="box box--lehn"><h3>Was die Ordnung sichtbar macht</h3><ul><li>Rang und Ebenbürtigkeit im Lehnsverband</li><li>Beziehungen zwischen Lehnsherren und Mannen</li><li>bestimmte Rechte zu Zeugnis, Urteil und Weitergabe</li></ul><p>Ihr Blick richtet sich auf lehnsfähige Personen und Rechtsbeziehungen, nicht auf die gesamte Bevölkerung.</p></div>
+      <div class="box box--lehn"><h3>Was nur teilweise vorkommt</h3><ul><li>Frauen: lehnsrechtliche Möglichkeiten waren eingeschränkt und abhängig vom konkreten Lehen</li><li>Juden: eigene rechtliche Zuordnungen, nicht in der Heerschildfolge abgebildet</li><li>Bauern, Laten und Eigenleute: unterschiedliche Formen von Freiheit, Besitz und Abhängigkeit</li><li>Stadtbewohner: städtische Rechte und Ämter passen nicht in diese Rangfolge</li></ul></div>
+      <div class="box box--key"><h3>Quellenkritische Grenze</h3><p>Die Heerschildordnung zeigt eine normative Rechtsvorstellung. Sie sagt nicht unmittelbar, wie häufig eine Stellung vorkam, wie viel Besitz jemand hatte oder wie Macht im Alltag ausgeübt wurde. Landrecht, Grundherrschaft, Geschlecht, Religion, Herkunft und Stadt-Land-Kontext müssen ergänzend betrachtet werden.</p></div>
+    </div>
+    <div class="box-grid diagram__followup">
+      <div class="box box--land"><h3>Auf dem Land</h3><p>Gerichtszugehörigkeit, Eigenbesitz, grundherrliche Bindungen und Dorfämter strukturierten die Stellung. Freie, Pfleghafte, Landsassen, Laten und Eigenleute sind keine einfache, überall gleiche Rangtreppe.</p></div>
+      <div class="box box--heck"><h3>In der Stadt</h3><p>Rat, Bürgerrecht, Zünfte und Zugang zu Handel oder Handwerk prägten andere Hierarchien. Ihre Gestalt variierte von Stadt zu Stadt; sie lässt sich nicht eins zu eins aus den ländlichen Kategorien ableiten.</p></div>
     </div>
     ${links(data, [["lr-i-3", "LR I 3"], ["lehnrecht-2", "Lehnrecht 2"]])}
   </section>`;
@@ -60,20 +104,37 @@ function grenzen(data) {
 function landrecht(data) {
   return html`<section class="diagram" id="landrecht" aria-labelledby="dB">
     <div class="diagram__head"><h2 id="dB">B · Landrecht / Rechtsstellungen</h2><span class="flag flag--recon" title="Hauptteil aus dem Wortlaut von LR I 2 rekonstruiert; die Vorlage lag nur teilweise vor">rekonstruiert</span></div>
-    <p class="diagram__sub">Drei Arten der Freiheit nach LR I 2 – unterschieden nach Gerichtszugehörigkeit</p>
-    <div class="box-grid">
-      <div class="box box--land"><h3>Schöffenbare</h3><p>volle Freie, schöffenbar; besuchen das Send des Bischofs und das Grafending unter Königsbann.</p></div>
-      <div class="box box--land"><h3>Pfleghafte</h3><p>Freie mit Eigen; besuchen das Send der Dompröpste und das Ding des Schultheißen; aus ihnen wird der Fronbote gewählt.</p></div>
-      <div class="box box--land"><h3>Landsassen</h3><p>Freie ohne Eigen im Land; besuchen das Send der Erzpriester und das Ding des Gografen.</p></div>
+    <p class="diagram__sub">Drei Arten der Freiheit nach LR I 2 – unterschieden durch Gerichtszugehörigkeit und Besitzbezug</p>
+    <p class="diagram__prose">Landrecht I 2 ordnet drei Gruppen freier Menschen anhand konkreter Rechte und Pflichten. Entscheidend sind unter anderem das besuchte geistliche Sendgericht, das zuständige weltliche Ding und die Frage, ob jemand Eigen im Land hat. Die Gruppen sind keine moderne soziale Klassenlehre und sollten nicht als starre, überall gültige Rangstufen verstanden werden.</p>
+    <div class="land-scheme" role="group" aria-label="Schaubild zu den drei Freiengruppen nach Landrecht I 2">
+      <div class="land-scheme__heading"><b>Landrecht I 2</b><span>Freiheit wird an Gericht und Eigenbesitz unterschieden</span></div>
+      <div class="box-grid">
+        <div class="box box--land"><h3>Schöffenbare</h3><p>Voll Freie mit Schöffenfähigkeit; sie besuchen das Send des Bischofs und das Grafending unter Königsbann.</p><span class="land-scheme__tag">Send: Bischof · Ding: Graf</span></div>
+        <div class="box box--land"><h3>Pfleghafte</h3><p>Freie mit Eigen; sie besuchen das Send der Dompröpste und das Ding des Schultheißen. Aus ihrem Kreis wird der Fronbote gewählt.</p><span class="land-scheme__tag">Send: Dompropst · Ding: Schultheiß</span></div>
+        <div class="box box--land"><h3>Landsassen</h3><p>Freie ohne Eigen im Land; sie besuchen das Send der Erzpriester und das Ding des Gografen.</p><span class="land-scheme__tag">Send: Erzpriester · Ding: Gograf</span></div>
+      </div>
+      <div class="land-scheme__basis"><span aria-hidden="true">↓</span> Unterscheidungsmerkmale: Gerichtsstand · Eigenbesitz · konkrete Pflichten</div>
     </div>
     <p class="eyebrow" style="margin:20px 0 8px">Nicht vollständig erfasst:</p>
     <div class="box-grid">
-      <div class="box box--heck"><h3>Laten / Eigenleute</h3><p>persönliche Abhängigkeit</p></div>
-      <div class="box box--heck"><h3>Ministeriale</h3><p>unfrei, aber oft sozial aufstiegsfähig</p></div>
-      <div class="box box--land"><h3>Frauen / Familien</h3><p>Rechte nach Geschlecht und Familienstand</p></div>
-      <div class="box box--land"><h3>Stadt / Dorf / Religion</h3><p>weitere rechtliche Zuordnungen</p></div>
+      <div class="box box--heck"><h3>Laten und Eigenleute</h3><p>Abhängigkeiten konnten an Person, Arbeit, Abgaben oder Grundherrschaft geknüpft sein; die Formen waren nicht einheitlich.</p></div>
+      <div class="box box--heck"><h3>Ministeriale</h3><p>Dienstleute in enger Herrschaftsbindung, die zugleich wichtige militärische und administrative Aufgaben übernehmen konnten.</p></div>
+      <div class="box box--land"><h3>Frauen und Familien</h3><p>Rechte und Handlungsspielräume unterschieden sich nach Geschlecht, Familienstand und konkreter Besitz- oder Lehnsform.</p></div>
     </div>
-    <p style="text-align:center;font-weight:600;margin:16px 0 0">Landrecht I 2 beschreibt Freie – nicht die ganze Gesellschaft.</p>
+    <div class="society-comparison">
+      <article class="society-comparison__panel society-comparison__panel--rural">
+        <span class="eyebrow">Land / Dorf</span>
+        <h3>Besitz, Gericht und Grundherrschaft</h3>
+        <p>Auf dem Land zählten Eigenbesitz, Abhängigkeit von einem Grundherrn, Gerichtszugehörigkeit und Pflichten in der Dorf- oder Bauerschaft. Bauermeister und Gemeinderechte bildeten eigene lokale Strukturen.</p>
+      </article>
+      <div class="society-comparison__divider" aria-hidden="true">≠</div>
+      <article class="society-comparison__panel society-comparison__panel--urban">
+        <span class="eyebrow">Stadt</span>
+        <h3>Bürgerrecht, Rat und Zunft</h3>
+        <p>Städtische Schichtung konnte Ratsfamilien und Patrizier, Kaufleute, Zunftmeister, Handwerker, Gesellen, Tagelöhner und Arme umfassen. Bürgerrecht und Zugang zu Rat oder Zunft waren je nach Stadt verschieden geregelt.</p>
+      </article>
+    </div>
+    <p class="diagram__prose">Diese Gegenüberstellung ist ein Lesehinweis, keine vollständige Ständetafel: Stadt und Land waren jeweils vielfältig, und Frauen, Geistliche sowie jüdische Bewohnerinnen und Bewohner hatten weitere, teils eigene Rechtslagen. Landrecht I 2 beschreibt Freie – nicht die ganze Gesellschaft.</p>
     ${links(data, [["lr-i-2", "LR I 2"], ["lr-i-16", "LR I 16"], ["lr-i-3", "LR I 3"]])}
   </section>`;
 }
@@ -159,6 +220,16 @@ function gesamt(data) {
   ];
   return html`<section class="diagram" id="gesamtmodell" aria-labelledby="dM">
     <div class="diagram__head"><h2 id="dM">Gesamtmodell der sozialen Stellung</h2><span class="flag flag--heuristic">heuristisch</span></div>
+    <p class="diagram__prose">Das Modell verbindet drei unterschiedliche Zugänge, ohne sie zu einer einzigen Rangliste zu verschmelzen. Die Pfeile markieren, wie sich die Perspektiven ergänzen und gemeinsam eine differenzierte Beschreibung ermöglichen.</p>
+    <div class="model-flow" aria-label="Heerschildordnung, Landrecht und Forschungsdeutung werden zur mehrdimensionalen Beschreibung einer Person verbunden">
+      <div class="model-flow__node model-flow__node--lehn"><b>A · Lehnsrang</b><span>Wer ist wem lehnsrechtlich zugeordnet?</span></div>
+      <span class="model-flow__join" aria-hidden="true">+</span>
+      <div class="model-flow__node model-flow__node--land"><b>B · Landrecht</b><span>Welche Freiheit, Gerichte und Pflichten gelten?</span></div>
+      <span class="model-flow__join" aria-hidden="true">+</span>
+      <div class="model-flow__node model-flow__node--heck"><b>C · Forschungsdeutung</b><span>Welche Kriterien erklären Unterschiede unter Freien?</span></div>
+      <span class="model-flow__arrow" aria-hidden="true">→</span>
+      <div class="model-flow__result"><b>Mehrdimensionale Einordnung</b><span>Eine Person kann mehrere Rechtsstellungen zugleich haben.</span></div>
+    </div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;align-items:start">
       <div style="display:grid;gap:10px">
         <div class="bar" style="margin:0">1. Teilmodelle</div>
@@ -199,6 +270,17 @@ const GROUPS = [
   ["Landsassen", "#ea580c", [1, 5, 3, 7, 4]],
   ["Laten / Eigenleute", "#78350f", [0.5, 1, 2, 10, 2]],
 ];
+const GROUP_RATIONALES = [
+  ["Oberste Position in der dargestellten Heerschildfolge.", "Modelliert den König als höchsten Rechts- und Herrschaftsträger, nicht als vergleichbare Bevölkerungsgruppe.", "Höchstwert steht für Reichs- und Gerichtsgewalt, nicht für privaten Grundbesitz.", "Niedrig, weil der König im Modell nicht als gewöhnlicher Lehnsvasall erscheint; es bedeutet nicht Pflichtenfreiheit.", "Höchstwert bezeichnet die zentrale Herrschaftsposition; LR I 2 ordnet den König nicht als eine der drei Freiengruppen ein."],
+  ["Fürsten stehen nahe an der Spitze der Lehnsordnung.", "Hohe Freiheit als Modellannahme für den fürstlichen Rang.", "Hoher angenommener Besitz- und Herrschaftsbezug, keine messbare Vermögensangabe.", "Dienstpflichten sind gegenüber dem König vorhanden, aber nicht mit denen nachgeordneter Mannen gleichgesetzt.", "Hohe landrechtliche Stellung als heuristische Übertragung; regionale Unterschiede bleiben unberücksichtigt."],
+  ["Ritter und Ministeriale werden als lehnsrechtlich wichtige Gruppe eingeordnet.", "Mittelwert, weil Ministerialität und persönliche Freiheit nicht deckungsgleich sind.", "Mittlere bis starke Verbindung zu Gut, Herkunft und Gericht; keine Besitzstatistik.", "Hoher Wert bildet die im Modell betonte Dienstbindung ab, nicht eine identische Pflicht jedes Einzelnen.", "Mittelwert als grobe Einordnung; die Rechtslage einzelner Ritter und Ministerialen war verschieden."],
+  ["Geistliche Fürsten werden im zweiten Schild verortet; „Geistliche“ ist hier eine vereinfachende Sammelgruppe.", "Hoher Modellwert berücksichtigt den besonderen geistlichen Status, nicht alle Kleriker gleichermaßen.", "Herrschaftsgüter geistlicher Institutionen sind gemeint, nicht persönliches Eigentum aller Geistlichen.", "Niedrigerer Wert steht für die anders geartete Bindung; weltliche Lehns- und Dienstpflichten konnten dennoch gelten.", "Hoher Wert für die Stellung geistlicher Fürsten, nicht für sämtliche Mitglieder des Klerus."],
+  ["Schöffenbarfreie erscheinen im fünften Schild als Mannen freier Herren.", "Hoher Wert folgt ihrer hervorgehobenen Freiheit im Landrecht I 2.", "Eigenbesitz und Gerichtsrechte prägen den hohen Modellwert; es ist keine Aussage über individuellen Reichtum.", "Niedrigerer Wert setzt die Gruppe im Modell von stärker dienstgebundenen Gruppen ab.", "Hoher Wert entspricht ihrer besonders starken landrechtlichen Stellung unter den Freien."],
+  ["Pfleghafte werden als freie, aber anders gerichtete und besitzbezogene Gruppe modelliert.", "Mittlerer Wert zwischen Schöffenbaren und stärker abhängigen Gruppen.", "Eigenbesitz ist in LR I 2 wichtig, aber der Score behauptet keine gleiche Vermögenshöhe.", "Mittlerer Wert ist eine Vergleichsannahme, keine aus LR I 2 abgeleitete Dienstquote.", "Mittlere Stellung im verwendeten Schema; die Quelle beschreibt konkrete Gerichte und Pflichten statt eines Zahlenranges."],
+  ["Niedriger Wert, weil Landsassen in der Heerschildordnung nur am Rand erscheinen.", "Mittlerer Wert steht für eine freie Gruppe, deren Rechtslage nicht der der Schöffenbaren entspricht.", "Niedriger angesetzt, weil LR I 2 sie als ohne Eigen im Land beschreibt.", "Der relativ hohe Wert ist eine schematische Annahme der Präsentationsgrafik und keine Aussage, dass alle Landsassen gleich viel Dienst schuldeten.", "Mittlerer Modellwert; LR I 2 nennt eigene Gerichtszugehörigkeit und Pflichten, keine numerische Rangstufe."],
+  ["Kein eigener Heerschildrang in der hier gezeigten Ordnung.", "Niedriger Wert veranschaulicht eingeschränkte Freiheit, nicht eine einheitliche Rechtslage aller Betroffenen.", "Niedriger Wert steht für begrenzten eigenen Besitzspielraum im Schema; die Verhältnisse waren vielfältig.", "Höchstwert deutet starke Abhängigkeit an, nicht eine messbare Dienstmenge oder überall gleiche Last.", "Niedriger Wert zeigt, dass diese Gruppe nicht als eine der drei Freiengruppen in LR I 2 erscheint."],
+];
+
 function radar(data) {
   const cx = 250, cy = 215, R = 150;
   const pt = (i, v) => {
@@ -211,23 +293,41 @@ function radar(data) {
   const labels = AXES.map((l, i) => {
     const [x, y] = pt(i, 12.2);
     const anchor = Math.abs(x - cx) < 10 ? "middle" : x > cx ? "start" : "end";
-    const parts = l.split(" / ");
+    const parts = l === "Rechtsstatus im Landrecht" ? ["Rechtsstatus", "im Landrecht"] : l.split(" / ");
     return parts.map((t, k) => `<text x="${x}" y="${y + (k - (parts.length - 1) / 2) * 15 + 4}" text-anchor="${anchor}" font-size="13" font-weight="700">${t}${k < parts.length - 1 ? " /" : ""}</text>`).join("");
   }).join("");
   const series = GROUPS.map(([name, color, vals], gi) => `<g data-series="${gi}"><polygon points="${vals.map((v, i) => pt(i, v).join(",")).join(" ")}" fill="${color}" fill-opacity=".06" stroke="${color}" stroke-width="2.4" stroke-linejoin="round"/>${vals.map((v, i) => `<circle cx="${pt(i, v)[0]}" cy="${pt(i, v)[1]}" r="4" fill="${color}"><title>${name}: ${AXES[i]} ≈ ${v}</title></circle>`).join("")}</g>`).join("");
   const svg = `<svg class="svg-diagram" viewBox="-40 0 580 440" role="img" aria-labelledby="rdT rdD" style="max-width:720px;margin:0 auto"><title id="rdT">Netzdiagramm der sozialen Stellung</title><desc id="rdD">Acht soziale Gruppen auf fünf Dimensionen (0–10, außen stärkere Ausprägung). Heuristische Werte nach dem Tafelbild.</desc>${grid}${spokes}${ticks}${series}${labels}</svg>`;
   return html`<section class="diagram" id="netz" aria-labelledby="dN">
     <div class="diagram__head"><h2 id="dN">Netzdiagramm der sozialen Stellung</h2><span class="flag flag--heuristic">heuristisch</span></div>
-    <p class="diagram__sub">Außen = stärkere Ausprägung der jeweiligen Dimension. Gruppen über die Legende ein-/ausblenden.</p>
+    <p class="diagram__sub">Die Linien zeigen ein mehrdimensionales Deutungsmodell. Gruppen über die Legende ein- und ausblenden; Erklärung und Wertetabelle sind standardmäßig geschlossen.</p>
     ${raw(svg)}
     <div class="legend" role="group" aria-label="Soziale Gruppen (im Sachsenspiegel)">
       ${GROUPS.map(([n, c], i) => html`<button type="button" aria-pressed="true" data-series-toggle="${i}"><i style="background:${c}"></i>${n}</button>`)}
     </div>
-    <details style="margin-top:10px"><summary class="meta-source">Werte als Tabelle</summary>
-      <div class="table-wrap"><table class="data-table" style="margin-top:8px"><thead><tr><th>Gruppe</th>${AXES.map((a) => html`<th>${a}</th>`)}</tr></thead>
-      <tbody>${GROUPS.map(([n, , v]) => html`<tr><td><b>${n}</b></td>${v.map((x) => html`<td>${x}</td>`)}</tr>`)}</tbody></table></div>
+    <details class="radar-details">
+      <summary>Skala, Begründung der Werte und Auswertung</summary>
+      <div class="radar-details__body">
+        <p><b>Was die Zahlen bedeuten:</b> Die Skala 0–10 ist eine ordinale, redaktionelle Einschätzung nach dem Vorbild der Präsentationsgrafik – keine Messung mittelalterlicher Wirklichkeit. Höhere Werte bedeuten eine stärkere Ausprägung der jeweiligen Achse, aber nicht automatisch mehr Ansehen oder „bessere“ Stellung.</p>
+        <ul class="radar-axis-notes">
+          <li><b>Lehnsrang / Heerschild:</b> Nähe zur Spitze der lehnsrechtlichen Rangordnung.</li>
+          <li><b>Freiheit / Unfreiheit:</b> 0 steht im Schema für starke Abhängigkeit, 10 für weitgehende Freiheit.</li>
+          <li><b>Besitz / Herkunft / Gerichtsstand:</b> angenommene Bedeutung von Eigen, Herkunft und eigener Gerichtszuständigkeit – nicht Geldvermögen.</li>
+          <li><b>Herrschaftsbindung / Dienst:</b> Intensität der im Modell angenommenen Bindungs- und Dienstpflichten; mehr bedeutet hier stärkere Verpflichtung, nicht höheren Rang.</li>
+          <li><b>Rechtsstatus im Landrecht:</b> Nähe zu den in LR I 2 beschriebenen privilegierten Freien; für Gruppen außerhalb dieses Artikels nur eine grobe Vergleichsmarke.</li>
+        </ul>
+        <div class="table-wrap"><table class="data-table radar-table">
+          <thead><tr><th scope="col">Gruppe</th>${AXES.map((a) => html`<th scope="col">${a}</th>`)}</tr></thead>
+          <tbody>${GROUPS.map(([n, , values], groupIndex) => html`<tr><th scope="row">${n}</th>${values.map((value, axisIndex) => html`<td><b>${value}</b><small>${GROUP_RATIONALES[groupIndex][axisIndex]}</small></td>`)}</tr>`)}</tbody>
+        </table></div>
+        <div class="radar-reading">
+          <h3>Was das Modell über die Lehnsordnung erkennen lässt</h3>
+          <p>Die Profile kreuzen sich: Ein hoher Lehnsrang geht nicht automatisch mit derselben Dienstlast einher wie eine nachgeordnete Lehnsstellung. Ebenso sind Freiheit, Besitz und Gerichtsstand eigene Achsen. Besonders wichtig ist, dass geistliche Fürsten, Schöffenbare und Landsassen nicht auf derselben Rechtsgrundlage verglichen werden.</p>
+          <p>Das Netz macht damit sichtbar, dass die Gesellschaft nicht als eine einzige Leiter beschrieben werden kann. Die Werte vereinfachen jedoch lokale Unterschiede und wechselnde Rechtslagen stark; sie sind ein Gesprächs- und Leseinstrument, kein Beweis für tatsächliche soziale Verhältnisse.</p>
+        </div>
+      </div>
     </details>
-    <p style="text-align:center;font-weight:600;margin:14px 0 0">Die soziale Stellung ergibt sich aus dem Zusammenspiel mehrerer rechtlicher und sozialer Dimensionen.</p>
+    <p class="radar-conclusion">Die soziale Stellung ergibt sich aus dem Zusammenspiel mehrerer rechtlicher und sozialer Dimensionen.</p>
     ${links(data, [["lr-i-2", "LR I 2"], ["lr-i-3", "LR I 3"], ["lr-i-16", "LR I 16"], ["lehnrecht-2", "Lehnrecht 2"]])}
   </section>`;
 }
@@ -249,6 +349,17 @@ export function renderContext(ctx, anchor) {
     </div>
   </div>`;
   function mount(root) {
+    $$("[data-shield-choice]", root).forEach((button) =>
+      button.addEventListener("click", () => {
+        $$("[data-shield-choice]", root).forEach((choice) => choice.setAttribute("aria-pressed", String(choice === button)));
+        const index = Number(button.dataset.shieldChoice);
+        const [motif, description] = SHIELD_INFO[index];
+        const heading = $("[data-shield-name]", root);
+        const detail = $("[data-shield-description]", root);
+        if (heading) heading.textContent = `Schild ${index + 1} · ${button.querySelector("b").textContent} – ${motif}`;
+        if (detail) detail.textContent = description;
+      })
+    );
     $$("[data-series-toggle]", root).forEach((b) =>
       b.addEventListener("click", () => {
         const on = b.getAttribute("aria-pressed") !== "true";

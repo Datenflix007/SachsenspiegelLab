@@ -29,4 +29,10 @@ test("Kontextansicht erklärt die Modelle und staffelt die Heerschildstufen", ()
   assert.match(markup, /Hecks Deutungsmodell ist eine spätere Forschungsperspektive/);
   assert.match(markup, /Spielraum zum Weiterverleihen/);
   assert.deepEqual(levels, [0, 1, 2, 3, 4, 5, 6]);
+  assert.equal((markup.match(/data-shield-choice="/g) || []).length, 7);
+  assert.match(markup, /einheitliche „Rente“/);
+  assert.match(markup, /Bürgerrecht, Rat und Zunft/);
+  assert.match(markup, /model-flow__arrow/);
+  assert.match(markup, /<details class="radar-details">/);
+  assert.match(markup, /ordinale, redaktionelle Einschätzung/);
 });
