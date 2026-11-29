@@ -311,7 +311,7 @@ mark, .hit { background: var(--mark); color: inherit; border-radius: 3px; paddin
 .flag--recon { color: var(--warn); border-color: currentColor; }
 
 .ladder-table-wrap { margin-top: 16px; border: 0; }
-.ladder-table { width: 100%; min-width: 900px; table-layout: fixed; border-collapse: collapse; font-size: .82rem; }
+.ladder-table { width: 100%; min-width: 900px; table-layout: fixed; border-collapse: separate; border-spacing: 0 12px; font-size: .82rem; }
 .ladder-table__rank-col { width: 22%; }
 .ladder-table th, .ladder-table td { padding: 10px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
 .ladder-table thead th { position: sticky; top: 0; z-index: 2; background: var(--bar); color: var(--bar-text); font-weight: 700; }
