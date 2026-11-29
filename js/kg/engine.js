@@ -2,7 +2,7 @@
 // beantwortet sie mit einem lokalen Sprachmodell (WebLLM, WebGPU). Alles läuft im Browser.
 
 import { createRetriever, search, buildEvidence, dequantize } from "./retrieve.js";
-import { buildMessages, cleanAnswer, stilFuer } from "./prompt.js";
+import { buildMessages, cleanAnswer, istRueckfrage, richteZitate, setzeUrteil, stilFuer, urteilMessages } from "./prompt.js";
 import { pruefeZitate } from "./cite.js";
 
 // Fest gepinnte Versionen (müssen zu build/manifest.json bzw. zur geprüften Modellliste passen)
@@ -140,7 +140,8 @@ export class QaEngine {
    */
   async retrieve(question, { verlauf = [] } = {}) {
     await this.loadIndex();
-    const last = verlauf.at(-1);
+    // Eine neue, eigenständige Frage im selben Gespräch darf nicht mit den Belegen der vorigen vermischt werden.
+    const last = istRueckfrage(question) ? verlauf.at(-1) : null;
     const res = search(this.R, question, await this.embed(question));
     if (last) {
       // Rückfrage: zuerst die Treffer der Rückfrage selbst (ihre eigenen Begriffe zählen), dann Treffer im Kontext
@@ -186,11 +187,12 @@ export class QaEngine {
       headers: { "content-type": "application/json" },
       body: JSON.stringify({ model: this.ollama.model, messages, stream: true, think: false, options: { temperature: 0.1, top_p: 0.9, num_predict: 700, num_ctx: 8192 } }),
     });
-    if (!res.ok || !res.body) throw new Error(`Ollama: HTTP ${res.status}`);
+    if (!res.ok || !res.body) throw new Error(`Ollama: ${(await res.json().catch(() => null))?.error || `HTTP ${res.status}`}`);
     const reader = res.body.getReader();
     const dec = new TextDecoder();
     let buf = "";
     let text = "";
+    let fertig = false;
     for (;;) {
       const { value, done } = await reader.read();
       if (done) break;
@@ -201,10 +203,14 @@ export class QaEngine {
         buf = buf.slice(nl + 1);
         if (!line) continue;
         const j = JSON.parse(line);
+        if (j.error) throw new Error(`Ollama: ${j.error}`);
         text += j.message?.content || "";
+        fertig ||= j.done;
         onToken?.(cleanAnswer(text));
       }
     }
+    if (!fertig) throw new Error("Ollama hat die Verbindung vor dem Ende der Antwort getrennt (Modell abgestürzt oder zu wenig Speicher?).");
+    if (!cleanAnswer(text)) throw new Error("Ollama hat eine leere Antwort geliefert.");
     return text;
   }
 
@@ -214,10 +220,14 @@ export class QaEngine {
 
   /** Antwort erzeugen; onToken erhält den bisherigen Text. */
   async answer(question, evidence, onToken, { verlauf = [] } = {}) {
+    if (!istRueckfrage(question)) verlauf = [];
     const check = (text) => pruefeZitate(text, evidence.filter((b) => !b.wissen && !b.begriff).map((b) => b.sectionId), { wissenTitel: evidence.filter((b) => b.wissen).map((b) => b.zitierform.replace(/^Wissen:\s*/, "")), begriffTitel: evidence.filter((b) => b.begriff).map((b) => b.aliase || [b.zitierform.replace(/^Begriff:\s*/, "")]) });
     if (this.ollama && !this.llm) {
       const t0 = performance.now();
-      const clean = cleanAnswer(await this.answerOllama(buildMessages(question, evidence, { verlauf, stil: stilFuer(this.ollama.model) }), onToken));
+      const stil = stilFuer(this.ollama.model);
+      let clean = richteZitate(cleanAnswer(await this.answerOllama(buildMessages(question, evidence, { verlauf, stil }), onToken)), evidence);
+      const um = urteilMessages(question, clean, stil);
+      if (um) clean = setzeUrteil(clean, await this.answerOllama(um).catch(() => ""));
       return { text: clean, ms: Math.round(performance.now() - t0), check: check(clean) };
     }
     if (!this.llm) throw new Error("Kein Sprachmodell geladen.");
@@ -237,7 +247,12 @@ export class QaEngine {
       text += chunk.choices[0]?.delta?.content || "";
       onToken?.(cleanAnswer(text));
     }
-    const clean = cleanAnswer(text);
+    let clean = richteZitate(cleanAnswer(text), evidence);
+    const um = urteilMessages(question, clean, stilFuer(this.modelId));
+    if (um) {
+      const u = await this.llm.chat.completions.create({ messages: um, temperature: 0, max_tokens: 8, ...(m?.thinking ? { extra_body: { enable_thinking: false } } : {}) }).catch(() => null);
+      clean = setzeUrteil(clean, u?.choices?.[0]?.message?.content || "");
+    }
     return { text: clean, ms: Math.round(performance.now() - t0), check: check(clean) };
   }
 }

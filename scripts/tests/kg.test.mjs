@@ -111,7 +111,7 @@ test("knowledge.md: Abschnitte, Zitat [Wissen: …] und Auswahl nur bei Wortbezu
   assert.equal(ohne.urteil, "teilweise-unbelegt");
   assert.equal(ohne.ohneErklaerung.length, 1);
   assert.equal(pruefeZitate("Nur ein Begriff [Begriff: Gerade].", [], bt).urteil, "verworfen");
-  // Suche: Hintergrundfrage → Wissen; Rechtsfrage → kein Wissen
+  // Suche: Hintergrundfrage → Wissen; Rechtsfrage → zuerst der Text
   const kg = JSON.parse(await readFile(p("build/kg.json"), "utf8"));
   const idx = JSON.parse(await readFile(p("build/search-index.json"), "utf8"));
   const R = createRetriever({ chunks: idx.chunks, concepts: kg.concepts, articles: kg.articles, wissen: kg.wissen });
@@ -119,7 +119,7 @@ test("knowledge.md: Abschnitte, Zitat [Wissen: …] und Auswahl nur bei Wortbezu
   assert.equal(eike[0].zitierform, "Wissen: Eike von Repgow");
   assert.ok(eike.filter((b) => b.wissen).length <= 2);
   const witwe = buildEvidence(R, search(R, "Wer ist Vormund einer Witwe?", null));
-  assert.ok(!witwe.some((b) => b.wissen), "Rechtsfragen bekommen kein Hintergrundwissen");
+  assert.ok(!witwe.slice(0, 2).some((b) => b.wissen), "Bei Rechtsfragen steht der Sachsenspiegel-Text vor dem Hintergrundwissen");
   assert.ok(witwe[0].text.startsWith("[Ldr."));
 });
 
@@ -130,4 +130,20 @@ test("Prompt: Rückfrage enthält den Verlauf, Wissen-Regel", async () => {
   assert.match(m[1].content, /Bisheriger Verlauf/);
   assert.match(m[1].content, /Rückfrage: Und bei Kampf\?/);
   assert.match(m[1].content, /Wer ist Vormund einer Witwe\?/);
+});
+
+test("Fragen-Seite: geschlossene Fragen, Rückfragen, Fundstellen, Wiederholungen", async () => {
+  const { istGeschlossen, istRueckfrage, ohneWiederholung, buildMessages, ABLEHNUNG } = await import("../../js/kg/prompt.js");
+  const { zitateIn } = await import("../../js/kg/retrieve.js");
+  assert.ok(istGeschlossen("Darf ich meinem König Widerstand leisten?"));
+  assert.ok(istGeschlossen("Mein Pferd wurde verkauft. Kann ich es vom Käufer fordern?"));
+  assert.ok(!istGeschlossen("Wer gehört zu den Kurfürsten?"));
+  assert.ok(istRueckfrage("Und bei Kampf?"));
+  assert.ok(istRueckfrage("Gilt das auch für Witwen?"));
+  assert.ok(!istRueckfrage("Darf ich meinem König Widerstand leisten, ohne die Treue zu brechen?"));
+  assert.ok(!istRueckfrage("Was regelt Ldr. II 19?"));
+  assert.deepEqual(zitateIn("Ssp. Ldr. I 18, II 12 § 4, Lnr. 69; Seminar 17.11.2026").map((z) => `${z.articleId}/${z.section}`), ["lr-i-18/null", "lr-ii-12/4", "lehnrecht-69/null"]);
+  assert.equal(ohneWiederholung("Der Nachbar darf die Äste nicht abschneiden. Der Nachbar darf die Äste nicht abschneiden."), "Der Nachbar darf die Äste nicht abschneiden.");
+  const m = buildMessages("Und bei Kampf?", [], { verlauf: [{ frage: "Was gilt?", antwort: ABLEHNUNG }] });
+  assert.ok(!m[1].content.includes(ABLEHNUNG), "frühere Ablehnungen gehören nicht in den Prompt");
 });

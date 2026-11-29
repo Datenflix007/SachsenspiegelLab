@@ -224,6 +224,14 @@ Seite verwendet den OCR-Text der Edition; jeder Paragraph wurde am Druckbild geg
 
 <!-- ===== 3. Gesellschaft: Freiheit, Stand, Rang ===== -->
 
+## Nicht vorhandene Artikel
+
+Status: KI-Entwurf · Quellen: Edition Lübben 1879
+
+In der hier benutzten Ausgabe fehlen einzelne Artikelnummern, weil die Handschriften und Ausgaben verschieden zählen. Landrecht I 26
+und II 19 haben hier keinen eigenen Text; was andere Ausgaben als II 19 zählen, steht hier unter II 18. Wird nach einer solchen Nummer
+gefragt, lautet die Antwort: Dieser Artikel fehlt in dieser Ausgabe und es gibt hier keinen eigenen Inhalt dazu.
+
 ## Mittelalterliche Gesellschaft und Ständepyramide
 
 Status: KI-Entwurf · Quellen: Bosl, Die Gesellschaft in der Geschichte des Mittelalters, S. 61–83 (Exzerpt); Heusler, Institutionen 1, S. 153–189 (Exzerpt); Seminar 17.11.2026
@@ -303,6 +311,14 @@ Bauern gehörten, und fasste Pfleghafte und Landsassen als Neufreie zusammen; an
 Stand mit vielen aufgestiegenen Ministerialen. Karl Bosl unterschied verschiedene Formen von Freiheit und Unfreiheit, darunter eine
 „freie Unfreiheit“ durch Herrenschutz. Solche Begriffe sind Deutungen der Forschung und stehen nicht bei Eike.
 
+## Altfreie und Neufreie
+
+Status: KI-Entwurf · Quellen: Ssp. Ldr. I 2; Heck, Übersetzungsprobleme im frühen Mittelalter (1931), S. 198–199 (Exzerpt)
+
+Nein, Eike unterscheidet Altfreie und Neufreie nicht. Die Wörter stammen aus der Forschung, vor allem von Philipp Heck, der die
+Schöffenbaren als Altfreie und die Pfleghaften und Landsassen als Neufreie deutete. Eike selbst gliedert die Freien in
+Schöffenbarfreie, Pfleghafte und Landsassen.
+
 ## Fürsten und freie Herren
 
 Status: KI-Entwurf · Quellen: Ssp. Ldr. III 45, III 53–58; Allgemeinwissen
@@ -318,6 +334,15 @@ Status: KI-Entwurf · Quellen: Bosl, S. 25–56 (Exzerpt); Ssp. Ldr. I 20, I 27;
 Adel beruht auf vornehmer Geburt, Herrschaft und Besitz. Ritter ist dagegen, wer schwer bewaffnet zu Pferd dient und ritterlich lebt;
 das konnten freie Adlige ebenso sein wie unfreie Dienstmannen. „Von ritterlicher Art“ ist im Sachsenspiegel, wessen Vater und Großvater
 Ritter waren. Nur solche Leute vererben Heergewäte und können ihren Frauen eine reiche Morgengabe geben.
+
+## Ministeriale und Landsassen im Vergleich
+
+Status: KI-Entwurf · Quellen: Ssp. Ldr. III 80 § 2, III 42, I 2; Seminar; Allgemeinwissen
+
+Ja, ein unfreier Ministerialer konnte sozial höher stehen als ein freier Landsasse. Rechtlich steht der Landsasse besser, denn er ist
+frei, der Ministeriale dagegen gehört einem Herrn. Nach Dienst, Nähe zum Herrn, Besitz und ritterlicher Lebensweise konnte der
+Ministeriale aber mächtiger und angesehener sein. Wer als Dienstmann freigelassen wird, erhält nur das Recht freier Landsassen.
+Rechtsstatus und soziales Ansehen sind also zu unterscheiden.
 
 ## Ministeriale und Dienstmannen
 
@@ -345,6 +370,14 @@ beschränkte Eheschließung, die aber nicht alle überall vorkamen. Das Kind fol
 Gott habe alle Menschen nach seinem Bild geschaffen und erlöst; Unfreiheit komme aus Zwang, Gefangenschaft und unrechter Gewalt, die
 man aus Gewohnheit für Recht halte. Die damals üblichen Ableitungen von Kain, Ham, Ismael und Esau weist er zurück. Praktische Folgen
 für das geltende Recht zieht er daraus nicht.
+
+## Unfreiheit und Bibel
+
+Status: KI-Entwurf · Quellen: Ssp. Ldr. III 42 § 3, III 42 § 6
+
+Nein, Eike rechtfertigt die Unfreiheit nicht mit der Bibel, er argumentiert mit der Bibel gegen sie. Gott hat den Menschen nach seinem
+Bild geschaffen, Arme wie Reiche. Die Herleitungen von Kain, Ham, Ismael und Esau weist er zurück. Nach rechter Wahrheit stammt
+Unfreiheit aus Zwang, Gefangenschaft und unrechter Gewalt, die man aus Gewohnheit für Recht hält.
 
 ## Rechtlosigkeit und Ehrlosigkeit
 
@@ -504,6 +537,14 @@ dreizehn Jahre und sechs Wochen. Ab da kann man eigene Rechte wahrnehmen. „Zu 
 voll mündig, mit sechzig ist man über seine Tage hinaus. Kennt man das Alter nicht, achtet man auf Bart- und Körperhaare. Kinder unter
 ihren Jahren können ihr Leben nicht verwirken. Die oft genannte Grenze von vierzehn Jahren stammt nicht aus dem Sachsenspiegel.
 
+## Erbfähigkeit und Alter: keine Grenze von 14 Jahren
+
+Status: KI-Entwurf · Quellen: Ssp. Ldr. I 33, I 42, Lnr. 26
+
+Die Voraussetzung einer Grenze von vierzehn Jahren stimmt nicht: Der Sachsenspiegel kennt sie nicht. Erben kann schon ein Kind, sogar
+ein nach dem Tod des Vaters lebend geborenes; es steht dann unter Vormundschaft. Vom Erben zu unterscheiden ist die Mündigkeit: „zu
+seinen Jahren“ mit etwa zwölf, im Lehnrecht mit dreizehn Jahren und sechs Wochen, „zu seinen Tagen“ mit einundzwanzig.
+
 ## Ehe und eheliche Geburt
 
 Status: KI-Entwurf · Quellen: Ssp. Ldr. I 36–37, I 45, I 51, II 23, III 27, III 45, III 74
@@ -512,6 +553,15 @@ Mit der Trauung wird der Mann Vormund der Frau, mit dem Betreten seines Bettes w
 haben Anteil an Stand und Erbe, unehelich geborene sind rechtlos. Wird eine unwissentlich ungültige Ehe getrennt, bleiben die bis dahin
 gezeugten Kinder ehelich. Verwitwete dürfen beliebig oft wieder heiraten. Scheidung meint hier die gerichtliche Trennung, bei der die
 Frau Gerade, Musteil, Leibzucht am Eigen und Eingebrachtes behält.
+
+## Scheidung und Tod des Mannes: was der Frau bleibt
+
+Status: KI-Entwurf · Quellen: Ssp. Ldr. III 74, I 24, I 21, III 76
+
+Bei der gerichtlichen Scheidung behält die Frau Gerade, Musteil, die Leibzucht am Eigen ihres Mannes und was sie eingebracht hat. Nach
+dem Tod des Mannes erhält sie Morgengabe, Gerade und Musteil und behält ihre Leibzucht auf Lebenszeit; das übrige Erbe fällt an die
+Erben, das Heergewäte an den nächsten Schwertmagen. Gemeinsam sind Gerade, Musteil und Leibzucht; erst im Todesfall tritt die
+Auseinandersetzung mit den Erben hinzu.
 
 ## Knechte, Mägde und Gesinde
 
@@ -631,6 +681,14 @@ Das Nachbarrecht ordnet das enge Zusammenleben im Dorf. Die Dachtraufe darf nich
 Schweinekoben stehen drei Fuß vom Zaun, Funken dürfen nicht hinüberfliegen, Äste und Hopfen nicht schaden. Zäune flicht man mit den
 Ästen zum eigenen Hof, Grenzzeichen setzt man im Beisein des Nachbarn. Viele dieser Grundsätze leben im heutigen Nachbarrecht fort.
 
+## Sachsenspiegel heute: kein geltendes Recht
+
+Status: KI-Entwurf · Quellen: Ssp. Ldr. II 52 § 2; Allgemeinwissen
+
+Ob man heute etwas darf, entscheidet das geltende Recht (in Deutschland etwa das Bürgerliche Gesetzbuch), nicht der Sachsenspiegel. Er
+kann nur sagen, was um 1230 galt. Für den Ast des Nachbarn hieß das: Äste sollen nicht zum Schaden des Nachbarn über den Zaun ragen;
+ein Recht des Nachbarn, sie selbst abzuschneiden, steht dort nicht ausdrücklich.
+
 ## Ostsiedlung und neue Dörfer
 
 Status: KI-Entwurf · Quellen: Ssp. Ldr. III 79; Seminar 03.11.2026 und 17.11.2026; Allgemeinwissen
@@ -662,12 +720,20 @@ Dorfgericht des Bauermeisters. Daneben stehen Lehnsgericht, Hofgericht und das g
 
 ## Richter und Schöffen
 
-Status: KI-Entwurf · Quellen: Seminar 03.11.2026; Ssp. Ldr. I 62, II 12, III 30, III 69
+Status: KI-Entwurf · Quellen: Seminar 03.11.2026; Ssp. Ldr. III 30 § 2, I 62, II 12, III 69
 
 Der mittelalterliche Richter urteilt nicht selbst. Er eröffnet und leitet das Verfahren, fragt die Schöffen oder Dingleute nach dem
 Urteil und verkündet und vollstreckt es. Die Urteiler „finden“ das Recht, das als schon vorhanden gilt. Eike sagt ausdrücklich, der
 Richter solle allen ein gleicher Richter sein und Urteile weder finden noch schelten. Diese Trennung von Verhandlungsleitung und
 Urteil lebt in Schöffen- und Geschworenengerichten fort; der moderne Berufsrichter dagegen vereint beides.
+
+## Urteil und Strafe: der Richter findet sie nicht
+
+Status: KI-Entwurf · Quellen: Ssp. Ldr. III 30 § 2, Ldr. II 12, I 62
+
+Die Voraussetzung, der Richter finde das Urteil oder lege die Strafe fest, stimmt nicht. Der Richter soll Urteile weder finden noch
+schelten. Er fragt die Urteiler (Schöffen oder Dingleute); sie finden das Urteil und damit die Strafe, der Richter verkündet und
+vollstreckt es. Welche Strafe auf welche Tat steht, ergibt sich aus dem Recht.
 
 ## Gerichtliche Sitzordnung
 
@@ -797,12 +863,21 @@ kirchliche **Bann** trifft die Seele und wirkt weltlich nur, wenn die Acht folgt
 
 ## Urteilsschelte und Rechtszug
 
-Status: KI-Entwurf · Quellen: Ssp. Ldr. I 18, II 12, Lnr. 69; Seminar 17.11.2026
+Status: KI-Entwurf · Quellen: Ssp. Ldr. II 12 § 4, Lnr. 69 § 6, Ldr. I 18; Seminar 17.11.2026
 
 Wer ein gefundenes Urteil für falsch hält, „schilt“ es sofort und zieht es vor den höheren Richter, zuletzt vor den König. Boten des
 Gerichts reisen mit und werden vom Richter verpflegt. Unterliegt der Schelter, zahlt er Gewette, Buße und Kosten. Anders als die heutige
 Berufung greift die Schelte den Urteiler persönlich an und fragt nur, welches Urteil das richtige ist. Als letztes Mittel kennt Eike
 den Kampf sieben gegen sieben vor dem Reich.
+
+## Urteilsschelte im Landrecht und Lehnrecht: Vergleich
+
+Status: KI-Entwurf · Quellen: Ssp. Ldr. II 12 § 4, Lnr. 69 § 6
+
+Gemeinsam ist: Wer ein Urteil für unrecht hält, schilt es förmlich, zieht es an den höheren Richter oder Herrn, zuletzt an König und
+Reich, und Boten begleiten den Zug. Im Landrecht geschieht das im Landgericht vor dem Richter, der seine Boten mitgibt; die Sachsen
+kennen daneben den Kampf sieben gegen sieben. Im Lehnrecht richtet der Lehnsherr mit seinen Mannen, zwei von ihnen sind die Boten, und
+das Urteil geht an den oberen Herrn. Unterliegt der Schelter im Landrecht, zahlt er Gewette, Buße und die Kosten der Boten.
 
 ## Wergeld, Buße und Gewette
 
@@ -821,6 +896,22 @@ Schwere Verbrechen werden an Leib und Leben gestraft. Diebe hängt man, Mörder,
 Kirche werden gerädert, Totschläger, Räuber, Friedensbrecher, Vergewaltiger und Ehebrecher enthauptet, Zauberer, Giftmischer und
 ungläubige Christen verbrannt. Kleiner Diebstahl geht an Haut und Haar, Verwundung an die Hand. Über Schwangere richtet man nicht höher
 als an Haut und Haar, über Geisteskranke und Kinder gar nicht. Viele Strafen ließen sich durch Geld ablösen, was aber rechtlos machte.
+
+## Zauberei, Inquisition und Hexenverfolgung
+
+Status: KI-Entwurf · Quellen: Ssp. Ldr. II 13 § 7; Allgemeinwissen
+
+Hexenverfolgung und Inquisition kommen im Sachsenspiegel nicht vor. Er kennt nur die Strafe für Christen, die ungläubig sind oder mit
+Zauberei oder Giftmischerei umgehen: Werden sie vor dem weltlichen Gericht überführt, verbrennt man sie. Die päpstliche Inquisition
+entstand erst um 1231, die großen Hexenverfolgungen gehören in das 15. bis 17. Jahrhundert.
+
+## Keine Statistik: wie viele Menschen gerädert wurden
+
+Status: KI-Entwurf · Quellen: Ssp. Ldr. II 13; Allgemeinwissen
+
+Wie viele Menschen gehängt, gerädert, enthauptet oder verbrannt wurden, sagt der Sachsenspiegel nicht. Er ist ein Rechtsbuch und keine
+Statistik: Er nennt, welche Strafe auf welche Tat steht, aber nicht, wie oft man sie vollzog. Zahlen für die Zeit um 1230 sind daraus
+nicht zu gewinnen.
 
 ## Fehde und Landfrieden
 
@@ -925,7 +1016,7 @@ ihrer Verteidigung statt zur Heerfahrt und haben ein eigenes Burggericht. **Dien
 
 ## Treue und Widerstandsrecht
 
-Status: KI-Entwurf · Quellen: Ssp. Ldr. III 78, Lnr. 3, Lnr. 76; Allgemeinwissen
+Status: KI-Entwurf · Quellen: Ssp. Ldr. III 78 § 2, Lnr. 3, Lnr. 76; Allgemeinwissen
 
 Treue bindet beide Seiten. Der Mann darf seinem König und Richter widerstehen, wenn sie Unrecht tun, und bricht damit seine Treue nicht;
 er darf seinen Herrn sogar pfänden und verklagen. Will man sich trennen, muss man persönlich absagen und danach mindestens einen Tag
@@ -980,13 +1071,21 @@ darf ihn der Papst nur bei Zweifel am Glauben, Verstoßung der Ehefrau oder Zers
 
 ## Königswahl im Sachsenspiegel
 
-Status: KI-Entwurf · Quellen: Ssp. Ldr. III 57, Lnr. 4; Seminar 17.11.2026 (zu Köln berichtigt); Allgemeinwissen
+Status: KI-Entwurf · Quellen: Ssp. Ldr. III 57 § 2, Lnr. 4; Seminar 17.11.2026 (zu Köln berichtigt); Allgemeinwissen
 
 Eike nennt als Erste an der Wahl drei geistliche Fürsten (Mainz, Trier, Köln) und drei weltliche (Pfalzgraf bei Rhein als Truchsess,
 Herzog von Sachsen als Marschall, Markgraf von Brandenburg als Kämmerer). Der König von Böhmen als Schenk hat keine Stimme, „weil er
 nicht deutsch ist“. Deshalb sind es sechs und nicht sieben; Köln gehört dazu. Die sechs wählen nicht allein, sondern benennen zuerst,
 wen alle Fürsten wollen. Eikes Text ist das früheste Zeugnis eines Vorwahlrechts und beeinflusste wohl die Entstehung des
 Kurfürstenkollegs, das bei der Doppelwahl von 1257 erstmals mit sieben Wählern auftrat.
+
+## Köln als Königswähler
+
+Status: KI-Entwurf · Quellen: Ssp. Ldr. III 57 § 2
+
+Köln gehört bei Eike zu den Königswählern: Der Erzbischof von Köln ist nach Mainz und Trier der dritte der geistlichen Ersten an der
+Wahl. Wer fragt, warum Köln nicht dazugehört, geht von einer falschen Voraussetzung aus. Ausgeschlossen ist nicht Köln, sondern der
+König von Böhmen, „weil er nicht deutsch ist“.
 
 ## Goldene Bulle 1356
 
@@ -1006,6 +1105,33 @@ Die Kurfürsten hatten Ehrenämter am Königshof. Mainz ist Erzkanzler für Deut
 Pfalzgraf bei Rhein ist Erztruchsess (Tafel), der Herzog von Sachsen Erzmarschall (Pferde), der Markgraf von Brandenburg Erzkämmerer
 (Gemächer), der König von Böhmen Erzschenk (Getränke). Ausgeübt wurden sie zeremoniell bei Krönungen und Hoftagen. Eike begründet mit
 den weltlichen Hofämtern das Vorrecht bei der Wahl.
+
+## Kurfürsten: wer gehört dazu
+
+Status: KI-Entwurf · Quellen: Ssp. Ldr. III 57 § 2; Goldene Bulle Kap. 1–5; Seminar 17.11.2026; Allgemeinwissen
+
+Kurfürsten sind die Fürsten, die den König wählen („küren“). Im Sachsenspiegel heißen sie noch nicht so; Eike nennt sechs Erste an der
+Wahl: die Erzbischöfe von Mainz, Trier und Köln sowie den Pfalzgrafen bei Rhein, den Herzog von Sachsen und den Markgrafen von
+Brandenburg. Köln gehört also dazu. Ausgeschlossen ist allein der König von Böhmen, „weil er nicht deutsch ist“. Seit 1356 sind es
+sieben: dieselben sechs und der König von Böhmen.
+
+## Kurfürsten: Entwicklung bis 1356
+
+Status: KI-Entwurf · Quellen: Ssp. Ldr. III 57; Seminar 17.11.2026; Allgemeinwissen
+
+Ursprünglich wählten alle Fürsten; bei der Doppelwahl von 1198 berief man sich darauf, dass bestimmte Fürsten mitgewirkt haben müssten.
+Um 1230 beschreibt Eike sechs Vorwähler neben der Wahl durch alle Fürsten. 1257 treten in der Doppelwahl von Richard von Cornwall und
+Alfons von Kastilien erstmals sieben Wähler allein auf, Böhmen eingeschlossen. 1338 erklärte der Kurverein von Rhense, der Gewählte
+brauche keine päpstliche Bestätigung. Die Goldene Bulle von 1356 schrieb das Kolleg der sieben fest.
+
+## Kurfürsten: Sachsenspiegel und Goldene Bulle im Vergleich
+
+Status: KI-Entwurf · Quellen: Ssp. Ldr. III 57; Goldene Bulle Kap. 1–7; Allgemeinwissen
+
+Der Sachsenspiegel ist ein privates Rechtsbuch, die Goldene Bulle ein kaiserliches Gesetz. Eike kennt sechs Erste an der Wahl ohne
+Böhmen, die Goldene Bulle sieben Kurfürsten mit Böhmen. Bei Eike wählen danach alle Fürsten mit, und die Ersten sollen benennen, wen
+alle wollen; 1356 wählen nur noch die sieben, und zwar mit Mehrheit. Eike begründet den Vorrang der weltlichen Wähler mit ihren
+Hofämtern; die Goldene Bulle regelt dazu Ort, Fristen, Erbfolge nach Erstgeburt und Unteilbarkeit der Kurlande.
 
 ## Fürstenprivilegien 1220 und 1231/32
 

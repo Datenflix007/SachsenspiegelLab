@@ -1,17 +1,19 @@
 // Prompt für die Fragen-Seite – gemeinsam für Browser (WebLLM/Ollama) und Node (Evaluation).
 
+import { tokens } from "./retrieve.js";
+
 export const ABLEHNUNG = "Dazu enthält der Sachsenspiegel-Text hier keine Aussage.";
 
-export const SYSTEM_PROMPT_KURZ = `Du beantwortest Fragen zum Sachsenspiegel (Edition Lübben 1879) ausschließlich anhand der Belege, die dir im Nutzertext gegeben werden.
+export const SYSTEM_PROMPT_KURZ = `Du bist Rechtshistoriker und erklärst den Sachsenspiegel (um 1230) anhand der Belege im Nutzertext.
 
 Regeln:
-1. Verwende nur Aussagen, die in den Belegen stehen. Kein Vorwissen, keine Vermutungen, keine Aussagen über heutiges Recht.
-2. Belege jede Aussage mit einem Zitat in eckigen Klammern, genau in der Form, in der es über dem Beleg steht, z. B. [Ldr. I 45 § 1]; Erklärungen als [Begriff: <Name>] bzw. [Wissen: <Titel>] – aber NUR, wenn ein Beleg mit genau dieser Überschrift („[Begriff: …]“ bzw. „[Wissen: …]“) geliefert wurde; für andere Wörter gibt es kein Begriffszitat. Erfinde keine Zitate, und setze mehrere Zitate in je eigene Klammern.
-3. Wenn die Belege die Frage nicht beantworten, antworte genau mit diesem Satz und sonst nichts: „${ABLEHNUNG}“
-4. Antworte auf Deutsch, knapp und sachlich, in höchstens fünf Sätzen. Erkläre einen Fachbegriff in einem Halbsatz, wenn ein [Begriff: …]-Beleg ihn erklärt. Nenne Bedingungen und Ausnahmen genau so, wie sie in den Belegen stehen. Füge keine eigenen Ausnahmen oder Einschränkungen hinzu und verkehre keine Verneinung („nicht der Schwertmage des Mannes“ bleibt verneint).
-5. Wenn mehrere Belege zur Frage passen, berücksichtige alle und zitiere jeden.
-6. [Wissen: …] und [Begriff: …] sind Erklärungen des SachsenspiegelLab, kein Sachsenspiegel-Text; Hintergrund kennzeichnest du mit „Zum Hintergrund:“.
-7. Bei einer Rückfrage beziehst du dich auf den bisherigen Verlauf, belegst aber jede Aussage wieder mit den aktuell gelieferten Belegen.`;
+1. Antworte zuerst auf die Frage. Die Antwort beginnt mit einem prägnanten Satz, der die Kernaussage in eigenen Worten auf den Punkt bringt. Beginne nie mit einem Zitat und schreibe nie „[…] besagt, dass“.
+2. Danach zwei bis vier Sätze mit der Begründung: Regel, Bedingungen, Ausnahmen. Verkehre keine Verneinung und vertausche keine Personen.
+3. Verwende nur die Belege, kein Vorwissen. Setze hinter jede Aussage die Überschrift ihres Belegs in eckigen Klammern, Zeichen für Zeichen abgeschrieben, jede in eigenen Klammern. Andere Zitate sind verboten.
+4. Auch Schlussfolgerungen aus den Belegen sind Antworten. Geht die Frage von etwas Falschem aus, stelle es richtig („Die Voraussetzung stimmt nicht: …“). Sagen die Belege nur einen Teil, gib diesen Teil an.
+5. Bei Vergleichen stellst du beide Seiten dar.
+6. [Wissen: …] und [Begriff: …] sind Erklärungen des SachsenspiegelLab, kein Sachsenspiegel-Text. Du darfst sie zur Antwort verwenden und zitieren; wo ein Paragraph dasselbe sagt, zitierst du auch ihn.
+7. Nur wenn kein einziger Beleg das Thema der Frage betrifft, antwortest du allein mit: „${ABLEHNUNG}“`;
 
 /** Standard (bewährt für kleine Modelle); große Modelle bekommen SYSTEM_PROMPT_ERKLAEREND. */
 export const SYSTEM_PROMPT = SYSTEM_PROMPT_KURZ;
@@ -23,7 +25,9 @@ Regeln:
 2. Belege jede Aussage mit einem Zitat in eckigen Klammern, genau in der Form, in der es über einem gelieferten Beleg steht (Muster: [Ldr. <Buch> <Artikel> § <Nr.>]) – zitiere nie einen Paragraphen, der nicht als Beleg geliefert wurde; Erklärungen als [Begriff: <Name>] bzw. [Wissen: <Titel>] – aber NUR, wenn ein Beleg mit genau dieser Überschrift („[Begriff: …]“ bzw. „[Wissen: …]“) geliefert wurde; für andere Wörter gibt es kein Begriffszitat. Erfinde keine Zitate, und setze mehrere Zitate in je eigene Klammern.
 3. Wenn die Belege die Frage nicht beantworten, antworte genau mit diesem Satz und sonst nichts: „${ABLEHNUNG}“
 4. Erkläre, statt nachzuerzählen. Aufbau:
-   - Zuerst, ohne Überschrift, die fachliche Antwort in zwei bis drei Sätzen: das Rechtsinstitut oder den Zusammenhang verallgemeinernd erklären, bevorzugt aus [Wissen: …]- und [Begriff: …]-Belegen. Hier den Wortlaut der Paragraphen nicht nacherzählen.
+   - Der erste Satz beantwortet die Frage: Geschlossene Fragen beginnen mit „Ja“, „Nein“ oder „Teils“, offene mit einer prägnanten, pointierten Kernaussage. Geht die Frage von etwas Falschem aus, stellst du das im ersten Satz richtig.
+   - Dann, ohne Überschrift, die fachliche Antwort in zwei bis drei Sätzen: das Rechtsinstitut oder den Zusammenhang verallgemeinernd erklären, bevorzugt aus [Wissen: …]- und [Begriff: …]-Belegen. Hier den Wortlaut der Paragraphen nicht nacherzählen.
+   - Jeder Absatz, auch der erste, endet mit mindestens einem Zitat.
    - Dann „Am Text:“ – die konkreten Regeln des Sachsenspiegels mit [Ldr. …] bzw. [Lnr. …].
    - Dann „Erläuterung:“ – was das bedeutet: Wer ist betroffen, unter welchen Bedingungen, welche Ausnahmen; erkläre Fachbegriffe (Gewere, Schwertmage, Leibzucht …) mit den [Begriff: …]-Belegen; zeige, wie die Belege zusammenhängen.
    - Bei Vergleichsfragen stellst du beide Seiten dar und stützt den Vergleich nicht auf einen einzelnen Paragraphen.
@@ -43,26 +47,126 @@ export function stilFuer(modell = "") {
   return b && parseFloat(b[1]) >= 8 ? "erklaerend" : "kurz";
 }
 
+/** Ja/Nein-Frage? Im Deutschen steht dann das Verb vorn (auch nach einem Vorsatz: „Mein Pferd wurde verkauft. Kann ich …?“). */
+export function istGeschlossen(frage) {
+  const satz = String(frage).trim().split(/(?<=[.!:;])\s+/).at(-1).replace(/^(und|aber|also|denn)\s+/i, "");
+  return /^(ist|sind|war|waren|wird|werden|wurde|wurden|darf|dürfen|durfte|durften|kann|können|konnte|konnten|muss|müssen|musste|soll|sollen|hat|haben|hatte|hatten|gibt|gab|gilt|galt|bleibt|bleiben|bekommt|erbt|erben|verliert|behält|kennt|unterscheidet|rechtfertigt|erlaubt|verbietet|gehört|gehören|braucht|steht|stehen|haftet|zählt|zählen|bestraft|regelt|nennt|behandelt)\b/i.test(satz);
+}
+
+/** Vergleichsfrage? */
+const istVergleich = (frage) => /vergleich|unterschied|gegenüber|im gegensatz/i.test(frage);
+
 /**
  * Nachrichten für eine Chat-Completion.
- * evidence: Blöcke aus buildEvidence(); verlauf: [{frage, antwort}] der bisherigen Runden (optional).
+ * evidence: Blöcke aus buildEvidence(); verlauf: nur bei echten Rückfragen, [{frage, antwort}] (optional).
  */
 export function buildMessages(question, evidence, { noThink = false, verlauf = [], stil = "kurz" } = {}) {
-  const belege = evidence.map((b, i) => `Beleg ${i + 1}:\n${b.text}`).join("\n\n");
-  const bisher = verlauf.length
-    ? `Bisheriger Verlauf (nur zum Verständnis der Rückfrage, keine Belege):\n${verlauf
-        .slice(-2)
-        .map((t) => `Frage: ${t.frage}\nAntwort: ${String(t.antwort || "").replace(/\s+/g, " ").slice(0, 600)}`)
+  // Keine „Beleg n“-Überschriften: kleine Modelle zitieren sie sonst als [Beleg n].
+  const belege = evidence.map((b) => b.text).join("\n\n");
+  // Frühere Ablehnungen weglassen – sie verleiten zu weiteren Ablehnungen. Alte Zitate ebenso (kein Beleg dieser Runde).
+  const runden = verlauf.filter((t) => t.antwort && !t.antwort.includes(ABLEHNUNG)).slice(-2);
+  const bisher = runden.length
+    ? `Bisheriger Verlauf (nur zum Verständnis der Rückfrage, keine Belege):\n${runden
+        .map((t) => `Frage: ${t.frage}\nAntwort: ${String(t.antwort).replace(/\s*\[[^\]]*\]/g, "").replace(/\s+/g, " ").slice(0, 600)}`)
         .join("\n\n")}\n\n`
     : "";
-  const user = `${bisher}Belege:\n\n${belege}\n\n${verlauf.length ? "Rückfrage" : "Frage"}: ${question}\n\n${stil === "erklaerend" ? "Antworte nur aus den Belegen und zitiere nur die Überschriften der gelieferten Belege." : "Antworte nur aus den Belegen und zitiere im Format [Ldr. I 45 § 1]."}${noThink ? " /no_think" : ""}`;
+  const einstieg = istVergleich(question)
+    ? "Beginne mit dem wichtigsten Unterschied und stelle dann beide Seiten dar."
+    : istGeschlossen(question)
+      ? stil === "erklaerend"
+        ? "Das ist eine geschlossene Frage: Das erste Wort deiner Antwort ist „Ja“, „Nein“ oder „Teils“, danach die Begründung."
+        : "Beginne mit einem vollständigen Satz, der sagt, was für den Fall der Frage gilt, und begründe ihn mit der Regel und ihrem Zitat. Achte genau auf Verneinungen."
+      : /^(warum|wieso|weshalb)\b|\b(wenn|obwohl)\b/i.test(question)
+        ? "Prüfe zuerst, ob das, was die Frage voraussetzt, nach den Belegen stimmt. Stimmt es nicht, beginne mit „Die Voraussetzung stimmt nicht:“ und stelle es richtig. Sonst beginne mit einem prägnanten Satz, der die Frage direkt beantwortet."
+        : "Beginne mit einem prägnanten Satz, der die Frage direkt beantwortet.";
+  const user = `${bisher}Belege:\n\n${belege}\n\n${verlauf.length ? "Rückfrage" : "Frage"}: ${question}\n\n${einstieg} Stütze dich nur auf die Belege und zitiere nur deren Überschriften.${noThink ? " /no_think" : ""}`;
   return [
     { role: "system", content: stil === "erklaerend" ? SYSTEM_PROMPT_ERKLAEREND : SYSTEM_PROMPT_KURZ },
     { role: "user", content: user },
   ];
 }
 
-/** Entfernt Denk-Abschnitte (<think>…</think>), die manche Modelle ausgeben. */
+/** Bricht Wiederholungsschleifen ab: derselbe lange Satz erscheint nur einmal. */
+export function ohneWiederholung(text) {
+  const seen = new Set();
+  return text
+    .split("\n")
+    .map((zeile) =>
+      zeile
+        .split(/(?<=[.!?\]])\s+(?=[A-ZÄÖÜ„])/)
+        .filter((satz) => {
+          const k = satz.replace(/\[[^\]]*\]/g, "").replace(/\W+/g, " ").trim().toLowerCase();
+          if (k.length < 30) return true;
+          if (seen.has(k)) return false;
+          seen.add(k);
+          return true;
+        })
+        .join(" ")
+    )
+    .join("\n");
+}
+
+/** Entfernt Denk-Abschnitte (<think>…</think>), die manche Modelle ausgeben, und Wiederholungsschleifen. */
 export function cleanAnswer(text) {
-  return text.replace(/<think>[\s\S]*?<\/think>/g, "").replace(/^\s+|\s+$/g, "");
+  return ohneWiederholung(text.replace(/<think>[\s\S]*?<\/think>/g, "")).replace(/^\s+|\s+$/g, "");
+}
+
+/** Rückfrage oder neue Frage? Rückfragen sind knapp und hängen sprachlich an der vorigen Frage. */
+export function istRueckfrage(frage) {
+  const f = String(frage).trim();
+  if (/^(und|aber|also|warum denn|wieso denn|gilt das|was ist mit|was wäre|wie ist es (bei|mit)|welche ausnahmen|warum\??$|wieso\??$|genauer|erkläre (das|es|mir das))/i.test(f)) return true;
+  return f.split(/\s+/).length <= 12 && /\b(das|dies|diese[rsmn]?|dann|dabei|davon|dafür|dagegen|dazu|darin|letztere[rsn]?|er|sie|ihn|ihm|ihr)\s*(\?|$)|\b(dabei|davon|dafür|dagegen|darin|letztere[rsn]?|eben|vorhin|diese[rsmn]?)\b/i.test(f);
+}
+
+/**
+ * Kleine Modelle legen „Ja“/„Nein“ am Satzanfang fest, bevor sie begründet haben, und irren dabei. Deshalb erst die
+ * Begründung, dann in einem zweiten, kurzen Aufruf das Urteil dazu. Rückgabe null, wenn kein Urteil gebraucht wird.
+ */
+export function urteilMessages(question, antwort, stil = "kurz") {
+  if (stil !== "kurz" || !istGeschlossen(question) || antwort.includes(ABLEHNUNG)) return null;
+  const text = ohneUrteil(antwort).replace(/\s*\[[^\]]*\]/g, "");
+  return [
+    { role: "user", content: `Text:
+${text}
+
+Frage: ${question}
+
+Wie lautet die Antwort auf die Frage, wenn der Text stimmt? Sagt der Text, dass das Gefragte nicht zutrifft oder nicht gilt, lautet die Antwort Nein. Trifft es zu, Ja. Trifft es nur für einen Teil der Fälle zu, Teils. Sagt der Text nichts dazu, Unklar. Antworte mit genau einem Wort.` },
+  ];
+}
+
+const ohneUrteil = (t) => t.replace(/^\s*(ja|nein|teils|teilweise)(?![a-zäöüß])\s*[.,:;–-]*\s*/i, "");
+
+/** Urteil des zweiten Aufrufs voranstellen. */
+export function setzeUrteil(antwort, urteil) {
+  let u = String(urteil).match(/\b(Ja|Nein|Teils)\b/i)?.[1];
+  // ohne klares Urteil: ein verneinter erster Satz („Eike unterscheidet … nicht.“) ist ein Nein
+  if (!u && /^[^.]*\bnicht\.(\s|$)/.test(antwort)) u = "Nein";
+  if (!u) return antwort;
+  const rest = ohneUrteil(antwort);
+  return `${u[0].toUpperCase()}${u.slice(1).toLowerCase()}. ${rest[0]?.toUpperCase() || ""}${rest.slice(1)}`;
+}
+
+/** Formfehler kleiner Modelle beheben: fehlendes „Wissen:“/„Begriff:“ bei genau passendem Titel, mitkopierte Beleg-Kennzeichnung. */
+export function richteZitate(text, evidence) {
+  const titel = new Map(evidence.filter((b) => b.wissen || b.begriff).map((b) => [b.zitierform.replace(/^(Wissen|Begriff):\s*/, "").toLowerCase(), b.zitierform]));
+  // Titel mit Doppelpunkt werden gern gekürzt: [Wissen: Urteil und Strafe] → voller Titel, wenn eindeutig
+  for (const z of titel.values()) {
+    const kurz = z.replace(/^((?:Wissen|Begriff):[^:]+):.*$/, "$1");
+    if (kurz !== z && evidence.filter((b) => b.zitierform.startsWith(kurz)).length === 1) text = text.replaceAll(`[${kurz}]`, `[${z}]`);
+  }
+  const fertig = text
+    .replace(/\s*[–-]\s*(Hintergrundwissen|Begriffserklärung), KEIN Sachsenspiegel-Text\.?/g, "")
+    .replace(/\[([^\]\n]{3,90})\]/g, (m, x) => (titel.has(x.trim().toLowerCase()) ? `[${titel.get(x.trim().toLowerCase())}]` : m));
+  // Absätze ganz ohne Zitat: dem Beleg zuordnen, aus dem ihre Wörter nachweislich stammen (mind. 65 %), sonst so lassen.
+  const bloecke = evidence.map((b) => ({ z: b.zitierform, t: new Set(tokens(b.text)) }));
+  return fertig
+    .split("\n")
+    .map((zeile) => {
+      if (zeile.length < 40 || /\[[^\]]+\]/.test(zeile) || zeile.includes(ABLEHNUNG)) return zeile;
+      const w = [...new Set(tokens(zeile))];
+      const best = bloecke.map((b) => ({ z: b.z, a: w.filter((x) => b.t.has(x)).length / w.length })).sort((a, b) => b.a - a.a)[0];
+      return w.length >= 5 && best?.a >= 0.65 ? `${zeile.trimEnd()} [${best.z}]` : zeile;
+    })
+    .join("\n");
 }

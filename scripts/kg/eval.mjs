@@ -19,7 +19,7 @@ import { readFile, writeFile, mkdir } from "node:fs/promises";
 import * as yaml from "js-yaml";
 import { p } from "./lib.mjs";
 import { createRetriever, search, buildEvidence, dequantize } from "../../js/kg/retrieve.js";
-import { buildMessages, cleanAnswer, ABLEHNUNG, stilFuer } from "../../js/kg/prompt.js";
+import { buildMessages, cleanAnswer, ABLEHNUNG, richteZitate, stilFuer } from "../../js/kg/prompt.js";
 import { pruefeZitate, splitSectionId } from "../../js/kg/cite.js";
 
 const arg = (name) => {
@@ -76,7 +76,8 @@ for (const cq of cqs) {
     ersterTrefferRang: Number.isFinite(firstRank) ? firstRank + 1 : null,
   };
   if (LLM) {
-    const { text, ms } = await ask(buildMessages(cq.frage, evidence, { stil: arg("--stil") || stilFuer(LLM) }));
+    let { text, ms } = await ask(buildMessages(cq.frage, evidence, { stil: arg("--stil") || stilFuer(LLM) }));
+    text = richteZitate(text, evidence); // wie im Browser
     const check = pruefeZitate(text, evidence.filter((b) => !b.wissen && !b.begriff).map((b) => b.sectionId), { wissenTitel: evidence.filter((b) => b.wissen).map((b) => b.zitierform.replace(/^Wissen:\s*/, "")), begriffTitel: evidence.filter((b) => b.begriff).map((b) => b.aliase || [b.zitierform.replace(/^Begriff:\s*/, "")]) });
     const zitierteArtikel = [...new Set(check.gueltig.map((z) => z.parsed.articleId))];
     row.antwort = text;
