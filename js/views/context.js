@@ -17,6 +17,7 @@ const SHIELD_INFO = [
   ["Rot-silberner Schild", "Die Farbteilung markiert im Bild einen weiteren Schild. Ohne gesicherte Quelle wird daraus keine konkrete Familienzugehörigkeit abgeleitet."],
   ["Leerer Schild", "Der leere Schild passt zur in LR I 3 nicht eindeutig besetzten siebten Stufe. Ob das Bild absichtlich offen lässt oder nur vereinfacht, ist ungewiss."],
 ];
+const RANK_ICONS = ["♛", "✚", "⚑", "⚔", "⚖", "⛓", "?"];
 
 // ---------- A · Lehnrecht / Heerschilde ----------
 function heerschild(data) {
@@ -76,27 +77,36 @@ function heerschild(data) {
     <div class="diagram__head"><h2 id="dA">A · Lehnrecht / Heerschilde: Rang, Verleihung und Gegenleistung</h2><span class="flag flag--heuristic">schematisch</span></div>
     <p class="diagram__sub">Die Heerschildordnung beschreibt Rangbeziehungen im Lehensverband – keine Bevölkerungspyramide.</p>
     <p class="diagram__prose">Der Sachsenspiegel ordnet, wer im Lehnsrecht wem ebenbürtig ist und vor wessen Mannen Zeugnis ablegen oder Urteil finden kann. Die eingerückten Stufen machen den engeren Spielraum zum Weiterverleihen anschaulich; sie geben keine feste Menge an Land oder Lehen an. Entscheidend blieb, was der jeweilige Herr selbst als Lehen innehatte und weitergeben durfte.</p>
-    <div class="ladder__key" aria-label="So lesen Sie die Angaben je Heerschild">
-      <span><b>Kann verleihen:</b> Gut, Recht oder Amt</span>
-      <span><b>Lehnsherr erhält:</b> Treue und vereinbarte Dienste</span>
-      <span><b>Belehnter erhält:</b> Nutzung und mögliche Erträge</span>
+    <div class="table-wrap ladder-table-wrap">
+      <table class="ladder-table">
+        <caption class="visually-hidden">Heerschildstufen, mögliche Verleihung und die gegenseitigen Leistungen im Lehensverband</caption>
+        <colgroup><col class="ladder-table__rank-col" /><col class="ladder-table__icon-col" /><col /><col /><col /></colgroup>
+        <thead><tr>
+          <th scope="col">Heerschild / Rang</th>
+          <th scope="col"><span class="visually-hidden">Orientierungszeichen</span></th>
+          <th scope="col">Kann verleihen</th>
+          <th scope="col">Lehnsherr erhält</th>
+          <th scope="col">Belehnter erhält</th>
+        </tr></thead>
+        <tbody>
+          ${steps.map(
+            (step, i) => html`<tr class="ladder__row" style="--level:${i}">
+              <th scope="row">
+                <div class="ladder__rank">
+                  <div class="ladder__step${i === steps.length - 1 ? " is-last is-open" : ""}"><span class="ladder__number">${i + 1}</span><span>${step.title}</span></div>
+                  <p class="ladder__note">${step.note}</p>
+                </div>
+              </th>
+              <td class="ladder-table__icon" aria-hidden="true"><span title="Orientierungszeichen, kein historisches Wappen">${RANK_ICONS[i]}</span></td>
+              <td data-ladder-field="grant">${step.grants}</td>
+              <td data-ladder-field="return">${step.receives}</td>
+              <td data-ladder-field="benefit">${step.holder}</td>
+            </tr>`
+          )}
+        </tbody>
+      </table>
     </div>
-    <div class="ladder" role="list">
-      ${steps.map(
-        (step, i) => html`<article class="ladder__row" style="--level:${i}" role="listitem">
-          <div class="ladder__rank">
-            <div class="ladder__step${i === steps.length - 1 ? " is-last is-open" : ""}"><span class="ladder__number">${i + 1}</span><span>${step.title}</span></div>
-            <p class="ladder__note">${step.note}</p>
-          </div>
-          <div class="ladder__exchange">
-            <div class="ladder__fact" data-ladder-field="grant"><b>Kann verleihen</b><p>${step.grants}</p></div>
-            <div class="ladder__fact" data-ladder-field="return"><b>Lehnsherr erhält</b><p>${step.receives}</p></div>
-            <div class="ladder__fact" data-ladder-field="benefit"><b>Belehnter erhält</b><p>${step.holder}</p></div>
-          </div>
-        </article>`
-      )}
-      <div class="ladder__foot">Keine allgemeine Lehensrente: Die Nutzungserträge gehören zum konkreten Lehen; der Herr erhält Treue und die vereinbarten Dienste oder Abgaben.</div>
-    </div>
+    <p class="ladder__foot">Keine allgemeine Lehensrente: Die Nutzungserträge hängen vom konkreten Lehen ab; der Herr erhält Treue und die vereinbarten Dienste oder Abgaben. Die Zeichen in der schmalen Spalte sind nur Lesehilfen, keine historischen Wappen.</p>
     <figure style="margin:18px 0 0">
       <a href="#page/16" aria-label="Seite 16 (Bl. 4v) mit den sieben Heerschilden im Viewer öffnen">
         <img src="${shields.imageServiceUrl}/pct:5,63,68,30/900,/0/default.jpg" alt="Die sieben Heerschilde im Bildstreifen der Dresdner Bilderhandschrift, Bl. 4v: Adler, Bischof, Löwe; Andreaskreuz, Löwe mit Schrägbalken, rot-silberner Schild, leerer Schild" loading="lazy" style="border-radius:12px;border:1px solid var(--line);max-width:640px;width:100%" />

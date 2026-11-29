@@ -37,7 +37,9 @@ test("Kontextansicht erklärt die Modelle und staffelt die Heerschildstufen", ()
   assert.match(heerschild, /Lehnsherr erhält/);
   assert.match(heerschild, /Belehnter erhält/);
   assert.match(heerschild, /Keine allgemeine Lehensrente/);
-  assert.doesNotMatch(heerschild, /<table/);
+  assert.match(heerschild, /<table class="ladder-table">/);
+  assert.equal((heerschild.match(/<table/g) || []).length, 1);
+  assert.match(heerschild, /ladder-table__icon/);
   assert.match(markup, /Bürgerrecht, Rat und Zunft/);
   assert.match(markup, /model-flow__arrow/);
   assert.match(markup, /<details class="radar-details">/);
