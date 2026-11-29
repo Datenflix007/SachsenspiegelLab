@@ -276,12 +276,16 @@ export function renderAsk(ctx) {
         input.focus();
       } else if (del) {
         chats = chats.filter((c) => c.id !== del.dataset.del);
-        if (current?.id === del.dataset.del) current = null;
+        if (current?.id === del.dataset.del) {
+          current = null;
+          showAllExamples = false;
+        }
         saveChats(chats);
         renderSide();
         renderThread();
       } else if (e.target.closest("[data-new]")) {
         current = null;
+        showAllExamples = false;
         renderSide();
         renderThread();
         input.focus();
