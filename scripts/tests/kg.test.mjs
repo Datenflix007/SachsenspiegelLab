@@ -147,3 +147,20 @@ test("Fragen-Seite: geschlossene Fragen, Rückfragen, Fundstellen, Wiederholunge
   const m = buildMessages("Und bei Kampf?", [], { verlauf: [{ frage: "Was gilt?", antwort: ABLEHNUNG }] });
   assert.ok(!m[1].content.includes(ABLEHNUNG), "frühere Ablehnungen gehören nicht in den Prompt");
 });
+
+test("Nachbereitung: falsches Zitat wird berichtigt, geschlossene Frage bekommt immer ihr Nein", async () => {
+  const { nachbereiten, istGeschlossen } = await import("../../js/kg/prompt.js");
+  const { pruefeZitate } = await import("../../js/kg/cite.js");
+  const ev = [{ sectionId: "lr-ii-12-s15", zitierform: "Ldr. II 12 § 15", text: "[Ldr. II 12 § 15] – Urteilsschelte\nÜbersetzung: Wird ein Mann wegen eines Verbrechens gefangen und vor Gericht gebracht, so darf er kein Urteil schelten." }];
+  const check = (t) => pruefeZitate(t, ["lr-ii-12-s15"]);
+  const q = "Darf jemand, der wegen eines Verbrechens gefangen vor Gericht steht, ein Urteil schelten?";
+  for (const f of ["Macht sich ein Urteiler strafbar?", "Bricht ein Mann die Treue?", "Wird er frei?"]) assert.ok(istGeschlossen(f), f);
+  const a = await nachbereiten(q, ev, "Ein Mann, der wegen eines Verbrechens gefangen und vor Gericht gebracht wird, darf kein Urteil schelten [Ldr. II 12 § 1].", { stil: "erklaerend", check, chat: async () => "Nein" });
+  assert.match(a.text, /^Nein\. .*\[Ldr\. II 12 § 15\]/);
+  assert.equal(a.check.urteil, "ok");
+  const b = await nachbereiten(q, ev, "Das regelt die Gerichtsordnung der Grafen von Anhalt [Ldr. I 99 § 1].", { stil: "kurz", check, chat: async () => "Beleg 1: Nein" });
+  assert.match(b.text, /^Nein\. Entscheidend ist: „Wird ein Mann/);
+  assert.equal(b.check.urteil, "ok");
+  const u = await nachbereiten(q, ev, "Erfunden [Ldr. I 99 § 1].", { stil: "kurz", check, chat: async () => "Beleg 1: Unklar" });
+  assert.equal(u.check.urteil, "verworfen");
+});

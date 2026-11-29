@@ -50,7 +50,7 @@ export function stilFuer(modell = "") {
 /** Ja/Nein-Frage? Im Deutschen steht dann das Verb vorn (auch nach einem Vorsatz: „Mein Pferd wurde verkauft. Kann ich …?“). */
 export function istGeschlossen(frage) {
   const satz = String(frage).trim().split(/(?<=[.!:;])\s+/).at(-1).replace(/^(und|aber|also|denn)\s+/i, "");
-  return /^(ist|sind|war|waren|wird|werden|wurde|wurden|darf|dürfen|durfte|durften|kann|können|konnte|konnten|muss|müssen|musste|soll|sollen|hat|haben|hatte|hatten|gibt|gab|gilt|galt|bleibt|bleiben|bekommt|erbt|erben|verliert|behält|kennt|unterscheidet|rechtfertigt|erlaubt|verbietet|gehört|gehören|braucht|steht|stehen|haftet|zählt|zählen|bestraft|regelt|nennt|behandelt)\b/i.test(satz);
+  return /^(ist|sind|war|waren|wird|werden|wurde|wurden|darf|dürfen|durfte|durften|kann|können|konnte|konnten|muss|müssen|musste|soll|sollen|hat|haben|hatte|hatten|gibt|gab|gilt|galt|bleibt|bleiben|bekommt|erbt|erben|verliert|behält|kennt|unterscheidet|rechtfertigt|erlaubt|verbietet|gehört|gehören|braucht|steht|stehen|haftet|zählt|zählen|bestraft|regelt|nennt|behandelt|macht|bricht|begeht|sollte|sollten|würde|dürfte|müsste|könnte|bestimmt|schützt|wählt|wählen|heißt|stimmt|richtet|findet|fällt|verjährt|genügt|reicht|besteht|bestehen|existiert|existieren|kennen|stammt|lässt|geht|kommt|kommen|tritt|trägt|schuldet|stirbt)\b/i.test(satz);
 }
 
 /** Vergleichsfrage? */
@@ -123,7 +123,8 @@ export function istRueckfrage(frage) {
  * Begründung, dann in einem zweiten, kurzen Aufruf das Urteil dazu. Rückgabe null, wenn kein Urteil gebraucht wird.
  */
 export function urteilMessages(question, antwort, stil = "kurz") {
-  if (stil !== "kurz" || !istGeschlossen(question) || antwort.includes(ABLEHNUNG)) return null;
+  if (stil !== "kurz" && /^\s*(ja|nein|teils)(?![a-zäöüß])/i.test(antwort)) return null; // große Modelle: nur, wenn das Urteil fehlt
+  if (!istGeschlossen(question) || antwort.includes(ABLEHNUNG)) return null;
   const text = ohneUrteil(antwort).replace(/\s*\[[^\]]*\]/g, "");
   return [
     { role: "user", content: `Text:
@@ -141,7 +142,7 @@ const ohneUrteil = (t) => t.replace(/^\s*(ja|nein|teils|teilweise)(?![a-zäöü�
 export function setzeUrteil(antwort, urteil) {
   let u = String(urteil).match(/\b(Ja|Nein|Teils)\b/i)?.[1];
   // ohne klares Urteil: ein verneinter erster Satz („Eike unterscheidet … nicht.“) ist ein Nein
-  if (!u && /^[^.]*\bnicht\.(\s|$)/.test(antwort)) u = "Nein";
+  if (!u && /^[^.,]*\b(nicht|kein|keine|keinen)\b/.test(antwort)) u = "Nein";
   if (!u) return antwort;
   const rest = ohneUrteil(antwort);
   return `${u[0].toUpperCase()}${u.slice(1).toLowerCase()}. ${rest[0]?.toUpperCase() || ""}${rest.slice(1)}`;
@@ -169,4 +170,78 @@ export function richteZitate(text, evidence) {
       return w.length >= 5 && best?.a >= 0.65 ? `${zeile.trimEnd()} [${best.z}]` : zeile;
     })
     .join("\n");
+}
+
+/**
+ * Sätze mit einem Zitat, das nicht in den Belegen steht: Stammt der Satz nachweislich aus einem gelieferten Beleg
+ * (mind. 60 % seiner Wörter), wird das Zitat berichtigt; sonst entfällt der ganze Satz.
+ */
+export function repariereZitate(text, evidence, ungueltig) {
+  const schlecht = ungueltig.map((z) => z.raw);
+  const bloecke = evidence.filter((b) => !b.begriff).map((b) => ({ z: b.zitierform, t: new Set(tokens(b.text)) }));
+  const hat = (satz) => [...satz.matchAll(/\[([^\]\n]+)\]/g)].some((m) => schlecht.some((x) => m[1].includes(x)));
+  return text
+    .split("\n")
+    .map((zeile) =>
+      zeile
+        .split(/(?<=[.!?](?:\s*\[[^\]]*\])*)\s+(?=[A-ZÄÖÜ„[])(?<!(?:Ldr|Lnr|Art|Abs|bzw|vgl|z\. B)\.\s)/)
+        .map((satz) => {
+          if (!hat(satz)) return satz;
+          const w = [...new Set(tokens(satz.replace(/\[[^\]]*\]/g, "")))];
+          const best = bloecke.map((b) => ({ z: b.z, a: w.filter((x) => b.t.has(x)).length / Math.max(1, w.length) })).sort((a, b) => b.a - a.a)[0];
+          if (w.length < 4 || !best || best.a < 0.6) return "";
+          return satz.replace(/\[([^\]\n]+)\]/g, (m, x) => (schlecht.some((y) => x.includes(y)) ? `[${best.z}]` : m));
+        })
+        .filter(Boolean)
+        .join(" ")
+    )
+    .join("\n")
+    .replace(/(^|\n)(Am Text|Erläuterung|Einordnung):\s*(?=\n|$)/g, "$1")
+    .replace(/\n{3,}/g, "\n\n")
+    .trim();
+}
+
+/** Letzter Schritt bei geschlossenen Fragen: Urteil und entscheidender Beleg direkt aus den Belegen, ohne eigene Formulierung. */
+function belegUrteilMessages(question, evidence) {
+  const b = evidence.filter((x) => !x.begriff).slice(0, 6);
+  return [{ role: "user", content: `Belege:\n\n${b.map((x, i) => `(${i + 1}) ${x.text}`).join("\n\n")}\n\nFrage: ${question}\n\nWelcher Beleg entscheidet die Frage und wie lautet die Antwort? Sagt der Beleg, dass das Gefragte nicht gilt oder verboten ist, lautet sie Nein. Entscheidet kein Beleg die Frage, antworte Unklar. Antworte nur in der Form: Beleg <Nummer>: <Ja|Nein|Teils|Unklar>` }];
+}
+
+/**
+ * Nachbereitung jeder Antwort, für alle Modelle gleich: Zitate berichtigen, Ja/Nein ergänzen und – wenn die Antwort
+ * trotzdem verworfen würde – das Urteil mit dem Wortlaut des entscheidenden Belegs geben.
+ * chat(messages, maxTokens) → Text; check(text) → Ergebnis von pruefeZitate.
+ */
+export async function nachbereiten(question, evidence, roh, { stil, chat, check }) {
+  let text = richteZitate(cleanAnswer(roh), evidence);
+  let c = check(text);
+  if (c.ungueltig.length) {
+    const neu = repariereZitate(text, evidence, c.ungueltig);
+    const nc = check(neu);
+    if (nc.urteil !== "verworfen" && nc.gueltig.length) [text, c] = [neu, nc];
+  }
+  const frag = async (m, n) => String((await chat(m, n).catch(() => "")) || "").replace(/<think>[\s\S]*?(<\/think>|$)/g, "");
+  if (istGeschlossen(question) && c.urteil === "verworfen") {
+    const m = (await frag(belegUrteilMessages(question, evidence), 24)).match(/Beleg\s*\(?(\d)\)?\s*:?\s*\**(Ja|Nein|Teils)(?![a-zäöüß])/i);
+    const b = m && evidence.filter((x) => !x.begriff).slice(0, 6)[Number(m[1]) - 1];
+    if (b) {
+      const wortlaut = b.text.match(/^Übersetzung: (.+)$/m)?.[1] || b.text.split("\n").slice(1).join(" ");
+      text = `${m[2][0].toUpperCase()}${m[2].slice(1).toLowerCase()}. Entscheidend ist: „${wortlaut}“ [${b.zitierform}]`;
+      return { text, check: check(text) };
+    }
+  }
+  const um = c.urteil === "verworfen" ? null : urteilMessages(question, text, stil);
+  if (um) {
+    let urteil = await frag(um, 8);
+    // Gegenprobe am Wortlaut der zitierten Belege: Er geht der Formulierung des Modells vor.
+    const zitiert = evidence.filter((b) => !b.begriff && text.includes(`[${b.zitierform}]`)).slice(0, 2);
+    if (zitiert.length) {
+      const wortlaut = zitiert.map((b) => b.text.match(/^Übersetzung: (.+)$/m)?.[1] || b.text.split("\n").slice(1).join(" ")).join("\n");
+      const probe = await frag([{ role: "user", content: `Rechtstext:\n${wortlaut}\n\nFrage: ${question}\n\nWas antwortet der Rechtstext? Achte auf Verneinungen („nicht“, „kein“, „-los“). Antworte mit genau einem Wort: Ja, Nein, Teils oder Unklar.` }], 8);
+      if (/\b(Ja|Nein)\b/i.test(probe)) urteil = probe;
+    }
+    text = setzeUrteil(text, urteil);
+    c = check(text);
+  }
+  return { text, check: c };
 }

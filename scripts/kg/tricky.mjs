@@ -7,7 +7,7 @@
 import { readFile } from "node:fs/promises";
 import { p } from "./lib.mjs";
 import { createRetriever, search, buildEvidence, dequantize } from "../../js/kg/retrieve.js";
-import { buildMessages, cleanAnswer, richteZitate, setzeUrteil, stilFuer, urteilMessages } from "../../js/kg/prompt.js";
+import { buildMessages, nachbereiten, stilFuer } from "../../js/kg/prompt.js";
 import { pruefeZitate } from "../../js/kg/cite.js";
 
 // [Frage, erwarteter Anfang (RegExp), Stichwort (RegExp)]
@@ -30,6 +30,15 @@ export const FRAGEN = [
   ["Wer gehört zu den Kurfürsten?", null, /Mainz[\s\S]*Trier/],
   ["Ist der König von Böhmen im Sachsenspiegel Kurfürst?", /^Nein/, /deutsch/],
   ["Was regelt die Goldene Bulle zur Königswahl?", null, /(sieben|Frankfurt)/],
+  // geschlossene Fragen aus dem Benchmark, überwiegend mit „Nein“ (nicht zum Abstimmen der Prompts verwendet)
+  ["Macht sich ein Urteiler strafbar, der nach bestem Wissen ein falsches Urteil findet?", /^Nein/, /II 12 § 9/],
+  ["Darf der Papst den geweihten Kaiser bannen?", /^(Teils|Nein)/, /III 57 § 1/],
+  ["Bricht ein Mann die Treue, wenn er seinen Herrn in Notwehr erschlägt?", /^(Nein|Teils)/, /III 78 § 6/],
+  ["Darf jemand, der wegen eines Verbrechens gefangen vor Gericht steht, ein Urteil schelten?", /^Nein/, /II 12 § 15/],
+  ["Wird ein freigelassener Eigenmann Schöffenbarfreier?", /^Nein/, /III 80 § 2|Landsass/],
+  ["Soll der Richter Urteile schelten?", /^Nein/, /III 30 § 2/],
+  ["Hat der König von Böhmen eine Stimme bei der Wahl?", /^Nein/, /III 57 § 2|Böhmen/],
+  ["Darf man ein Urteil über seinen eigenen Herrn finden, wenn es an den Leib geht?", /^Nein/, /II 12 § 1/],
 ];
 
 const args = process.argv.slice(2);
@@ -58,10 +67,8 @@ for (const modell of modelle.length ? modelle : [null]) {
       const res = await fetch("http://127.0.0.1:11434/api/chat", { method: "POST", body: JSON.stringify({ model: modell, messages, stream: false, think: false, options: { temperature: 0.1, top_p: 0.9, num_predict, num_ctx: 8192 } }) });
       return (await res.json()).message?.content || "";
     };
-    let text = richteZitate(cleanAnswer(await chat(buildMessages(frage, ev, { stil }))), ev);
-    const um = urteilMessages(frage, text, stil);
-    if (um) text = setzeUrteil(text, await chat(um, 8));
-    const c = pruefeZitate(text, ev.filter((b) => !b.wissen && !b.begriff).map((b) => b.sectionId), { wissenTitel: ev.filter((b) => b.wissen).map((b) => b.zitierform.replace(/^Wissen:\s*/, "")), begriffTitel: ev.filter((b) => b.begriff).map((b) => b.aliase || [b.zitierform.replace(/^Begriff:\s*/, "")]) });
+    const check = (t) => pruefeZitate(t, ev.filter((b) => !b.wissen && !b.begriff).map((b) => b.sectionId), { wissenTitel: ev.filter((b) => b.wissen).map((b) => b.zitierform.replace(/^Wissen:\s*/, "")), begriffTitel: ev.filter((b) => b.begriff).map((b) => b.aliase || [b.zitierform.replace(/^Begriff:\s*/, "")]) });
+    const { text, check: c } = await nachbereiten(frage, ev, await chat(buildMessages(frage, ev, { stil })), { stil, chat, check });
     const gut = c.urteil !== "verworfen" && (!anfang || anfang.test(text)) && wort.test(text);
     n++; ok += gut;
     console.log(`${gut ? "✓" : "✗"} ${i + 1} [${c.urteil}${c.ungueltig.length ? ": " + c.ungueltig.map((z) => z.raw).join(", ") : ""}] ${frage}\n     ${text.replace(/\s+/g, " ").slice(0, args.includes("--lang") ? 3000 : 330)}`);

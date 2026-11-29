@@ -2,7 +2,7 @@
 // beantwortet sie mit einem lokalen Sprachmodell (WebLLM, WebGPU). Alles läuft im Browser.
 
 import { createRetriever, search, buildEvidence, dequantize } from "./retrieve.js";
-import { buildMessages, cleanAnswer, istRueckfrage, richteZitate, setzeUrteil, stilFuer, urteilMessages } from "./prompt.js";
+import { buildMessages, cleanAnswer, istRueckfrage, nachbereiten, stilFuer } from "./prompt.js";
 import { pruefeZitate } from "./cite.js";
 
 // Fest gepinnte Versionen (müssen zu build/manifest.json bzw. zur geprüften Modellliste passen)
@@ -115,7 +115,7 @@ export class QaEngine {
     const worker = new Worker(new URL("./llm-worker.js", import.meta.url), { type: "module" });
     this.llm = await webllm.CreateWebWorkerMLCEngine(worker, modelId, {
       initProgressCallback: (r) => onProgress?.({ progress: r.progress, text: r.text }),
-    });
+    }, { context_window_size: 8192 }); // Vorgabe 4096 reicht nicht: Belege + Antwort würden mitten im Wort abbrechen
     this.modelId = modelId;
   }
 
@@ -225,10 +225,9 @@ export class QaEngine {
     if (this.ollama && !this.llm) {
       const t0 = performance.now();
       const stil = stilFuer(this.ollama.model);
-      let clean = richteZitate(cleanAnswer(await this.answerOllama(buildMessages(question, evidence, { verlauf, stil }), onToken)), evidence);
-      const um = urteilMessages(question, clean, stil);
-      if (um) clean = setzeUrteil(clean, await this.answerOllama(um).catch(() => ""));
-      return { text: clean, ms: Math.round(performance.now() - t0), check: check(clean) };
+      const roh = await this.answerOllama(buildMessages(question, evidence, { verlauf, stil }), onToken);
+      const a = await nachbereiten(question, evidence, roh, { stil, check, chat: (um) => this.answerOllama(um) });
+      return { ...a, ms: Math.round(performance.now() - t0) };
     }
     if (!this.llm) throw new Error("Kein Sprachmodell geladen.");
     const m = MODELS.find((x) => x.id === this.modelId || x.alt === this.modelId);
@@ -247,13 +246,10 @@ export class QaEngine {
       text += chunk.choices[0]?.delta?.content || "";
       onToken?.(cleanAnswer(text));
     }
-    let clean = richteZitate(cleanAnswer(text), evidence);
-    const um = urteilMessages(question, clean, stilFuer(this.modelId));
-    if (um) {
-      const u = await this.llm.chat.completions.create({ messages: um, temperature: 0, max_tokens: 8, ...(m?.thinking ? { extra_body: { enable_thinking: false } } : {}) }).catch(() => null);
-      clean = setzeUrteil(clean, u?.choices?.[0]?.message?.content || "");
-    }
-    return { text: clean, ms: Math.round(performance.now() - t0), check: check(clean) };
+    const kein = m?.thinking ? { extra_body: { enable_thinking: false } } : {};
+    const chat = async (um, n) => (await this.llm.chat.completions.create({ messages: um, temperature: 0, max_tokens: n, ...kein })).choices?.[0]?.message?.content;
+    const a = await nachbereiten(question, evidence, text, { stil: stilFuer(this.modelId), check, chat });
+    return { ...a, ms: Math.round(performance.now() - t0) };
   }
 }
 
