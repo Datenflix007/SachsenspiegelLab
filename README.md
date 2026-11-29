@@ -97,7 +97,7 @@ Annotationskoordinaten bleiben dabei normiert und damit lagegleich.
   und im Wissensgraphen, Ergänzung über Querverweise und Rollen, dann ein lokales Sprachmodell (WebLLM/WebGPU,
   Standard: Gemma 4 E2B), das **nur** aus den gelieferten Belegen antworten und jede Aussage mit `[Ldr. I 45 § 1]`
   zitieren darf. Eine Nachkontrolle verwirft Antworten mit Zitaten außerhalb der Belege. Ohne WebGPU: Belege und
-  Rechtssätze als Trefferliste. Pilot: Ldr. I 1–3, 31, 41–47.
+  Rechtssätze als Trefferliste. Erschlossen sind alle 313 Artikel.
   Die Seite ist ein Chat: links die Chats der Sitzung (nur in diesem Browser gespeichert), Rückfragen beziehen den
   Verlauf ein, die gewählte Modell-Einstellung wird gemerkt. Unter jeder Antwort: „Angabe nicht korrekt“ bzw.
   „Wissen ergänzen“ öffnet einen vorbereiteten Vorschlag (Pull Request) nach `knowledge/beitraege/`.

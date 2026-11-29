@@ -1,6 +1,6 @@
 # PLAN – SachsenspiegelLab als fragebeantwortender Wissensgraph
 
-Stand: 2026-11-28 · Phase: **Schritte 1–5 für den Pilot umgesetzt – Stopp vor dem Massenlauf**
+Stand: 2026-11-29 · Phase: **alle 313 Artikel vertieft (siehe 0.6)**
 (Branch `feature/wissensgraph`; Bericht: [`docs/pilot/BERICHT.md`](pilot/BERICHT.md))
 
 Dieses Dokument wird laufend fortgeschrieben. Abschnitt 0 fasst den Umsetzungsstand zusammen; die Abschnitte 1–9 sind
@@ -65,6 +65,24 @@ die ursprüngliche Analyse und Planung (Entscheidungen aus Abschnitt 9 siehe 0.2
   ohne mitgelieferte Erklärung werden nur markiert. Vergleich auf dem Stand nach t3/t4: gemma3:12b 2/44 verworfen,
   Ablehnungen 42/44, erwarteter Artikel 35/39; qwen3:14b 4/50 verworfen, 47/50, 35/45 (`docs/pilot/eval-*.md`).
   gemma3:12b bleibt das große Standardmodell der Startskripte.
+
+### 0.6 Abschluss der Vertiefung (2026-11-29)
+
+- **Alle 313 Artikel sind vertieft**: 1479 Rechtssätze, 260 Konzepte, 112 positive CQs (112/112). Alles `ki-entwurf`.
+- Tranchen: Ldr. I t6 (60–71), Ldr. II t1–t4, Ldr. III t1–t5, Lehnrecht t1–t8 (t8 mit Vorrede). Jeder § wurde am Seitenbild
+  des Lübben-Drucks gegengelesen, auch die §§ ohne Fundstelle im hOCR-Index (Druckseite steht im Prüfprotokoll).
+- **Neues Eingabeformat**: `data/source/vertiefung/<tranche>.txt` (kompakt) → `node scripts/kg/tranche.mjs expand <tranche>`
+  erzeugt Prüfprotokoll, Vertiefungs-Spec und Konzeptliste. Häufige OCR-Verlesungen stehen dort als REGELN; jede wirksame
+  Ersetzung wird als Einzelhinweis protokolliert. Anschließend wie in 0.5 (add-concepts, apply-review, apply-vertiefung, build).
+- **Rechtssätze** übernehmen meist den Satz der Übertragung. Titel/Beschreibung blieben, wo sie schon trafen, aus der Basisstufe.
+- **Berichtigte Übertragungen** (am Druck, je mit Hinweis): u. a. Ldr. II 12 § 6, II 13 §§ 1–2, II 16 § 6, II 26 § 2, III 26 § 2,
+  III 42 § 5, III 89, Lnr. 52, 67 § 5, 78 § 1.
+- **Retrieval** (`docs/pilot/eval-retrieval.md`): mittlerer Recall 0,89 (zuvor 1,0 auf kleinerem Bestand); CQs mit vielen erwarteten
+  Artikeln drücken den Wert, acht Fragen bleiben ohne Treffer und sind der nächste Ansatzpunkt. Einige ältere CQs wurden
+  wegen des größeren Bestands geschärft oder um zutreffende Artikel ergänzt; `erwartet` folgt dort den neuen Daten.
+- **Offen**: fachliche Prüfung durch den Projektinhaber; unsichere Lesungen (Hinweise im Feld `uebersetzung_frei.hinweis`,
+  z. B. Ldr. III 51 „dat swert“, III 56 „erstadeliche corn“, III 89 „na mer lüde wane“); Antwort-Evaluation der Sprachmodelle
+  auf dem neuen Datenstand; Ldr. II 18 heißt im Druck „II 19“ (Zählung der Anker beibehalten).
 
 ### 0.4 Nächste Schritte (nach Freigabe)
 

@@ -49,7 +49,7 @@ function overviewHtml() {
       .map(({ c, n }) => `<li><a href="#graph/${encodeURIComponent(c.id)}">${esc(c.label)}</a> <span class="meta-source">${n}</span></li>`)
       .join("");
   return `<div class="section-head" style="margin-top:0"><h2>Graph erkunden</h2>
-    <p>Wählen Sie eine Rolle oder einen Rechtsbegriff. Gezeigt werden alle Rechtssätze, in denen sie vorkommen – als Adressat, als Betroffene oder als Begriff. Die Zahl nennt die Rechtssätze (Pilot: ${rs.length}).</p></div>
+    <p>Wählen Sie eine Rolle oder einen Rechtsbegriff. Gezeigt werden alle Rechtssätze, in denen sie vorkommen – als Adressat, als Betroffene oder als Begriff. Die Zahl nennt die Rechtssätze (gesamt: ${rs.length}).</p></div>
     <div class="graph-cols">
       <section class="card"><h3 class="eyebrow">Rollen</h3><ul class="graph-list">${list("Rolle")}</ul></section>
       <section class="card"><h3 class="eyebrow">Rechtsbegriffe</h3><ul class="graph-list">${list("Rechtsbegriff")}</ul></section>
@@ -94,6 +94,6 @@ function conceptHtml(id, withNarrower) {
       ${c.hinweis ? `<dt>Hinweis</dt><dd>${esc(c.hinweis)}</dd>` : ""}
     </dl>
     ${sub.length ? `<p><label><input type="checkbox" ${withNarrower ? "checked" : ""} onchange="location.hash='#graph/${encodeURIComponent(id)}?unter='+(this.checked?1:0)"> Unterbegriffe einbeziehen (${sub.map((x) => esc(label(x))).join(", ")})</label></p>` : ""}
-    ${hits.length ? groups : `<p class="notice">Im Pilotbestand gibt es dazu noch keine Rechtssätze.</p>`}
+    ${hits.length ? groups : `<p class="notice">Dazu gibt es keine Rechtssätze.</p>`}
     ${articles.length ? `<p class="meta-source">Artikel: ${articles.map((a) => `<a href="#article/${a.id}">${esc(a.zitierform)}</a>`).join(", ")}</p>` : ""}`;
 }

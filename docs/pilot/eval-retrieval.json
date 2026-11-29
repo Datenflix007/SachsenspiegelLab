@@ -2,11 +2,20 @@
   "summary": {
     "modell": null,
     "embedding": "Xenova/multilingual-e5-small",
-    "fragen": 38,
+    "fragen": 114,
     "retrieval": {
-      "recallMittel": 1,
-      "ersterTrefferAufRang1": 30,
-      "ohneTreffer": []
+      "recallMittel": 0.891,
+      "ersterTrefferAufRang1": 89,
+      "ohneTreffer": [
+        "cq-25",
+        "cq-41",
+        "cq-48",
+        "cq-69",
+        "cq-100",
+        "cq-102",
+        "cq-106",
+        "cq-108"
+      ]
     }
   },
   "rows": [
@@ -15,6 +24,7 @@
       "frage": "Wer ist Vormund einer Witwe?",
       "negativ": false,
       "erwartet": [
+        "lr-i-23",
         "lr-i-45"
       ],
       "konzepte": [
@@ -22,6 +32,10 @@
         "rolle:vormund"
       ],
       "belege": [
+        {
+          "zitierform": "Ldr. I 23 § 2",
+          "via": "suche"
+        },
         {
           "zitierform": "Ldr. I 41 § 1",
           "via": "suche"
@@ -39,18 +53,6 @@
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 43 § 1",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 46 § 1",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 47 § 1",
-          "via": "gleiche Rolle"
-        },
-        {
           "zitierform": "Begriff: Witwe",
           "via": "begriff"
         },
@@ -59,16 +61,16 @@
           "via": "begriff"
         },
         {
-          "zitierform": "Begriff: Jungfrau (Maget)",
+          "zitierform": "Begriff: Rechter (natürlicher) Vormund",
           "via": "begriff"
         },
         {
-          "zitierform": "Begriff: Klage",
+          "zitierform": "Begriff: Kind / Minderjähriger",
           "via": "begriff"
         }
       ],
       "treffer": 1,
-      "ersterTrefferRang": 3
+      "ersterTrefferRang": 1
     },
     {
       "id": "cq-02",
@@ -76,7 +78,8 @@
       "negativ": false,
       "erwartet": [
         "lr-i-42",
-        "lr-i-45"
+        "lr-i-45",
+        "lr-iii-45"
       ],
       "konzepte": [
         "rolle:ehefrau",
@@ -88,6 +91,10 @@
           "via": "suche"
         },
         {
+          "zitierform": "Ldr. I 23 § 2",
+          "via": "suche"
+        },
+        {
           "zitierform": "Ldr. I 42 § 2",
           "via": "suche"
         },
@@ -96,15 +103,11 @@
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 45 § 2",
+          "zitierform": "Ldr. III 45 § 3",
           "via": "suche"
         },
         {
           "zitierform": "Ldr. I 47 § 1",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 44 § 1",
           "via": "suche"
         },
         {
@@ -118,22 +121,6 @@
         {
           "zitierform": "Begriff: Ehemann",
           "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Vormundschaft",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Ebenbürtigkeit",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Recht der Geburt (Stand)",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Witwe",
-          "via": "begriff"
         }
       ],
       "treffer": 1,
@@ -145,15 +132,26 @@
       "negativ": false,
       "erwartet": [
         "lr-i-31",
-        "lr-i-45"
+        "lr-i-45",
+        "lr-iii-38",
+        "lr-iii-74"
       ],
       "konzepte": [
         "rolle:mann",
-        "rolle:ehefrau"
+        "rolle:ehefrau",
+        "begriff:nachbarrecht"
       ],
       "belege": [
         {
-          "zitierform": "Ldr. I 20 § 1",
+          "zitierform": "Lnr. 31 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 21 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 25 § 4",
           "via": "suche"
         },
         {
@@ -161,24 +159,16 @@
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 31 § 1",
+          "zitierform": "Ldr. I 20 § 1",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 31 § 2",
+          "zitierform": "Ldr. I 34 § 1",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 45 § 1",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 11 § 1",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 21 § 1",
-          "via": "querverweis von Ldr. I 20"
+          "zitierform": "Ldr. I 21 § 2",
+          "via": "querverweis von Lnr. 31"
         },
         {
           "zitierform": "Begriff: Mann",
@@ -189,12 +179,20 @@
           "via": "begriff"
         },
         {
-          "zitierform": "Begriff: Mann von ritterlicher Art",
+          "zitierform": "Begriff: Nachbarrecht",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Leibzucht",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gedinge (Anwartschaftslehen)",
           "via": "begriff"
         }
       ],
-      "treffer": 1,
-      "ersterTrefferRang": 2
+      "treffer": 0.25,
+      "ersterTrefferRang": 4
     },
     {
       "id": "cq-04",
@@ -209,7 +207,8 @@
         "rolle:vormund",
         "begriff:eigen",
         "begriff:verfuegung",
-        "rolle:veraeusserer"
+        "rolle:veraeusserer",
+        "begriff:kauf"
       ],
       "belege": [
         {
@@ -217,7 +216,15 @@
           "via": "suche"
         },
         {
+          "zitierform": "Ldr. I 34 § 1",
+          "via": "suche"
+        },
+        {
           "zitierform": "Ldr. I 44 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 83 § 3",
           "via": "suche"
         },
         {
@@ -225,16 +232,12 @@
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 9 § 1",
+          "zitierform": "Ldr. I 52 § 1",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 9 § 2",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 9 § 4",
-          "via": "suche"
+          "zitierform": "Ldr. I 31 § 2",
+          "via": "querverweis von Ldr. I 45"
         },
         {
           "zitierform": "Begriff: Frau",
@@ -269,7 +272,8 @@
         "rolle:vormund",
         "begriff:eigen",
         "begriff:verfuegung",
-        "rolle:veraeusserer"
+        "rolle:veraeusserer",
+        "begriff:kauf"
       ],
       "belege": [
         {
@@ -277,11 +281,15 @@
           "via": "suche"
         },
         {
+          "zitierform": "Ldr. I 34 § 1",
+          "via": "suche"
+        },
+        {
           "zitierform": "Ldr. I 44 § 1",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 9 § 1",
+          "zitierform": "Ldr. III 83 § 3",
           "via": "suche"
         },
         {
@@ -289,12 +297,12 @@
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 9 § 2",
+          "zitierform": "Ldr. I 9 § 1",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 9 § 4",
-          "via": "suche"
+          "zitierform": "Ldr. I 31 § 2",
+          "via": "querverweis von Ldr. I 45"
         },
         {
           "zitierform": "Begriff: Frau",
@@ -311,6 +319,10 @@
         {
           "zitierform": "Begriff: Eigen",
           "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Verfügung über Gut",
+          "via": "begriff"
         }
       ],
       "treffer": 1,
@@ -326,7 +338,8 @@
       "konzepte": [
         "rolle:maget",
         "rolle:witwe",
-        "rolle:vormund"
+        "rolle:vormund",
+        "begriff:nachbarrecht"
       ],
       "belege": [
         {
@@ -350,12 +363,8 @@
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 20 § 3",
+          "zitierform": "Ldr. I 23 § 2",
           "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 11 § 1",
-          "via": "gleiche Rolle"
         },
         {
           "zitierform": "Begriff: Jungfrau (Maget)",
@@ -367,6 +376,10 @@
         },
         {
           "zitierform": "Begriff: Vormund",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Nachbarrecht",
           "via": "begriff"
         },
         {
@@ -394,24 +407,32 @@
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 67 § 2",
-          "via": "suche"
-        },
-        {
           "zitierform": "Ldr. I 63 § 5",
           "via": "suche"
         },
         {
+          "zitierform": "Ldr. I 67 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 25 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 9 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 67 § 1",
+          "via": "suche"
+        },
+        {
           "zitierform": "Ldr. I 44 § 1",
-          "via": "suche"
+          "via": "querverweis von Ldr. I 41"
         },
         {
-          "zitierform": "Ldr. I 42 § 1",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 46 § 1",
-          "via": "suche"
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "querverweis von Ldr. I 41"
         },
         {
           "zitierform": "Begriff: Vormund",
@@ -427,22 +448,6 @@
         },
         {
           "zitierform": "Begriff: Klage",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Eigen",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Lehen",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Leibzucht",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Witwe",
           "via": "begriff"
         }
       ],
@@ -483,12 +488,8 @@
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 46 § 1",
+          "zitierform": "Ldr. I 23 § 2",
           "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 45 § 1",
-          "via": "querverweis von Ldr. I 41"
         },
         {
           "zitierform": "Begriff: Frau",
@@ -508,6 +509,14 @@
         },
         {
           "zitierform": "Begriff: Klage",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Eigen",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehen",
           "via": "begriff"
         }
       ],
@@ -533,11 +542,11 @@
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 44 § 1",
+          "zitierform": "Ldr. I 41 § 1",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 41 § 1",
+          "zitierform": "Ldr. I 44 § 1",
           "via": "suche"
         },
         {
@@ -545,16 +554,12 @@
           "via": "suche"
         },
         {
+          "zitierform": "Ldr. I 23 § 2",
+          "via": "suche"
+        },
+        {
           "zitierform": "Ldr. I 47 § 1",
           "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 46 § 1",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 45 § 2",
-          "via": "gleiche Rolle"
         },
         {
           "zitierform": "Begriff: Frau",
@@ -570,10 +575,6 @@
         },
         {
           "zitierform": "Begriff: Notklage",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Handhafte Tat",
           "via": "begriff"
         }
       ],
@@ -599,15 +600,7 @@
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 42 § 2",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 42 § 1",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 46 § 1",
+          "zitierform": "Ldr. I 48 § 2",
           "via": "suche"
         },
         {
@@ -615,12 +608,24 @@
           "via": "suche"
         },
         {
+          "zitierform": "Ldr. I 46 § 1",
+          "via": "suche"
+        },
+        {
           "zitierform": "Ldr. I 44 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 63 § 1",
           "via": "suche"
         },
         {
           "zitierform": "Ldr. I 47 § 1",
           "via": "querverweis von Ldr. I 43"
+        },
+        {
+          "zitierform": "Ldr. I 38 § 1",
+          "via": "querverweis von Ldr. I 48"
         },
         {
           "zitierform": "Begriff: Frau",
@@ -636,6 +641,10 @@
         },
         {
           "zitierform": "Begriff: Kläger",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Richter",
           "via": "begriff"
         }
       ],
@@ -667,20 +676,20 @@
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 44 § 1",
-          "via": "suche"
-        },
-        {
           "zitierform": "Ldr. I 43 § 1",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 47 § 2",
+          "zitierform": "Ldr. II 63 § 1",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 45 § 2",
-          "via": "gleiche Rolle"
+          "zitierform": "Ldr. I 44 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 2",
+          "via": "querverweis von Ldr. I 46"
         },
         {
           "zitierform": "Begriff: Frau",
@@ -696,6 +705,18 @@
         },
         {
           "zitierform": "Begriff: Klage",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Jungfrau (Maget)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Eid",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Rechter (natürlicher) Vormund",
           "via": "begriff"
         }
       ],
@@ -719,15 +740,7 @@
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 20 § 9",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 20 § 6",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 47 § 2",
+          "zitierform": "Ldr. III 88 § 3",
           "via": "suche"
         },
         {
@@ -735,7 +748,15 @@
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 7 § 1",
+          "zitierform": "Ldr. III 88 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 65 § 11",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 66 § 2",
           "via": "suche"
         },
         {
@@ -743,12 +764,12 @@
           "via": "querverweis von Ldr. I 47"
         },
         {
-          "zitierform": "Ldr. I 21 § 1",
-          "via": "querverweis von Ldr. I 20"
+          "zitierform": "Ldr. I 66 § 1",
+          "via": "querverweis von Ldr. III 88"
         },
         {
-          "zitierform": "Ldr. I 22 § 4",
-          "via": "querverweis von Ldr. I 20"
+          "zitierform": "Lnr. 75 § 3",
+          "via": "gleiche Rolle"
         },
         {
           "zitierform": "Begriff: Frau",
@@ -760,10 +781,6 @@
         },
         {
           "zitierform": "Begriff: Vormund",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Rechter (natürlicher) Vormund",
           "via": "begriff"
         }
       ],
@@ -804,7 +821,7 @@
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 42 § 1",
+          "zitierform": "Ldr. I 23 § 2",
           "via": "suche"
         },
         {
@@ -821,6 +838,14 @@
         },
         {
           "zitierform": "Begriff: Frau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gewähr (Gewährschaft)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Richter",
           "via": "begriff"
         }
       ],
@@ -852,24 +877,20 @@
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 9 § 1",
+          "zitierform": "Ldr. II 15 § 2",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 9 § 5",
+          "zitierform": "Lnr. 75 § 3",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. III 85 § 1",
+          "zitierform": "Lnr. 33 § 2",
           "via": "suche"
         },
         {
           "zitierform": "Ldr. I 43 § 1",
           "via": "querverweis von Ldr. I 47"
-        },
-        {
-          "zitierform": "Ldr. I 46 § 1",
-          "via": "gleiche Rolle"
         },
         {
           "zitierform": "Begriff: Frau",
@@ -885,6 +906,14 @@
         },
         {
           "zitierform": "Begriff: Vormund",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Rechter (natürlicher) Vormund",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Vom Gericht bestellter Vormund",
           "via": "begriff"
         }
       ],
@@ -908,28 +937,24 @@
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 42 § 2",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 2 § 1",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 6 § 1",
-          "via": "suche"
-        },
-        {
           "zitierform": "Ldr. II 65 § 1",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 19 § 2",
+          "zitierform": "Lnr. 26 § 3",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 45 § 1",
-          "via": "querverweis von Ldr. I 42"
+          "zitierform": "Lnr. 29 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 26 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 29 § 2",
+          "via": "suche"
         },
         {
           "zitierform": "Begriff: Mann",
@@ -941,14 +966,6 @@
         },
         {
           "zitierform": "Begriff: Vormundschaft",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Klage",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Buße und Wergeld",
           "via": "begriff"
         }
       ],
@@ -974,23 +991,23 @@
           "via": "suche"
         },
         {
+          "zitierform": "Ldr. II 65 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 23 § 2",
+          "via": "suche"
+        },
+        {
           "zitierform": "Ldr. I 42 § 2",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 41 § 1",
+          "zitierform": "Ldr. III 2 § 1",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 8 § 2",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 44 § 1",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 45 § 2",
+          "zitierform": "Ldr. II 16 § 5",
           "via": "suche"
         },
         {
@@ -1003,10 +1020,6 @@
         },
         {
           "zitierform": "Begriff: Mündigkeit (zu seinen Tagen kommen)",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Buße und Wergeld",
           "via": "begriff"
         }
       ],
@@ -1029,28 +1042,24 @@
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 42 § 2",
+          "zitierform": "Lnr. 26 § 3",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 2 § 1",
+          "zitierform": "Lnr. 26 § 1",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 19 § 2",
+          "zitierform": "Ldr. I 23 § 1",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. III 29 § 2",
+          "zitierform": "Lnr. 26 § 2",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. III 42 § 6",
+          "zitierform": "Ldr. I 25 § 2",
           "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 45 § 2",
-          "via": "querverweis von Ldr. I 42"
         },
         {
           "zitierform": "Begriff: Mündigkeit (zu seinen Tagen kommen)",
@@ -1067,14 +1076,6 @@
         {
           "zitierform": "Begriff: Klage",
           "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Buße und Wergeld",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Kind / Minderjähriger",
-          "via": "begriff"
         }
       ],
       "treffer": 1,
@@ -1089,7 +1090,8 @@
       ],
       "konzepte": [
         "rolle:ehefrau",
-        "begriff:gewere"
+        "begriff:gewere",
+        "rolle:gewaehrsmann"
       ],
       "belege": [
         {
@@ -1129,15 +1131,15 @@
           "via": "begriff"
         },
         {
+          "zitierform": "Begriff: Gewährsmann",
+          "via": "begriff"
+        },
+        {
           "zitierform": "Begriff: Ehemann",
           "via": "begriff"
         },
         {
           "zitierform": "Begriff: Fahrende Habe",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Gerade",
           "via": "begriff"
         }
       ],
@@ -1164,11 +1166,19 @@
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 20 § 7",
+          "zitierform": "Ldr. III 38 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 27 § 1",
           "via": "suche"
         },
         {
           "zitierform": "Ldr. I 11 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 7",
           "via": "suche"
         },
         {
@@ -1177,11 +1187,11 @@
         },
         {
           "zitierform": "Ldr. I 45 § 1",
-          "via": "suche"
+          "via": "querverweis von Ldr. I 31"
         },
         {
-          "zitierform": "Ldr. I 20 § 4",
-          "via": "suche"
+          "zitierform": "Ldr. I 44 § 1",
+          "via": "querverweis von Ldr. I 31"
         },
         {
           "zitierform": "Begriff: Mann",
@@ -1197,22 +1207,6 @@
         },
         {
           "zitierform": "Begriff: Ehefrau",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Gewere",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Fahrende Habe",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Gerade",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Eigen",
           "via": "begriff"
         }
       ],
@@ -1232,6 +1226,10 @@
       ],
       "belege": [
         {
+          "zitierform": "Ldr. III 76 § 3",
+          "via": "suche"
+        },
+        {
           "zitierform": "Ldr. I 45 § 1",
           "via": "suche"
         },
@@ -1248,12 +1246,12 @@
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 20 § 4",
+          "zitierform": "Lnr. 26 § 10",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 41 § 1",
-          "via": "suche"
+          "zitierform": "Ldr. I 20 § 4",
+          "via": "querverweis von Ldr. III 76"
         },
         {
           "zitierform": "Begriff: Mann",
@@ -1268,28 +1266,12 @@
           "via": "begriff"
         },
         {
-          "zitierform": "Begriff: Ehefrau",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Vormundschaft",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Ebenbürtigkeit",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Recht der Geburt (Stand)",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Schwertmage",
+          "zitierform": "Begriff: Ackerbau auf fremdem Land",
           "via": "begriff"
         }
       ],
       "treffer": 1,
-      "ersterTrefferRang": 1
+      "ersterTrefferRang": 2
     },
     {
       "id": "cq-21",
@@ -1307,19 +1289,19 @@
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 2 § 1",
-          "via": "suche"
-        },
-        {
           "zitierform": "Ldr. I 2 § 2",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 2 § 4",
+          "zitierform": "Ldr. I 2 § 1",
           "via": "suche"
         },
         {
           "zitierform": "Ldr. III 45 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 2 § 4",
           "via": "suche"
         },
         {
@@ -1343,19 +1325,19 @@
           "via": "begriff"
         },
         {
+          "zitierform": "Begriff: Schöffenbarfreier",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Ungericht (Straftat)",
+          "via": "begriff"
+        },
+        {
           "zitierform": "Begriff: Christ (jeder christliche Mann)",
           "via": "begriff"
         },
         {
           "zitierform": "Begriff: Mündigkeit (zu seinen Tagen kommen)",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Schöffenbarfreier",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Stände der Freien",
           "via": "begriff"
         }
       ],
@@ -1379,23 +1361,23 @@
           "via": "suche"
         },
         {
+          "zitierform": "Ldr. III 91 § 1",
+          "via": "suche"
+        },
+        {
           "zitierform": "Ldr. I 13 § 2",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 2 § 1",
+          "zitierform": "Ldr. III 64 § 11",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 2 § 2",
+          "zitierform": "Ldr. II 13 § 2",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 2 § 3",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. III 86 § 1",
+          "zitierform": "Lnr. 77 § 1",
           "via": "suche"
         },
         {
@@ -1419,15 +1401,15 @@
           "via": "begriff"
         },
         {
-          "zitierform": "Begriff: Kind / Minderjähriger",
+          "zitierform": "Begriff: Wirt (Hauswirt)",
           "via": "begriff"
         },
         {
-          "zitierform": "Begriff: Erbe (Nachlass)",
+          "zitierform": "Begriff: Bauer",
           "via": "begriff"
         },
         {
-          "zitierform": "Begriff: Eid",
+          "zitierform": "Begriff: Schadensersatz",
           "via": "begriff"
         }
       ],
@@ -1439,6 +1421,8 @@
       "frage": "Wer hat den ersten Heerschild?",
       "negativ": false,
       "erwartet": [
+        "lehnrecht-1",
+        "lehnrecht-69",
         "lr-i-3"
       ],
       "konzepte": [
@@ -1446,19 +1430,11 @@
       ],
       "belege": [
         {
-          "zitierform": "Ldr. I 3 § 2",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 3 § 1",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 3 § 3",
-          "via": "suche"
-        },
-        {
           "zitierform": "Lnr. 1 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 3 § 2",
           "via": "suche"
         },
         {
@@ -1466,8 +1442,20 @@
           "via": "suche"
         },
         {
+          "zitierform": "Lnr. 2 § 5",
+          "via": "suche"
+        },
+        {
           "zitierform": "Lnr. 69 § 1",
           "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 2 § 6",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 3 § 1",
+          "via": "querverweis von Lnr. 1"
         },
         {
           "zitierform": "Begriff: Heerschild",
@@ -1478,15 +1466,23 @@
           "via": "begriff"
         },
         {
-          "zitierform": "Begriff: Geistliche (Bischöfe, Äbte, Äbtissinnen)",
-          "via": "begriff"
-        },
-        {
           "zitierform": "Begriff: Laienfürst",
           "via": "begriff"
         },
         {
+          "zitierform": "Begriff: Geistliche (Bischöfe, Äbte, Äbtissinnen)",
+          "via": "begriff"
+        },
+        {
           "zitierform": "Begriff: Freier Herr",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Schöffenbarfreier",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehnsmann (Mann)",
           "via": "begriff"
         }
       ],
@@ -1498,9 +1494,12 @@
       "frage": "Wem hat Gott das weltliche Schwert gegeben?",
       "negativ": false,
       "erwartet": [
-        "lr-i-1"
+        "lr-i-1",
+        "lr-iii-44"
       ],
-      "konzepte": [],
+      "konzepte": [
+        "begriff:waffen"
+      ],
       "belege": [
         {
           "zitierform": "Ldr. I 1 § 1",
@@ -1515,12 +1514,20 @@
           "via": "suche"
         },
         {
+          "zitierform": "Lnr. 69 § 12",
+          "via": "suche"
+        },
+        {
           "zitierform": "Lnr. 67 § 1",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 2 § 4",
+          "zitierform": "Ldr. III 87 § 1",
           "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Waffen",
+          "via": "begriff"
         },
         {
           "zitierform": "Begriff: Papst",
@@ -1532,10 +1539,6 @@
         },
         {
           "zitierform": "Begriff: Kaiser",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Geistliche (Bischöfe, Äbte, Äbtissinnen)",
           "via": "begriff"
         }
       ],
@@ -1552,11 +1555,15 @@
       "konzepte": [],
       "belege": [
         {
-          "zitierform": "Ldr. I 9 § 2",
+          "zitierform": "Lnr. 49 § 2",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 17 § 1",
+          "zitierform": "Ldr. III 46 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 22 § 5",
           "via": "suche"
         },
         {
@@ -1564,51 +1571,94 @@
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 27 § 1",
+          "zitierform": "Ldr. I 9 § 2",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 4 § 1",
+          "zitierform": "Ldr. II 36 § 6",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 19 § 1",
-          "via": "suche"
+          "zitierform": "Lnr. 65 § 4",
+          "via": "querverweis von Lnr. 49"
         },
         {
-          "zitierform": "Begriff: Veräußerer (Verkäufer)",
+          "zitierform": "Ldr. II 64 § 4",
+          "via": "querverweis von Ldr. III 46"
+        },
+        {
+          "zitierform": "Begriff: Lehnsmann (Mann)",
           "via": "begriff"
         },
         {
-          "zitierform": "Begriff: Erbe",
+          "zitierform": "Begriff: Gedinge (Anwartschaftslehen)",
           "via": "begriff"
         },
         {
-          "zitierform": "Begriff: Auflassung",
+          "zitierform": "Begriff: Belehnung",
           "via": "begriff"
         },
         {
-          "zitierform": "Begriff: Lehen",
+          "zitierform": "Begriff: Kläger",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Körperverletzung",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Klage",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Schwertmage",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Heergewäte",
           "via": "begriff"
         }
       ],
-      "treffer": 1,
-      "ersterTrefferRang": 2
+      "treffer": 0,
+      "ersterTrefferRang": null
     },
     {
       "id": "cq-26",
       "frage": "Welche Regeln gelten für Frauen (einschließlich Ehefrauen, Witwen und Jungfrauen)?",
       "negativ": false,
       "erwartet": [
-        "lr-i-5",
+        "lehnrecht-31",
+        "lehnrecht-34",
+        "lehnrecht-56",
+        "lehnrecht-75",
         "lr-i-11",
         "lr-i-17",
         "lr-i-20",
+        "lr-i-21",
+        "lr-i-22",
+        "lr-i-24",
+        "lr-i-25",
+        "lr-i-27",
         "lr-i-31",
+        "lr-i-32",
+        "lr-i-33",
         "lr-i-41",
         "lr-i-45",
         "lr-i-46",
-        "lr-i-47"
+        "lr-i-47",
+        "lr-i-5",
+        "lr-i-51",
+        "lr-i-52",
+        "lr-ii-21",
+        "lr-ii-23",
+        "lr-ii-63",
+        "lr-ii-64",
+        "lr-iii-3",
+        "lr-iii-38",
+        "lr-iii-45",
+        "lr-iii-74",
+        "lr-iii-75",
+        "lr-iii-76"
       ],
       "konzepte": [
         "rolle:frau",
@@ -1622,15 +1672,11 @@
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 41 § 1",
-          "via": "suche"
-        },
-        {
           "zitierform": "Ldr. I 45 § 1",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 44 § 1",
+          "zitierform": "Ldr. I 41 § 1",
           "via": "suche"
         },
         {
@@ -1638,8 +1684,16 @@
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 20 § 4",
+          "zitierform": "Ldr. I 44 § 1",
           "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 31 § 1",
+          "via": "querverweis von Ldr. I 45"
         },
         {
           "zitierform": "Begriff: Frau",
@@ -1656,21 +1710,9 @@
         {
           "zitierform": "Begriff: Witwe",
           "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Verfügung über Gut",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Gewere",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Eigen",
-          "via": "begriff"
         }
       ],
-      "treffer": 0.4444444444444444,
+      "treffer": 0.15625,
       "ersterTrefferRang": 1
     },
     {
@@ -1678,12 +1720,17 @@
       "frage": "Welche Artikel verweisen auf Ldr. I 45?",
       "negativ": false,
       "erwartet": [
+        "lr-i-23",
         "lr-i-31",
         "lr-i-41",
         "lr-i-42"
       ],
       "konzepte": [],
       "belege": [
+        {
+          "zitierform": "Lnr. 40 § 1",
+          "via": "suche"
+        },
         {
           "zitierform": "Wissen: Aufbau: Landrecht und Lehnrecht",
           "via": "wissen"
@@ -1693,20 +1740,52 @@
           "via": "wissen"
         },
         {
-          "zitierform": "Ldr. III 44 § 3",
+          "zitierform": "Ldr. III 15 § 4",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. II 46 § 1",
+          "zitierform": "Lnr. 45 § 4",
           "via": "suche"
         },
         {
-          "zitierform": "Lnr. 40 § 1",
+          "zitierform": "Ldr. III 45 § 11",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 45 § 1",
-          "via": "suche"
+          "zitierform": "Ldr. III 21 § 2",
+          "via": "querverweis von Lnr. 40"
+        },
+        {
+          "zitierform": "Begriff: Bauer",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehnsgewere",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Zeugenbeweis (Gerichtszeugnis)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehnsherr (Herr)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Heergewäte",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Sippe (Verwandtschaftsgrade)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehnsmann (Mann)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Ausziehen abgesprochenen Gutes",
+          "via": "begriff"
         }
       ],
       "treffer": 0,
@@ -1718,15 +1797,24 @@
       "negativ": true,
       "erwartet": [],
       "konzepte": [
-        "rolle:witwe"
+        "rolle:witwe",
+        "begriff:ehe"
       ],
       "belege": [
         {
-          "zitierform": "Ldr. I 41 § 1",
+          "zitierform": "Ldr. I 31 § 2",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 20 § 2",
+          "zitierform": "Ldr. II 23 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 33 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 41 § 1",
           "via": "suche"
         },
         {
@@ -1734,15 +1822,7 @@
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 31 § 2",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 20 § 3",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 44 § 1",
+          "zitierform": "Ldr. I 20 § 2",
           "via": "suche"
         },
         {
@@ -1750,27 +1830,19 @@
           "via": "begriff"
         },
         {
-          "zitierform": "Begriff: Jungfrau (Maget)",
+          "zitierform": "Begriff: Ehe",
           "via": "begriff"
         },
         {
-          "zitierform": "Begriff: Vormund",
+          "zitierform": "Begriff: Ehemann",
           "via": "begriff"
         },
         {
-          "zitierform": "Begriff: Klage",
+          "zitierform": "Begriff: Gewere",
           "via": "begriff"
         },
         {
-          "zitierform": "Begriff: Eigen",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Lehen",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Leibzucht",
+          "zitierform": "Begriff: Vormundschaft",
           "via": "begriff"
         }
       ],
@@ -1784,18 +1856,12 @@
       "erwartet": [
         "lr-ii-13"
       ],
-      "konzepte": [],
+      "konzepte": [
+        "begriff:diebstahl"
+      ],
       "belege": [
         {
           "zitierform": "Ldr. II 13 § 1",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 6 § 2",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 39 § 1",
           "via": "suche"
         },
         {
@@ -1803,39 +1869,51 @@
           "via": "suche"
         },
         {
+          "zitierform": "Ldr. II 13 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 13 § 8",
+          "via": "suche"
+        },
+        {
           "zitierform": "Ldr. II 13 § 3",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. III 22 § 2",
+          "zitierform": "Ldr. II 13 § 4",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 7 § 1",
-          "via": "querverweis von Ldr. I 6"
+          "zitierform": "Ldr. II 14 § 1",
+          "via": "querverweis von Ldr. II 13"
         },
         {
-          "zitierform": "Ldr. I 4 § 1",
-          "via": "querverweis von Ldr. I 6"
+          "zitierform": "Ldr. II 16 § 1",
+          "via": "querverweis von Ldr. II 13"
         },
         {
-          "zitierform": "Begriff: Erbe",
+          "zitierform": "Begriff: Diebstahl",
           "via": "begriff"
         },
         {
-          "zitierform": "Begriff: Nachlassschulden (Erbenhaftung)",
+          "zitierform": "Begriff: Täter (Verbrecher)",
           "via": "begriff"
         },
         {
-          "zitierform": "Begriff: Fahrende Habe",
+          "zitierform": "Begriff: Leibes- und Lebensstrafe",
           "via": "begriff"
         },
         {
-          "zitierform": "Begriff: Bürgschaft und Gelöbnis",
+          "zitierform": "Begriff: Bauermeister",
           "via": "begriff"
         },
         {
-          "zitierform": "Begriff: Zeugenbeweis (Gerichtszeugnis)",
+          "zitierform": "Begriff: Rechtlosigkeit",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Raub",
           "via": "begriff"
         }
       ],
@@ -1866,6 +1944,10 @@
           "via": "suche"
         },
         {
+          "zitierform": "Ldr. III 38 § 3",
+          "via": "suche"
+        },
+        {
           "zitierform": "Ldr. I 20 § 9",
           "via": "suche"
         },
@@ -1875,10 +1957,6 @@
         },
         {
           "zitierform": "Ldr. I 20 § 6",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 20 § 7",
           "via": "suche"
         },
         {
@@ -1915,10 +1993,6 @@
         },
         {
           "zitierform": "Begriff: Mann von ritterlicher Art",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Eid",
           "via": "begriff"
         }
       ],
@@ -1945,20 +2019,24 @@
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 20 § 2",
+          "zitierform": "Ldr. III 63 § 3",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 42 § 2",
+          "zitierform": "Ldr. I 62 § 9",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 42 § 1",
+          "zitierform": "Ldr. II 12 § 7",
           "via": "suche"
         },
         {
           "zitierform": "Ldr. I 43 § 1",
           "via": "querverweis von Ldr. I 47"
+        },
+        {
+          "zitierform": "Ldr. I 21 § 1",
+          "via": "querverweis von Ldr. III 75"
         },
         {
           "zitierform": "Begriff: Vom Gericht bestellter Vormund",
@@ -1979,6 +2057,18 @@
         {
           "zitierform": "Begriff: Richter",
           "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehen",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehnsmann (Mann)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehnsgericht",
+          "via": "begriff"
         }
       ],
       "treffer": null,
@@ -1992,23 +2082,7 @@
       "konzepte": [],
       "belege": [
         {
-          "zitierform": "Ldr. I 18 § 3",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 18 § 1",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 18 § 2",
-          "via": "suche"
-        },
-        {
           "zitierform": "Ldr. I 61 § 4",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. II 66 § 1",
           "via": "suche"
         },
         {
@@ -2016,23 +2090,51 @@
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 17 § 1",
-          "via": "querverweis von Ldr. I 18"
+          "zitierform": "Ldr. I 18 § 3",
+          "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 19 § 2",
-          "via": "querverweis von Ldr. I 18"
+          "zitierform": "Ldr. III 70 § 2",
+          "via": "suche"
         },
         {
-          "zitierform": "Begriff: Sachse",
+          "zitierform": "Ldr. I 18 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 62 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 60 § 3",
+          "via": "querverweis von Ldr. I 61"
+        },
+        {
+          "zitierform": "Ldr. I 62 § 7",
+          "via": "querverweis von Ldr. I 61"
+        },
+        {
+          "zitierform": "Ldr. III 71 § 2",
+          "via": "querverweis von Ldr. III 70"
+        },
+        {
+          "zitierform": "Begriff: Klage",
           "via": "begriff"
         },
         {
-          "zitierform": "Begriff: Urteilsschelte",
+          "zitierform": "Begriff: Vorsprecher",
           "via": "begriff"
         },
         {
-          "zitierform": "Begriff: Gerichtlicher Zweikampf",
+          "zitierform": "Begriff: Bürgschaft und Gelöbnis",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gewette",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Buße und Wergeld",
           "via": "begriff"
         }
       ],
@@ -2056,11 +2158,11 @@
       ],
       "belege": [
         {
-          "zitierform": "Ldr. I 20 § 1",
+          "zitierform": "Ldr. I 20 § 8",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 20 § 8",
+          "zitierform": "Ldr. I 20 § 1",
           "via": "suche"
         },
         {
@@ -2072,11 +2174,11 @@
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 20 § 6",
+          "zitierform": "Ldr. II 21 § 1",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 20 § 7",
+          "zitierform": "Ldr. I 20 § 6",
           "via": "suche"
         },
         {
@@ -2109,18 +2211,6 @@
         },
         {
           "zitierform": "Begriff: Mann von ritterlicher Art",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Morgengabe",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Musteil",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Gerade",
           "via": "begriff"
         }
       ],
@@ -2148,15 +2238,19 @@
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 13 § 1",
+          "zitierform": "Ldr. I 52 § 1",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 10 § 1",
+          "zitierform": "Ldr. III 72 § 1",
           "via": "suche"
         },
         {
           "zitierform": "Ldr. III 10 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 33 § 1",
           "via": "suche"
         },
         {
@@ -2181,14 +2275,6 @@
         },
         {
           "zitierform": "Begriff: Erbe",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Ganerben",
-          "via": "begriff"
-        },
-        {
-          "zitierform": "Begriff: Sippe (Verwandtschaftsgrade)",
           "via": "begriff"
         }
       ],
@@ -2223,11 +2309,11 @@
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. III 53 § 1",
+          "zitierform": "Ldr. III 62 § 2",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. III 73 § 2",
+          "zitierform": "Ldr. III 70 § 2",
           "via": "suche"
         },
         {
@@ -2272,7 +2358,15 @@
           "via": "suche"
         },
         {
+          "zitierform": "Ldr. I 27 § 1",
+          "via": "suche"
+        },
+        {
           "zitierform": "Ldr. I 19 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 29 § 1",
           "via": "suche"
         },
         {
@@ -2280,16 +2374,12 @@
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 17 § 1",
+          "zitierform": "Ldr. III 53 § 1",
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 5 § 2",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 27 § 1",
-          "via": "suche"
+          "zitierform": "Ldr. I 3 § 2",
+          "via": "querverweis von Ldr. I 17"
         },
         {
           "zitierform": "Begriff: Erbe",
@@ -2304,7 +2394,11 @@
           "via": "begriff"
         },
         {
-          "zitierform": "Begriff: Heergewäte",
+          "zitierform": "Begriff: Frau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gerade",
           "via": "begriff"
         },
         {
@@ -2312,7 +2406,7 @@
           "via": "begriff"
         },
         {
-          "zitierform": "Begriff: Urteilsschelte",
+          "zitierform": "Begriff: Heergewäte",
           "via": "begriff"
         }
       ],
@@ -2340,19 +2434,15 @@
           "via": "suche"
         },
         {
+          "zitierform": "Ldr. I 25 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 33 § 1",
+          "via": "suche"
+        },
+        {
           "zitierform": "Ldr. I 13 § 1",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 10 § 1",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 20 § 5",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 20 § 7",
           "via": "suche"
         },
         {
@@ -2400,15 +2490,15 @@
           "via": "suche"
         },
         {
-          "zitierform": "Ldr. I 14 § 1",
-          "via": "suche"
-        },
-        {
-          "zitierform": "Ldr. I 14 § 2",
-          "via": "suche"
-        },
-        {
           "zitierform": "Lnr. 8 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 76 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 32 § 1",
           "via": "suche"
         },
         {
@@ -2426,10 +2516,4958 @@
         {
           "zitierform": "Begriff: Ehemann",
           "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Kind / Minderjähriger",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gesamthandslehen",
+          "via": "begriff"
         }
       ],
       "treffer": 1,
       "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-39",
+      "frage": "Was muss die Witwe als Heergewäte herausgeben?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-22"
+      ],
+      "konzepte": [
+        "rolle:witwe",
+        "begriff:heergewaete"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 22 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 23 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 24 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 22 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 27 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 15 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 3",
+          "via": "querverweis von Ldr. I 22"
+        },
+        {
+          "zitierform": "Begriff: Witwe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Heergewäte",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Unschuldseid",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Schwertmage",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Sohn",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Vormundschaft",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-40",
+      "frage": "Behält eine geschiedene Frau ihre Leibzucht?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-21",
+        "lr-iii-74"
+      ],
+      "konzepte": [
+        "rolle:frau",
+        "begriff:leibzucht"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. III 74 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 21 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 32 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 21 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 75 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 21 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 27 § 1",
+          "via": "querverweis von Ldr. III 74"
+        },
+        {
+          "zitierform": "Begriff: Frau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Leibzucht",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Ehefrau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Scheidung",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gebäude",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-41",
+      "frage": "Was geschieht mit einem Nachlass, für den es keinen Erben gibt?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-28",
+        "lr-iii-56",
+        "lr-iii-80"
+      ],
+      "konzepte": [
+        "rolle:erbe",
+        "begriff:erbe"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 6 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 6 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 5 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 58 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 6 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 3 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Erbe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Erbe (Nachlass)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Nachlassschulden (Erbenhaftung)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Zeugenbeweis (Gerichtszeugnis)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Priester (Pfaffe)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gerade",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Eigen",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 0,
+      "ersterTrefferRang": null
+    },
+    {
+      "id": "cq-42",
+      "frage": "Verliert ein Mann sein Lehen, wenn er ins Kloster geht?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-25"
+      ],
+      "konzepte": [
+        "rolle:mann",
+        "begriff:lehen"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 25 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 25 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 25 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 25 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 20 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 75 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 5 § 2",
+          "via": "querverweis von Ldr. I 25"
+        },
+        {
+          "zitierform": "Begriff: Mann",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehen",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Mönch",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehnrecht",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Heerschild",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Zeugenbeweis (Gerichtszeugnis)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Ehefrau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Ehemann",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-43",
+      "frage": "Muss der Vormund dem Erben des Kindes Rechenschaft ablegen?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-23"
+      ],
+      "konzepte": [
+        "rolle:vormund",
+        "rolle:erbe",
+        "begriff:erbe"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 23 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 11 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 23 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 26 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Vormund",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Erbe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Erbe (Nachlass)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Rechter (natürlicher) Vormund",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Kind / Minderjähriger",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-44",
+      "frage": "Was gehört zur Gerade einer Frau?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-24"
+      ],
+      "konzepte": [
+        "rolle:frau",
+        "begriff:gerade"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 24 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 27 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 7",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 5 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 38 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 31 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Frau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gerade",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Witwe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Erbe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Erbe (Nachlass)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Sippe (Verwandtschaftsgrade)",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-45",
+      "frage": "Wem gehört ein Schatz, der in der Erde gefunden wird?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-35"
+      ],
+      "konzepte": [],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 35 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 66 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 38 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 47 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 12 § 14",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: König",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Schatzfund",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Witwe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Befestigung",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-46",
+      "frage": "Wer ist nach dem Sachsenspiegel rechtlos?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-38"
+      ],
+      "konzepte": [
+        "rolle:rechtloser",
+        "begriff:rechtlosigkeit"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 38 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 38 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 48 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 18 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 51 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 13 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 39 § 1",
+          "via": "querverweis von Ldr. I 38"
+        },
+        {
+          "zitierform": "Begriff: Rechtloser",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Rechtlosigkeit",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Eheliche Geburt",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-47",
+      "frage": "Wie kann sich ein Rechtloser gegen den Vorwurf des Diebstahls verteidigen?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-39"
+      ],
+      "konzepte": [
+        "rolle:rechtloser",
+        "begriff:diebstahl"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 39 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 48 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 38 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 13 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 28 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 22 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 38 § 3",
+          "via": "querverweis von Ldr. I 39"
+        },
+        {
+          "zitierform": "Begriff: Rechtloser",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Diebstahl",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Rechtlosigkeit",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Unschuldseid",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gottesurteil",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gerichtlicher Zweikampf",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-48",
+      "frage": "Erbt ein Kind, das erst nach dem Tod seines Vaters geboren wird?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-33"
+      ],
+      "konzepte": [
+        "rolle:vater"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 11 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 17 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 72 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 35 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 35 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Vater",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Kind / Minderjähriger",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Vormundschaft",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Ehefrau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Vormund",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Mündel",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Erbe (Nachlass)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Mutter",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 0,
+      "ersterTrefferRang": null
+    },
+    {
+      "id": "cq-49",
+      "frage": "Was geschieht mit dem Eigen und Lehen eines Geächteten?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-38"
+      ],
+      "konzepte": [
+        "begriff:eigen",
+        "begriff:lehen",
+        "rolle:verfesteter",
+        "begriff:eigenlehen"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 38 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 12 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 16 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 55 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 71 § 9",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 43 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Eigen",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehen",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Verfesteter",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehen an Eigen",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Reichsacht",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-50",
+      "frage": "Darf ein Mann sein Eigen ohne Erlaubnis des Richters weggeben?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-34"
+      ],
+      "konzepte": [
+        "rolle:mann",
+        "rolle:richter",
+        "begriff:eigen"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 34 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 52 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 31 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 66 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 66 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 52 § 2",
+          "via": "querverweis von Ldr. I 34"
+        },
+        {
+          "zitierform": "Begriff: Mann",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Richter",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Eigen",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Veräußerer (Verkäufer)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Auflassung",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-51",
+      "frage": "Bis wann darf ein Mann seine fahrende Habe ohne Zustimmung der Erben verschenken?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-52"
+      ],
+      "konzepte": [
+        "rolle:mann",
+        "rolle:erbe",
+        "begriff:fahrende-habe",
+        "begriff:erbe"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 52 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 52 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 25 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 34 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 25 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 6 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 34 § 2",
+          "via": "querverweis von Ldr. I 52"
+        },
+        {
+          "zitierform": "Begriff: Mann",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Erbe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Fahrende Habe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Erbe (Nachlass)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Veräußerer (Verkäufer)",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-52",
+      "frage": "Wann muss man dem Richter Gewette zahlen?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-53",
+        "lr-ii-11",
+        "lr-ii-12",
+        "lr-ii-22",
+        "lr-ii-29",
+        "lr-ii-42",
+        "lr-ii-5",
+        "lr-ii-61",
+        "lr-iii-15",
+        "lr-iii-23",
+        "lr-iii-64"
+      ],
+      "konzepte": [
+        "rolle:richter",
+        "begriff:gewette",
+        "begriff:zahlung"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 53 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 53 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 12 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 5 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 53 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 53 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 54 § 2",
+          "via": "querverweis von Ldr. I 53"
+        },
+        {
+          "zitierform": "Begriff: Richter",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gewette",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Zahlung",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gerichtspflicht (Dingpflicht)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Buße und Wergeld",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Kläger",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 0.2727272727272727,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-53",
+      "frage": "Was passiert, wenn ein Zinsmann seinen Zins nicht rechtzeitig zahlt?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-54"
+      ],
+      "konzepte": [
+        "rolle:zinsmann",
+        "begriff:zins"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 54 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 60 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 54 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 54 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 59 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 59 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 53 § 1",
+          "via": "querverweis von Ldr. I 54"
+        },
+        {
+          "zitierform": "Begriff: Zinsmann",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Zins",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Zinsgut",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Mühle",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Münzrecht",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Zoll",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-54",
+      "frage": "Wer wählt den Gografen?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-55",
+        "lr-i-56"
+      ],
+      "konzepte": [
+        "rolle:gograf"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 58 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 57 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 64 § 10",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 71 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 55 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 56 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 58 § 2",
+          "via": "querverweis von Ldr. I 57"
+        },
+        {
+          "zitierform": "Begriff: Gograf",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Graf",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gogericht",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Handhafte Tat",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gewette",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 5
+    },
+    {
+      "id": "cq-55",
+      "frage": "Wer darf unter Königsbann Gericht halten?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-59"
+      ],
+      "konzepte": [
+        "begriff:koenigsbann"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 59 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 59 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 64 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 81 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 67 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 69 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Königsbann",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Graf",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-56",
+      "frage": "Darf ein Rechtloser heiraten und eheliche Kinder haben?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-51"
+      ],
+      "konzepte": [
+        "rolle:rechtloser",
+        "begriff:ehelichkeit",
+        "begriff:ehe"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. II 23 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 51 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 38 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 27 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 72 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 51 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 21 § 2",
+          "via": "querverweis von Ldr. II 23"
+        },
+        {
+          "zitierform": "Begriff: Rechtloser",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Eheliche Geburt",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Ehe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Mann",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Frau",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 2
+    },
+    {
+      "id": "cq-57",
+      "frage": "Wann muss ein Vorsprecher Bürgen stellen?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-61"
+      ],
+      "konzepte": [
+        "rolle:buerge",
+        "rolle:vorsprecher",
+        "begriff:burg"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 61 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 61 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 61 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 67 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 61 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 69 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 60 § 2",
+          "via": "querverweis von Ldr. I 61"
+        },
+        {
+          "zitierform": "Begriff: Bürge",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Vorsprecher",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Burg",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Klage",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Bürgschaft und Gelöbnis",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gewette",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-58",
+      "frage": "Wann wird jemand verfestet?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-67"
+      ],
+      "konzepte": [
+        "rolle:verfesteter"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 68 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 66 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 68 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 10 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 17 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 23 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 67 § 2",
+          "via": "querverweis von Ldr. I 68"
+        },
+        {
+          "zitierform": "Ldr. I 66 § 1",
+          "via": "querverweis von Ldr. I 68"
+        },
+        {
+          "zitierform": "Ldr. I 67 § 1",
+          "via": "querverweis von Ldr. I 66"
+        },
+        {
+          "zitierform": "Begriff: Verfesteter",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Verfestung",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Zeugenbeweis (Gerichtszeugnis)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Klage",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 7
+    },
+    {
+      "id": "cq-59",
+      "frage": "Was geschieht mit einem Verfesteten, der ungefangen vor Gericht erscheint?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-68",
+        "lr-ii-4",
+        "lr-iii-17"
+      ],
+      "konzepte": [
+        "rolle:verfesteter"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 68 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 17 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 70 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 68 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 67 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 17 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 67 § 1",
+          "via": "querverweis von Ldr. I 68"
+        },
+        {
+          "zitierform": "Ldr. I 66 § 2",
+          "via": "querverweis von Ldr. I 68"
+        },
+        {
+          "zitierform": "Begriff: Verfesteter",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Verfestung",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Richter",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Bürgschaft und Gelöbnis",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 0.6666666666666666,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-60",
+      "frage": "Was muss der Bürge zahlen, wenn er den Verklagten nicht vor Gericht bringt?",
+      "negativ": false,
+      "erwartet": [
+        "lr-i-65",
+        "lr-iii-9"
+      ],
+      "konzepte": [
+        "rolle:buerge",
+        "begriff:burg",
+        "begriff:zahlung"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. III 87 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 4 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 5 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 65 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 85 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 13 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 25 § 2",
+          "via": "querverweis von Ldr. III 87"
+        },
+        {
+          "zitierform": "Ldr. I 68 § 2",
+          "via": "querverweis von Ldr. II 4"
+        },
+        {
+          "zitierform": "Begriff: Bürge",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Burg",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Zahlung",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Kläger",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gerichtsstand",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 0.5,
+      "ersterTrefferRang": 4
+    },
+    {
+      "id": "cq-61",
+      "frage": "Welche Gründe gelten als echte Not?",
+      "negativ": false,
+      "erwartet": [
+        "lr-ii-7"
+      ],
+      "konzepte": [
+        "begriff:echte-not",
+        "begriff:notzucht"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. II 7 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 24 § 8",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 24 § 7",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 4 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 24 § 9",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 43 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 4 § 2",
+          "via": "querverweis von Ldr. II 7"
+        },
+        {
+          "zitierform": "Begriff: Echte Not",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Notzucht",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Ladung vor Gericht",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-62",
+      "frage": "Welche Strafe bekommt ein Dieb?",
+      "negativ": false,
+      "erwartet": [
+        "lr-ii-13",
+        "lr-ii-28",
+        "lr-ii-39"
+      ],
+      "konzepte": [
+        "begriff:diebstahl",
+        "rolle:taeter"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. II 13 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 13 § 6",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 64 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 35 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 9 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 31 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 14 § 1",
+          "via": "querverweis von Ldr. II 13"
+        },
+        {
+          "zitierform": "Ldr. II 16 § 2",
+          "via": "querverweis von Ldr. II 13"
+        },
+        {
+          "zitierform": "Begriff: Diebstahl",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Täter (Verbrecher)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Leibes- und Lebensstrafe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Bauermeister",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 0.3333333333333333,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-63",
+      "frage": "Was geschieht, wenn jemand einen anderen in Not erschlägt?",
+      "negativ": false,
+      "erwartet": [
+        "lr-ii-14"
+      ],
+      "konzepte": [
+        "begriff:notzucht"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. II 14 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 78 § 6",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 62 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 91 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 48 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 13 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 13 § 1",
+          "via": "querverweis von Ldr. II 14"
+        },
+        {
+          "zitierform": "Begriff: Notzucht",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Täter (Verbrecher)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Notwehr",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Totschlag",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-64",
+      "frage": "Wohin zieht man ein gescholtenes Urteil?",
+      "negativ": false,
+      "erwartet": [
+        "lehnrecht-69",
+        "lr-ii-12"
+      ],
+      "konzepte": [
+        "rolle:urteilsfinder"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. II 12 § 14",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 12 § 8",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 12 § 6",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 69 § 9",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 12 § 11",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 69 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 18 § 3",
+          "via": "querverweis von Ldr. II 12"
+        },
+        {
+          "zitierform": "Ldr. I 29 § 1",
+          "via": "querverweis von Ldr. II 12"
+        },
+        {
+          "zitierform": "Begriff: Urteilsfinder",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Urteilsschelte",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Sachse",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gerichtlicher Zweikampf",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-65",
+      "frage": "Wie viel ist für einen abgeschlagenen Finger zu zahlen?",
+      "negativ": false,
+      "erwartet": [
+        "lr-ii-16"
+      ],
+      "konzepte": [
+        "begriff:zahlung"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. II 16 § 6",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 40 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 40 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 85 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 85 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 40 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 13 § 5",
+          "via": "querverweis von Ldr. II 16"
+        },
+        {
+          "zitierform": "Ldr. I 68 § 2",
+          "via": "querverweis von Ldr. II 16"
+        },
+        {
+          "zitierform": "Ldr. I 65 § 3",
+          "via": "querverweis von Ldr. III 40"
+        },
+        {
+          "zitierform": "Begriff: Zahlung",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Täter (Verbrecher)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Körperverletzung",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Buße und Wergeld",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Schuldner",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Münzrecht",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-66",
+      "frage": "Wer haftet, wenn ein Hund oder Ochse jemanden verletzt?",
+      "negativ": false,
+      "erwartet": [
+        "lr-ii-40",
+        "lr-ii-47",
+        "lr-ii-54",
+        "lr-ii-62",
+        "lr-iii-49"
+      ],
+      "konzepte": [
+        "rolle:geschaedigter",
+        "begriff:tierschaden"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. II 40 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 40 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 40 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 49 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 62 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 62 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 38 § 1",
+          "via": "querverweis von Ldr. II 40"
+        },
+        {
+          "zitierform": "Ldr. II 62 § 3",
+          "via": "querverweis von Ldr. II 40"
+        },
+        {
+          "zitierform": "Begriff: Geschädigter",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Tierschaden",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Tierhalter",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Schadensersatz",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Buße und Wergeld",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 0.6,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-67",
+      "frage": "Was geschieht mit einem Münzmeister, der falsche Pfennige ausgibt?",
+      "negativ": false,
+      "erwartet": [
+        "lr-ii-26"
+      ],
+      "konzepte": [
+        "rolle:muenzmeister",
+        "begriff:muenze"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. II 26 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 26 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 26 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 26 § 6",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 26 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 26 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 13 § 3",
+          "via": "querverweis von Ldr. II 26"
+        },
+        {
+          "zitierform": "Ldr. III 53 § 3",
+          "via": "querverweis von Ldr. II 26"
+        },
+        {
+          "zitierform": "Ldr. II 13 § 1",
+          "via": "querverweis von Ldr. II 26"
+        },
+        {
+          "zitierform": "Begriff: Münzmeister",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Münzrecht",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Leibes- und Lebensstrafe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Rechtloser",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-68",
+      "frage": "Wer ist vom Zoll befreit?",
+      "negativ": false,
+      "erwartet": [
+        "lr-ii-27"
+      ],
+      "konzepte": [
+        "begriff:zoll"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. II 27 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 27 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 11 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 27 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 60 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 60 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 28 § 1",
+          "via": "querverweis von Ldr. II 27"
+        },
+        {
+          "zitierform": "Ldr. II 28 § 2",
+          "via": "querverweis von Ldr. II 27"
+        },
+        {
+          "zitierform": "Begriff: Zoll",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Markt",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Reisender",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Priester (Pfaffe)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Geleit",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Schadensersatz",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-69",
+      "frage": "Wie bekomme ich mein gestohlenes Gut von einem Käufer zurück?",
+      "negativ": false,
+      "erwartet": [
+        "lr-ii-36"
+      ],
+      "konzepte": [
+        "rolle:erwerber",
+        "begriff:kauf"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. III 4 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 4 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 65 § 15",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 15 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 22 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 9 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Erwerber (Käufer)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Kauf und Verkauf",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Zeugenbeweis (Gerichtszeugnis)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Fahrende Habe",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 0,
+      "ersterTrefferRang": null
+    },
+    {
+      "id": "cq-70",
+      "frage": "Was bekommt ein Knecht, den der Herr vertreibt?",
+      "negativ": false,
+      "erwartet": [
+        "lr-ii-32"
+      ],
+      "konzepte": [
+        "rolle:lehnsherr",
+        "rolle:dienstherr"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. II 32 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 6 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 6 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 32 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 34 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 33 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 34 § 2",
+          "via": "querverweis von Ldr. II 32"
+        },
+        {
+          "zitierform": "Ldr. II 32 § 1",
+          "via": "querverweis von Ldr. III 6"
+        },
+        {
+          "zitierform": "Begriff: Lehnsherr (Herr)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Dienstherr",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gesinde",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Dienst und Lohn",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Fahrende Habe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Schadensersatz",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-71",
+      "frage": "Was muss man mit gefundenen Sachen tun?",
+      "negativ": false,
+      "erwartet": [
+        "lr-ii-29",
+        "lr-ii-37"
+      ],
+      "konzepte": [
+        "begriff:nachbarrecht"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. II 37 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 12 § 14",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 31 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 12 § 9",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 47 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 18 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 29 § 1",
+          "via": "querverweis von Ldr. II 37"
+        },
+        {
+          "zitierform": "Begriff: Nachbarrecht",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Fund",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Geschädigter",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Zeugenbeweis (Gerichtszeugnis)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Urteilsfinder",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-72",
+      "frage": "Was muss der Dorfhirte ersetzen?",
+      "negativ": false,
+      "erwartet": [
+        "lr-ii-48",
+        "lr-ii-54"
+      ],
+      "konzepte": [
+        "rolle:hirte"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. II 54 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 54 § 6",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 54 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 54 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 54 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 54 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 48 § 1",
+          "via": "querverweis von Ldr. II 54"
+        },
+        {
+          "zitierform": "Ldr. II 47 § 1",
+          "via": "querverweis von Ldr. II 54"
+        },
+        {
+          "zitierform": "Ldr. II 48 § 4",
+          "via": "querverweis von Ldr. II 54"
+        },
+        {
+          "zitierform": "Begriff: Hirte",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Weide und Viehtrieb",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Schadensersatz",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gerüfte",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Eid",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-73",
+      "frage": "Kann die Minderheit im Dorf einem Beschluss widersprechen?",
+      "negativ": false,
+      "erwartet": [
+        "lr-ii-55"
+      ],
+      "konzepte": [],
+      "belege": [
+        {
+          "zitierform": "Ldr. II 55 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 80 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 82 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 52 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 42 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 6 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Bauer",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Bauermeister",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Dorfgemeinde",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehnsmann (Mann)",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-74",
+      "frage": "Wie weit müssen Ofen und Schweinestall vom Zaun entfernt sein?",
+      "negativ": false,
+      "erwartet": [
+        "lr-ii-49",
+        "lr-ii-50",
+        "lr-ii-51"
+      ],
+      "konzepte": [
+        "begriff:nachbarrecht"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. II 51 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 51 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 50 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 52 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 52 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 49 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 49 § 1",
+          "via": "querverweis von Ldr. II 51"
+        },
+        {
+          "zitierform": "Begriff: Nachbarrecht",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Fahrlässigkeit (Warlose)",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-75",
+      "frage": "Wann hat man an einem Gut rechte Gewere?",
+      "negativ": false,
+      "erwartet": [
+        "lr-ii-44"
+      ],
+      "konzepte": [
+        "begriff:gewere",
+        "rolle:gewaehrsmann",
+        "begriff:rechte-gewere"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. II 44 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 44 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 42 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 24 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 37 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 15 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Gewere",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gewährsmann",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Rechte Gewere",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Klage",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gewähr (Gewährschaft)",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-76",
+      "frage": "Wer muss den Damm gegen die Flut befestigen?",
+      "negativ": false,
+      "erwartet": [
+        "lr-ii-56"
+      ],
+      "konzepte": [
+        "begriff:deich",
+        "begriff:burg",
+        "begriff:befestigung"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. II 56 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 56 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 66 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 66 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 66 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 72 § 7",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 55 § 1",
+          "via": "querverweis von Ldr. II 56"
+        },
+        {
+          "zitierform": "Begriff: Deich- und Wasserrecht",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Burg",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Befestigung",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Bauer",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Dorfgemeinde",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gerüfte",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-77",
+      "frage": "Wer weicht auf der Straße wem aus?",
+      "negativ": false,
+      "erwartet": [
+        "lr-ii-59"
+      ],
+      "konzepte": [],
+      "belege": [
+        {
+          "zitierform": "Ldr. II 59 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 48 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 36 § 8",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 67 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 39 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 24 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 54 § 3",
+          "via": "querverweis von Ldr. II 59"
+        },
+        {
+          "zitierform": "Begriff: Straße und Vorfahrt",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Reisender",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Notwehr",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Tierschaden",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-78",
+      "frage": "Darf eine Frau Vorsprecherin vor Gericht sein?",
+      "negativ": false,
+      "erwartet": [
+        "lr-ii-63"
+      ],
+      "konzepte": [
+        "rolle:frau"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. II 63 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 41 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 46 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 63 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 47 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 61 § 2",
+          "via": "querverweis von Ldr. II 63"
+        },
+        {
+          "zitierform": "Ldr. I 44 § 1",
+          "via": "querverweis von Ldr. I 41"
+        },
+        {
+          "zitierform": "Begriff: Frau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Vormundschaft",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Klage",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Jungfrau (Maget)",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-79",
+      "frage": "Kann ein Kind wegen einer Tat sein Leben verwirken?",
+      "negativ": false,
+      "erwartet": [
+        "lr-ii-65"
+      ],
+      "konzepte": [],
+      "belege": [
+        {
+          "zitierform": "Ldr. III 84 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 65 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 31 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 20 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 84 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 56 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 78 § 3",
+          "via": "querverweis von Ldr. III 84"
+        },
+        {
+          "zitierform": "Ldr. II 14 § 1",
+          "via": "querverweis von Ldr. III 84"
+        },
+        {
+          "zitierform": "Begriff: Lehnsherr (Herr)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Totschlag",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Treue",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehen",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 2
+    },
+    {
+      "id": "cq-80",
+      "frage": "Welche Orte und Personen stehen unter dem alten Frieden?",
+      "negativ": false,
+      "erwartet": [
+        "lr-ii-66"
+      ],
+      "konzepte": [
+        "begriff:friedensbruch"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. II 66 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 66 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 8 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 71 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 9 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 10 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 10 § 3",
+          "via": "querverweis von Ldr. II 66"
+        },
+        {
+          "zitierform": "Begriff: Friedensbruch",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Geistliche (Bischöfe, Äbte, Äbtissinnen)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Alter Friede",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Straße und Vorfahrt",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Mühle",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-81",
+      "frage": "Wann wird eine Burg verfestet?",
+      "negativ": false,
+      "erwartet": [
+        "lr-ii-72"
+      ],
+      "konzepte": [
+        "rolle:buerge",
+        "rolle:verfesteter",
+        "begriff:burg"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. II 72 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 72 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 17 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 66 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 68 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 72 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 71 § 4",
+          "via": "querverweis von Ldr. II 72"
+        },
+        {
+          "zitierform": "Begriff: Bürge",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Verfesteter",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Burg",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Burgherr",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-82",
+      "frage": "In welchen Wäldern ist das Jagen verboten?",
+      "negativ": false,
+      "erwartet": [
+        "lr-ii-61"
+      ],
+      "konzepte": [],
+      "belege": [
+        {
+          "zitierform": "Ldr. II 61 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 61 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 61 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 61 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 28 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 28 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 62 § 3",
+          "via": "querverweis von Ldr. II 61"
+        },
+        {
+          "zitierform": "Ldr. II 28 § 4",
+          "via": "querverweis von Ldr. II 61"
+        },
+        {
+          "zitierform": "Ldr. II 62 § 1",
+          "via": "querverweis von Ldr. II 61"
+        },
+        {
+          "zitierform": "Begriff: Jagd und Bannforst",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Ackerbau auf fremdem Land",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Wald-, Wasser- und Weidenutzung",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-83",
+      "frage": "Wie wird eine schwangere Frau bestraft?",
+      "negativ": false,
+      "erwartet": [
+        "lr-iii-3"
+      ],
+      "konzepte": [
+        "rolle:frau",
+        "rolle:schwangere"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. III 3 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 38 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 38 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 38 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 38 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 38 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 65 § 2",
+          "via": "querverweis von Ldr. III 3"
+        },
+        {
+          "zitierform": "Ldr. I 4 § 1",
+          "via": "querverweis von Ldr. III 3"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 7",
+          "via": "querverweis von Ldr. III 38"
+        },
+        {
+          "zitierform": "Begriff: Frau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Schwangere",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Leibes- und Lebensstrafe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Unzurechnungsfähiger",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-84",
+      "frage": "Was gilt, wenn ein Jude gestohlene Sachen gekauft hat?",
+      "negativ": false,
+      "erwartet": [
+        "lr-iii-7"
+      ],
+      "konzepte": [
+        "rolle:jude"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. III 7 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 7 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 7 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 36 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 7 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 36 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 66 § 1",
+          "via": "querverweis von Ldr. III 7"
+        },
+        {
+          "zitierform": "Begriff: Jude",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Recht der Juden",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Diebstahl",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Zeugenbeweis (Gerichtszeugnis)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Eid",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-85",
+      "frage": "Muss der Verwahrer gestohlenes Gut ersetzen?",
+      "negativ": false,
+      "erwartet": [
+        "lr-iii-5"
+      ],
+      "konzepte": [
+        "begriff:verwahrung"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. III 5 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 5 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 5 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 5 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 5 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 15 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 60 § 2",
+          "via": "querverweis von Ldr. III 5"
+        },
+        {
+          "zitierform": "Ldr. III 22 § 1",
+          "via": "querverweis von Ldr. III 5"
+        },
+        {
+          "zitierform": "Ldr. II 60 § 1",
+          "via": "querverweis von Ldr. III 5"
+        },
+        {
+          "zitierform": "Begriff: Verwahrung",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Verwahrer und Entleiher",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Eid",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Leihe und Verpfändung von Fahrnis",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Zeugenbeweis (Gerichtszeugnis)",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-86",
+      "frage": "Woher kommt nach Eike von Repgow die Unfreiheit?",
+      "negativ": false,
+      "erwartet": [
+        "lr-iii-42"
+      ],
+      "konzepte": [
+        "rolle:eigenmann",
+        "begriff:unfreiheit"
+      ],
+      "belege": [
+        {
+          "zitierform": "Wissen: Eike von Repgow",
+          "via": "wissen"
+        },
+        {
+          "zitierform": "Ldr. III 42 § 6",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 42 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 42 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 32 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 42 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 32 § 7",
+          "via": "querverweis von Ldr. III 42"
+        },
+        {
+          "zitierform": "Ldr. I 16 § 1",
+          "via": "gleiche Rolle"
+        },
+        {
+          "zitierform": "Ldr. III 32 § 4",
+          "via": "gleiche Rolle"
+        },
+        {
+          "zitierform": "Begriff: Eigenmann (Unfreier)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Unfreiheit (Eigenschaft)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Freilassung",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-87",
+      "frage": "Wie viel Wergeld hat ein Schöffenbarfreier?",
+      "negativ": false,
+      "erwartet": [
+        "lr-iii-45"
+      ],
+      "konzepte": [
+        "rolle:schoeffenbarfreier",
+        "begriff:busse-wergeld"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. III 45 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 51 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 2 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 45 § 11",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 26 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 5 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 3 § 2",
+          "via": "querverweis von Ldr. III 45"
+        },
+        {
+          "zitierform": "Begriff: Schöffenbarfreier",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Buße und Wergeld",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Fürst",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Hantgemal",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gerichtlicher Zweikampf",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-88",
+      "frage": "Welche Buße bekommt ein Spielmann?",
+      "negativ": false,
+      "erwartet": [
+        "lr-iii-45"
+      ],
+      "konzepte": [
+        "begriff:busse-wergeld",
+        "rolle:spielmann"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. III 45 § 9",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 45 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 45 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 45 § 8",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 45 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 50 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Buße und Wergeld",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Spielmann",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Rechtloser",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Scheinbuße",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Eheliche Geburt",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Kämpe (Lohnkämpfer)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Rechtlosigkeit",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Ehefrau",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-89",
+      "frage": "Wer ist Richter über den Kaiser?",
+      "negativ": false,
+      "erwartet": [
+        "lr-iii-52"
+      ],
+      "konzepte": [
+        "rolle:richter",
+        "rolle:kaiser"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. III 52 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 1 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 52 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 60 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 52 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 60 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 57 § 1",
+          "via": "querverweis von Ldr. III 52"
+        },
+        {
+          "zitierform": "Begriff: Richter",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Kaiser",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gerichtsleihe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Echtes Ding",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Schultheiß",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-90",
+      "frage": "Was geschieht mit einem Schuldner, der nicht zahlen kann?",
+      "negativ": false,
+      "erwartet": [
+        "lr-iii-39"
+      ],
+      "konzepte": [
+        "rolle:schuldner",
+        "begriff:zahlung"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. III 39 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 39 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 40 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 85 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 40 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 40 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 70 § 3",
+          "via": "querverweis von Ldr. III 39"
+        },
+        {
+          "zitierform": "Ldr. I 70 § 2",
+          "via": "querverweis von Ldr. III 39"
+        },
+        {
+          "zitierform": "Begriff: Schuldner",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Zahlung",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gläubiger",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Schuldknechtschaft",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-91",
+      "frage": "Was kostet ein getötetes Huhn?",
+      "negativ": false,
+      "erwartet": [
+        "lr-iii-48",
+        "lr-iii-51"
+      ],
+      "konzepte": [],
+      "belege": [
+        {
+          "zitierform": "Ldr. III 51 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 48 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 48 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 48 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 40 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 40 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 48 § 3",
+          "via": "querverweis von Ldr. III 51"
+        },
+        {
+          "zitierform": "Begriff: Täter (Verbrecher)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Wergeld der Tiere",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Zehnt",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Buße und Wergeld",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-92",
+      "frage": "Wer wählt den König?",
+      "negativ": false,
+      "erwartet": [
+        "lr-iii-52",
+        "lr-iii-57"
+      ],
+      "konzepte": [
+        "rolle:koenig"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. III 52 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 54 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 59 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 59 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 58 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 52 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 57 § 2",
+          "via": "querverweis von Ldr. III 52"
+        },
+        {
+          "zitierform": "Begriff: König",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Königswahl",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gerichtsstand",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Kaiser",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-93",
+      "frage": "Wer darf nicht zum König gewählt werden?",
+      "negativ": false,
+      "erwartet": [
+        "lr-iii-54"
+      ],
+      "konzepte": [
+        "rolle:koenig"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. III 54 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 54 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 69 § 8",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 4 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 54 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 71 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: König",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Königswahl",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Leibes- und Lebensstrafe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Eid",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Reich",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehnsmann (Mann)",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-94",
+      "frage": "Aus welchen Gründen darf der Papst den Kaiser bannen?",
+      "negativ": false,
+      "erwartet": [
+        "lr-iii-57"
+      ],
+      "konzepte": [
+        "rolle:papst",
+        "rolle:kaiser",
+        "begriff:koenigsbann",
+        "begriff:kirchenbann"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. III 57 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 63 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 1 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 63 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 52 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 57 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Papst",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Kaiser",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Königsbann",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Kirchenbann",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Richter",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-95",
+      "frage": "Darf man ohne Erlaubnis eine Burg bauen?",
+      "negativ": false,
+      "erwartet": [
+        "lehnrecht-72",
+        "lr-iii-66"
+      ],
+      "konzepte": [
+        "rolle:buerge",
+        "begriff:burg"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. III 66 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 66 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 66 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 66 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 72 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 67 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 72 § 3",
+          "via": "querverweis von Ldr. III 66"
+        },
+        {
+          "zitierform": "Begriff: Bürge",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Burg",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Richter",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Befestigung",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Burgherr",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-96",
+      "frage": "Welche Pfalzen gibt es in Sachsen?",
+      "negativ": false,
+      "erwartet": [
+        "lr-iii-62"
+      ],
+      "konzepte": [
+        "rolle:sachse",
+        "begriff:hoftag",
+        "begriff:reichsgliederung"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. III 62 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 62 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 62 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 18 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 18 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 70 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 64 § 2",
+          "via": "querverweis von Ldr. III 62"
+        },
+        {
+          "zitierform": "Ldr. III 53 § 1",
+          "via": "querverweis von Ldr. III 62"
+        },
+        {
+          "zitierform": "Begriff: Sachse",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Hoftag und Reichsdienst",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Pfalzen, Fahnenlehen und Bistümer in Sachsen",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: König",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-97",
+      "frage": "Darf man dem König oder Richter Widerstand leisten?",
+      "negativ": false,
+      "erwartet": [
+        "lr-iii-78"
+      ],
+      "konzepte": [
+        "rolle:richter",
+        "rolle:koenig",
+        "begriff:widerstand"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. III 78 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 78 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 58 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 26 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 12 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 78 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 71 § 2",
+          "via": "querverweis von Ldr. III 78"
+        },
+        {
+          "zitierform": "Ldr. III 84 § 2",
+          "via": "querverweis von Ldr. III 78"
+        },
+        {
+          "zitierform": "Begriff: Richter",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: König",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Widerstandsrecht",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Treue",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-98",
+      "frage": "Was behält eine geschiedene Frau?",
+      "negativ": false,
+      "erwartet": [
+        "lr-iii-74"
+      ],
+      "konzepte": [
+        "rolle:frau"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. III 74 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 75 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 27 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 20 § 7",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 56 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 21 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 27 § 1",
+          "via": "querverweis von Ldr. III 74"
+        },
+        {
+          "zitierform": "Begriff: Frau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Ehefrau",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Scheidung",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Leibzucht",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gebäude",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-99",
+      "frage": "Muss ein Wende auf Deutsch antworten?",
+      "negativ": false,
+      "erwartet": [
+        "lr-iii-71"
+      ],
+      "konzepte": [
+        "rolle:wende"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. III 73 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 71 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 71 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 70 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 70 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 73 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 16 § 2",
+          "via": "querverweis von Ldr. III 73"
+        },
+        {
+          "zitierform": "Begriff: Wende",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Dienstmann (Ministeriale)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Unfreiheit (Eigenschaft)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Recht der Geburt (Stand)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Kind / Minderjähriger",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 2
+    },
+    {
+      "id": "cq-100",
+      "frage": "Verliert ein Mörder sein Erbe am Opfer?",
+      "negativ": false,
+      "erwartet": [
+        "lr-iii-84"
+      ],
+      "konzepte": [
+        "rolle:erbe",
+        "begriff:erbe",
+        "begriff:totschlag",
+        "rolle:taeter"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. II 13 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 31 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 6 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 31 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 6 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 6 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 14 § 2",
+          "via": "querverweis von Ldr. II 13"
+        },
+        {
+          "zitierform": "Ldr. II 16 § 2",
+          "via": "querverweis von Ldr. II 13"
+        },
+        {
+          "zitierform": "Ldr. I 38 § 2",
+          "via": "querverweis von Ldr. II 13"
+        },
+        {
+          "zitierform": "Begriff: Erbe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Erbe (Nachlass)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Totschlag",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Täter (Verbrecher)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Leibes- und Lebensstrafe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Raub",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 0,
+      "ersterTrefferRang": null
+    },
+    {
+      "id": "cq-101",
+      "frage": "Darf der Richter dem Land neue Abgaben auferlegen?",
+      "negativ": false,
+      "erwartet": [
+        "lr-iii-91"
+      ],
+      "konzepte": [
+        "rolle:richter",
+        "begriff:zins",
+        "begriff:landesbewilligung"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. III 91 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 79 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 77 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 28 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 76 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 76 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 2 § 4",
+          "via": "querverweis von Ldr. III 91"
+        },
+        {
+          "zitierform": "Begriff: Richter",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Zins",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Bewilligung des Landes",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Dorfherr",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-102",
+      "frage": "Wer hat kein Lehnrecht?",
+      "negativ": false,
+      "erwartet": [
+        "lehnrecht-2"
+      ],
+      "konzepte": [
+        "begriff:lehnrecht"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 56 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 59 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 4 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 71 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 25 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 3 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 55 § 1",
+          "via": "querverweis von Ldr. I 56"
+        },
+        {
+          "zitierform": "Begriff: Lehnrecht",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Landsasse",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gogericht",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehnsherr (Herr)",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 0,
+      "ersterTrefferRang": null
+    },
+    {
+      "id": "cq-103",
+      "frage": "Wie lange muss ein Lehnsmann dem Reich auf eigene Kosten dienen?",
+      "negativ": false,
+      "erwartet": [
+        "lehnrecht-4"
+      ],
+      "konzepte": [
+        "begriff:reich",
+        "rolle:lehnsmann"
+      ],
+      "belege": [
+        {
+          "zitierform": "Lnr. 4 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 4 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 4 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 11 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 68 § 11",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 67 § 10",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Reich",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehnsmann (Mann)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehnsherr (Herr)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Reichsdienst und Heerfahrt",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Schadensersatz",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Rechtsverweigerung",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehnsgericht",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-104",
+      "frage": "Was ist ein Gedinge im Lehnrecht?",
+      "negativ": false,
+      "erwartet": [
+        "lehnrecht-5",
+        "lehnrecht-10"
+      ],
+      "konzepte": [
+        "begriff:lehnrecht",
+        "begriff:gedinge"
+      ],
+      "belege": [
+        {
+          "zitierform": "Lnr. 71 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 57 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 5 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 71 § 8",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 71 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 56 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 52 § 2",
+          "via": "querverweis von Lnr. 71"
+        },
+        {
+          "zitierform": "Ldr. III 58 § 1",
+          "via": "querverweis von Lnr. 71"
+        },
+        {
+          "zitierform": "Lnr. 72 § 3",
+          "via": "querverweis von Lnr. 71"
+        },
+        {
+          "zitierform": "Begriff: Lehnrecht",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gedinge (Anwartschaftslehen)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gerichtsleihe",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gesamthandslehen",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 0.5,
+      "ersterTrefferRang": 3
+    },
+    {
+      "id": "cq-105",
+      "frage": "Was muss ein Lehnsmann seinem Herrn schwören?",
+      "negativ": false,
+      "erwartet": [
+        "lehnrecht-3"
+      ],
+      "konzepte": [
+        "rolle:lehnsherr",
+        "rolle:dienstherr",
+        "rolle:lehnsmann"
+      ],
+      "belege": [
+        {
+          "zitierform": "Lnr. 3 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 71 § 9",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 71 § 16",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 66 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 18 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 6 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Lehnsherr (Herr)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Dienstherr",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehnsmann (Mann)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Huldigung und Mannschaft",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-106",
+      "frage": "Innerhalb welcher Frist muss ein Sohn sein Lehen beim Herrn muten?",
+      "negativ": false,
+      "erwartet": [
+        "lehnrecht-22"
+      ],
+      "konzepte": [
+        "begriff:lehen",
+        "rolle:sohn",
+        "rolle:lehnsherr",
+        "rolle:dienstherr"
+      ],
+      "belege": [
+        {
+          "zitierform": "Lnr. 18 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 13 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 48 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 71 § 10",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 50 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Lehen",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Sohn",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehnsherr (Herr)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Dienstherr",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehnsmann (Mann)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehnsgericht",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Klage",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 0,
+      "ersterTrefferRang": null
+    },
+    {
+      "id": "cq-107",
+      "frage": "Wann darf der Herr die Mannschaft ablehnen?",
+      "negativ": false,
+      "erwartet": [
+        "lehnrecht-23"
+      ],
+      "konzepte": [
+        "rolle:lehnsherr",
+        "rolle:dienstherr",
+        "begriff:huldigung"
+      ],
+      "belege": [
+        {
+          "zitierform": "Lnr. 23 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 77 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 64 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 22 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 55 § 6",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 60 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Lehnsherr (Herr)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Dienstherr",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Huldigung und Mannschaft",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehnsmann (Mann)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Mutung (Sinnen)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Belehnung",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Bauermeister",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehnserbrecht",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-108",
+      "frage": "Was passiert mit dem Lehen, wenn der Herr dem Mann die Treue aufsagt?",
+      "negativ": false,
+      "erwartet": [
+        "lehnrecht-76"
+      ],
+      "konzepte": [
+        "rolle:mann",
+        "begriff:lehen",
+        "rolle:lehnsherr",
+        "rolle:dienstherr",
+        "begriff:treue",
+        "rolle:lehnsmann",
+        "begriff:satzung"
+      ],
+      "belege": [
+        {
+          "zitierform": "Lnr. 55 § 6",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 13 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 20 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 55 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 55 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 55 § 7",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Mann",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehen",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehnsherr (Herr)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Dienstherr",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Treue",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehnsmann (Mann)",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 0,
+      "ersterTrefferRang": null
+    },
+    {
+      "id": "cq-109",
+      "frage": "Muss ein Burgmann Heerfahrt leisten?",
+      "negativ": false,
+      "erwartet": [
+        "lehnrecht-71"
+      ],
+      "konzepte": [
+        "rolle:burgherr",
+        "begriff:reichsdienst",
+        "rolle:burgmann"
+      ],
+      "belege": [
+        {
+          "zitierform": "Lnr. 71 § 18",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 4 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 4 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 4 § 5",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 46 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 69 § 8",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Burgherr",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Reichsdienst und Heerfahrt",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Burgmann",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehnsherr (Herr)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Burglehen",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Burgrecht (Burggericht)",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-110",
+      "frage": "Was ist ein Fluchtsal?",
+      "negativ": false,
+      "erwartet": [
+        "lehnrecht-58"
+      ],
+      "konzepte": [
+        "begriff:fluchtsal"
+      ],
+      "belege": [
+        {
+          "zitierform": "Lnr. 58 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 58 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 7 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 78 § 9",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 84 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 20 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Fluchtsal",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehnsmann (Mann)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehnsherr (Herr)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gewette",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Treue",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Kind / Minderjähriger",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-111",
+      "frage": "Darf der Lehnsherr im Haus oder in einer Burg Lehngericht halten?",
+      "negativ": false,
+      "erwartet": [
+        "lehnrecht-65"
+      ],
+      "konzepte": [
+        "rolle:lehnsherr",
+        "rolle:buerge",
+        "begriff:gebaeude",
+        "begriff:burg"
+      ],
+      "belege": [
+        {
+          "zitierform": "Lnr. 65 § 17",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 50 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 68 § 10",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 71 § 19",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 72 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 54 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 66 § 5",
+          "via": "querverweis von Lnr. 65"
+        },
+        {
+          "zitierform": "Lnr. 67 § 3",
+          "via": "querverweis von Lnr. 65"
+        },
+        {
+          "zitierform": "Begriff: Lehnsherr (Herr)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Bürge",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gebäude",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Burg",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehnsgericht",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehnsmann (Mann)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Mutung (Sinnen)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Jahresfrist im Lehnrecht",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 1
+    },
+    {
+      "id": "cq-112",
+      "frage": "Ab welchem Alter ist ein Kind im Lehnrecht mündig?",
+      "negativ": false,
+      "erwartet": [
+        "lehnrecht-26"
+      ],
+      "konzepte": [
+        "begriff:lehnrecht",
+        "begriff:muendigkeit"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. I 42 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 25 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 65 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 26 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 26 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Begriff: Lehnrecht",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Mündigkeit (zu seinen Tagen kommen)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Mann",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Vormundschaft",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Klage",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Buße und Wergeld",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Kind / Minderjähriger",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Leibes- und Lebensstrafe",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 4
+    },
+    {
+      "id": "cq-113",
+      "frage": "Wie viel Gewette zahlt ein Lehnsmann seinem Herrn?",
+      "negativ": false,
+      "erwartet": [
+        "lehnrecht-68"
+      ],
+      "konzepte": [
+        "rolle:lehnsherr",
+        "begriff:gewette",
+        "rolle:dienstherr",
+        "rolle:lehnsmann"
+      ],
+      "belege": [
+        {
+          "zitierform": "Ldr. II 42 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 68 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 55 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 65 § 6",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 65 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 68 § 8",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. II 44 § 3",
+          "via": "querverweis von Ldr. II 42"
+        },
+        {
+          "zitierform": "Ldr. II 43 § 1",
+          "via": "querverweis von Ldr. II 42"
+        },
+        {
+          "zitierform": "Lnr. 65 § 8",
+          "via": "querverweis von Lnr. 68"
+        },
+        {
+          "zitierform": "Begriff: Lehnsherr (Herr)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gewette",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Dienstherr",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Lehnsmann (Mann)",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 2
+    },
+    {
+      "id": "cq-114",
+      "frage": "Können Brüder ein Lehen gemeinsam empfangen?",
+      "negativ": false,
+      "erwartet": [
+        "lehnrecht-32"
+      ],
+      "konzepte": [
+        "begriff:lehen",
+        "rolle:erwerber",
+        "rolle:bruder",
+        "begriff:gesamthand"
+      ],
+      "belege": [
+        {
+          "zitierform": "Lnr. 71 § 4",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 12 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 32 § 3",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 32 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Lnr. 32 § 2",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. I 14 § 1",
+          "via": "suche"
+        },
+        {
+          "zitierform": "Ldr. III 52 § 2",
+          "via": "querverweis von Lnr. 71"
+        },
+        {
+          "zitierform": "Ldr. III 58 § 1",
+          "via": "querverweis von Lnr. 71"
+        },
+        {
+          "zitierform": "Begriff: Lehen",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Erwerber (Käufer)",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Bruder",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gesamthandslehen",
+          "via": "begriff"
+        },
+        {
+          "zitierform": "Begriff: Gerichtsleihe",
+          "via": "begriff"
+        }
+      ],
+      "treffer": 1,
+      "ersterTrefferRang": 3
     }
   ]
 }
