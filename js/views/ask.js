@@ -369,7 +369,7 @@ export function renderAsk(ctx) {
         chats.unshift(current);
       }
       const verlauf = current.runden.filter((r) => r.antwort).map((r) => ({ frage: r.frage, antwort: r.antwort, belege: r.belege.map((b) => b.sectionId) }));
-      const r = { id: newId(), frage: q, pending: "Suche Belege …", belege: [] };
+      const r = { id: newId(), frage: q, pending: engine.ready ? "Frage wird gedeutet, Belege werden gesucht …" : "Suche Belege …", belege: [] };
       current.runden.push(r);
       current.geaendert = new Date().toISOString();
       renderSide();
@@ -380,6 +380,7 @@ export function renderAsk(ctx) {
         Object.assign(r, {
           konzepte: res.concepts,
           modalitaet: res.modality,
+          deutung: res.deutung?.begriffe || [],
           semantisch: res.dense,
           belege: res.evidence.map((b) => ({ sectionId: b.sectionId, zitierform: b.zitierform, via: b.via, wissen: !!b.wissen, begriff: !!b.begriff })),
         });
@@ -390,7 +391,7 @@ export function renderAsk(ctx) {
             r.streamText = t;
             const el = $(`[data-round="${CSS.escape(r.id)}"] [data-stream]`, root);
             if (el) el.innerHTML = formatAnswer(t, null);
-          }, { verlauf });
+          }, { verlauf, deutung: res.deutung });
           Object.assign(r, { antwort: a.text, ms: a.ms, modell: engine.modelId, urteil: a.check.urteil, gueltig: a.check.gueltig.map((z) => z.raw), ungueltig: a.check.ungueltig.map((z) => z.raw), ohneErklaerung: (a.check.ohneErklaerung || []).map((z) => z.raw), unbelegtTeile: a.check.unbelegt.length });
         }
       } catch (e) {
@@ -555,7 +556,7 @@ function answerHtml(r) {
   const text = formatAnswer(r.antwort, r);
   return `<div class="ask-verdict ask-verdict--${verdict[0]}">${esc(verdict[1])}</div>
     ${r.urteil === "verworfen" ? `<details><summary>Verworfene Antwort trotzdem anzeigen</summary><div class="ask-answer__text">${text}</div></details>` : `<div class="ask-answer__text">${text}</div>`}
-    <p class="chat-meta">${esc(String(r.modell || "").replace(/^ollama:/, ""))} · ${((r.ms || 0) / 1000).toFixed(1)} s</p>`;
+    <p class="chat-meta">${esc(String(r.modell || "").replace(/^ollama:/, ""))} · ${((r.ms || 0) / 1000).toFixed(1)} s${r.deutung?.length ? ` · gesucht auch unter: ${esc(r.deutung.join(", "))}` : ""}</p>`;
 }
 
 function feedbackHtml(r) {

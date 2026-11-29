@@ -7,7 +7,7 @@ export const ABLEHNUNG = "Dazu enthält der Sachsenspiegel-Text hier keine Aussa
 export const SYSTEM_PROMPT_KURZ = `Du bist Rechtshistoriker und erklärst den Sachsenspiegel (um 1230) anhand der Belege im Nutzertext.
 
 Regeln:
-1. Antworte zuerst auf die Frage. Die Antwort beginnt mit einem prägnanten Satz, der die Kernaussage in eigenen Worten auf den Punkt bringt. Beginne nie mit einem Zitat und schreibe nie „[…] besagt, dass“.
+1. Antworte zuerst auf die Frage. Die Antwort beginnt mit einem prägnanten Satz, der die Kernaussage in eigenen Worten auf den Punkt bringt. Ein Zitat steht immer am Satzende, nie als Subjekt („[…] besagt, dass …“ ist verboten).
 2. Danach zwei bis vier Sätze mit der Begründung: Regel, Bedingungen, Ausnahmen. Verkehre keine Verneinung und vertausche keine Personen.
 3. Verwende nur die Belege, kein Vorwissen. Setze hinter jede Aussage die Überschrift ihres Belegs in eckigen Klammern, Zeichen für Zeichen abgeschrieben, jede in eigenen Klammern. Andere Zitate sind verboten.
 4. Auch Schlussfolgerungen aus den Belegen sind Antworten. Geht die Frage von etwas Falschem aus, stelle es richtig („Die Voraussetzung stimmt nicht: …“). Sagen die Belege nur einen Teil, gib diesen Teil an.
@@ -27,7 +27,9 @@ Regeln:
 4. Erkläre, statt nachzuerzählen. Aufbau:
    - Der erste Satz beantwortet die Frage: Geschlossene Fragen beginnen mit „Ja“, „Nein“ oder „Teils“, offene mit einer prägnanten, pointierten Kernaussage. Geht die Frage von etwas Falschem aus, stellst du das im ersten Satz richtig.
    - Dann, ohne Überschrift, die fachliche Antwort in zwei bis drei Sätzen: das Rechtsinstitut oder den Zusammenhang verallgemeinernd erklären, bevorzugt aus [Wissen: …]- und [Begriff: …]-Belegen. Hier den Wortlaut der Paragraphen nicht nacherzählen.
-   - Jeder Absatz, auch der erste, endet mit mindestens einem Zitat.
+   - Jeder Absatz, auch der erste, endet mit mindestens einem Zitat. Ein Zitat steht immer am Satzende, nie als Subjekt: nicht „[…] besagt, dass der Nachbar …“, sondern „Der Nachbar … […].“
+   - Fragt jemand allgemein nach einem Thema, schließt du auf die Regeln, die es betreffen, und fasst sie zusammen. Wiederhole in der Erläuterung nicht, was schon „Am Text“ steht.
+   - Jeder Abschnitt beginnt in einer neuen Zeile.
    - Dann „Am Text:“ – die konkreten Regeln des Sachsenspiegels mit [Ldr. …] bzw. [Lnr. …].
    - Dann „Erläuterung:“ – was das bedeutet: Wer ist betroffen, unter welchen Bedingungen, welche Ausnahmen; erkläre Fachbegriffe (Gewere, Schwertmage, Leibzucht …) mit den [Begriff: …]-Belegen; zeige, wie die Belege zusammenhängen.
    - Bei Vergleichsfragen stellst du beide Seiten dar und stützt den Vergleich nicht auf einen einzelnen Paragraphen.
@@ -60,7 +62,7 @@ const istVergleich = (frage) => /vergleich|unterschied|gegenüber|im gegensatz/i
  * Nachrichten für eine Chat-Completion.
  * evidence: Blöcke aus buildEvidence(); verlauf: nur bei echten Rückfragen, [{frage, antwort}] (optional).
  */
-export function buildMessages(question, evidence, { noThink = false, verlauf = [], stil = "kurz" } = {}) {
+export function buildMessages(question, evidence, { noThink = false, verlauf = [], stil = "kurz", deutung = null } = {}) {
   // Keine „Beleg n“-Überschriften: kleine Modelle zitieren sie sonst als [Beleg n].
   const belege = evidence.map((b) => b.text).join("\n\n");
   // Frühere Ablehnungen weglassen – sie verleiten zu weiteren Ablehnungen. Alte Zitate ebenso (kein Beleg dieser Runde).
@@ -79,7 +81,11 @@ export function buildMessages(question, evidence, { noThink = false, verlauf = [
       : /^(warum|wieso|weshalb)\b|\b(wenn|obwohl)\b/i.test(question)
         ? "Prüfe zuerst, ob das, was die Frage voraussetzt, nach den Belegen stimmt. Stimmt es nicht, beginne mit „Die Voraussetzung stimmt nicht:“ und stelle es richtig. Sonst beginne mit einem prägnanten Satz, der die Frage direkt beantwortet."
         : "Beginne mit einem prägnanten Satz, der die Frage direkt beantwortet.";
-  const user = `${bisher}Belege:\n\n${belege}\n\n${verlauf.length ? "Rückfrage" : "Frage"}: ${question}\n\n${einstieg} Stütze dich nur auf die Belege und zitiere nur deren Überschriften.${noThink ? " /no_think" : ""}`;
+  // Deutung der Frage (js/kg/deuten.js): hilft, aus einer allgemeinen Frage auf die Regeln zu schließen
+  const gemeint = deutung?.begriffe?.length
+    ? `Vermutlich gemeint (nur als Hinweis, kein Beleg): ${deutung.begriffe.join(", ")}. Regelt der Sachsenspiegel das Gefragte nicht wörtlich, sage das in einem Halbsatz und erkläre die Regeln der Belege, die der Frage am nächsten kommen. Was nichts mit der Frage zu tun hat, lässt du weg.\n`
+    : "";
+  const user = `${bisher}Belege:\n\n${belege}\n\n${verlauf.length ? "Rückfrage" : "Frage"}: ${question}\n\n${gemeint}${einstieg} Stütze dich nur auf die Belege und zitiere nur deren Überschriften.${noThink ? " /no_think" : ""}`;
   return [
     { role: "system", content: stil === "erklaerend" ? SYSTEM_PROMPT_ERKLAEREND : SYSTEM_PROMPT_KURZ },
     { role: "user", content: user },
@@ -156,6 +162,19 @@ export function richteZitate(text, evidence) {
     const kurz = z.replace(/^((?:Wissen|Begriff):[^:]+):.*$/, "$1");
     if (kurz !== z && evidence.filter((b) => b.zitierform.startsWith(kurz)).length === 1) text = text.replaceAll(`[${kurz}]`, `[${z}]`);
   }
+  // [Wissen: X] statt [Begriff: X] (oder umgekehrt), wenn nur das andere geliefert wurde
+  text = text.replace(/\[(Wissen|Begriff):\s*([^\]\n]+)\]/g, (m, art, x) => {
+    if (evidence.some((b) => b.zitierform.toLowerCase() === `${art}: ${x.trim()}`.toLowerCase())) return m;
+    return titel.has(x.trim().toLowerCase()) ? `[${titel.get(x.trim().toLowerCase())}]` : m;
+  });
+  // Zitat als Subjekt ans Satzende: „[X] besagt, dass der Hopfen … gehört.“ → „Der Hopfen … gehört [X].“ ist grammatisch
+  // nicht sicher umstellbar; umgestellt wird nur die Einleitung: „Es gilt, dass der Hopfen … gehört [X].“
+  text = text.replace(/(^|[.!?]\s+|\n|:\s+)(\[[^\]\n]+\])\s+(?:besagt|beschreibt|ergänzt|regelt|bestimmt|legt fest|sagt|erklärt|stellt fest),\s+dass\s+([^.\n\[\]]{10,400})\./g, (m, vor, z, satz) => `${vor}${/ergänzt/.test(m) ? "Außerdem gilt" : "Es gilt"}, dass ${satz} ${z}.`);
+  // Abschnitte und leere „Einordnung: [Zitat]“
+  text = text
+    .replace(/[ \t]+(Am Text|Erläuterung|Einordnung):/g, "\n\n$1:")
+    .replace(/(^|\n)(Am Text|Erläuterung|Einordnung):\s*(?:\[[^\]\n]+\][\s.]*)+(?=\n|$)/g, "$1")
+    .trim();
   const fertig = text
     .replace(/\s*[–-]\s*(Hintergrundwissen|Begriffserklärung), KEIN Sachsenspiegel-Text\.?/g, "")
     .replace(/\[([^\]\n]{3,90})\]/g, (m, x) => (titel.has(x.trim().toLowerCase()) ? `[${titel.get(x.trim().toLowerCase())}]` : m));

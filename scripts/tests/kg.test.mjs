@@ -164,3 +164,22 @@ test("Nachbereitung: falsches Zitat wird berichtigt, geschlossene Frage bekommt 
   const u = await nachbereiten(q, ev, "Erfunden [Ldr. I 99 § 1].", { stil: "kurz", check, chat: async () => "Beleg 1: Unklar" });
   assert.equal(u.check.urteil, "verworfen");
 });
+
+test("Deutung: allgemeine Frage findet den Rechtskontext, nur Graph-Begriffe zählen", async () => {
+  const { parseDeutung, sucheMitDeutung } = await import("../../js/kg/deuten.js");
+  const { richteZitate } = await import("../../js/kg/prompt.js");
+  const kg = JSON.parse(await readFile(p("build/kg.json"), "utf8"));
+  const idx = JSON.parse(await readFile(p("build/search-index.json"), "utf8"));
+  const R = createRetriever({ chunks: idx.chunks, concepts: kg.concepts, articles: kg.articles, wissen: kg.wissen });
+  const text = "Rechtsfragen: Was gilt für die Unfreiheit? | Woher kommt die Unfreiheit?\nBegriffe: Unfreiheit; Erfundenes\nStichwörter: frei; Gewalt";
+  assert.deepEqual(parseDeutung(text, kg.concepts).begriffe.map((c) => c.label), ["Unfreiheit (Eigenschaft)"]);
+  const opt = { embed: async () => null, chat: async () => text };
+  const r = await sucheMitDeutung(R, "Fand Eike Leibeigenschaft gerecht?", opt);
+  assert.ok(r.sections.some((s) => s.sectionId.startsWith("lr-iii-42-s")));
+  assert.equal((await sucheMitDeutung(R, "Was regelt Ldr. II 52?", opt)).deutung, null);
+  const ohne = await sucheMitDeutung(R, "Was gilt für Hopfen?", { ...opt, chat: async () => { throw new Error("weg"); } });
+  assert.ok(ohne.sections.length, "ohne Deutung wird normal gesucht");
+  const ev = [{ zitierform: "Begriff: Nachbarrecht", begriff: true, text: "" }];
+  assert.equal(richteZitate("Es geht um Nachbarn [Wissen: Nachbarrecht].", ev), "Es geht um Nachbarn [Begriff: Nachbarrecht].");
+  assert.equal(richteZitate("[Ldr. II 52 § 1] besagt, dass der Hopfen geteilt wird.", []), "Es gilt, dass der Hopfen geteilt wird [Ldr. II 52 § 1].");
+});

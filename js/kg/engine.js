@@ -3,6 +3,7 @@
 
 import { createRetriever, search, buildEvidence, dequantize } from "./retrieve.js";
 import { buildMessages, cleanAnswer, istRueckfrage, nachbereiten, stilFuer } from "./prompt.js";
+import { sucheMitDeutung } from "./deuten.js";
 import { pruefeZitate } from "./cite.js";
 
 // Fest gepinnte Versionen (müssen zu build/manifest.json bzw. zur geprüften Modellliste passen)
@@ -142,7 +143,11 @@ export class QaEngine {
     await this.loadIndex();
     // Eine neue, eigenständige Frage im selben Gespräch darf nicht mit den Belegen der vorigen vermischt werden.
     const last = istRueckfrage(question) ? verlauf.at(-1) : null;
-    const res = search(this.R, question, await this.embed(question));
+    const res = await sucheMitDeutung(this.R, question, {
+      embed: (t) => this.embed(t),
+      chat: this.ready ? (m, n) => this.frage(m, n) : null,
+      kontext: last?.frage || "",
+    });
     if (last) {
       // Rückfrage: zuerst die Treffer der Rückfrage selbst (ihre eigenen Begriffe zählen), dann Treffer im Kontext
       // der vorigen Frage (für knappe Rückfragen wie „Und bei der Ehefrau?“), zuletzt Belege der vorigen Antwort.
@@ -181,11 +186,11 @@ export class QaEngine {
     this.modelId = `ollama:${hit}`;
   }
 
-  async answerOllama(messages, onToken) {
+  async answerOllama(messages, onToken, maxTokens = 700) {
     const res = await fetch(`${this.ollama.host}/api/chat`, {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ model: this.ollama.model, messages, stream: true, think: false, options: { temperature: 0.1, top_p: 0.9, num_predict: 700, num_ctx: 8192 } }),
+      body: JSON.stringify({ model: this.ollama.model, messages, stream: true, think: false, options: { temperature: 0.1, top_p: 0.9, num_predict: maxTokens, num_ctx: 8192 } }),
     });
     if (!res.ok || !res.body) throw new Error(`Ollama: ${(await res.json().catch(() => null))?.error || `HTTP ${res.status}`}`);
     const reader = res.body.getReader();
@@ -214,24 +219,32 @@ export class QaEngine {
     return text;
   }
 
+  /** Kurzer Zwischenaufruf des geladenen Modells (Deutung, Ja/Nein-Urteil), ohne Streaming in die Anzeige. */
+  async frage(messages, maxTokens = 200) {
+    if (this.ollama && !this.llm) return this.answerOllama(messages, null, maxTokens);
+    const m = MODELS.find((x) => x.id === this.modelId || x.alt === this.modelId);
+    const r = await this.llm.chat.completions.create({ messages, temperature: 0, max_tokens: maxTokens, ...(m?.thinking ? { extra_body: { enable_thinking: false } } : {}) });
+    return r.choices?.[0]?.message?.content || "";
+  }
+
   get ready() {
     return !!(this.llm || this.ollama);
   }
 
   /** Antwort erzeugen; onToken erhält den bisherigen Text. */
-  async answer(question, evidence, onToken, { verlauf = [] } = {}) {
+  async answer(question, evidence, onToken, { verlauf = [], deutung = null } = {}) {
     if (!istRueckfrage(question)) verlauf = [];
     const check = (text) => pruefeZitate(text, evidence.filter((b) => !b.wissen && !b.begriff).map((b) => b.sectionId), { wissenTitel: evidence.filter((b) => b.wissen).map((b) => b.zitierform.replace(/^Wissen:\s*/, "")), begriffTitel: evidence.filter((b) => b.begriff).map((b) => b.aliase || [b.zitierform.replace(/^Begriff:\s*/, "")]) });
     if (this.ollama && !this.llm) {
       const t0 = performance.now();
       const stil = stilFuer(this.ollama.model);
-      const roh = await this.answerOllama(buildMessages(question, evidence, { verlauf, stil }), onToken);
-      const a = await nachbereiten(question, evidence, roh, { stil, check, chat: (um) => this.answerOllama(um) });
+      const roh = await this.answerOllama(buildMessages(question, evidence, { verlauf, stil, deutung }), onToken);
+      const a = await nachbereiten(question, evidence, roh, { stil, check, chat: (um, n) => this.frage(um, n) });
       return { ...a, ms: Math.round(performance.now() - t0) };
     }
     if (!this.llm) throw new Error("Kein Sprachmodell geladen.");
     const m = MODELS.find((x) => x.id === this.modelId || x.alt === this.modelId);
-    const messages = buildMessages(question, evidence, { noThink: !!m?.thinking, verlauf, stil: stilFuer(this.modelId) });
+    const messages = buildMessages(question, evidence, { noThink: !!m?.thinking, verlauf, stil: stilFuer(this.modelId), deutung });
     const t0 = performance.now();
     const stream = await this.llm.chat.completions.create({
       messages,
@@ -246,9 +259,7 @@ export class QaEngine {
       text += chunk.choices[0]?.delta?.content || "";
       onToken?.(cleanAnswer(text));
     }
-    const kein = m?.thinking ? { extra_body: { enable_thinking: false } } : {};
-    const chat = async (um, n) => (await this.llm.chat.completions.create({ messages: um, temperature: 0, max_tokens: n, ...kein })).choices?.[0]?.message?.content;
-    const a = await nachbereiten(question, evidence, text, { stil: stilFuer(this.modelId), check, chat });
+    const a = await nachbereiten(question, evidence, text, { stil: stilFuer(this.modelId), check, chat: (um, n) => this.frage(um, n) });
     return { ...a, ms: Math.round(performance.now() - t0) };
   }
 }
