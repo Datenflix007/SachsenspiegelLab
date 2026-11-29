@@ -9,13 +9,48 @@ const art = (data, id, label) => {
 const links = (data, items) => html`<div class="diagram__links"><span>Zum Text:</span>${items.map(([id, l]) => art(data, id, l))}</div>`;
 
 const SHIELD_INFO = [
-  ["Adler", "Der Adler kann als Zeichen königlicher Herrschaft gelesen werden. Die Identifizierung bleibt eine Deutung des Bildmotivs, nicht eine sichere Wappenbestimmung."],
-  ["Bischof", "Die geistliche Figur verweist wahrscheinlich auf den geistlichen Fürstenstand. Sie zeigt eine Rolle, kein individuelles Wappen."],
-  ["Löwe", "Der Löwe lässt sich als Herrschafts- oder Rangzeichen verstehen. Eine eindeutige Zuordnung zu einem bestimmten Fürsten ist hier nicht belegt."],
-  ["Andreaskreuz", "Das Kreuzmotiv kann eine Rangstufe im Lehnsverband markieren. Eine konkrete Familie oder ein festes Wappen lässt sich daraus nicht sicher ableiten."],
-  ["Löwe mit Schrägbalken", "Die veränderte Löwenfigur könnte eine nachgeordnete oder unterschiedene Stufe anzeigen. Die genaue heraldische Bedeutung bleibt offen."],
-  ["Rot-silberner Schild", "Die Farbteilung markiert im Bild einen weiteren Schild. Ohne gesicherte Quelle wird daraus keine konkrete Familienzugehörigkeit abgeleitet."],
-  ["Leerer Schild", "Der leere Schild passt zur in LR I 3 nicht eindeutig besetzten siebten Stufe. Ob das Bild absichtlich offen lässt oder nur vereinfacht, ist ungewiss."],
+  {
+    motif: "Schwarzer Adler auf Gold",
+    rank: "König als oberster Lehnsherr",
+    attribution: "Rangzuordnung der Darstellung",
+    explanation: "Der erste Schild wird dem König als oberstem Lehnsherrn zugeordnet. Das Bildmotiv beschreibt den Schild; es ist keine eigenständige Aussage über ein historisches Wappen.",
+  },
+  {
+    motif: "Figur in Bischofsgewand mit Mitra und Krummstab",
+    rank: "Geistliche Fürsten: Bischöfe, Äbte und Äbtissinnen",
+    attribution: "Geistlicher Fürstenstand",
+    explanation: "Mitra und Krummstab kennzeichnen die geistliche Figur. Im Schema steht sie für geistliche Fürsten, nicht nur für einen einzelnen Bischof.",
+  },
+  {
+    motif: "Schwarzer Löwe auf Gold",
+    rank: "Weltliche Fürsten",
+    attribution: "Vermutetes Wappen der Markgrafen von Meißen",
+    explanation: "Die Präsentation identifiziert den Löwen als Wappen der Markgrafen von Meißen und ordnet ihn den weltlichen Fürsten zu. Die konkrete Wappenidentifikation ist eine Deutung.",
+  },
+  {
+    motif: "Schwarzes Andreaskreuz auf Gold",
+    rank: "Freie Herren",
+    attribution: "Vermutetes Wappen der Burggrafen von Meißen",
+    explanation: "Das Andreaskreuz wird in der Präsentation den Burggrafen von Meißen zugeordnet und als Zeichen der freien Herren gelesen. Die Familienzuordnung ist nicht zweifelsfrei.",
+  },
+  {
+    motif: "Löwe und Schrägbalken",
+    rank: "Schöffenbarfreie und Lehnsleute freier Herren",
+    attribution: "Vermutetes Wappen der Herren von Colditz",
+    explanation: "Die Präsentation verbindet das Motiv mit den Herren von Colditz und mit Schöffenbarfreien beziehungsweise Lehnsleuten freier Herren. Beides ist als Deutung, nicht als gesicherte Identifikation zu verstehen.",
+  },
+  {
+    motif: "Rot-silbern geteilter Schild",
+    rank: "Lehnsleute",
+    attribution: "Möglicherweise Herren von Knaut oder Maltitz",
+    explanation: "Die Präsentation erwägt die Herren von Knaut oder Maltitz als Wappeninhaber. Diese Zuordnung bleibt ausdrücklich unsicher; das Bild ordnet den Schild Lehnsleuten zu.",
+  },
+  {
+    motif: "Leerer Schild",
+    rank: "Nicht näher bestimmter Lehnsträger",
+    attribution: "Umfang der Lehnsrechte ungewiss",
+    explanation: "Der leere Schild ist keiner bestimmten Gruppe sicher zugewiesen. Auch Umfang und Reichweite der damit verbundenen Lehnsrechte bleiben offen.",
+  },
 ];
 const RANK_HUES = [210, 245, 280, 315, 350, 25, 60];
 // ---------- A · Lehnrecht / Heerschilde ----------
@@ -96,23 +131,32 @@ function heerschild(data) {
       </table>
     </div>
     <p class="ladder__foot">Keine allgemeine Lehensrente: Die Nutzungserträge hängen vom konkreten Lehen ab; der Herr erhält Treue und die vereinbarten Dienste oder Abgaben.</p>
-    <figure style="margin:18px 0 0">
-      <a href="#page/16" aria-label="Seite 16 (Bl. 4v) mit den sieben Heerschilden im Viewer öffnen">
-        <img src="${shields.imageServiceUrl}/pct:5,63,68,30/900,/0/default.jpg" alt="Die sieben Heerschilde im Bildstreifen der Dresdner Bilderhandschrift, Bl. 4v: Adler, Bischof, Löwe; Andreaskreuz, Löwe mit Schrägbalken, rot-silberner Schild, leerer Schild" loading="lazy" style="border-radius:12px;border:1px solid var(--line);max-width:640px;width:100%" />
-      </a>
-      <figcaption class="meta-source">Die Heerschilde in der Dresdner Bilderhandschrift, Bl. 4v (S. 16) – mit Markierungen im <a href="#page/16">Viewer</a>.</figcaption>
-    </figure>
     <div class="shield-explorer">
-      <h3>Bildmotive erkunden</h3>
-      <p class="meta-source">Wählen Sie einen Schild. Die Bezeichnung folgt dem sichtbaren Motiv; die vermutete Bedeutung bleibt ausdrücklich vorsichtig.</p>
-      <div class="shield-explorer__choices" role="group" aria-label="Heerschild und Bildmotiv auswählen">
-        ${SHIELD_INFO.map(([motif], i) => html`<button type="button" class="shield-choice" data-shield-choice="${i}" aria-pressed="${i === 0}">
-          <span class="shield-choice__number">Schild ${i + 1}</span><b>${steps[i].title}</b><span>${motif}</span>
-        </button>`)}
-      </div>
+      <h3>Sieben Schilde: Motiv und vermutete Zuordnung</h3>
+      <p class="meta-source">Die sieben Schilde sind wie in der Präsentationsfolie in zwei Reihen angeordnet. Die Verbindungslinien führen zu den jeweiligen Beschriftungen; mögliche Familienwappen sind als Vermutung gekennzeichnet.</p>
+      <figure class="shield-plate">
+        <div class="shield-plate__canvas">
+          <svg class="shield-plate__leaders" viewBox="0 0 1280 720" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M 315 126 L 430 280" />
+            <path d="M 625 126 L 565 280" />
+            <path d="M 920 136 L 740 280" />
+            <path d="M 280 342 L 320 342 L 470 475" />
+            <path d="M 307 574 L 495 574 L 635 505" />
+            <path d="M 1010 352 L 925 352 L 830 475" />
+            <path d="M 1010 580 L 950 580 L 900 505" />
+          </svg>
+          <a class="shield-plate__image" href="#page/16" aria-label="Seite 16 (Bl. 4v) mit den sieben Heerschilden im Viewer öffnen">
+            <img src="${shields.imageServiceUrl}/pct:5,63,55,30/900,/0/default.jpg" alt="Die sieben Heerschilde in der Dresdner Bilderhandschrift, Bl. 4v: in der oberen Reihe Adler, geistlicher Fürst und Löwe; darunter Andreaskreuz, Löwe mit Schrägbalken, rot-silbern geteilter und leerer Schild" loading="lazy" />
+          </a>
+          ${SHIELD_INFO.map((item, i) => html`<button type="button" class="shield-choice shield-choice--${i + 1}" data-shield-choice="${i}" aria-pressed="${i === 0}">
+          <span class="shield-choice__number">Schild ${i + 1}</span><b class="shield-choice__motif">${item.motif}</b><span class="shield-choice__rank">→ ${item.rank}</span><small class="shield-choice__attribution">${item.attribution}</small>
+          </button>`)}
+        </div>
+        <figcaption class="meta-source">Heerschilde der Dresdner Bilderhandschrift, Bl. 4v (S. 16). Das Bild öffnet den <a href="#page/16">Viewer</a>; die Auswahl einer Beschriftung zeigt die Einordnung darunter.</figcaption>
+      </figure>
       <div class="shield-explorer__detail" aria-live="polite">
-        <b data-shield-name>Schild 1 · ${steps[0].title} – ${SHIELD_INFO[0][0]}</b>
-        <p data-shield-description>${SHIELD_INFO[0][1]}</p>
+        <b data-shield-name>Schild 1 · ${SHIELD_INFO[0].motif}</b>
+        <p data-shield-description>${SHIELD_INFO[0].explanation}</p>
       </div>
       <p class="meta-source">Die Abfolge orientiert sich am Bildstreifen der Dresdner Bilderhandschrift. Bildzeichen sind keine sichere Identifikation eines konkreten Wappens; auch die Deutung des siebten Schildes bleibt offen.</p>
     </div>
@@ -376,7 +420,7 @@ export function renderContext(ctx, anchor) {
   const view = html`<div class="page">
     <header class="context-intro">
       <span class="eyebrow">Einordnung und Lesehilfe</span>
-      <h1>Kontext: Rechtsordnungen und soziale Stellung</h1>
+      <h1>Hintergrundwissen: Rechtsordnungen und soziale Stellung</h1>
       <p class="context-intro__lead">Die Schaubilder zeigen verschiedene rechtliche Blickwinkel – keine einzige Rangliste, die alle Menschen des Mittelalters einordnet.</p>
       <p>Am Anfang steht die Heerschildordnung: Sie beschreibt Rang und Bindungen im Lehensverband. Danach geht es um die landrechtliche Freiheit und die zugehörigen Gerichte. Hecks Deutungsmodell ist eine spätere Forschungsperspektive, nicht Eikes eigener Wortlaut. Das Gesamtmodell und das Netzdiagramm führen diese Aspekte zusammen, ohne sie gleichzusetzen. Eine Person kann mehreren Ordnungen zugleich angehören.</p>
       <p class="context-intro__note">Die Kennzeichnungen unterscheiden schematische Darstellungen, Rekonstruktionen aus dem Text und Forschungsdeutungen. So bleibt sichtbar, was im Sachsenspiegel steht – und was eine erklärende Einordnung ist.</p>
@@ -391,11 +435,11 @@ export function renderContext(ctx, anchor) {
       button.addEventListener("click", () => {
         $$("[data-shield-choice]", root).forEach((choice) => choice.setAttribute("aria-pressed", String(choice === button)));
         const index = Number(button.dataset.shieldChoice);
-        const [motif, description] = SHIELD_INFO[index];
+        const info = SHIELD_INFO[index];
         const heading = $("[data-shield-name]", root);
         const detail = $("[data-shield-description]", root);
-        if (heading) heading.textContent = `Schild ${index + 1} · ${button.querySelector("b").textContent} – ${motif}`;
-        if (detail) detail.textContent = description;
+        if (heading) heading.textContent = `Schild ${index + 1} · ${info.motif}`;
+        if (detail) detail.textContent = info.explanation;
       })
     );
     $$("[data-series-toggle]", root).forEach((b) =>
@@ -415,5 +459,5 @@ export function renderContext(ctx, anchor) {
     else window.scrollTo(0, 0);
     return () => mq.removeEventListener?.("change", fit);
   }
-  return { html: view, mount, title: "Kontext" };
+  return { html: view, mount, title: "Hintergrundwissen" };
 }
