@@ -131,7 +131,7 @@ if (cmd === "show") {
         if (/^!\S+$/.test(x)) { A.aus.add(x.slice(1)); continue; }
         const m = x.match(/^(.+?) >(?: (.*))?$/);
         if (!m) bad(`Korrektur „${x}“`);
-        else A.pairs.push([m[1], (m[2] || "").trim(), z]);
+        else if (m[1] !== m[2]) A.pairs.push([m[1], (m[2] || "").trim(), z]);
       }
       else if (k === "~") { const [s, h] = cells(rest); A.extra.push(["f", s, h]); }
       else if (k === "?") { const [s, l, g] = cells(rest); A.extra.push(["u", s, l, g]); }
@@ -155,6 +155,7 @@ if (cmd === "show") {
       const esc = f.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
       const m = new RegExp(`(?<![A-Za-zÄÖÜäöüß0-9])${esc}(?![A-Za-zÄÖÜäöüß0-9])`).exec(ziel);
       const at = m ? m.index : ziel.indexOf(f);
+      if (at < 0 && r && ziel.includes(r)) continue; // Regel hat die Stelle schon berichtigt
       if (at < 0) { fehler.push(`Z. ${z}: ${sid}: „${f}“ nicht im Text`); continue; }
       ziel = ziel.slice(0, at) + r + ziel.slice(at + f.length);
     }

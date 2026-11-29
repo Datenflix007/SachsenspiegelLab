@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-89",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 89,
   "zitierform": "Ldr. III 89",
@@ -17,21 +17,40 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:anefang",
+      "begriff:diebstahl",
+      "begriff:eid",
+      "begriff:handhafte-tat"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:person",
+      "rolle:geschaedigter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-36",
+      "art": "inhaltlich",
+      "grund": "Anefang",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-89-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 89 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "94",
         "zeile": 24,
@@ -48,15 +67,201 @@
       },
       "text_ocr": "Swe des andren swert eder clcd7 hecken eder scheremeszes sinen likcu na mer lüde wanc uan den stoueu dregbet eder sak ydel eder vul uan der molen uort eder sadel eder uilt, toni, Sporen eder ander göd cnes andren mannes nimpt uor dat sin sinen lik, eder bedde, cussen, slapelaken, dar is mer to samenc leghet, eder andere göd, wat dat si? uor sin nimpt unde sin dar let, halt het in den wanc, dat it sin si, unuorholen, unde dar he sinen ed dar to don, aneuanghen mach men it wol unde under ene beclagben, duue auer unde roues, of men ene des sculdeghet, dar he sie des untschuldeghen uppen hilighen, of lies tuch heuet, dat het unhalinghes gbehalden hebbe, so ne mach men ene niner hauthaften dat daran schuldeghen.",
       "text_original": {
-        "text": "Swe des andren swert eder clcd7 hecken eder scheremeszes sinen likcu na mer lüde wanc uan den stoueu dregbet eder sak ydel eder vul uan der molen uort eder sadel eder uilt, toni, Sporen eder ander göd cnes andren mannes nimpt uor dat sin sinen lik, eder bedde, cussen, slapelaken, dar is mer to samenc leghet, eder andere göd, wat dat si? uor sin nimpt unde sin dar let, halt het in den wanc, dat it sin si, unuorholen, unde dar he sinen ed dar to don, aneuanghen mach men it wol unde under ene beclagben, duue auer unde roues, of men ene des sculdeghet, dar he sie des untschuldeghen uppen hilighen, of lies tuch heuet, dat het unhalinghes gbehalden hebbe, so ne mach men ene niner hauthaften dat daran schuldeghen.",
-        "provenienz": "quelle"
+        "text": "Swe des andren swert eder cled, becken eder scheremeszes sinen liken na mer lüde wane uan den stouen dreghet eder sak ydel eder vul uan der molen uort eder sadel eder uilt, tom, sporen eder ander göd enes andren mannes nimpt uor dat sin sinen lik, eder bedde, cussen, slapelaken, dar is mer to samene leghet, eder andere göd, wat dat si, uor sin nimpt unde sin dar let, halt het in den wane, dat it sin si, unuorholen, unde dar he sinen ed dar to don, aneuanghen mach men it wol unde under ene beclaghen, duue auer unde roues, of men ene des sculdeghet, dar he sic des untschuldeghen uppen hilighen, of hes tuch heuet, dat het unhalinghes ghehalden hebbe, so ne mach men ene niner hanthaften dat daran schuldeghen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "clcd7",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "cled,",
+          "beleg_druck": "Druckbild Lübben S. 94–95"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hecken",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "becken",
+          "beleg_druck": "Druckbild Lübben S. 94–95"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "likcu",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "liken",
+          "beleg_druck": "Druckbild Lübben S. 94–95"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wanc uan",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wane uan",
+          "beleg_druck": "Druckbild Lübben S. 94–95"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "stoueu",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "stouen",
+          "beleg_druck": "Druckbild Lübben S. 94–95"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dregbet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dreghet",
+          "beleg_druck": "Druckbild Lübben S. 94–95"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "toni,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tom,",
+          "beleg_druck": "Druckbild Lübben S. 94–95"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Sporen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sporen",
+          "beleg_druck": "Druckbild Lübben S. 94–95"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "cnes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "enes",
+          "beleg_druck": "Druckbild Lübben S. 94–95"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "samenc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "samene",
+          "beleg_druck": "Druckbild Lübben S. 94–95"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "si?",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "si,",
+          "beleg_druck": "Druckbild Lübben S. 94–95"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wanc,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wane,",
+          "beleg_druck": "Druckbild Lübben S. 94–95"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beclagben,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "beclaghen,",
+          "beleg_druck": "Druckbild Lübben S. 94–95"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 94–95"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lies",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hes",
+          "beleg_druck": "Druckbild Lübben S. 94–95"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbehalden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghehalden",
+          "beleg_druck": "Druckbild Lübben S. 94–95"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hauthaften",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hanthaften",
+          "beleg_druck": "Druckbild Lübben S. 94–95"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "des untschuldeghen",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 94–95",
+          "hinweis": "Fn. 4: Hs. dar he sic an des untschuldeghen"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
-        "text": "Wer eines anderen Schwert, Kleid, Mantel oder Scheremesser, die den seinen gleichen, wo mehr Leute verkehren, aus der Badestube trägt, oder einen Sack, leer oder voll, aus der Mühle führt, oder Sattel, Filz, Zaum, Sporen oder anderes Gut eines anderen Mannes für das seine nimmt, das dem seinen gleicht, oder Bett, Kissen, Schlaflaken, wo mehrere zusammen liegen, oder anderes Gut, was es sei, für das seine nimmt und das seine dort lässt, und hält er es in dem Glauben, dass es seins sei, unverhohlen und leistet er seinen Eid darauf, so kann man es zwar anfassen und bei ihm einklagen; Diebstahl und Raub aber, wenn man ihn dessen beschuldigt, davon kann er sich auf die Heiligen reinigen, wenn er Zeugen hat, dass er es offen behalten hat; dann kann man ihn keiner handhaften Tat daran beschuldigen.",
-        "provenienz": "ki-entwurf"
+        "text": "Wer eines anderen Schwert, Kleid, Becken oder Schermesser, die den seinen gleichen, im Irrtum über mehrere Leute hinweg aus der Badestube trägt, oder einen Sack, leer oder voll, aus der Mühle führt, oder Sattel, Filz, Zaum, Sporen oder anderes Gut eines anderen Mannes für das seine nimmt, das dem seinen gleicht, oder Bett, Kissen, Schlaflaken, wo mehrere zusammen liegen, oder anderes Gut, was es sei, für das seine nimmt und das seine dort lässt, und hält er es in dem Glauben, dass es seins sei, unverhohlen und leistet er seinen Eid darauf, so kann man es zwar anfassen und bei ihm einklagen; von Diebstahl und Raub aber, wenn man ihn dessen beschuldigt, kann er sich auf die Heiligen reinigen, wenn er Zeugen hat, dass er es offen behalten hat; dann kann man ihn keiner handhaften Tat daran beschuldigen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "„becken“ = Becken (OCR „hecken“); „na mer lüde wane“ unsicher."
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-89-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer eines anderen Schwert, Kleid, Becken oder Schermesser, die den seinen gleichen, im Irrtum über mehrere Leute hinweg aus der Badestube trägt, oder einen Sack, leer oder voll, aus der Mühle führt, oder Sattel, Filz, Zaum, Sporen oder anderes Gut eines anderen Mannes für das seine nimmt, das dem seinen gleicht, oder Bett, Kissen, Schlaflaken, wo mehrere zusammen liegen, oder anderes Gut, was es sei, für das seine nimmt und das seine dort lässt, und hält er es in dem Glauben, dass es seins sei, unverhohlen und leistet er seinen Eid darauf, so kann man es zwar anfassen und bei ihm einklagen; von Diebstahl und Raub aber, wenn man ihn dessen beschuldigt, kann er sich auf die Heiligen reinigen, wenn er Zeugen hat, dass er es offen behalten hat; dann kann man ihn keiner handhaften Tat daran beschuldigen.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "wegen irrtümlich verwechselter Sachen handhafter Tat beschuldigt werden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er sie offen gehalten hat und schwört",
+          "ausnahme": null,
+          "wortlaut": "Swe des andren swert eder cled, becken eder scheremeszes sinen liken na mer lüde wane uan den stouen dreghet eder sak ydel eder vul uan der molen uort eder sadel eder uilt, tom, sporen eder ander göd enes andren mannes nimpt uor dat sin sinen lik, eder bedde, cussen, slapelaken, dar is mer to samene leghet, eder andere göd, wat dat si, uor sin nimpt unde sin dar let, halt het in den wane, dat it sin si, unuorholen, unde dar he sinen ed dar to don, aneuanghen mach men it wol unde under ene beclaghen, duue auer unde roues, of men ene des sculdeghet, dar he sic des untschuldeghen uppen hilighen, of hes tuch heuet, dat het unhalinghes ghehalden hebbe, so ne mach men ene niner hanthaften dat daran schuldeghen.",
+          "beleg": "lr-iii-89 § 1",
+          "begriffe": [
+            "begriff:anefang",
+            "begriff:diebstahl",
+            "begriff:eid",
+            "begriff:handhafte-tat"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-71",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 71,
   "zitierform": "Ldr. III 71",
@@ -17,21 +17,40 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:gerichtssprache",
+      "begriff:klage",
+      "begriff:eid"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:beklagter",
+      "rolle:vorsprecher",
+      "rolle:wende"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-70",
+      "art": "inhaltlich",
+      "grund": "Sachsen und Wenden",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-71-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 71 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXIX"
+      },
       "luebben": {
         "seite": "87",
         "zeile": 30,
@@ -50,32 +69,128 @@
       },
       "text_ocr": "Iewelik man, den men schuldeghet, mach wol weyghereu to antwordende, men ne schuldeghe ene an der sprake, de eme angheboren is, of he dudesg nicht ne cau unde sin recht dar to dot. Schuldeghet in. men ene dan an sincr sprake, he mot antworden eder sin uorespreke uan sinent hakten, XXIX. alse it de claghere nnde de rielitere uornenie.",
       "text_original": {
-        "text": "Iewelik man, den men schuldeghet, mach wol weyghereu to antwordende, men ne schuldeghe ene an der sprake, de eme angheboren is, of he dudesg nicht ne cau unde sin recht dar to dot. Schuldeghet in. men ene dan an sincr sprake, he mot antworden eder sin uorespreke uan sinent hakten, XXIX. alse it de claghere nnde de rielitere uornenie.",
-        "provenienz": "quelle"
+        "text": "Iewelik man, den men schuldeghet, mach wol weygheren to antwordende, men ne schuldeghe ene an der sprake, de eme angheboren is, of he dudesg nicht ne can unde sin recht dar to dot. Schuldeghet men ene dan an siner sprake, he mot antworden eder sin uorespreke uan sinent haluen, alse it de claghere unde de richtere uorneme.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "Schuldeghet in. men ene",
-          "lesung": "Schuldeghet men ene",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "weyghereu",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "weygheren",
+          "beleg_druck": "Druckbild Lübben S. 87–88"
         },
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "hakten, XXIX. alse",
-          "lesung": "hakten, alse",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "cau",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "can",
+          "beleg_druck": "Druckbild Lübben S. 87–88"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "in. men",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "men",
+          "beleg_druck": "Druckbild Lübben S. 87–88"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sincr",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "siner",
+          "beleg_druck": "Druckbild Lübben S. 87–88"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hakten, XXIX.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "haluen,",
+          "beleg_druck": "Druckbild Lübben S. 87–88"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nnde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 87–88"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "rielitere",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "richtere",
+          "beleg_druck": "Druckbild Lübben S. 87–88"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uornenie.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uorneme.",
+          "beleg_druck": "Druckbild Lübben S. 87–88"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Iewelik man",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 87–88",
+          "hinweis": "Fn. 5: Hs. Sewelik. S. 88 Fn. 1: Die Hs. beginnt mit „Alse it“ einen neuen §; auch die Tafel."
         }
       ],
       "uebersetzung_frei": {
         "text": "Jeder Mann, den man beschuldigt, kann verweigern zu antworten, wenn man ihn nicht in der Sprache beschuldigt, die ihm angeboren ist, sofern er kein Deutsch kann und seinen Eid darauf leistet. Beschuldigt man ihn dann in seiner Sprache, so muss er antworten oder sein Vorsprecher für ihn, so wie es der Kläger und der Richter verstehen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-71-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Jeder Mann, den man beschuldigt, kann verweigern zu antworten, wenn man ihn nicht in der Sprache beschuldigt, die ihm angeboren ist, sofern er kein Deutsch kann und seinen Eid darauf leistet.",
+          "adressat": "rolle:beklagter",
+          "modalitaet": "darf",
+          "handlung": "die Antwort verweigern, wenn er nicht in seiner Muttersprache beschuldigt wird",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er beschwört, kein Deutsch zu können",
+          "ausnahme": null,
+          "wortlaut": "Iewelik man, den men schuldeghet, mach wol weygheren to antwordende, men ne schuldeghe ene an der sprake, de eme angheboren is, of he dudesg nicht ne can unde sin recht dar to dot.",
+          "beleg": "lr-iii-71 § 1",
+          "begriffe": [
+            "begriff:gerichtssprache",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-71-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Beschuldigt man ihn dann in seiner Sprache, so muss er antworten oder sein Vorsprecher für ihn, so wie es der Kläger und der Richter verstehen.",
+          "adressat": "rolle:beklagter",
+          "modalitaet": "muss",
+          "handlung": "in seiner Sprache beschuldigt selbst oder durch Vorsprecher antworten",
+          "objekt": null,
+          "objekt_rolle": "rolle:vorsprecher",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Schuldeghet men ene dan an siner sprake, he mot antworden eder sin uorespreke uan sinent haluen, alse it de claghere unde de richtere uorneme.",
+          "beleg": "lr-iii-71 § 1",
+          "begriffe": [
+            "begriff:gerichtssprache"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-71-s2",
@@ -100,15 +215,68 @@
       },
       "text_ocr": "Heuet auer he in dudeschen gheclaghcl eder antwordet eder ordel gheuunden uor gherichte unde mach inen ene des uortugben, he antwordet an dudeschen ane uor den rike, wente dar heuet nianlik recht na siner bort.",
       "text_original": {
-        "text": "Heuet auer he in dudeschen gheclaghcl eder antwordet eder ordel gheuunden uor gherichte unde mach inen ene des uortugben, he antwordet an dudeschen ane uor den rike, wente dar heuet nianlik recht na siner bort.",
-        "provenienz": "quelle"
+        "text": "Heuet auer he in dudeschen gheclaghet eder antwordet eder ordel gheuunden uor gherichte unde mach men ene des uortughen, he antwordet an dudeschen ane uor den rike, wente dar heuet manlik recht na siner bort.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gheclaghcl",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheclaghet",
+          "beleg_druck": "Druckbild Lübben S. 88"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "inen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "men",
+          "beleg_druck": "Druckbild Lübben S. 88"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uortugben,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uortughen,",
+          "beleg_druck": "Druckbild Lübben S. 88"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nianlik",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "manlik",
+          "beleg_druck": "Druckbild Lübben S. 88"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Hat er aber auf Deutsch geklagt oder geantwortet oder vor Gericht Urteile gefunden, und kann man ihn dessen überführen, so antwortet er auf Deutsch, außer vor dem Reich; denn dort hat jeder Recht nach seiner Geburt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-71-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Hat er aber auf Deutsch geklagt oder geantwortet oder vor Gericht Urteile gefunden, und kann man ihn dessen überführen, so antwortet er auf Deutsch, außer vor dem Reich; denn dort hat jeder Recht nach seiner Geburt.",
+          "adressat": "rolle:beklagter",
+          "modalitaet": "muss",
+          "handlung": "auf Deutsch antworten, wenn er schon deutsch geklagt, geantwortet oder geurteilt hat",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "vor dem Reich",
+          "wortlaut": "Heuet auer he in dudeschen gheclaghet eder antwordet eder ordel gheuunden uor gherichte unde mach men ene des uortughen, he antwordet an dudeschen ane uor den rike, wente dar heuet manlik recht na siner bort.",
+          "beleg": "lr-iii-71 § 2",
+          "begriffe": [
+            "begriff:gerichtssprache"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-80",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 80,
   "zitierform": "Ldr. III 80",
@@ -17,21 +17,50 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:erbloses-gut",
+      "begriff:freilassung",
+      "begriff:eigen"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:pfleghafter",
+      "rolle:schultheiss",
+      "rolle:graf",
+      "rolle:koenig",
+      "rolle:dienstmann",
+      "rolle:eigenmann",
+      "rolle:freigelassener"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-28",
+      "art": "inhaltlich",
+      "grund": "Erbloses Gut",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-16",
+      "art": "inhaltlich",
+      "grund": "Freilassung",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-80-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 80 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXIIII, XXV"
+      },
       "luebben": {
         "seite": "91",
         "zeile": 16,
@@ -49,15 +78,112 @@
       },
       "text_ocr": "Ersterft en eghen uan enen bergelden eruelos dre houe eder dar beneden, dat hört in dat schultedom. Uan weme en eghen irsterft, XXI1II. van drittich honen eder dar beneden, dat bort in de grafschap. Is ir auer mer den drittich houe, so is it den coninghe ledich.",
       "text_original": {
-        "text": "Ersterft en eghen uan enen bergelden eruelos dre houe eder dar beneden, dat hört in dat schultedom. Uan weme en eghen irsterft, XXI1II. van drittich honen eder dar beneden, dat bort in de grafschap. Is ir auer mer den drittich houe, so is it den coninghe ledich.",
-        "provenienz": "quelle"
+        "text": "Ersterft en eghen uan enen bergelden eruelos dre houe eder dar beneden, dat hort in dat schultedom. Uan weme en eghen irsterft van drittich houen eder dar beneden, dat hort in de grafschap. Is ir auer mer den drittich houe, so is it den coninghe ledich.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hört",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hort",
+          "beleg_druck": "Druckbild Lübben S. 91"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "irsterft, XXI1II.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "irsterft",
+          "beleg_druck": "Druckbild Lübben S. 91"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "honen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "houen",
+          "beleg_druck": "Druckbild Lübben S. 91"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bort",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hort",
+          "beleg_druck": "Druckbild Lübben S. 91"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Stirbt von einem Biergelden ein Eigen von drei Hufen oder weniger erblos, so gehört es zum Schultheißenamt. Von wem auch immer ein Eigen von dreißig Hufen oder weniger erblos stirbt, das gehört zur Grafschaft. Sind es aber mehr als dreißig Hufen, so ist es dem König ledig.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-80-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Stirbt von einem Biergelden ein Eigen von drei Hufen oder weniger erblos, so gehört es zum Schultheißenamt.",
+          "adressat": "rolle:schultheiss",
+          "modalitaet": "darf",
+          "handlung": "erbloses Eigen eines Biergelden bis drei Hufen nehmen",
+          "objekt": null,
+          "objekt_rolle": "rolle:pfleghafter",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ersterft en eghen uan enen bergelden eruelos dre houe eder dar beneden, dat hort in dat schultedom.",
+          "beleg": "lr-iii-80 § 1",
+          "begriffe": [
+            "begriff:erbloses-gut"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-80-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Von wem auch immer ein Eigen von dreißig Hufen oder weniger erblos stirbt, das gehört zur Grafschaft.",
+          "adressat": "rolle:graf",
+          "modalitaet": "darf",
+          "handlung": "erbloses Eigen bis dreißig Hufen nehmen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Uan weme en eghen irsterft van drittich houen eder dar beneden, dat hort in de grafschap.",
+          "beleg": "lr-iii-80 § 1",
+          "begriffe": [
+            "begriff:erbloses-gut"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-80-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Sind es aber mehr als dreißig Hufen, so ist es dem König ledig.",
+          "adressat": "rolle:koenig",
+          "modalitaet": "darf",
+          "handlung": "erbloses Eigen über dreißig Hufen nehmen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Is ir auer mer den drittich houe, so is it den coninghe ledich.",
+          "beleg": "lr-iii-80 § 1",
+          "begriffe": [
+            "begriff:erbloses-gut"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-80-s2",
@@ -83,14 +209,34 @@
       "text_ocr": "Lat de coningh eder en ander herre sinen denstman eder sinen eghenen man vri, de behalt urier lantceten recht.",
       "text_original": {
         "text": "Lat de coningh eder en ander herre sinen denstman eder sinen eghenen man vri, de behalt urier lantceten recht.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Lässt der König oder ein anderer Herr seinen Dienstmann oder seinen Eigenmann frei, so erhält dieser das Recht freier Landsassen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-80-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Lässt der König oder ein anderer Herr seinen Dienstmann oder seinen Eigenmann frei, so erhält dieser das Recht freier Landsassen.",
+          "adressat": "rolle:freigelassener",
+          "modalitaet": "ist",
+          "handlung": "im Recht freier Landsassen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Lat de coningh eder en ander herre sinen denstman eder sinen eghenen man vri, de behalt urier lantceten recht.",
+          "beleg": "lr-iii-80 § 2",
+          "begriffe": [
+            "begriff:freilassung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

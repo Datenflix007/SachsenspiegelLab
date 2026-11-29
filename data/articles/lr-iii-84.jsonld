@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-84",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 84,
   "zitierform": "Ldr. III 84",
@@ -17,21 +17,48 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:anwartschaft",
+      "begriff:totschlag",
+      "begriff:treue",
+      "begriff:lehen",
+      "begriff:notwehr"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:erbe",
+      "rolle:lehnsherr",
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-78",
+      "art": "inhaltlich",
+      "grund": "Treue",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-ii-14",
+      "art": "inhaltlich",
+      "grund": "Notwehr",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-84-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 84 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "III",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "92",
         "zeile": 21,
@@ -49,22 +76,56 @@
       },
       "text_ocr": "Swe den andren god weldcchliken nimpt bet an ghenes dot, al recht heuet he an den gode uorloren, dat eme an den gode irsteruen mochte na ghenes dode.",
       "text_original": {
-        "text": "Swe den andren god weldcchliken nimpt bet an ghenes dot, al recht heuet he an den gode uorloren, dat eme an den gode irsteruen mochte na ghenes dode.",
-        "provenienz": "quelle"
+        "text": "Swe den andren göd weldechliken nimpt bet an ghenes dot, al recht heuet he an den gode uorloren, dat eme an den gode irsteruen mochte na ghenes dode.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "god weldcchliken",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göd weldechliken",
+          "beleg_druck": "Druckbild Lübben S. 92"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer einem anderen Gut gewaltsam bis zu dessen Tod nimmt, hat alles Recht an dem Gut verloren, das ihm nach dessen Tod an dem Gut hätte anfallen können.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-84-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer einem anderen Gut gewaltsam bis zu dessen Tod nimmt, hat alles Recht an dem Gut verloren, das ihm nach dessen Tod an dem Gut hätte anfallen können.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "wird",
+          "handlung": "sein Anfallsrecht verlieren, wenn er Gut gewaltsam bis zum Tod des Inhabers nimmt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe den andren göd weldechliken nimpt bet an ghenes dot, al recht heuet he an den gode uorloren, dat eme an den gode irsteruen mochte na ghenes dode.",
+          "beleg": "lr-iii-84 § 1",
+          "begriffe": [
+            "begriff:anwartschaft",
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-84-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. III 84 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "IIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: V"
+      },
       "luebben": {
         "seite": "92",
         "zeile": 24,
@@ -82,22 +143,94 @@
       },
       "text_ocr": "Dodet de man sinen herren, he heuet uorwrocht lif unde ere unde dat god, dat he uan eme hadde. Dit sulue uorweret de herre, of he dodet sinen man, unde de ouere herre ne mach sine kindere nicht mit den gode an den herren wieder wisen.",
       "text_original": {
-        "text": "Dodet de man sinen herren, he heuet uorwrocht lif unde ere unde dat god, dat he uan eme hadde. Dit sulue uorweret de herre, of he dodet sinen man, unde de ouere herre ne mach sine kindere nicht mit den gode an den herren wieder wisen.",
-        "provenienz": "quelle"
+        "text": "Dodet de man sinen herren, he heuet uorwrocht lif unde ere unde dat göd, dat he uan eme hadde. Dit sulue uorweret de herre, of he dodet sinen man, unde de ouere herre ne mach sine kindere nicht mit den gode an den herren weder wisen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "god,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göd,",
+          "beleg_druck": "Druckbild Lübben S. 92"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wieder",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "weder",
+          "beleg_druck": "Druckbild Lübben S. 92"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sine kindere",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 92",
+          "hinweis": "Fn. 2: Auf „kindere“ folgt noch wieder „mach“."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Tötet der Mann seinen Herrn, so hat er Leben, Ehre und das Gut verwirkt, das er von ihm hatte. Dasselbe verwirkt der Herr, wenn er seinen Mann tötet, und der Oberherr kann dessen Kinder nicht mit dem Gut an den Herrn weisen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-84-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Tötet der Mann seinen Herrn, so hat er Leben, Ehre und das Gut verwirkt, das er von ihm hatte.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "für die Tötung seines Herrn Leib, Ehre und Lehen verwirken",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Dodet de man sinen herren, he heuet uorwrocht lif unde ere unde dat göd, dat he uan eme hadde.",
+          "beleg": "lr-iii-84 § 2",
+          "begriffe": [
+            "begriff:totschlag",
+            "begriff:treue",
+            "begriff:lehen"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-84-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Dasselbe verwirkt der Herr, wenn er seinen Mann tötet, und der Oberherr kann dessen Kinder nicht mit dem Gut an den Herrn weisen.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "wird",
+          "handlung": "für die Tötung seines Mannes dasselbe verwirken",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Dit sulue uorweret de herre, of he dodet sinen man, unde de ouere herre ne mach sine kindere nicht mit den gode an den herren weder wisen.",
+          "beleg": "lr-iii-84 § 2",
+          "begriffe": [
+            "begriff:totschlag",
+            "begriff:treue",
+            "begriff:lehen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-84-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. III 84 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: VII"
+      },
       "luebben": {
         "seite": "92",
         "zeile": 28,
@@ -115,24 +248,86 @@
       },
       "text_ocr": "Dodet oc en man sinen uader eder sinen broder eder sinen mach eder iemane, des eghens eder lenes he wardeue is, al sine wardinghe heuet he uorlorn; he ne do it in notwere sines liues, unde de not uppen doden beredet werde, eder he ne 3i do it imwetene anc sinen daneb.",
       "text_original": {
-        "text": "Dodet oc en man sinen uader eder sinen broder eder sinen mach eder iemane, des eghens eder lenes he wardeue is, al sine wardinghe heuet he uorlorn; he ne do it in notwere sines liues, unde de not uppen doden beredet werde, eder he ne 3i do it imwetene anc sinen daneb.",
-        "provenienz": "quelle"
+        "text": "Dodet oc en man sinen uader eder sinen broder eder sinen mach eder iemane, des eghens eder lenes he wardene is, al sine wardinghe heuet he uorlorn; he ne do it in notwere sines liues, unde de not uppen doden beredet werde, eder he ne do it unwetene ane sinen danch.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "he ne 3i do it",
-          "lesung": "he ne do it",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "wardeue",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wardene",
+          "beleg_druck": "Druckbild Lübben S. 92"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "3i do",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "do",
+          "beleg_druck": "Druckbild Lübben S. 92"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "imwetene",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unwetene",
+          "beleg_druck": "Druckbild Lübben S. 92"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "anc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ane",
+          "beleg_druck": "Druckbild Lübben S. 92"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "daneb.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "danch.",
+          "beleg_druck": "Druckbild Lübben S. 92"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ne do it",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 92",
+          "hinweis": "„ne“ kursiv, fehlt Hs. (Fn. 3)"
         }
       ],
       "uebersetzung_frei": {
         "text": "Tötet auch ein Mann seinen Vater, Bruder, Verwandten oder jemanden, dessen Eigen oder Lehen er erwartet, so hat er seine ganze Anwartschaft verloren, es sei denn, er tat es in Notwehr seines Lebens und die Not wird gegen den Toten erwiesen, oder er tat es unwissentlich und gegen seinen Willen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-84-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Tötet auch ein Mann seinen Vater, Bruder, Verwandten oder jemanden, dessen Eigen oder Lehen er erwartet, so hat er seine ganze Anwartschaft verloren, es sei denn, er tat es in Notwehr seines Lebens und die Not wird gegen den Toten erwiesen, oder er tat es unwissentlich und gegen seinen Willen.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "wird",
+          "handlung": "für die Tötung dessen, den er beerben soll, die Anwartschaft verlieren",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "Notwehr oder unwissentlich",
+          "wortlaut": "Dodet oc en man sinen uader eder sinen broder eder sinen mach eder iemane, des eghens eder lenes he wardene is, al sine wardinghe heuet he uorlorn; he ne do it in notwere sines liues, unde de not uppen doden beredet werde, eder he ne do it unwetene ane sinen danch.",
+          "beleg": "lr-iii-84 § 3",
+          "begriffe": [
+            "begriff:anwartschaft",
+            "begriff:totschlag"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

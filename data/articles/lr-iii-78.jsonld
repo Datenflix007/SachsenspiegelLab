@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-78",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 78,
   "zitierform": "Ldr. III 78",
@@ -13,25 +13,56 @@
     "provenienz": "ki-entwurf"
   },
   "beschreibung_modern": {
-    "text": "Berühmte Formulierung des Widerstandsrechts gegen ungerechte Herrschaft.",
+    "text": "Was die Treue zwischen Herrn, Mann, Verwandten, König und Richter nicht verletzt: über die eigenen Leute zu richten, König und Richter bei Unrecht zu widerstehen, beim Gerüfte zu folgen, Burgen zu brechen, Angegriffene zu verteidigen, Notwehr zu üben und Reisegefährten, Wirt und Gast zu schützen.",
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:treue",
+      "begriff:widerstand",
+      "begriff:gerueftefolge",
+      "begriff:notwehr",
+      "begriff:burg",
+      "begriff:schadensersatz"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:koenig",
+      "rolle:richter",
+      "rolle:person",
+      "rolle:lehnsherr",
+      "rolle:reisender",
+      "rolle:wirt"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-71",
+      "art": "inhaltlich",
+      "grund": "Gerüftefolge",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-iii-84",
+      "art": "inhaltlich",
+      "grund": "Tötung des Herrn",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-78-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 78 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "90",
         "zeile": 3,
@@ -49,22 +80,72 @@
       },
       "text_ocr": "De coninch unde en iewelich richtere mot wol richten ouer hals unde ouer hant unde ouer erue iewelkea sines maglies unde mannes, unde ne dot dar an weder siue truwe nicht.",
       "text_original": {
-        "text": "De coninch unde en iewelich richtere mot wol richten ouer hals unde ouer hant unde ouer erue iewelkea sines maglies unde mannes, unde ne dot dar an weder siue truwe nicht.",
-        "provenienz": "quelle"
+        "text": "De coninch unde en iewelich richtere mot wol richten ouer hals unde ouer hant unde ouer erue iewelkes sines maghes unde mannes, unde ne dot dar an weder sine truwe nicht.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "iewelkea",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "iewelkes",
+          "beleg_druck": "Druckbild Lübben S. 90"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "maglies",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "maghes",
+          "beleg_druck": "Druckbild Lübben S. 90"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "siue",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sine",
+          "beleg_druck": "Druckbild Lübben S. 90"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der König und jeder Richter darf über Hals, Hand und Erbe jedes seiner Verwandten und Lehnsleute richten und handelt damit nicht gegen seine Treue.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-78-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der König und jeder Richter darf über Hals, Hand und Erbe jedes seiner Verwandten und Lehnsleute richten und handelt damit nicht gegen seine Treue.",
+          "adressat": "rolle:richter",
+          "modalitaet": "darf",
+          "handlung": "ebenso wie der König über Hals, Hand und Erbe seiner Verwandten und Leute richten",
+          "objekt": null,
+          "objekt_rolle": "rolle:koenig",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De coninch unde en iewelich richtere mot wol richten ouer hals unde ouer hant unde ouer erue iewelkes sines maghes unde mannes, unde ne dot dar an weder sine truwe nicht.",
+          "beleg": "lr-iii-78 § 1",
+          "begriffe": [
+            "begriff:treue",
+            "begriff:strafe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-78-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. III 78 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "90",
         "zeile": 6,
@@ -83,22 +164,64 @@
       },
       "text_ocr": "De man mot oc wol sinen coningbe unde sinen richtere unrechtes wedcrstan unde helpen weren to aller wis, al si he sin mach eder herre, unde ne dot weder sine truwe nicht.",
       "text_original": {
-        "text": "De man mot oc wol sinen coningbe unde sinen richtere unrechtes wedcrstan unde helpen weren to aller wis, al si he sin mach eder herre, unde ne dot weder sine truwe nicht.",
-        "provenienz": "quelle"
+        "text": "De man mot oc wol sinen coninghe unde sinen richtere unrechtes wederstan unde helpen weren to aller wis, al si he sin mach eder herre, unde ne dot weder sine truwe nicht.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "coningbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "coninghe",
+          "beleg_druck": "Druckbild Lübben S. 90"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wedcrstan",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wederstan",
+          "beleg_druck": "Druckbild Lübben S. 90"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Mann darf auch seinem König und seinem Richter im Unrecht widerstehen und helfen, sich auf jede Weise zu wehren, auch wenn er sein Verwandter oder Herr ist, und handelt damit nicht gegen seine Treue.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-78-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Mann darf auch seinem König und seinem Richter im Unrecht widerstehen und helfen, sich auf jede Weise zu wehren, auch wenn er sein Verwandter oder Herr ist, und handelt damit nicht gegen seine Treue.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "seinem König und Richter bei Unrecht widerstehen",
+          "objekt": null,
+          "objekt_rolle": "rolle:koenig",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De man mot oc wol sinen coninghe unde sinen richtere unrechtes wederstan unde helpen weren to aller wis, al si he sin mach eder herre, unde ne dot weder sine truwe nicht.",
+          "beleg": "lr-iii-78 § 2",
+          "begriffe": [
+            "begriff:widerstand",
+            "begriff:treue"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-78-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. III 78 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "90",
         "zeile": 9,
@@ -116,15 +239,71 @@
       },
       "text_ocr": "De man mot wol volghen sinen herren, unde de herrc sinen manne, unde de mach den maghe unde helpen dan bestedeghen uan richtes haluen limine imgberichte 7 dar he mit gherucbte to ladet wirt an ener hanthaften dat, unde ne dot weder sine truwe nicht.",
       "text_original": {
-        "text": "De man mot wol volghen sinen herren, unde de herrc sinen manne, unde de mach den maghe unde helpen dan bestedeghen uan richtes haluen limine imgberichte 7 dar he mit gherucbte to ladet wirt an ener hanthaften dat, unde ne dot weder sine truwe nicht.",
-        "provenienz": "quelle"
+        "text": "De man mot wol volghen sinen herren, unde de herre sinen manne, unde de mach den maghe unde helpen dan bestedeghen uan richtes haluen umme ungherichte, dar he mit gheruchte to ladet wirt an ener hanthaften dat, unde ne dot weder sine truwe nicht.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "herrc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre",
+          "beleg_druck": "Druckbild Lübben S. 90"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "limine imgberichte 7",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "umme ungherichte,",
+          "beleg_druck": "Druckbild Lübben S. 90"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gherucbte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheruchte",
+          "beleg_druck": "Druckbild Lübben S. 90"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mot wol",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 90",
+          "hinweis": "kursiv, fehlt Hs. (Fn. 2)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Mann darf seinem Herrn folgen und der Herr seinem Mann und der Verwandte dem Verwandten und helfen, ihn von Gerichts wegen wegen eines Verbrechens festzuhalten, wozu er mit dem Gerüfte bei einer handhaften Tat geladen wird, und handelt damit nicht gegen seine Treue.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-78-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Mann darf seinem Herrn folgen und der Herr seinem Mann und der Verwandte dem Verwandten und helfen, ihn von Gerichts wegen wegen eines Verbrechens festzuhalten, wozu er mit dem Gerüfte bei einer handhaften Tat geladen wird, und handelt damit nicht gegen seine Treue.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "beim Gerüfte wegen handhafter Tat gegen Herrn, Mann oder Verwandten folgen und festhalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De man mot wol volghen sinen herren, unde de herre sinen manne, unde de mach den maghe unde helpen dan bestedeghen uan richtes haluen umme ungherichte, dar he mit gheruchte to ladet wirt an ener hanthaften dat, unde ne dot weder sine truwe nicht.",
+          "beleg": "lr-iii-78 § 3",
+          "begriffe": [
+            "begriff:treue",
+            "begriff:gerueftefolge",
+            "begriff:handhafte-tat"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-78-s4",
@@ -149,22 +328,73 @@
       },
       "text_ocr": "De man mot wol uolgen uor sines herren horch, unde de herre uor des mannes, unde de mach uor des maghes, dar he imune ungherichte mit gheruchte uore ladet wirt, unde mot se dan wol helpen breken, of men it mit rechte nicht ne mitredet, unde ne dot weder sine truwe nicht.",
       "text_original": {
-        "text": "De man mot wol uolgen uor sines herren horch, unde de herre uor des mannes, unde de mach uor des maghes, dar he imune ungherichte mit gheruchte uore ladet wirt, unde mot se dan wol helpen breken, of men it mit rechte nicht ne mitredet, unde ne dot weder sine truwe nicht.",
-        "provenienz": "quelle"
+        "text": "De man mot wol uolgen uor sines herren borch, unde de herre uor des mannes, unde de mach uor des maghes, dar he umme ungherichte mit gheruchte uore ladet wirt, unde mot se dan wol helpen breken, of men it mit rechte nicht ne untredet, unde ne dot weder sine truwe nicht.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "horch,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borch,",
+          "beleg_druck": "Druckbild Lübben S. 90"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "imune",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "umme",
+          "beleg_druck": "Druckbild Lübben S. 90"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mitredet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "untredet,",
+          "beleg_druck": "Druckbild Lübben S. 90"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Mann darf auch vor die Burg seines Herrn ziehen und der Herr vor die des Mannes und der Verwandte vor die des Verwandten, wenn er wegen eines Verbrechens mit dem Gerüfte geladen wird, und darf sie dann auch brechen helfen, wenn man sich nicht mit Recht reinigt, und handelt damit nicht gegen seine Treue.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-78-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Mann darf auch vor die Burg seines Herrn ziehen und der Herr vor die des Mannes und der Verwandte vor die des Verwandten, wenn er wegen eines Verbrechens mit dem Gerüfte geladen wird, und darf sie dann auch brechen helfen, wenn man sich nicht mit Recht reinigt, und handelt damit nicht gegen seine Treue.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "vor die Burg des Herrn, Mannes oder Verwandten folgen und sie brechen helfen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De man mot wol uolgen uor sines herren borch, unde de herre uor des mannes, unde de mach uor des maghes, dar he umme ungherichte mit gheruchte uore ladet wirt, unde mot se dan wol helpen breken, of men it mit rechte nicht ne untredet, unde ne dot weder sine truwe nicht.",
+          "beleg": "lr-iii-78 § 4",
+          "begriffe": [
+            "begriff:treue",
+            "begriff:gerueftefolge",
+            "begriff:burg"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-78-s5",
       "typ": "Paragraph",
       "nr": 5,
       "zitierform": "Ldr. III 78 § 5",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "90",
         "zeile": 18,
@@ -182,22 +412,88 @@
       },
       "text_ocr": "lewelich man mot wol helpen weren stede, borghc, laut unde lif sines herren, maghes unde mannes unde den sines urundes weder herren, maghe unde manne, de se weldichliken soket, unde mot wol uppe se striden, unde ne dot weder sine truwe nicht, erste be suluen erer haue nicht ne uenie.",
       "text_original": {
-        "text": "lewelich man mot wol helpen weren stede, borghc, laut unde lif sines herren, maghes unde mannes unde den sines urundes weder herren, maghe unde manne, de se weldichliken soket, unde mot wol uppe se striden, unde ne dot weder sine truwe nicht, erste be suluen erer haue nicht ne uenie.",
-        "provenienz": "quelle"
+        "text": "Iewelich man mot wol helpen weren stede, borghe, lant unde lif sines herren, maghes unde mannes unde den sines urundes weder herren, maghe unde manne, de se weldichliken soket, unde mot wol uppe se striden, unde ne dot weder sine truwe nicht, erste he suluen erer haue nicht ne neme.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lewelich",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Iewelich",
+          "beleg_druck": "Druckbild Lübben S. 90"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "borghc,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borghe,",
+          "beleg_druck": "Druckbild Lübben S. 90"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "laut",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lant",
+          "beleg_druck": "Druckbild Lübben S. 90"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he",
+          "beleg_druck": "Druckbild Lübben S. 90"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uenie.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "neme.",
+          "beleg_druck": "Druckbild Lübben S. 90"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Jeder Mann darf Städte, Burgen, Land und Leben seines Herrn, Verwandten und Mannes und die seines Freundes gegen Herren, Verwandte und Lehnsleute verteidigen helfen, die sie gewaltsam angreifen, und darf gegen sie kämpfen und handelt damit nicht gegen seine Treue, sofern er nicht selbst ihr Gut nimmt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-78-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Jeder Mann darf Städte, Burgen, Land und Leben seines Herrn, Verwandten und Mannes und die seines Freundes gegen Herren, Verwandte und Lehnsleute verteidigen helfen, die sie gewaltsam angreifen, und darf gegen sie kämpfen und handelt damit nicht gegen seine Treue, sofern er nicht selbst ihr Gut nimmt.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "Städte, Burgen, Land und Leib von Herrn, Verwandten, Mann oder Freund gegen Angreifer verteidigen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Iewelich man mot wol helpen weren stede, borghe, lant unde lif sines herren, maghes unde mannes unde den sines urundes weder herren, maghe unde manne, de se weldichliken soket, unde mot wol uppe se striden, unde ne dot weder sine truwe nicht, erste he suluen erer haue nicht ne neme.",
+          "beleg": "lr-iii-78 § 5",
+          "begriffe": [
+            "begriff:treue",
+            "begriff:notwehr"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-78-s6",
       "typ": "Paragraph",
       "nr": 6,
       "zitierform": "Ldr. III 78 § 6",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "90",
         "zeile": 23,
@@ -215,22 +511,56 @@
       },
       "text_ocr": "Wundet en man sinen herren, eder sleyt he ene dot au notwere, eder de herre den man, he ne dot weder sine truwe nicht, of de not mit rechte up ene bracht wirt.",
       "text_original": {
-        "text": "Wundet en man sinen herren, eder sleyt he ene dot au notwere, eder de herre den man, he ne dot weder sine truwe nicht, of de not mit rechte up ene bracht wirt.",
-        "provenienz": "quelle"
+        "text": "Wundet en man sinen herren, eder sleyt he ene dot an notwere, eder de herre den man, he ne dot weder sine truwe nicht, of de not mit rechte up ene bracht wirt.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "au",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "an",
+          "beleg_druck": "Druckbild Lübben S. 90"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Verwundet ein Mann seinen Herrn oder erschlägt er ihn in Notwehr, oder der Herr den Mann, so handelt er nicht gegen seine Treue, wenn die Not mit Recht gegen ihn erwiesen wird.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-78-s6-r1",
+          "typ": "Rechtssatz",
+          "satz": "Verwundet ein Mann seinen Herrn oder erschlägt er ihn in Notwehr, oder der Herr den Mann, so handelt er nicht gegen seine Treue, wenn die Not mit Recht gegen ihn erwiesen wird.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "Herrn oder Mann in Notwehr verwunden oder erschlagen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": "wenn die Not erwiesen wird",
+          "ausnahme": null,
+          "wortlaut": "Wundet en man sinen herren, eder sleyt he ene dot an notwere, eder de herre den man, he ne dot weder sine truwe nicht, of de not mit rechte up ene bracht wirt.",
+          "beleg": "lr-iii-78 § 6",
+          "begriffe": [
+            "begriff:treue",
+            "begriff:notwehr"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-78-s7",
       "typ": "Paragraph",
       "nr": 7,
       "zitierform": "Ldr. III 78 § 7",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "90",
         "zeile": 26,
@@ -248,22 +578,64 @@
       },
       "text_ocr": "Sinen wechuerdighen ghesellen unde sinen werde, dar he herberghet is, unde sinen gaste unde we to sinen gbenaden ulut, sal de man helpen weder aller manlikeme, dat be sik irwere unrechter walt, unde ne dot weder sine truwe nicht.",
       "text_original": {
-        "text": "Sinen wechuerdighen ghesellen unde sinen werde, dar he herberghet is, unde sinen gaste unde we to sinen gbenaden ulut, sal de man helpen weder aller manlikeme, dat be sik irwere unrechter walt, unde ne dot weder sine truwe nicht.",
-        "provenienz": "quelle"
+        "text": "Sinen wechuerdighen ghesellen unde sinen werde, dar he herberghet is, unde sinen gaste unde we to sinen ghenaden ulut, sal de man helpen weder aller manlikeme, dat he sik irwere unrechter walt, unde ne dot weder sine truwe nicht.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbenaden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghenaden",
+          "beleg_druck": "Druckbild Lübben S. 90"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be sik",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he sik",
+          "beleg_druck": "Druckbild Lübben S. 90"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Seinem Reisegefährten, seinem Wirt, bei dem er beherbergt ist, seinem Gast und dem, der zu seiner Gnade flieht, soll der Mann gegen jedermann helfen, sich unrechter Gewalt zu erwehren, und handelt damit nicht gegen seine Treue.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-78-s7-r1",
+          "typ": "Rechtssatz",
+          "satz": "Seinem Reisegefährten, seinem Wirt, bei dem er beherbergt ist, seinem Gast und dem, der zu seiner Gnade flieht, soll der Mann gegen jedermann helfen, sich unrechter Gewalt zu erwehren, und handelt damit nicht gegen seine Treue.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "Reisegefährten, Wirt, Gast und Schutzsuchenden gegen unrechte Gewalt helfen",
+          "objekt": null,
+          "objekt_rolle": "rolle:wirt",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sinen wechuerdighen ghesellen unde sinen werde, dar he herberghet is, unde sinen gaste unde we to sinen ghenaden ulut, sal de man helpen weder aller manlikeme, dat he sik irwere unrechter walt, unde ne dot weder sine truwe nicht.",
+          "beleg": "lr-iii-78 § 7",
+          "begriffe": [
+            "begriff:treue",
+            "begriff:widerstand"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-78-s8",
       "typ": "Paragraph",
       "nr": 8,
       "zitierform": "Ldr. III 78 § 8",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "90",
         "zeile": 30,
@@ -280,22 +652,116 @@
       },
       "text_ocr": "Socht de herrc den man eder de man den herren unuorclagbet uor sinen mannen na rechte, he dot weder sine truwe. Ne cumpt he auer uppe sinen schaden nicht ut unde sehnt eme schade uan eme suluen, eder uan den de dor sinen willen dar sin, eder dar he helpere to is unwetene, den seaden sal he gelden uppe recht, unde dat nis weder sine truwe nicht",
       "text_original": {
-        "text": "Socht de herrc den man eder de man den herren unuorclagbet uor sinen mannen na rechte, he dot weder sine truwe. Ne cumpt he auer uppe sinen schaden nicht ut unde sehnt eme schade uan eme suluen, eder uan den de dor sinen willen dar sin, eder dar he helpere to is unwetene, den seaden sal he gelden uppe recht, unde dat nis weder sine truwe nicht",
-        "provenienz": "quelle"
+        "text": "Socht de herre den man eder de man den herren unuorclaghet uor sinen mannen na rechte, he dot weder sine truwe. Ne cumpt he auer uppe sinen schaden nicht ut unde schut eme schade uan eme suluen, eder uan den de dor sinen willen dar sin, eder dar he helpere to is unwetene, den scaden sal he gelden uppe recht, unde dat nis weder sine truwe nicht.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "herrc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre",
+          "beleg_druck": "Druckbild Lübben S. 90"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "unuorclagbet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unuorclaghet",
+          "beleg_druck": "Druckbild Lübben S. 90"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sehnt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schut",
+          "beleg_druck": "Druckbild Lübben S. 90"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "seaden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "scaden",
+          "beleg_druck": "Druckbild Lübben S. 90"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "truwe nicht",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "truwe nicht.",
+          "beleg_druck": "Druckbild Lübben S. 90"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "schade",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 90",
+          "hinweis": "„schut eme schade“: Im Druck Zeichen 2) bei „schut“; Fn. 3: Hs. schut gheschet"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Sucht der Herr den Mann oder der Mann den Herrn unverklagt vor seinen Lehnsleuten nach Recht heim, so handelt er gegen seine Treue. Kommt er aber nicht zu seinem Schaden heraus und entsteht ihm Schaden von ihm selbst oder von denen, die seinetwegen dort sind, oder wobei er unwissentlich Helfer ist, so soll er den Schaden nach Recht ersetzen, und das ist nicht gegen seine Treue.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-78-s8-r1",
+          "typ": "Rechtssatz",
+          "satz": "Sucht der Herr den Mann oder der Mann den Herrn unverklagt vor seinen Lehnsleuten nach Recht heim, so handelt er gegen seine Treue.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf_nicht",
+          "handlung": "den Mann angreifen, ohne zuvor vor seinen Mannen zu klagen, und umgekehrt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Socht de herre den man eder de man den herren unuorclaghet uor sinen mannen na rechte, he dot weder sine truwe.",
+          "beleg": "lr-iii-78 § 8",
+          "begriffe": [
+            "begriff:treue",
+            "begriff:lehnrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-78-s8-r2",
+          "typ": "Rechtssatz",
+          "satz": "Kommt er aber nicht zu seinem Schaden heraus und entsteht ihm Schaden von ihm selbst oder von denen, die seinetwegen dort sind, oder wobei er unwissentlich Helfer ist, so soll er den Schaden nach Recht ersetzen, und das ist nicht gegen seine Treue.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "unbeabsichtigten Schaden ersetzen, ohne die Treue zu brechen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ne cumpt he auer uppe sinen schaden nicht ut unde schut eme schade uan eme suluen, eder uan den de dor sinen willen dar sin, eder dar he helpere to is unwetene, den scaden sal he gelden uppe recht, unde dat nis weder sine truwe nicht.",
+          "beleg": "lr-iii-78 § 8",
+          "begriffe": [
+            "begriff:treue",
+            "begriff:schadensersatz"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-78-s9",
       "typ": "Paragraph",
       "nr": 9,
       "zitierform": "Ldr. III 78 § 9",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "91",
         "zeile": 1,
@@ -313,15 +779,70 @@
       },
       "text_ocr": "Swar auer en man in ener reyse is unde nicht houetman nis, ridet lüde an ene unde an de sine, dot se schaden sinen herren eder sinen manne eder sinen raaghe, ecler wen dat si, ane sinen rat unde ane sine dat, gheweret het uppen hilghen, he blift es ane gelt nnde ane laster.",
       "text_original": {
-        "text": "Swar auer en man in ener reyse is unde nicht houetman nis, ridet lüde an ene unde an de sine, dot se schaden sinen herren eder sinen manne eder sinen raaghe, ecler wen dat si, ane sinen rat unde ane sine dat, gheweret het uppen hilghen, he blift es ane gelt nnde ane laster.",
-        "provenienz": "quelle"
+        "text": "Swar auer en man in ener reyse is unde nicht houetman nis, ridet lüde an ene unde an de sine, dot se schaden sinen herren eder sinen manne eder sinen maghe, eder wen dat si, ane sinen rat unde ane sine dat, gheweret het uppen hilghen, he blift es ane gelt unde ane laster.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "raaghe,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "maghe,",
+          "beleg_druck": "Druckbild Lübben S. 91"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ecler",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eder",
+          "beleg_druck": "Druckbild Lübben S. 91"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nnde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 91"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wo aber ein Mann auf einem Kriegszug ist und nicht Hauptmann ist, und reiten Leute ihn und die Seinen an und richten seinem Herrn oder seinem Mann oder seinem Verwandten oder wem auch immer ohne seinen Rat und ohne seine Tat Schaden an, so bleibt er ohne Geld und ohne Schande, wenn er es auf die Heiligen beschwört.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-78-s9-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wo aber ein Mann auf einem Kriegszug ist und nicht Hauptmann ist, und reiten Leute ihn und die Seinen an und richten seinem Herrn oder seinem Mann oder seinem Verwandten oder wem auch immer ohne seinen Rat und ohne seine Tat Schaden an, so bleibt er ohne Geld und ohne Schande, wenn er es auf die Heiligen beschwört.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "für Schaden auf einem Kriegszug ohne Rat und Tat nicht haften",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er es beschwört und nicht Hauptmann ist",
+          "ausnahme": null,
+          "wortlaut": "Swar auer en man in ener reyse is unde nicht houetman nis, ridet lüde an ene unde an de sine, dot se schaden sinen herren eder sinen manne eder sinen maghe, eder wen dat si, ane sinen rat unde ane sine dat, gheweret het uppen hilghen, he blift es ane gelt unde ane laster.",
+          "beleg": "lr-iii-78 § 9",
+          "begriffe": [
+            "begriff:schadensersatz",
+            "begriff:eid",
+            "begriff:treue"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

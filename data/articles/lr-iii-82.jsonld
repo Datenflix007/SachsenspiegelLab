@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-82",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 82,
   "zitierform": "Ldr. III 82",
@@ -17,21 +17,47 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:rechtlosigkeit",
+      "begriff:zeugenbeweis",
+      "begriff:gewere",
+      "begriff:klage"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:rechtloser",
+      "rolle:richter",
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-38",
+      "art": "inhaltlich",
+      "grund": "Rechtlose",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-ii-24",
+      "art": "inhaltlich",
+      "grund": "Gewere",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-82-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 82 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "91",
         "zeile": 33,
@@ -49,22 +75,146 @@
       },
       "text_ocr": "Swe sin recht uorluset uor gherichte in ener stacl, he heuet it ouer al uorlorn, of men des an deine richte tuch heuet. Des richteres ghetuch nis auer ninman plichtich to bringhene in cn andere richte; mer ghene richtete, nor deme he rechtlos gheseghet wirt, de sal twe boden senden nor den richtere, dar he sin reeht uorloren heuet, dat se hören, of men es ene uortughen moghe; unde des solen sc dan tuch sin.",
       "text_original": {
-        "text": "Swe sin recht uorluset uor gherichte in ener stacl, he heuet it ouer al uorlorn, of men des an deine richte tuch heuet. Des richteres ghetuch nis auer ninman plichtich to bringhene in cn andere richte; mer ghene richtete, nor deme he rechtlos gheseghet wirt, de sal twe boden senden nor den richtere, dar he sin reeht uorloren heuet, dat se hören, of men es ene uortughen moghe; unde des solen sc dan tuch sin.",
-        "provenienz": "quelle"
+        "text": "Swe sin recht uorluset uor gherichte in ener stad, he heuet it ouer al uorlorn, of men des an deme richte tuch heuet. Des richteres ghetuch nis auer ninman plichtich to bringhene in en andere richte; mer ghene richtere, uor deme he rechtlos gheseghet wirt, de sal twe boden senden uor den richtere, dar he sin recht uorloren heuet, dat se horen, of men es ene uortughen moghe; unde des solen se dan tuch sin.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "stacl,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "stad,",
+          "beleg_druck": "Druckbild Lübben S. 91–92"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deme",
+          "beleg_druck": "Druckbild Lübben S. 91–92"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "cn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "en",
+          "beleg_druck": "Druckbild Lübben S. 91–92"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "richtete,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "richtere,",
+          "beleg_druck": "Druckbild Lübben S. 91–92"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nor deme",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uor deme",
+          "beleg_druck": "Druckbild Lübben S. 91–92"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nor den",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uor den",
+          "beleg_druck": "Druckbild Lübben S. 91–92"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "reeht",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "recht",
+          "beleg_druck": "Druckbild Lübben S. 91–92"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hören,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "horen,",
+          "beleg_druck": "Druckbild Lübben S. 91–92"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "se",
+          "beleg_druck": "Druckbild Lübben S. 91–92"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer sein Recht vor Gericht an einem Ort verliert, hat es überall verloren, wenn man dafür das Zeugnis jenes Gerichts hat. Das Zeugnis des Richters ist aber niemand verpflichtet, in ein anderes Gericht zu bringen; vielmehr soll der Richter, vor dem er für rechtlos erklärt wird, zwei Boten zu dem Richter senden, wo er sein Recht verloren hat, damit sie hören, ob man ihn dessen überführen kann; und davon sollen sie dann Zeugen sein.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-82-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer sein Recht vor Gericht an einem Ort verliert, hat es überall verloren, wenn man dafür das Zeugnis jenes Gerichts hat.",
+          "adressat": "rolle:person",
+          "modalitaet": "ist",
+          "handlung": "überall rechtlos, wenn er sein Recht an einem Ort verliert",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe sin recht uorluset uor gherichte in ener stad, he heuet it ouer al uorlorn, of men des an deme richte tuch heuet.",
+          "beleg": "lr-iii-82 § 1",
+          "begriffe": [
+            "begriff:rechtlosigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-82-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Das Zeugnis des Richters ist aber niemand verpflichtet, in ein anderes Gericht zu bringen; vielmehr soll der Richter, vor dem er für rechtlos erklärt wird, zwei Boten zu dem Richter senden, wo er sein Recht verloren hat, damit sie hören, ob man ihn dessen überführen kann; und davon sollen sie dann Zeugen sein.",
+          "adressat": "rolle:richter",
+          "modalitaet": "muss",
+          "handlung": "zur Prüfung zwei Boten an das Gericht des Rechtsverlusts senden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Des richteres ghetuch nis auer ninman plichtich to bringhene in en andere richte; mer ghene richtere, uor deme he rechtlos gheseghet wirt, de sal twe boden senden uor den richtere, dar he sin recht uorloren heuet, dat se horen, of men es ene uortughen moghe; unde des solen se dan tuch sin.",
+          "beleg": "lr-iii-82 § 1",
+          "begriffe": [
+            "begriff:rechtlosigkeit",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-82-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. III 82 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "92",
         "zeile": 5,
@@ -82,15 +232,134 @@
       },
       "text_ocr": "Swe cn god enen anderen ghift unde lät it eme an sine were, dar he nine were an ne hadde, unde wirt ghene uan riehtes haluen dar in gbewist, ghene, de de were heuet, mot de inwisinghe wol wederreden unde ghenen utwisen, erste het uorsta to deine nesten utghcleghcden dinghe; wante en man is nicht pliehtich sine were to rumene, hc ne werde dar umme beclaghet unde uore gheladet; wirt ghenen den de were irdelt unde wiset men ene den dar in uan riehtes haluen, so ne mot men ene nicht utwisen, men ne dot mit ordelen.",
       "text_original": {
-        "text": "Swe cn god enen anderen ghift unde lät it eme an sine were, dar he nine were an ne hadde, unde wirt ghene uan riehtes haluen dar in gbewist, ghene, de de were heuet, mot de inwisinghe wol wederreden unde ghenen utwisen, erste het uorsta to deine nesten utghcleghcden dinghe; wante en man is nicht pliehtich sine were to rumene, hc ne werde dar umme beclaghet unde uore gheladet; wirt ghenen den de were irdelt unde wiset men ene den dar in uan riehtes haluen, so ne mot men ene nicht utwisen, men ne dot mit ordelen.",
-        "provenienz": "quelle"
+        "text": "Swe en göd enen anderen ghift unde lat it eme an sine were, dar he nine were an ne hadde, unde wirt ghene uan richtes haluen dar in ghewist, ghene, de de were heuet, mot de inwisinghe wol wederreden unde ghenen utwisen, erste het uorsta to deme nesten utghelegheden dinghe; wante en man is nicht plichtich sine were to rumene, he ne werde dar umme beclaghet unde uore gheladet; wirt ghenen den de were irdelt unde wiset men ene den dar in uan richtes haluen, so ne mot men ene nicht utwisen, men ne dot mit ordelen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "cn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "en",
+          "beleg_druck": "Druckbild Lübben S. 92"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "god",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göd",
+          "beleg_druck": "Druckbild Lübben S. 92"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lät",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lat",
+          "beleg_druck": "Druckbild Lübben S. 92"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "riehtes haluen dar",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "richtes haluen dar",
+          "beleg_druck": "Druckbild Lübben S. 92"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbewist,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghewist,",
+          "beleg_druck": "Druckbild Lübben S. 92"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deme",
+          "beleg_druck": "Druckbild Lübben S. 92"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "utghcleghcden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "utghelegheden",
+          "beleg_druck": "Druckbild Lübben S. 92"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "pliehtich",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "plichtich",
+          "beleg_druck": "Druckbild Lübben S. 92"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hc ne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he ne",
+          "beleg_druck": "Druckbild Lübben S. 92"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "riehtes haluen,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "richtes haluen,",
+          "beleg_druck": "Druckbild Lübben S. 92"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer einem anderen ein Gut gibt und es ihm in die Gewere lässt, in der er selbst keine Gewere hatte, und wird jener von Gerichts wegen eingewiesen, so kann der, der die Gewere hat, der Einweisung widersprechen und jenen hinausweisen, sofern er für das Gut im nächsten angesetzten Ding einsteht; denn ein Mann ist nicht verpflichtet, seine Gewere zu räumen, wenn er nicht deswegen verklagt und vorgeladen wird. Wird jenem die Gewere zugesprochen und weist man ihn von Gerichts wegen ein, so darf man ihn nicht hinausweisen, außer mit Urteilen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-82-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer einem anderen ein Gut gibt und es ihm in die Gewere lässt, in der er selbst keine Gewere hatte, und wird jener von Gerichts wegen eingewiesen, so kann der, der die Gewere hat, der Einweisung widersprechen und jenen hinausweisen, sofern er für das Gut im nächsten angesetzten Ding einsteht; denn ein Mann ist nicht verpflichtet, seine Gewere zu räumen, wenn er nicht deswegen verklagt und vorgeladen wird.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "als Inhaber der Gewere der Einweisung eines anderen widersprechen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er im nächsten Ding für das Gut einsteht",
+          "ausnahme": null,
+          "wortlaut": "Swe en göd enen anderen ghift unde lat it eme an sine were, dar he nine were an ne hadde, unde wirt ghene uan richtes haluen dar in ghewist, ghene, de de were heuet, mot de inwisinghe wol wederreden unde ghenen utwisen, erste het uorsta to deme nesten utghelegheden dinghe; wante en man is nicht plichtich sine were to rumene, he ne werde dar umme beclaghet unde uore gheladet;",
+          "beleg": "lr-iii-82 § 2",
+          "begriffe": [
+            "begriff:gewere"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-82-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wird jenem die Gewere zugesprochen und weist man ihn von Gerichts wegen ein, so darf man ihn nicht hinausweisen, außer mit Urteilen.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "nach zugesprochener Gewere ohne Urteil ausgewiesen werden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "wirt ghenen den de were irdelt unde wiset men ene den dar in uan richtes haluen, so ne mot men ene nicht utwisen, men ne dot mit ordelen.",
+          "beleg": "lr-iii-82 § 2",
+          "begriffe": [
+            "begriff:gewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

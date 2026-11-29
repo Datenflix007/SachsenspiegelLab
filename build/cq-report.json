@@ -1,6 +1,6 @@
 {
-  "anzahl": 89,
-  "ok": 89,
+  "anzahl": 99,
+  "ok": 99,
   "abweichungen": 0,
   "ergebnisse": [
     {
@@ -40,12 +40,14 @@
       "erwartet": [
         "lr-i-31",
         "lr-i-45",
-        "lr-iii-38"
+        "lr-iii-38",
+        "lr-iii-74"
       ],
       "ergebnis": [
         "lr-i-31",
         "lr-i-45",
-        "lr-iii-38"
+        "lr-iii-38",
+        "lr-iii-74"
       ],
       "status": "ok"
     },
@@ -348,7 +350,10 @@
         "lr-ii-64",
         "lr-iii-3",
         "lr-iii-38",
-        "lr-iii-45"
+        "lr-iii-45",
+        "lr-iii-74",
+        "lr-iii-75",
+        "lr-iii-76"
       ],
       "ergebnis": [
         "lr-i-11",
@@ -375,7 +380,10 @@
         "lr-ii-64",
         "lr-iii-3",
         "lr-iii-38",
-        "lr-iii-45"
+        "lr-iii-45",
+        "lr-iii-74",
+        "lr-iii-75",
+        "lr-iii-76"
       ],
       "status": "ok"
     },
@@ -520,10 +528,12 @@
       "frage": "Behält eine geschiedene Frau ihre Leibzucht?",
       "kategorie": "recht",
       "erwartet": [
-        "lr-i-21"
+        "lr-i-21",
+        "lr-iii-74"
       ],
       "ergebnis": [
-        "lr-i-21"
+        "lr-i-21",
+        "lr-iii-74"
       ],
       "status": "ok"
     },
@@ -532,10 +542,14 @@
       "frage": "Was geschieht mit einem Nachlass, für den es keinen Erben gibt?",
       "kategorie": "verfahren",
       "erwartet": [
-        "lr-i-28"
+        "lr-i-28",
+        "lr-iii-56",
+        "lr-iii-80"
       ],
       "ergebnis": [
-        "lr-i-28"
+        "lr-i-28",
+        "lr-iii-56",
+        "lr-iii-80"
       ],
       "status": "ok"
     },
@@ -673,7 +687,8 @@
         "lr-ii-5",
         "lr-ii-61",
         "lr-iii-15",
-        "lr-iii-23"
+        "lr-iii-23",
+        "lr-iii-64"
       ],
       "ergebnis": [
         "lr-i-53",
@@ -685,7 +700,8 @@
         "lr-ii-5",
         "lr-ii-61",
         "lr-iii-15",
-        "lr-iii-23"
+        "lr-iii-23",
+        "lr-iii-64"
       ],
       "status": "ok"
     },
@@ -1184,6 +1200,128 @@
       "ergebnis": [
         "lr-iii-48",
         "lr-iii-51"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-92",
+      "frage": "Wer wählt den König?",
+      "kategorie": "verfahren",
+      "erwartet": [
+        "lr-iii-52",
+        "lr-iii-57"
+      ],
+      "ergebnis": [
+        "lr-iii-52",
+        "lr-iii-57"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-93",
+      "frage": "Wer darf nicht zum König gewählt werden?",
+      "kategorie": "recht",
+      "erwartet": [
+        "lr-iii-54"
+      ],
+      "ergebnis": [
+        "lr-iii-54"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-94",
+      "frage": "Aus welchen Gründen darf der Papst den Kaiser bannen?",
+      "kategorie": "recht",
+      "erwartet": [
+        "lr-iii-57"
+      ],
+      "ergebnis": [
+        "lr-iii-57"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-95",
+      "frage": "Darf man ohne Erlaubnis eine Burg bauen?",
+      "kategorie": "recht",
+      "erwartet": [
+        "lr-iii-66"
+      ],
+      "ergebnis": [
+        "lr-iii-66"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-96",
+      "frage": "Welche Pfalzen gibt es in Sachsen?",
+      "kategorie": "begriff",
+      "erwartet": [
+        "lr-iii-62"
+      ],
+      "ergebnis": [
+        "lr-iii-62"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-97",
+      "frage": "Darf man dem König oder Richter Widerstand leisten?",
+      "kategorie": "recht",
+      "erwartet": [
+        "lr-iii-78"
+      ],
+      "ergebnis": [
+        "lr-iii-78"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-98",
+      "frage": "Was behält eine geschiedene Frau?",
+      "kategorie": "recht",
+      "erwartet": [
+        "lr-iii-74"
+      ],
+      "ergebnis": [
+        "lr-iii-74"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-99",
+      "frage": "Muss ein Wende auf Deutsch antworten?",
+      "kategorie": "verfahren",
+      "erwartet": [
+        "lr-iii-71"
+      ],
+      "ergebnis": [
+        "lr-iii-71"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-100",
+      "frage": "Verliert ein Mörder sein Erbe am Opfer?",
+      "kategorie": "verfahren",
+      "erwartet": [
+        "lr-iii-84"
+      ],
+      "ergebnis": [
+        "lr-iii-84"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cq-101",
+      "frage": "Darf der Richter dem Land neue Abgaben auferlegen?",
+      "kategorie": "recht",
+      "erwartet": [
+        "lr-iii-91"
+      ],
+      "ergebnis": [
+        "lr-iii-91"
       ],
       "status": "ok"
     }

@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-69",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 69,
   "zitierform": "Ldr. III 69",
@@ -17,21 +17,39 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:koenigsbann",
+      "begriff:urteilsschelte",
+      "begriff:waffen"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:schoeffe",
+      "rolle:richter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-12",
+      "art": "inhaltlich",
+      "grund": "Urteilfinden",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-69-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 69 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "87",
         "zeile": 11,
@@ -50,21 +68,56 @@
       "text_ocr": "Swar men dinghet bi coninghes banne, dar ne sal noch schepene noch richtere cappen an hebben, hot, hodelin, huuen noch hantschen, mantele solen se uppen schulderen hebben; sunder wapene solen se sin.",
       "text_original": {
         "text": "Swar men dinghet bi coninghes banne, dar ne sal noch schepene noch richtere cappen an hebben, hot, hodelin, huuen noch hantschen, mantele solen se uppen schulderen hebben; sunder wapene solen se sin.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sunder wapene",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 87",
+          "hinweis": "„sunder wapene solen se sin“ kursiv, fehlt Hs.; steht in allen anderen Hss. (Fn. 2)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wo man unter Königsbann dingt, sollen weder Schöffen noch Richter Kappen anhaben, noch Hut, Hütlein, Haube oder Handschuhe; Mäntel sollen sie über den Schultern tragen; ohne Waffen sollen sie sein.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-69-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wo man unter Königsbann dingt, sollen weder Schöffen noch Richter Kappen anhaben, noch Hut, Hütlein, Haube oder Handschuhe; Mäntel sollen sie über den Schultern tragen; ohne Waffen sollen sie sein.",
+          "adressat": "rolle:schoeffe",
+          "modalitaet": "muss",
+          "handlung": "wie der Richter unter Königsbann ohne Kopfbedeckung, Handschuhe und Waffen mit Mantel sitzen",
+          "objekt": null,
+          "objekt_rolle": "rolle:richter",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swar men dinghet bi coninghes banne, dar ne sal noch schepene noch richtere cappen an hebben, hot, hodelin, huuen noch hantschen, mantele solen se uppen schulderen hebben; sunder wapene solen se sin.",
+          "beleg": "lr-iii-69 § 1",
+          "begriffe": [
+            "begriff:koenigsbann",
+            "begriff:waffen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-69-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. III 69 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "87",
         "zeile": 15,
@@ -83,21 +136,46 @@
       "text_ocr": "Ordel solen se uinden uastende ouer iewelken man, he si dudesch eder wendesch, eder eghen eder vri. Dar ne sal niman ordel uinden ane se.",
       "text_original": {
         "text": "Ordel solen se uinden uastende ouer iewelken man, he si dudesch eder wendesch, eder eghen eder vri. Dar ne sal niman ordel uinden ane se.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Urteile sollen sie nüchtern finden über jeden Mann, sei er deutsch oder wendisch, unfrei oder frei. Niemand soll dort Urteile finden außer ihnen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-69-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Urteile sollen sie nüchtern finden über jeden Mann, sei er deutsch oder wendisch, unfrei oder frei. Niemand soll dort Urteile finden außer ihnen.",
+          "adressat": "rolle:schoeffe",
+          "modalitaet": "muss",
+          "handlung": "nüchtern über jedermann Urteil finden; niemand sonst findet es",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ordel solen se uinden uastende ouer iewelken man, he si dudesch eder wendesch, eder eghen eder vri. Dar ne sal niman ordel uinden ane se.",
+          "beleg": "lr-iii-69 § 2",
+          "begriffe": [
+            "begriff:koenigsbann",
+            "begriff:urteilsschelte"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-69-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. III 69 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "87",
         "zeile": 17,
@@ -115,15 +193,61 @@
       },
       "text_ocr": "Sittende solen se ordele uinden, Scelt er ordel en er not, he sal des bankes bidden en ordel to uindende. So sal ghene upstan, det ordel uant, unde desse sal sie setten an sine stat unde uinden, dat eme recht dunke, unde the is dar hes to rechte then sole, unde haldet eder latet to rechte, also hir uore gheredet is*",
       "text_original": {
-        "text": "Sittende solen se ordele uinden, Scelt er ordel en er not, he sal des bankes bidden en ordel to uindende. So sal ghene upstan, det ordel uant, unde desse sal sie setten an sine stat unde uinden, dat eme recht dunke, unde the is dar hes to rechte then sole, unde haldet eder latet to rechte, also hir uore gheredet is*",
-        "provenienz": "quelle"
+        "text": "Sittende solen se ordele uinden. Scelt er ordel en er not, he sal des bankes bidden en ordel to uindende. So sal ghene upstan, det ordel uant, unde desse sal sic setten an sine stat unde uinden, dat eme recht dunke, unde the is dar hes to rechte then sole, unde haldet eder latet to rechte, also hir uore gheredet is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uinden, Scelt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uinden. Scelt",
+          "beleg_druck": "Druckbild Lübben S. 87"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 87"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "is*",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "is.",
+          "beleg_druck": "Druckbild Lübben S. 87"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Sitzend sollen sie Urteile finden. Schilt einer ihr Urteil, so soll er um die Bank bitten, ein Urteil zu finden. Dann soll der aufstehen, der das Urteil fand, und dieser soll sich an seinen Platz setzen und finden, was ihm recht dünkt, und es dorthin ziehen, wohin er es von Rechts wegen ziehen soll, und behaupten oder lassen nach Recht, wie hier vorher gesagt ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-69-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Sitzend sollen sie Urteile finden. Schilt einer ihr Urteil, so soll er um die Bank bitten, ein Urteil zu finden.",
+          "adressat": "rolle:schoeffe",
+          "modalitaet": "muss",
+          "handlung": "sitzend Urteil finden; der Scheltende bittet um die Bank",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sittende solen se ordele uinden. Scelt er ordel en er not, he sal des bankes bidden en ordel to uindende.",
+          "beleg": "lr-iii-69 § 3",
+          "begriffe": [
+            "begriff:koenigsbann",
+            "begriff:urteilsschelte"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

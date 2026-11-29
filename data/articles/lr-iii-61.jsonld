@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-61",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 61,
   "zitierform": "Ldr. III 61",
@@ -17,21 +17,48 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:echtes-ding",
+      "begriff:gerichtspflicht",
+      "begriff:gebundene-tage"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:graf",
+      "rolle:schultheiss",
+      "rolle:schoeffe",
+      "rolle:fronbote",
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-59",
+      "art": "inhaltlich",
+      "grund": "Graf und Schultheiß",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-ii-10",
+      "art": "inhaltlich",
+      "grund": "Gebundene Tage",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-61-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 61 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "84",
         "zeile": 13,
@@ -49,15 +76,85 @@
       },
       "text_ocr": "Ouer achteyn weken sal de greue sin dinch utlegghen hüten ghehundenen daghen to echter dinebstat, dar de schüttete unde schepenc unde uronen bode si.",
       "text_original": {
-        "text": "Ouer achteyn weken sal de greue sin dinch utlegghen hüten ghehundenen daghen to echter dinebstat, dar de schüttete unde schepenc unde uronen bode si.",
-        "provenienz": "quelle"
+        "text": "Ouer achteyn weken sal de greue sin dinch utlegghen buten ghebundenen daghen to echter dinchstat, dar de schultete unde schepene unde uronen bode si.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hüten",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "buten",
+          "beleg_druck": "Druckbild Lübben S. 84"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghehundenen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghebundenen",
+          "beleg_druck": "Druckbild Lübben S. 84"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dinebstat,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dinchstat,",
+          "beleg_druck": "Druckbild Lübben S. 84"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "schüttete",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schultete",
+          "beleg_druck": "Druckbild Lübben S. 84"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "schepenc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schepene",
+          "beleg_druck": "Druckbild Lübben S. 84"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Alle achtzehn Wochen soll der Graf sein Ding außerhalb der gebundenen Tage an der echten Dingstätte ansetzen, wo Schultheiß, Schöffen und Fronbote sind.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-61-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Alle achtzehn Wochen soll der Graf sein Ding außerhalb der gebundenen Tage an der echten Dingstätte ansetzen, wo Schultheiß, Schöffen und Fronbote sind.",
+          "adressat": "rolle:graf",
+          "modalitaet": "muss",
+          "handlung": "alle achtzehn Wochen sein Ding an echter Dingstätte außerhalb gebundener Tage halten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ouer achteyn weken sal de greue sin dinch utlegghen buten ghebundenen daghen to echter dinchstat, dar de schultete unde schepene unde uronen bode si.",
+          "beleg": "lr-iii-61 § 1",
+          "begriffe": [
+            "begriff:echtes-ding",
+            "begriff:gebundene-tage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-61-s2",
@@ -83,21 +180,45 @@
       "text_ocr": "It ne mach niman schultete sin, he ne si uri gheboren uan den lande, dar dat richte leghet.",
       "text_original": {
         "text": "It ne mach niman schultete sin, he ne si uri gheboren uan den lande, dar dat richte leghet.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Niemand kann Schultheiß sein, der nicht frei geboren ist aus dem Land, in dem das Gericht liegt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-61-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Niemand kann Schultheiß sein, der nicht frei geboren ist aus dem Land, in dem das Gericht liegt.",
+          "adressat": "rolle:schultheiss",
+          "modalitaet": "muss",
+          "handlung": "frei und aus dem Land des Gerichts geboren sein",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "It ne mach niman schultete sin, he ne si uri gheboren uan den lande, dar dat richte leghet.",
+          "beleg": "lr-iii-61 § 2",
+          "begriffe": [
+            "begriff:gerichtspflicht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-61-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. III 61 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "84",
         "zeile": 17,
@@ -115,15 +236,44 @@
       },
       "text_ocr": "De bodel sal to minnest hehben ene halue houe eghenes.",
       "text_original": {
-        "text": "De bodel sal to minnest hehben ene halue houe eghenes.",
-        "provenienz": "quelle"
+        "text": "De bodel sal to minnest hebben ene halue houe eghenes.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hehben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hebben",
+          "beleg_druck": "Druckbild Lübben S. 84"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Büttel soll mindestens eine halbe Hufe Eigen haben.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-61-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Büttel soll mindestens eine halbe Hufe Eigen haben.",
+          "adressat": "rolle:fronbote",
+          "modalitaet": "muss",
+          "handlung": "als Büttel mindestens eine halbe Hufe Eigen haben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De bodel sal to minnest hebben ene halue houe eghenes.",
+          "beleg": "lr-iii-61 § 3",
+          "begriffe": [
+            "begriff:eigen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-61-s4",
@@ -148,15 +298,52 @@
       },
       "text_ocr": "Gherichtes solen alle Warden, de dincplichtich sin uan des de sunne upgha bet to mitdaghe, of de lichtere dar is.",
       "text_original": {
-        "text": "Gherichtes solen alle Warden, de dincplichtich sin uan des de sunne upgha bet to mitdaghe, of de lichtere dar is.",
-        "provenienz": "quelle"
+        "text": "Gherichtes solen alle warden, de dincplichtich sin uan des de sunne upgha bet to mitdaghe, of de richtere dar is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Warden,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "warden,",
+          "beleg_druck": "Druckbild Lübben S. 84"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lichtere",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "richtere",
+          "beleg_druck": "Druckbild Lübben S. 84"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Auf das Gericht sollen alle Dingpflichtigen warten von Sonnenaufgang bis Mittag, wenn der Richter dort ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-61-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Auf das Gericht sollen alle Dingpflichtigen warten von Sonnenaufgang bis Mittag, wenn der Richter dort ist.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "als Dingpflichtiger von Sonnenaufgang bis Mittag auf das Gericht warten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Gherichtes solen alle warden, de dincplichtich sin uan des de sunne upgha bet to mitdaghe, of de richtere dar is.",
+          "beleg": "lr-iii-61 § 4",
+          "begriffe": [
+            "begriff:gerichtspflicht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

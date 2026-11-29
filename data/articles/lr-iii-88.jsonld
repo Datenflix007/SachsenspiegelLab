@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-88",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 88,
   "zitierform": "Ldr. III 88",
@@ -17,21 +17,42 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:zeugenbeweis",
+      "begriff:eid",
+      "begriff:verfestung",
+      "begriff:handhafte-tat"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:richter",
+      "rolle:schoeffe",
+      "rolle:klaeger",
+      "rolle:verfesteter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-66",
+      "art": "inhaltlich",
+      "grund": "Überführung des Verfesteten",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-88-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 88 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "94",
         "zeile": 5,
@@ -49,22 +70,88 @@
       },
       "text_ocr": "Swat en man mit den richte tughen sal, des sal de lichtere l)i des coninghcs hulden sie uorpleghen, dar na de schepenen also alle andere dincpliclitcn bi eren ede.",
       "text_original": {
-        "text": "Swat en man mit den richte tughen sal, des sal de lichtere l)i des coninghcs hulden sie uorpleghen, dar na de schepenen also alle andere dincpliclitcn bi eren ede.",
-        "provenienz": "quelle"
+        "text": "Swat en man mit den richte tughen sal, des sal de richtere bi des coninghes hulden sic uorpleghen, dar na de schepenen also alle andere dincplichten bi eren ede.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lichtere",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "richtere",
+          "beleg_druck": "Druckbild Lübben S. 94"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "l)i",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bi",
+          "beleg_druck": "Druckbild Lübben S. 94"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "coninghcs",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "coninghes",
+          "beleg_druck": "Druckbild Lübben S. 94"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 94"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dincpliclitcn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dincplichten",
+          "beleg_druck": "Druckbild Lübben S. 94"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Was ein Mann mit dem Gericht bezeugen soll, dazu soll sich der Richter bei des Königs Huld verpflichten, danach die Schöffen und alle anderen Dingpflichtigen bei ihrem Eid.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-88-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Was ein Mann mit dem Gericht bezeugen soll, dazu soll sich der Richter bei des Königs Huld verpflichten, danach die Schöffen und alle anderen Dingpflichtigen bei ihrem Eid.",
+          "adressat": "rolle:richter",
+          "modalitaet": "muss",
+          "handlung": "Gerichtszeugnis bei des Königs Huld, Schöffen und Dingpflichtige bei ihrem Eid leisten",
+          "objekt": null,
+          "objekt_rolle": "rolle:schoeffe",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swat en man mit den richte tughen sal, des sal de richtere bi des coninghes hulden sic uorpleghen, dar na de schepenen also alle andere dincplichten bi eren ede.",
+          "beleg": "lr-iii-88 § 1",
+          "begriffe": [
+            "begriff:zeugenbeweis",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-88-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. III 88 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "94",
         "zeile": 8,
@@ -82,22 +169,112 @@
       },
       "text_ocr": "Swcn men auer enen uoruesten man ane hanthafte dat gheuanghen uor gherichte uord unde der sattingbe ouer ene hedet, unde he der uestinghe hesect, de uestinghe sal men tughen er der sattinghe mit den lichtere unde den dincpliclitcn. Suluen ne darf de clagbere nicht tueb sin, war he mit den richtere tughes vulcumpt.",
       "text_original": {
-        "text": "Swcn men auer enen uoruesten man ane hanthafte dat gheuanghen uor gherichte uord unde der sattingbe ouer ene hedet, unde he der uestinghe hesect, de uestinghe sal men tughen er der sattinghe mit den lichtere unde den dincpliclitcn. Suluen ne darf de clagbere nicht tueb sin, war he mit den richtere tughes vulcumpt.",
-        "provenienz": "quelle"
+        "text": "Swen men auer enen uoruesten man ane hanthafte dat gheuanghen uor gherichte uord unde der sattinghe ouer ene bedet, unde he der uestinghe besect, de uestinghe sal men tughen er der sattinghe mit den richtere unde den dincplichten. Suluen ne darf de claghere nicht tuch sin, war he mit den richtere tughes vulcumpt.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Swcn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Swen",
+          "beleg_druck": "Druckbild Lübben S. 94"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sattingbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sattinghe",
+          "beleg_druck": "Druckbild Lübben S. 94"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hedet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bedet,",
+          "beleg_druck": "Druckbild Lübben S. 94"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hesect,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "besect,",
+          "beleg_druck": "Druckbild Lübben S. 94"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lichtere",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "richtere",
+          "beleg_druck": "Druckbild Lübben S. 94"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dincpliclitcn.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dincplichten.",
+          "beleg_druck": "Druckbild Lübben S. 94"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "clagbere",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "claghere",
+          "beleg_druck": "Druckbild Lübben S. 94"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tueb",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tuch",
+          "beleg_druck": "Druckbild Lübben S. 94"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wenn man aber einen verfesteten Mann ohne handhafte Tat gefangen vor Gericht führt und die Verurteilung über ihn begehrt, und leugnet er die Verfestung, so soll man die Verfestung vor der Verurteilung mit dem Richter und den Dingpflichtigen bezeugen. Der Kläger selbst braucht nicht Zeuge zu sein, wenn er mit dem Richter das Zeugnis erbringt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-88-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wenn man aber einen verfesteten Mann ohne handhafte Tat gefangen vor Gericht führt und die Verurteilung über ihn begehrt, und leugnet er die Verfestung, so soll man die Verfestung vor der Verurteilung mit dem Richter und den Dingpflichtigen bezeugen.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "muss",
+          "handlung": "die geleugnete Verfestung mit Richter und Dingpflichtigen bezeugen",
+          "objekt": null,
+          "objekt_rolle": "rolle:verfesteter",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swen men auer enen uoruesten man ane hanthafte dat gheuanghen uor gherichte uord unde der sattinghe ouer ene bedet, unde he der uestinghe besect, de uestinghe sal men tughen er der sattinghe mit den richtere unde den dincplichten.",
+          "beleg": "lr-iii-88 § 2",
+          "begriffe": [
+            "begriff:verfestung",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-88-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. III 88 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "94",
         "zeile": 14,
@@ -115,15 +292,103 @@
       },
       "text_ocr": "Swcn auer de man besät wirt, so mot de clagbere aller erst up ene sweren, dat he der dat schuldicb si, darumme he uoruest si, dat eme <jod so helpe unde de bilghen. Dar na sal sweren sin tuch, dat sin ed reyne unde u^mene si.",
       "text_original": {
-        "text": "Swcn auer de man besät wirt, so mot de clagbere aller erst up ene sweren, dat he der dat schuldicb si, darumme he uoruest si, dat eme <jod so helpe unde de bilghen. Dar na sal sweren sin tuch, dat sin ed reyne unde u^mene si.",
-        "provenienz": "quelle"
+        "text": "Swen auer de man besat wirt, so mot de claghere aller erst up ene sweren, dat he der dat schuldich si, darumme he uoruest si, dat eme god so helpe unde de hilghen. Dar na sal sweren sin tuch, dat sin ed reyne unde unmene si.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Swcn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Swen",
+          "beleg_druck": "Druckbild Lübben S. 94"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "besät",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "besat",
+          "beleg_druck": "Druckbild Lübben S. 94"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "clagbere",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "claghere",
+          "beleg_druck": "Druckbild Lübben S. 94"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "schuldicb",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schuldich",
+          "beleg_druck": "Druckbild Lübben S. 94"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "<jod",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "god",
+          "beleg_druck": "Druckbild Lübben S. 94"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bilghen.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hilghen.",
+          "beleg_druck": "Druckbild Lübben S. 94"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "u^mene",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unmene",
+          "beleg_druck": "Druckbild Lübben S. 94"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eme",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 94",
+          "hinweis": "„eme god so“: „god“ und „ed“ kursiv, fehlen Hs. (Fn. 1); Fn. 3: Hs. umene"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wenn aber der Mann verurteilt wird, so muss der Kläger zuerst gegen ihn schwören, dass er der Tat schuldig sei, deretwegen er verfestet ist, so wahr ihm Gott helfe und die Heiligen. Danach soll sein Zeuge schwören, dass sein Eid rein und ohne Falsch sei.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-88-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wenn aber der Mann verurteilt wird, so muss der Kläger zuerst gegen ihn schwören, dass er der Tat schuldig sei, deretwegen er verfestet ist, so wahr ihm Gott helfe und die Heiligen. Danach soll sein Zeuge schwören, dass sein Eid rein und ohne Falsch sei.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "muss",
+          "handlung": "gegen den Verurteilten zuerst schwören, danach seine Zeugen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swen auer de man besat wirt, so mot de claghere aller erst up ene sweren, dat he der dat schuldich si, darumme he uoruest si, dat eme god so helpe unde de hilghen. Dar na sal sweren sin tuch, dat sin ed reyne unde unmene si.",
+          "beleg": "lr-iii-88 § 3",
+          "begriffe": [
+            "begriff:eid",
+            "begriff:verfestung",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-88-s4",
@@ -148,22 +413,56 @@
       },
       "text_ocr": "Dus sal oc de clagherc unde sin tuch sweren up enen uoruestman, de dor ungherichte in der hanthaften dat gheuanghen unde uor richte bracht wirt unde mit ordelen ghesat.",
       "text_original": {
-        "text": "Dus sal oc de clagherc unde sin tuch sweren up enen uoruestman, de dor ungherichte in der hanthaften dat gheuanghen unde uor richte bracht wirt unde mit ordelen ghesat.",
-        "provenienz": "quelle"
+        "text": "Dus sal oc de claghere unde sin tuch sweren up enen uoruestman, de dor ungherichte in der hanthaften dat gheuanghen unde uor richte bracht wirt unde mit ordelen ghesat.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "clagherc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "claghere",
+          "beleg_druck": "Druckbild Lübben S. 94"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "So sollen auch der Kläger und sein Zeuge gegen einen Friedbrecher schwören, der wegen eines Verbrechens bei handhafter Tat gefangen, vor Gericht gebracht und mit Urteilen verurteilt wird.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-88-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "So sollen auch der Kläger und sein Zeuge gegen einen Friedbrecher schwören, der wegen eines Verbrechens bei handhafter Tat gefangen, vor Gericht gebracht und mit Urteilen verurteilt wird.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "muss",
+          "handlung": "ebenso gegen den auf handhafter Tat Gefangenen schwören",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Dus sal oc de claghere unde sin tuch sweren up enen uoruestman, de dor ungherichte in der hanthaften dat gheuanghen unde uor richte bracht wirt unde mit ordelen ghesat.",
+          "beleg": "lr-iii-88 § 4",
+          "begriffe": [
+            "begriff:eid",
+            "begriff:handhafte-tat"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-88-s5",
       "typ": "Paragraph",
       "nr": 5,
       "zitierform": "Ldr. III 88 § 5",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "94",
         "zeile": 21,
@@ -181,15 +480,53 @@
       },
       "text_ocr": "Swelikes tughes auer de man uor gberichte eder keghen dat richte vulcomen sal, it si umme göd eder umme wedde, dat sal sin tuch uore seggen bi den ede unde he sal it na sweren.",
       "text_original": {
-        "text": "Swelikes tughes auer de man uor gberichte eder keghen dat richte vulcomen sal, it si umme göd eder umme wedde, dat sal sin tuch uore seggen bi den ede unde he sal it na sweren.",
-        "provenienz": "quelle"
+        "text": "Swelikes tughes auer de man uor gherichte eder keghen dat richte vulcomen sal, it si umme göd eder umme wedde, dat sal sin tuch uore seggen bi den ede unde he sal it na sweren.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gberichte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gherichte",
+          "beleg_druck": "Druckbild Lübben S. 94"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Welches Zeugnis ein Mann aber vor Gericht oder gegen das Gericht erbringen soll, sei es um Gut oder um Gewette, das soll sein Zeuge ihm beim Eid vorsprechen und er soll es nachschwören.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-88-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Welches Zeugnis ein Mann aber vor Gericht oder gegen das Gericht erbringen soll, sei es um Gut oder um Gewette, das soll sein Zeuge ihm beim Eid vorsprechen und er soll es nachschwören.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "Zeugnis vor Gericht: der Zeuge spricht beim Eid vor, sie schwört nach",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swelikes tughes auer de man uor gherichte eder keghen dat richte vulcomen sal, it si umme göd eder umme wedde, dat sal sin tuch uore seggen bi den ede unde he sal it na sweren.",
+          "beleg": "lr-iii-88 § 5",
+          "begriffe": [
+            "begriff:zeugenbeweis",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

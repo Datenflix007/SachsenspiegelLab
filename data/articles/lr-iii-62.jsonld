@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-62",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 62,
   "zitierform": "Ldr. III 62",
@@ -17,21 +17,46 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:reichsgliederung",
+      "begriff:hoftag",
+      "begriff:gerichtsleihe"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:koenig",
+      "rolle:sachse",
+      "rolle:geistliche"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-64",
+      "art": "inhaltlich",
+      "grund": "Hoftag",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-iii-53",
+      "art": "inhaltlich",
+      "grund": "Stammesherzogtümer",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-62-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 62 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "84",
         "zeile": 20,
@@ -49,22 +74,73 @@
       },
       "text_ocr": "Vif stede, de palenze betet, ligghet to sassen in den lande, dar de coningh echte houe hehben sal. De erste is gruna; de andere uerle, de is to goslere gheleghet; walhusen is de derde; alstede de uerde; merseborch de uifte.",
       "text_original": {
-        "text": "Vif stede, de palenze betet, ligghet to sassen in den lande, dar de coningh echte houe hehben sal. De erste is gruna; de andere uerle, de is to goslere gheleghet; walhusen is de derde; alstede de uerde; merseborch de uifte.",
-        "provenienz": "quelle"
+        "text": "Vif stede, de palenze hetet, ligghet to sassen in den lande, dar de coningh echte houe hebben sal. De erste is gruna; de andere uerle, de is to goslere gheleghet; walhusen is de derde; alstede de uerde; merseborch de uifte.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "betet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hetet,",
+          "beleg_druck": "Druckbild Lübben S. 84"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hehben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hebben",
+          "beleg_druck": "Druckbild Lübben S. 84"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "De erste is",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 84",
+          "hinweis": "Fn. 3: Hs. der"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Fünf Orte, die man Pfalzen nennt, liegen im Land Sachsen, wo der König echte Hoftage halten soll. Der erste ist Grone; der zweite Werla, das nach Goslar verlegt ist; Wallhausen ist der dritte; Allstedt der vierte; Merseburg der fünfte.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-62-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Fünf Orte, die man Pfalzen nennt, liegen im Land Sachsen, wo der König echte Hoftage halten soll. Der erste ist Grone; der zweite Werla, das nach Goslar verlegt ist; Wallhausen ist der dritte; Allstedt der vierte; Merseburg der fünfte.",
+          "adressat": "rolle:koenig",
+          "modalitaet": "muss",
+          "handlung": "echte Hoftage in den fünf sächsischen Pfalzen halten: Grone, Werla (Goslar), Wallhausen, Allstedt, Merseburg",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vif stede, de palenze hetet, ligghet to sassen in den lande, dar de coningh echte houe hebben sal. De erste is gruna; de andere uerle, de is to goslere gheleghet; walhusen is de derde; alstede de uerde; merseborch de uifte.",
+          "beleg": "lr-iii-62 § 1",
+          "begriffe": [
+            "begriff:reichsgliederung",
+            "begriff:hoftag"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-62-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. III 62 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "84",
         "zeile": 24,
@@ -82,22 +158,81 @@
       },
       "text_ocr": "Seuen uanenlen sint oc in den lande to sassen, dat hertochdom to sassen, de palenze, de marke uan hrandenhorch, de lantgrafschap to doringhen, de marke to misne, de marke to lusüz, de grafscap to asscherchsleue.",
       "text_original": {
-        "text": "Seuen uanenlen sint oc in den lande to sassen, dat hertochdom to sassen, de palenze, de marke uan hrandenhorch, de lantgrafschap to doringhen, de marke to misne, de marke to lusüz, de grafscap to asscherchsleue.",
-        "provenienz": "quelle"
+        "text": "Seuen uanenlen sint oc in den lande to sassen, dat hertochdom to sassen, de palenze, de marke uan brandenborch, de lantgrafschap to doringhen, de marke to misne, de marke to lusitz, de grafscap to asscherchsleue.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hrandenhorch,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "brandenborch,",
+          "beleg_druck": "Druckbild Lübben S. 84"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lusüz,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lusitz,",
+          "beleg_druck": "Druckbild Lübben S. 84"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "marke",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 84",
+          "hinweis": "„de marke to lusitz“: kursiv, fehlt Hs. (Fn. 4)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Sieben Fahnenlehen gibt es auch im Land Sachsen: das Herzogtum Sachsen, die Pfalz, die Mark Brandenburg, die Landgrafschaft Thüringen, die Mark Meißen, die Mark Lausitz und die Grafschaft Aschersleben.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-62-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Sieben Fahnenlehen gibt es auch im Land Sachsen: das Herzogtum Sachsen, die Pfalz, die Mark Brandenburg, die Landgrafschaft Thüringen, die Mark Meißen, die Mark Lausitz und die Grafschaft Aschersleben.",
+          "adressat": "rolle:sachse",
+          "modalitaet": "ist",
+          "handlung": "Sachsen hat sieben Fahnenlehen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Seuen uanenlen sint oc in den lande to sassen, dat hertochdom to sassen, de palenze, de marke uan brandenborch, de lantgrafschap to doringhen, de marke to misne, de marke to lusitz, de grafscap to asscherchsleue.",
+          "beleg": "lr-iii-62 § 2",
+          "begriffe": [
+            "begriff:reichsgliederung",
+            "begriff:gerichtsleihe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-62-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. III 62 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "84",
         "zeile": 28,
@@ -114,15 +249,117 @@
       },
       "text_ocr": "Oc sin twe ercehiscopedom to sassen in den lande unde uifteyn andere. Den uan megdehorch is underdan de hiscop uan nuwenborch unde de uan mersborch unde de uan misne unde de uan brandenboren unde de uan hauelcnherch. De biscop uan megenzen heuet ucr underdanen to sassen: den biscop uan haluerstad, den uan hildcnshem, den uan uerden, den uan palborne. De bischop uan osenbrughe, de uan minden unde de uan monsterc sin underdan den uan colne. Den ercenbiscope uan bremen is underdan de uan lubeke, de uan zwerin unde de uan raceborcb.",
       "text_original": {
-        "text": "Oc sin twe ercehiscopedom to sassen in den lande unde uifteyn andere. Den uan megdehorch is underdan de hiscop uan nuwenborch unde de uan mersborch unde de uan misne unde de uan brandenboren unde de uan hauelcnherch. De biscop uan megenzen heuet ucr underdanen to sassen: den biscop uan haluerstad, den uan hildcnshem, den uan uerden, den uan palborne. De bischop uan osenbrughe, de uan minden unde de uan monsterc sin underdan den uan colne. Den ercenbiscope uan bremen is underdan de uan lubeke, de uan zwerin unde de uan raceborcb.",
-        "provenienz": "quelle"
+        "text": "Oc sin twe ercebiscopedom to sassen in den lande unde uifteyn andere. Den uan megdeborch is underdan de biscop uan nuwenborch unde de uan mersborch unde de uan misne unde de uan brandenborch unde de uan hauelenberch. De biscop uan megenzen heuet uer underdanen to sassen: den biscop uan haluerstad, den uan hildenshem, den uan uerden, den uan palborne. De bischop uan osenbrughe, de uan minden unde de uan monstere sin underdan den uan colne. Den ercenbiscope uan bremen is underdan de uan lubeke, de uan zwerin unde de uan raceborch.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ercehiscopedom",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ercebiscopedom",
+          "beleg_druck": "Druckbild Lübben S. 84–85"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "megdehorch",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "megdeborch",
+          "beleg_druck": "Druckbild Lübben S. 84–85"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hiscop uan",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "biscop uan",
+          "beleg_druck": "Druckbild Lübben S. 84–85"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "brandenboren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "brandenborch",
+          "beleg_druck": "Druckbild Lübben S. 84–85"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hauelcnherch.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hauelenberch.",
+          "beleg_druck": "Druckbild Lübben S. 84–85"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ucr",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uer",
+          "beleg_druck": "Druckbild Lübben S. 84–85"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hildcnshem,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hildenshem,",
+          "beleg_druck": "Druckbild Lübben S. 84–85"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "monsterc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "monstere",
+          "beleg_druck": "Druckbild Lübben S. 84–85"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "raceborcb.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "raceborch.",
+          "beleg_druck": "Druckbild Lübben S. 84–85"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "den biscop uan",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 84–85",
+          "hinweis": "„n“ kursiv; Fn. 5: Hs. de"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Auch gibt es im Land Sachsen zwei Erzbistümer und fünfzehn andere. Dem von Magdeburg sind die Bischöfe von Naumburg, Merseburg, Meißen, Brandenburg und Havelberg unterstellt. Der Bischof von Mainz hat in Sachsen vier Untergebene: den Bischof von Halberstadt, den von Hildesheim, den von Verden und den von Paderborn. Die Bischöfe von Osnabrück, Minden und Münster sind dem von Köln unterstellt. Dem Erzbischof von Bremen sind die von Lübeck, Schwerin und Ratzeburg unterstellt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-62-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Auch gibt es im Land Sachsen zwei Erzbistümer und fünfzehn andere. Dem von Magdeburg sind die Bischöfe von Naumburg, Merseburg, Meißen, Brandenburg und Havelberg unterstellt. Der Bischof von Mainz hat in Sachsen vier Untergebene: den Bischof von Halberstadt, den von Hildesheim, den von Verden und den von Paderborn. Die Bischöfe von Osnabrück, Minden und Münster sind dem von Köln unterstellt. Dem Erzbischof von Bremen sind die von Lübeck, Schwerin und Ratzeburg unterstellt.",
+          "adressat": "rolle:sachse",
+          "modalitaet": "ist",
+          "handlung": "Sachsen hat zwei Erzbistümer und fünfzehn Bistümer",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Oc sin twe ercebiscopedom to sassen in den lande unde uifteyn andere. Den uan megdeborch is underdan de biscop uan nuwenborch unde de uan mersborch unde de uan misne unde de uan brandenborch unde de uan hauelenberch. De biscop uan megenzen heuet uer underdanen to sassen: den biscop uan haluerstad, den uan hildenshem, den uan uerden, den uan palborne. De bischop uan osenbrughe, de uan minden unde de uan monstere sin underdan den uan colne. Den ercenbiscope uan bremen is underdan de uan lubeke, de uan zwerin unde de uan raceborch.",
+          "beleg": "lr-iii-62 § 3",
+          "begriffe": [
+            "begriff:reichsgliederung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-74",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 74,
   "zitierform": "Ldr. III 74",
@@ -17,21 +17,48 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:scheidung",
+      "begriff:leibzucht",
+      "begriff:gerade",
+      "begriff:musteil",
+      "begriff:morgengabe",
+      "begriff:gebaeude"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:ehefrau",
+      "rolle:ehemann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-27",
+      "art": "inhaltlich",
+      "grund": "Ungültige Ehe",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-21",
+      "art": "inhaltlich",
+      "grund": "Leibzucht",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-74-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 74 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "V",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "88",
         "zeile": 30,
@@ -49,16 +76,90 @@
       },
       "text_ocr": "Wirt en wif uan eren manne Scheden mit rechte, se behalt doch ere liftucht, de he er gaf au sinen egbene, unde ir ghebowe, dat dar uppe stad. Dat ne mot se auer nicht upbreken noch daunen uoren; anders ne blift ir niu gbebov noch nicht der morghenELL 89 gaue. Ir rade behalt se unde ir musdele, Men sal ir oc weder laten unde gheuen, wat se to eren manne brachte, eder also uele eres mannes gödes als ir ghelouet wart, do se to semende quemen.",
       "text_original": {
-        "text": "Wirt en wif uan eren manne Scheden mit rechte, se behalt doch ere liftucht, de he er gaf au sinen egbene, unde ir ghebowe, dat dar uppe stad. Dat ne mot se auer nicht upbreken noch daunen uoren; anders ne blift ir niu gbebov noch nicht der morghenELL 89 gaue. Ir rade behalt se unde ir musdele, Men sal ir oc weder laten unde gheuen, wat se to eren manne brachte, eder also uele eres mannes gödes als ir ghelouet wart, do se to semende quemen.",
-        "provenienz": "quelle"
+        "text": "Wirt en wif uan eren manne scheden mit rechte, se behalt doch ere liftucht, de he er gaf an sinen eghene, unde ir ghebowe, dat dar uppe stad. Dat ne mot se auer nicht upbreken noch dannen uoren; anders ne blift ir nin ghebov noch nicht der morghengaue. Ir rade behalt se unde ir musdele. Men sal ir oc weder laten unde gheuen, wat se to eren manne brachte, eder also uele eres mannes gödes als ir ghelouet wart, do se to semende quemen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "morghenELL 89 gaue",
-          "lesung": "morghengaue",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
+          "ocr": "Scheden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "scheden",
+          "beleg_druck": "Druckbild Lübben S. 88–89"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "au sinen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "an sinen",
+          "beleg_druck": "Druckbild Lübben S. 88–89"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "egbene,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eghene,",
+          "beleg_druck": "Druckbild Lübben S. 88–89"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "daunen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dannen",
+          "beleg_druck": "Druckbild Lübben S. 88–89"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "niu",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nin",
+          "beleg_druck": "Druckbild Lübben S. 88–89"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbebov",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghebov",
+          "beleg_druck": "Druckbild Lübben S. 88–89"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "morghenELL 89 gaue.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "morghengaue.",
+          "beleg_druck": "Druckbild Lübben S. 88–89"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "musdele,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "musdele.",
+          "beleg_druck": "Druckbild Lübben S. 88–89"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Wirt en wif",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 88–89",
+          "hinweis": "Fn. 4: Hs.: wirt en wif mit uan eren manne scheden rechte."
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
           "provenienz": "ki-entwurf"
         }
       ],
@@ -66,7 +167,67 @@
         "text": "Wird eine Frau von ihrem Mann mit Recht geschieden, so behält sie doch ihre Leibzucht, die er ihr an seinem Eigen gab, und ihr Gebäude, das darauf steht. Das darf sie aber nicht abbrechen oder wegführen; sonst bleibt ihr weder Gebäude noch Morgengabe. Ihre Gerade behält sie und ihr Musteil. Man soll ihr auch zurücklassen und geben, was sie ihrem Mann zubrachte, oder so viel vom Gut ihres Mannes, wie ihr versprochen wurde, als sie zusammenkamen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-74-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wird eine Frau von ihrem Mann mit Recht geschieden, so behält sie doch ihre Leibzucht, die er ihr an seinem Eigen gab, und ihr Gebäude, das darauf steht.",
+          "adressat": "rolle:ehefrau",
+          "modalitaet": "darf",
+          "handlung": "nach der Scheidung Leibzucht und Gebäude am Eigen, Gerade und Musteil behalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wirt en wif uan eren manne scheden mit rechte, se behalt doch ere liftucht, de he er gaf an sinen eghene, unde ir ghebowe, dat dar uppe stad.",
+          "beleg": "lr-iii-74 § 1",
+          "begriffe": [
+            "begriff:scheidung",
+            "begriff:leibzucht",
+            "begriff:gebaeude"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-74-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Das darf sie aber nicht abbrechen oder wegführen; sonst bleibt ihr weder Gebäude noch Morgengabe.",
+          "adressat": "rolle:ehefrau",
+          "modalitaet": "darf_nicht",
+          "handlung": "das Gebäude abbrechen; Morgengabe behält sie nicht",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Dat ne mot se auer nicht upbreken noch dannen uoren; anders ne blift ir nin ghebov noch nicht der morghengaue.",
+          "beleg": "lr-iii-74 § 1",
+          "begriffe": [
+            "begriff:scheidung",
+            "begriff:gebaeude",
+            "begriff:morgengabe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-74-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Man soll ihr auch zurücklassen und geben, was sie ihrem Mann zubrachte, oder so viel vom Gut ihres Mannes, wie ihr versprochen wurde, als sie zusammenkamen.",
+          "adressat": "rolle:ehefrau",
+          "modalitaet": "darf",
+          "handlung": "Eingebrachtes oder das Versprochene zurückfordern",
+          "objekt": null,
+          "objekt_rolle": "rolle:ehemann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Men sal ir oc weder laten unde gheuen, wat se to eren manne brachte, eder also uele eres mannes gödes als ir ghelouet wart, do se to semende quemen.",
+          "beleg": "lr-iii-74 § 1",
+          "begriffe": [
+            "begriff:scheidung",
+            "begriff:ausstattung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

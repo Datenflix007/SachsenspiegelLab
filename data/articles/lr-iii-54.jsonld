@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-54",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 54,
   "zitierform": "Ldr. III 54",
@@ -17,14 +17,40 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:koenigswahl",
+      "begriff:gerichtsleihe",
+      "begriff:eid",
+      "begriff:zeugenbeweis",
+      "begriff:kirchenbann",
+      "begriff:reich"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:koenig",
+      "rolle:papst",
+      "rolle:fuerst",
+      "rolle:schoeffenbarfreier",
+      "rolle:franke"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-52",
+      "art": "inhaltlich",
+      "grund": "Königswahl",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-iii-57",
+      "art": "inhaltlich",
+      "grund": "Wähler",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-54-s1",
@@ -47,22 +73,57 @@
       },
       "text_ocr": "Len ane richte ne mot nin man hebben, he ne si schepenbare vri, unde dat he den coninghe hulde do na uries mannes rechte, unde bi den hulden sie uorpleghe, swenne men tughes an eme tut.",
       "text_original": {
-        "text": "Len ane richte ne mot nin man hebben, he ne si schepenbare vri, unde dat he den coninghe hulde do na uries mannes rechte, unde bi den hulden sie uorpleghe, swenne men tughes an eme tut.",
-        "provenienz": "quelle"
+        "text": "Len ane richte ne mot nin man hebben, he ne si schepenbare vri, unde dat he den coninghe hulde do na uries mannes rechte, unde bi den hulden sic uorpleghe, swenne men tughes an eme tut.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 81"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Lehen mit Gericht darf niemand haben, der nicht schöffenbar frei ist und dem König nach freien Mannes Recht huldigt und sich bei dieser Huld verpflichtet, wenn man sich auf sein Zeugnis beruft.",
-        "provenienz": "ki-entwurf"
+        "provenienz": "ki-entwurf",
+        "hinweis": "Im Druck „Len ane richte“ (wörtlich „Lehen an/ohne Gericht“); als „Lehen am Gericht“ (Gerichtslehen) verstanden."
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-54-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Lehen mit Gericht darf niemand haben, der nicht schöffenbar frei ist und dem König nach freien Mannes Recht huldigt und sich bei dieser Huld verpflichtet, wenn man sich auf sein Zeugnis beruft.",
+          "adressat": "rolle:schoeffenbarfreier",
+          "modalitaet": "darf",
+          "handlung": "allein Lehen mit Gericht haben, wenn er dem König huldigt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Len ane richte ne mot nin man hebben, he ne si schepenbare vri, unde dat he den coninghe hulde do na uries mannes rechte, unde bi den hulden sic uorpleghe, swenne men tughes an eme tut.",
+          "beleg": "lr-iii-54 § 1",
+          "begriffe": [
+            "begriff:gerichtsleihe",
+            "begriff:lehen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-54-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. III 54 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "IX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "82",
         "zeile": 1,
@@ -80,22 +141,124 @@
       },
       "text_ocr": "Alse men den coningh kuset, so sal he den rike luildc don unde sweren, dat he recht sterke unde umweht Jcrenke, unde dat rike uorsta an sinen rechte, alse he cunne unde moghe; seder ne sal he nimber ninen ed don, it ne si, dat enc de paues schuldcghe, dat he an den rechten tonen twiuele. Dar na sal he tuch sin aller dinghe, de men in eme tut, bi des rikes hulden; unde sin lofte sal he don uor den ed, dar men urede sweret.",
       "text_original": {
-        "text": "Alse men den coningh kuset, so sal he den rike luildc don unde sweren, dat he recht sterke unde umweht Jcrenke, unde dat rike uorsta an sinen rechte, alse he cunne unde moghe; seder ne sal he nimber ninen ed don, it ne si, dat enc de paues schuldcghe, dat he an den rechten tonen twiuele. Dar na sal he tuch sin aller dinghe, de men in eme tut, bi des rikes hulden; unde sin lofte sal he don uor den ed, dar men urede sweret.",
-        "provenienz": "quelle"
+        "text": "Alse men den coningh kuset, so sal he den rike hulde don unde sweren, dat he recht sterke unde unrecht krenke, unde dat rike uorsta an sinen rechte, alse he cunne unde moghe; seder ne sal he nimber ninen ed don, it ne si, dat ene de paues schuldeghe, dat he an den rechten louen twiuele. Dar na sal he tuch sin aller dinghe, de men in eme tut, bi des rikes hulden; unde sin lofte sal he don uor den ed, dar men urede sweret.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "luildc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hulde",
+          "beleg_druck": "Druckbild Lübben S. 82"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "umweht",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unrecht",
+          "beleg_druck": "Druckbild Lübben S. 82"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Jcrenke,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "krenke,",
+          "beleg_druck": "Druckbild Lübben S. 82"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "enc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ene",
+          "beleg_druck": "Druckbild Lübben S. 82"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "schuldcghe,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schuldeghe,",
+          "beleg_druck": "Druckbild Lübben S. 82"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tonen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "louen",
+          "beleg_druck": "Druckbild Lübben S. 82"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Alse",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 82",
+          "hinweis": "„unrecht krenke“: „unde unrecht krenke“ kursiv, fehlt Hs. (Fn. 1)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wenn man den König wählt, soll er dem Reich huldigen und schwören, dass er das Recht stärke und das Unrecht kränke und das Reich in seinem Recht vertrete, so gut er kann und vermag; danach soll er nie mehr einen Eid leisten, es sei denn, der Papst beschuldigt ihn, dass er am rechten Glauben zweifle. Danach soll er Zeuge aller Dinge sein, auf die man sich bei ihm beruft, bei des Reiches Huld; und sein Gelöbnis soll statt des Eides gelten, wo man Frieden schwört.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-54-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wird der König gewählt, soll er dem Reich huldigen und schwören, das Recht zu stärken, das Unrecht zu kränken und das Reich in seinem Recht zu vertreten.",
+          "adressat": "rolle:koenig",
+          "modalitaet": "muss",
+          "handlung": "bei der Wahl dem Reich huldigen und schwören, Recht zu stärken und Unrecht zu kränken",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Alse men den coningh kuset, so sal he den rike hulde don unde sweren, dat he recht sterke unde unrecht krenke, unde dat rike uorsta an sinen rechte, alse he cunne unde moghe;",
+          "beleg": "lr-iii-54 § 2",
+          "begriffe": [
+            "begriff:koenigswahl",
+            "begriff:eid",
+            "begriff:reich"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-54-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Danach soll der König keinen Eid mehr leisten, es sei denn, der Papst beschuldigt ihn, am rechten Glauben zu zweifeln.",
+          "adressat": "rolle:koenig",
+          "modalitaet": "darf_nicht",
+          "handlung": "zu weiteren Eiden gezwungen werden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn ihn der Papst des Zweifels am Glauben beschuldigt",
+          "wortlaut": "seder ne sal he nimber ninen ed don, it ne si, dat ene de paues schuldeghe, dat he an den rechten louen twiuele.",
+          "beleg": "lr-iii-54 § 2",
+          "begriffe": [
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-54-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. III 54 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "X",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "82",
         "zeile": 8,
@@ -113,15 +276,65 @@
       },
       "text_ocr": "Larnen man unde meselsuchteghen unde de in des paueses banne is mit rechte, den ne mot men to coninghe nicht kesen. De coninc sal sin uri unde echt gheboren, so dat he sin recht oc hebbe behalden.",
       "text_original": {
-        "text": "Larnen man unde meselsuchteghen unde de in des paueses banne is mit rechte, den ne mot men to coninghe nicht kesen. De coninc sal sin uri unde echt gheboren, so dat he sin recht oc hebbe behalden.",
-        "provenienz": "quelle"
+        "text": "Lamen man unde meselsuchteghen unde de in des paueses banne is mit rechte, den ne mot men to coninghe nicht kesen. De coninc sal sin uri unde echt gheboren, so dat he sin recht oc hebbe behalden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Larnen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Lamen",
+          "beleg_druck": "Druckbild Lübben S. 82"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Einen Lahmen, einen Aussätzigen und einen, der mit Recht im Bann des Papstes ist, darf man nicht zum König wählen. Der König soll frei und ehelich geboren sein, so dass er auch sein Recht behalten hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-54-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Einen Lahmen, einen Aussätzigen und einen, der mit Recht im Bann des Papstes ist, darf man nicht zum König wählen.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "als Lahmer, Aussätziger oder Gebannter zum König gewählt werden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Lamen man unde meselsuchteghen unde de in des paueses banne is mit rechte, den ne mot men to coninghe nicht kesen.",
+          "beleg": "lr-iii-54 § 3",
+          "begriffe": [
+            "begriff:koenigswahl",
+            "begriff:kirchenbann",
+            "begriff:gebrechen"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-54-s3-r2",
+          "typ": "Rechtssatz",
+          "satz": "Der König soll frei und ehelich geboren sein, so dass er auch sein Recht behalten hat.",
+          "adressat": "rolle:koenig",
+          "modalitaet": "muss",
+          "handlung": "frei, ehelich geboren und im Besitz seines Rechts sein",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De coninc sal sin uri unde echt gheboren, so dat he sin recht oc hebbe behalden.",
+          "beleg": "lr-iii-54 § 3",
+          "begriffe": [
+            "begriff:koenigswahl",
+            "begriff:ehelichkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-54-s4",
@@ -147,14 +360,35 @@
       "text_ocr": "De coninch sal hebben urankes recht, wanne he ghecoren is, uan weleker bort he si, wante alse de uranke sinen lif nicht uorwerken ne mach, he ne werde in der hanthaften dat gheuanghen, eder eme ne si sin urankesghe recht uordelt, also ne mach den coninghe ninman in sin lif spreken, eme ne si dat rike uore mit ordelen uordelt.",
       "text_original": {
         "text": "De coninch sal hebben urankes recht, wanne he ghecoren is, uan weleker bort he si, wante alse de uranke sinen lif nicht uorwerken ne mach, he ne werde in der hanthaften dat gheuanghen, eder eme ne si sin urankesghe recht uordelt, also ne mach den coninghe ninman in sin lif spreken, eme ne si dat rike uore mit ordelen uordelt.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Der König soll Frankenrecht haben, sobald er gewählt ist, von welcher Geburt er auch sei; denn so wie der Franke sein Leben nicht verwirken kann, außer wenn er bei handhafter Tat gefangen wird oder ihm sein fränkisches Recht abgesprochen wird, so kann auch niemand den König an sein Leben ansprechen, bevor ihm nicht das Reich mit Urteilen abgesprochen ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-54-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der König soll Frankenrecht haben, sobald er gewählt ist, von welcher Geburt er auch sei; denn so wie der Franke sein Leben nicht verwirken kann, außer wenn er bei handhafter Tat gefangen wird oder ihm sein fränkisches Recht abgesprochen wird, so kann auch niemand den König an sein Leben ansprechen, bevor ihm nicht das Reich mit Urteilen abgesprochen ist.",
+          "adressat": "rolle:koenig",
+          "modalitaet": "ist",
+          "handlung": "nach der Wahl im Recht der Franken",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De coninch sal hebben urankes recht, wanne he ghecoren is, uan weleker bort he si, wante alse de uranke sinen lif nicht uorwerken ne mach, he ne werde in der hanthaften dat gheuanghen, eder eme ne si sin urankesghe recht uordelt, also ne mach den coninghe ninman in sin lif spreken, eme ne si dat rike uore mit ordelen uordelt.",
+          "beleg": "lr-iii-54 § 4",
+          "begriffe": [
+            "begriff:koenigswahl",
+            "begriff:strafe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

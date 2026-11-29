@@ -1,12 +1,12 @@
 # Competency Questions – Ergebnis
 
-89 von 89 CQs liefern genau die erwarteten Artikel (SPARQL auf build/graph.ttl, Oxigraph).
+99 von 99 CQs liefern genau die erwarteten Artikel (SPARQL auf build/graph.ttl, Oxigraph).
 
 | ID | Frage | erwartet | Ergebnis | Status |
 |---|---|---|---|---|
 | cq-01 | Wer ist Vormund einer Witwe? | Ldr. I 23, Ldr. I 45 | Ldr. I 23, Ldr. I 45 | ok |
 | cq-02 | Wer ist Vormund einer Ehefrau? | Ldr. I 42, Ldr. I 45, Ldr. III 45 | Ldr. I 42, Ldr. I 45, Ldr. III 45 | ok |
-| cq-03 | Was darf eine Ehefrau ohne Zustimmung ihres Mannes nicht tun? | Ldr. I 31, Ldr. I 45, Ldr. III 38 | Ldr. I 31, Ldr. I 45, Ldr. III 38 | ok |
+| cq-03 | Was darf eine Ehefrau ohne Zustimmung ihres Mannes nicht tun? | Ldr. I 31, Ldr. I 45, Ldr. III 38, Ldr. III 74 | Ldr. I 31, Ldr. I 45, Ldr. III 38, Ldr. III 74 | ok |
 | cq-04 | Darf eine unverheiratete Frau ihr Eigen ohne Erlaubnis ihres Vormunds verkaufen? | Ldr. I 45 | Ldr. I 45 | ok |
 | cq-05 | Wann braucht eine unverheiratete Frau doch die Erlaubnis ihres Vormunds, um ihr Eigen zu verkaufen? | Ldr. I 45 | Ldr. I 45 | ok |
 | cq-06 | Was kann eine Jungfrau oder Witwe tun, wenn ihr Vormund sie aus ihrem Gut verdrängt? | Ldr. I 41 | Ldr. I 41 | ok |
@@ -29,7 +29,7 @@
 | cq-23 | Wer hat den ersten Heerschild? | Ldr. I 3 | Ldr. I 3 | ok |
 | cq-24 | Wem hat Gott das weltliche Schwert gegeben? | Ldr. I 1, Ldr. III 44 | Ldr. I 1, Ldr. III 44 | ok |
 | cq-25 | Wer erbt zuerst, wenn mehrere Verwandte vorhanden sind? | Ldr. I 3 | Ldr. I 3 | ok |
-| cq-26 | Welche Regeln gelten für Frauen (einschließlich Ehefrauen, Witwen und Jungfrauen)? | Ldr. I 11, Ldr. I 17, Ldr. I 20, Ldr. I 21, Ldr. I 22, Ldr. I 24, Ldr. I 25, Ldr. I 27, Ldr. I 31, Ldr. I 32, Ldr. I 33, Ldr. I 41, Ldr. I 45, Ldr. I 46, Ldr. I 47, Ldr. I 5, Ldr. I 51, Ldr. I 52, Ldr. II 21, Ldr. II 23, Ldr. II 63, Ldr. II 64, Ldr. III 3, Ldr. III 38, Ldr. III 45 | Ldr. I 11, Ldr. I 17, Ldr. I 20, Ldr. I 21, Ldr. I 22, Ldr. I 24, Ldr. I 25, Ldr. I 27, Ldr. I 31, Ldr. I 32, Ldr. I 33, Ldr. I 41, Ldr. I 45, Ldr. I 46, Ldr. I 47, Ldr. I 5, Ldr. I 51, Ldr. I 52, Ldr. II 21, Ldr. II 23, Ldr. II 63, Ldr. II 64, Ldr. III 3, Ldr. III 38, Ldr. III 45 | ok |
+| cq-26 | Welche Regeln gelten für Frauen (einschließlich Ehefrauen, Witwen und Jungfrauen)? | Ldr. I 11, Ldr. I 17, Ldr. I 20, Ldr. I 21, Ldr. I 22, Ldr. I 24, Ldr. I 25, Ldr. I 27, Ldr. I 31, Ldr. I 32, Ldr. I 33, Ldr. I 41, Ldr. I 45, Ldr. I 46, Ldr. I 47, Ldr. I 5, Ldr. I 51, Ldr. I 52, Ldr. II 21, Ldr. II 23, Ldr. II 63, Ldr. II 64, Ldr. III 3, Ldr. III 38, Ldr. III 45, Ldr. III 74, Ldr. III 75, Ldr. III 76 | Ldr. I 11, Ldr. I 17, Ldr. I 20, Ldr. I 21, Ldr. I 22, Ldr. I 24, Ldr. I 25, Ldr. I 27, Ldr. I 31, Ldr. I 32, Ldr. I 33, Ldr. I 41, Ldr. I 45, Ldr. I 46, Ldr. I 47, Ldr. I 5, Ldr. I 51, Ldr. I 52, Ldr. II 21, Ldr. II 23, Ldr. II 63, Ldr. II 64, Ldr. III 3, Ldr. III 38, Ldr. III 45, Ldr. III 74, Ldr. III 75, Ldr. III 76 | ok |
 | cq-27 | Welche Artikel verweisen auf Ldr. I 45? | Ldr. I 23, Ldr. I 31, Ldr. I 41, Ldr. I 42 | Ldr. I 23, Ldr. I 31, Ldr. I 41, Ldr. I 42 | ok |
 | cq-28 | Darf eine Witwe wieder heiraten? | – | – | ok |
 | cq-29 | Welche Strafe steht auf Diebstahl? | – | – | nur Suche |
@@ -43,8 +43,8 @@
 | cq-37 | Was muss ein Vater seinen Kindern nach dem Tod der Mutter herausgeben? | Ldr. I 11 | Ldr. I 11 | ok |
 | cq-38 | Muss ein Bruder den Schaden mittragen, wenn sein Bruder das gemeinsame Gut verspielt? | Ldr. I 12 | Ldr. I 12 | ok |
 | cq-39 | Was muss die Witwe als Heergewäte herausgeben? | Ldr. I 22 | Ldr. I 22 | ok |
-| cq-40 | Behält eine geschiedene Frau ihre Leibzucht? | Ldr. I 21 | Ldr. I 21 | ok |
-| cq-41 | Was geschieht mit einem Nachlass, für den es keinen Erben gibt? | Ldr. I 28 | Ldr. I 28 | ok |
+| cq-40 | Behält eine geschiedene Frau ihre Leibzucht? | Ldr. I 21, Ldr. III 74 | Ldr. I 21, Ldr. III 74 | ok |
+| cq-41 | Was geschieht mit einem Nachlass, für den es keinen Erben gibt? | Ldr. I 28, Ldr. III 56, Ldr. III 80 | Ldr. I 28, Ldr. III 56, Ldr. III 80 | ok |
 | cq-42 | Verliert ein Mann sein Lehen, wenn er ins Kloster geht? | Ldr. I 25 | Ldr. I 25 | ok |
 | cq-43 | Muss der Vormund dem Erben des Kindes Rechenschaft ablegen? | Ldr. I 23 | Ldr. I 23 | ok |
 | cq-44 | Was gehört zur Gerade einer Frau? | Ldr. I 24 | Ldr. I 24 | ok |
@@ -55,7 +55,7 @@
 | cq-49 | Was geschieht mit dem Eigen und Lehen eines Geächteten? | Ldr. I 38 | Ldr. I 38 | ok |
 | cq-50 | Darf ein Mann sein Eigen ohne Erlaubnis des Richters weggeben? | Ldr. I 34 | Ldr. I 34 | ok |
 | cq-51 | Bis wann darf ein Mann seine fahrende Habe ohne Zustimmung der Erben verschenken? | Ldr. I 52 | Ldr. I 52 | ok |
-| cq-52 | Wann muss man dem Richter Gewette zahlen? | Ldr. I 53, Ldr. II 11, Ldr. II 12, Ldr. II 22, Ldr. II 29, Ldr. II 42, Ldr. II 5, Ldr. II 61, Ldr. III 15, Ldr. III 23 | Ldr. I 53, Ldr. II 11, Ldr. II 12, Ldr. II 22, Ldr. II 29, Ldr. II 42, Ldr. II 5, Ldr. II 61, Ldr. III 15, Ldr. III 23 | ok |
+| cq-52 | Wann muss man dem Richter Gewette zahlen? | Ldr. I 53, Ldr. II 11, Ldr. II 12, Ldr. II 22, Ldr. II 29, Ldr. II 42, Ldr. II 5, Ldr. II 61, Ldr. III 15, Ldr. III 23, Ldr. III 64 | Ldr. I 53, Ldr. II 11, Ldr. II 12, Ldr. II 22, Ldr. II 29, Ldr. II 42, Ldr. II 5, Ldr. II 61, Ldr. III 15, Ldr. III 23, Ldr. III 64 | ok |
 | cq-53 | Was passiert, wenn ein Zinsmann seinen Zins nicht rechtzeitig zahlt? | Ldr. I 54 | Ldr. I 54 | ok |
 | cq-54 | Wer wählt den Gografen? | Ldr. I 55, Ldr. I 56 | Ldr. I 55, Ldr. I 56 | ok |
 | cq-55 | Wer darf unter Königsbann Gericht halten? | Ldr. I 59 | Ldr. I 59 | ok |
@@ -95,3 +95,13 @@
 | cq-89 | Wer ist Richter über den Kaiser? | Ldr. III 52 | Ldr. III 52 | ok |
 | cq-90 | Was geschieht mit einem Schuldner, der nicht zahlen kann? | Ldr. III 39 | Ldr. III 39 | ok |
 | cq-91 | Was kostet ein getötetes Huhn? | Ldr. III 48, Ldr. III 51 | Ldr. III 48, Ldr. III 51 | ok |
+| cq-92 | Wer wählt den König? | Ldr. III 52, Ldr. III 57 | Ldr. III 52, Ldr. III 57 | ok |
+| cq-93 | Wer darf nicht zum König gewählt werden? | Ldr. III 54 | Ldr. III 54 | ok |
+| cq-94 | Aus welchen Gründen darf der Papst den Kaiser bannen? | Ldr. III 57 | Ldr. III 57 | ok |
+| cq-95 | Darf man ohne Erlaubnis eine Burg bauen? | Ldr. III 66 | Ldr. III 66 | ok |
+| cq-96 | Welche Pfalzen gibt es in Sachsen? | Ldr. III 62 | Ldr. III 62 | ok |
+| cq-97 | Darf man dem König oder Richter Widerstand leisten? | Ldr. III 78 | Ldr. III 78 | ok |
+| cq-98 | Was behält eine geschiedene Frau? | Ldr. III 74 | Ldr. III 74 | ok |
+| cq-99 | Muss ein Wende auf Deutsch antworten? | Ldr. III 71 | Ldr. III 71 | ok |
+| cq-100 | Verliert ein Mörder sein Erbe am Opfer? | Ldr. III 84 | Ldr. III 84 | ok |
+| cq-101 | Darf der Richter dem Land neue Abgaben auferlegen? | Ldr. III 91 | Ldr. III 91 | ok |

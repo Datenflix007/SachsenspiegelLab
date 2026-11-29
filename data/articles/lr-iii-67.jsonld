@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-67",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 67,
   "zitierform": "Ldr. III 67",
@@ -17,21 +17,38 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:burg",
+      "begriff:klage"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:burgherr",
+      "rolle:klaeger"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-72",
+      "art": "inhaltlich",
+      "grund": "Burgen",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-67-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 67 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "86",
         "zeile": 30,
@@ -47,15 +64,78 @@
       },
       "text_ocr": "Swc den andren sine horch afwint mit unrechte, claghet ghene dar np to rechte, unde halt men eme de horch weldechliken uore, al de wile, de her unweldich is de dar to recht heuet, so ne mach men uppe de borch nine claghe don, dar men se mit rechte umme breken sole.",
       "text_original": {
-        "text": "Swc den andren sine horch afwint mit unrechte, claghet ghene dar np to rechte, unde halt men eme de horch weldechliken uore, al de wile, de her unweldich is de dar to recht heuet, so ne mach men uppe de borch nine claghe don, dar men se mit rechte umme breken sole.",
-        "provenienz": "quelle"
+        "text": "Swe den andren sine borch afwint mit unrechte, claghet ghene dar up to rechte, unde halt men eme de borch weldechliken uore, al de wile, de her unweldich is de dar to recht heuet, so ne mach men uppe de borch nine claghe don, dar men se mit rechte umme breken sole.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Swc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Swe",
+          "beleg_druck": "Druckbild Lübben S. 86"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "horch afwint",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borch afwint",
+          "beleg_druck": "Druckbild Lübben S. 86"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "np",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "up",
+          "beleg_druck": "Druckbild Lübben S. 86"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "horch weldechliken",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borch weldechliken",
+          "beleg_druck": "Druckbild Lübben S. 86"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "de her unweldich",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 86",
+          "hinweis": "Fn. 6: d. i. he er"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer einem anderen seine Burg zu Unrecht abgewinnt, und klagt dieser darauf nach Recht, und hält man ihm die Burg mit Gewalt vor, solange der, der Recht daran hat, machtlos ist, so kann man gegen die Burg keine Klage erheben, deretwegen man sie mit Recht brechen müsste.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-67-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer einem anderen seine Burg zu Unrecht abgewinnt, und klagt dieser darauf nach Recht, und hält man ihm die Burg mit Gewalt vor, solange der, der Recht daran hat, machtlos ist, so kann man gegen die Burg keine Klage erheben, deretwegen man sie mit Recht brechen müsste.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "auf Bruch einer Burg klagen, solange sie dem Berechtigten mit Gewalt vorenthalten wird",
+          "objekt": null,
+          "objekt_rolle": "rolle:burgherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe den andren sine borch afwint mit unrechte, claghet ghene dar up to rechte, unde halt men eme de borch weldechliken uore, al de wile, de her unweldich is de dar to recht heuet, so ne mach men uppe de borch nine claghe don, dar men se mit rechte umme breken sole.",
+          "beleg": "lr-iii-67 § 1",
+          "begriffe": [
+            "begriff:burg",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

@@ -40,7 +40,7 @@
     SELECT DISTINCT ?artikel WHERE {
       ?rs ssp:adressat rolle:ehefrau ; ssp:modalitaet ssp:darf_nicht ; ssp:belegtIn/ssp:teilVon ?artikel .
     }
-  erwartet: [lr-i-31, lr-i-45, lr-iii-38]
+  erwartet: [lr-i-31, lr-i-45, lr-iii-38, lr-iii-74]
   kern: [verkaufen, Leibzucht]
   im_pilot: true
 
@@ -314,7 +314,7 @@
       ?rs ssp:adressat ?a ; ssp:belegtIn/ssp:teilVon ?artikel .
       ?a skos:broader* rolle:frau .
     }
-  erwartet: [lr-i-11, lr-i-17, lr-i-20, lr-i-21, lr-i-22, lr-i-24, lr-i-25, lr-i-27, lr-i-31, lr-i-32, lr-i-33, lr-i-41, lr-i-45, lr-i-46, lr-i-47, lr-i-5, lr-i-51, lr-i-52, lr-ii-21, lr-ii-23, lr-ii-63, lr-ii-64, lr-iii-3, lr-iii-38, lr-iii-45]  # wächst mit jeder vertieften Tranche
+  erwartet: [lr-i-11, lr-i-17, lr-i-20, lr-i-21, lr-i-22, lr-i-24, lr-i-25, lr-i-27, lr-i-31, lr-i-32, lr-i-33, lr-i-41, lr-i-45, lr-i-46, lr-i-47, lr-i-5, lr-i-51, lr-i-52, lr-ii-21, lr-ii-23, lr-ii-63, lr-ii-64, lr-iii-3, lr-iii-38, lr-iii-45, lr-iii-74, lr-iii-75, lr-iii-76]  # wächst mit jeder vertieften Tranche
   kern: [Vormund]
   im_pilot: true
 
@@ -416,7 +416,7 @@
   kategorie: recht
   sparql: |
     SELECT DISTINCT ?artikel WHERE {
-      ?rs ssp:adressat rolle:sachse ; ssp:modalitaet ?m ; ssp:modalitaet ?m ; ssp:belegtIn/ssp:teilVon ?artikel . FILTER(?m != ssp:ist)
+      ?rs ssp:adressat rolle:sachse ; ssp:modalitaet ?m ; ssp:belegtIn/ssp:teilVon ?artikel ; ssp:handlung ?h . FILTER(CONTAINS(STR(?h), "Karls"))
       FILTER(?m IN (ssp:ist, ssp:darf))
     }
   erwartet: [lr-i-18]
@@ -480,7 +480,7 @@
       ?rs ssp:adressat rolle:ehefrau ; ssp:betrifftBegriff begriff:leibzucht ; ssp:satz ?s ; ssp:belegtIn/ssp:teilVon ?artikel .
       FILTER(CONTAINS(LCASE(?s), "geschieden"))
     }
-  erwartet: [lr-i-21]
+  erwartet: [lr-i-21, lr-iii-74]
   kern: [Leibzucht, behält]
   im_pilot: true
 
@@ -491,7 +491,7 @@
     SELECT DISTINCT ?artikel WHERE {
       ?rs ssp:betrifftBegriff begriff:erbloses-gut ; ssp:belegtIn/ssp:teilVon ?artikel .
     }
-  erwartet: [lr-i-28]
+  erwartet: [lr-i-28, lr-iii-56, lr-iii-80]
   kern: [Richter, Jahr und Tag]
   im_pilot: true
 
@@ -524,7 +524,7 @@
   sparql: |
     SELECT DISTINCT ?artikel WHERE {
       ?rs ssp:adressat rolle:witwe ; ssp:modalitaet ssp:darf ; ssp:betrifftBegriff begriff:gerade ;
-          ssp:belegtIn/ssp:teilVon ?artikel .
+          ssp:belegtIn/ssp:teilVon ?artikel ; ssp:handlung ?h . FILTER(CONTAINS(STR(?h), "zur Gerade"))
     }
   erwartet: [lr-i-24]
   kern: [Schafe, Gänse, Kleider]
@@ -624,7 +624,7 @@
       ?rs ssp:betrifftBegriff begriff:gewette ; ssp:modalitaet ssp:muss ; ssp:adressat rolle:person ;
           ssp:belegtIn/ssp:teilVon ?artikel .
     }
-  erwartet: [lr-i-53, lr-ii-11, lr-ii-12, lr-ii-22, lr-ii-29, lr-ii-42, lr-ii-5, lr-ii-61, lr-iii-15, lr-iii-23]
+  erwartet: [lr-i-53, lr-ii-11, lr-ii-12, lr-ii-22, lr-ii-29, lr-ii-42, lr-ii-5, lr-ii-61, lr-iii-15, lr-iii-23, lr-iii-64]
   kern: [Gerüfte, Ding]
   im_pilot: true
 
@@ -800,7 +800,7 @@
   kategorie: recht
   sparql: |
     SELECT DISTINCT ?artikel WHERE {
-      ?rs ssp:betrifftBegriff begriff:zoll ; ssp:modalitaet ssp:ist ; ssp:belegtIn/ssp:teilVon ?artikel .
+      ?rs ssp:betrifftBegriff begriff:zoll ; ssp:modalitaet ssp:ist ; ssp:belegtIn/ssp:teilVon ?artikel ; ssp:handlung ?h . FILTER(CONTAINS(STR(?h), "zollfrei"))
     }
   erwartet: [lr-ii-27]
   kern: [Priester, Ritter]
@@ -1057,4 +1057,114 @@
     }
   erwartet: [lr-iii-48, lr-iii-51]
   kern: [Pfennig]
+  im_pilot: true
+
+- id: cq-92
+  frage: "Wer wählt den König?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:koenigswahl ; ssp:modalitaet ssp:darf ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-iii-52, lr-iii-57]
+  kern: [Mainz, Pfalzgraf]
+  im_pilot: true
+
+- id: cq-93
+  frage: "Wer darf nicht zum König gewählt werden?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:koenigswahl ; ssp:modalitaet ssp:darf_nicht ; ssp:adressat rolle:person ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-iii-54]
+  kern: [Lahme, Aussätzige]
+  im_pilot: true
+
+- id: cq-94
+  frage: "Aus welchen Gründen darf der Papst den Kaiser bannen?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:papst ; ssp:betrifftRolle rolle:kaiser ; ssp:modalitaet ssp:darf_nicht ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-iii-57]
+  kern: [Glaube, Ehefrau, Gotteshaus]
+  im_pilot: true
+
+- id: cq-95
+  frage: "Darf man ohne Erlaubnis eine Burg bauen?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:befestigung ; ssp:modalitaet ssp:darf_nicht ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-iii-66]
+  kern: [Richter]
+  im_pilot: true
+
+- id: cq-96
+  frage: "Welche Pfalzen gibt es in Sachsen?"
+  kategorie: begriff
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:reichsgliederung, begriff:hoftag ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-iii-62]
+  kern: [Grone, Merseburg]
+  im_pilot: true
+
+- id: cq-97
+  frage: "Darf man dem König oder Richter Widerstand leisten?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:widerstand, begriff:treue ; ssp:modalitaet ssp:darf ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-iii-78]
+  kern: [Unrecht, Treue]
+  im_pilot: true
+
+- id: cq-98
+  frage: "Was behält eine geschiedene Frau?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:scheidung, begriff:leibzucht ; ssp:adressat rolle:ehefrau ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-iii-74]
+  kern: [Leibzucht]
+  im_pilot: true
+
+- id: cq-99
+  frage: "Muss ein Wende auf Deutsch antworten?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:gerichtssprache ; ssp:adressat rolle:beklagter ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-iii-71]
+  kern: [Sprache]
+  im_pilot: true
+
+- id: cq-100
+  frage: "Verliert ein Mörder sein Erbe am Opfer?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:anwartschaft, begriff:totschlag ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-iii-84]
+  kern: [Anwartschaft]
+  im_pilot: true
+
+- id: cq-101
+  frage: "Darf der Richter dem Land neue Abgaben auferlegen?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:landesbewilligung ; ssp:adressat rolle:richter ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-iii-91]
+  kern: [Bewilligung]
   im_pilot: true

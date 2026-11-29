@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-55",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 55,
   "zitierform": "Ldr. III 55",
@@ -17,21 +17,40 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:strafe",
+      "begriff:gerichtsstand"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:fuerst",
+      "rolle:koenig",
+      "rolle:schoeffenbarfreier",
+      "rolle:fronbote"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-56",
+      "art": "inhaltlich",
+      "grund": "Fronbote",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-55-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 55 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "82",
         "zeile": 17,
@@ -49,22 +68,65 @@
       },
       "text_ocr": "Ouer der uorsten lif ne mot ninman lichtere sin unde oc ouer ere sunt men de coningh.",
       "text_original": {
-        "text": "Ouer der uorsten lif ne mot ninman lichtere sin unde oc ouer ere sunt men de coningh.",
-        "provenienz": "quelle"
+        "text": "Ouer der uorsten lif ne mot ninman richtere sin unde oc ouer ere sunt men de coningh.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lichtere",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "richtere",
+          "beleg_druck": "Druckbild Lübben S. 82"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Ouer der uorsten",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 82",
+          "hinweis": "Fn. 1: Hs. Suer"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Über das Leben der Fürsten und auch über ihre Gesundheit darf niemand Richter sein außer dem König.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-55-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Über das Leben der Fürsten und auch über ihre Gesundheit darf niemand Richter sein außer dem König.",
+          "adressat": "rolle:koenig",
+          "modalitaet": "darf",
+          "handlung": "allein über Leib und Gesundheit der Fürsten richten",
+          "objekt": null,
+          "objekt_rolle": "rolle:fuerst",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ouer der uorsten lif ne mot ninman richtere sin unde oc ouer ere sunt men de coningh.",
+          "beleg": "lr-iii-55 § 1",
+          "begriffe": [
+            "begriff:gerichtsstand",
+            "begriff:strafe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-55-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. III 55 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "82",
         "zeile": 19,
@@ -82,15 +144,52 @@
       },
       "text_ocr": "Ouer schepenbare lüde, wau de eren lif uorwerket unde uordelt sin, ne mot ninman richten men de echte uronen bode.",
       "text_original": {
-        "text": "Ouer schepenbare lüde, wau de eren lif uorwerket unde uordelt sin, ne mot ninman richten men de echte uronen bode.",
-        "provenienz": "quelle"
+        "text": "Ouer schepenbare lüde, wan de eren lif uorwerket unde uordelt sin, ne mot ninman richten men de echte uronen bode.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wau",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wan",
+          "beleg_druck": "Druckbild Lübben S. 82"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Über schöffenbare Leute, wenn sie ihr Leben verwirkt haben und verurteilt sind, darf niemand richten außer dem echten Fronboten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-55-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Über schöffenbare Leute, wenn sie ihr Leben verwirkt haben und verurteilt sind, darf niemand richten außer dem echten Fronboten.",
+          "adressat": "rolle:fronbote",
+          "modalitaet": "darf",
+          "handlung": "allein verurteilte Schöffenbare richten",
+          "objekt": null,
+          "objekt_rolle": "rolle:schoeffenbarfreier",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ouer schepenbare lüde, wan de eren lif uorwerket unde uordelt sin, ne mot ninman richten men de echte uronen bode.",
+          "beleg": "lr-iii-55 § 2",
+          "begriffe": [
+            "begriff:strafe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

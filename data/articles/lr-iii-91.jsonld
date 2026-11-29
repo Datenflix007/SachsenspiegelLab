@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-91",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 91,
   "zitierform": "Ldr. III 91",
@@ -17,21 +17,42 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:schadensersatz",
+      "begriff:ruege",
+      "begriff:landesbewilligung",
+      "begriff:zweikampf",
+      "begriff:unschuldseid"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:wirt",
+      "rolle:bauer",
+      "rolle:richter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-2",
+      "art": "inhaltlich",
+      "grund": "Rüge",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-91-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 91 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "95",
         "zeile": 15,
@@ -50,22 +71,116 @@
       },
       "text_ocr": "Herberghet oc en man lüde, sleyt ir en den andren dot ane sine schult binnen sinen weren eder dar buten, eder welich ungherichte ir en an den andren dot, de were sal es bliuen ane schaden, unde oc de bure, of se den uredebrekere nicht uphalden ne moghen unde dat weret uppen hilgben, so inen se darumme schuldeghet. Dusdau dinch sal raen auer to godinghe wroghen.",
       "text_original": {
-        "text": "Herberghet oc en man lüde, sleyt ir en den andren dot ane sine schult binnen sinen weren eder dar buten, eder welich ungherichte ir en an den andren dot, de were sal es bliuen ane schaden, unde oc de bure, of se den uredebrekere nicht uphalden ne moghen unde dat weret uppen hilgben, so inen se darumme schuldeghet. Dusdau dinch sal raen auer to godinghe wroghen.",
-        "provenienz": "quelle"
+        "text": "Herberghet oc en man lüde, sleyt ir en den andren dot ane sine schult binnen sinen weren eder dar buten, eder welich ungherichte ir en an den andren dot, de were sal es bliuen ane schaden, unde oc de bure, of se den uredebrekere nicht uphalden ne moghen unde dat weret uppen hilghen, so men se darumme schuldeghet. Dusdan dinch sal men auer to godinghe wroghen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hilgben,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hilghen,",
+          "beleg_druck": "Druckbild Lübben S. 95"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "inen se",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "men se",
+          "beleg_druck": "Druckbild Lübben S. 95"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Dusdau",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Dusdan",
+          "beleg_druck": "Druckbild Lübben S. 95"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "raen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "men",
+          "beleg_druck": "Druckbild Lübben S. 95"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "de were sal",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 95",
+          "hinweis": "Fn. 2: Alle andern Hss. wert"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Beherbergt ein Mann Leute, und erschlägt einer den anderen ohne seine Schuld in seiner Gewere oder draußen, oder welches Verbrechen einer am anderen begeht, so soll der Hauswirt ohne Schaden bleiben, ebenso die Bauern, wenn sie den Friedensbrecher nicht festhalten können und das auf die Heiligen beschwören, wenn man sie deswegen beschuldigt. Solche Dinge soll man aber beim Gogericht rügen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-91-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Beherbergt ein Mann Leute, und erschlägt einer den anderen ohne seine Schuld in seiner Gewere oder draußen, oder welches Verbrechen einer am anderen begeht, so soll der Hauswirt ohne Schaden bleiben, ebenso die Bauern, wenn sie den Friedensbrecher nicht festhalten können und das auf die Heiligen beschwören, wenn man sie deswegen beschuldigt.",
+          "adressat": "rolle:wirt",
+          "modalitaet": "wird",
+          "handlung": "für Verbrechen unter seinen Gästen ohne Schuld nicht haften, ebenso die Bauern",
+          "objekt": null,
+          "objekt_rolle": "rolle:bauer",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Herberghet oc en man lüde, sleyt ir en den andren dot ane sine schult binnen sinen weren eder dar buten, eder welich ungherichte ir en an den andren dot, de were sal es bliuen ane schaden, unde oc de bure, of se den uredebrekere nicht uphalden ne moghen unde dat weret uppen hilghen, so men se darumme schuldeghet.",
+          "beleg": "lr-iii-91 § 1",
+          "begriffe": [
+            "begriff:schadensersatz",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-91-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Solche Dinge soll man aber beim Gogericht rügen.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "solche Vorfälle beim Gogericht rügen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Dusdan dinch sal men auer to godinghe wroghen.",
+          "beleg": "lr-iii-91 § 1",
+          "begriffe": [
+            "begriff:ruege",
+            "begriff:gogericht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-91-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. III 91 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "95",
         "zeile": 22,
@@ -83,15 +198,54 @@
       },
       "text_ocr": "De richtere ne mach nemende anspreken mit uoreinunden noch ane uoremunden sunder den claghere to campe wart, noch hoghere den to siner unschult, of he se clon dar, manlich na sinen rechte.",
       "text_original": {
-        "text": "De richtere ne mach nemende anspreken mit uoreinunden noch ane uoremunden sunder den claghere to campe wart, noch hoghere den to siner unschult, of he se clon dar, manlich na sinen rechte.",
-        "provenienz": "quelle"
+        "text": "De richtere ne mach nemende anspreken mit uoremunden noch ane uoremunden sunder den claghere to campe wart, noch hoghere den to siner unschult, of he se don dar, manlich na sinen rechte.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uoreinunden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uoremunden",
+          "beleg_druck": "Druckbild Lübben S. 95"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "clon",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "don",
+          "beleg_druck": "Druckbild Lübben S. 95"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Richter darf niemanden mit oder ohne Vormund anklagen außer als Kläger zum Kampf, und nicht höher als bis zu seinem Unschuldseid, wenn er sie dafür tut, jeder nach seinem Recht.",
-        "provenienz": "ki-entwurf"
+        "provenienz": "ki-entwurf",
+        "hinweis": "Lesart „sunder den claghere“: „ohne den Kläger“; frühere Übertragung „außer als Kläger“ unsicher."
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-91-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Richter darf niemanden mit oder ohne Vormund anklagen außer als Kläger zum Kampf, und nicht höher als bis zu seinem Unschuldseid, wenn er sie dafür tut, jeder nach seinem Recht.",
+          "adressat": "rolle:richter",
+          "modalitaet": "darf_nicht",
+          "handlung": "jemanden ohne Kläger zum Kampf oder höher als zum Unschuldseid ansprechen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De richtere ne mach nemende anspreken mit uoremunden noch ane uoremunden sunder den claghere to campe wart, noch hoghere den to siner unschult, of he se don dar, manlich na sinen rechte.",
+          "beleg": "lr-iii-91 § 2",
+          "begriffe": [
+            "begriff:zweikampf",
+            "begriff:unschuldseid"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-91-s3",
@@ -116,15 +270,52 @@
       },
       "text_ocr": "He ne mot nin bot noch herberghe noch bede noch denest noch nin recht uppet laud setten, it ne wilcore dat laut.",
       "text_original": {
-        "text": "He ne mot nin bot noch herberghe noch bede noch denest noch nin recht uppet laud setten, it ne wilcore dat laut.",
-        "provenienz": "quelle"
+        "text": "He ne mot nin bot noch herberghe noch bede noch denest noch nin recht uppet land setten, it ne wilcore dat lant.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "laud",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "land",
+          "beleg_druck": "Druckbild Lübben S. 95"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "laut.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lant.",
+          "beleg_druck": "Druckbild Lübben S. 95"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Er darf keine Abgabe, keine Herberge, keine Bede, keinen Dienst und kein Recht auf das Land legen, wenn das Land es nicht bewilligt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-91-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Er darf keine Abgabe, keine Herberge, keine Bede, keinen Dienst und kein Recht auf das Land legen, wenn das Land es nicht bewilligt.",
+          "adressat": "rolle:richter",
+          "modalitaet": "darf_nicht",
+          "handlung": "Gebot, Herberge, Bede, Dienst oder Recht ohne Bewilligung des Landes auflegen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "He ne mot nin bot noch herberghe noch bede noch denest noch nin recht uppet land setten, it ne wilcore dat lant.",
+          "beleg": "lr-iii-91 § 3",
+          "begriffe": [
+            "begriff:landesbewilligung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

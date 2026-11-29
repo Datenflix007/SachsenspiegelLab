@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-77",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 77,
   "zitierform": "Ldr. III 77",
@@ -17,21 +17,39 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:zins",
+      "begriff:ackerbau",
+      "begriff:verdientes-gut"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:erbe",
+      "rolle:zinsmann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-58",
+      "art": "inhaltlich",
+      "grund": "Verdientes Gut",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-77-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 77 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "89",
         "zeile": 29,
@@ -50,21 +68,46 @@
       "text_ocr": "Dot en man sin lant beseyt ut to tinse eder to pleghe to beschedenen iaren, dat men it eme beseyt weder late, to sweliker tid he binnen den iaren sterft, men sal it den eruen beseyt weder laten, wante hes en nicht lengher waren ne mogte den de wile dat he leuede.",
       "text_original": {
         "text": "Dot en man sin lant beseyt ut to tinse eder to pleghe to beschedenen iaren, dat men it eme beseyt weder late, to sweliker tid he binnen den iaren sterft, men sal it den eruen beseyt weder laten, wante hes en nicht lengher waren ne mogte den de wile dat he leuede.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Gibt ein Mann sein besätes Land auf bestimmte Jahre zu Zins oder Abgabe aus, mit der Abrede, dass man es ihm besät zurücklasse, so soll man es, zu welcher Zeit er innerhalb der Jahre auch stirbt, den Erben besät zurücklassen; denn er konnte es ihnen nicht länger gewährleisten als zu seinen Lebzeiten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-77-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Gibt ein Mann sein besätes Land auf bestimmte Jahre zu Zins oder Abgabe aus, mit der Abrede, dass man es ihm besät zurücklasse, so soll man es, zu welcher Zeit er innerhalb der Jahre auch stirbt, den Erben besät zurücklassen; denn er konnte es ihnen nicht länger gewährleisten als zu seinen Lebzeiten.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "darf",
+          "handlung": "das besät ausgegebene Land besät zurückerhalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn der Verpächter in den Pachtjahren stirbt",
+          "ausnahme": null,
+          "wortlaut": "Dot en man sin lant beseyt ut to tinse eder to pleghe to beschedenen iaren, dat men it eme beseyt weder late, to sweliker tid he binnen den iaren sterft, men sal it den eruen beseyt weder laten, wante hes en nicht lengher waren ne mogte den de wile dat he leuede.",
+          "beleg": "lr-iii-77 § 1",
+          "begriffe": [
+            "begriff:zins",
+            "begriff:ackerbau"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-77-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. III 77 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "89",
         "zeile": 34,
@@ -82,24 +125,66 @@
       },
       "text_ocr": "De eruen solen oc uan der sat sodanen tins. Tafel: an. fehlt Hs. d. i. is it. Es. sterf. m. den manne wiue ir man. Das Wort manne hat aber unter sich Punkte, zum Zeichen, dass es getilgt werden soll. vul ? So alle anderen Hss. Vergl. 3. gheuen gheneme, an den dat göd gheboret, alse inen gheneme solde, det ut dede, waut it sin ploch nicht ne beginne, do he,78;§. l. Btarf.",
       "text_original": {
-        "text": "De eruen solen oc uan der sat sodanen tins. Tafel: an. fehlt Hs. d. i. is it. Es. sterf. m. den manne wiue ir man. Das Wort manne hat aber unter sich Punkte, zum Zeichen, dass es getilgt werden soll. vul ? So alle anderen Hss. Vergl. 3. gheuen gheneme, an den dat göd gheboret, alse inen gheneme solde, det ut dede, waut it sin ploch nicht ne beginne, do he,78;§. l. Btarf.",
-        "provenienz": "quelle"
+        "text": "De eruen solen oc uan der sat sodanen tins gheuen gheneme, an den dat göd gheboret, alse men gheneme solde, det ut dede, want it sin ploch nicht ne beghinc, do he starf.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "tins. Tafel: an. fehlt Hs. d. i. is it. Es. sterf. m. den manne wiue ir man. Das Wort manne hat aber unter sich Punkte, zum Zeichen, dass es getilgt werden soll. vul ? So alle anderen Hss. Vergl. 3. gheuen",
-          "lesung": "tins gheuen",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "tins. Tafel: an. fehlt Hs. d. i. is it. Es. sterf. m. den manne wiue ir man. Das Wort manne hat aber unter sich Punkte, zum Zeichen, dass es getilgt werden soll. vul ? So alle anderen Hss. Vergl. 3.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tins",
+          "beleg_druck": "Druckbild Lübben S. 89–90"
         },
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "do he,78;§. l. Btarf.",
-          "lesung": "do he starf.",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
+          "ocr": "inen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "men",
+          "beleg_druck": "Druckbild Lübben S. 89–90"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "waut",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "want",
+          "beleg_druck": "Druckbild Lübben S. 89–90"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beginne,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "beghinc,",
+          "beleg_druck": "Druckbild Lübben S. 89–90"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "he,78;§. l. Btarf.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he starf.",
+          "beleg_druck": "Druckbild Lübben S. 89–90"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gheneme",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 89–90",
+          "hinweis": "„alse men gheneme“: Fn. 1: Die Hs. hat über dem letzten e einen n-Strich (ghenemē)."
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
           "provenienz": "ki-entwurf"
         }
       ],
@@ -107,7 +192,27 @@
         "text": "Die Erben sollen auch von der Saat solchen Zins dem geben, an den das Gut fällt, wie man ihn dem hätte geben sollen, der es ausgab, weil sein Pflug es nicht bestellt hatte, als er starb.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-77-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Die Erben sollen auch von der Saat solchen Zins dem geben, an den das Gut fällt, wie man ihn dem hätte geben sollen, der es ausgab, weil sein Pflug es nicht bestellt hatte, als er starb.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "muss",
+          "handlung": "von der Saat den Zins dem geben, an den das Gut fällt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De eruen solen oc uan der sat sodanen tins gheuen gheneme, an den dat göd gheboret, alse men gheneme solde, det ut dede, want it sin ploch nicht ne beghinc, do he starf.",
+          "beleg": "lr-iii-77 § 2",
+          "begriffe": [
+            "begriff:zins",
+            "begriff:ackerbau"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }
