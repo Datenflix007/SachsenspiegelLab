@@ -29965,7 +29965,7 @@
   {
    "id": "lr-i-60",
    "typ": "Artikel",
-   "stufe": "basis",
+   "stufe": "vertieft",
    "buch": "lr-i",
    "artikel": 60,
    "zitierform": "Ldr. I 60",
@@ -29980,14 +29980,26 @@
     "provenienz": "ki-entwurf"
    },
    "begriffe": {
-    "ids": [],
+    "ids": [
+     "begriff:klage"
+    ],
     "provenienz": "ki-entwurf"
    },
    "rollen": {
-    "ids": [],
+    "ids": [
+     "rolle:vorsprecher",
+     "rolle:richter"
+    ],
     "provenienz": "ki-entwurf"
    },
-   "querverweise": [],
+   "querverweise": [
+    {
+     "ziel": "lr-i-61",
+     "art": "inhaltlich",
+     "grund": "Vorsprecher und Bürgen",
+     "provenienz": "ki-entwurf"
+    }
+   ],
    "paragraphen": [
     {
      "id": "lr-i-60-s1",
@@ -30012,22 +30024,111 @@
      },
      "text_ocr": "En man mot wol ane uorespraken claghen unde antwerden, ofte he sie des schaden trösten wil, de eme dar af comcn magh, ofte he sie vorspickt, des he sie irholden ne mach7 alse he bi den uorespraken wol mot, de wile he an sin wort nicht nc ied.",
      "text_original": {
-      "text": "En man mot wol ane uorespraken claghen unde antwerden, ofte he sie des schaden trösten wil, de eme dar af comcn magh, ofte he sie vorspickt, des he sie irholden ne mach7 alse he bi den uorespraken wol mot, de wile he an sin wort nicht nc ied.",
-      "provenienz": "quelle"
+      "text": "En man mot wol ane uorespraken claghen unde antwerden, ofte he sic des schaden trosten wil, de eme dar af comen magh, ofte he sic vorsprekt, des he sic irholden ne mach, alse he bi den uorespraken wol mot, de wile he an sin wort nicht ne ied.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "sie des",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "sic des",
+       "beleg_druck": "Druckbild Lübben S. 31–32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "trösten",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "trosten",
+       "beleg_druck": "Druckbild Lübben S. 31–32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "comcn",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "comen",
+       "beleg_druck": "Druckbild Lübben S. 31–32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "sie vorspickt,",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "sic vorsprekt,",
+       "beleg_druck": "Druckbild Lübben S. 31–32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "sie irholden",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "sic irholden",
+       "beleg_druck": "Druckbild Lübben S. 31–32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "mach7",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "mach,",
+       "beleg_druck": "Druckbild Lübben S. 31–32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "nc",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "ne",
+       "beleg_druck": "Druckbild Lübben S. 31–32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ö",
+       "lesung": null,
+       "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+       "provenienz": "ki-entwurf"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Jemand darf auch ohne Vorsprecher klagen und antworten, wenn er bereit ist, den Schaden zu tragen, der ihm daraus entstehen kann, wenn er sich verspricht und es nicht zurücknehmen kann, wie er es mit einem Vorsprecher dürfte, solange er dessen Wort nicht bestätigt hat.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-60-s1-r1",
+       "typ": "Rechtssatz",
+       "satz": "Jemand darf auch ohne Vorsprecher klagen und antworten, wenn er bereit ist, den Schaden zu tragen, der ihm daraus entstehen kann, wenn er sich verspricht und es nicht zurücknehmen kann, wie er es mit einem Vorsprecher dürfte, solange er dessen Wort nicht bestätigt hat.",
+       "adressat": "rolle:person",
+       "modalitaet": "darf",
+       "handlung": "ohne Vorsprecher klagen und antworten",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": "wenn er das Risiko eigener Versprecher trägt",
+       "ausnahme": null,
+       "wortlaut": "En man mot wol ane uorespraken claghen unde antwerden",
+       "beleg": "lr-i-60 § 1",
+       "begriffe": [
+        "begriff:klage"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-60-s2",
      "typ": "Paragraph",
      "nr": 2,
      "zitierform": "Ldr. I 60 § 2",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XXIIII",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "32",
       "zeile": 3,
@@ -30046,15 +30147,126 @@
      },
      "text_ocr": "De richtere sal to uorespraken gheuen, wen nien erst biddet unde ninen andren, he De werde des ledieh mit rechte. Voresprake nc mach nin man weygheren to wesende binnen den richte, dar he wonaehtich is eder g5d binnen heuet, eder dar he recht uorderet ane appe sinen mach eder uppc sinen herren vnde uppe sinen man, ofte de claghe an lif eder an sunt eder au sin recht gad.",
      "text_original": {
-      "text": "De richtere sal to uorespraken gheuen, wen nien erst biddet unde ninen andren, he De werde des ledieh mit rechte. Voresprake nc mach nin man weygheren to wesende binnen den richte, dar he wonaehtich is eder g5d binnen heuet, eder dar he recht uorderet ane appe sinen mach eder uppc sinen herren vnde uppe sinen man, ofte de claghe an lif eder an sunt eder au sin recht gad.",
-      "provenienz": "quelle"
+      "text": "De richtere sal to uorespraken gheuen, wen men erst biddet unde ninen andren, he ne werde des ledich mit rechte. Voresprake ne mach nin man weygheren to wesende binnen den richte, dar he wonachtich is eder göd binnen heuet, eder dar he recht uorderet ane uppe sinen mach eder uppe sinen herren vnde uppe sinen man, ofte de claghe an lif eder an sunt eder an sin recht gad.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "nien",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "men",
+       "beleg_druck": "Druckbild Lübben S. 32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "De werde",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "ne werde",
+       "beleg_druck": "Druckbild Lübben S. 32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "ledieh",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "ledich",
+       "beleg_druck": "Druckbild Lübben S. 32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "nc",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "ne",
+       "beleg_druck": "Druckbild Lübben S. 32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "wonaehtich",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "wonachtich",
+       "beleg_druck": "Druckbild Lübben S. 32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "g5d",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "göd",
+       "beleg_druck": "Druckbild Lübben S. 32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "appe",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "uppe",
+       "beleg_druck": "Druckbild Lübben S. 32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "uppc",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "uppe",
+       "beleg_druck": "Druckbild Lübben S. 32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "au",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "an",
+       "beleg_druck": "Druckbild Lübben S. 32"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Der Richter soll den zum Vorsprecher geben, um den man zuerst bittet, und keinen anderen, es sei denn, dieser wird mit Recht davon befreit. Niemand darf es ablehnen, Vorsprecher zu sein innerhalb des Gerichts, in dem er wohnt oder Gut hat oder in dem er selbst Recht fordert – außer gegen seinen Verwandten, gegen seinen Herrn und gegen seinen Lehnsmann, wenn die Klage an Leib, Gesundheit oder an sein Recht geht.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-60-s2-r1",
+       "typ": "Rechtssatz",
+       "satz": "Der Richter soll den zum Vorsprecher geben, um den man zuerst bittet, und keinen anderen, es sei denn, dieser wird mit Recht davon befreit.",
+       "adressat": "rolle:richter",
+       "modalitaet": "muss",
+       "handlung": "den zuerst Erbetenen zum Vorsprecher geben",
+       "objekt": null,
+       "objekt_rolle": "rolle:vorsprecher",
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "De richtere sal to uorespraken gheuen, wen men erst biddet unde ninen andren, he ne werde des ledich mit rechte.",
+       "beleg": "lr-i-60 § 2",
+       "begriffe": [
+        "begriff:klage"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-60-s2-r2",
+       "typ": "Rechtssatz",
+       "satz": "Niemand darf es ablehnen, Vorsprecher zu sein innerhalb des Gerichts, in dem er wohnt oder Gut hat oder in dem er selbst Recht fordert – außer gegen seinen Verwandten, gegen seinen Herrn und gegen seinen Lehnsmann, wenn die Klage an Leib, Gesundheit oder an sein Recht geht.",
+       "adressat": "rolle:person",
+       "modalitaet": "darf_nicht",
+       "handlung": "den Dienst als Vorsprecher verweigern",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": "innerhalb des Gerichts, in dem er wohnt, Gut hat oder Recht fordert",
+       "ausnahme": "gegen Verwandte, Herrn oder Mann, wenn es an Leib, Gesundheit oder Recht geht",
+       "wortlaut": "Voresprake ne mach nin man weygheren to wesende binnen den richte, dar he wonachtich is eder göd binnen heuet, eder dar he recht uorderet ane uppe sinen mach eder uppe sinen herren vnde uppe sinen man, ofte de claghe an lif eder an sunt eder an sin recht gad.",
+       "beleg": "lr-i-60 § 2",
+       "begriffe": [
+        "begriff:klage"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-60-s3",
@@ -30080,21 +30292,41 @@
      "text_ocr": "Swar de man recht uorderet, dar sal he rechtes pleghen unde helpen.",
      "text_original": {
       "text": "Swar de man recht uorderet, dar sal he rechtes pleghen unde helpen.",
-      "provenienz": "quelle"
+      "provenienz": "quelle",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
      "ocr_hinweise": [],
      "uebersetzung_frei": {
       "text": "Wo jemand Recht fordert, dort soll er auch Recht gewähren und helfen.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-60-s3-r1",
+       "typ": "Rechtssatz",
+       "satz": "Wo jemand Recht fordert, dort soll er auch Recht gewähren und helfen.",
+       "adressat": "rolle:person",
+       "modalitaet": "muss",
+       "handlung": "dort Recht leisten, wo er selbst Recht fordert",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Swar de man recht uorderet, dar sal he rechtes pleghen unde helpen.",
+       "beleg": "lr-i-60 § 3",
+       "begriffe": [
+        "begriff:gerichtspflicht"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     }
    ]
   },
   {
    "id": "lr-i-61",
    "typ": "Artikel",
-   "stufe": "basis",
+   "stufe": "vertieft",
    "buch": "lr-i",
    "artikel": 61,
    "zitierform": "Ldr. I 61",
@@ -30109,21 +30341,48 @@
     "provenienz": "ki-entwurf"
    },
    "begriffe": {
-    "ids": [],
+    "ids": [
+     "begriff:klage",
+     "begriff:buergschaft",
+     "begriff:gewette"
+    ],
     "provenienz": "ki-entwurf"
    },
    "rollen": {
-    "ids": [],
+    "ids": [
+     "rolle:vorsprecher",
+     "rolle:richter",
+     "rolle:klaeger",
+     "rolle:buerge",
+     "rolle:priester"
+    ],
     "provenienz": "ki-entwurf"
    },
-   "querverweise": [],
+   "querverweise": [
+    {
+     "ziel": "lr-i-60",
+     "art": "inhaltlich",
+     "grund": "Vorsprecher",
+     "provenienz": "ki-entwurf"
+    },
+    {
+     "ziel": "lr-i-62",
+     "art": "inhaltlich",
+     "grund": "Verfahrensregeln",
+     "provenienz": "ki-entwurf"
+    }
+   ],
    "paragraphen": [
     {
      "id": "lr-i-61-s1",
      "typ": "Paragraph",
      "nr": 1,
      "zitierform": "Ldr. I 61 § 1",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XXVIII",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "32",
       "zeile": 22,
@@ -30141,22 +30400,92 @@
      },
      "text_ocr": "Nin claghere ne darf borgben setten, er de clagh« ghedaghet wirt. Swe ninen borghen hebben ne mach, dar he nin erue ne heuet, den sal des uronen walt behalden, ofte he dor ungherichte claghet eder de claghe up ene gad.",
      "text_original": {
-      "text": "Nin claghere ne darf borgben setten, er de clagh« ghedaghet wirt. Swe ninen borghen hebben ne mach, dar he nin erue ne heuet, den sal des uronen walt behalden, ofte he dor ungherichte claghet eder de claghe up ene gad.",
-      "provenienz": "quelle"
+      "text": "Nin claghere ne darf borghen setten, er de claghe ghedaghet wirt. Swe ninen borghen hebben ne mach, dar he nin erue ne heuet, den sal des uronen walt behalden, ofte he dor ungherichte claghet eder de claghe up ene gad.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "borgben",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "borghen",
+       "beleg_druck": "Druckbild Lübben S. 32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "clagh«",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "claghe",
+       "beleg_druck": "Druckbild Lübben S. 32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "clagh«",
+       "provenienz": "ki-entwurf",
+       "art": "fussnote",
+       "lesung": null,
+       "beleg_druck": "Druckbild Lübben S. 32",
+       "hinweis": "Hs. clagh (Fn. 2)"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Kein Kläger muss Bürgen stellen, bevor die Klage verhandelt wird. Wer keine Bürgen haben kann, weil er dort kein Erbe besitzt, den soll der Fronbote in Gewahrsam nehmen, wenn er wegen eines Verbrechens klagt oder die Klage gegen ihn gerichtet ist.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-61-s1-r1",
+       "typ": "Rechtssatz",
+       "satz": "Kein Kläger muss Bürgen stellen, bevor die Klage verhandelt wird.",
+       "adressat": "rolle:klaeger",
+       "modalitaet": "muss",
+       "handlung": "erst nach Verhandlung der Klage Bürgen stellen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Nin claghere ne darf borghen setten, er de claghe ghedaghet wirt.",
+       "beleg": "lr-i-61 § 1",
+       "begriffe": [
+        "begriff:buergschaft",
+        "begriff:klage"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-61-s1-r2",
+       "typ": "Rechtssatz",
+       "satz": "Wer keine Bürgen haben kann, weil er dort kein Erbe besitzt, den soll der Fronbote in Gewahrsam nehmen, wenn er wegen eines Verbrechens klagt oder die Klage gegen ihn gerichtet ist.",
+       "adressat": "rolle:klaeger",
+       "modalitaet": "wird",
+       "handlung": "vom Fronboten verwahrt, wenn er bei Ungericht keine Bürgen hat",
+       "objekt": null,
+       "objekt_rolle": "rolle:fronbote",
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Swe ninen borghen hebben ne mach, dar he nin erue ne heuet, den sal des uronen walt behalden, ofte he dor ungherichte claghet eder de claghe up ene gad.",
+       "beleg": "lr-i-61 § 1",
+       "begriffe": [
+        "begriff:buergschaft",
+        "begriff:klage"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-61-s2",
      "typ": "Paragraph",
      "nr": 2,
      "zitierform": "Ldr. I 61 § 2",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XXV",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": null,
      "handschrift": {
       "seiten": [
@@ -30166,22 +30495,112 @@
      },
      "text_ocr": "Biddet twe man uorespraken to male, dat stad an demc richtere, wellekern he erst ghenen wil. Clagliet sc och to male, dat stad an den richtere, wellekern he erst hören wille, it ne si, dat er en de ersten claghe tughen moghe.",
      "text_original": {
-      "text": "Biddet twe man uorespraken to male, dat stad an demc richtere, wellekern he erst ghenen wil. Clagliet sc och to male, dat stad an den richtere, wellekern he erst hören wille, it ne si, dat er en de ersten claghe tughen moghe.",
-      "provenienz": "quelle"
+      "text": "Biddet twe man uorespraken to male, dat stad an deme richtere, wellekern he erst gheuen wil. Claghet se och to male, dat stad an den richtere, wellekern he erst horen wille, it ne si, dat er en de ersten claghe tüghen moghe.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "demc",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "deme",
+       "beleg_druck": "Druckbild Lübben S. 32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "ghenen",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "gheuen",
+       "beleg_druck": "Druckbild Lübben S. 32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "Clagliet",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "Claghet",
+       "beleg_druck": "Druckbild Lübben S. 32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "sc",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "se",
+       "beleg_druck": "Druckbild Lübben S. 32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "hören",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "horen",
+       "beleg_druck": "Druckbild Lübben S. 32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "tughen",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "tüghen",
+       "beleg_druck": "Druckbild Lübben S. 32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "Biddet",
+       "provenienz": "ki-entwurf",
+       "art": "fussnote",
+       "lesung": null,
+       "beleg_druck": "Druckbild Lübben S. 32",
+       "hinweis": "Fn. 1: In der Hs. ist die Ordnung (von I 60 § 3 bis 62) so, wie hier gedruckt; in anderen Hss. anders."
+      },
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ö",
+       "lesung": null,
+       "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+       "provenienz": "ki-entwurf"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Bitten zwei Männer zugleich um einen Vorsprecher, so entscheidet der Richter, wem er ihn zuerst geben will. Klagen sie auch zugleich, so entscheidet der Richter, wen er zuerst hören will, es sei denn, einer von ihnen kann beweisen, dass er zuerst geklagt hat.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-61-s2-r1",
+       "typ": "Rechtssatz",
+       "satz": "Bitten zwei Männer zugleich um einen Vorsprecher, so entscheidet der Richter, wem er ihn zuerst geben will. Klagen sie auch zugleich, so entscheidet der Richter, wen er zuerst hören will, es sei denn, einer von ihnen kann beweisen, dass er zuerst geklagt hat.",
+       "adressat": "rolle:richter",
+       "modalitaet": "darf",
+       "handlung": "bei gleichzeitigen Bitten oder Klagen die Reihenfolge bestimmen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": "wenn einer seine frühere Klage beweisen kann",
+       "wortlaut": "Biddet twe man uorespraken to male, dat stad an deme richtere, wellekern he erst gheuen wil. Claghet se och to male, dat stad an den richtere, wellekern he erst horen wille, it ne si, dat er en de ersten claghe tüghen moghe.",
+       "beleg": "lr-i-61 § 2",
+       "begriffe": [
+        "begriff:klage"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-61-s3",
      "typ": "Paragraph",
      "nr": 3,
      "zitierform": "Ldr. I 61 § 3",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XXVI",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": null,
      "handschrift": {
       "seiten": [
@@ -30191,22 +30610,87 @@
      },
      "text_ocr": "De stamerc man, missespreket he, he mach sie wol irhalen; versüunet he oc ieneghen man, des uoresprake he is, he mot sie wol irhalen mit enen andren uorespraken.",
      "text_original": {
-      "text": "De stamerc man, missespreket he, he mach sie wol irhalen; versüunet he oc ieneghen man, des uoresprake he is, he mot sie wol irhalen mit enen andren uorespraken.",
-      "provenienz": "quelle"
+      "text": "De stamere man, missespreket he, he mach sic wol irhalen; versümet he oc ieneghen man, des uoresprake he is, he mot sic wol irhalen mit enen andren uorespraken.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "stamerc",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "stamere",
+       "beleg_druck": "Druckbild Lübben S. 32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "sie wol irhalen;",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "sic wol irhalen;",
+       "beleg_druck": "Druckbild Lübben S. 32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "versüunet",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "versümet",
+       "beleg_druck": "Druckbild Lübben S. 32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "sie wol irhalen mit",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "sic wol irhalen mit",
+       "beleg_druck": "Druckbild Lübben S. 32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ü",
+       "lesung": null,
+       "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+       "provenienz": "ki-entwurf"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Ein stammelnder Mann darf, wenn er sich verspricht, seine Rede wiederholen; versäumt er jemanden, dessen Vorsprecher er ist, so darf dieser es mit einem anderen Vorsprecher wiederholen.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-61-s3-r1",
+       "typ": "Rechtssatz",
+       "satz": "Ein stammelnder Mann darf, wenn er sich verspricht, seine Rede wiederholen; versäumt er jemanden, dessen Vorsprecher er ist, so darf dieser es mit einem anderen Vorsprecher wiederholen.",
+       "adressat": "rolle:person",
+       "modalitaet": "darf",
+       "handlung": "als Stammler seine Rede wiederholen; die Partei darf mit anderem Vorsprecher wiederholen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "De stamere man, missespreket he, he mach sic wol irhalen; versümet he oc ieneghen man, des uoresprake he is, he mot sic wol irhalen mit enen andren uorespraken.",
+       "beleg": "lr-i-61 § 3",
+       "begriffe": [
+        "begriff:klage"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-61-s4",
      "typ": "Paragraph",
      "nr": 4,
      "zitierform": "Ldr. I 61 § 4",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XXVII",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": null,
      "handschrift": {
       "seiten": [
@@ -30216,15 +30700,96 @@
      },
      "text_ocr": "Iewelik man mot wol uoresprake sin in deme lande to sassen to lantrechte, den men an sinen rechte nicht bescheiden ne mach, ane papen. Borglien mot he auer selten, dar he nin erue ne heuet, uor des richteres wedde unde uor böte, ofte he se uorboret, unde er nicht.",
      "text_original": {
-      "text": "Iewelik man mot wol uoresprake sin in deme lande to sassen to lantrechte, den men an sinen rechte nicht bescheiden ne mach, ane papen. Borglien mot he auer selten, dar he nin erue ne heuet, uor des richteres wedde unde uor böte, ofte he se uorboret, unde er nicht.",
-      "provenienz": "quelle"
+      "text": "Iewelik man mot wol uoresprake sin in deme lande to sassen to lantrechte, den men an sinen rechte nicht beschelden ne mach, ane papen. Borghen mot he auer setten, dar he nin erue ne heuet, uor des richteres wedde unde uor bote, ofte he se uorboret, unde er nicht.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "bescheiden",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "beschelden",
+       "beleg_druck": "Druckbild Lübben S. 32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "Borglien",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "Borghen",
+       "beleg_druck": "Druckbild Lübben S. 32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "selten,",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "setten,",
+       "beleg_druck": "Druckbild Lübben S. 32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "böte,",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "bote,",
+       "beleg_druck": "Druckbild Lübben S. 32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ö",
+       "lesung": null,
+       "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+       "provenienz": "ki-entwurf"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Jeder Mann darf im Land Sachsen nach Landrecht Vorsprecher sein, sofern man ihn an seinem Recht nicht anfechten kann, ausgenommen Priester. Bürgen muss er aber stellen, wo er kein Erbe hat, für das Gewette des Richters und für die Buße, falls er sie verwirkt, sonst nicht.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-61-s4-r1",
+       "typ": "Rechtssatz",
+       "satz": "Jeder Mann darf im Land Sachsen nach Landrecht Vorsprecher sein, sofern man ihn an seinem Recht nicht anfechten kann, ausgenommen Priester.",
+       "adressat": "rolle:person",
+       "modalitaet": "darf",
+       "handlung": "im Land Sachsen nach Landrecht Vorsprecher sein",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": "wenn er an seinem Recht unbescholten ist",
+       "ausnahme": "Priester",
+       "wortlaut": "Iewelik man mot wol uoresprake sin in deme lande to sassen to lantrechte, den men an sinen rechte nicht beschelden ne mach, ane papen.",
+       "beleg": "lr-i-61 § 4",
+       "begriffe": [
+        "begriff:klage"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-61-s4-r2",
+       "typ": "Rechtssatz",
+       "satz": "Bürgen muss er aber stellen, wo er kein Erbe hat, für das Gewette des Richters und für die Buße, falls er sie verwirkt, sonst nicht.",
+       "adressat": "rolle:vorsprecher",
+       "modalitaet": "muss",
+       "handlung": "Bürgen für Gewette und Buße stellen, wo er kein Erbe hat",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Borghen mot he auer setten, dar he nin erue ne heuet, uor des richteres wedde unde uor bote, ofte he se uorboret, unde er nicht.",
+       "beleg": "lr-i-61 § 4",
+       "begriffe": [
+        "begriff:buergschaft",
+        "begriff:gewette",
+        "begriff:busse-wergeld"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-61-s5",
@@ -30249,22 +30814,51 @@
      },
      "text_ocr": "Swen de man to uorespraken nimpt, de mot sin wort spreken um alle de claghe, de men up ene claghen wil eder de he to claghende heued, de wile he eme mit rechte nicht benomen ne werd, eder er en des anderen nicht af nc gad.",
      "text_original": {
-      "text": "Swen de man to uorespraken nimpt, de mot sin wort spreken um alle de claghe, de men up ene claghen wil eder de he to claghende heued, de wile he eme mit rechte nicht benomen ne werd, eder er en des anderen nicht af nc gad.",
-      "provenienz": "quelle"
+      "text": "Swen de man to uorespraken nimpt, de mot sin wort spreken um alle de claghe, de men up ene claghen wil eder de he to claghende heued, de wile he eme mit rechte nicht benomen ne werd, eder er en des anderen nicht af ne gad.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "nc",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "ne",
+       "beleg_druck": "Druckbild Lübben S. 32"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Wen jemand zum Vorsprecher nimmt, der muss für ihn in allen Klagen sprechen, die man gegen ihn erheben will oder die er selbst zu klagen hat, solange er ihm nicht mit Recht abgenommen wird oder einer vom anderen zurücktritt.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-61-s5-r1",
+       "typ": "Rechtssatz",
+       "satz": "Wen jemand zum Vorsprecher nimmt, der muss für ihn in allen Klagen sprechen, die man gegen ihn erheben will oder die er selbst zu klagen hat, solange er ihm nicht mit Recht abgenommen wird oder einer vom anderen zurücktritt.",
+       "adressat": "rolle:vorsprecher",
+       "modalitaet": "muss",
+       "handlung": "in allen Klagen für seine Partei sprechen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": "bis er ihm mit Recht abgenommen wird oder einer zurücktritt",
+       "ausnahme": null,
+       "wortlaut": "Swen de man to uorespraken nimpt, de mot sin wort spreken um alle de claghe, de men up ene claghen wil eder de he to claghende heued, de wile he eme mit rechte nicht benomen ne werd, eder er en des anderen nicht af ne gad.",
+       "beleg": "lr-i-61 § 5",
+       "begriffe": [
+        "begriff:klage"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     }
    ]
   },
   {
    "id": "lr-i-62",
    "typ": "Artikel",
-   "stufe": "basis",
+   "stufe": "vertieft",
    "buch": "lr-i",
    "artikel": 62,
    "zitierform": "Ldr. I 62",
@@ -30279,21 +30873,50 @@
     "provenienz": "ki-entwurf"
    },
    "begriffe": {
-    "ids": [],
+    "ids": [
+     "begriff:klage",
+     "begriff:geruefte",
+     "begriff:gewette",
+     "begriff:zeugenbeweis",
+     "begriff:urteilsschelte"
+    ],
     "provenienz": "ki-entwurf"
    },
    "rollen": {
-    "ids": [],
+    "ids": [
+     "rolle:richter",
+     "rolle:klaeger",
+     "rolle:vorsprecher",
+     "rolle:beklagter",
+     "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
    },
-   "querverweise": [],
+   "querverweise": [
+    {
+     "ziel": "lr-i-60",
+     "art": "inhaltlich",
+     "grund": "Vorsprecher",
+     "provenienz": "ki-entwurf"
+    },
+    {
+     "ziel": "lr-i-53",
+     "art": "inhaltlich",
+     "grund": "Gewette",
+     "provenienz": "ki-entwurf"
+    }
+   ],
    "paragraphen": [
     {
      "id": "lr-i-62-s1",
      "typ": "Paragraph",
      "nr": 1,
      "zitierform": "Ldr. I 62 § 1",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XXIX",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "32",
       "zeile": 30,
@@ -30311,15 +30934,87 @@
      },
      "text_ocr": "Men ne sal nemende dwinghen to niner claghe, der he uor gherichte nicht begunt ne heued. Maulich mot sincs schaden wol swighen, de wile he wil. Screyt auer he dat nicht, dat mot he vuluorderen mit rechte, wante dat nicht is der claghe begin.",
      "text_original": {
-      "text": "Men ne sal nemende dwinghen to niner claghe, der he uor gherichte nicht begunt ne heued. Maulich mot sincs schaden wol swighen, de wile he wil. Screyt auer he dat nicht, dat mot he vuluorderen mit rechte, wante dat nicht is der claghe begin.",
-      "provenienz": "quelle"
+      "text": "Men ne sal nemende dwinghen to niner claghe, der he uor gherichte nicht begunt ne heued. Manlich mot sines schaden wol swighen, de wile he wil. Screyt auer he dat rucht, dat mot he vuluorderen mit rechte, wante dat rucht is der claghe begin.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "Maulich",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "Manlich",
+       "beleg_druck": "Druckbild Lübben S. 32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "sincs",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "sines",
+       "beleg_druck": "Druckbild Lübben S. 32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "nicht,",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "rucht,",
+       "beleg_druck": "Druckbild Lübben S. 32"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "nicht is",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "rucht is",
+       "beleg_druck": "Druckbild Lübben S. 32"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Man soll niemanden zu einer Klage zwingen, die er vor Gericht nicht begonnen hat. Jeder darf über seinen Schaden schweigen, solange er will. Erhebt er aber das Gerüfte, so muss er die Sache nach Recht verfolgen, denn das ist der Beginn der Klage.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-62-s1-r1",
+       "typ": "Rechtssatz",
+       "satz": "Man soll niemanden zu einer Klage zwingen, die er vor Gericht nicht begonnen hat. Jeder darf über seinen Schaden schweigen, solange er will.",
+       "adressat": "rolle:person",
+       "modalitaet": "darf",
+       "handlung": "über seinen Schaden schweigen; niemand wird zur Klage gezwungen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Men ne sal nemende dwinghen to niner claghe, der he uor gherichte nicht begunt ne heued. Manlich mot sines schaden wol swighen, de wile he wil.",
+       "beleg": "lr-i-62 § 1",
+       "begriffe": [
+        "begriff:klage"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-62-s1-r2",
+       "typ": "Rechtssatz",
+       "satz": "Erhebt er aber das Gerüfte, so muss er die Sache nach Recht verfolgen, denn das ist der Beginn der Klage.",
+       "adressat": "rolle:klaeger",
+       "modalitaet": "muss",
+       "handlung": "nach erhobenem Gerüfte die Sache gerichtlich verfolgen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Screyt auer he dat rucht, dat mot he vuluorderen mit rechte, wante dat rucht is der claghe begin.",
+       "beleg": "lr-i-62 § 1",
+       "begriffe": [
+        "begriff:geruefte",
+        "begriff:klage"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-62-s2",
@@ -30344,21 +31039,55 @@
      "text_ocr": "Swe sin swert tud vppe enes anderen mannes scaden, dat suert scal des richters sin.",
      "text_original": {
       "text": "Swe sin swert tud vppe enes anderen mannes scaden, dat suert scal des richters sin.",
-      "provenienz": "quelle"
+      "provenienz": "quelle",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "Swe sin swert",
+       "provenienz": "ki-entwurf",
+       "art": "fussnote",
+       "lesung": null,
+       "beleg_druck": "Druckbild Lübben S. 32",
+       "hinweis": "§ fehlt in der Hs., ergänzt aus dem cod. gloss. Old. (Lübben S. 33 Fn. 1)"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Wer sein Schwert zum Schaden eines anderen zieht, dessen Schwert soll dem Richter gehören.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-62-s2-r1",
+       "typ": "Rechtssatz",
+       "satz": "Wer sein Schwert zum Schaden eines anderen zieht, dessen Schwert soll dem Richter gehören.",
+       "adressat": "rolle:person",
+       "modalitaet": "wird",
+       "handlung": "das zum Schaden eines anderen gezogene Schwert an den Richter verlieren",
+       "objekt": null,
+       "objekt_rolle": "rolle:richter",
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Swe sin swert tud vppe enes anderen mannes scaden, dat suert scal des richters sin.",
+       "beleg": "lr-i-62 § 2",
+       "begriffe": [
+        "begriff:ungericht"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-62-s3",
      "typ": "Paragraph",
      "nr": 3,
      "zitierform": "Ldr. I 62 § 3",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XXX",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "33",
       "zeile": 1,
@@ -30377,14 +31106,44 @@
      "text_ocr": "Umme blöt gheruchte weddet en man dre schillinghe, ofte he eme night ne uolghet na rechte.",
      "text_original": {
       "text": "Umme blöt gheruchte weddet en man dre schillinghe, ofte he eme night ne uolghet na rechte.",
-      "provenienz": "quelle"
+      "provenienz": "quelle",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ö",
+       "lesung": null,
+       "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+       "provenienz": "ki-entwurf"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Für ein bloßes Gerüfte schuldet jemand drei Schillinge Gewette, wenn er es nicht nach Recht verfolgt.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-62-s3-r1",
+       "typ": "Rechtssatz",
+       "satz": "Für ein bloßes Gerüfte schuldet jemand drei Schillinge Gewette, wenn er es nicht nach Recht verfolgt.",
+       "adressat": "rolle:klaeger",
+       "modalitaet": "muss",
+       "handlung": "für ein nicht verfolgtes Gerüfte drei Schillinge Gewette zahlen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Umme blöt gheruchte weddet en man dre schillinghe, ofte he eme night ne uolghet na rechte.",
+       "beleg": "lr-i-62 § 3",
+       "begriffe": [
+        "begriff:geruefte",
+        "begriff:gewette"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-62-s4",
@@ -30410,14 +31169,45 @@
      "text_ocr": "Vuluorderet he auer sine claghe na rechte ane camp vnde untgad eme ghene mit unschult, he blift des ane schaden, he ne hebbe ene camplike anghesproken.",
      "text_original": {
       "text": "Vuluorderet he auer sine claghe na rechte ane camp vnde untgad eme ghene mit unschult, he blift des ane schaden, he ne hebbe ene camplike anghesproken.",
-      "provenienz": "quelle"
+      "provenienz": "quelle",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "camp vnde",
+       "provenienz": "ki-entwurf",
+       "art": "fussnote",
+       "lesung": null,
+       "beleg_druck": "Druckbild Lübben S. 33",
+       "hinweis": "Fn. 2: Hs. clamp; Fn. 3: Hs. untgad he eme ghene"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Verfolgt er aber seine Klage nach Recht ohne Kampf und entgeht ihm der Gegner mit dem Unschuldseid, so bleibt er ohne Schaden, es sei denn, er hat ihn zum Kampf angesprochen.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-62-s4-r1",
+       "typ": "Rechtssatz",
+       "satz": "Verfolgt er aber seine Klage nach Recht ohne Kampf und entgeht ihm der Gegner mit dem Unschuldseid, so bleibt er ohne Schaden, es sei denn, er hat ihn zum Kampf angesprochen.",
+       "adressat": "rolle:klaeger",
+       "modalitaet": "wird",
+       "handlung": "schadlos bleiben, wenn der Gegner sich mit Unschuldseid befreit",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": "bei Klage ohne Kampf",
+       "ausnahme": "wenn er ihn zum Kampf angesprochen hat",
+       "wortlaut": "Vuluorderet he auer sine claghe na rechte ane camp vnde untgad eme ghene mit unschult, he blift des ane schaden, he ne hebbe ene camplike anghesproken.",
+       "beleg": "lr-i-62 § 4",
+       "begriffe": [
+        "begriff:klage",
+        "begriff:unschuldseid"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-62-s5",
@@ -30443,21 +31233,46 @@
      "text_ocr": "Ne wet hes uredebrekers namen nicht, he beclaghe ene unbenomet.",
      "text_original": {
       "text": "Ne wet hes uredebrekers namen nicht, he beclaghe ene unbenomet.",
-      "provenienz": "quelle"
+      "provenienz": "quelle",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
      "ocr_hinweise": [],
      "uebersetzung_frei": {
       "text": "Kennt er den Namen des Friedensbrechers nicht, so verklage er ihn ohne Namen.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-62-s5-r1",
+       "typ": "Rechtssatz",
+       "satz": "Kennt er den Namen des Friedensbrechers nicht, so verklage er ihn ohne Namen.",
+       "adressat": "rolle:klaeger",
+       "modalitaet": "darf",
+       "handlung": "einen unbekannten Friedensbrecher ohne Namen verklagen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Ne wet hes uredebrekers namen nicht, he beclaghe ene unbenomet.",
+       "beleg": "lr-i-62 § 5",
+       "begriffe": [
+        "begriff:klage",
+        "begriff:friedensbruch"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-62-s6",
      "typ": "Paragraph",
      "nr": 6,
      "zitierform": "Ldr. I 62 § 6",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XXXI",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "33",
       "zeile": 6,
@@ -30475,22 +31290,89 @@
      },
      "text_ocr": "Ghetüghes sal men ouer ses wehen vulcomen, des sie de man anewint, eder to hant, ofte he wil. Sal men auer eghen tughen, dat mot to haut eder to deme nesten dinghe gheschen.",
      "text_original": {
-      "text": "Ghetüghes sal men ouer ses wehen vulcomen, des sie de man anewint, eder to hant, ofte he wil. Sal men auer eghen tughen, dat mot to haut eder to deme nesten dinghe gheschen.",
-      "provenienz": "quelle"
+      "text": "Ghetüghes sal men ouer ses weken vulcomen, des sic de man anewint, eder to hant, ofte he wil. Sal men auer eghen tughen, dat mot to hant eder to deme nesten dinghe gheschen.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "wehen",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "weken",
+       "beleg_druck": "Druckbild Lübben S. 33"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "sie",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "sic",
+       "beleg_druck": "Druckbild Lübben S. 33"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "haut",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "hant",
+       "beleg_druck": "Druckbild Lübben S. 33"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "Ghetüghes",
+       "provenienz": "ki-entwurf",
+       "art": "fussnote",
+       "lesung": null,
+       "beleg_druck": "Druckbild Lübben S. 33",
+       "hinweis": "„weken“: fehlt Hs.; in der Tafel steht es (Fn. 4)"
+      },
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ü",
+       "lesung": null,
+       "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+       "provenienz": "ki-entwurf"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Ein Zeugnis soll man binnen sechs Wochen erbringen, wenn der Mann sich dazu erbietet, oder sofort, wenn er will. Soll man aber Eigen bezeugen, so muss das sofort oder im nächsten Ding geschehen.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-62-s6-r1",
+       "typ": "Rechtssatz",
+       "satz": "Ein Zeugnis soll man binnen sechs Wochen erbringen, wenn der Mann sich dazu erbietet, oder sofort, wenn er will. Soll man aber Eigen bezeugen, so muss das sofort oder im nächsten Ding geschehen.",
+       "adressat": "rolle:person",
+       "modalitaet": "muss",
+       "handlung": "angebotenes Zeugnis binnen sechs Wochen erbringen, über Eigen sofort oder im nächsten Ding",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Ghetüghes sal men ouer ses weken vulcomen, des sic de man anewint, eder to hant, ofte he wil. Sal men auer eghen tughen, dat mot to hant eder to deme nesten dinghe gheschen.",
+       "beleg": "lr-i-62 § 6",
+       "begriffe": [
+        "begriff:zeugenbeweis",
+        "begriff:eigen"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-62-s7",
      "typ": "Paragraph",
      "nr": 7,
      "zitierform": "Ldr. I 62 § 7",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "I",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "33",
       "zeile": 9,
@@ -30508,15 +31390,52 @@
      },
      "text_ocr": "De riehtere sal iümber den man uraghen, ofte he an sines uorespraken wort ie, unde sal ordels twischen twier manne rede uraghen. Vraghet he na modwillen, nicht na rechte, dat ne schadet noch it ne uromet erer newedder.",
      "text_original": {
-      "text": "De riehtere sal iümber den man uraghen, ofte he an sines uorespraken wort ie, unde sal ordels twischen twier manne rede uraghen. Vraghet he na modwillen, nicht na rechte, dat ne schadet noch it ne uromet erer newedder.",
-      "provenienz": "quelle"
+      "text": "De richtere sal iümber den man uraghen, ofte he an sines uorespraken wort ie, unde sal ordels twischen twier manne rede uraghen. Vraghet he na modwillen, nicht na rechte, dat ne schadet noch it ne uromet erer newedder.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "riehtere",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "richtere",
+       "beleg_druck": "Druckbild Lübben S. 33"
+      },
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ü",
+       "lesung": null,
+       "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+       "provenienz": "ki-entwurf"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Der Richter soll den Mann jedes Mal fragen, ob er das Wort seines Vorsprechers bestätigt, und er soll nach dem Urteil zwischen den Reden zweier Männer fragen. Fragt er aus Willkür und nicht nach Recht, so schadet und nützt das keinem von beiden.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-62-s7-r1",
+       "typ": "Rechtssatz",
+       "satz": "Der Richter soll den Mann jedes Mal fragen, ob er das Wort seines Vorsprechers bestätigt, und er soll nach dem Urteil zwischen den Reden zweier Männer fragen. Fragt er aus Willkür und nicht nach Recht, so schadet und nützt das keinem von beiden.",
+       "adressat": "rolle:richter",
+       "modalitaet": "muss",
+       "handlung": "jede Partei fragen, ob sie das Wort ihres Vorsprechers bestätigt, und nach Urteil fragen",
+       "objekt": null,
+       "objekt_rolle": "rolle:vorsprecher",
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "De richtere sal iümber den man uraghen, ofte he an sines uorespraken wort ie, unde sal ordels twischen twier manne rede uraghen. Vraghet he na modwillen, nicht na rechte, dat ne schadet noch it ne uromet erer newedder.",
+       "beleg": "lr-i-62 § 7",
+       "begriffe": [
+        "begriff:klage"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-62-s8",
@@ -30542,14 +31461,34 @@
      "text_ocr": "Swelikes ordels men erst bedet, dat sal men erst vinden.",
      "text_original": {
       "text": "Swelikes ordels men erst bedet, dat sal men erst vinden.",
-      "provenienz": "quelle"
+      "provenienz": "quelle",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
      "ocr_hinweise": [],
      "uebersetzung_frei": {
       "text": "Welches Urteil man zuerst erbittet, das soll man auch zuerst finden.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-62-s8-r1",
+       "typ": "Rechtssatz",
+       "satz": "Welches Urteil man zuerst erbittet, das soll man auch zuerst finden.",
+       "adressat": "rolle:person",
+       "modalitaet": "muss",
+       "handlung": "das zuerst erbetene Urteil zuerst finden",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Swelikes ordels men erst bedet, dat sal men erst vinden.",
+       "beleg": "lr-i-62 § 8",
+       "begriffe": [
+        "begriff:urteilsschelte"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-62-s9",
@@ -30575,14 +31514,44 @@
      "text_ocr": "De claghere unde uppe den de claghe gad, moten sprake hebben vmme iewelike dingh drie, also langhe bet se des uronen bode weder in lade.",
      "text_original": {
       "text": "De claghere unde uppe den de claghe gad, moten sprake hebben vmme iewelike dingh drie, also langhe bet se des uronen bode weder in lade.",
-      "provenienz": "quelle"
+      "provenienz": "quelle",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "de claghe",
+       "provenienz": "ki-entwurf",
+       "art": "fussnote",
+       "lesung": null,
+       "beleg_druck": "Druckbild Lübben S. 33",
+       "hinweis": "„de“ kursiv, fehlt Hs. (Fn. 5)"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Der Kläger und der Beklagte dürfen sich zu jeder Sache dreimal beraten, und zwar so lange, bis der Fronbote sie wieder hereinruft.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-62-s9-r1",
+       "typ": "Rechtssatz",
+       "satz": "Der Kläger und der Beklagte dürfen sich zu jeder Sache dreimal beraten, und zwar so lange, bis der Fronbote sie wieder hereinruft.",
+       "adressat": "rolle:beklagter",
+       "modalitaet": "darf",
+       "handlung": "ebenso wie der Kläger sich dreimal je Sache beraten",
+       "objekt": null,
+       "objekt_rolle": "rolle:klaeger",
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "De claghere unde uppe den de claghe gad, moten sprake hebben vmme iewelike dingh drie, also langhe bet se des uronen bode weder in lade.",
+       "beleg": "lr-i-62 § 9",
+       "begriffe": [
+        "begriff:klage"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-62-s10",
@@ -30607,22 +31576,55 @@
      },
      "text_ocr": "In allen Steden is gherichte, dar de richtere mid ordelen richtet.",
      "text_original": {
-      "text": "In allen Steden is gherichte, dar de richtere mid ordelen richtet.",
-      "provenienz": "quelle"
+      "text": "In allen steden is gherichte, dar de richtere mid ordelen richtet.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "Steden",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "steden",
+       "beleg_druck": "Druckbild Lübben S. 33"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Überall dort ist Gericht, wo der Richter mit Urteilen richtet.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-62-s10-r1",
+       "typ": "Rechtssatz",
+       "satz": "Überall dort ist Gericht, wo der Richter mit Urteilen richtet.",
+       "adressat": "rolle:richter",
+       "modalitaet": "ist",
+       "handlung": "Gericht ist überall, wo er mit Urteilen richtet",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "In allen steden is gherichte, dar de richtere mid ordelen richtet.",
+       "beleg": "lr-i-62 § 10",
+       "begriffe": [
+        "begriff:gerichtspflicht"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-62-s11",
      "typ": "Paragraph",
      "nr": 11,
      "zitierform": "Ldr. I 62 § 11",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "II",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "33",
       "zeile": 18,
@@ -30641,21 +31643,41 @@
      "text_ocr": "Openbare ne sal de man vor gherichte nicht spreken, sint he uorespraken heuet, men uraghet ene de richtere, ofte he an sines uorespraken wort ie, he mod wol spreken ia eder nen eder ghesprekes bidden.",
      "text_original": {
       "text": "Openbare ne sal de man vor gherichte nicht spreken, sint he uorespraken heuet, men uraghet ene de richtere, ofte he an sines uorespraken wort ie, he mod wol spreken ia eder nen eder ghesprekes bidden.",
-      "provenienz": "quelle"
+      "provenienz": "quelle",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
      "ocr_hinweise": [],
      "uebersetzung_frei": {
       "text": "Sobald jemand einen Vorsprecher hat, soll er vor Gericht nicht mehr selbst öffentlich sprechen; fragt ihn aber der Richter, ob er das Wort seines Vorsprechers bestätigt, so darf er Ja oder Nein sagen oder um Beratung bitten.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-62-s11-r1",
+       "typ": "Rechtssatz",
+       "satz": "Sobald jemand einen Vorsprecher hat, soll er vor Gericht nicht mehr selbst öffentlich sprechen; fragt ihn aber der Richter, ob er das Wort seines Vorsprechers bestätigt, so darf er Ja oder Nein sagen oder um Beratung bitten.",
+       "adressat": "rolle:person",
+       "modalitaet": "darf_nicht",
+       "handlung": "vor Gericht selbst sprechen, wenn er einen Vorsprecher hat",
+       "objekt": null,
+       "objekt_rolle": "rolle:vorsprecher",
+       "bedingung": null,
+       "ausnahme": "Ja, Nein oder Bitte um Beratung auf Frage des Richters",
+       "wortlaut": "Openbare ne sal de man vor gherichte nicht spreken, sint he uorespraken heuet, men uraghet ene de richtere, ofte he an sines uorespraken wort ie, he mod wol spreken ia eder nen eder ghesprekes bidden.",
+       "beleg": "lr-i-62 § 11",
+       "begriffe": [
+        "begriff:klage"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     }
    ]
   },
   {
    "id": "lr-i-63",
    "typ": "Artikel",
-   "stufe": "basis",
+   "stufe": "vertieft",
    "buch": "lr-i",
    "artikel": 63,
    "zitierform": "Ldr. I 63",
@@ -30670,21 +31692,56 @@
     "provenienz": "ki-entwurf"
    },
    "begriffe": {
-    "ids": [],
+    "ids": [
+     "begriff:zweikampf",
+     "begriff:klage",
+     "begriff:friedensbruch",
+     "begriff:eid",
+     "begriff:ebenbuertigkeit"
+    ],
     "provenienz": "ki-entwurf"
    },
    "rollen": {
-    "ids": [],
+    "ids": [
+     "rolle:richter",
+     "rolle:klaeger",
+     "rolle:beklagter",
+     "rolle:fronbote",
+     "rolle:schoeffe"
+    ],
     "provenienz": "ki-entwurf"
    },
-   "querverweise": [],
+   "querverweise": [
+    {
+     "ziel": "lr-i-51",
+     "art": "inhaltlich",
+     "grund": "Kampf und Ebenbürtigkeit",
+     "provenienz": "ki-entwurf"
+    },
+    {
+     "ziel": "lr-i-64",
+     "art": "inhaltlich",
+     "grund": "Kampf gegen einen Toten",
+     "provenienz": "ki-entwurf"
+    },
+    {
+     "ziel": "lr-i-65",
+     "art": "inhaltlich",
+     "grund": "Ausbleiben zum Kampf",
+     "provenienz": "ki-entwurf"
+    }
+   ],
    "paragraphen": [
     {
      "id": "lr-i-63-s1",
      "typ": "Paragraph",
      "nr": 1,
      "zitierform": "Ldr. I 63 § 1",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "III",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: IIII, V"
+     },
      "luebben": {
       "seite": "33",
       "zeile": 21,
@@ -30703,16 +31760,164 @@
      },
      "text_ocr": "Swe campliken groten wil enen sinen ghenot, de mot bidden den richtere, dat he sie vnderwinden mote sines vredebrekeres to rechte, den he dar se. Als eme dat mit ordelen irdelt wert, dat het don mote, so vraghe he, wo he sie sines underwinden sole, dat it eme helplik si to sinen rechte; so vmt me to rechte: ghetoghentlike bi sinen houetgate. Swen he sie sines underwunden heuet unde mit orloue ghelaten, so sal he eme cundigh don, war umme he sie sines underwunden hebbe; dat mach he don to hant ofte he wil eder sprake dar umme hebben. So mot he ene schuldeghen, dat he den vrede an eme ghebroken hebbe, antwer uppes coninghes Straten eder in den dorpe; to weliker wis he ene ghebroken hebbe, to der wis claghe he up ene. So schuldeghe he ene auer, dat t he enc ghewundet hebbc unde de not an eine ghedan, de he wol bewisen moghe. So wise he de wunden, eder dhe naren, ofte se hei is. So claglie he uort, dat he ene berouet hebbe sines gödes, undc eine des so uele ghenomen, dat it nicht vndurcr ne si, it ne si wol campwerdich. Dese dre ungherichte sal he tomale claghen. Swelich ere he uorswighet, «.2. he heuet sinen camp uorlorn.",
      "text_original": {
-      "text": "Swe campliken groten wil enen sinen ghenot, de mot bidden den richtere, dat he sie vnderwinden mote sines vredebrekeres to rechte, den he dar se. Als eme dat mit ordelen irdelt wert, dat het don mote, so vraghe he, wo he sie sines underwinden sole, dat it eme helplik si to sinen rechte; so vmt me to rechte: ghetoghentlike bi sinen houetgate. Swen he sie sines underwunden heuet unde mit orloue ghelaten, so sal he eme cundigh don, war umme he sie sines underwunden hebbe; dat mach he don to hant ofte he wil eder sprake dar umme hebben. So mot he ene schuldeghen, dat he den vrede an eme ghebroken hebbe, antwer uppes coninghes Straten eder in den dorpe; to weliker wis he ene ghebroken hebbe, to der wis claghe he up ene. So schuldeghe he ene auer, dat t he enc ghewundet hebbc unde de not an eine ghedan, de he wol bewisen moghe. So wise he de wunden, eder dhe naren, ofte se hei is. So claglie he uort, dat he ene berouet hebbe sines gödes, undc eine des so uele ghenomen, dat it nicht vndurcr ne si, it ne si wol campwerdich. Dese dre ungherichte sal he tomale claghen. Swelich ere he uorswighet, «.2. he heuet sinen camp uorlorn.",
-      "provenienz": "quelle"
+      "text": "Swe campliken groten wil enen sinen ghenot, de mot bidden den richtere, dat he sic vnderwinden mote sines vredebrekeres to rechte, den he dar se. Als eme dat mit ordelen irdelt wert, dat het don mote, so vraghe he, wo he sic sines underwinden sole, dat it eme helplik si to sinen rechte; so vint me to rechte: ghetoghentlike bi sinen houetgate. Swen he sic sines underwunden heuet unde mit orloue ghelaten, so sal he eme cundigh don, war umme he sic sines underwunden hebbe; dat mach he don to hant ofte he wil eder sprake dar umme hebben. So mot he ene schuldeghen, dat he den vrede an eme ghebroken hebbe, antwer uppes coninghes straten eder in den dorpe; to weliker wis he ene ghebroken hebbe, to der wis claghe he up ene. So schuldeghe he ene auer, dat he ene ghewundet hebbe unde de not an eme ghedan, de he wol bewisen moghe. So wise he de wunden, eder dhe naren, ofte se hel is. So claghe he uort, dat he ene berouet hebbe sines gödes, unde eme des so uele ghenomen, dat it nicht vndurer ne si, it ne si wol campwerdich. Dese dre ungherichte sal he tomale claghen. Swelich ere he uorswighet, he heuet sinen camp uorlorn.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
      "ocr_hinweise": [
       {
        "typ": "OcrHinweis",
-       "art": "unsicher",
-       "ocr": " «.2.",
-       "lesung": "",
-       "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
+       "ocr": "sie vnderwinden",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "sic vnderwinden",
+       "beleg_druck": "Druckbild Lübben S. 33–34"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "sie sines underwinden",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "sic sines underwinden",
+       "beleg_druck": "Druckbild Lübben S. 33–34"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "vmt",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "vint",
+       "beleg_druck": "Druckbild Lübben S. 33–34"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "sie sines underwunden heuet",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "sic sines underwunden heuet",
+       "beleg_druck": "Druckbild Lübben S. 33–34"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "sie sines underwunden hebbe;",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "sic sines underwunden hebbe;",
+       "beleg_druck": "Druckbild Lübben S. 33–34"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "Straten",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "straten",
+       "beleg_druck": "Druckbild Lübben S. 33–34"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "t he enc",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "he ene",
+       "beleg_druck": "Druckbild Lübben S. 33–34"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "hebbc",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "hebbe",
+       "beleg_druck": "Druckbild Lübben S. 33–34"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "eine ghedan,",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "eme ghedan,",
+       "beleg_druck": "Druckbild Lübben S. 33–34"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "hei",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "hel",
+       "beleg_druck": "Druckbild Lübben S. 33–34"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "claglie",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "claghe",
+       "beleg_druck": "Druckbild Lübben S. 33–34"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "undc",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "unde",
+       "beleg_druck": "Druckbild Lübben S. 33–34"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "eine des",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "eme des",
+       "beleg_druck": "Druckbild Lübben S. 33–34"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "vndurcr",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "vndurer",
+       "beleg_druck": "Druckbild Lübben S. 33–34"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "«.2. he",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "he",
+       "beleg_druck": "Druckbild Lübben S. 33–34"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "dat het don",
+       "provenienz": "ki-entwurf",
+       "art": "fussnote",
+       "lesung": null,
+       "beleg_druck": "Druckbild Lübben S. 33–34",
+       "hinweis": "„t“ kursiv; Fn. 6: Hs. he"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "me",
+       "provenienz": "ki-entwurf",
+       "art": "fussnote",
+       "lesung": null,
+       "beleg_druck": "Druckbild Lübben S. 33–34",
+       "hinweis": "„vint me“: Fn. 7: Hs. wint"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "umme",
+       "provenienz": "ki-entwurf",
+       "art": "fussnote",
+       "lesung": null,
+       "beleg_druck": "Druckbild Lübben S. 33–34",
+       "hinweis": "„umme he sic“: „sic“ und (S. 34) „se“ kursiv, fehlen Hs. (Fn. 8; S. 34 Fn. 1)"
+      },
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ö",
+       "lesung": null,
+       "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
        "provenienz": "ki-entwurf"
       }
      ],
@@ -30720,14 +31925,58 @@
       "text": "Wer einen Standesgenossen zum Kampf herausfordern will, muss den Richter bitten, dass er sich seines Friedensbrechers, den er dort sieht, nach Recht bemächtigen dürfe. Wird ihm das durch Urteil erlaubt, so frage er, wie er sich seiner bemächtigen soll, damit es seinem Recht dient; dann wird als Recht gefunden: in gebührender Weise bei seinem Halsausschnitt. Hat er sich seiner bemächtigt und ihn mit Erlaubnis wieder losgelassen, so soll er ihm mitteilen, warum er sich seiner bemächtigt hat; das kann er sofort tun, wenn er will, oder sich darüber beraten. Dann muss er ihn beschuldigen, dass er den Frieden an ihm gebrochen habe, entweder auf des Königs Straße oder im Dorf; auf welche Weise er ihn gebrochen hat, so soll er gegen ihn klagen. Dann beschuldige er ihn weiter, dass er ihn verwundet und ihm die Not zugefügt habe, die er wohl beweisen könne. Dann zeige er die Wunde oder die Narbe, wenn sie verheilt ist. Dann klage er weiter, dass er ihn seines Gutes beraubt und ihm so viel genommen habe, dass es nicht weniger wert sei, als dass es wohl einen Kampf rechtfertige. Diese drei Verbrechen soll er zugleich klagen. Verschweigt er eines davon, so hat er seinen Kampf verloren.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-63-s1-r1",
+       "typ": "Rechtssatz",
+       "satz": "Wer einen Standesgenossen zum Kampf herausfordern will, muss den Richter bitten, dass er sich seines Friedensbrechers, den er dort sieht, nach Recht bemächtigen dürfe. Wird ihm das durch Urteil erlaubt, so frage er, wie er sich seiner bemächtigen soll, damit es seinem Recht dient; dann wird als Recht gefunden: in gebührender Weise bei seinem Halsausschnitt.",
+       "adressat": "rolle:klaeger",
+       "modalitaet": "muss",
+       "handlung": "den Richter bitten, sich des Friedensbrechers bemächtigen zu dürfen, und ihn am Halsausschnitt fassen",
+       "objekt": null,
+       "objekt_rolle": "rolle:richter",
+       "bedingung": "bei einem Standesgenossen",
+       "ausnahme": null,
+       "wortlaut": "Swe campliken groten wil enen sinen ghenot, de mot bidden den richtere, dat he sic vnderwinden mote sines vredebrekeres to rechte, den he dar se. Als eme dat mit ordelen irdelt wert, dat het don mote, so vraghe he, wo he sic sines underwinden sole, dat it eme helplik si to sinen rechte; so vint me to rechte: ghetoghentlike bi sinen houetgate.",
+       "beleg": "lr-i-63 § 1",
+       "begriffe": [
+        "begriff:zweikampf",
+        "begriff:klage"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-63-s1-r2",
+       "typ": "Rechtssatz",
+       "satz": "Diese drei Verbrechen soll er zugleich klagen. Verschweigt er eines davon, so hat er seinen Kampf verloren.",
+       "adressat": "rolle:klaeger",
+       "modalitaet": "muss",
+       "handlung": "Friedensbruch, Verwundung und Raub zugleich klagen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Dese dre ungherichte sal he tomale claghen. Swelich ere he uorswighet, he heuet sinen camp uorlorn.",
+       "beleg": "lr-i-63 § 1",
+       "begriffe": [
+        "begriff:zweikampf",
+        "begriff:friedensbruch",
+        "begriff:klage"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-63-s2",
      "typ": "Paragraph",
      "nr": 2,
      "zitierform": "Ldr. I 63 § 2",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "VI",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "34",
       "zeile": 7,
@@ -30745,22 +31994,117 @@
      },
      "text_ocr": "So spreke he uort: dar sach ic ene suluen unde bescreyde ene mit den rächte; bekant lies, dat is mi lef; ne bekant hes nicht, ic willes ene berichten mid alle den rechte, dat mi dat lantvolk irdelt, eder de schepenen, oft it is under coningges banne. So bidde ghene euer ghewere, de sal men ene don. Doch mot de man sine claghe wol beteren uor der were. Swen de ghewere dan is, so büth ghene sin unschult, dat is en cd, vnde en echte camp, ofte he ene to rechte grot heuet unde oft it dar is, ik mene, ofte het uor lemnesse vulbringhen mach.",
      "text_original": {
-      "text": "So spreke he uort: dar sach ic ene suluen unde bescreyde ene mit den rächte; bekant lies, dat is mi lef; ne bekant hes nicht, ic willes ene berichten mid alle den rechte, dat mi dat lantvolk irdelt, eder de schepenen, oft it is under coningges banne. So bidde ghene euer ghewere, de sal men ene don. Doch mot de man sine claghe wol beteren uor der were. Swen de ghewere dan is, so büth ghene sin unschult, dat is en cd, vnde en echte camp, ofte he ene to rechte grot heuet unde oft it dar is, ik mene, ofte het uor lemnesse vulbringhen mach.",
-      "provenienz": "quelle"
+      "text": "So spreke he uort: dar sach ic ene suluen unde bescreyde ene mit den ruchte; bekant hes, dat is mi lef; ne bekant hes nicht, ic willes ene berichten mid alle den rechte, dat mi dat lantvolk irdelt, eder de schepenen, oft it is under coningges banne. So bidde ghene ener ghewere, de sal men ene don. Doch mot de man sine claghe wol beteren uor der were. Swen de ghewere dan is, so büth ghene sin unschult, dat is en ed, vnde en echte camp, ofte he ene to rechte grot heuet unde oft it dar is, ik mene, ofte het uor lemnesse vulbringhen mach.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "rächte;",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "ruchte;",
+       "beleg_druck": "Druckbild Lübben S. 34"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "lies,",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "hes,",
+       "beleg_druck": "Druckbild Lübben S. 34"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "euer",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "ener",
+       "beleg_druck": "Druckbild Lübben S. 34"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "cd,",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "ed,",
+       "beleg_druck": "Druckbild Lübben S. 34"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "ofte he ene",
+       "provenienz": "ki-entwurf",
+       "art": "fussnote",
+       "lesung": null,
+       "beleg_druck": "Druckbild Lübben S. 34",
+       "hinweis": "„he“ kursiv, fehlt Hs. (Fn. 1)"
+      },
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ü",
+       "lesung": null,
+       "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+       "provenienz": "ki-entwurf"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Dann spreche er weiter: „Dort sah ich ihn selbst und beschrie ihn mit dem Gerüfte; bekennt er es, so ist es mir lieb; bekennt er es nicht, so will ich es ihm mit allem Recht beweisen, das mir das Landvolk zuerkennt, oder die Schöffen, wenn es unter Königsbann geschieht.“ Dann bitte jener um Sicherheit, die soll man ihm geben. Doch darf der Kläger seine Klage vor der Sicherheitsleistung noch verbessern. Ist die Sicherheit geleistet, so bietet jener seine Unschuld an, das ist ein Eid und ein echter Kampf, wenn er ihn rechtmäßig herausgefordert hat und dieser es trotz körperlicher Gebrechen ausfechten kann.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-63-s2-r1",
+       "typ": "Rechtssatz",
+       "satz": "Der Kläger darf seine Klage noch verbessern, bis er dem Beklagten Sicherheit (Gewähr) geleistet hat.",
+       "adressat": "rolle:klaeger",
+       "modalitaet": "darf",
+       "handlung": "seine Klage vor der Sicherheitsleistung verbessern",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Doch mot de man sine claghe wol beteren uor der were.",
+       "beleg": "lr-i-63 § 2",
+       "begriffe": [
+        "begriff:klage",
+        "begriff:gewaehrschaft"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-63-s2-r2",
+       "typ": "Rechtssatz",
+       "satz": "Ist die Gewähr geleistet, bietet der Beklagte seine Unschuld mit Eid und echtem Kampf an, wenn er rechtmäßig herausgefordert ist und es trotz Gebrechen ausfechten kann.",
+       "adressat": "rolle:beklagter",
+       "modalitaet": "darf",
+       "handlung": "nach geleisteter Gewähr seine Unschuld mit Eid und Kampf anbieten",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Swen de ghewere dan is, so büth ghene sin unschult, dat is en ed, vnde en echte camp, ofte he ene to rechte grot heuet unde oft it dar is, ik mene, ofte het uor lemnesse vulbringhen mach.",
+       "beleg": "lr-i-63 § 2",
+       "begriffe": [
+        "begriff:zweikampf",
+        "begriff:eid",
+        "begriff:gewaehrschaft"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-63-s3",
      "typ": "Paragraph",
      "nr": 3,
      "zitierform": "Ldr. I 63 § 3",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "VII",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: VIII"
+     },
      "luebben": {
       "seite": "34",
       "zeile": 16,
@@ -30779,22 +32123,139 @@
      },
      "text_ocr": "Iewelik man mach campes weygheren deine, dede wers gheboren is dan he. De auer bet geboren is, den ne can de wersgheborne nicht uorlegghen mit der beteren bort, ofte he ene ansprect. Kampes mach oc en man weygheren, oft men ene grot na middaghe, it ne were er begunt. De richtere sal oc pleghen enes Schildes unde enes swerdes deme, den men dar schuldeghet, ofte hes bedarf. Kampes mach oc en man sine maghe beweren, ofte se beyde maghe sin, erste het sulf seuede ghewere uppen hilighen, dat se also na maghe sin, dat se dor recht nicht to samende vechten ne solen.",
      "text_original": {
-      "text": "Iewelik man mach campes weygheren deine, dede wers gheboren is dan he. De auer bet geboren is, den ne can de wersgheborne nicht uorlegghen mit der beteren bort, ofte he ene ansprect. Kampes mach oc en man weygheren, oft men ene grot na middaghe, it ne were er begunt. De richtere sal oc pleghen enes Schildes unde enes swerdes deme, den men dar schuldeghet, ofte hes bedarf. Kampes mach oc en man sine maghe beweren, ofte se beyde maghe sin, erste het sulf seuede ghewere uppen hilighen, dat se also na maghe sin, dat se dor recht nicht to samende vechten ne solen.",
-      "provenienz": "quelle"
+      "text": "Iewelik man mach campes weygheren deme, dede wers gheboren is dan he. De auer bet geboren is, den ne can de wersgheborne nicht uorlegghen mit der beteren bort, ofte he ene ansprect. Kampes mach oc en man weygheren, oft men ene grot na middaghe, it ne were er begunt. De richtere sal oc pleghen enes schildes unde enes swerdes deme, den men dar schuldeghet, ofte hes bedarf. Kampes mach oc en man sine maghe beweren, ofte se beyde maghe sin, erste het sulf seuede ghewere uppen hilighen, dat se also na maghe sin, dat se dor recht nicht to samende vechten ne solen.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "deine,",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "deme,",
+       "beleg_druck": "Druckbild Lübben S. 34"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "Schildes",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "schildes",
+       "beleg_druck": "Druckbild Lübben S. 34"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Jeder darf den Kampf verweigern, wenn der Herausforderer schlechter geboren ist als er. Wer aber besser geboren ist, den kann der schlechter Geborene nicht mit Hinweis auf die bessere Geburt abweisen, wenn er von ihm angesprochen wird. Den Kampf darf man auch verweigern, wenn man nach Mittag herausgefordert wird, es sei denn, er war vorher begonnen. Der Richter soll dem Beschuldigten auch Schild und Schwert stellen, wenn er sie braucht. Den Kampf darf man auch gegenüber einem Verwandten verweigern, wenn beide verwandt sind, sofern man selbsiebt auf die Heiligen schwört, dass sie so nahe verwandt sind, dass sie von Rechts wegen nicht gegeneinander kämpfen dürfen.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-63-s3-r1",
+       "typ": "Rechtssatz",
+       "satz": "Jeder darf den Kampf verweigern, wenn der Herausforderer schlechter geboren ist als er.",
+       "adressat": "rolle:person",
+       "modalitaet": "darf",
+       "handlung": "den Kampf mit einem schlechter Geborenen verweigern",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Iewelik man mach campes weygheren deme, dede wers gheboren is dan he.",
+       "beleg": "lr-i-63 § 3",
+       "begriffe": [
+        "begriff:zweikampf",
+        "begriff:ebenbuertigkeit"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-63-s3-r2",
+       "typ": "Rechtssatz",
+       "satz": "Wer aber besser geboren ist, den kann der schlechter Geborene nicht mit Hinweis auf die bessere Geburt abweisen, wenn er von ihm angesprochen wird.",
+       "adressat": "rolle:person",
+       "modalitaet": "darf_nicht",
+       "handlung": "als schlechter Geborener den Kampf mit dem besser Geborenen wegen der Geburt abweisen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "De auer bet geboren is, den ne can de wersgheborne nicht uorlegghen mit der beteren bort, ofte he ene ansprect.",
+       "beleg": "lr-i-63 § 3",
+       "begriffe": [
+        "begriff:zweikampf",
+        "begriff:ebenbuertigkeit"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-63-s3-r3",
+       "typ": "Rechtssatz",
+       "satz": "Den Kampf darf man auch verweigern, wenn man nach Mittag herausgefordert wird, es sei denn, er war vorher begonnen.",
+       "adressat": "rolle:person",
+       "modalitaet": "darf",
+       "handlung": "den Kampf nach Mittag verweigern",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": "wenn er vorher begonnen war",
+       "wortlaut": "Kampes mach oc en man weygheren, oft men ene grot na middaghe, it ne were er begunt.",
+       "beleg": "lr-i-63 § 3",
+       "begriffe": [
+        "begriff:zweikampf"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-63-s3-r4",
+       "typ": "Rechtssatz",
+       "satz": "Der Richter soll dem Beschuldigten auch Schild und Schwert stellen, wenn er sie braucht.",
+       "adressat": "rolle:richter",
+       "modalitaet": "muss",
+       "handlung": "dem Beschuldigten Schild und Schwert stellen",
+       "objekt": null,
+       "objekt_rolle": "rolle:beklagter",
+       "bedingung": "wenn er sie braucht",
+       "ausnahme": null,
+       "wortlaut": "De richtere sal oc pleghen enes schildes unde enes swerdes deme, den men dar schuldeghet, ofte hes bedarf.",
+       "beleg": "lr-i-63 § 3",
+       "begriffe": [
+        "begriff:zweikampf"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-63-s3-r5",
+       "typ": "Rechtssatz",
+       "satz": "Den Kampf darf man auch gegenüber einem Verwandten verweigern, wenn beide verwandt sind, sofern man selbsiebt auf die Heiligen schwört, dass sie so nahe verwandt sind, dass sie von Rechts wegen nicht gegeneinander kämpfen dürfen.",
+       "adressat": "rolle:person",
+       "modalitaet": "darf",
+       "handlung": "den Kampf gegen einen nahen Verwandten verweigern",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": "wenn er die Verwandtschaft selbsiebt beschwört",
+       "ausnahme": null,
+       "wortlaut": "Kampes mach oc en man sine maghe beweren, ofte se beyde maghe sin, erste het sulf seuede ghewere uppen hilighen, dat se also na maghe sin, dat se dor recht nicht to samende vechten ne solen.",
+       "beleg": "lr-i-63 § 3",
+       "begriffe": [
+        "begriff:zweikampf",
+        "begriff:sippe",
+        "begriff:eid"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-63-s4",
      "typ": "Paragraph",
      "nr": 4,
      "zitierform": "Ldr. I 63 § 4",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "IX",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: X, XI, XII"
+     },
      "luebben": {
       "seite": "34",
       "zeile": 26,
@@ -30813,16 +32274,100 @@
      },
      "text_ocr": "De richtere sal twe boden gheuen erer ieweder, de dar uechten solen, de dat sen, dat men se gherwe na rechter wonheyt. Leder unde linen dinch moten se andon, also uele so se willet. Houet unde uote uore solen en blot sin unde an henden ne solen se nicht wan dünne hantschen hebben, en blot swert in der hant, unde en vmmegort eder twe, dat sta an eren core, enen senewalden schilt in der anderen hant, dar nicht wan holt unde leder an ne si, ane de bokelen, de mot wol yseren sin, enen rok ane ermelin ouer der gar. Vrede sal men den warue beden bi den halse, dat se niman en erre an eren campe. Ir ieweder sal de richtere enen man (| (£ 34b) gheuen, de sinen bom dreghe; de ne sal se nichtes erren, men oft ir eu ualt, dat he den bom understeke, eder ofte he ghewundet wirt unde des bomes biddet; des suluen ne mot he nicht don, he ne hebbes orlof uan den richtere. Na des dat dem warue vrede boden is, so solen se des warues to rechte gheren, den sal en de richtere orlouen. Ortyseren nan swertscheden solen se afbreken, se ne hebbens orlof uan den richtere. Vor den richtere solen se beyde gherwet gan unde sweren, de ene: dat de schult war si, dar he ene vmme beclaghet hebbe; vnde de andere: dat he unschuldich si; dat eme got so helpe to eren campe* De sunnen sal men eme to like delen, alse se erst to semende gad. Wirt auer he uorwunnen, uppe den men sprekt, men richtet ouer ene. Vechted he seghe, men lat ene mit wedde vnde mit böte.",
      "text_original": {
-      "text": "De richtere sal twe boden gheuen erer ieweder, de dar uechten solen, de dat sen, dat men se gherwe na rechter wonheyt. Leder unde linen dinch moten se andon, also uele so se willet. Houet unde uote uore solen en blot sin unde an henden ne solen se nicht wan dünne hantschen hebben, en blot swert in der hant, unde en vmmegort eder twe, dat sta an eren core, enen senewalden schilt in der anderen hant, dar nicht wan holt unde leder an ne si, ane de bokelen, de mot wol yseren sin, enen rok ane ermelin ouer der gar. Vrede sal men den warue beden bi den halse, dat se niman en erre an eren campe. Ir ieweder sal de richtere enen man (| (£ 34b) gheuen, de sinen bom dreghe; de ne sal se nichtes erren, men oft ir eu ualt, dat he den bom understeke, eder ofte he ghewundet wirt unde des bomes biddet; des suluen ne mot he nicht don, he ne hebbes orlof uan den richtere. Na des dat dem warue vrede boden is, so solen se des warues to rechte gheren, den sal en de richtere orlouen. Ortyseren nan swertscheden solen se afbreken, se ne hebbens orlof uan den richtere. Vor den richtere solen se beyde gherwet gan unde sweren, de ene: dat de schult war si, dar he ene vmme beclaghet hebbe; vnde de andere: dat he unschuldich si; dat eme got so helpe to eren campe* De sunnen sal men eme to like delen, alse se erst to semende gad. Wirt auer he uorwunnen, uppe den men sprekt, men richtet ouer ene. Vechted he seghe, men lat ene mit wedde vnde mit böte.",
-      "provenienz": "quelle"
+      "text": "De richtere sal twe boden gheuen erer ieweder, de dar uechten solen, de dat sen, dat men se gherwe na rechter wonheyt. Leder unde linen dinch moten se andon, also uele so se willet. Houet unde uote uore solen en blot sin unde an henden ne solen se nicht wan dunne hantschen hebben, en blot swert in der hant, unde en vmmegort eder twe, dat sta an eren core, enen senewalden schilt in der anderen hant, dar nicht wan holt unde leder an ne si, ane de bokelen, de mot wol yseren sin, enen rok ane ermelin ouer der gar. Vrede sal men den warue beden bi den halse, dat se niman en erre an eren campe. Ir ieweder sal de richtere enen man gheuen, de sinen bom dreghe; de ne sal se nichtes erren, men oft ir en ualt, dat he den bom understeke, eder ofte he ghewundet wirt unde des bomes biddet; des suluen ne mot he nicht don, he ne hebbes orlof uan den richtere. Na des dat dem warue vrede boden is, so solen se des warues to rechte gheren, den sal en de richtere orlouen. Ortyseren uan swertscheden solen se afbreken, se ne hebbens orlof uan den richtere. Vor den richtere solen se beyde gherwet gan unde sweren, de ene: dat de schult war si, dar he ene vmme beclaghet hebbe; vnde de andere: dat he unschuldich si; dat eme got so helpe to eren campe. De sunnen sal men eme to like delen, alse se erst to semende gad. Wirt auer he uorwunnen, uppe den men sprekt, men richtet ouer ene. Vechted he seghe, men lat ene mit wedde vnde mit bote.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
      "ocr_hinweise": [
       {
        "typ": "OcrHinweis",
-       "art": "unsicher",
-       "ocr": "enen man (| (£ 34b) gheuen",
-       "lesung": "enen man gheuen",
-       "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
+       "ocr": "dünne",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "dunne",
+       "beleg_druck": "Druckbild Lübben S. 34–35"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "(| (£ 34b) gheuen,",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "gheuen,",
+       "beleg_druck": "Druckbild Lübben S. 34–35"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "eu ualt,",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "en ualt,",
+       "beleg_druck": "Druckbild Lübben S. 34–35"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "nan",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "uan",
+       "beleg_druck": "Druckbild Lübben S. 34–35"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "campe*",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "campe.",
+       "beleg_druck": "Druckbild Lübben S. 34–35"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "böte.",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "bote.",
+       "beleg_druck": "Druckbild Lübben S. 34–35"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "ne solen se nicht",
+       "provenienz": "ki-entwurf",
+       "art": "fussnote",
+       "lesung": null,
+       "beleg_druck": "Druckbild Lübben S. 34–35",
+       "hinweis": "„se“ kursiv, fehlt Hs. (Fn. 1)"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "niman en erre",
+       "provenienz": "ki-entwurf",
+       "art": "fussnote",
+       "lesung": null,
+       "beleg_druck": "Druckbild Lübben S. 34–35",
+       "hinweis": "Fn. 3: Hs. ninen"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "eme got so",
+       "provenienz": "ki-entwurf",
+       "art": "fussnote",
+       "lesung": null,
+       "beleg_druck": "Druckbild Lübben S. 34–35",
+       "hinweis": "S. 35 Fn. 1: Hs. gőt; Fn. 2: Die Tafel bloß: like"
+      },
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ü",
+       "lesung": null,
+       "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ö",
+       "lesung": null,
+       "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
        "provenienz": "ki-entwurf"
       }
      ],
@@ -30830,14 +32375,131 @@
       "text": "Der Richter soll jedem der beiden, die kämpfen sollen, zwei Boten geben, die darauf achten, dass man sie nach rechter Gewohnheit rüstet. Kleidung aus Leder und Leinen dürfen sie anziehen, so viel sie wollen. Kopf und Füße sollen vorn unbedeckt sein, und an den Händen dürfen sie nur dünne Handschuhe tragen, ein bloßes Schwert in der Hand und eines oder zwei umgegürtet, wie sie wollen, in der anderen Hand einen runden Schild, an dem nur Holz und Leder ist, außer dem Buckel, der aus Eisen sein darf, und einen ärmellosen Rock über der Rüstung. Dem Kampfring soll man bei Strafe des Halses Frieden gebieten, damit niemand sie in ihrem Kampf stört. Jedem von ihnen soll der Richter einen Mann geben, der seinen Stab trägt; der soll sie in nichts behindern, außer wenn einer von ihnen fällt, dann soll er den Stab dazwischenhalten, oder wenn einer verwundet wird und um den Stab bittet; auch das darf er nur mit Erlaubnis des Richters tun. Nachdem dem Kampfring Frieden geboten ist, sollen sie den Ring nach Recht begehren; den soll der Richter ihnen erlauben. Die eisernen Spitzen an den Schwertscheiden sollen sie abbrechen, wenn sie nicht vom Richter Erlaubnis haben. Vor den Richter sollen beide gerüstet treten und schwören, der eine: dass die Beschuldigung wahr sei, um die er ihn verklagt hat, der andere: dass er unschuldig sei, so wahr ihm Gott in seinem Kampf helfe. Die Sonne soll man ihnen gleich verteilen, wenn sie zum ersten Mal aufeinander zugehen. Wird der Beklagte besiegt, so richtet man über ihn. Siegt er, so lässt man ihn mit Gewette und Buße frei.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-63-s4-r1",
+       "typ": "Rechtssatz",
+       "satz": "Der Richter soll jedem der beiden, die kämpfen sollen, zwei Boten geben, die darauf achten, dass man sie nach rechter Gewohnheit rüstet.",
+       "adressat": "rolle:richter",
+       "modalitaet": "muss",
+       "handlung": "jedem Kämpfer zwei Boten geben, die auf rechte Rüstung achten",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "De richtere sal twe boden gheuen erer ieweder, de dar uechten solen, de dat sen, dat men se gherwe na rechter wonheyt.",
+       "beleg": "lr-i-63 § 4",
+       "begriffe": [
+        "begriff:zweikampf"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-63-s4-r2",
+       "typ": "Rechtssatz",
+       "satz": "Kleidung aus Leder und Leinen dürfen sie anziehen, so viel sie wollen. Kopf und Füße sollen vorn unbedeckt sein, und an den Händen dürfen sie nur dünne Handschuhe tragen, ein bloßes Schwert in der Hand und eines oder zwei umgegürtet, wie sie wollen, in der anderen Hand einen runden Schild, an dem nur Holz und Leder ist, außer dem Buckel, der aus Eisen sein darf, und einen ärmellosen Rock über der Rüstung.",
+       "adressat": "rolle:person",
+       "modalitaet": "muss",
+       "handlung": "mit vorgeschriebener Rüstung kämpfen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Leder unde linen dinch moten se andon, also uele so se willet. Houet unde uote uore solen en blot sin unde an henden ne solen se nicht wan dunne hantschen hebben, en blot swert in der hant, unde en vmmegort eder twe, dat sta an eren core, enen senewalden schilt in der anderen hant, dar nicht wan holt unde leder an ne si, ane de bokelen, de mot wol yseren sin, enen rok ane ermelin ouer der gar.",
+       "beleg": "lr-i-63 § 4",
+       "begriffe": [
+        "begriff:zweikampf"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-63-s4-r3",
+       "typ": "Rechtssatz",
+       "satz": "Dem Kampfring soll man bei Strafe des Halses Frieden gebieten, damit niemand sie in ihrem Kampf stört.",
+       "adressat": "rolle:person",
+       "modalitaet": "darf_nicht",
+       "handlung": "den Kampf stören",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Vrede sal men den warue beden bi den halse, dat se niman en erre an eren campe.",
+       "beleg": "lr-i-63 § 4",
+       "begriffe": [
+        "begriff:zweikampf",
+        "begriff:friedensbruch"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-63-s4-r4",
+       "typ": "Rechtssatz",
+       "satz": "Vor den Richter sollen beide gerüstet treten und schwören, der eine: dass die Beschuldigung wahr sei, um die er ihn verklagt hat, der andere: dass er unschuldig sei, so wahr ihm Gott in seinem Kampf helfe.",
+       "adressat": "rolle:person",
+       "modalitaet": "muss",
+       "handlung": "vor dem Kampf gerüstet vor dem Richter die Klage bzw. die Unschuld beschwören",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Vor den richtere solen se beyde gherwet gan unde sweren, de ene: dat de schult war si, dar he ene vmme beclaghet hebbe; vnde de andere: dat he unschuldich si; dat eme got so helpe to eren campe.",
+       "beleg": "lr-i-63 § 4",
+       "begriffe": [
+        "begriff:zweikampf",
+        "begriff:eid"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-63-s4-r5",
+       "typ": "Rechtssatz",
+       "satz": "Die Sonne soll man ihnen gleich verteilen, wenn sie zum ersten Mal aufeinander zugehen.",
+       "adressat": "rolle:richter",
+       "modalitaet": "muss",
+       "handlung": "den Kämpfern die Sonne gleich verteilen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "De sunnen sal men eme to like delen, alse se erst to semende gad.",
+       "beleg": "lr-i-63 § 4",
+       "begriffe": [
+        "begriff:zweikampf"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-63-s4-r6",
+       "typ": "Rechtssatz",
+       "satz": "Wird der Beklagte besiegt, so richtet man über ihn. Siegt er, so lässt man ihn mit Gewette und Buße frei.",
+       "adressat": "rolle:beklagter",
+       "modalitaet": "wird",
+       "handlung": "besiegt gerichtet, als Sieger mit Gewette und Buße entlassen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Wirt auer he uorwunnen, uppe den men sprekt, men richtet ouer ene. Vechted he seghe, men lat ene mit wedde vnde mit bote.",
+       "beleg": "lr-i-63 § 4",
+       "begriffe": [
+        "begriff:zweikampf",
+        "begriff:gewette",
+        "begriff:busse-wergeld"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-63-s5",
      "typ": "Paragraph",
      "nr": 5,
      "zitierform": "Ldr. I 63 § 5",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XIII",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XIIII"
+     },
      "luebben": {
       "seite": "35",
       "zeile": 15,
@@ -30855,22 +32517,113 @@
      },
      "text_ocr": "De claghere sal erst in den warf comen; ofte de andere to langhe uoretuth, de richtere sal ene laten 3J vore eschen des vronen boden in den hus, dar he sie inne gherwet, vnde twe schepenen mede senden. Aldus sal men ene laden to den anderen unde to den dridden male. Ne cumpt he to der dridden ladinghe nicht uore, de claghere sal up stan unde sie to campe beden unde slan twe sleghe unde steken enen steke ieghen den wint. Dar mede heuet he ghenen uerwunnen alsodaner claghe, alse he ene an ghesproken heuet, unde sal eme de richtere richten, alse he uorwunnen were mit campe.",
      "text_original": {
-      "text": "De claghere sal erst in den warf comen; ofte de andere to langhe uoretuth, de richtere sal ene laten 3J vore eschen des vronen boden in den hus, dar he sie inne gherwet, vnde twe schepenen mede senden. Aldus sal men ene laden to den anderen unde to den dridden male. Ne cumpt he to der dridden ladinghe nicht uore, de claghere sal up stan unde sie to campe beden unde slan twe sleghe unde steken enen steke ieghen den wint. Dar mede heuet he ghenen uerwunnen alsodaner claghe, alse he ene an ghesproken heuet, unde sal eme de richtere richten, alse he uorwunnen were mit campe.",
-      "provenienz": "quelle"
+      "text": "De claghere sal erst in den warf comen; ofte de andere to langhe uoretüth, de richtere sal ene laten vore eschen des vronen boden in den hus, dar he sic inne gherwet, vnde twe schepenen mede senden. Aldus sal men ene laden to den anderen unde to den dridden male. Ne cumpt he to der dridden ladinghe nicht uore, de claghere sal up stan unde sic to campe beden unde slan twe sleghe unde steken enen steke ieghen den wint. Dar mede heuet he ghenen uerwunnen alsodaner claghe, alse he ene an ghesproken heuet, unde sal eme de richtere richten, alse he uorwunnen were mit campe.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "uoretuth,",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "uoretüth,",
+       "beleg_druck": "Druckbild Lübben S. 35"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "3J vore",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "vore",
+       "beleg_druck": "Druckbild Lübben S. 35"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "sie inne",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "sic inne",
+       "beleg_druck": "Druckbild Lübben S. 35"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "sie to",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "sic to",
+       "beleg_druck": "Druckbild Lübben S. 35"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "laten",
+       "provenienz": "ki-entwurf",
+       "art": "fussnote",
+       "lesung": null,
+       "beleg_druck": "Druckbild Lübben S. 35",
+       "hinweis": "„laten vore“: „laten“ kursiv, fehlt Hs. (Fn. 3)"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "campe",
+       "provenienz": "ki-entwurf",
+       "art": "fussnote",
+       "lesung": null,
+       "beleg_druck": "Druckbild Lübben S. 35",
+       "hinweis": "„sic to campe“: Fn. 5: Hs. sal"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Der Kläger soll zuerst in den Ring kommen; zögert der andere zu lange, so soll der Richter ihn durch den Fronboten in dem Haus vorladen lassen, in dem er sich rüstet, und zwei Schöffen mitschicken. So soll man ihn ein zweites und ein drittes Mal laden. Erscheint er auch auf die dritte Ladung nicht, so soll der Kläger aufstehen, sich zum Kampf bereit erklären, zwei Hiebe schlagen und einen Stich gegen den Wind führen. Damit hat er den anderen in der Sache besiegt, wegen der er ihn angesprochen hat, und der Richter soll über ihn richten, als wäre er im Kampf besiegt worden.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-63-s5-r1",
+       "typ": "Rechtssatz",
+       "satz": "Der Kläger soll zuerst in den Ring kommen; zögert der andere zu lange, so soll der Richter ihn durch den Fronboten in dem Haus vorladen lassen, in dem er sich rüstet, und zwei Schöffen mitschicken.",
+       "adressat": "rolle:richter",
+       "modalitaet": "muss",
+       "handlung": "den zögernden Beklagten durch Fronboten und zwei Schöffen vorladen lassen",
+       "objekt": null,
+       "objekt_rolle": "rolle:fronbote",
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "De claghere sal erst in den warf comen; ofte de andere to langhe uoretüth, de richtere sal ene laten vore eschen des vronen boden in den hus, dar he sic inne gherwet, vnde twe schepenen mede senden.",
+       "beleg": "lr-i-63 § 5",
+       "begriffe": [
+        "begriff:zweikampf",
+        "begriff:ladung"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-63-s5-r2",
+       "typ": "Rechtssatz",
+       "satz": "Erscheint er auch auf die dritte Ladung nicht, so soll der Kläger aufstehen, sich zum Kampf bereit erklären, zwei Hiebe schlagen und einen Stich gegen den Wind führen. Damit hat er den anderen in der Sache besiegt, wegen der er ihn angesprochen hat, und der Richter soll über ihn richten, als wäre er im Kampf besiegt worden.",
+       "adressat": "rolle:beklagter",
+       "modalitaet": "wird",
+       "handlung": "nach drei vergeblichen Ladungen in den Kampfring als überwunden gerichtet",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Ne cumpt he to der dridden ladinghe nicht uore, de claghere sal up stan unde sic to campe beden unde slan twe sleghe unde steken enen steke ieghen den wint. Dar mede heuet he ghenen uerwunnen alsodaner claghe, alse he ene an ghesproken heuet, unde sal eme de richtere richten, alse he uorwunnen were mit campe.",
+       "beleg": "lr-i-63 § 5",
+       "begriffe": [
+        "begriff:zweikampf",
+        "begriff:ladung"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     }
    ]
   },
   {
    "id": "lr-i-64",
    "typ": "Artikel",
-   "stufe": "basis",
+   "stufe": "vertieft",
    "buch": "lr-i",
    "artikel": 64,
    "zitierform": "Ldr. I 64",
@@ -30885,21 +32638,45 @@
     "provenienz": "ki-entwurf"
    },
    "begriffe": {
-    "ids": [],
+    "ids": [
+     "begriff:zweikampf",
+     "begriff:zeugenbeweis",
+     "begriff:handhafte-tat"
+    ],
     "provenienz": "ki-entwurf"
    },
    "rollen": {
-    "ids": [],
+    "ids": [
+     "rolle:klaeger",
+     "rolle:erbe"
+    ],
     "provenienz": "ki-entwurf"
    },
-   "querverweise": [],
+   "querverweise": [
+    {
+     "ziel": "lr-i-63",
+     "art": "inhaltlich",
+     "grund": "Kampfverfahren",
+     "provenienz": "ki-entwurf"
+    },
+    {
+     "ziel": "lr-i-69",
+     "art": "inhaltlich",
+     "grund": "Vorführung eines Toten",
+     "provenienz": "ki-entwurf"
+    }
+   ],
    "paragraphen": [
     {
      "id": "lr-i-64-s1",
      "typ": "Paragraph",
      "nr": 1,
      "zitierform": "Ldr. I 64 § 1",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XV",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "35",
       "zeile": 25,
@@ -30917,16 +32694,75 @@
      },
      "text_ocr": "Dus sal men oc uerwinnen enen doden, ofte men ene in düue eder in roue eder in sodanen dinghen gheslagen heuet. Mach auer he den doden mit seuen mannen tüghe uorwinnen, so ne darf he sie to campe nicht beden ieghen ene. Büt auer des doden mach, swe he si, ene uore to stände mit campe, de vorleghet allen ghetuch, wente so ne magh men ene ane camp nicht uorwin nen, he ne si ueruest",
      "text_original": {
-      "text": "Dus sal men oc uerwinnen enen doden, ofte men ene in düue eder in roue eder in sodanen dinghen gheslagen heuet. Mach auer he den doden mit seuen mannen tüghe uorwinnen, so ne darf he sie to campe nicht beden ieghen ene. Büt auer des doden mach, swe he si, ene uore to stände mit campe, de vorleghet allen ghetuch, wente so ne magh men ene ane camp nicht uorwin nen, he ne si ueruest",
-      "provenienz": "quelle"
+      "text": "Dus sal men oc uerwinnen enen doden, ofte men ene in düue eder in roue eder in sodanen dinghen gheslagen heuet. Mach auer he den doden mit seuen mannen tüghe uorwinnen, so ne darf he sic to campe nicht beden ieghen ene. Büt auer des doden mach, swe he si, ene uore to stande mit campe, de vorleghet allen ghetüch, wente so ne magh men ene ane camp nicht uorwinnen, he ne si ueruest.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
      "ocr_hinweise": [
       {
        "typ": "OcrHinweis",
-       "art": "unsicher",
-       "ocr": "uorwin nen",
-       "lesung": "uorwinnen",
-       "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
+       "ocr": "sie",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "sic",
+       "beleg_druck": "Druckbild Lübben S. 35"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "stände",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "stande",
+       "beleg_druck": "Druckbild Lübben S. 35"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "ghetuch,",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "ghetüch,",
+       "beleg_druck": "Druckbild Lübben S. 35"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "uorwin nen,",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "uorwinnen,",
+       "beleg_druck": "Druckbild Lübben S. 35"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "ueruest",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "ueruest.",
+       "beleg_druck": "Druckbild Lübben S. 35"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "enen doden",
+       "provenienz": "ki-entwurf",
+       "art": "fussnote",
+       "lesung": null,
+       "beleg_druck": "Druckbild Lübben S. 35",
+       "hinweis": "Fn. 6: Hs. ene verwinnen oc to den; die Tafel bietet das Richtige."
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "auer des doden",
+       "provenienz": "ki-entwurf",
+       "art": "fussnote",
+       "lesung": null,
+       "beleg_druck": "Druckbild Lübben S. 35",
+       "hinweis": "Fn. 7: Hs. ouer"
+      },
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ü",
+       "lesung": null,
+       "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
        "provenienz": "ki-entwurf"
       }
      ],
@@ -30934,14 +32770,53 @@
       "text": "Auf dieselbe Weise soll man auch einen Toten überführen, wenn man ihn bei Diebstahl oder Raub oder bei ähnlichen Taten erschlagen hat. Kann der Kläger den Toten aber mit dem Zeugnis von sieben Männern überführen, so muss er sich nicht zum Kampf gegen ihn erbieten. Bietet aber ein Verwandter des Toten, wer es auch sei, an, mit Kampf für ihn einzustehen, so entkräftet er damit jedes Zeugnis; denn dann kann man ihn ohne Kampf nicht überführen, es sei denn, er war verfestet.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-64-s1-r1",
+       "typ": "Rechtssatz",
+       "satz": "Auf dieselbe Weise soll man auch einen Toten überführen, wenn man ihn bei Diebstahl oder Raub oder bei ähnlichen Taten erschlagen hat. Kann der Kläger den Toten aber mit dem Zeugnis von sieben Männern überführen, so muss er sich nicht zum Kampf gegen ihn erbieten.",
+       "adressat": "rolle:klaeger",
+       "modalitaet": "darf",
+       "handlung": "einen bei Diebstahl oder Raub Erschlagenen überführen, mit Kampf oder mit sieben Zeugen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Dus sal men oc uerwinnen enen doden, ofte men ene in düue eder in roue eder in sodanen dinghen gheslagen heuet. Mach auer he den doden mit seuen mannen tüghe uorwinnen, so ne darf he sic to campe nicht beden ieghen ene.",
+       "beleg": "lr-i-64 § 1",
+       "begriffe": [
+        "begriff:zweikampf",
+        "begriff:zeugenbeweis"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-64-s1-r2",
+       "typ": "Rechtssatz",
+       "satz": "Bietet aber ein Verwandter des Toten, wer es auch sei, an, mit Kampf für ihn einzustehen, so entkräftet er damit jedes Zeugnis; denn dann kann man ihn ohne Kampf nicht überführen, es sei denn, er war verfestet.",
+       "adressat": "rolle:erbe",
+       "modalitaet": "darf",
+       "handlung": "als Verwandter des Toten mit Kampf für ihn einstehen und jedes Zeugnis entkräften",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": "wenn der Tote verfestet war",
+       "wortlaut": "Büt auer des doden mach, swe he si, ene uore to stande mit campe, de vorleghet allen ghetüch, wente so ne magh men ene ane camp nicht uorwinnen, he ne si ueruest.",
+       "beleg": "lr-i-64 § 1",
+       "begriffe": [
+        "begriff:zweikampf",
+        "begriff:zeugenbeweis"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     }
    ]
   },
   {
    "id": "lr-i-65",
    "typ": "Artikel",
-   "stufe": "basis",
+   "stufe": "vertieft",
    "buch": "lr-i",
    "artikel": 65,
    "zitierform": "Ldr. I 65",
@@ -30956,14 +32831,37 @@
     "provenienz": "ki-entwurf"
    },
    "begriffe": {
-    "ids": [],
+    "ids": [
+     "begriff:zweikampf",
+     "begriff:buergschaft",
+     "begriff:busse-wergeld",
+     "begriff:rechtlosigkeit",
+     "begriff:nachlassschulden"
+    ],
     "provenienz": "ki-entwurf"
    },
    "rollen": {
-    "ids": [],
+    "ids": [
+     "rolle:beklagter",
+     "rolle:buerge",
+     "rolle:rechtloser"
+    ],
     "provenienz": "ki-entwurf"
    },
-   "querverweise": [],
+   "querverweise": [
+    {
+     "ziel": "lr-i-63",
+     "art": "inhaltlich",
+     "grund": "Kampf",
+     "provenienz": "ki-entwurf"
+    },
+    {
+     "ziel": "lr-i-38",
+     "art": "inhaltlich",
+     "grund": "Rechtlose",
+     "provenienz": "ki-entwurf"
+    }
+   ],
    "paragraphen": [
     {
      "id": "lr-i-65-s1",
@@ -30989,22 +32887,74 @@
      },
      "text_ocr": "Also hir uore gheredet is, also verwint men dene ok, de to campe gheuanghen unde ghegrot is, unde louet tincle borglien sat uore to comende, unde ne cumpt nicht uore to rechten deghedinghen.",
      "text_original": {
-      "text": "Also hir uore gheredet is, also verwint men dene ok, de to campe gheuanghen unde ghegrot is, unde louet tincle borglien sat uore to comende, unde ne cumpt nicht uore to rechten deghedinghen.",
-      "provenienz": "quelle"
+      "text": "Also hir uore gheredet is, also verwint men dene ok, de to campe gheuanghen unde ghegrot is, unde louet unde borghen sat uore to comende, unde ne cumpt nicht uore to rechten deghedinghen.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "tincle",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "unde",
+       "beleg_druck": "Druckbild Lübben S. 35–36"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "borglien",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "borghen",
+       "beleg_druck": "Druckbild Lübben S. 35–36"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "verwint men dene",
+       "provenienz": "ki-entwurf",
+       "art": "fussnote",
+       "lesung": null,
+       "beleg_druck": "Druckbild Lübben S. 35–36",
+       "hinweis": "„men dene“ kursiv, fehlt Hs. (Fn. 8)"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Wie hier zuvor gesagt ist, so überführt man auch den, der zum Kampf ergriffen und herausgefordert worden ist, gelobt und Bürgen stellt, zu erscheinen, und zu den rechten Terminen nicht erscheint.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-65-s1-r1",
+       "typ": "Rechtssatz",
+       "satz": "Wie hier zuvor gesagt ist, so überführt man auch den, der zum Kampf ergriffen und herausgefordert worden ist, gelobt und Bürgen stellt, zu erscheinen, und zu den rechten Terminen nicht erscheint.",
+       "adressat": "rolle:beklagter",
+       "modalitaet": "wird",
+       "handlung": "überführt, wenn er nach Gelöbnis und Bürgen zum Kampf nicht erscheint",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Also hir uore gheredet is, also verwint men dene ok, de to campe gheuanghen unde ghegrot is, unde louet unde borghen sat uore to comende, unde ne cumpt nicht uore to rechten deghedinghen.",
+       "beleg": "lr-i-65 § 1",
+       "begriffe": [
+        "begriff:zweikampf",
+        "begriff:buergschaft",
+        "begriff:ladung"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-65-s2",
      "typ": "Paragraph",
      "nr": 2,
      "zitierform": "Ldr. I 65 § 2",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XVI",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "36",
       "zeile": 2,
@@ -31023,21 +32973,45 @@
      "text_ocr": "Swe lif eder hant ledeghet, dat eme mit rechte verdelt is, de is rechtlos.",
      "text_original": {
       "text": "Swe lif eder hant ledeghet, dat eme mit rechte verdelt is, de is rechtlos.",
-      "provenienz": "quelle"
+      "provenienz": "quelle",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
      "ocr_hinweise": [],
      "uebersetzung_frei": {
       "text": "Wer eine Leibes- oder Handstrafe ablöst, die ihm mit Recht auferlegt wurde, der ist rechtlos.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-65-s2-r1",
+       "typ": "Rechtssatz",
+       "satz": "Wer eine Leibes- oder Handstrafe ablöst, die ihm mit Recht auferlegt wurde, der ist rechtlos.",
+       "adressat": "rolle:person",
+       "modalitaet": "ist",
+       "handlung": "rechtlos, wenn er eine Leibes- oder Handstrafe ablöst",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Swe lif eder hant ledeghet, dat eme mit rechte verdelt is, de is rechtlos.",
+       "beleg": "lr-i-65 § 2",
+       "begriffe": [
+        "begriff:rechtlosigkeit"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-65-s3",
      "typ": "Paragraph",
      "nr": 3,
      "zitierform": "Ldr. I 65 § 3",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XVII",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "36",
       "zeile": 4,
@@ -31055,22 +33029,72 @@
      },
      "text_ocr": "Swe oc borghet enen man vmme ungherichte uore to bringhcnde, nc mach he ene nicht uorebringhen, he mot sin wereghelt gheuen vnde ne schadet deme to sinen rechte nicht, de ene gheborghct hadde.",
      "text_original": {
-      "text": "Swe oc borghet enen man vmme ungherichte uore to bringhcnde, nc mach he ene nicht uorebringhen, he mot sin wereghelt gheuen vnde ne schadet deme to sinen rechte nicht, de ene gheborghct hadde.",
-      "provenienz": "quelle"
+      "text": "Swe oc borghet enen man vmme ungherichte uore to bringhende, ne mach he ene nicht uorebringhen, he mot sin wereghelt gheuen vnde ne schadet deme to sinen rechte nicht, de ene gheborghet hadde.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "bringhcnde,",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "bringhende,",
+       "beleg_druck": "Druckbild Lübben S. 36"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "nc",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "ne",
+       "beleg_druck": "Druckbild Lübben S. 36"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "gheborghct",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "gheborghet",
+       "beleg_druck": "Druckbild Lübben S. 36"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Wer für einen Mann wegen eines Verbrechens bürgt, ihn vor Gericht zu bringen, und ihn nicht vorführen kann, der muss sein Wergeld zahlen; das schadet dem Bürgen aber nicht an seinem Recht.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-65-s3-r1",
+       "typ": "Rechtssatz",
+       "satz": "Wer für einen Mann wegen eines Verbrechens bürgt, ihn vor Gericht zu bringen, und ihn nicht vorführen kann, der muss sein Wergeld zahlen; das schadet dem Bürgen aber nicht an seinem Recht.",
+       "adressat": "rolle:buerge",
+       "modalitaet": "muss",
+       "handlung": "sein Wergeld zahlen, wenn er den Verbürgten nicht vorführt",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Swe oc borghet enen man vmme ungherichte uore to bringhende, ne mach he ene nicht uorebringhen, he mot sin wereghelt gheuen vnde ne schadet deme to sinen rechte nicht, de ene gheborghet hadde.",
+       "beleg": "lr-i-65 § 3",
+       "begriffe": [
+        "begriff:buergschaft",
+        "begriff:busse-wergeld"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-65-s4",
      "typ": "Paragraph",
      "nr": 4,
      "zitierform": "Ldr. I 65 § 4",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XVIII",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "36",
       "zeile": 7,
@@ -31088,22 +33112,119 @@
      },
      "text_ocr": "Wcregelt gelt man ouer twelf weken van der tid, dat it ghewunnen wird. Alle schult mot men wol gclden, den men se gelden sal, er den daghe, dat men se gelden solde, erste men se ghelde in der stede, dar se ghene, den men sc gelden sal, umbecumberet dennen moghe bringhen. Des sal auer he tüch hebben an twen mannen, ofte hes bedarf, de dat saghen, dat he uorgalt eder to geldende bot mit suluere eder mit penninghen, de ginghe unde gheue do weren, unde is ghene do weygerede mit unrechte to nemende»",
      "text_original": {
-      "text": "Wcregelt gelt man ouer twelf weken van der tid, dat it ghewunnen wird. Alle schult mot men wol gclden, den men se gelden sal, er den daghe, dat men se gelden solde, erste men se ghelde in der stede, dar se ghene, den men sc gelden sal, umbecumberet dennen moghe bringhen. Des sal auer he tüch hebben an twen mannen, ofte hes bedarf, de dat saghen, dat he uorgalt eder to geldende bot mit suluere eder mit penninghen, de ginghe unde gheue do weren, unde is ghene do weygerede mit unrechte to nemende»",
-      "provenienz": "quelle"
+      "text": "Weregelt gelt man ouer twelf weken van der tid, dat it ghewunnen wird. Alle schult mot men wol gelden, den men se gelden sal, er den daghe, dat men se gelden solde, erste men se ghelde in der stede, dar se ghene, den men se gelden sal, umbecumberet dennen moghe bringhen. Des sal auer he tüch hebben an twen mannen, ofte hes bedarf, de dat saghen, dat he uorgalt eder to geldende bot mit suluere eder mit penninghen, de ginghe unde gheue do weren, unde is ghene do weygerede mit unrechte to nemende.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "Wcregelt",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "Weregelt",
+       "beleg_druck": "Druckbild Lübben S. 36"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "gclden,",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "gelden,",
+       "beleg_druck": "Druckbild Lübben S. 36"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "sc gelden",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "se gelden",
+       "beleg_druck": "Druckbild Lübben S. 36"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "nemende»",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "nemende.",
+       "beleg_druck": "Druckbild Lübben S. 36"
+      },
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ü",
+       "lesung": null,
+       "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+       "provenienz": "ki-entwurf"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Wergeld zahlt man binnen zwölf Wochen von dem Zeitpunkt an, an dem es zuerkannt wurde. Jede Schuld darf man auch vor dem Fälligkeitstag bezahlen, sofern man sie an einem Ort zahlt, von dem derjenige, dem sie zusteht, sie unbehelligt wegbringen kann. Dafür soll der Zahlende aber, wenn nötig, das Zeugnis von zwei Männern haben, die gesehen haben, dass er bezahlt oder die Zahlung mit Silber oder mit damals gängigen Pfennigen angeboten hat und dass der andere sich damals zu Unrecht weigerte, sie anzunehmen.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-65-s4-r1",
+       "typ": "Rechtssatz",
+       "satz": "Wergeld zahlt man binnen zwölf Wochen von dem Zeitpunkt an, an dem es zuerkannt wurde.",
+       "adressat": "rolle:person",
+       "modalitaet": "muss",
+       "handlung": "Wergeld binnen zwölf Wochen nach dem Urteil zahlen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Weregelt gelt man ouer twelf weken van der tid, dat it ghewunnen wird.",
+       "beleg": "lr-i-65 § 4",
+       "begriffe": [
+        "begriff:busse-wergeld"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-65-s4-r2",
+       "typ": "Rechtssatz",
+       "satz": "Jede Schuld darf man auch vor dem Fälligkeitstag bezahlen, sofern man sie an einem Ort zahlt, von dem derjenige, dem sie zusteht, sie unbehelligt wegbringen kann.",
+       "adressat": "rolle:person",
+       "modalitaet": "darf",
+       "handlung": "Schulden vor dem Fälligkeitstag zahlen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": "wenn der Gläubiger das Geld dort unbehelligt wegbringen kann",
+       "ausnahme": null,
+       "wortlaut": "Alle schult mot men wol gelden, den men se gelden sal, er den daghe, dat men se gelden solde, erste men se ghelde in der stede, dar se ghene, den men se gelden sal, umbecumberet dennen moghe bringhen.",
+       "beleg": "lr-i-65 § 4",
+       "begriffe": [
+        "begriff:nachlassschulden"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-65-s4-r3",
+       "typ": "Rechtssatz",
+       "satz": "Dafür soll der Zahlende aber, wenn nötig, das Zeugnis von zwei Männern haben, die gesehen haben, dass er bezahlt oder die Zahlung mit Silber oder mit damals gängigen Pfennigen angeboten hat und dass der andere sich damals zu Unrecht weigerte, sie anzunehmen.",
+       "adressat": "rolle:person",
+       "modalitaet": "muss",
+       "handlung": "Zahlung oder verweigerte Annahme mit zwei Zeugen beweisen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": "wenn es nötig ist",
+       "ausnahme": null,
+       "wortlaut": "Des sal auer he tüch hebben an twen mannen, ofte hes bedarf, de dat saghen, dat he uorgalt eder to geldende bot mit suluere eder mit penninghen, de ginghe unde gheue do weren, unde is ghene do weygerede mit unrechte to nemende.",
+       "beleg": "lr-i-65 § 4",
+       "begriffe": [
+        "begriff:zeugenbeweis"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     }
    ]
   },
   {
    "id": "lr-i-66",
    "typ": "Artikel",
-   "stufe": "basis",
+   "stufe": "vertieft",
    "buch": "lr-i",
    "artikel": 66,
    "zitierform": "Ldr. I 66",
@@ -31118,21 +33239,45 @@
     "provenienz": "ki-entwurf"
    },
    "begriffe": {
-    "ids": [],
+    "ids": [
+     "begriff:handhafte-tat",
+     "begriff:verfestung",
+     "begriff:zeugenbeweis"
+    ],
     "provenienz": "ki-entwurf"
    },
    "rollen": {
-    "ids": [],
+    "ids": [
+     "rolle:klaeger",
+     "rolle:verfesteter"
+    ],
     "provenienz": "ki-entwurf"
    },
-   "querverweise": [],
+   "querverweise": [
+    {
+     "ziel": "lr-i-67",
+     "art": "inhaltlich",
+     "grund": "Ladung und Verfestung",
+     "provenienz": "ki-entwurf"
+    },
+    {
+     "ziel": "lr-i-68",
+     "art": "inhaltlich",
+     "grund": "Wirkung der Verfestung",
+     "provenienz": "ki-entwurf"
+    }
+   ],
    "paragraphen": [
     {
      "id": "lr-i-66-s1",
      "typ": "Paragraph",
      "nr": 1,
      "zitierform": "Ldr. I 66 § 1",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XIX",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "36",
       "zeile": 16,
@@ -31150,15 +33295,53 @@
      },
      "text_ocr": "Swen men in der hanthaften dat veid also, alse he gheuangheu wirt, sal men ene uor richte bringhen unde sulf seuede sal ene de claghere uertughen.",
      "text_original": {
-      "text": "Swen men in der hanthaften dat veid also, alse he gheuangheu wirt, sal men ene uor richte bringhen unde sulf seuede sal ene de claghere uertughen.",
-      "provenienz": "quelle"
+      "text": "Swen men in der hanthaften dat veid also, alse he gheuanghen wirt, sal men ene uor richte bringhen unde sulf seuede sal ene de claghere uertüghen.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "gheuangheu",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "gheuanghen",
+       "beleg_druck": "Druckbild Lübben S. 36"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "uertughen.",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "uertüghen.",
+       "beleg_druck": "Druckbild Lübben S. 36"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Fängt man jemanden auf handhafter Tat, so soll man ihn, so wie er gefangen wurde, vor Gericht bringen, und der Kläger soll ihn selbsiebt überführen.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-66-s1-r1",
+       "typ": "Rechtssatz",
+       "satz": "Fängt man jemanden auf handhafter Tat, so soll man ihn, so wie er gefangen wurde, vor Gericht bringen, und der Kläger soll ihn selbsiebt überführen.",
+       "adressat": "rolle:klaeger",
+       "modalitaet": "muss",
+       "handlung": "den auf handhafter Tat Gefangenen selbsiebt überführen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Swen men in der hanthaften dat veid also, alse he gheuanghen wirt, sal men ene uor richte bringhen unde sulf seuede sal ene de claghere uertüghen.",
+       "beleg": "lr-i-66 § 1",
+       "begriffe": [
+        "begriff:handhafte-tat",
+        "begriff:zeugenbeweis"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-66-s2",
@@ -31184,14 +33367,53 @@
      "text_ocr": "Also dot men den ueruesten man, ofte men de dat ghetüghet, dar umme he ueruest wart.",
      "text_original": {
       "text": "Also dot men den ueruesten man, ofte men de dat ghetüghet, dar umme he ueruest wart.",
-      "provenienz": "quelle"
+      "provenienz": "quelle",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "dar umme he",
+       "provenienz": "ki-entwurf",
+       "art": "fussnote",
+       "lesung": null,
+       "beleg_druck": "Druckbild Lübben S. 36",
+       "hinweis": "„he“ kursiv, fehlt Hs. (Fn. 1)"
+      },
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ü",
+       "lesung": null,
+       "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+       "provenienz": "ki-entwurf"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Ebenso verfährt man mit dem Verfesteten, wenn man die Tat bezeugt, derentwegen er verfestet wurde.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-66-s2-r1",
+       "typ": "Rechtssatz",
+       "satz": "Ebenso verfährt man mit dem Verfesteten, wenn man die Tat bezeugt, derentwegen er verfestet wurde.",
+       "adressat": "rolle:verfesteter",
+       "modalitaet": "wird",
+       "handlung": "überführt wie bei handhafter Tat, wenn man die Tat bezeugt",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Also dot men den ueruesten man, ofte men de dat ghetüghet, dar umme he ueruest wart.",
+       "beleg": "lr-i-66 § 2",
+       "begriffe": [
+        "begriff:verfestung",
+        "begriff:zeugenbeweis"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-66-s3",
@@ -31217,21 +33439,42 @@
      "text_ocr": "Doch ne sal men nemende uerdelen sin lif mit der uestinghe noch mit der achte, dar he nicht mit namen in comen nis.",
      "text_original": {
       "text": "Doch ne sal men nemende uerdelen sin lif mit der uestinghe noch mit der achte, dar he nicht mit namen in comen nis.",
-      "provenienz": "quelle"
+      "provenienz": "quelle",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
      "ocr_hinweise": [],
      "uebersetzung_frei": {
       "text": "Doch soll man niemandem durch Verfestung oder Acht das Leben absprechen, in die er nicht namentlich gekommen ist.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-66-s3-r1",
+       "typ": "Rechtssatz",
+       "satz": "Doch soll man niemandem durch Verfestung oder Acht das Leben absprechen, in die er nicht namentlich gekommen ist.",
+       "adressat": "rolle:person",
+       "modalitaet": "darf_nicht",
+       "handlung": "durch Verfestung oder Acht das Leben abgesprochen bekommen, ohne namentlich darin zu sein",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Doch ne sal men nemende uerdelen sin lif mit der uestinghe noch mit der achte, dar he nicht mit namen in comen nis.",
+       "beleg": "lr-i-66 § 3",
+       "begriffe": [
+        "begriff:verfestung",
+        "begriff:reichsacht"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     }
    ]
   },
   {
    "id": "lr-i-67",
    "typ": "Artikel",
-   "stufe": "basis",
+   "stufe": "vertieft",
    "buch": "lr-i",
    "artikel": 67,
    "zitierform": "Ldr. I 67",
@@ -31246,21 +33489,46 @@
     "provenienz": "ki-entwurf"
    },
    "begriffe": {
-    "ids": [],
+    "ids": [
+     "begriff:ladung",
+     "begriff:verfestung",
+     "begriff:koenigsbann",
+     "begriff:echtes-ding"
+    ],
     "provenienz": "ki-entwurf"
    },
    "rollen": {
-    "ids": [],
+    "ids": [
+     "rolle:beklagter",
+     "rolle:schoeffenbarfreier"
+    ],
     "provenienz": "ki-entwurf"
    },
-   "querverweise": [],
+   "querverweise": [
+    {
+     "ziel": "lr-i-68",
+     "art": "inhaltlich",
+     "grund": "Gründe der Verfestung",
+     "provenienz": "ki-entwurf"
+    },
+    {
+     "ziel": "lr-ii-3",
+     "art": "inhaltlich",
+     "grund": "Ladung und Frist",
+     "provenienz": "ki-entwurf"
+    }
+   ],
    "paragraphen": [
     {
      "id": "lr-i-67-s1",
      "typ": "Paragraph",
      "nr": 1,
      "zitierform": "Ldr. I 67 § 1",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XX",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXI"
+     },
      "luebben": {
       "seite": "36",
       "zeile": 22,
@@ -31279,15 +33547,109 @@
      },
      "text_ocr": "Swen men uor gherichte uorclaghet, nis he dar nicht, men sal ene deghedinghen to den nesten dinghe. Swen men auer beclaghet umme ungherichte, den sal men deghedinghen drie imber ouer uerteynaghtem Claghet men ungherichte ouer enen vry schepenbarerc man, deine sal men deghedinghen drie imber ouer ses weken under coninghes banne unde to echter dinchstad.",
      "text_original": {
-      "text": "Swen men uor gherichte uorclaghet, nis he dar nicht, men sal ene deghedinghen to den nesten dinghe. Swen men auer beclaghet umme ungherichte, den sal men deghedinghen drie imber ouer uerteynaghtem Claghet men ungherichte ouer enen vry schepenbarerc man, deine sal men deghedinghen drie imber ouer ses weken under coninghes banne unde to echter dinchstad.",
-      "provenienz": "quelle"
+      "text": "Swen men uor gherichte uorclaghet, nis he dar nicht, men sal ene deghedinghen to den nesten dinghe. Swen men auer beclaghet umme ungherichte, den sal men deghedinghen drie imber ouer uerteynaghten. Claghet men ungherichte ouer enen vry schepenbaren man, deme sal men deghedinghen drie imber ouer ses weken under coninghes banne unde to echter dinchstad.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "uerteynaghtem",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "uerteynaghten.",
+       "beleg_druck": "Druckbild Lübben S. 36"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "schepenbarerc",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "schepenbaren",
+       "beleg_druck": "Druckbild Lübben S. 36"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "deine",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "deme",
+       "beleg_druck": "Druckbild Lübben S. 36"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "Swen",
+       "provenienz": "ki-entwurf",
+       "art": "fussnote",
+       "lesung": null,
+       "beleg_druck": "Druckbild Lübben S. 36",
+       "hinweis": "„schepenbaren“: „n“ kursiv; Fn. 2: Hs. schebenbare"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Wen man vor Gericht verklagt und wer dort nicht anwesend ist, den soll man zum nächsten Ding laden. Wen man aber wegen eines Verbrechens verklagt, den soll man dreimal laden, jeweils mit einer Frist von vierzehn Nächten. Klagt man gegen einen freien schöffenbaren Mann wegen eines Verbrechens, so soll man ihn dreimal laden, jeweils mit einer Frist von sechs Wochen, unter Königsbann und an echter Dingstätte.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-67-s1-r1",
+       "typ": "Rechtssatz",
+       "satz": "Wen man vor Gericht verklagt und wer dort nicht anwesend ist, den soll man zum nächsten Ding laden.",
+       "adressat": "rolle:beklagter",
+       "modalitaet": "wird",
+       "handlung": "abwesend zum nächsten Ding geladen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Swen men uor gherichte uorclaghet, nis he dar nicht, men sal ene deghedinghen to den nesten dinghe.",
+       "beleg": "lr-i-67 § 1",
+       "begriffe": [
+        "begriff:ladung"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-67-s1-r2",
+       "typ": "Rechtssatz",
+       "satz": "Wen man aber wegen eines Verbrechens verklagt, den soll man dreimal laden, jeweils mit einer Frist von vierzehn Nächten.",
+       "adressat": "rolle:beklagter",
+       "modalitaet": "wird",
+       "handlung": "wegen Ungerichts dreimal mit je vierzehn Nächten Frist geladen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Swen men auer beclaghet umme ungherichte, den sal men deghedinghen drie imber ouer uerteynaghten.",
+       "beleg": "lr-i-67 § 1",
+       "begriffe": [
+        "begriff:ladung",
+        "begriff:ungericht"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-67-s1-r3",
+       "typ": "Rechtssatz",
+       "satz": "Klagt man gegen einen freien schöffenbaren Mann wegen eines Verbrechens, so soll man ihn dreimal laden, jeweils mit einer Frist von sechs Wochen, unter Königsbann und an echter Dingstätte.",
+       "adressat": "rolle:schoeffenbarfreier",
+       "modalitaet": "wird",
+       "handlung": "wegen Ungerichts dreimal mit je sechs Wochen unter Königsbann an echter Dingstätte geladen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Claghet men ungherichte ouer enen vry schepenbaren man, deme sal men deghedinghen drie imber ouer ses weken under coninghes banne unde to echter dinchstad.",
+       "beleg": "lr-i-67 § 1",
+       "begriffe": [
+        "begriff:ladung",
+        "begriff:ungericht",
+        "begriff:koenigsbann",
+        "begriff:echtes-ding"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-67-s2",
@@ -31312,22 +33674,52 @@
      },
      "text_ocr": "Swe nicht uore ne cumpt to den derden dinghe, den uoruestet mem",
      "text_original": {
-      "text": "Swe nicht uore ne cumpt to den derden dinghe, den uoruestet mem",
-      "provenienz": "quelle"
+      "text": "Swe nicht uore ne cumpt to den derden dinghe, den uoruestet men.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "mem",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "men.",
+       "beleg_druck": "Druckbild Lübben S. 36"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Wer zum dritten Ding nicht erscheint, den verfestet man.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-67-s2-r1",
+       "typ": "Rechtssatz",
+       "satz": "Wer zum dritten Ding nicht erscheint, den verfestet man.",
+       "adressat": "rolle:beklagter",
+       "modalitaet": "wird",
+       "handlung": "verfestet, wenn er zum dritten Ding nicht erscheint",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Swe nicht uore ne cumpt to den derden dinghe, den uoruestet men.",
+       "beleg": "lr-i-67 § 2",
+       "begriffe": [
+        "begriff:verfestung",
+        "begriff:ladung"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     }
    ]
   },
   {
    "id": "lr-i-68",
    "typ": "Artikel",
-   "stufe": "basis",
+   "stufe": "vertieft",
    "buch": "lr-i",
    "artikel": 68,
    "zitierform": "Ldr. I 68",
@@ -31342,21 +33734,47 @@
     "provenienz": "ki-entwurf"
    },
    "begriffe": {
-    "ids": [],
+    "ids": [
+     "begriff:verfestung",
+     "begriff:ungericht",
+     "begriff:zweikampf"
+    ],
     "provenienz": "ki-entwurf"
    },
    "rollen": {
-    "ids": [],
+    "ids": [
+     "rolle:verfesteter",
+     "rolle:richter",
+     "rolle:fronbote",
+     "rolle:bauermeister"
+    ],
     "provenienz": "ki-entwurf"
    },
-   "querverweise": [],
+   "querverweise": [
+    {
+     "ziel": "lr-i-67",
+     "art": "inhaltlich",
+     "grund": "Ladung und Verfestung",
+     "provenienz": "ki-entwurf"
+    },
+    {
+     "ziel": "lr-i-66",
+     "art": "inhaltlich",
+     "grund": "Überführung des Verfesteten",
+     "provenienz": "ki-entwurf"
+    }
+   ],
    "paragraphen": [
     {
      "id": "lr-i-68-s1",
      "typ": "Paragraph",
      "nr": 1,
      "zitierform": "Ldr. I 68 § 1",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XXII",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "36",
       "zeile": 29,
@@ -31374,22 +33792,56 @@
      },
      "text_ocr": "Dor anders nine clagke ne sal men den man uoruesten ane umbe de, de an dat lif eder an de hant gad.",
      "text_original": {
-      "text": "Dor anders nine clagke ne sal men den man uoruesten ane umbe de, de an dat lif eder an de hant gad.",
-      "provenienz": "quelle"
+      "text": "Dor anders nine claghe ne sal men den man uoruesten ane umbe de, de an dat lif eder an de hant gad.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "clagke",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "claghe",
+       "beleg_druck": "Druckbild Lübben S. 36"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Wegen keiner anderen Klage soll man jemanden verfesten als wegen einer, die an Leib oder Hand geht.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-68-s1-r1",
+       "typ": "Rechtssatz",
+       "satz": "Wegen keiner anderen Klage soll man jemanden verfesten als wegen einer, die an Leib oder Hand geht.",
+       "adressat": "rolle:person",
+       "modalitaet": "darf_nicht",
+       "handlung": "verfestet werden, außer wegen Klagen an Leib oder Hand",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Dor anders nine claghe ne sal men den man uoruesten ane umbe de, de an dat lif eder an de hant gad.",
+       "beleg": "lr-i-68 § 1",
+       "begriffe": [
+        "begriff:verfestung",
+        "begriff:klage"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-68-s2",
      "typ": "Paragraph",
      "nr": 2,
      "zitierform": "Ldr. I 68 § 2",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XXIII",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "36",
       "zeile": 31,
@@ -31407,15 +33859,54 @@
      },
      "text_ocr": "Swe auer den andren mit cnuppelen sleyt, so dat eme de slaghe swillet, oder we den andren blotrinnighe maket ane vleschwunden, claghet het den richtere, eder des uronen boden, eder den burmestere unde den buren, unde bewiset het in der verschen dat, unde ne cumpt ghene nicht uore binnen sinen rechten deghedinghen sie to antwerdende eder to beterende na reghte, men sal ene uoruesten.",
      "text_original": {
-      "text": "Swe auer den andren mit cnuppelen sleyt, so dat eme de slaghe swillet, oder we den andren blotrinnighe maket ane vleschwunden, claghet het den richtere, eder des uronen boden, eder den burmestere unde den buren, unde bewiset het in der verschen dat, unde ne cumpt ghene nicht uore binnen sinen rechten deghedinghen sie to antwerdende eder to beterende na reghte, men sal ene uoruesten.",
-      "provenienz": "quelle"
+      "text": "Swe auer den andren mit cnuppelen sleyt, so dat eme de slaghe swillet, oder we den andren blotrinnighe maket ane vleschwunden, claghet het den richtere, eder des uronen boden, eder den burmestere unde den buren, unde bewiset het in der verschen dat, unde ne cumpt ghene nicht uore binnen sinen rechten deghedinghen sic to antwerdende eder to beterende na reghte, men sal ene uoruesten.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "sie",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "sic",
+       "beleg_druck": "Druckbild Lübben S. 36–37"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "den buren",
+       "provenienz": "ki-entwurf",
+       "art": "fussnote",
+       "lesung": null,
+       "beleg_druck": "Druckbild Lübben S. 36–37",
+       "hinweis": "„n“ kursiv; Fn. (2/3): Hs. de"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Wer aber einen anderen mit Knüppeln schlägt, so dass die Schläge anschwellen, oder wer einen anderen blutig schlägt ohne Fleischwunde: Klagt der Verletzte es dem Richter oder dem Fronboten oder dem Bauermeister und den Bauern, zeigt er es bei frischer Tat vor und erscheint der Täter nicht binnen seiner rechten Fristen, um sich zu verantworten oder nach Recht Buße zu leisten, so soll man ihn verfesten.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-68-s2-r1",
+       "typ": "Rechtssatz",
+       "satz": "Wer aber einen anderen mit Knüppeln schlägt, so dass die Schläge anschwellen, oder wer einen anderen blutig schlägt ohne Fleischwunde: Klagt der Verletzte es dem Richter oder dem Fronboten oder dem Bauermeister und den Bauern, zeigt er es bei frischer Tat vor und erscheint der Täter nicht binnen seiner rechten Fristen, um sich zu verantworten oder nach Recht Buße zu leisten, so soll man ihn verfesten.",
+       "adressat": "rolle:person",
+       "modalitaet": "wird",
+       "handlung": "wegen Knüppelschlägen oder Blutwunden verfestet, wenn er nicht fristgerecht erscheint",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": "wenn die Tat sofort geklagt und vorgezeigt wurde",
+       "ausnahme": null,
+       "wortlaut": "Swe auer den andren mit cnuppelen sleyt, so dat eme de slaghe swillet, oder we den andren blotrinnighe maket ane vleschwunden, claghet het den richtere, eder des uronen boden, eder den burmestere unde den buren, unde bewiset het in der verschen dat, unde ne cumpt ghene nicht uore binnen sinen rechten deghedinghen sic to antwerdende eder to beterende na reghte, men sal ene uoruesten.",
+       "beleg": "lr-i-68 § 2",
+       "begriffe": [
+        "begriff:verfestung",
+        "begriff:ungericht"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-68-s3",
@@ -31440,22 +33931,55 @@
      },
      "text_ocr": "Mit der blodighen wunden ane vleschwunden eder dan mit den naren der wunden unde mit campliken worden magh en man den anderen to campe uam",
      "text_original": {
-      "text": "Mit der blodighen wunden ane vleschwunden eder dan mit den naren der wunden unde mit campliken worden magh en man den anderen to campe uam",
-      "provenienz": "quelle"
+      "text": "Mit der blodighen wunden ane vleschwunden eder dan mit den naren der wunden unde mit campliken worden magh en man den anderen to campe uan.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "uam",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "uan.",
+       "beleg_druck": "Druckbild Lübben S. 37"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Mit einer blutigen Wunde ohne Fleischwunde, oder auch mit den Narben der Wunde und mit den förmlichen Kampfworten, kann ein Mann den anderen zum Kampf fordern.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-68-s3-r1",
+       "typ": "Rechtssatz",
+       "satz": "Mit einer blutigen Wunde ohne Fleischwunde, oder auch mit den Narben der Wunde und mit den förmlichen Kampfworten, kann ein Mann den anderen zum Kampf fordern.",
+       "adressat": "rolle:person",
+       "modalitaet": "darf",
+       "handlung": "mit Blutwunde oder Narben und Kampfworten zum Kampf fordern",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Mit der blodighen wunden ane vleschwunden eder dan mit den naren der wunden unde mit campliken worden magh en man den anderen to campe uan.",
+       "beleg": "lr-i-68 § 3",
+       "begriffe": [
+        "begriff:zweikampf"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-68-s4",
      "typ": "Paragraph",
      "nr": 4,
      "zitierform": "Ldr. I 68 § 4",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XXIIII",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "37",
       "zeile": 6,
@@ -31473,15 +33997,45 @@
      },
      "text_ocr": "Ane uleschwunden mach men enen man oc doden eder lernen mit slaghen eder mit stoten eder mit worpen, unde anders to manigher wis, dar he hant eder lif an uorboret vnde der uestinghe schult.",
      "text_original": {
-      "text": "Ane uleschwunden mach men enen man oc doden eder lernen mit slaghen eder mit stoten eder mit worpen, unde anders to manigher wis, dar he hant eder lif an uorboret vnde der uestinghe schult.",
-      "provenienz": "quelle"
+      "text": "Ane uleschwunden mach men enen man oc doden eder lemen mit slaghen eder mit stoten eder mit worpen, unde anders to manigher wis, dar he hant eder lif an uorboret vnde der uestinghe schult.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "lernen",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "lemen",
+       "beleg_druck": "Druckbild Lübben S. 37"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Auch ohne Fleischwunde kann man einen Menschen töten oder lähmen, mit Schlägen, Stößen, Würfen und auf vielerlei andere Weise, wodurch man Hand oder Leben verwirkt und der Verfestung verfällt.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-68-s4-r1",
+       "typ": "Rechtssatz",
+       "satz": "Auch ohne Fleischwunde kann man einen Menschen töten oder lähmen, mit Schlägen, Stößen, Würfen und auf vielerlei andere Weise, wodurch man Hand oder Leben verwirkt und der Verfestung verfällt.",
+       "adressat": "rolle:person",
+       "modalitaet": "wird",
+       "handlung": "auch für Tötung oder Lähmung ohne Fleischwunde Hand oder Leben verwirken und der Verfestung verfallen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Ane uleschwunden mach men enen man oc doden eder lemen mit slaghen eder mit stoten eder mit worpen, unde anders to manigher wis, dar he hant eder lif an uorboret vnde der uestinghe schult.",
+       "beleg": "lr-i-68 § 4",
+       "begriffe": [
+        "begriff:verfestung",
+        "begriff:ungericht"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-68-s5",
@@ -31506,22 +34060,77 @@
      },
      "text_ocr": "Umbe wellekerhande schult de man uoruestet wirt, wirt he in der uestinghe uanghen unde uor richte bracht, it geyt eme an den lif, ofte he der dat vnde der uestinghe uertughet wirt. Tut he auer sie ut der uestinghe unde cumpt he ungheuanghen uor gherichte, he cumpt to sinen rechte, also ofte he ne uoruestet ne wurde.",
      "text_original": {
-      "text": "Umbe wellekerhande schult de man uoruestet wirt, wirt he in der uestinghe uanghen unde uor richte bracht, it geyt eme an den lif, ofte he der dat vnde der uestinghe uertughet wirt. Tut he auer sie ut der uestinghe unde cumpt he ungheuanghen uor gherichte, he cumpt to sinen rechte, also ofte he ne uoruestet ne wurde.",
-      "provenienz": "quelle"
+      "text": "Umbe wellekerhande schult de man uoruestet wirt, wirt he in der uestinghe uanghen unde uor richte bracht, it geyt eme an den lif, ofte he der dat vnde der uestinghe uertüghet wirt. Tut he auer sic ut der uestinghe unde cumpt he ungheuanghen uor gherichte, he cumpt to sinen rechte, also ofte he ne uoruestet ne wurde.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "uertughet",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "uertüghet",
+       "beleg_druck": "Druckbild Lübben S. 37"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "sie",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "sic",
+       "beleg_druck": "Druckbild Lübben S. 37"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Aus welchem Grund auch immer jemand verfestet wird: Wird er während der Verfestung gefangen und vor Gericht gebracht, so geht es ihm ans Leben, wenn er der Tat und der Verfestung überführt wird. Löst er sich aber aus der Verfestung und erscheint ungefangen vor Gericht, so erhält er sein Recht, als wäre er nie verfestet worden.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-68-s5-r1",
+       "typ": "Rechtssatz",
+       "satz": "Wird ein Verfesteter gefangen vor Gericht gebracht und der Tat und der Verfestung überführt, geht es ihm ans Leben.",
+       "adressat": "rolle:verfesteter",
+       "modalitaet": "wird",
+       "handlung": "am Leben gestraft, wenn er gefangen vor Gericht kommt",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": "wenn er der Tat und der Verfestung überführt wird",
+       "ausnahme": null,
+       "wortlaut": "wirt he in der uestinghe uanghen unde uor richte bracht, it geyt eme an den lif, ofte he der dat vnde der uestinghe uertüghet wirt.",
+       "beleg": "lr-i-68 § 5",
+       "begriffe": [
+        "begriff:verfestung"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-68-s5-r2",
+       "typ": "Rechtssatz",
+       "satz": "Löst sich ein Verfesteter aus der Verfestung und erscheint ungefangen vor Gericht, erhält er sein Recht, als wäre er nie verfestet worden.",
+       "adressat": "rolle:verfesteter",
+       "modalitaet": "darf",
+       "handlung": "zu seinem Recht kommen, wenn er sich löst und ungefangen erscheint",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Tut he auer sic ut der uestinghe unde cumpt he ungheuanghen uor gherichte, he cumpt to sinen rechte, also ofte he ne uoruestet ne wurde.",
+       "beleg": "lr-i-68 § 5",
+       "begriffe": [
+        "begriff:verfestung"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     }
    ]
   },
   {
    "id": "lr-i-69",
    "typ": "Artikel",
-   "stufe": "basis",
+   "stufe": "vertieft",
    "buch": "lr-i",
    "artikel": 69,
    "zitierform": "Ldr. I 69",
@@ -31536,21 +34145,43 @@
     "provenienz": "ki-entwurf"
    },
    "begriffe": {
-    "ids": [],
+    "ids": [
+     "begriff:zweikampf",
+     "begriff:friedensbruch"
+    ],
     "provenienz": "ki-entwurf"
    },
    "rollen": {
-    "ids": [],
+    "ids": [
+     "rolle:klaeger"
+    ],
     "provenienz": "ki-entwurf"
    },
-   "querverweise": [],
+   "querverweise": [
+    {
+     "ziel": "lr-i-64",
+     "art": "inhaltlich",
+     "grund": "Überführung eines Toten",
+     "provenienz": "ki-entwurf"
+    },
+    {
+     "ziel": "lr-i-50",
+     "art": "inhaltlich",
+     "grund": "Gescheiterte Anklage als Friedensbrecher",
+     "provenienz": "ki-entwurf"
+    }
+   ],
    "paragraphen": [
     {
      "id": "lr-i-69-s1",
      "typ": "Paragraph",
      "nr": 1,
      "zitierform": "Ldr. I 69 § 1",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XXV",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+     },
      "luebben": {
       "seite": "37",
       "zeile": 14,
@@ -31569,14 +34200,35 @@
      "text_ocr": "Swe oc enen doden eder enen ghewundeden man ghevanghen uor gherichte uort und ene to enen vredebrekere bereden wil mit campe eder ane camp, ne beredet he sin nicht, men sal ouer ene richten na uredes rechte.",
      "text_original": {
       "text": "Swe oc enen doden eder enen ghewundeden man ghevanghen uor gherichte uort und ene to enen vredebrekere bereden wil mit campe eder ane camp, ne beredet he sin nicht, men sal ouer ene richten na uredes rechte.",
-      "provenienz": "quelle"
+      "provenienz": "quelle",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
      "ocr_hinweise": [],
      "uebersetzung_frei": {
       "text": "Wer einen Toten oder einen Verwundeten, den er gefangen hat, vor Gericht bringt und ihn als Friedensbrecher überführen will, mit oder ohne Kampf, dem es aber nicht gelingt, über den soll man nach Friedensrecht richten.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-69-s1-r1",
+       "typ": "Rechtssatz",
+       "satz": "Wer einen Toten oder einen Verwundeten, den er gefangen hat, vor Gericht bringt und ihn als Friedensbrecher überführen will, mit oder ohne Kampf, dem es aber nicht gelingt, über den soll man nach Friedensrecht richten.",
+       "adressat": "rolle:klaeger",
+       "modalitaet": "wird",
+       "handlung": "nach Friedensrecht gerichtet, wenn er den vorgeführten Toten oder Verwundeten nicht überführt",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Swe oc enen doden eder enen ghewundeden man ghevanghen uor gherichte uort und ene to enen vredebrekere bereden wil mit campe eder ane camp, ne beredet he sin nicht, men sal ouer ene richten na uredes rechte.",
+       "beleg": "lr-i-69 § 1",
+       "begriffe": [
+        "begriff:friedensbruch",
+        "begriff:zweikampf"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     }
    ]
   },
@@ -31767,7 +34419,7 @@
   {
    "id": "lr-i-70",
    "typ": "Artikel",
-   "stufe": "basis",
+   "stufe": "vertieft",
    "buch": "lr-i",
    "artikel": 70,
    "zitierform": "Ldr. I 70",
@@ -31782,21 +34434,49 @@
     "provenienz": "ki-entwurf"
    },
    "begriffe": {
-    "ids": [],
+    "ids": [
+     "begriff:klage",
+     "begriff:pfaendung",
+     "begriff:gewere",
+     "begriff:verfestung",
+     "begriff:nachlassschulden"
+    ],
     "provenienz": "ki-entwurf"
    },
    "rollen": {
-    "ids": [],
+    "ids": [
+     "rolle:klaeger",
+     "rolle:beklagter",
+     "rolle:richter",
+     "rolle:fronbote"
+    ],
     "provenienz": "ki-entwurf"
    },
-   "querverweise": [],
+   "querverweise": [
+    {
+     "ziel": "lr-i-53",
+     "art": "inhaltlich",
+     "grund": "Pfändung",
+     "provenienz": "ki-entwurf"
+    },
+    {
+     "ziel": "lr-i-68",
+     "art": "inhaltlich",
+     "grund": "Verfestung",
+     "provenienz": "ki-entwurf"
+    }
+   ],
    "paragraphen": [
     {
      "id": "lr-i-70-s1",
      "typ": "Paragraph",
      "nr": 1,
      "zitierform": "Ldr. I 70 § 1",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XXVI",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXVII"
+     },
      "luebben": {
       "seite": "37",
       "zeile": 18,
@@ -31815,22 +34495,83 @@
      },
      "text_ocr": "Heuet auer de man gheclaghet uppe göd to dien dinghen, men sal ene dar in wisen unde sal es eme weldeghen; dar ne mot ene nin man utwisen, he ne dot mit rechter claghe. De inwisinghe mach de man untreden binnen der iartale uppen hilighen, he mot auer dat göd uorstan to den nesten dren dinghen, ofte men dar up claghet.",
      "text_original": {
-      "text": "Heuet auer de man gheclaghet uppe göd to dien dinghen, men sal ene dar in wisen unde sal es eme weldeghen; dar ne mot ene nin man utwisen, he ne dot mit rechter claghe. De inwisinghe mach de man untreden binnen der iartale uppen hilighen, he mot auer dat göd uorstan to den nesten dren dinghen, ofte men dar up claghet.",
-      "provenienz": "quelle"
+      "text": "Heuet auer de man gheclaghet uppe göd to dren dinghen, men sal ene dar in wisen unde sal es eme weldeghen; dar ne mot ene nin man utwisen, he ne dot mit rechter claghe. De inwisinghe mach de man untreden binnen der iartale uppen hilighen, he mot auer dat göd uorstan to den nesten dren dinghen, ofte men dar up claghet.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "dien",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "dren",
+       "beleg_druck": "Druckbild Lübben S. 37"
+      },
+      {
+       "typ": "OcrHinweis",
+       "art": "zeichen",
+       "ocr": "ö",
+       "lesung": null,
+       "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+       "provenienz": "ki-entwurf"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Hat aber jemand in drei Dingen auf Gut geklagt, so soll man ihn darin einweisen und es ihm übertragen; niemand darf ihn daraus vertreiben, es sei denn mit rechter Klage. Die Einweisung kann der Beklagte binnen Jahresfrist durch Eid auf die Heiligen anfechten; er muss das Gut aber in den nächsten drei Dingen verteidigen, wenn man darauf klagt.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-70-s1-r1",
+       "typ": "Rechtssatz",
+       "satz": "Hat aber jemand in drei Dingen auf Gut geklagt, so soll man ihn darin einweisen und es ihm übertragen; niemand darf ihn daraus vertreiben, es sei denn mit rechter Klage.",
+       "adressat": "rolle:klaeger",
+       "modalitaet": "wird",
+       "handlung": "nach Klage in drei Dingen in das Gut eingewiesen",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Heuet auer de man gheclaghet uppe göd to dren dinghen, men sal ene dar in wisen unde sal es eme weldeghen; dar ne mot ene nin man utwisen, he ne dot mit rechter claghe.",
+       "beleg": "lr-i-70 § 1",
+       "begriffe": [
+        "begriff:klage",
+        "begriff:gewere"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-70-s1-r2",
+       "typ": "Rechtssatz",
+       "satz": "Die Einweisung kann der Beklagte binnen Jahresfrist durch Eid auf die Heiligen anfechten; er muss das Gut aber in den nächsten drei Dingen verteidigen, wenn man darauf klagt.",
+       "adressat": "rolle:beklagter",
+       "modalitaet": "darf",
+       "handlung": "die Einweisung binnen Jahresfrist mit Eid anfechten",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": "wenn er das Gut in den nächsten drei Dingen verteidigt",
+       "ausnahme": null,
+       "wortlaut": "De inwisinghe mach de man untreden binnen der iartale uppen hilighen, he mot auer dat göd uorstan to den nesten dren dinghen, ofte men dar up claghet.",
+       "beleg": "lr-i-70 § 1",
+       "begriffe": [
+        "begriff:gewere",
+        "begriff:eid"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-70-s2",
      "typ": "Paragraph",
      "nr": 2,
      "zitierform": "Ldr. I 70 § 2",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XXVIII",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XIX"
+     },
      "luebben": {
       "seite": "37",
       "zeile": 24,
@@ -31848,31 +34589,116 @@
      },
      "text_ocr": "Claghet men auer vmme schult ouer den, de dar nicht dineplichtich nis, noch dar to antwarde nis, men sal eme beden van richtes haluen, dat he gelde ouer verteynacht, eder de schult mit rechte untrede. Ne dot hes nicht, men sal ene dar uore panden unde dat pant to borghe don drie ouer uerteynacht, ofte mens to borghe geret Ne geret mens nicht, men salt doch halden ses w^eken unuordan, ne untredet ghene de schult under des nicht, sint ne mach he se J) nicht untreden, it ne beneme eme echte not. So sal men dat pant uor de schult utsetten eder uorcopen, ofte men dar uore it nicht utsetten ne mach; wirt dar icht ouer, dat sal men gheneme weder gheuem Bricht dar ouer icht an, t Hs. sie; der cod. gloss. de scult. men sal ene auer panden also langhe, bet ghene sin gelt hebbe.",
      "text_original": {
-      "text": "Claghet men auer vmme schult ouer den, de dar nicht dineplichtich nis, noch dar to antwarde nis, men sal eme beden van richtes haluen, dat he gelde ouer verteynacht, eder de schult mit rechte untrede. Ne dot hes nicht, men sal ene dar uore panden unde dat pant to borghe don drie ouer uerteynacht, ofte mens to borghe geret Ne geret mens nicht, men salt doch halden ses w^eken unuordan, ne untredet ghene de schult under des nicht, sint ne mach he se J) nicht untreden, it ne beneme eme echte not. So sal men dat pant uor de schult utsetten eder uorcopen, ofte men dar uore it nicht utsetten ne mach; wirt dar icht ouer, dat sal men gheneme weder gheuem Bricht dar ouer icht an, t Hs. sie; der cod. gloss. de scult. men sal ene auer panden also langhe, bet ghene sin gelt hebbe.",
-      "provenienz": "quelle"
+      "text": "Claghet men auer vmme schult ouer den, de dar nicht dincplichtich nis, noch dar to antwarde nis, men sal eme beden van richtes haluen, dat he gelde ouer verteynacht, eder de schult mit rechte untrede. Ne dot hes nicht, men sal ene dar uore panden unde dat pant to borghe don drie ouer uerteynacht, ofte mens to borghe geret. Ne geret mens nicht, men salt doch halden ses weken unuordan, ne untredet ghene de schult under des nicht, sint ne mach he se nicht untreden, it ne beneme eme echte not. So sal men dat pant uor de schult utsetten eder uorcopen, ofte men dar uore it nicht utsetten ne mach; wirt dar icht ouer, dat sal men gheneme weder gheuen. Bricht dar ouer icht an, men sal ene auer panden also langhe, bet ghene sin gelt hebbe.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
      "ocr_hinweise": [
       {
        "typ": "OcrHinweis",
-       "art": "unsicher",
-       "ocr": "t Hs. sie; der cod. gloss. de scult. ",
+       "ocr": "t Hs. sie; der cod. gloss. de scult.",
+       "provenienz": "ki-entwurf",
+       "art": "apparat",
        "lesung": "",
-       "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-       "provenienz": "ki-entwurf"
+       "beleg_druck": "Druckbild Lübben S. 37–38",
+       "hinweis": "Fußnote S. 37 Fn. 1 (zu „se“: Hs. sic; der cod. gloss.: de scult)"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "dineplichtich",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "dincplichtich",
+       "beleg_druck": "Druckbild Lübben S. 37–38"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "geret Ne",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "geret. Ne",
+       "beleg_druck": "Druckbild Lübben S. 37–38"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "w^eken",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "weken",
+       "beleg_druck": "Druckbild Lübben S. 37–38"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "J) nicht",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "nicht",
+       "beleg_druck": "Druckbild Lübben S. 37–38"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "gheuem",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "gheuen.",
+       "beleg_druck": "Druckbild Lübben S. 37–38"
       }
      ],
      "uebersetzung_frei": {
       "text": "Klagt man wegen einer Schuld gegen jemanden, der dort nicht dingpflichtig ist und dort auch nicht Rede und Antwort stehen muss, so soll man ihm von Gerichts wegen gebieten, binnen vierzehn Nächten zu zahlen oder sich von der Schuld mit Recht zu befreien. Tut er das nicht, so soll man ihn dafür pfänden und das Pfand dreimal für vierzehn Nächte zur Auslösung bereithalten, wenn man das verlangt. Verlangt man es nicht, so soll man es dennoch sechs Wochen unverbraucht aufbewahren. Befreit er sich in dieser Zeit nicht von der Schuld, so kann er sich danach nicht mehr davon befreien, es sei denn, echte Not hat ihn gehindert. Dann soll man das Pfand für die Schuld versetzen oder, wenn man es nicht versetzen kann, verkaufen; bleibt etwas übrig, so soll man es ihm zurückgeben. Fehlt aber noch etwas, so soll man ihn so lange weiter pfänden, bis der Gläubiger sein Geld hat.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-70-s2-r1",
+       "typ": "Rechtssatz",
+       "satz": "Klagt man wegen einer Schuld gegen jemanden, der dort nicht dingpflichtig ist und dort auch nicht Rede und Antwort stehen muss, so soll man ihm von Gerichts wegen gebieten, binnen vierzehn Nächten zu zahlen oder sich von der Schuld mit Recht zu befreien.",
+       "adressat": "rolle:beklagter",
+       "modalitaet": "muss",
+       "handlung": "binnen vierzehn Nächten zahlen oder sich von der Schuld befreien",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Claghet men auer vmme schult ouer den, de dar nicht dincplichtich nis, noch dar to antwarde nis, men sal eme beden van richtes haluen, dat he gelde ouer verteynacht, eder de schult mit rechte untrede.",
+       "beleg": "lr-i-70 § 2",
+       "begriffe": [
+        "begriff:nachlassschulden",
+        "begriff:klage"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-70-s2-r2",
+       "typ": "Rechtssatz",
+       "satz": "Tut er das nicht, so soll man ihn dafür pfänden und das Pfand dreimal für vierzehn Nächte zur Auslösung bereithalten, wenn man das verlangt. Verlangt man es nicht, so soll man es dennoch sechs Wochen unverbraucht aufbewahren. Befreit er sich in dieser Zeit nicht von der Schuld, so kann er sich danach nicht mehr davon befreien, es sei denn, echte Not hat ihn gehindert. Dann soll man das Pfand für die Schuld versetzen oder, wenn man es nicht versetzen kann, verkaufen; bleibt etwas übrig, so soll man es ihm zurückgeben.",
+       "adressat": "rolle:beklagter",
+       "modalitaet": "wird",
+       "handlung": "gepfändet; das Pfand wird verwahrt und schließlich versetzt oder verkauft",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": "echte Not",
+       "wortlaut": "Ne dot hes nicht, men sal ene dar uore panden unde dat pant to borghe don drie ouer uerteynacht, ofte mens to borghe geret. Ne geret mens nicht, men salt doch halden ses weken unuordan, ne untredet ghene de schult under des nicht, sint ne mach he se nicht untreden, it ne beneme eme echte not. So sal men dat pant uor de schult utsetten eder uorcopen, ofte men dar uore it nicht utsetten ne mach; wirt dar icht ouer, dat sal men gheneme weder gheuen.",
+       "beleg": "lr-i-70 § 2",
+       "begriffe": [
+        "begriff:pfaendung",
+        "begriff:nachlassschulden"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     },
     {
      "id": "lr-i-70-s3",
      "typ": "Paragraph",
      "nr": 3,
      "zitierform": "Ldr. I 70 § 3",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "XXX",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXXI"
+     },
      "luebben": {
       "seite": "38",
       "zeile": 2,
@@ -31890,22 +34716,162 @@
      },
      "text_ocr": "Swe clor ungherichte uor richte beclaghet wirt mit den rnchte, er it ouernacliticb werde, mach de claghere dat vngherich'e tuglien sulf seuede, men Toruestet ghenen, det ghedan lieft, altohant. Is auer de richtere buten einen richte, alse dit gheschud, so claghe het des uronen boden in des richteres stedc. Heuet he desser claghe tucli, des ersten daghes, alse de richtere weder cumpt in sin richte, men uoruestet ghenen, also ofte de dat des sulnen daghes gheschen si.",
      "text_original": {
-      "text": "Swe clor ungherichte uor richte beclaghet wirt mit den rnchte, er it ouernacliticb werde, mach de claghere dat vngherich'e tuglien sulf seuede, men Toruestet ghenen, det ghedan lieft, altohant. Is auer de richtere buten einen richte, alse dit gheschud, so claghe het des uronen boden in des richteres stedc. Heuet he desser claghe tucli, des ersten daghes, alse de richtere weder cumpt in sin richte, men uoruestet ghenen, also ofte de dat des sulnen daghes gheschen si.",
-      "provenienz": "quelle"
+      "text": "Swe dor ungherichte uor richte beclaghet wirt mit den ruchte, er it ouernachtich werde, mach de claghere dat vngherichte tughen sulf seuede, men voruestet ghenen, det ghedan heft, altohant. Is auer de richtere buten sinen richte, alse dit gheschud, so claghe het des uronen boden in des richteres stede. Heuet he desser claghe tuch, des ersten daghes, alse de richtere weder cumpt in sin richte, men uoruestet ghenen, also ofte de dat des suluen daghes gheschen si.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "clor",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "dor",
+       "beleg_druck": "Druckbild Lübben S. 38"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "rnchte,",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "ruchte,",
+       "beleg_druck": "Druckbild Lübben S. 38"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "ouernacliticb",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "ouernachtich",
+       "beleg_druck": "Druckbild Lübben S. 38"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "vngherich'e",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "vngherichte",
+       "beleg_druck": "Druckbild Lübben S. 38"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "tuglien",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "tughen",
+       "beleg_druck": "Druckbild Lübben S. 38"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "Toruestet",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "voruestet",
+       "beleg_druck": "Druckbild Lübben S. 38"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "lieft,",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "heft,",
+       "beleg_druck": "Druckbild Lübben S. 38"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "einen",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "sinen",
+       "beleg_druck": "Druckbild Lübben S. 38"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "stedc.",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "stede.",
+       "beleg_druck": "Druckbild Lübben S. 38"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "tucli,",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "tuch,",
+       "beleg_druck": "Druckbild Lübben S. 38"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "sulnen",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "suluen",
+       "beleg_druck": "Druckbild Lübben S. 38"
+      },
+      {
+       "typ": "OcrHinweis",
+       "ocr": "werde",
+       "provenienz": "ki-entwurf",
+       "art": "fussnote",
+       "lesung": null,
+       "beleg_druck": "Druckbild Lübben S. 38",
+       "hinweis": "„ouernachtich werde“: Fn. 1: Hs. ouernachtid; Fn. 2: Hs. claghet; Fn. 3: Hs. dē"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Wer wegen eines Verbrechens mit dem Gerüfte vor Gericht verklagt wird, bevor die Tat übernächtig ist: Kann der Kläger das Verbrechen selbsiebt bezeugen, so verfestet man den Täter sofort. Ist aber der Richter außerhalb seines Gerichtsbezirks, wenn das geschieht, so klage er es dem Fronboten an Stelle des Richters. Hat er für diese Klage Zeugen vom ersten Tag, so verfestet man den Täter, sobald der Richter in seinen Gerichtsbezirk zurückkehrt, so als wäre die Tat am selben Tag geschehen.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-70-s3-r1",
+       "typ": "Rechtssatz",
+       "satz": "Wer wegen eines Verbrechens mit dem Gerüfte vor Gericht verklagt wird, bevor die Tat übernächtig ist: Kann der Kläger das Verbrechen selbsiebt bezeugen, so verfestet man den Täter sofort.",
+       "adressat": "rolle:beklagter",
+       "modalitaet": "wird",
+       "handlung": "sofort verfestet, wenn der Kläger das Ungericht vor Übernächtigkeit selbsiebt bezeugt",
+       "objekt": null,
+       "objekt_rolle": null,
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Swe dor ungherichte uor richte beclaghet wirt mit den ruchte, er it ouernachtich werde, mach de claghere dat vngherichte tughen sulf seuede, men voruestet ghenen, det ghedan heft, altohant.",
+       "beleg": "lr-i-70 § 3",
+       "begriffe": [
+        "begriff:verfestung",
+        "begriff:ungericht",
+        "begriff:geruefte",
+        "begriff:zeugenbeweis"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-70-s3-r2",
+       "typ": "Rechtssatz",
+       "satz": "Ist aber der Richter außerhalb seines Gerichtsbezirks, wenn das geschieht, so klage er es dem Fronboten an Stelle des Richters. Hat er für diese Klage Zeugen vom ersten Tag, so verfestet man den Täter, sobald der Richter in seinen Gerichtsbezirk zurückkehrt, so als wäre die Tat am selben Tag geschehen.",
+       "adressat": "rolle:klaeger",
+       "modalitaet": "darf",
+       "handlung": "bei Abwesenheit des Richters dem Fronboten klagen",
+       "objekt": null,
+       "objekt_rolle": "rolle:fronbote",
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Is auer de richtere buten sinen richte, alse dit gheschud, so claghe het des uronen boden in des richteres stede. Heuet he desser claghe tuch, des ersten daghes, alse de richtere weder cumpt in sin richte, men uoruestet ghenen, also ofte de dat des suluen daghes gheschen si.",
+       "beleg": "lr-i-70 § 3",
+       "begriffe": [
+        "begriff:klage",
+        "begriff:verfestung"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     }
    ]
   },
   {
    "id": "lr-i-71",
    "typ": "Artikel",
-   "stufe": "basis",
+   "stufe": "vertieft",
    "buch": "lr-i",
    "artikel": 71,
    "zitierform": "Ldr. I 71",
@@ -31920,21 +34886,46 @@
     "provenienz": "ki-entwurf"
    },
    "begriffe": {
-    "ids": [],
+    "ids": [
+     "begriff:verfestung",
+     "begriff:reichsacht",
+     "begriff:gogericht"
+    ],
     "provenienz": "ki-entwurf"
    },
    "rollen": {
-    "ids": [],
+    "ids": [
+     "rolle:gograf",
+     "rolle:richter",
+     "rolle:graf"
+    ],
     "provenienz": "ki-entwurf"
    },
-   "querverweise": [],
+   "querverweise": [
+    {
+     "ziel": "lr-i-68",
+     "art": "inhaltlich",
+     "grund": "Verfestung",
+     "provenienz": "ki-entwurf"
+    },
+    {
+     "ziel": "lr-i-58",
+     "art": "inhaltlich",
+     "grund": "Gograf und Graf",
+     "provenienz": "ki-entwurf"
+    }
+   ],
    "paragraphen": [
     {
      "id": "lr-i-71-s1",
      "typ": "Paragraph",
      "nr": 1,
      "zitierform": "Ldr. I 71 § 1",
-     "kapitel_oldenburg": null,
+     "kapitel_oldenburg": {
+      "text": "I",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: II"
+     },
      "luebben": {
       "seite": "38",
       "zeile": 10,
@@ -31953,15 +34944,63 @@
      },
      "text_ocr": "Swen de ghecorne gogreue eder l)elende richtere ane den greuen uoruestet, ghetughet he sine uestinghe uor den greuen, he erwerft des greuen uestinghe ouer ghenen altohant. Dus erwerft oc de greue mit siner uestinghe des coninghes achte.",
      "text_original": {
-      "text": "Swen de ghecorne gogreue eder l)elende richtere ane den greuen uoruestet, ghetughet he sine uestinghe uor den greuen, he erwerft des greuen uestinghe ouer ghenen altohant. Dus erwerft oc de greue mit siner uestinghe des coninghes achte.",
-      "provenienz": "quelle"
+      "text": "Swen de ghecorne gogreue eder belende richtere ane den greuen uoruestet, ghetughet he sine uestinghe uor den greuen, he erwerft des greuen uestinghe ouer ghenen altohant. Dus erwerft oc de greue mit siner uestinghe des coninghes achte.",
+      "provenienz": "ki-entwurf",
+      "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
      },
-     "ocr_hinweise": [],
+     "ocr_hinweise": [
+      {
+       "typ": "OcrHinweis",
+       "ocr": "l)elende",
+       "provenienz": "ki-entwurf",
+       "art": "korrigiert",
+       "lesung": "belende",
+       "beleg_druck": "Druckbild Lübben S. 38"
+      }
+     ],
      "uebersetzung_frei": {
       "text": "Wenn der gewählte Gograf oder ein belehnter Richter ohne den Grafen jemanden verfestet und seine Verfestung vor dem Grafen bezeugt, so erwirkt er sofort die Verfestung des Grafen über den Betroffenen. Ebenso erwirkt der Graf mit seiner Verfestung die Acht des Königs.",
       "provenienz": "ki-entwurf"
      },
-     "rechtssaetze": []
+     "rechtssaetze": [
+      {
+       "id": "lr-i-71-s1-r1",
+       "typ": "Rechtssatz",
+       "satz": "Wenn der gewählte Gograf oder ein belehnter Richter ohne den Grafen jemanden verfestet und seine Verfestung vor dem Grafen bezeugt, so erwirkt er sofort die Verfestung des Grafen über den Betroffenen.",
+       "adressat": "rolle:gograf",
+       "modalitaet": "darf",
+       "handlung": "mit bezeugter eigener Verfestung sofort die Verfestung des Grafen erwirken",
+       "objekt": null,
+       "objekt_rolle": "rolle:graf",
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Swen de ghecorne gogreue eder belende richtere ane den greuen uoruestet, ghetughet he sine uestinghe uor den greuen, he erwerft des greuen uestinghe ouer ghenen altohant.",
+       "beleg": "lr-i-71 § 1",
+       "begriffe": [
+        "begriff:verfestung"
+       ],
+       "provenienz": "ki-entwurf"
+      },
+      {
+       "id": "lr-i-71-s1-r2",
+       "typ": "Rechtssatz",
+       "satz": "Ebenso erwirkt der Graf mit seiner Verfestung die Acht des Königs.",
+       "adressat": "rolle:graf",
+       "modalitaet": "darf",
+       "handlung": "mit seiner Verfestung die Reichsacht erwirken",
+       "objekt": null,
+       "objekt_rolle": "rolle:koenig",
+       "bedingung": null,
+       "ausnahme": null,
+       "wortlaut": "Dus erwerft oc de greue mit siner uestinghe des coninghes achte.",
+       "beleg": "lr-i-71 § 1",
+       "begriffe": [
+        "begriff:verfestung",
+        "begriff:reichsacht"
+       ],
+       "provenienz": "ki-entwurf"
+      }
+     ]
     }
    ]
   },
@@ -56739,6 +59778,148 @@
    "related": [
     "rolle:schoeffenbarfreier",
     "begriff:zweikampf"
+   ],
+   "provenienz": "ki-entwurf"
+  },
+  {
+   "id": "rolle:beklagter",
+   "typ": "Rolle",
+   "schema": "ssp:Rollen",
+   "label": "Beklagter",
+   "alt_labels": [
+    "Angeklagter",
+    "Beschuldigter"
+   ],
+   "formen_original": [
+    "schuldeghet",
+    "beclaghet"
+   ],
+   "definition": {
+    "text": "Wer vor Gericht verklagt oder beschuldigt wird; er wird geladen, antwortet auf die Klage und kann sich mit Eid oder Zeugen befreien.",
+    "provenienz": "ki-entwurf"
+   },
+   "broader": [
+    "rolle:person"
+   ],
+   "provenienz": "ki-entwurf"
+  },
+  {
+   "id": "rolle:verfesteter",
+   "typ": "Rolle",
+   "schema": "ssp:Rollen",
+   "label": "Verfesteter",
+   "alt_labels": [
+    "Verfestete",
+    "Friedloser",
+    "Geächteter"
+   ],
+   "formen_original": [
+    "ueruest",
+    "uoruestet"
+   ],
+   "definition": {
+    "text": "Wer wegen Ungerichts vom Richter in die Verfestung getan ist; gefangen vor Gericht gebracht, geht es ihm ans Leben, stellt er sich ungefangen, kommt er zu seinem Recht (Ldr. I 66–68).",
+    "provenienz": "ki-entwurf"
+   },
+   "broader": [
+    "rolle:person"
+   ],
+   "related": [
+    "begriff:verfestung"
+   ],
+   "provenienz": "ki-entwurf"
+  },
+  {
+   "id": "rolle:schoeffe",
+   "typ": "Rolle",
+   "schema": "ssp:Rollen",
+   "label": "Schöffe",
+   "alt_labels": [
+    "Schöffen"
+   ],
+   "formen_original": [
+    "schepenen"
+   ],
+   "definition": {
+    "text": "Urteilsfinder im Gericht unter Königsbann.",
+    "provenienz": "ki-entwurf"
+   },
+   "broader": [
+    "rolle:person"
+   ],
+   "related": [
+    "rolle:schoeffenbarfreier"
+   ],
+   "provenienz": "ki-entwurf"
+  },
+  {
+   "id": "begriff:verfestung",
+   "typ": "Rechtsbegriff",
+   "schema": "ssp:Rechtsbegriffe",
+   "label": "Verfestung",
+   "alt_labels": [
+    "Friedloslegung",
+    "verfesten",
+    "Acht des Richters"
+   ],
+   "formen_original": [
+    "uestinghe",
+    "uoruesten"
+   ],
+   "definition": {
+    "text": "Friedloslegung durch den Richter wegen eines Ungerichts, das an Leib oder Hand geht, nach dreimaliger vergeblicher Ladung oder sofort bei handhafter Tat; kann zur Verfestung des Grafen und zur Reichsacht gesteigert werden (Ldr. I 67–71).",
+    "provenienz": "ki-entwurf"
+   },
+   "related": [
+    "rolle:verfesteter",
+    "begriff:reichsacht"
+   ],
+   "provenienz": "ki-entwurf"
+  },
+  {
+   "id": "begriff:geruefte",
+   "typ": "Rechtsbegriff",
+   "schema": "ssp:Rechtsbegriffe",
+   "label": "Gerüfte",
+   "alt_labels": [
+    "Gerüft",
+    "Hilferuf",
+    "Zetergeschrei"
+   ],
+   "formen_original": [
+    "rucht",
+    "gheruchte"
+   ],
+   "definition": {
+    "text": "Öffentliches Notgeschrei bei einer Tat; wer es erhebt, muss die Sache gerichtlich verfolgen, denn es ist der Beginn der Klage (Ldr. I 62).",
+    "provenienz": "ki-entwurf"
+   },
+   "related": [
+    "begriff:handhafte-tat",
+    "begriff:klage"
+   ],
+   "provenienz": "ki-entwurf"
+  },
+  {
+   "id": "begriff:friedensbruch",
+   "typ": "Rechtsbegriff",
+   "schema": "ssp:Rechtsbegriffe",
+   "label": "Friedensbruch",
+   "alt_labels": [
+    "Friede",
+    "Friedensbrecher",
+    "Landfriede"
+   ],
+   "formen_original": [
+    "uredebreker",
+    "vrede"
+   ],
+   "definition": {
+    "text": "Verletzung des (gebotenen oder gewirkten) Friedens durch Gewalttat; der Friedensbrecher wird im Kampf oder selbsiebt überführt.",
+    "provenienz": "ki-entwurf"
+   },
+   "broader": [
+    "begriff:ungericht"
    ],
    "provenienz": "ki-entwurf"
   }

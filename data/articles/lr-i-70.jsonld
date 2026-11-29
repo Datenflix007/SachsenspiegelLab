@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-i-70",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 70,
   "zitierform": "Ldr. I 70",
@@ -17,21 +17,49 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:klage",
+      "begriff:pfaendung",
+      "begriff:gewere",
+      "begriff:verfestung",
+      "begriff:nachlassschulden"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:klaeger",
+      "rolle:beklagter",
+      "rolle:richter",
+      "rolle:fronbote"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-53",
+      "art": "inhaltlich",
+      "grund": "Pfändung",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-68",
+      "art": "inhaltlich",
+      "grund": "Verfestung",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-i-70-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. I 70 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXVII"
+      },
       "luebben": {
         "seite": "37",
         "zeile": 18,
@@ -50,22 +78,83 @@
       },
       "text_ocr": "Heuet auer de man gheclaghet uppe göd to dien dinghen, men sal ene dar in wisen unde sal es eme weldeghen; dar ne mot ene nin man utwisen, he ne dot mit rechter claghe. De inwisinghe mach de man untreden binnen der iartale uppen hilighen, he mot auer dat göd uorstan to den nesten dren dinghen, ofte men dar up claghet.",
       "text_original": {
-        "text": "Heuet auer de man gheclaghet uppe göd to dien dinghen, men sal ene dar in wisen unde sal es eme weldeghen; dar ne mot ene nin man utwisen, he ne dot mit rechter claghe. De inwisinghe mach de man untreden binnen der iartale uppen hilighen, he mot auer dat göd uorstan to den nesten dren dinghen, ofte men dar up claghet.",
-        "provenienz": "quelle"
+        "text": "Heuet auer de man gheclaghet uppe göd to dren dinghen, men sal ene dar in wisen unde sal es eme weldeghen; dar ne mot ene nin man utwisen, he ne dot mit rechter claghe. De inwisinghe mach de man untreden binnen der iartale uppen hilighen, he mot auer dat göd uorstan to den nesten dren dinghen, ofte men dar up claghet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dien",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dren",
+          "beleg_druck": "Druckbild Lübben S. 37"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Hat aber jemand in drei Dingen auf Gut geklagt, so soll man ihn darin einweisen und es ihm übertragen; niemand darf ihn daraus vertreiben, es sei denn mit rechter Klage. Die Einweisung kann der Beklagte binnen Jahresfrist durch Eid auf die Heiligen anfechten; er muss das Gut aber in den nächsten drei Dingen verteidigen, wenn man darauf klagt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-70-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Hat aber jemand in drei Dingen auf Gut geklagt, so soll man ihn darin einweisen und es ihm übertragen; niemand darf ihn daraus vertreiben, es sei denn mit rechter Klage.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "wird",
+          "handlung": "nach Klage in drei Dingen in das Gut eingewiesen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Heuet auer de man gheclaghet uppe göd to dren dinghen, men sal ene dar in wisen unde sal es eme weldeghen; dar ne mot ene nin man utwisen, he ne dot mit rechter claghe.",
+          "beleg": "lr-i-70 § 1",
+          "begriffe": [
+            "begriff:klage",
+            "begriff:gewere"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-70-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Die Einweisung kann der Beklagte binnen Jahresfrist durch Eid auf die Heiligen anfechten; er muss das Gut aber in den nächsten drei Dingen verteidigen, wenn man darauf klagt.",
+          "adressat": "rolle:beklagter",
+          "modalitaet": "darf",
+          "handlung": "die Einweisung binnen Jahresfrist mit Eid anfechten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er das Gut in den nächsten drei Dingen verteidigt",
+          "ausnahme": null,
+          "wortlaut": "De inwisinghe mach de man untreden binnen der iartale uppen hilighen, he mot auer dat göd uorstan to den nesten dren dinghen, ofte men dar up claghet.",
+          "beleg": "lr-i-70 § 1",
+          "begriffe": [
+            "begriff:gewere",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-70-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. I 70 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XIX"
+      },
       "luebben": {
         "seite": "37",
         "zeile": 24,
@@ -83,31 +172,116 @@
       },
       "text_ocr": "Claghet men auer vmme schult ouer den, de dar nicht dineplichtich nis, noch dar to antwarde nis, men sal eme beden van richtes haluen, dat he gelde ouer verteynacht, eder de schult mit rechte untrede. Ne dot hes nicht, men sal ene dar uore panden unde dat pant to borghe don drie ouer uerteynacht, ofte mens to borghe geret Ne geret mens nicht, men salt doch halden ses w^eken unuordan, ne untredet ghene de schult under des nicht, sint ne mach he se J) nicht untreden, it ne beneme eme echte not. So sal men dat pant uor de schult utsetten eder uorcopen, ofte men dar uore it nicht utsetten ne mach; wirt dar icht ouer, dat sal men gheneme weder gheuem Bricht dar ouer icht an, t Hs. sie; der cod. gloss. de scult. men sal ene auer panden also langhe, bet ghene sin gelt hebbe.",
       "text_original": {
-        "text": "Claghet men auer vmme schult ouer den, de dar nicht dineplichtich nis, noch dar to antwarde nis, men sal eme beden van richtes haluen, dat he gelde ouer verteynacht, eder de schult mit rechte untrede. Ne dot hes nicht, men sal ene dar uore panden unde dat pant to borghe don drie ouer uerteynacht, ofte mens to borghe geret Ne geret mens nicht, men salt doch halden ses w^eken unuordan, ne untredet ghene de schult under des nicht, sint ne mach he se J) nicht untreden, it ne beneme eme echte not. So sal men dat pant uor de schult utsetten eder uorcopen, ofte men dar uore it nicht utsetten ne mach; wirt dar icht ouer, dat sal men gheneme weder gheuem Bricht dar ouer icht an, t Hs. sie; der cod. gloss. de scult. men sal ene auer panden also langhe, bet ghene sin gelt hebbe.",
-        "provenienz": "quelle"
+        "text": "Claghet men auer vmme schult ouer den, de dar nicht dincplichtich nis, noch dar to antwarde nis, men sal eme beden van richtes haluen, dat he gelde ouer verteynacht, eder de schult mit rechte untrede. Ne dot hes nicht, men sal ene dar uore panden unde dat pant to borghe don drie ouer uerteynacht, ofte mens to borghe geret. Ne geret mens nicht, men salt doch halden ses weken unuordan, ne untredet ghene de schult under des nicht, sint ne mach he se nicht untreden, it ne beneme eme echte not. So sal men dat pant uor de schult utsetten eder uorcopen, ofte men dar uore it nicht utsetten ne mach; wirt dar icht ouer, dat sal men gheneme weder gheuen. Bricht dar ouer icht an, men sal ene auer panden also langhe, bet ghene sin gelt hebbe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "t Hs. sie; der cod. gloss. de scult. ",
+          "ocr": "t Hs. sie; der cod. gloss. de scult.",
+          "provenienz": "ki-entwurf",
+          "art": "apparat",
           "lesung": "",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "beleg_druck": "Druckbild Lübben S. 37–38",
+          "hinweis": "Fußnote S. 37 Fn. 1 (zu „se“: Hs. sic; der cod. gloss.: de scult)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dineplichtich",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dincplichtich",
+          "beleg_druck": "Druckbild Lübben S. 37–38"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "geret Ne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "geret. Ne",
+          "beleg_druck": "Druckbild Lübben S. 37–38"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "w^eken",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "weken",
+          "beleg_druck": "Druckbild Lübben S. 37–38"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "J) nicht",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nicht",
+          "beleg_druck": "Druckbild Lübben S. 37–38"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gheuem",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheuen.",
+          "beleg_druck": "Druckbild Lübben S. 37–38"
         }
       ],
       "uebersetzung_frei": {
         "text": "Klagt man wegen einer Schuld gegen jemanden, der dort nicht dingpflichtig ist und dort auch nicht Rede und Antwort stehen muss, so soll man ihm von Gerichts wegen gebieten, binnen vierzehn Nächten zu zahlen oder sich von der Schuld mit Recht zu befreien. Tut er das nicht, so soll man ihn dafür pfänden und das Pfand dreimal für vierzehn Nächte zur Auslösung bereithalten, wenn man das verlangt. Verlangt man es nicht, so soll man es dennoch sechs Wochen unverbraucht aufbewahren. Befreit er sich in dieser Zeit nicht von der Schuld, so kann er sich danach nicht mehr davon befreien, es sei denn, echte Not hat ihn gehindert. Dann soll man das Pfand für die Schuld versetzen oder, wenn man es nicht versetzen kann, verkaufen; bleibt etwas übrig, so soll man es ihm zurückgeben. Fehlt aber noch etwas, so soll man ihn so lange weiter pfänden, bis der Gläubiger sein Geld hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-70-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Klagt man wegen einer Schuld gegen jemanden, der dort nicht dingpflichtig ist und dort auch nicht Rede und Antwort stehen muss, so soll man ihm von Gerichts wegen gebieten, binnen vierzehn Nächten zu zahlen oder sich von der Schuld mit Recht zu befreien.",
+          "adressat": "rolle:beklagter",
+          "modalitaet": "muss",
+          "handlung": "binnen vierzehn Nächten zahlen oder sich von der Schuld befreien",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Claghet men auer vmme schult ouer den, de dar nicht dincplichtich nis, noch dar to antwarde nis, men sal eme beden van richtes haluen, dat he gelde ouer verteynacht, eder de schult mit rechte untrede.",
+          "beleg": "lr-i-70 § 2",
+          "begriffe": [
+            "begriff:nachlassschulden",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-70-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Tut er das nicht, so soll man ihn dafür pfänden und das Pfand dreimal für vierzehn Nächte zur Auslösung bereithalten, wenn man das verlangt. Verlangt man es nicht, so soll man es dennoch sechs Wochen unverbraucht aufbewahren. Befreit er sich in dieser Zeit nicht von der Schuld, so kann er sich danach nicht mehr davon befreien, es sei denn, echte Not hat ihn gehindert. Dann soll man das Pfand für die Schuld versetzen oder, wenn man es nicht versetzen kann, verkaufen; bleibt etwas übrig, so soll man es ihm zurückgeben.",
+          "adressat": "rolle:beklagter",
+          "modalitaet": "wird",
+          "handlung": "gepfändet; das Pfand wird verwahrt und schließlich versetzt oder verkauft",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "echte Not",
+          "wortlaut": "Ne dot hes nicht, men sal ene dar uore panden unde dat pant to borghe don drie ouer uerteynacht, ofte mens to borghe geret. Ne geret mens nicht, men salt doch halden ses weken unuordan, ne untredet ghene de schult under des nicht, sint ne mach he se nicht untreden, it ne beneme eme echte not. So sal men dat pant uor de schult utsetten eder uorcopen, ofte men dar uore it nicht utsetten ne mach; wirt dar icht ouer, dat sal men gheneme weder gheuen.",
+          "beleg": "lr-i-70 § 2",
+          "begriffe": [
+            "begriff:pfaendung",
+            "begriff:nachlassschulden"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-70-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. I 70 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXXI"
+      },
       "luebben": {
         "seite": "38",
         "zeile": 2,
@@ -125,15 +299,155 @@
       },
       "text_ocr": "Swe clor ungherichte uor richte beclaghet wirt mit den rnchte, er it ouernacliticb werde, mach de claghere dat vngherich'e tuglien sulf seuede, men Toruestet ghenen, det ghedan lieft, altohant. Is auer de richtere buten einen richte, alse dit gheschud, so claghe het des uronen boden in des richteres stedc. Heuet he desser claghe tucli, des ersten daghes, alse de richtere weder cumpt in sin richte, men uoruestet ghenen, also ofte de dat des sulnen daghes gheschen si.",
       "text_original": {
-        "text": "Swe clor ungherichte uor richte beclaghet wirt mit den rnchte, er it ouernacliticb werde, mach de claghere dat vngherich'e tuglien sulf seuede, men Toruestet ghenen, det ghedan lieft, altohant. Is auer de richtere buten einen richte, alse dit gheschud, so claghe het des uronen boden in des richteres stedc. Heuet he desser claghe tucli, des ersten daghes, alse de richtere weder cumpt in sin richte, men uoruestet ghenen, also ofte de dat des sulnen daghes gheschen si.",
-        "provenienz": "quelle"
+        "text": "Swe dor ungherichte uor richte beclaghet wirt mit den ruchte, er it ouernachtich werde, mach de claghere dat vngherichte tughen sulf seuede, men voruestet ghenen, det ghedan heft, altohant. Is auer de richtere buten sinen richte, alse dit gheschud, so claghe het des uronen boden in des richteres stede. Heuet he desser claghe tuch, des ersten daghes, alse de richtere weder cumpt in sin richte, men uoruestet ghenen, also ofte de dat des suluen daghes gheschen si.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "clor",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dor",
+          "beleg_druck": "Druckbild Lübben S. 38"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "rnchte,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ruchte,",
+          "beleg_druck": "Druckbild Lübben S. 38"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ouernacliticb",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ouernachtich",
+          "beleg_druck": "Druckbild Lübben S. 38"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vngherich'e",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vngherichte",
+          "beleg_druck": "Druckbild Lübben S. 38"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tuglien",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tughen",
+          "beleg_druck": "Druckbild Lübben S. 38"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Toruestet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "voruestet",
+          "beleg_druck": "Druckbild Lübben S. 38"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lieft,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "heft,",
+          "beleg_druck": "Druckbild Lübben S. 38"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "einen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sinen",
+          "beleg_druck": "Druckbild Lübben S. 38"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "stedc.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "stede.",
+          "beleg_druck": "Druckbild Lübben S. 38"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tucli,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tuch,",
+          "beleg_druck": "Druckbild Lübben S. 38"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sulnen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "suluen",
+          "beleg_druck": "Druckbild Lübben S. 38"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "werde",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 38",
+          "hinweis": "„ouernachtich werde“: Fn. 1: Hs. ouernachtid; Fn. 2: Hs. claghet; Fn. 3: Hs. dē"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer wegen eines Verbrechens mit dem Gerüfte vor Gericht verklagt wird, bevor die Tat übernächtig ist: Kann der Kläger das Verbrechen selbsiebt bezeugen, so verfestet man den Täter sofort. Ist aber der Richter außerhalb seines Gerichtsbezirks, wenn das geschieht, so klage er es dem Fronboten an Stelle des Richters. Hat er für diese Klage Zeugen vom ersten Tag, so verfestet man den Täter, sobald der Richter in seinen Gerichtsbezirk zurückkehrt, so als wäre die Tat am selben Tag geschehen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-70-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer wegen eines Verbrechens mit dem Gerüfte vor Gericht verklagt wird, bevor die Tat übernächtig ist: Kann der Kläger das Verbrechen selbsiebt bezeugen, so verfestet man den Täter sofort.",
+          "adressat": "rolle:beklagter",
+          "modalitaet": "wird",
+          "handlung": "sofort verfestet, wenn der Kläger das Ungericht vor Übernächtigkeit selbsiebt bezeugt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe dor ungherichte uor richte beclaghet wirt mit den ruchte, er it ouernachtich werde, mach de claghere dat vngherichte tughen sulf seuede, men voruestet ghenen, det ghedan heft, altohant.",
+          "beleg": "lr-i-70 § 3",
+          "begriffe": [
+            "begriff:verfestung",
+            "begriff:ungericht",
+            "begriff:geruefte",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-70-s3-r2",
+          "typ": "Rechtssatz",
+          "satz": "Ist aber der Richter außerhalb seines Gerichtsbezirks, wenn das geschieht, so klage er es dem Fronboten an Stelle des Richters. Hat er für diese Klage Zeugen vom ersten Tag, so verfestet man den Täter, sobald der Richter in seinen Gerichtsbezirk zurückkehrt, so als wäre die Tat am selben Tag geschehen.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "darf",
+          "handlung": "bei Abwesenheit des Richters dem Fronboten klagen",
+          "objekt": null,
+          "objekt_rolle": "rolle:fronbote",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Is auer de richtere buten sinen richte, alse dit gheschud, so claghe het des uronen boden in des richteres stede. Heuet he desser claghe tuch, des ersten daghes, alse de richtere weder cumpt in sin richte, men uoruestet ghenen, also ofte de dat des suluen daghes gheschen si.",
+          "beleg": "lr-i-70 § 3",
+          "begriffe": [
+            "begriff:klage",
+            "begriff:verfestung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

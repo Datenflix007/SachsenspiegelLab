@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-i-66",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 66,
   "zitierform": "Ldr. I 66",
@@ -17,21 +17,45 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:handhafte-tat",
+      "begriff:verfestung",
+      "begriff:zeugenbeweis"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:klaeger",
+      "rolle:verfesteter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-67",
+      "art": "inhaltlich",
+      "grund": "Ladung und Verfestung",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-68",
+      "art": "inhaltlich",
+      "grund": "Wirkung der Verfestung",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-i-66-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. I 66 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "36",
         "zeile": 16,
@@ -49,15 +73,53 @@
       },
       "text_ocr": "Swen men in der hanthaften dat veid also, alse he gheuangheu wirt, sal men ene uor richte bringhen unde sulf seuede sal ene de claghere uertughen.",
       "text_original": {
-        "text": "Swen men in der hanthaften dat veid also, alse he gheuangheu wirt, sal men ene uor richte bringhen unde sulf seuede sal ene de claghere uertughen.",
-        "provenienz": "quelle"
+        "text": "Swen men in der hanthaften dat veid also, alse he gheuanghen wirt, sal men ene uor richte bringhen unde sulf seuede sal ene de claghere uertüghen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gheuangheu",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheuanghen",
+          "beleg_druck": "Druckbild Lübben S. 36"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uertughen.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uertüghen.",
+          "beleg_druck": "Druckbild Lübben S. 36"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Fängt man jemanden auf handhafter Tat, so soll man ihn, so wie er gefangen wurde, vor Gericht bringen, und der Kläger soll ihn selbsiebt überführen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-66-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Fängt man jemanden auf handhafter Tat, so soll man ihn, so wie er gefangen wurde, vor Gericht bringen, und der Kläger soll ihn selbsiebt überführen.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "muss",
+          "handlung": "den auf handhafter Tat Gefangenen selbsiebt überführen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swen men in der hanthaften dat veid also, alse he gheuanghen wirt, sal men ene uor richte bringhen unde sulf seuede sal ene de claghere uertüghen.",
+          "beleg": "lr-i-66 § 1",
+          "begriffe": [
+            "begriff:handhafte-tat",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-66-s2",
@@ -83,14 +145,53 @@
       "text_ocr": "Also dot men den ueruesten man, ofte men de dat ghetüghet, dar umme he ueruest wart.",
       "text_original": {
         "text": "Also dot men den ueruesten man, ofte men de dat ghetüghet, dar umme he ueruest wart.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dar umme he",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 36",
+          "hinweis": "„he“ kursiv, fehlt Hs. (Fn. 1)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Ebenso verfährt man mit dem Verfesteten, wenn man die Tat bezeugt, derentwegen er verfestet wurde.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-66-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Ebenso verfährt man mit dem Verfesteten, wenn man die Tat bezeugt, derentwegen er verfestet wurde.",
+          "adressat": "rolle:verfesteter",
+          "modalitaet": "wird",
+          "handlung": "überführt wie bei handhafter Tat, wenn man die Tat bezeugt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Also dot men den ueruesten man, ofte men de dat ghetüghet, dar umme he ueruest wart.",
+          "beleg": "lr-i-66 § 2",
+          "begriffe": [
+            "begriff:verfestung",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-66-s3",
@@ -116,14 +217,35 @@
       "text_ocr": "Doch ne sal men nemende uerdelen sin lif mit der uestinghe noch mit der achte, dar he nicht mit namen in comen nis.",
       "text_original": {
         "text": "Doch ne sal men nemende uerdelen sin lif mit der uestinghe noch mit der achte, dar he nicht mit namen in comen nis.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Doch soll man niemandem durch Verfestung oder Acht das Leben absprechen, in die er nicht namentlich gekommen ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-66-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Doch soll man niemandem durch Verfestung oder Acht das Leben absprechen, in die er nicht namentlich gekommen ist.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "durch Verfestung oder Acht das Leben abgesprochen bekommen, ohne namentlich darin zu sein",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Doch ne sal men nemende uerdelen sin lif mit der uestinghe noch mit der achte, dar he nicht mit namen in comen nis.",
+          "beleg": "lr-i-66 § 3",
+          "begriffe": [
+            "begriff:verfestung",
+            "begriff:reichsacht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

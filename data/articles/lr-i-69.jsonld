@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-i-69",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 69,
   "zitierform": "Ldr. I 69",
@@ -17,21 +17,43 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:zweikampf",
+      "begriff:friedensbruch"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:klaeger"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-64",
+      "art": "inhaltlich",
+      "grund": "Überführung eines Toten",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-50",
+      "art": "inhaltlich",
+      "grund": "Gescheiterte Anklage als Friedensbrecher",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-i-69-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. I 69 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "37",
         "zeile": 14,
@@ -50,14 +72,35 @@
       "text_ocr": "Swe oc enen doden eder enen ghewundeden man ghevanghen uor gherichte uort und ene to enen vredebrekere bereden wil mit campe eder ane camp, ne beredet he sin nicht, men sal ouer ene richten na uredes rechte.",
       "text_original": {
         "text": "Swe oc enen doden eder enen ghewundeden man ghevanghen uor gherichte uort und ene to enen vredebrekere bereden wil mit campe eder ane camp, ne beredet he sin nicht, men sal ouer ene richten na uredes rechte.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Wer einen Toten oder einen Verwundeten, den er gefangen hat, vor Gericht bringt und ihn als Friedensbrecher überführen will, mit oder ohne Kampf, dem es aber nicht gelingt, über den soll man nach Friedensrecht richten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-69-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer einen Toten oder einen Verwundeten, den er gefangen hat, vor Gericht bringt und ihn als Friedensbrecher überführen will, mit oder ohne Kampf, dem es aber nicht gelingt, über den soll man nach Friedensrecht richten.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "wird",
+          "handlung": "nach Friedensrecht gerichtet, wenn er den vorgeführten Toten oder Verwundeten nicht überführt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe oc enen doden eder enen ghewundeden man ghevanghen uor gherichte uort und ene to enen vredebrekere bereden wil mit campe eder ane camp, ne beredet he sin nicht, men sal ouer ene richten na uredes rechte.",
+          "beleg": "lr-i-69 § 1",
+          "begriffe": [
+            "begriff:friedensbruch",
+            "begriff:zweikampf"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

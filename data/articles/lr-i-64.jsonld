@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-i-64",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 64,
   "zitierform": "Ldr. I 64",
@@ -17,21 +17,45 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:zweikampf",
+      "begriff:zeugenbeweis",
+      "begriff:handhafte-tat"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:klaeger",
+      "rolle:erbe"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-63",
+      "art": "inhaltlich",
+      "grund": "Kampfverfahren",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-69",
+      "art": "inhaltlich",
+      "grund": "Vorführung eines Toten",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-i-64-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. I 64 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "35",
         "zeile": 25,
@@ -49,16 +73,75 @@
       },
       "text_ocr": "Dus sal men oc uerwinnen enen doden, ofte men ene in düue eder in roue eder in sodanen dinghen gheslagen heuet. Mach auer he den doden mit seuen mannen tüghe uorwinnen, so ne darf he sie to campe nicht beden ieghen ene. Büt auer des doden mach, swe he si, ene uore to stände mit campe, de vorleghet allen ghetuch, wente so ne magh men ene ane camp nicht uorwin nen, he ne si ueruest",
       "text_original": {
-        "text": "Dus sal men oc uerwinnen enen doden, ofte men ene in düue eder in roue eder in sodanen dinghen gheslagen heuet. Mach auer he den doden mit seuen mannen tüghe uorwinnen, so ne darf he sie to campe nicht beden ieghen ene. Büt auer des doden mach, swe he si, ene uore to stände mit campe, de vorleghet allen ghetuch, wente so ne magh men ene ane camp nicht uorwin nen, he ne si ueruest",
-        "provenienz": "quelle"
+        "text": "Dus sal men oc uerwinnen enen doden, ofte men ene in düue eder in roue eder in sodanen dinghen gheslagen heuet. Mach auer he den doden mit seuen mannen tüghe uorwinnen, so ne darf he sic to campe nicht beden ieghen ene. Büt auer des doden mach, swe he si, ene uore to stande mit campe, de vorleghet allen ghetüch, wente so ne magh men ene ane camp nicht uorwinnen, he ne si ueruest.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "uorwin nen",
-          "lesung": "uorwinnen",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 35"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "stände",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "stande",
+          "beleg_druck": "Druckbild Lübben S. 35"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghetuch,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghetüch,",
+          "beleg_druck": "Druckbild Lübben S. 35"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uorwin nen,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uorwinnen,",
+          "beleg_druck": "Druckbild Lübben S. 35"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ueruest",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ueruest.",
+          "beleg_druck": "Druckbild Lübben S. 35"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "enen doden",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 35",
+          "hinweis": "Fn. 6: Hs. ene verwinnen oc to den; die Tafel bietet das Richtige."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "auer des doden",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 35",
+          "hinweis": "Fn. 7: Hs. ouer"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
           "provenienz": "ki-entwurf"
         }
       ],
@@ -66,7 +149,46 @@
         "text": "Auf dieselbe Weise soll man auch einen Toten überführen, wenn man ihn bei Diebstahl oder Raub oder bei ähnlichen Taten erschlagen hat. Kann der Kläger den Toten aber mit dem Zeugnis von sieben Männern überführen, so muss er sich nicht zum Kampf gegen ihn erbieten. Bietet aber ein Verwandter des Toten, wer es auch sei, an, mit Kampf für ihn einzustehen, so entkräftet er damit jedes Zeugnis; denn dann kann man ihn ohne Kampf nicht überführen, es sei denn, er war verfestet.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-64-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Auf dieselbe Weise soll man auch einen Toten überführen, wenn man ihn bei Diebstahl oder Raub oder bei ähnlichen Taten erschlagen hat. Kann der Kläger den Toten aber mit dem Zeugnis von sieben Männern überführen, so muss er sich nicht zum Kampf gegen ihn erbieten.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "darf",
+          "handlung": "einen bei Diebstahl oder Raub Erschlagenen überführen, mit Kampf oder mit sieben Zeugen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Dus sal men oc uerwinnen enen doden, ofte men ene in düue eder in roue eder in sodanen dinghen gheslagen heuet. Mach auer he den doden mit seuen mannen tüghe uorwinnen, so ne darf he sic to campe nicht beden ieghen ene.",
+          "beleg": "lr-i-64 § 1",
+          "begriffe": [
+            "begriff:zweikampf",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-64-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Bietet aber ein Verwandter des Toten, wer es auch sei, an, mit Kampf für ihn einzustehen, so entkräftet er damit jedes Zeugnis; denn dann kann man ihn ohne Kampf nicht überführen, es sei denn, er war verfestet.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "darf",
+          "handlung": "als Verwandter des Toten mit Kampf für ihn einstehen und jedes Zeugnis entkräften",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn der Tote verfestet war",
+          "wortlaut": "Büt auer des doden mach, swe he si, ene uore to stande mit campe, de vorleghet allen ghetüch, wente so ne magh men ene ane camp nicht uorwinnen, he ne si ueruest.",
+          "beleg": "lr-i-64 § 1",
+          "begriffe": [
+            "begriff:zweikampf",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

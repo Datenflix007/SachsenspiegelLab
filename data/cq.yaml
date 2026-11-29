@@ -673,3 +673,47 @@
   erwartet: [lr-i-51]
   kern: [Ehefrau, ebenbürtig]
   im_pilot: true
+
+- id: cq-57
+  frage: "Wann muss ein Vorsprecher Bürgen stellen?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:buergschaft ; ssp:adressat rolle:vorsprecher ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-61]
+  kern: [Erbe]
+  im_pilot: true
+
+- id: cq-58
+  frage: "Wann wird jemand verfestet?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:verfestung, begriff:ladung ; ssp:adressat rolle:beklagter ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-67]
+  kern: [Ding]
+  im_pilot: true
+
+- id: cq-59
+  frage: "Was geschieht mit einem Verfesteten, der ungefangen vor Gericht erscheint?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:verfesteter ; ssp:modalitaet ssp:darf ; ssp:betrifftBegriff begriff:verfestung ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-68]
+  kern: [Recht]
+  im_pilot: true
+
+- id: cq-60
+  frage: "Was muss der Bürge zahlen, wenn er den Verklagten nicht vor Gericht bringt?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:buerge ; ssp:modalitaet ssp:muss ; ssp:betrifftBegriff begriff:busse-wergeld ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-65]
+  kern: [Wergeld]
+  im_pilot: true

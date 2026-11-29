@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-i-62",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 62,
   "zitierform": "Ldr. I 62",
@@ -17,21 +17,50 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:klage",
+      "begriff:geruefte",
+      "begriff:gewette",
+      "begriff:zeugenbeweis",
+      "begriff:urteilsschelte"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:richter",
+      "rolle:klaeger",
+      "rolle:vorsprecher",
+      "rolle:beklagter",
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-60",
+      "art": "inhaltlich",
+      "grund": "Vorsprecher",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-53",
+      "art": "inhaltlich",
+      "grund": "Gewette",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-i-62-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. I 62 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "32",
         "zeile": 30,
@@ -49,15 +78,87 @@
       },
       "text_ocr": "Men ne sal nemende dwinghen to niner claghe, der he uor gherichte nicht begunt ne heued. Maulich mot sincs schaden wol swighen, de wile he wil. Screyt auer he dat nicht, dat mot he vuluorderen mit rechte, wante dat nicht is der claghe begin.",
       "text_original": {
-        "text": "Men ne sal nemende dwinghen to niner claghe, der he uor gherichte nicht begunt ne heued. Maulich mot sincs schaden wol swighen, de wile he wil. Screyt auer he dat nicht, dat mot he vuluorderen mit rechte, wante dat nicht is der claghe begin.",
-        "provenienz": "quelle"
+        "text": "Men ne sal nemende dwinghen to niner claghe, der he uor gherichte nicht begunt ne heued. Manlich mot sines schaden wol swighen, de wile he wil. Screyt auer he dat rucht, dat mot he vuluorderen mit rechte, wante dat rucht is der claghe begin.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Maulich",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Manlich",
+          "beleg_druck": "Druckbild Lübben S. 32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sincs",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sines",
+          "beleg_druck": "Druckbild Lübben S. 32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nicht,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "rucht,",
+          "beleg_druck": "Druckbild Lübben S. 32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nicht is",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "rucht is",
+          "beleg_druck": "Druckbild Lübben S. 32"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Man soll niemanden zu einer Klage zwingen, die er vor Gericht nicht begonnen hat. Jeder darf über seinen Schaden schweigen, solange er will. Erhebt er aber das Gerüfte, so muss er die Sache nach Recht verfolgen, denn das ist der Beginn der Klage.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-62-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Man soll niemanden zu einer Klage zwingen, die er vor Gericht nicht begonnen hat. Jeder darf über seinen Schaden schweigen, solange er will.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "über seinen Schaden schweigen; niemand wird zur Klage gezwungen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Men ne sal nemende dwinghen to niner claghe, der he uor gherichte nicht begunt ne heued. Manlich mot sines schaden wol swighen, de wile he wil.",
+          "beleg": "lr-i-62 § 1",
+          "begriffe": [
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-62-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Erhebt er aber das Gerüfte, so muss er die Sache nach Recht verfolgen, denn das ist der Beginn der Klage.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "muss",
+          "handlung": "nach erhobenem Gerüfte die Sache gerichtlich verfolgen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Screyt auer he dat rucht, dat mot he vuluorderen mit rechte, wante dat rucht is der claghe begin.",
+          "beleg": "lr-i-62 § 1",
+          "begriffe": [
+            "begriff:geruefte",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-62-s2",
@@ -82,21 +183,55 @@
       "text_ocr": "Swe sin swert tud vppe enes anderen mannes scaden, dat suert scal des richters sin.",
       "text_original": {
         "text": "Swe sin swert tud vppe enes anderen mannes scaden, dat suert scal des richters sin.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Swe sin swert",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 32",
+          "hinweis": "§ fehlt in der Hs., ergänzt aus dem cod. gloss. Old. (Lübben S. 33 Fn. 1)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer sein Schwert zum Schaden eines anderen zieht, dessen Schwert soll dem Richter gehören.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-62-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer sein Schwert zum Schaden eines anderen zieht, dessen Schwert soll dem Richter gehören.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "das zum Schaden eines anderen gezogene Schwert an den Richter verlieren",
+          "objekt": null,
+          "objekt_rolle": "rolle:richter",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe sin swert tud vppe enes anderen mannes scaden, dat suert scal des richters sin.",
+          "beleg": "lr-i-62 § 2",
+          "begriffe": [
+            "begriff:ungericht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-62-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. I 62 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "33",
         "zeile": 1,
@@ -115,14 +250,44 @@
       "text_ocr": "Umme blöt gheruchte weddet en man dre schillinghe, ofte he eme night ne uolghet na rechte.",
       "text_original": {
         "text": "Umme blöt gheruchte weddet en man dre schillinghe, ofte he eme night ne uolghet na rechte.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Für ein bloßes Gerüfte schuldet jemand drei Schillinge Gewette, wenn er es nicht nach Recht verfolgt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-62-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Für ein bloßes Gerüfte schuldet jemand drei Schillinge Gewette, wenn er es nicht nach Recht verfolgt.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "muss",
+          "handlung": "für ein nicht verfolgtes Gerüfte drei Schillinge Gewette zahlen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Umme blöt gheruchte weddet en man dre schillinghe, ofte he eme night ne uolghet na rechte.",
+          "beleg": "lr-i-62 § 3",
+          "begriffe": [
+            "begriff:geruefte",
+            "begriff:gewette"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-62-s4",
@@ -148,14 +313,45 @@
       "text_ocr": "Vuluorderet he auer sine claghe na rechte ane camp vnde untgad eme ghene mit unschult, he blift des ane schaden, he ne hebbe ene camplike anghesproken.",
       "text_original": {
         "text": "Vuluorderet he auer sine claghe na rechte ane camp vnde untgad eme ghene mit unschult, he blift des ane schaden, he ne hebbe ene camplike anghesproken.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "camp vnde",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 33",
+          "hinweis": "Fn. 2: Hs. clamp; Fn. 3: Hs. untgad he eme ghene"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Verfolgt er aber seine Klage nach Recht ohne Kampf und entgeht ihm der Gegner mit dem Unschuldseid, so bleibt er ohne Schaden, es sei denn, er hat ihn zum Kampf angesprochen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-62-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Verfolgt er aber seine Klage nach Recht ohne Kampf und entgeht ihm der Gegner mit dem Unschuldseid, so bleibt er ohne Schaden, es sei denn, er hat ihn zum Kampf angesprochen.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "wird",
+          "handlung": "schadlos bleiben, wenn der Gegner sich mit Unschuldseid befreit",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "bei Klage ohne Kampf",
+          "ausnahme": "wenn er ihn zum Kampf angesprochen hat",
+          "wortlaut": "Vuluorderet he auer sine claghe na rechte ane camp vnde untgad eme ghene mit unschult, he blift des ane schaden, he ne hebbe ene camplike anghesproken.",
+          "beleg": "lr-i-62 § 4",
+          "begriffe": [
+            "begriff:klage",
+            "begriff:unschuldseid"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-62-s5",
@@ -181,21 +377,46 @@
       "text_ocr": "Ne wet hes uredebrekers namen nicht, he beclaghe ene unbenomet.",
       "text_original": {
         "text": "Ne wet hes uredebrekers namen nicht, he beclaghe ene unbenomet.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Kennt er den Namen des Friedensbrechers nicht, so verklage er ihn ohne Namen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-62-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Kennt er den Namen des Friedensbrechers nicht, so verklage er ihn ohne Namen.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "darf",
+          "handlung": "einen unbekannten Friedensbrecher ohne Namen verklagen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ne wet hes uredebrekers namen nicht, he beclaghe ene unbenomet.",
+          "beleg": "lr-i-62 § 5",
+          "begriffe": [
+            "begriff:klage",
+            "begriff:friedensbruch"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-62-s6",
       "typ": "Paragraph",
       "nr": 6,
       "zitierform": "Ldr. I 62 § 6",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXXI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "33",
         "zeile": 6,
@@ -213,22 +434,89 @@
       },
       "text_ocr": "Ghetüghes sal men ouer ses wehen vulcomen, des sie de man anewint, eder to hant, ofte he wil. Sal men auer eghen tughen, dat mot to haut eder to deme nesten dinghe gheschen.",
       "text_original": {
-        "text": "Ghetüghes sal men ouer ses wehen vulcomen, des sie de man anewint, eder to hant, ofte he wil. Sal men auer eghen tughen, dat mot to haut eder to deme nesten dinghe gheschen.",
-        "provenienz": "quelle"
+        "text": "Ghetüghes sal men ouer ses weken vulcomen, des sic de man anewint, eder to hant, ofte he wil. Sal men auer eghen tughen, dat mot to hant eder to deme nesten dinghe gheschen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wehen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "weken",
+          "beleg_druck": "Druckbild Lübben S. 33"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 33"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "haut",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hant",
+          "beleg_druck": "Druckbild Lübben S. 33"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Ghetüghes",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 33",
+          "hinweis": "„weken“: fehlt Hs.; in der Tafel steht es (Fn. 4)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Ein Zeugnis soll man binnen sechs Wochen erbringen, wenn der Mann sich dazu erbietet, oder sofort, wenn er will. Soll man aber Eigen bezeugen, so muss das sofort oder im nächsten Ding geschehen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-62-s6-r1",
+          "typ": "Rechtssatz",
+          "satz": "Ein Zeugnis soll man binnen sechs Wochen erbringen, wenn der Mann sich dazu erbietet, oder sofort, wenn er will. Soll man aber Eigen bezeugen, so muss das sofort oder im nächsten Ding geschehen.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "angebotenes Zeugnis binnen sechs Wochen erbringen, über Eigen sofort oder im nächsten Ding",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ghetüghes sal men ouer ses weken vulcomen, des sic de man anewint, eder to hant, ofte he wil. Sal men auer eghen tughen, dat mot to hant eder to deme nesten dinghe gheschen.",
+          "beleg": "lr-i-62 § 6",
+          "begriffe": [
+            "begriff:zeugenbeweis",
+            "begriff:eigen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-62-s7",
       "typ": "Paragraph",
       "nr": 7,
       "zitierform": "Ldr. I 62 § 7",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "I",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "33",
         "zeile": 9,
@@ -246,15 +534,52 @@
       },
       "text_ocr": "De riehtere sal iümber den man uraghen, ofte he an sines uorespraken wort ie, unde sal ordels twischen twier manne rede uraghen. Vraghet he na modwillen, nicht na rechte, dat ne schadet noch it ne uromet erer newedder.",
       "text_original": {
-        "text": "De riehtere sal iümber den man uraghen, ofte he an sines uorespraken wort ie, unde sal ordels twischen twier manne rede uraghen. Vraghet he na modwillen, nicht na rechte, dat ne schadet noch it ne uromet erer newedder.",
-        "provenienz": "quelle"
+        "text": "De richtere sal iümber den man uraghen, ofte he an sines uorespraken wort ie, unde sal ordels twischen twier manne rede uraghen. Vraghet he na modwillen, nicht na rechte, dat ne schadet noch it ne uromet erer newedder.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "riehtere",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "richtere",
+          "beleg_druck": "Druckbild Lübben S. 33"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Richter soll den Mann jedes Mal fragen, ob er das Wort seines Vorsprechers bestätigt, und er soll nach dem Urteil zwischen den Reden zweier Männer fragen. Fragt er aus Willkür und nicht nach Recht, so schadet und nützt das keinem von beiden.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-62-s7-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Richter soll den Mann jedes Mal fragen, ob er das Wort seines Vorsprechers bestätigt, und er soll nach dem Urteil zwischen den Reden zweier Männer fragen. Fragt er aus Willkür und nicht nach Recht, so schadet und nützt das keinem von beiden.",
+          "adressat": "rolle:richter",
+          "modalitaet": "muss",
+          "handlung": "jede Partei fragen, ob sie das Wort ihres Vorsprechers bestätigt, und nach Urteil fragen",
+          "objekt": null,
+          "objekt_rolle": "rolle:vorsprecher",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De richtere sal iümber den man uraghen, ofte he an sines uorespraken wort ie, unde sal ordels twischen twier manne rede uraghen. Vraghet he na modwillen, nicht na rechte, dat ne schadet noch it ne uromet erer newedder.",
+          "beleg": "lr-i-62 § 7",
+          "begriffe": [
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-62-s8",
@@ -280,14 +605,34 @@
       "text_ocr": "Swelikes ordels men erst bedet, dat sal men erst vinden.",
       "text_original": {
         "text": "Swelikes ordels men erst bedet, dat sal men erst vinden.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Welches Urteil man zuerst erbittet, das soll man auch zuerst finden.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-62-s8-r1",
+          "typ": "Rechtssatz",
+          "satz": "Welches Urteil man zuerst erbittet, das soll man auch zuerst finden.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "das zuerst erbetene Urteil zuerst finden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swelikes ordels men erst bedet, dat sal men erst vinden.",
+          "beleg": "lr-i-62 § 8",
+          "begriffe": [
+            "begriff:urteilsschelte"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-62-s9",
@@ -313,14 +658,44 @@
       "text_ocr": "De claghere unde uppe den de claghe gad, moten sprake hebben vmme iewelike dingh drie, also langhe bet se des uronen bode weder in lade.",
       "text_original": {
         "text": "De claghere unde uppe den de claghe gad, moten sprake hebben vmme iewelike dingh drie, also langhe bet se des uronen bode weder in lade.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "de claghe",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 33",
+          "hinweis": "„de“ kursiv, fehlt Hs. (Fn. 5)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Kläger und der Beklagte dürfen sich zu jeder Sache dreimal beraten, und zwar so lange, bis der Fronbote sie wieder hereinruft.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-62-s9-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Kläger und der Beklagte dürfen sich zu jeder Sache dreimal beraten, und zwar so lange, bis der Fronbote sie wieder hereinruft.",
+          "adressat": "rolle:beklagter",
+          "modalitaet": "darf",
+          "handlung": "ebenso wie der Kläger sich dreimal je Sache beraten",
+          "objekt": null,
+          "objekt_rolle": "rolle:klaeger",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De claghere unde uppe den de claghe gad, moten sprake hebben vmme iewelike dingh drie, also langhe bet se des uronen bode weder in lade.",
+          "beleg": "lr-i-62 § 9",
+          "begriffe": [
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-62-s10",
@@ -345,22 +720,55 @@
       },
       "text_ocr": "In allen Steden is gherichte, dar de richtere mid ordelen richtet.",
       "text_original": {
-        "text": "In allen Steden is gherichte, dar de richtere mid ordelen richtet.",
-        "provenienz": "quelle"
+        "text": "In allen steden is gherichte, dar de richtere mid ordelen richtet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Steden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "steden",
+          "beleg_druck": "Druckbild Lübben S. 33"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Überall dort ist Gericht, wo der Richter mit Urteilen richtet.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-62-s10-r1",
+          "typ": "Rechtssatz",
+          "satz": "Überall dort ist Gericht, wo der Richter mit Urteilen richtet.",
+          "adressat": "rolle:richter",
+          "modalitaet": "ist",
+          "handlung": "Gericht ist überall, wo er mit Urteilen richtet",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "In allen steden is gherichte, dar de richtere mid ordelen richtet.",
+          "beleg": "lr-i-62 § 10",
+          "begriffe": [
+            "begriff:gerichtspflicht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-62-s11",
       "typ": "Paragraph",
       "nr": 11,
       "zitierform": "Ldr. I 62 § 11",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "II",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "33",
         "zeile": 18,
@@ -379,14 +787,34 @@
       "text_ocr": "Openbare ne sal de man vor gherichte nicht spreken, sint he uorespraken heuet, men uraghet ene de richtere, ofte he an sines uorespraken wort ie, he mod wol spreken ia eder nen eder ghesprekes bidden.",
       "text_original": {
         "text": "Openbare ne sal de man vor gherichte nicht spreken, sint he uorespraken heuet, men uraghet ene de richtere, ofte he an sines uorespraken wort ie, he mod wol spreken ia eder nen eder ghesprekes bidden.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Sobald jemand einen Vorsprecher hat, soll er vor Gericht nicht mehr selbst öffentlich sprechen; fragt ihn aber der Richter, ob er das Wort seines Vorsprechers bestätigt, so darf er Ja oder Nein sagen oder um Beratung bitten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-62-s11-r1",
+          "typ": "Rechtssatz",
+          "satz": "Sobald jemand einen Vorsprecher hat, soll er vor Gericht nicht mehr selbst öffentlich sprechen; fragt ihn aber der Richter, ob er das Wort seines Vorsprechers bestätigt, so darf er Ja oder Nein sagen oder um Beratung bitten.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "vor Gericht selbst sprechen, wenn er einen Vorsprecher hat",
+          "objekt": null,
+          "objekt_rolle": "rolle:vorsprecher",
+          "bedingung": null,
+          "ausnahme": "Ja, Nein oder Bitte um Beratung auf Frage des Richters",
+          "wortlaut": "Openbare ne sal de man vor gherichte nicht spreken, sint he uorespraken heuet, men uraghet ene de richtere, ofte he an sines uorespraken wort ie, he mod wol spreken ia eder nen eder ghesprekes bidden.",
+          "beleg": "lr-i-62 § 11",
+          "begriffe": [
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

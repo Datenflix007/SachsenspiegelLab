@@ -1,6 +1,6 @@
 # Competency Questions – Ergebnis
 
-54 von 54 CQs liefern genau die erwarteten Artikel (SPARQL auf build/graph.ttl, Oxigraph).
+58 von 58 CQs liefern genau die erwarteten Artikel (SPARQL auf build/graph.ttl, Oxigraph).
 
 | ID | Frage | erwartet | Ergebnis | Status |
 |---|---|---|---|---|
@@ -60,3 +60,7 @@
 | cq-54 | Wer wählt den Gografen? | Ldr. I 55, Ldr. I 56 | Ldr. I 55, Ldr. I 56 | ok |
 | cq-55 | Wer darf unter Königsbann Gericht halten? | Ldr. I 59 | Ldr. I 59 | ok |
 | cq-56 | Darf ein Rechtloser heiraten und eheliche Kinder haben? | Ldr. I 51 | Ldr. I 51 | ok |
+| cq-57 | Wann muss ein Vorsprecher Bürgen stellen? | Ldr. I 61 | Ldr. I 61 | ok |
+| cq-58 | Wann wird jemand verfestet? | Ldr. I 67 | Ldr. I 67 | ok |
+| cq-59 | Was geschieht mit einem Verfesteten, der ungefangen vor Gericht erscheint? | Ldr. I 68 | Ldr. I 68 | ok |
+| cq-60 | Was muss der Bürge zahlen, wenn er den Verklagten nicht vor Gericht bringt? | Ldr. I 65 | Ldr. I 65 | ok |
