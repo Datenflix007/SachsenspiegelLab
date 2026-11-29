@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-38",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 38,
   "zitierform": "Ldr. III 38",
@@ -17,21 +17,50 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:gewere",
+      "begriff:musteil",
+      "begriff:morgengabe",
+      "begriff:gerade",
+      "begriff:leibzucht",
+      "begriff:gebaeude"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:witwe",
+      "rolle:schwangere",
+      "rolle:ehefrau",
+      "rolle:ehemann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-20",
+      "art": "inhaltlich",
+      "grund": "Morgengabe",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-24",
+      "art": "inhaltlich",
+      "grund": "Gerade und Musteil",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-38-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 38 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "74",
         "zeile": 17,
@@ -50,21 +79,46 @@
       "text_ocr": "Swat de man iar unde dach an sinen rechten weren nicht ne heuet, dar sal he tohant uore antworden, of men ene beclaghet.",
       "text_original": {
         "text": "Swat de man iar unde dach an sinen rechten weren nicht ne heuet, dar sal he tohant uore antworden, of men ene beclaghet.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Was der Mann nicht Jahr und Tag in seiner rechten Gewere hat, dafür soll er sofort antworten, wenn man ihn verklagt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-38-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Was der Mann nicht Jahr und Tag in seiner rechten Gewere hat, dafür soll er sofort antworten, wenn man ihn verklagt.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "für nicht Jahr und Tag besessenes Gut sofort antworten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swat de man iar unde dach an sinen rechten weren nicht ne heuet, dar sal he tohant uore antworden, of men ene beclaghet.",
+          "beleg": "lr-iii-38 § 1",
+          "begriffe": [
+            "begriff:rechte-gewere",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-38-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. III 38 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "74",
         "zeile": 20,
@@ -83,14 +137,44 @@
       "text_ocr": "Men ne sal dat wif nicht wisen ut ires mannes göde, alse he sterft, de kint dreghet, er se des gheneset.",
       "text_original": {
         "text": "Men ne sal dat wif nicht wisen ut ires mannes göde, alse he sterft, de kint dreghet, er se des gheneset.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Man soll die Frau, die ein Kind trägt, nicht aus dem Gut ihres Mannes weisen, wenn er stirbt, bevor sie entbunden hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-38-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Man soll die Frau, die ein Kind trägt, nicht aus dem Gut ihres Mannes weisen, wenn er stirbt, bevor sie entbunden hat.",
+          "adressat": "rolle:schwangere",
+          "modalitaet": "darf_nicht",
+          "handlung": "vor der Entbindung aus dem Gut des verstorbenen Mannes gewiesen werden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Men ne sal dat wif nicht wisen ut ires mannes göde, alse he sterft, de kint dreghet, er se des gheneset.",
+          "beleg": "lr-iii-38 § 2",
+          "begriffe": [
+            "begriff:schwangerschaft",
+            "begriff:gewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-38-s3",
@@ -116,15 +200,55 @@
       },
       "text_ocr": "Mosdele unde morgengaue ne erft nin wif bi eres mannes liue, se ne bebbe se untfanghen na ires mannes dode.",
       "text_original": {
-        "text": "Mosdele unde morgengaue ne erft nin wif bi eres mannes liue, se ne bebbe se untfanghen na ires mannes dode.",
-        "provenienz": "quelle"
+        "text": "Mosdele unde morgengaue ne erft nin wif bi eres mannes liue, se ne hebbe se untfanghen na ires mannes dode.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bebbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hebbe",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "se",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 74",
+          "hinweis": "„hebbe se“: „se“ kursiv, fehlt Hs. (Fn. 1)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Musteil und Morgengabe vererbt keine Frau zu Lebzeiten ihres Mannes, es sei denn, sie hat sie nach dem Tod ihres Mannes empfangen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-38-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Musteil und Morgengabe vererbt keine Frau zu Lebzeiten ihres Mannes, es sei denn, sie hat sie nach dem Tod ihres Mannes empfangen.",
+          "adressat": "rolle:ehefrau",
+          "modalitaet": "darf_nicht",
+          "handlung": "Musteil und Morgengabe zu Lebzeiten des Mannes vererben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Mosdele unde morgengaue ne erft nin wif bi eres mannes liue, se ne hebbe se untfanghen na ires mannes dode.",
+          "beleg": "lr-iii-38 § 3",
+          "begriffe": [
+            "begriff:musteil",
+            "begriff:morgengabe",
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-38-s4",
@@ -150,21 +274,47 @@
       "text_ocr": "Dat wif ne erft oc nin bou up eren eruen, dat up ere liftucht steyt, se ne slitet af bi eren liue unde settet upper eghen eder upper len.",
       "text_original": {
         "text": "Dat wif ne erft oc nin bou up eren eruen, dat up ere liftucht steyt, se ne slitet af bi eren liue unde settet upper eghen eder upper len.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Die Frau vererbt auch kein Gebäude an ihre Erben, das auf ihrer Leibzucht steht, es sei denn, sie bricht es zu Lebzeiten ab und setzt es auf Eigen oder Lehen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-38-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Die Frau vererbt auch kein Gebäude an ihre Erben, das auf ihrer Leibzucht steht, es sei denn, sie bricht es zu Lebzeiten ab und setzt es auf Eigen oder Lehen.",
+          "adressat": "rolle:ehefrau",
+          "modalitaet": "darf_nicht",
+          "handlung": "Gebäude auf ihrer Leibzucht vererben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn sie sie zu Lebzeiten auf Eigen oder Lehen versetzt",
+          "wortlaut": "Dat wif ne erft oc nin bou up eren eruen, dat up ere liftucht steyt, se ne slitet af bi eren liue unde settet upper eghen eder upper len.",
+          "beleg": "lr-iii-38 § 4",
+          "begriffe": [
+            "begriff:leibzucht",
+            "begriff:gebaeude",
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-38-s5",
       "typ": "Paragraph",
       "nr": 5,
       "zitierform": "Ldr. III 38 § 5",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "74",
         "zeile": 26,
@@ -182,15 +332,44 @@
       },
       "text_ocr": "Sterft des mannes wif, swelicb ere nichtele ir rade nimpt, de sal uan der rade den manne sin bedde berichten, also it stont, do sin wif leuede, sinen disch mit enen dischlakene, sine banc mit enen polen, sinen stol mit enen kussene.",
       "text_original": {
-        "text": "Sterft des mannes wif, swelicb ere nichtele ir rade nimpt, de sal uan der rade den manne sin bedde berichten, also it stont, do sin wif leuede, sinen disch mit enen dischlakene, sine banc mit enen polen, sinen stol mit enen kussene.",
-        "provenienz": "quelle"
+        "text": "Sterft des mannes wif, swelich ere nichtele ir rade nimpt, de sal uan der rade den manne sin bedde berichten, also it stont, do sin wif leuede, sinen disch mit enen dischlakene, sine banc mit enen polen, sinen stol mit enen kussene.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "swelicb",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "swelich",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Stirbt die Frau des Mannes, so soll die Nichte, die ihre Gerade nimmt, dem Mann aus der Gerade sein Bett so herrichten, wie es stand, als seine Frau lebte, seinen Tisch mit einem Tischtuch, seine Bank mit einem Pfühl, seinen Stuhl mit einem Kissen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-38-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Stirbt die Frau des Mannes, so soll die Nichte, die ihre Gerade nimmt, dem Mann aus der Gerade sein Bett so herrichten, wie es stand, als seine Frau lebte, seinen Tisch mit einem Tischtuch, seine Bank mit einem Pfühl, seinen Stuhl mit einem Kissen.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "muss",
+          "handlung": "als Nichte aus der Gerade dem Witwer Bett, Tisch, Bank und Stuhl herrichten",
+          "objekt": null,
+          "objekt_rolle": "rolle:ehemann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sterft des mannes wif, swelich ere nichtele ir rade nimpt, de sal uan der rade den manne sin bedde berichten, also it stont, do sin wif leuede, sinen disch mit enen dischlakene, sine banc mit enen polen, sinen stol mit enen kussene.",
+          "beleg": "lr-iii-38 § 5",
+          "begriffe": [
+            "begriff:gerade"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

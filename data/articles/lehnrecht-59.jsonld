@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-59",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 59,
   "zitierform": "Lnr. 59",
@@ -17,21 +17,42 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:auflassung",
+      "begriff:lehnsgewere",
+      "begriff:lehnsfolge",
+      "begriff:zeugenbeweis",
+      "begriff:unschuldseid"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsmann",
+      "rolle:lehnsherr",
+      "rolle:bauer"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-14",
+      "art": "inhaltlich",
+      "grund": "Gewere",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-59-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 59 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "V",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: VI"
+      },
       "luebben": {
         "seite": "127",
         "zeile": 6,
@@ -49,16 +70,98 @@
       },
       "text_ocr": "Vordinghet aucr en man god to lateue enen an- §J. deren, det uan erae nicht ne wil nemen, lct het eine dan an sine were, unde lent he dat göd sinen luden na ghenes willen, dat set halden in leninghe ghenen rnede to sterkene sin unrechten ghcwere, schuldeghet ene dan sin herre dar urnme uor sinen mannen, dat he also dat ghelent heuet unde bekant hes, he heuet dat göd uorlorn, dat he ut siner were heuet ghelaten gheneme, de dar nine leninghe an ne heuet. Dit is also, of he des gödes ghetoghen hadde au enen andren herren uor sime herren unde uor sinen mannen.",
       "text_original": {
-        "text": "Vordinghet aucr en man god to lateue enen an- §J. deren, det uan erae nicht ne wil nemen, lct het eine dan an sine were, unde lent he dat göd sinen luden na ghenes willen, dat set halden in leninghe ghenen rnede to sterkene sin unrechten ghcwere, schuldeghet ene dan sin herre dar urnme uor sinen mannen, dat he also dat ghelent heuet unde bekant hes, he heuet dat göd uorlorn, dat he ut siner were heuet ghelaten gheneme, de dar nine leninghe an ne heuet. Dit is also, of he des gödes ghetoghen hadde au enen andren herren uor sime herren unde uor sinen mannen.",
-        "provenienz": "quelle"
+        "text": "Vordinghet auer en man god to latene enen anderen, det uan eme nicht ne wil nemen, let het eme dan an sine were, unde lent he dat göd sinen luden na ghenes willen, dat set halden in leninghe ghenen mede to sterkene sin unrechten ghewere, schuldeghet ene dan sin herre dar umme uor sinen mannen, dat he also dat ghelent heuet unde bekant hes, he heuet dat göd uorlorn, dat he ut siner were heuet ghelaten gheneme, de dar nine leninghe an ne heuet. Dit is also, of he des gödes ghetoghen hadde au enen andren herren uor sime herren unde uor sinen mannen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "an- §J. deren",
-          "lesung": "anderen",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
+          "ocr": "aucr",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "auer",
+          "beleg_druck": "Druckbild Lübben S. 127"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lateue",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "latene",
+          "beleg_druck": "Druckbild Lübben S. 127"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "an- §J. deren,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "anderen,",
+          "beleg_druck": "Druckbild Lübben S. 127"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "erae",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme",
+          "beleg_druck": "Druckbild Lübben S. 127"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lct",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "let",
+          "beleg_druck": "Druckbild Lübben S. 127"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme",
+          "beleg_druck": "Druckbild Lübben S. 127"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "rnede",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mede",
+          "beleg_druck": "Druckbild Lübben S. 127"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghcwere,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghewere,",
+          "beleg_druck": "Druckbild Lübben S. 127"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "urnme",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "umme",
+          "beleg_druck": "Druckbild Lübben S. 127"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghcwere, schuldeghet",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 127",
+          "hinweis": "Fn. 2: Hs. he ene"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
           "provenienz": "ki-entwurf"
         }
       ],
@@ -66,14 +169,38 @@
         "text": "Verpflichtet sich aber ein Mann, Gut einem anderen zu überlassen, der es nicht von ihm nehmen will, lässt er es ihm dann in seine Gewere und verleiht er das Gut seinen Leuten nach jenes Willen, damit sie es in Belehnung halten, um jenem seine unrechte Gewere zu stärken, und beschuldigt ihn dann sein Herr vor seinen Mannen, dass er es so verliehen habe, und gesteht er das, so hat er das Gut verloren, das er aus seiner Gewere jenem überlassen hat, der daran keine Belehnung hat. Das ist so, als hätte er das Gut vor seinem Herrn und dessen Mannen einem anderen Herrn zugesprochen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-59-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Verpflichtet sich aber ein Mann, Gut einem anderen zu überlassen, der es nicht von ihm nehmen will, lässt er es ihm dann in seine Gewere und verleiht er das Gut seinen Leuten nach jenes Willen, damit sie es in Belehnung halten, um jenem seine unrechte Gewere zu stärken, und beschuldigt ihn dann sein Herr vor seinen Mannen, dass er es so verliehen habe, und gesteht er das, so hat er das Gut verloren, das er aus seiner Gewere jenem überlassen hat, der daran keine Belehnung hat.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "das Gut verlieren, wenn er es zur Stärkung fremder unrechter Gewere verleiht",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vordinghet auer en man god to latene enen anderen, det uan eme nicht ne wil nemen, let het eme dan an sine were, unde lent he dat göd sinen luden na ghenes willen, dat set halden in leninghe ghenen mede to sterkene sin unrechten ghewere, schuldeghet ene dan sin herre dar umme uor sinen mannen, dat he also dat ghelent heuet unde bekant hes, he heuet dat göd uorlorn, dat he ut siner were heuet ghelaten gheneme, de dar nine leninghe an ne heuet.",
+          "beleg": "lehnrecht-59 § 1",
+          "begriffe": [
+            "begriff:auflassung",
+            "begriff:lehnsgewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-59-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 59 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "127",
         "zeile": 16,
@@ -92,22 +219,81 @@
       },
       "text_ocr": "Wird he auer dor dat beclaghet na lenrechte drie in siner ieghenwarde, meu uordelt eme dat göd; he ne thet binnen ses weken ut unde pleghe dar rechtes af, men uordelt eme alle ansprake dar an, dor dat he der were darüet noch se neman to lene uan eme ne heue.",
       "text_original": {
-        "text": "Wird he auer dor dat beclaghet na lenrechte drie in siner ieghenwarde, meu uordelt eme dat göd; he ne thet binnen ses weken ut unde pleghe dar rechtes af, men uordelt eme alle ansprake dar an, dor dat he der were darüet noch se neman to lene uan eme ne heue.",
-        "provenienz": "quelle"
+        "text": "Wird he auer dor dat beclaghet na lenrechte drie in siner ieghenwarde, men uordelt eme dat göd; he ne thet binnen ses weken ut unde pleghe dar rechtes af, men uordelt eme alle ansprake dar an, dor dat he der were daruet noch se neman to lene uan eme ne heue.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "meu",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "men",
+          "beleg_druck": "Druckbild Lübben S. 127"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "darüet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "daruet",
+          "beleg_druck": "Druckbild Lübben S. 127"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wird er aber deswegen nach Lehnrecht dreimal in seiner Gegenwart verklagt, so spricht man ihm das Gut ab; zieht er es nicht binnen sechs Wochen heraus und steht darum Recht, so spricht man ihm jeden Anspruch daran ab, weil er der Gewere entbehrt und niemand es von ihm zu Lehen hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-59-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wird er aber deswegen nach Lehnrecht dreimal in seiner Gegenwart verklagt, so spricht man ihm das Gut ab; zieht er es nicht binnen sechs Wochen heraus und steht darum Recht, so spricht man ihm jeden Anspruch daran ab, weil er der Gewere entbehrt und niemand es von ihm zu Lehen hat.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "nach dreimaliger Klage das Gut und, ohne Ausziehen binnen sechs Wochen, jeden Anspruch verlieren",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wird he auer dor dat beclaghet na lenrechte drie in siner ieghenwarde, men uordelt eme dat göd; he ne thet binnen ses weken ut unde pleghe dar rechtes af, men uordelt eme alle ansprake dar an, dor dat he der were daruet noch se neman to lene uan eme ne heue.",
+          "beleg": "lehnrecht-59 § 2",
+          "begriffe": [
+            "begriff:lehnsgericht",
+            "begriff:ausziehen",
+            "begriff:lehnsgewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-59-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Lnr. 59 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "127",
         "zeile": 20,
@@ -126,21 +312,57 @@
       "text_ocr": "Den dat god oc aldus ghelent is, de ne hebbet dar an nine uolghe, wente se der were daruet noch se neman uan en to lene ne heuet. Al len ane were daruet der uolge unde al were ane leninghe is unrecht; se ne hebbe en man beyde, so sin se beyde unrecht.",
       "text_original": {
         "text": "Den dat god oc aldus ghelent is, de ne hebbet dar an nine uolghe, wente se der were daruet noch se neman uan en to lene ne heuet. Al len ane were daruet der uolge unde al were ane leninghe is unrecht; se ne hebbe en man beyde, so sin se beyde unrecht.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Den dat god",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 127",
+          "hinweis": "„god“ kursiv, fehlt Hs. (Fn. 3)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Auch die, denen das Gut so verliehen ist, haben daran keine Folge, weil sie der Gewere entbehren und niemand es von ihnen zu Lehen hat. Jedes Lehen ohne Gewere entbehrt der Folge, und jede Gewere ohne Belehnung ist unrecht; hat nicht ein Mann beides, so sind beide unrecht.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-59-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Jedes Lehen ohne Gewere entbehrt der Folge, und jede Gewere ohne Belehnung ist unrecht; hat nicht ein Mann beides, so sind beide unrecht.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "ist",
+          "handlung": "Lehen ohne Gewere ist ohne Folge, Gewere ohne Belehnung unrecht",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Al len ane were daruet der uolge unde al were ane leninghe is unrecht; se ne hebbe en man beyde, so sin se beyde unrecht.",
+          "beleg": "lehnrecht-59 § 3",
+          "begriffe": [
+            "begriff:lehnsgewere",
+            "begriff:lehnsfolge",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-59-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Lnr. 59 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "IX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: X"
+      },
       "luebben": {
         "seite": "127",
         "zeile": 24,
@@ -156,16 +378,74 @@
       },
       "text_ocr": "Sprict auer de man, deme dat göd ghelent is, de were au, de mot se tughen mit der niesten menie der umraesetenen keghen den oueren herren na 'deser schuldeginghe, swan iren herren sin recht ghebroken is. Versect es de man, det göd aldus heuet ghelent, des mot he sie untschuldeghen uppen hilighen, unde mot binnen ses weken sine man na lenrechte dwinghen, dat se dat göd weder in ere were nemen, unde gheneme sine were breken mit minnen eder mit rechte, de dar an leninghe heuet. Ne dot hes nicht binnen rechten deghedinghen, eme ne helpt de unscult nicht, de he dede, men ne uordele em sin göd, is ne erre eme unrecht walt unde he 128 IV. » clc claghe na rechte.",
       "text_original": {
-        "text": "Sprict auer de man, deme dat göd ghelent is, de were au, de mot se tughen mit der niesten menie der umraesetenen keghen den oueren herren na 'deser schuldeginghe, swan iren herren sin recht ghebroken is. Versect es de man, det göd aldus heuet ghelent, des mot he sie untschuldeghen uppen hilighen, unde mot binnen ses weken sine man na lenrechte dwinghen, dat se dat göd weder in ere were nemen, unde gheneme sine were breken mit minnen eder mit rechte, de dar an leninghe heuet. Ne dot hes nicht binnen rechten deghedinghen, eme ne helpt de unscult nicht, de he dede, men ne uordele em sin göd, is ne erre eme unrecht walt unde he 128 IV. » clc claghe na rechte.",
-        "provenienz": "quelle"
+        "text": "Sprict auer de man, deme dat göd ghelent is, de were an, de mot se tughen mit der mesten menie der ummesetenen keghen den oueren herren na deser schuldeginghe, swan iren herren sin recht ghebroken is. Versect es de man, det göd aldus heuet ghelent, des mot he sic untschuldeghen uppen hilighen, unde mot binnen ses weken sine man na lenrechte dwinghen, dat se dat göd weder in ere were nemen, unde gheneme sine were breken mit minnen eder mit rechte, de dar an leninghe heuet. Ne dot hes nicht binnen rechten deghedinghen, eme ne helpt de unscult nicht, de he dede, men ne uordele em sin göd, is ne erre eme unrecht walt unde he de claghe na rechte.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "he 128 IV. » clc claghe",
-          "lesung": "he de claghe",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
+          "ocr": "au,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "an,",
+          "beleg_druck": "Druckbild Lübben S. 127–128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "niesten",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mesten",
+          "beleg_druck": "Druckbild Lübben S. 127–128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "umraesetenen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ummesetenen",
+          "beleg_druck": "Druckbild Lübben S. 127–128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "'deser",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deser",
+          "beleg_druck": "Druckbild Lübben S. 127–128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 127–128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "128 IV. » clc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "de",
+          "beleg_druck": "Druckbild Lübben S. 127–128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "an leninghe heuet",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 127–128",
+          "hinweis": "„in“ kursiv; Fn. 4: Hs. lenghe"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
           "provenienz": "ki-entwurf"
         }
       ],
@@ -173,7 +453,46 @@
         "text": "Spricht aber der Mann, dem das Gut verliehen ist, die Gewere an, so muss er sie mit der größten Zahl der Nachbarn gegen den oberen Herrn bezeugen, nach dieser Beschuldigung, wenn ihrem Herrn sein Recht gebrochen ist. Leugnet es der Mann, der das Gut so verliehen hat, so muss er sich auf die Heiligen entlasten und binnen sechs Wochen seine Mannen nach Lehnrecht zwingen, dass sie das Gut wieder in seine Gewere geben, und jenes Gewere, der daran Belehnung hat, durch Güte oder Recht brechen. Tut er das nicht binnen rechter Frist, so hilft ihm der Unschuldseid nicht, den er leistete, und man spricht ihm sein Gut ab, es sei denn, unrechte Gewalt hindert ihn und er klagt darüber nach Recht.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-59-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Spricht aber der Mann, dem das Gut verliehen ist, die Gewere an, so muss er sie mit der größten Zahl der Nachbarn gegen den oberen Herrn bezeugen, nach dieser Beschuldigung, wenn ihrem Herrn sein Recht gebrochen ist.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "die angesprochene Gewere mit der Mehrheit der Umsassen bezeugen",
+          "objekt": null,
+          "objekt_rolle": "rolle:bauer",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sprict auer de man, deme dat göd ghelent is, de were an, de mot se tughen mit der mesten menie der ummesetenen keghen den oueren herren na deser schuldeginghe, swan iren herren sin recht ghebroken is.",
+          "beleg": "lehnrecht-59 § 4",
+          "begriffe": [
+            "begriff:lehnsgewere",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-59-s4-r2",
+          "typ": "Rechtssatz",
+          "satz": "Leugnet es der Mann, der das Gut so verliehen hat, so muss er sich auf die Heiligen entlasten und binnen sechs Wochen seine Mannen nach Lehnrecht zwingen, dass sie das Gut wieder in seine Gewere geben, und jenes Gewere, der daran Belehnung hat, durch Güte oder Recht brechen. Tut er das nicht binnen rechter Frist, so hilft ihm der Unschuldseid nicht, den er leistete, und man spricht ihm sein Gut ab, es sei denn, unrechte Gewalt hindert ihn und er klagt darüber nach Recht.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "sich reinigen und binnen sechs Wochen seine Gewere wiederherstellen, sonst verliert er das Gut",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "unrechte Gewalt, die er einklagt",
+          "wortlaut": "Versect es de man, det göd aldus heuet ghelent, des mot he sic untschuldeghen uppen hilighen, unde mot binnen ses weken sine man na lenrechte dwinghen, dat se dat göd weder in ere were nemen, unde gheneme sine were breken mit minnen eder mit rechte, de dar an leninghe heuet. Ne dot hes nicht binnen rechten deghedinghen, eme ne helpt de unscult nicht, de he dede, men ne uordele em sin göd, is ne erre eme unrecht walt unde he de claghe na rechte.",
+          "beleg": "lehnrecht-59 § 4",
+          "begriffe": [
+            "begriff:unschuldseid",
+            "begriff:lehnsgewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

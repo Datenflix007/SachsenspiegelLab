@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-6",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 6,
   "zitierform": "Lnr. 6",
@@ -17,21 +17,40 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:lehnserbrecht",
+      "begriff:lehnsgewere",
+      "begriff:gedinge"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:vater",
+      "rolle:sohn",
+      "rolle:lehnsherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-9",
+      "art": "inhaltlich",
+      "grund": "Gewere",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-6-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 6 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "IIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "103",
         "zeile": 18,
@@ -49,22 +68,81 @@
       },
       "text_ocr": "De nader erft uppen sone de ghewere des godes mit den göde; dor dat ne bedarf de sone nicht, dat men eme des uader göd bewise.",
       "text_original": {
-        "text": "De nader erft uppen sone de ghewere des godes mit den göde; dor dat ne bedarf de sone nicht, dat men eme des uader göd bewise.",
-        "provenienz": "quelle"
+        "text": "De uader erft uppen sone de ghewere des gödes mit den göde; dor dat ne bedarf de sone nicht, dat men eme des uader göd bewise.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nader",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uader",
+          "beleg_druck": "Druckbild Lübben S. 103"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "godes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gödes",
+          "beleg_druck": "Druckbild Lübben S. 103"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uppen sone",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 103",
+          "hinweis": "Fn. 4: Tafel: uppe den sone"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Vater vererbt auf den Sohn die Gewere des Gutes mit dem Gut; darum braucht der Sohn nicht, dass man ihm das Gut des Vaters zuweist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-6-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Vater vererbt auf den Sohn die Gewere des Gutes mit dem Gut; darum braucht der Sohn nicht, dass man ihm das Gut des Vaters zuweist.",
+          "adressat": "rolle:vater",
+          "modalitaet": "wird",
+          "handlung": "Gewere und Gut auf den Sohn vererben, ohne neue Zuweisung",
+          "objekt": null,
+          "objekt_rolle": "rolle:sohn",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De uader erft uppen sone de ghewere des gödes mit den göde; dor dat ne bedarf de sone nicht, dat men eme des uader göd bewise.",
+          "beleg": "lehnrecht-6 § 1",
+          "begriffe": [
+            "begriff:lehnserbrecht",
+            "begriff:lehnsgewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-6-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 6 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "V",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "103",
         "zeile": 20,
@@ -82,15 +160,53 @@
       },
       "text_ocr": "Swelich man auer des sones daruet, de erft uppen herren de ghewere des godes, it ne si dat de herre dat ghedinghe dar an uorlent hebbe unde de beiende man dat behalde na rechte binnen siner iartale.",
       "text_original": {
-        "text": "Swelich man auer des sones daruet, de erft uppen herren de ghewere des godes, it ne si dat de herre dat ghedinghe dar an uorlent hebbe unde de beiende man dat behalde na rechte binnen siner iartale.",
-        "provenienz": "quelle"
+        "text": "Swelich man auer des sones daruet, de erft uppen herren de ghewere des gödes, it ne si dat de herre dat ghedinghe dar an uorlent hebbe unde de belende man dat behalde na rechte binnen siner iartale.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "godes,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gödes,",
+          "beleg_druck": "Druckbild Lübben S. 103"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beiende",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "belende",
+          "beleg_druck": "Druckbild Lübben S. 103"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer aber keinen Sohn hat, vererbt die Gewere des Gutes auf den Herrn, es sei denn, der Herr hat das Gedinge daran verliehen und der Belehnte behauptet es nach Recht binnen seiner Jahresfrist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-6-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer aber keinen Sohn hat, vererbt die Gewere des Gutes auf den Herrn, es sei denn, der Herr hat das Gedinge daran verliehen und der Belehnte behauptet es nach Recht binnen seiner Jahresfrist.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "ohne Sohn die Gewere auf den Herrn vererben",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": "wenn der Herr das Gedinge verliehen hat und der Belehnte es behauptet",
+          "wortlaut": "Swelich man auer des sones daruet, de erft uppen herren de ghewere des gödes, it ne si dat de herre dat ghedinghe dar an uorlent hebbe unde de belende man dat behalde na rechte binnen siner iartale.",
+          "beleg": "lehnrecht-6 § 2",
+          "begriffe": [
+            "begriff:lehnserbrecht",
+            "begriff:lehnsgewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

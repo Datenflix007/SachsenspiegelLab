@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-86",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 86,
   "zitierform": "Ldr. III 86",
@@ -17,21 +17,42 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:allmende",
+      "begriff:gemeinde",
+      "begriff:gewette",
+      "begriff:busse-wergeld",
+      "begriff:schadensersatz"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:bauer",
+      "rolle:bauermeister",
+      "rolle:richter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-55",
+      "art": "inhaltlich",
+      "grund": "Dorfgemeinde",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-86-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 86 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "X",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "93",
         "zeile": 13,
@@ -50,21 +71,67 @@
       "text_ocr": "Swe sinen buren ghemene af eret eder grauet eder tunet, wirt he uor den burmestere darumme beclaget, he mot wedden dre schillinghe. Weygheret he auer rechtes uor den burmestere unde wirt he beclaghet to den oueren richtere, he mot wedden den richtere unde den buren mit drittich scillinghen boten unde ere ghemenen weder laten.",
       "text_original": {
         "text": "Swe sinen buren ghemene af eret eder grauet eder tunet, wirt he uor den burmestere darumme beclaget, he mot wedden dre schillinghe. Weygheret he auer rechtes uor den burmestere unde wirt he beclaghet to den oueren richtere, he mot wedden den richtere unde den buren mit drittich scillinghen boten unde ere ghemenen weder laten.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Wer seinen Nachbarn die Gemeinheit abpflügt, abgräbt oder einzäunt und deswegen vor dem Bauermeister verklagt wird, muss drei Schillinge verwetten. Verweigert er aber das Recht vor dem Bauermeister und wird er beim oberen Richter verklagt, so muss er dem Richter Gewette und den Bauern dreißig Schillinge Buße zahlen und ihre Gemeinheit zurücklassen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-86-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer seinen Nachbarn die Gemeinheit abpflügt, abgräbt oder einzäunt und deswegen vor dem Bauermeister verklagt wird, muss drei Schillinge verwetten.",
+          "adressat": "rolle:bauer",
+          "modalitaet": "muss",
+          "handlung": "für Eingriffe in die Allmende drei Schillinge wetten",
+          "objekt": null,
+          "objekt_rolle": "rolle:bauermeister",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe sinen buren ghemene af eret eder grauet eder tunet, wirt he uor den burmestere darumme beclaget, he mot wedden dre schillinghe.",
+          "beleg": "lr-iii-86 § 1",
+          "begriffe": [
+            "begriff:allmende",
+            "begriff:gewette"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-86-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Verweigert er aber das Recht vor dem Bauermeister und wird er beim oberen Richter verklagt, so muss er dem Richter Gewette und den Bauern dreißig Schillinge Buße zahlen und ihre Gemeinheit zurücklassen.",
+          "adressat": "rolle:bauer",
+          "modalitaet": "muss",
+          "handlung": "bei Rechtsverweigerung dem oberen Richter Gewette und den Bauern dreißig Schillinge Buße zahlen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Weygheret he auer rechtes uor den burmestere unde wirt he beclaghet to den oueren richtere, he mot wedden den richtere unde den buren mit drittich scillinghen boten unde ere ghemenen weder laten.",
+          "beleg": "lr-iii-86 § 1",
+          "begriffe": [
+            "begriff:allmende",
+            "begriff:gewette",
+            "begriff:busse-wergeld",
+            "begriff:rechtsverweigerung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-86-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. III 86 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "93",
         "zeile": 19,
@@ -83,14 +150,67 @@
       "text_ocr": "To der suluen wis beteret en burschap der andren mit dren scillinghen unde gelt en eren scaden, of men se den ummeseten beclaghet, so men dor recht sal. Weygheret se auer rechtes dar, unde werdet se den oueren richtere beclaghet, ere burmester mot uor se allen wedden en wedde unde den buren mit drittich schillinghen boten unde iren scaden gelden.",
       "text_original": {
         "text": "To der suluen wis beteret en burschap der andren mit dren scillinghen unde gelt en eren scaden, of men se den ummeseten beclaghet, so men dor recht sal. Weygheret se auer rechtes dar, unde werdet se den oueren richtere beclaghet, ere burmester mot uor se allen wedden en wedde unde den buren mit drittich schillinghen boten unde iren scaden gelden.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Weygheret se",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 93",
+          "hinweis": "„y“ kursiv; Fn. 2: Hs. wegheret"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Auf dieselbe Weise bessert eine Bauerschaft der anderen mit drei Schillingen und ersetzt ihren Schaden, wenn man sie bei den Umsassen verklagt, wie man es von Rechts wegen soll. Verweigern sie aber dort das Recht und werden sie beim oberen Richter verklagt, so muss ihr Bauermeister für sie alle ein Gewette zahlen und den Bauern mit dreißig Schillingen büßen und ihren Schaden ersetzen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-86-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Auf dieselbe Weise bessert eine Bauerschaft der anderen mit drei Schillingen und ersetzt ihren Schaden, wenn man sie bei den Umsassen verklagt, wie man es von Rechts wegen soll.",
+          "adressat": "rolle:bauer",
+          "modalitaet": "muss",
+          "handlung": "als Bauerschaft der anderen mit drei Schillingen und Schadensersatz bessern",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "To der suluen wis beteret en burschap der andren mit dren scillinghen unde gelt en eren scaden, of men se den ummeseten beclaghet, so men dor recht sal.",
+          "beleg": "lr-iii-86 § 2",
+          "begriffe": [
+            "begriff:allmende",
+            "begriff:gemeinde",
+            "begriff:schadensersatz"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-86-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Verweigern sie aber dort das Recht und werden sie beim oberen Richter verklagt, so muss ihr Bauermeister für sie alle ein Gewette zahlen und den Bauern mit dreißig Schillingen büßen und ihren Schaden ersetzen.",
+          "adressat": "rolle:bauermeister",
+          "modalitaet": "muss",
+          "handlung": "bei Rechtsverweigerung für alle Gewette und dreißig Schillinge Buße zahlen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Weygheret se auer rechtes dar, unde werdet se den oueren richtere beclaghet, ere burmester mot uor se allen wedden en wedde unde den buren mit drittich schillinghen boten unde iren scaden gelden.",
+          "beleg": "lr-iii-86 § 2",
+          "begriffe": [
+            "begriff:gemeinde",
+            "begriff:gewette",
+            "begriff:busse-wergeld",
+            "begriff:rechtsverweigerung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

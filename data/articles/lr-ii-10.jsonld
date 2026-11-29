@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-10",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 10,
   "zitierform": "Ldr. II 10",
@@ -17,21 +17,49 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:gebundene-tage",
+      "begriff:eid",
+      "begriff:friedensbruch",
+      "begriff:handhafte-tat",
+      "begriff:buergschaft",
+      "begriff:verfestung"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:verfesteter",
+      "rolle:person",
+      "rolle:richter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-11",
+      "art": "inhaltlich",
+      "grund": "Gelobte Eide",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-ii-66",
+      "art": "inhaltlich",
+      "grund": "Friedenstage",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-10-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 10 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "40",
         "zeile": 18,
@@ -49,15 +77,54 @@
       },
       "text_ocr": "Den uoruesteden man mot men wol bestedeghen an ghebundenen daghen. Nicht ne mot men ouer ene richten, dar ne si de hanthafte dat",
       "text_original": {
-        "text": "Den uoruesteden man mot men wol bestedeghen an ghebundenen daghen. Nicht ne mot men ouer ene richten, dar ne si de hanthafte dat",
-        "provenienz": "quelle"
+        "text": "Den uoruesteden man mot men wol bestedeghen an ghebundenen daghen. Nicht ne mot men ouer ene richten, dar ne si de hanthafte dat.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dat",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dat.",
+          "beleg_druck": "Druckbild Lübben S. 40"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dar ne si",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 40",
+          "hinweis": "Fn. 4: Hs. se"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Den verfesteten Mann darf man an gebundenen Tagen festnehmen. Richten darf man über ihn aber nicht, es sei denn bei handhafter Tat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-10-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Den verfesteten Mann darf man an gebundenen Tagen festnehmen. Richten darf man über ihn aber nicht, es sei denn bei handhafter Tat.",
+          "adressat": "rolle:verfesteter",
+          "modalitaet": "wird",
+          "handlung": "auch an gebundenen Tagen festgenommen, aber nicht gerichtet",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "handhafte Tat",
+          "wortlaut": "Den uoruesteden man mot men wol bestedeghen an ghebundenen daghen. Nicht ne mot men ouer ene richten, dar ne si de hanthafte dat.",
+          "beleg": "lr-ii-10 § 1",
+          "begriffe": [
+            "begriff:gebundene-tage",
+            "begriff:verfestung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-10-s2",
@@ -83,21 +150,56 @@
       "text_ocr": "Niman nis plichtich hogher borghen to settene uor gherichte, den alse sin weregeld stad, it ne si schult, der he bekinne eder de mit rechte up ene bracht werde.",
       "text_original": {
         "text": "Niman nis plichtich hogher borghen to settene uor gherichte, den alse sin weregeld stad, it ne si schult, der he bekinne eder de mit rechte up ene bracht werde.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "it ne si",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 40",
+          "hinweis": "Fn. 5: Hs. se"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Niemand ist verpflichtet, vor Gericht höhere Bürgen zu stellen, als sein Wergeld beträgt, es sei denn für eine Schuld, die er bekennt oder die mit Recht gegen ihn erwiesen wird.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-10-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Niemand ist verpflichtet, vor Gericht höhere Bürgen zu stellen, als sein Wergeld beträgt, es sei denn für eine Schuld, die er bekennt oder die mit Recht gegen ihn erwiesen wird.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "zu höheren Bürgen als seinem Wergeld verpflichtet werden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "bei bekannter oder erwiesener Schuld",
+          "wortlaut": "Niman nis plichtich hogher borghen to settene uor gherichte, den alse sin weregeld stad, it ne si schult, der he bekinne eder de mit rechte up ene bracht werde.",
+          "beleg": "lr-ii-10 § 2",
+          "begriffe": [
+            "begriff:buergschaft",
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-10-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. II 10 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "40",
         "zeile": 23,
@@ -116,21 +218,56 @@
       "text_ocr": "An ghebundenen daghen ne mot men nicht sweren wen den vrede, vnde och uppe den man, de mit der hanthaften dat gheuanghen is.",
       "text_original": {
         "text": "An ghebundenen daghen ne mot men nicht sweren wen den vrede, vnde och uppe den man, de mit der hanthaften dat gheuanghen is.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hanthaften dat",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 40",
+          "hinweis": "„dat“ kursiv, fehlt Hs. (Fn. 6)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "An gebundenen Tagen darf man nur den Frieden schwören, und auch gegen den Mann, der auf handhafter Tat gefangen ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-10-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "An gebundenen Tagen darf man nur den Frieden schwören, und auch gegen den Mann, der auf handhafter Tat gefangen ist.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "an gebundenen Tagen andere Eide als den Frieden schwören",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "gegen den auf handhafter Tat Gefangenen",
+          "wortlaut": "An ghebundenen daghen ne mot men nicht sweren wen den vrede, vnde och uppe den man, de mit der hanthaften dat gheuanghen is.",
+          "beleg": "lr-ii-10 § 3",
+          "begriffe": [
+            "begriff:gebundene-tage",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-10-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Ldr. II 10 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "40",
         "zeile": 26,
@@ -149,14 +286,35 @@
       "text_ocr": "Swe den vrede brekt an ghebundenen daghen, den ne beschermet de ghebundenen daghe nicht; also ne dot de kerke noch de kerchof in der dat, de he dar inne dot.",
       "text_original": {
         "text": "Swe den vrede brekt an ghebundenen daghen, den ne beschermet de ghebundenen daghe nicht; also ne dot de kerke noch de kerchof in der dat, de he dar inne dot.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Wer an gebundenen Tagen den Frieden bricht, den schützen die gebundenen Tage nicht; ebenso wenig schützen ihn Kirche oder Kirchhof bei einer Tat, die er darin begeht.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-10-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer an gebundenen Tagen den Frieden bricht, den schützen die gebundenen Tage nicht; ebenso wenig schützen ihn Kirche oder Kirchhof bei einer Tat, die er darin begeht.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "wird",
+          "handlung": "als Friedensbrecher weder durch gebundene Tage noch durch Kirche oder Kirchhof geschützt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe den vrede brekt an ghebundenen daghen, den ne beschermet de ghebundenen daghe nicht; also ne dot de kerke noch de kerchof in der dat, de he dar inne dot.",
+          "beleg": "lr-ii-10 § 4",
+          "begriffe": [
+            "begriff:gebundene-tage",
+            "begriff:friedensbruch"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-10-s5",
@@ -182,14 +340,62 @@
       "text_ocr": "Swat so men anderes in ghebunden daghen dot ane vngherichte, dat mot de richtere wol richten ouer den man, de dar to ieghenwarde is vnde sal eme ghebeden, dat he bekenne unde betere to rechter tid, eder uerseke. Nicht ne mot he auer dinghen in ghebundenen daghen.",
       "text_original": {
         "text": "Swat so men anderes in ghebunden daghen dot ane vngherichte, dat mot de richtere wol richten ouer den man, de dar to ieghenwarde is vnde sal eme ghebeden, dat he bekenne unde betere to rechter tid, eder uerseke. Nicht ne mot he auer dinghen in ghebundenen daghen.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "unde betere",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 40",
+          "hinweis": "Fn. 7: Hs. eder"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Was man sonst an gebundenen Tagen ohne Verbrechen tut, darüber darf der Richter über den anwesenden Mann richten und ihm gebieten, dass er zur rechten Zeit bekenne und Buße leiste oder leugne. Gericht halten darf er an gebundenen Tagen aber nicht.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-10-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Was man sonst an gebundenen Tagen ohne Verbrechen tut, darüber darf der Richter über den anwesenden Mann richten und ihm gebieten, dass er zur rechten Zeit bekenne und Buße leiste oder leugne.",
+          "adressat": "rolle:richter",
+          "modalitaet": "darf",
+          "handlung": "an gebundenen Tagen über anderes ohne Ungericht den Anwesenden richten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swat so men anderes in ghebunden daghen dot ane vngherichte, dat mot de richtere wol richten ouer den man, de dar to ieghenwarde is vnde sal eme ghebeden, dat he bekenne unde betere to rechter tid, eder uerseke.",
+          "beleg": "lr-ii-10 § 5",
+          "begriffe": [
+            "begriff:gebundene-tage"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-10-s5-r2",
+          "typ": "Rechtssatz",
+          "satz": "Gericht halten darf er an gebundenen Tagen aber nicht.",
+          "adressat": "rolle:richter",
+          "modalitaet": "darf_nicht",
+          "handlung": "an gebundenen Tagen Gericht halten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Nicht ne mot he auer dinghen in ghebundenen daghen.",
+          "beleg": "lr-ii-10 § 5",
+          "begriffe": [
+            "begriff:gebundene-tage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-10-s6",
@@ -212,24 +418,53 @@
       },
       "text_ocr": "War men auer ede louet, de sal men lesten to den nesten unghebun denen daghe. 1,10,4(3. rt lfl vi tt g' ai St d o e v ii v Ii e t",
       "text_original": {
-        "text": "War men auer ede louet, de sal men lesten to den nesten unghebun denen daghe. 1,10,4(3. rt lfl vi tt g' ai St d o e v ii v Ii e t",
-        "provenienz": "quelle"
+        "text": "War men auer ede louet, de sal men lesten to den nesten unghebundenen daghe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": " 1,10,4(3. rt lfl vi tt g' ai St d o e v ii v Ii e t",
-          "lesung": "",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "unghebun denen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unghebundenen",
+          "beleg_druck": "Druckbild Lübben S. 40"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "daghe. 1,10,4(3. rt lfl vi tt g' ai St d o e v ii v Ii e t",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "daghe.",
+          "beleg_druck": "Druckbild Lübben S. 40"
         }
       ],
       "uebersetzung_frei": {
         "text": "Wo man aber Eide gelobt, soll man sie am nächsten ungebundenen Tag leisten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-10-s6-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wo man aber Eide gelobt, soll man sie am nächsten ungebundenen Tag leisten.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "gelobte Eide am nächsten ungebundenen Tag leisten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "War men auer ede louet, de sal men lesten to den nesten unghebundenen daghe.",
+          "beleg": "lr-ii-10 § 6",
+          "begriffe": [
+            "begriff:eid",
+            "begriff:gebundene-tage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

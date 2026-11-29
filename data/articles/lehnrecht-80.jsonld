@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-80",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 80,
   "zitierform": "Lnr. 80",
@@ -17,14 +17,38 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:weisung",
+      "begriff:heerschild",
+      "begriff:ebenbuertigkeit",
+      "begriff:zeugenbeweis",
+      "begriff:lehnsfrist",
+      "begriff:urteilsschelte"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsmann",
+      "rolle:oberherr",
+      "rolle:lehnsherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-25",
+      "art": "inhaltlich",
+      "grund": "Weisung",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lehnrecht-15",
+      "art": "inhaltlich",
+      "grund": "Folge",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-80-s1",
@@ -50,15 +74,99 @@
       },
       "text_ocr": "Swe an den oneren herren siner leninghe eder wisinghe mit sime gode sinnet, wiset he ene dan in sines herren unghenot, so de man dat erst irueret binnen der iartale, dat he uolghen sal, so wedderrede he de wisinghe uor dem ouersten herren. Wil de herre, he mot to hant segghen, dor wat he nicht uolghen ne sole; wil he auer, he mach eme deghedi;?ghen uor sine man enes unde nicht mer, dar ne werde ordel sculden eder ordeles urist mit rechte ghewunnen. So mot de man segghen, wer he de wisinghe uorspreke mit der ergheren bort eder mit manscap, dar sie ghene mede ghenederet hebbe, an elene men en wiset, eder sin uader eder sin elderuader.",
       "text_original": {
-        "text": "Swe an den oneren herren siner leninghe eder wisinghe mit sime gode sinnet, wiset he ene dan in sines herren unghenot, so de man dat erst irueret binnen der iartale, dat he uolghen sal, so wedderrede he de wisinghe uor dem ouersten herren. Wil de herre, he mot to hant segghen, dor wat he nicht uolghen ne sole; wil he auer, he mach eme deghedi;?ghen uor sine man enes unde nicht mer, dar ne werde ordel sculden eder ordeles urist mit rechte ghewunnen. So mot de man segghen, wer he de wisinghe uorspreke mit der ergheren bort eder mit manscap, dar sie ghene mede ghenederet hebbe, an elene men en wiset, eder sin uader eder sin elderuader.",
-        "provenienz": "quelle"
+        "text": "Swe an den oueren herren siner leninghe eder wisinghe mit sime gode sinnet, wiset he ene dan in sines herren unghenot, so de man dat erst irueret binnen der iartale, dat he uolghen sal, so wedderrede he de wisinghe uor dem ouersten herren. Wil de herre, he mot to hant segghen, dor wat he nicht uolghen ne sole; wil he auer, he mach eme deghedinghen uor sine man enes unde nicht mer, dar ne werde ordel sculden eder ordeles urist mit rechte ghewunnen. So mot de man segghen, wer he de wisinghe uorspreke mit der ergheren bort eder mit manscap, dar sic ghene mede ghenederet hebbe, an dene men en wiset, eder sin uader eder sin elderuader.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "oneren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "oueren",
+          "beleg_druck": "Druckbild Lübben S. 147"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deghedi;?ghen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deghedinghen",
+          "beleg_druck": "Druckbild Lübben S. 147"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 147"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "elene",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dene",
+          "beleg_druck": "Druckbild Lübben S. 147"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mach",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 147",
+          "hinweis": "„mach eme deghedinghen“: „n“ kursiv; Fn. 1: Hs. mit deghedighen; „an dene men en wiset … ne hebbe“ fehlt Hs. (Fn. 2)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer beim oberen Herrn mit seinem Gut die Belehnung oder Zuweisung mutet, und weist dieser ihn dann an einen, der seinem Herrn nicht ebenbürtig ist, so widerspreche der Mann, sobald er es erfährt, binnen der Jahresfrist, in der er folgen soll, der Zuweisung vor dem obersten Herrn. Will es der Herr, so muss er sofort sagen, warum er nicht folgen solle; will er aber, so kann er ihn einmal und nicht öfter vor seine Mannen laden, es sei denn, ein Urteil wird gescholten oder eine Urteilsfrist mit Recht gewonnen. Dann muss der Mann sagen, ob er die Zuweisung wegen geringerer Geburt ablehnt oder wegen Mannschaft, durch die sich derjenige erniedrigt hat, an den man ihn weist, oder dessen Vater oder Großvater.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-80-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer beim oberen Herrn mit seinem Gut die Belehnung oder Zuweisung mutet, und weist dieser ihn dann an einen, der seinem Herrn nicht ebenbürtig ist, so widerspreche der Mann, sobald er es erfährt, binnen der Jahresfrist, in der er folgen soll, der Zuweisung vor dem obersten Herrn.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "der Weisung an einen Ungenossen seines Herrn binnen der Jahresfrist widersprechen",
+          "objekt": null,
+          "objekt_rolle": "rolle:oberherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe an den oueren herren siner leninghe eder wisinghe mit sime gode sinnet, wiset he ene dan in sines herren unghenot, so de man dat erst irueret binnen der iartale, dat he uolghen sal, so wedderrede he de wisinghe uor dem ouersten herren.",
+          "beleg": "lehnrecht-80 § 1",
+          "begriffe": [
+            "begriff:weisung",
+            "begriff:heerschild",
+            "begriff:lehnsfrist"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-80-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Dann muss der Mann sagen, ob er die Zuweisung wegen geringerer Geburt ablehnt oder wegen Mannschaft, durch die sich derjenige erniedrigt hat, an den man ihn weist, oder dessen Vater oder Großvater.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "den Grund nennen: geringere Geburt oder Schildminderung durch Mannschaft",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "So mot de man segghen, wer he de wisinghe uorspreke mit der ergheren bort eder mit manscap, dar sic ghene mede ghenederet hebbe, an dene men en wiset, eder sin uader eder sin elderuader.",
+          "beleg": "lehnrecht-80 § 1",
+          "begriffe": [
+            "begriff:weisung",
+            "begriff:ebenbuertigkeit",
+            "begriff:heerschild"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-80-s2",
@@ -83,15 +191,146 @@
       },
       "text_ocr": "So uraglte de herre enes ordeles, ofte he gheneghe rede gliedern hebbe, de eme helfende si. Vint men to rechte, he ne hebbe, so mot he uolghen an ghenen eder he mot dat ordel scelden. Vint men to rechte, he hebbe rechte rede, erste he ir mit tughe vulcome, heuet he dan de wisinghe uoresproken mit der ergheren bort, dat mot he tughen sulf seuede unbeschuldener lüde an eren rechte, swe se sin-, heuet he de wisinghe uersproken mit manscap, dar he sie mede ghenederet hebbe, de, an den man ene wiset eder sin uader eder siu elderuader, dat mot he tughen sulf derde solker lüde an eren rechte, de ton herescilde boren sin, se sin des herren man eder nicht. Sint se des herren man, de herre beplichtighe sc bi sinen hulden to deine tnghe; ne sin se sine man nicht, se moten ghenen bistan an deme tughe mit eren ede, dat de herre, an den men ene wiset, sines ersten herren ghenot an deme hereschilde nicht ne si.",
       "text_original": {
-        "text": "So uraglte de herre enes ordeles, ofte he gheneghe rede gliedern hebbe, de eme helfende si. Vint men to rechte, he ne hebbe, so mot he uolghen an ghenen eder he mot dat ordel scelden. Vint men to rechte, he hebbe rechte rede, erste he ir mit tughe vulcome, heuet he dan de wisinghe uoresproken mit der ergheren bort, dat mot he tughen sulf seuede unbeschuldener lüde an eren rechte, swe se sin-, heuet he de wisinghe uersproken mit manscap, dar he sie mede ghenederet hebbe, de, an den man ene wiset eder sin uader eder siu elderuader, dat mot he tughen sulf derde solker lüde an eren rechte, de ton herescilde boren sin, se sin des herren man eder nicht. Sint se des herren man, de herre beplichtighe sc bi sinen hulden to deine tnghe; ne sin se sine man nicht, se moten ghenen bistan an deme tughe mit eren ede, dat de herre, an den men ene wiset, sines ersten herren ghenot an deme hereschilde nicht ne si.",
-        "provenienz": "quelle"
+        "text": "So uraghe de herre enes ordeles, ofte he gheneghe rede ghedan hebbe, de eme helpende si. Vint men to rechte, he ne hebbe, so mot he uolghen an ghenen eder he mot dat ordel scelden. Vint men to rechte, he hebbe rechte rede, erste he ir mit tughe vulcome, heuet he dan de wisinghe uoresproken mit der ergheren bort, dat mot he tughen sulf seuede unbeschuldener lüde an eren rechte, swe se sin; heuet he de wisinghe uersproken mit manscap, dar he sic mede ghenederet hebbe, de, an den man ene wiset eder sin uader eder sin elderuader, dat mot he tughen sulf derde solker lüde an eren rechte, de ton herescilde boren sin, se sin des herren man eder nicht. Sint se des herren man, de herre beplichtighe se bi sinen hulden to deme tughe; ne sin se sine man nicht, se moten ghenen bistan an deme tughe mit eren ede, dat de herre, an den men ene wiset, sines ersten herren ghenot an deme hereschilde nicht ne si.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uraglte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uraghe",
+          "beleg_druck": "Druckbild Lübben S. 147"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gliedern",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghedan",
+          "beleg_druck": "Druckbild Lübben S. 147"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "helfende",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "helpende",
+          "beleg_druck": "Druckbild Lübben S. 147"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sin-,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sin;",
+          "beleg_druck": "Druckbild Lübben S. 147"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 147"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "siu",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sin",
+          "beleg_druck": "Druckbild Lübben S. 147"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sc bi",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "se bi",
+          "beleg_druck": "Druckbild Lübben S. 147"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deme",
+          "beleg_druck": "Druckbild Lübben S. 147"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tnghe;",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tughe;",
+          "beleg_druck": "Druckbild Lübben S. 147"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "de, an den man",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 147",
+          "hinweis": "Fn. 3: Hs. de ene an den man wiset; Fn. 4: Hs. hereschildes"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Dann frage der Herr um ein Urteil, ob er genügenden Grund vorgebracht habe, der ihm helfe. Findet man zu Recht, er habe keinen, so muss er jenem folgen oder das Urteil schelten. Findet man zu Recht, er habe einen rechten Grund, sofern er ihn mit Zeugnis beweist: Hat er die Zuweisung wegen geringerer Geburt abgelehnt, so muss er das selbsiebent mit unbescholtenen Leuten in ihrem Recht bezeugen, wer sie auch seien; hat er die Zuweisung wegen Mannschaft abgelehnt, durch die sich derjenige, an den man ihn weist, oder dessen Vater oder Großvater erniedrigt habe, so muss er das selbdritt mit solchen Leuten in ihrem Recht bezeugen, die zum Heerschild geboren sind, ob sie Mannen des Herrn sind oder nicht. Sind sie Mannen des Herrn, so verpflichte der Herr sie bei ihrer Huld zum Zeugnis; sind sie nicht seine Mannen, so müssen sie jenem mit ihrem Eid im Zeugnis beistehen, dass der Herr, an den man ihn weist, seinem ersten Herrn im Heerschild nicht ebenbürtig sei.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-80-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Findet man zu Recht, er habe keinen, so muss er jenem folgen oder das Urteil schelten.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "folgen oder das Urteil schelten, wenn sein Grund nicht genügt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vint men to rechte, he ne hebbe, so mot he uolghen an ghenen eder he mot dat ordel scelden.",
+          "beleg": "lehnrecht-80 § 2",
+          "begriffe": [
+            "begriff:weisung",
+            "begriff:urteilsschelte"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-80-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Findet man zu Recht, er habe einen rechten Grund, sofern er ihn mit Zeugnis beweist: Hat er die Zuweisung wegen geringerer Geburt abgelehnt, so muss er das selbsiebent mit unbescholtenen Leuten in ihrem Recht bezeugen, wer sie auch seien; hat er die Zuweisung wegen Mannschaft abgelehnt, durch die sich derjenige, an den man ihn weist, oder dessen Vater oder Großvater erniedrigt habe, so muss er das selbdritt mit solchen Leuten in ihrem Recht bezeugen, die zum Heerschild geboren sind, ob sie Mannen des Herrn sind oder nicht.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "geringere Geburt selbsiebt, Schildminderung selbdritt bezeugen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vint men to rechte, he hebbe rechte rede, erste he ir mit tughe vulcome, heuet he dan de wisinghe uoresproken mit der ergheren bort, dat mot he tughen sulf seuede unbeschuldener lüde an eren rechte, swe se sin; heuet he de wisinghe uersproken mit manscap, dar he sic mede ghenederet hebbe, de, an den man ene wiset eder sin uader eder sin elderuader, dat mot he tughen sulf derde solker lüde an eren rechte, de ton herescilde boren sin, se sin des herren man eder nicht.",
+          "beleg": "lehnrecht-80 § 2",
+          "begriffe": [
+            "begriff:weisung",
+            "begriff:zeugenbeweis",
+            "begriff:heerschild"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-80-s3",
@@ -115,15 +354,93 @@
       },
       "text_ocr": "Cumpt ghene uore, an den de tuch gad unde but sine unschult dar uore, he ne mach des mannes tuch mit siner unscult nicht breken. But he dan sinen tuch dar to, dat he sines eisten herren ghenot wol si an der bort unde in deme hereschilde, he ne mach mit sime tughe ghenes tuch nicht uorlegghen, wante de man mot bet sie suluen unde sin göd deme herren mit ghetughe untbreken, den de herre mote ene unde sin göd tmder sie then mit simc tugbe.",
       "text_original": {
-        "text": "Cumpt ghene uore, an den de tuch gad unde but sine unschult dar uore, he ne mach des mannes tuch mit siner unscult nicht breken. But he dan sinen tuch dar to, dat he sines eisten herren ghenot wol si an der bort unde in deme hereschilde, he ne mach mit sime tughe ghenes tuch nicht uorlegghen, wante de man mot bet sie suluen unde sin göd deme herren mit ghetughe untbreken, den de herre mote ene unde sin göd tmder sie then mit simc tugbe.",
-        "provenienz": "quelle"
+        "text": "Cumpt ghene uore, an den de tuch gad unde but sine unschult dar uore, he ne mach des mannes tuch mit siner unscult nicht breken. But he dan sinen tuch dar to, dat he sines ersten herren ghenot wol si an der bort unde in deme hereschilde, he ne mach mit sime tughe ghenes tuch nicht uorlegghen, wante de man mot bet sic suluen unde sin göd deme herren mit ghetughe untbreken, den de herre mote ene unde sin göd under sic then mit sime tughe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eisten",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ersten",
+          "beleg_druck": "Druckbild Lübben S. 147–148"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie suluen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic suluen",
+          "beleg_druck": "Druckbild Lübben S. 147–148"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tmder",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "under",
+          "beleg_druck": "Druckbild Lübben S. 147–148"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie then",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic then",
+          "beleg_druck": "Druckbild Lübben S. 147–148"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "simc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sime",
+          "beleg_druck": "Druckbild Lübben S. 147–148"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tugbe.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tughe.",
+          "beleg_druck": "Druckbild Lübben S. 147–148"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Kommt jener vor, gegen den das Zeugnis geht, und bietet seinen Unschuldseid dagegen an, so kann er das Zeugnis des Mannes mit seinem Unschuldseid nicht brechen. Bietet er dann sein eigenes Zeugnis dafür an, dass er seinem ersten Herrn an Geburt und Heerschild wohl ebenbürtig sei, so kann er mit seinem Zeugnis jenes Zeugnis nicht abweisen, denn der Mann kann sich selbst und sein Gut dem Herrn leichter mit Zeugnis entziehen, als der Herr ihn und sein Gut mit seinem Zeugnis an sich ziehen kann.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-80-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Kommt jener vor, gegen den das Zeugnis geht, und bietet seinen Unschuldseid dagegen an, so kann er das Zeugnis des Mannes mit seinem Unschuldseid nicht brechen. Bietet er dann sein eigenes Zeugnis dafür an, dass er seinem ersten Herrn an Geburt und Heerschild wohl ebenbürtig sei, so kann er mit seinem Zeugnis jenes Zeugnis nicht abweisen, denn der Mann kann sich selbst und sein Gut dem Herrn leichter mit Zeugnis entziehen, als der Herr ihn und sein Gut mit seinem Zeugnis an sich ziehen kann.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf_nicht",
+          "handlung": "das Zeugnis des Mannes mit Unschuldseid oder Gegenzeugnis brechen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Cumpt ghene uore, an den de tuch gad unde but sine unschult dar uore, he ne mach des mannes tuch mit siner unscult nicht breken. But he dan sinen tuch dar to, dat he sines ersten herren ghenot wol si an der bort unde in deme hereschilde, he ne mach mit sime tughe ghenes tuch nicht uorlegghen, wante de man mot bet sic suluen unde sin göd deme herren mit ghetughe untbreken, den de herre mote ene unde sin göd under sic then mit sime tughe.",
+          "beleg": "lehnrecht-80 § 3",
+          "begriffe": [
+            "begriff:zeugenbeweis",
+            "begriff:weisung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-80-s4",
@@ -148,15 +465,161 @@
       },
       "text_ocr": "S.vc mit ordelen anc tueb sines herren wiainghe. uorleghet, den njot de herre wol wiseu SLuderwarne. Swe auer de wisinghe mit gbetugbe uorleghet, den mot de herre nerghen wisen unde mot it eme suluen lenen, wante de man nis nicht plichtich to tugbende dickere dan enes limine en godz) keghen sinen herren, dat lie uan eme heuet. Amen.",
       "text_original": {
-        "text": "S.vc mit ordelen anc tueb sines herren wiainghe. uorleghet, den njot de herre wol wiseu SLuderwarne. Swe auer de wisinghe mit gbetugbe uorleghet, den mot de herre nerghen wisen unde mot it eme suluen lenen, wante de man nis nicht plichtich to tugbende dickere dan enes limine en godz) keghen sinen herren, dat lie uan eme heuet. Amen.",
-        "provenienz": "quelle"
+        "text": "Swe mit ordelen ane tuch sines herren wisinghe uorleghet, den mot de herre wol wisen anderwarue. Swe auer de wisinghe mit ghetughe uorleghet, den mot de herre nerghen wisen unde mot it eme suluen lenen, wante de man nis nicht plichtich to tughende dickere dan enes umme en god keghen sinen herren, dat he uan eme heuet. Amen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "S.vc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Swe",
+          "beleg_druck": "Druckbild Lübben S. 4"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "anc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ane",
+          "beleg_druck": "Druckbild Lübben S. 4"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tueb",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tuch",
+          "beleg_druck": "Druckbild Lübben S. 4"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wiainghe.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wisinghe",
+          "beleg_druck": "Druckbild Lübben S. 4"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "njot",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mot",
+          "beleg_druck": "Druckbild Lübben S. 4"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wiseu",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wisen",
+          "beleg_druck": "Druckbild Lübben S. 4"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "SLuderwarne.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "anderwarue.",
+          "beleg_druck": "Druckbild Lübben S. 4"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbetugbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghetughe",
+          "beleg_druck": "Druckbild Lübben S. 4"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tugbende",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tughende",
+          "beleg_druck": "Druckbild Lübben S. 4"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "limine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "umme",
+          "beleg_druck": "Druckbild Lübben S. 4"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "godz)",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "god",
+          "beleg_druck": "Druckbild Lübben S. 4"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he",
+          "beleg_druck": "Druckbild Lübben S. 4"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wisinghe",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 4",
+          "hinweis": "„sines herren wisinghe“: „wisinghe“, „war“ und „en god“ kursiv; Fn. 1: Hs. tuch; Fn. 2: Hs. anderue; Fn. 3: fehlt Hs. Danach folgt im Druck die lateinische Schreibernotiz von 1336 (Hinricus Gloyesten, Mönch zu Rastede, für Graf Johann von Oldenburg)."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer die Zuweisung seines Herrn mit Urteilen ohne Zeugnis abweist, den kann der Herr wohl anderswohin weisen. Wer aber die Zuweisung mit Zeugnis abweist, den darf der Herr nirgends mehr hinweisen und muss ihm das Gut selbst verleihen, denn der Mann ist nicht verpflichtet, gegen seinen Herrn um ein Gut, das er von ihm hat, öfter als einmal Zeugnis zu führen. Amen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-80-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer die Zuweisung seines Herrn mit Urteilen ohne Zeugnis abweist, den kann der Herr wohl anderswohin weisen.",
+          "adressat": "rolle:oberherr",
+          "modalitaet": "darf",
+          "handlung": "den Mann anderswohin weisen, wenn er ohne Zeugnis nur mit Urteil abgelehnt hat",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe mit ordelen ane tuch sines herren wisinghe uorleghet, den mot de herre wol wisen anderwarue.",
+          "beleg": "lehnrecht-80 § 4",
+          "begriffe": [
+            "begriff:weisung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-80-s4-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wer aber die Zuweisung mit Zeugnis abweist, den darf der Herr nirgends mehr hinweisen und muss ihm das Gut selbst verleihen, denn der Mann ist nicht verpflichtet, gegen seinen Herrn um ein Gut, das er von ihm hat, öfter als einmal Zeugnis zu führen.",
+          "adressat": "rolle:oberherr",
+          "modalitaet": "muss",
+          "handlung": "selbst leihen, wenn der Mann die Weisung mit Zeugnis abgewiesen hat",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe auer de wisinghe mit ghetughe uorleghet, den mot de herre nerghen wisen unde mot it eme suluen lenen, wante de man nis nicht plichtich to tughende dickere dan enes umme en god keghen sinen herren, dat he uan eme heuet.",
+          "beleg": "lehnrecht-80 § 4",
+          "begriffe": [
+            "begriff:weisung",
+            "begriff:belehnung",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

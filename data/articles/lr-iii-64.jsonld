@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-64",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 64,
   "zitierform": "Ldr. III 64",
@@ -17,21 +17,54 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:gewette",
+      "begriff:hoftag",
+      "begriff:koenigsbann",
+      "begriff:gerichtsleihe"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:koenig",
+      "rolle:fuerst",
+      "rolle:herzog",
+      "rolle:graf",
+      "rolle:vogt",
+      "rolle:pfalzgraf",
+      "rolle:markgraf",
+      "rolle:schultheiss",
+      "rolle:gograf",
+      "rolle:bauermeister"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-53",
+      "art": "inhaltlich",
+      "grund": "Gewette",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-59",
+      "art": "inhaltlich",
+      "grund": "Königsbann",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-64-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 64 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "III",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "85",
         "zeile": 13,
@@ -49,22 +82,56 @@
       },
       "text_ocr": "But de coningh des rikes denest eder sinen hof mit ordelen, unde let he ene cundeghen den uorsten mit sinen breue unde ingheseghele ses weken er he wesen sole, den solen se soken binnen dudescher art, war he is; ne comet se nicht, se weddet dar umme,",
       "text_original": {
-        "text": "But de coningh des rikes denest eder sinen hof mit ordelen, unde let he ene cundeghen den uorsten mit sinen breue unde ingheseghele ses weken er he wesen sole, den solen se soken binnen dudescher art, war he is; ne comet se nicht, se weddet dar umme,",
-        "provenienz": "quelle"
+        "text": "But de coningh des rikes denest eder sinen hof mit ordelen, unde let he ene cundeghen den uorsten mit sinen breue unde ingheseghele ses weken er he wesen sole, den solen se soken binnen dudescher art, war he is; ne comet se nicht, se weddet dar umme.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "umme,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "umme.",
+          "beleg_druck": "Druckbild Lübben S. 85"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Gebietet der König durch Urteil Reichsdienst oder seinen Hoftag und lässt er es den Fürsten mit Brief und Siegel sechs Wochen vorher ankündigen, so sollen sie ihn innerhalb deutschen Landes aufsuchen, wo er ist; kommen sie nicht, so verwirken sie ein Gewette,",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-64-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Gebietet der König durch Urteil Reichsdienst oder seinen Hoftag und lässt er es den Fürsten mit Brief und Siegel sechs Wochen vorher ankündigen, so sollen sie ihn innerhalb deutschen Landes aufsuchen, wo er ist; kommen sie nicht, so verwirken sie ein Gewette,",
+          "adressat": "rolle:fuerst",
+          "modalitaet": "muss",
+          "handlung": "auf gebotenen Reichsdienst oder Hof kommen, sonst Gewette zahlen",
+          "objekt": null,
+          "objekt_rolle": "rolle:koenig",
+          "bedingung": "wenn es sechs Wochen vorher mit Brief und Siegel angekündigt ist",
+          "ausnahme": null,
+          "wortlaut": "But de coningh des rikes denest eder sinen hof mit ordelen, unde let he ene cundeghen den uorsten mit sinen breue unde ingheseghele ses weken er he wesen sole, den solen se soken binnen dudescher art, war he is; ne comet se nicht, se weddet dar umme.",
+          "beleg": "lr-iii-64 § 1",
+          "begriffe": [
+            "begriff:hoftag",
+            "begriff:gewette"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-64-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. III 64 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "IIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: V"
+      },
       "luebben": {
         "seite": "85",
         "zeile": 17,
@@ -83,21 +150,55 @@
       "text_ocr": "De uorsten, de uanenlen hebbet, de weddet den coninghe hundert punt. Alle andre lüde weddet teyn punt, dar men umme ungherichte nicht ne weddet.",
       "text_original": {
         "text": "De uorsten, de uanenlen hebbet, de weddet den coninghe hundert punt. Alle andre lüde weddet teyn punt, dar men umme ungherichte nicht ne weddet.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "die Fürsten, die Fahnenlehen haben, dem König hundert Pfund. Alle anderen Leute verwetten zehn Pfund, wo man nicht wegen eines Verbrechens wettet.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-64-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "die Fürsten, die Fahnenlehen haben, dem König hundert Pfund. Alle anderen Leute verwetten zehn Pfund, wo man nicht wegen eines Verbrechens wettet.",
+          "adressat": "rolle:fuerst",
+          "modalitaet": "muss",
+          "handlung": "mit Fahnenlehen dem König hundert Pfund wetten, andere zehn Pfund",
+          "objekt": null,
+          "objekt_rolle": "rolle:koenig",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De uorsten, de uanenlen hebbet, de weddet den coninghe hundert punt. Alle andre lüde weddet teyn punt, dar men umme ungherichte nicht ne weddet.",
+          "beleg": "lr-iii-64 § 2",
+          "begriffe": [
+            "begriff:hoftag",
+            "begriff:gewette"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-64-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. III 64 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "85",
         "zeile": 19,
@@ -116,22 +217,55 @@
       },
       "text_ocr": "Den hertoghen weddet iewelich edele man teyn punt. Der ieghenode is doch ghenoch binnen den herttechdome, de sunderlik recht willet hebben, alse holzeten unde sturmere unde hedelere; uan eren rechte unde uan cren wedde ne segh ich nicht.",
       "text_original": {
-        "text": "Den hertoghen weddet iewelich edele man teyn punt. Der ieghenode is doch ghenoch binnen den herttechdome, de sunderlik recht willet hebben, alse holzeten unde sturmere unde hedelere; uan eren rechte unde uan cren wedde ne segh ich nicht.",
-        "provenienz": "quelle"
+        "text": "Den hertoghen weddet iewelich edele man teyn punt. Der ieghenode is doch ghenoch binnen den herttechdome, de sunderlik recht willet hebben, alse holzeten unde sturmere unde hedelere; uan eren rechte unde uan eren wedde ne segh ich nicht.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "cren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eren",
+          "beleg_druck": "Druckbild Lübben S. 85"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Dem Herzog verwettet jeder Edle zehn Pfund. Es gibt aber genug Gegenden im Herzogtum, die besonderes Recht haben wollen, wie die Holsten, die Stormarn und die Hadeler; von ihrem Recht und ihrem Gewette sage ich nichts.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-64-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Dem Herzog verwettet jeder Edle zehn Pfund.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "als Edler dem Herzog zehn Pfund wetten",
+          "objekt": null,
+          "objekt_rolle": "rolle:herzog",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Den hertoghen weddet iewelich edele man teyn punt.",
+          "beleg": "lr-iii-64 § 3",
+          "begriffe": [
+            "begriff:gewette"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-64-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Ldr. III 64 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "85",
         "zeile": 24,
@@ -149,22 +283,64 @@
       },
       "text_ocr": "Sestich schillingbe weddet men deme greuen unde och den uoghede, de under coninghes banne dinghet, of he den ban uan den coninghe heuet,",
       "text_original": {
-        "text": "Sestich schillingbe weddet men deme greuen unde och den uoghede, de under coninghes banne dinghet, of he den ban uan den coninghe heuet,",
-        "provenienz": "quelle"
+        "text": "Sestich schillinghe weddet men deme greuen unde och den uoghede, de under coninghes banne dinghet, of he den ban uan den coninghe heuet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "schillingbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schillinghe",
+          "beleg_druck": "Druckbild Lübben S. 85"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "heuet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "heuet.",
+          "beleg_druck": "Druckbild Lübben S. 85"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Sechzig Schillinge verwettet man dem Grafen und auch dem Vogt, der unter Königsbann dingt, wenn er den Bann vom König hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-64-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Sechzig Schillinge verwettet man dem Grafen und auch dem Vogt, der unter Königsbann dingt, wenn er den Bann vom König hat.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "dem Grafen und dem Vogt unter Königsbann sechzig Schillinge wetten",
+          "objekt": null,
+          "objekt_rolle": "rolle:graf",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sestich schillinghe weddet men deme greuen unde och den uoghede, de under coninghes banne dinghet, of he den ban uan den coninghe heuet.",
+          "beleg": "lr-iii-64 § 4",
+          "begriffe": [
+            "begriff:gewette",
+            "begriff:koenigsbann"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-64-s5",
       "typ": "Paragraph",
       "nr": 5,
       "zitierform": "Ldr. III 64 § 5",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: IX"
+      },
       "luebben": {
         "seite": "85",
         "zeile": 26,
@@ -182,22 +358,127 @@
       },
       "text_ocr": "Coninghes ban ne mot niman lenen mer de coninch suluen. De coninch ne mach oc mit rechte nicht weygheren den ban to lenc, den dat gherichte ghelent is. Vorlent en greue siner grafschap en del eder en uoghet siner uoghedie, dat is unrecht. De beiende man ne mot dar ouer ninen coninghes ban hebben, alse men dat uan eme dulden dorne. Ban lent men ane manscap.",
       "text_original": {
-        "text": "Coninghes ban ne mot niman lenen mer de coninch suluen. De coninch ne mach oc mit rechte nicht weygheren den ban to lenc, den dat gherichte ghelent is. Vorlent en greue siner grafschap en del eder en uoghet siner uoghedie, dat is unrecht. De beiende man ne mot dar ouer ninen coninghes ban hebben, alse men dat uan eme dulden dorne. Ban lent men ane manscap.",
-        "provenienz": "quelle"
+        "text": "Coninghes ban ne mot niman lenen mer de coninch suluen. De coninch ne mach oc mit rechte nicht weygheren den ban to lene, den dat gherichte ghelent is. Vorlent en greue siner grafschap en del eder en uoghet siner uoghedie, dat is unrecht. De belende man ne mot dar ouer ninen coninghes ban hebben, alse men dat uan eme dulden dorue. Ban lent men ane manscap.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lenc,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lene,",
+          "beleg_druck": "Druckbild Lübben S. 85"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beiende",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "belende",
+          "beleg_druck": "Druckbild Lübben S. 85"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dorne.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dorue.",
+          "beleg_druck": "Druckbild Lübben S. 85"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Den Königsbann darf niemand verleihen außer dem König selbst. Der König darf auch nicht mit Recht verweigern, den Bann dem zu verleihen, dem das Gericht verliehen ist. Verleiht ein Graf einen Teil seiner Grafschaft oder ein Vogt einen Teil seiner Vogtei, so ist das Unrecht. Der Belehnte darf darüber keinen Königsbann haben, so dass man es von ihm dulden müsste. Den Bann verleiht man ohne Mannschaft.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-64-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Den Königsbann darf niemand verleihen außer dem König selbst.",
+          "adressat": "rolle:koenig",
+          "modalitaet": "darf",
+          "handlung": "allein den Königsbann verleihen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Coninghes ban ne mot niman lenen mer de coninch suluen.",
+          "beleg": "lr-iii-64 § 5",
+          "begriffe": [
+            "begriff:koenigsbann",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-64-s5-r2",
+          "typ": "Rechtssatz",
+          "satz": "Der König darf auch nicht mit Recht verweigern, den Bann dem zu verleihen, dem das Gericht verliehen ist.",
+          "adressat": "rolle:koenig",
+          "modalitaet": "darf_nicht",
+          "handlung": "den Bann dem verweigern, dem das Gericht verliehen ist",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De coninch ne mach oc mit rechte nicht weygheren den ban to lene, den dat gherichte ghelent is.",
+          "beleg": "lr-iii-64 § 5",
+          "begriffe": [
+            "begriff:koenigsbann"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-64-s5-r3",
+          "typ": "Rechtssatz",
+          "satz": "Verleiht ein Graf einen Teil seiner Grafschaft oder ein Vogt einen Teil seiner Vogtei, so ist das Unrecht.",
+          "adressat": "rolle:graf",
+          "modalitaet": "darf_nicht",
+          "handlung": "einen Teil der Grafschaft verleihen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vorlent en greue siner grafschap en del eder en uoghet siner uoghedie, dat is unrecht.",
+          "beleg": "lr-iii-64 § 5",
+          "begriffe": [
+            "begriff:gerichtsleihe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-64-s5-r4",
+          "typ": "Rechtssatz",
+          "satz": "Den Bann verleiht man ohne Mannschaft.",
+          "adressat": "rolle:person",
+          "modalitaet": "ist",
+          "handlung": "Bann wird ohne Mannschaft verliehen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ban lent men ane manscap.",
+          "beleg": "lr-iii-64 § 5",
+          "begriffe": [
+            "begriff:koenigsbann",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-64-s6",
       "typ": "Paragraph",
       "nr": 6,
       "zitierform": "Ldr. III 64 § 6",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "X",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "85",
         "zeile": 32,
@@ -215,22 +496,56 @@
       },
       "text_ocr": "Palenzgreue unde lantgreue dinghet under coninghes banne, alse de greue; den weddet men sestich schillingbe.",
       "text_original": {
-        "text": "Palenzgreue unde lantgreue dinghet under coninghes banne, alse de greue; den weddet men sestich schillingbe.",
-        "provenienz": "quelle"
+        "text": "Palenzgreue unde lantgreue dinghet under coninghes banne, alse de greue; den weddet men sestich schillinghe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "schillingbe.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schillinghe.",
+          "beleg_druck": "Druckbild Lübben S. 85"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Pfalzgraf und Landgraf dingen unter Königsbann wie der Graf; ihnen verwettet man sechzig Schillinge.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-64-s6-r1",
+          "typ": "Rechtssatz",
+          "satz": "Pfalzgraf und Landgraf dingen unter Königsbann wie der Graf; ihnen verwettet man sechzig Schillinge.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "Pfalzgraf und Landgraf sechzig Schillinge wetten",
+          "objekt": null,
+          "objekt_rolle": "rolle:pfalzgraf",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Palenzgreue unde lantgreue dinghet under coninghes banne, alse de greue; den weddet men sestich schillinghe.",
+          "beleg": "lr-iii-64 § 6",
+          "begriffe": [
+            "begriff:gewette",
+            "begriff:koenigsbann"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-64-s7",
       "typ": "Paragraph",
       "nr": 7,
       "zitierform": "Ldr. III 64 § 7",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "85",
         "zeile": 34,
@@ -248,22 +563,63 @@
       },
       "text_ocr": "lewelken maregreuen drittich, de dinghet bi sines sulues hulden.",
       "text_original": {
-        "text": "lewelken maregreuen drittich, de dinghet bi sines sulues hulden.",
-        "provenienz": "quelle"
+        "text": "Iewelken marcgreuen drittich, de dinghet bi sines sulues hulden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lewelken",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Iewelken",
+          "beleg_druck": "Druckbild Lübben S. 85"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "maregreuen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "marcgreuen",
+          "beleg_druck": "Druckbild Lübben S. 85"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Jedem Markgrafen dreißig, der bei seiner eigenen Huld dingt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-64-s7-r1",
+          "typ": "Rechtssatz",
+          "satz": "Jedem Markgrafen dreißig, der bei seiner eigenen Huld dingt.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "jedem Markgrafen dreißig Schillinge wetten",
+          "objekt": null,
+          "objekt_rolle": "rolle:markgraf",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Iewelken marcgreuen drittich, de dinghet bi sines sulues hulden.",
+          "beleg": "lr-iii-64 § 7",
+          "begriffe": [
+            "begriff:gewette"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-64-s8",
       "typ": "Paragraph",
       "nr": 8,
       "zitierform": "Ldr. III 64 § 8",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "85",
         "zeile": 35,
@@ -281,22 +637,63 @@
       },
       "text_ocr": "Den schalteten weddet men achte schillingbe siner bergelden.",
       "text_original": {
-        "text": "Den schalteten weddet men achte schillingbe siner bergelden.",
-        "provenienz": "quelle"
+        "text": "Den schulteten weddet men achte schillinghe siner bergelden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "schalteten",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schulteten",
+          "beleg_druck": "Druckbild Lübben S. 85"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "schillingbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schillinghe",
+          "beleg_druck": "Druckbild Lübben S. 85"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Dem Schultheißen verwetten seine Biergelden acht Schillinge.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-64-s8-r1",
+          "typ": "Rechtssatz",
+          "satz": "Dem Schultheißen verwetten seine Biergelden acht Schillinge.",
+          "adressat": "rolle:pfleghafter",
+          "modalitaet": "muss",
+          "handlung": "als Biergelde dem Schultheißen acht Schillinge wetten",
+          "objekt": null,
+          "objekt_rolle": "rolle:schultheiss",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Den schulteten weddet men achte schillinghe siner bergelden.",
+          "beleg": "lr-iii-64 § 8",
+          "begriffe": [
+            "begriff:gewette"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-64-s9",
       "typ": "Paragraph",
       "nr": 9,
       "zitierform": "Ldr. III 64 § 9",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": null,
       "handschrift": {
         "seiten": [
@@ -307,21 +704,56 @@
       "text_ocr": "Den belenden manne, de des coninghes ban nicht ne heuet, den weddet men dre schillinghe tome hogesten.",
       "text_original": {
         "text": "Den belenden manne, de des coninghes ban nicht ne heuet, den weddet men dre schillinghe tome hogesten.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "belenden manne",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 85–86",
+          "hinweis": "„manne“ kursiv, fehlt im Texte; in der Tafel „manne“, die anderen Hss. „vogede“ (S. 86 Fn. 1)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Dem belehnten Mann, der den Königsbann nicht hat, verwettet man höchstens drei Schillinge.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-64-s9-r1",
+          "typ": "Rechtssatz",
+          "satz": "Dem belehnten Mann, der den Königsbann nicht hat, verwettet man höchstens drei Schillinge.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "dem Belehnten ohne Königsbann höchstens drei Schillinge wetten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Den belenden manne, de des coninghes ban nicht ne heuet, den weddet men dre schillinghe tome hogesten.",
+          "beleg": "lr-iii-64 § 9",
+          "begriffe": [
+            "begriff:gewette",
+            "begriff:koenigsbann"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-64-s10",
       "typ": "Paragraph",
       "nr": 10,
       "zitierform": "Ldr. III 64 § 10",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "86",
         "zeile": 2,
@@ -339,31 +771,80 @@
       },
       "text_ocr": "Derne gogreuen ses penninghe oder cn sch i 1 1 i n gh, al weder dat der lantlnde eure stat.",
       "text_original": {
-        "text": "Derne gogreuen ses penninghe oder cn sch i 1 1 i n gh, al weder dat der lantlnde eure stat.",
-        "provenienz": "quelle"
+        "text": "Deme gogreuen ses penninghe eder en schillingh, al weder dat der lantlude core stat.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "Derne gogreuen ses penninghe oder cn sch i 1 1 i n gh",
-          "lesung": "Deme gogreuen ses penninghe oder en schillingh",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "Derne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Deme",
+          "beleg_druck": "Druckbild Lübben S. 86"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "oder cn sch i 1 1 i n gh,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eder en schillingh,",
+          "beleg_druck": "Druckbild Lübben S. 86"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lantlnde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lantlude",
+          "beleg_druck": "Druckbild Lübben S. 86"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eure",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "core",
+          "beleg_druck": "Druckbild Lübben S. 86"
         }
       ],
       "uebersetzung_frei": {
         "text": "Dem Gografen sechs Pfennige oder einen Schilling, je nachdem, wie es die Wahl der Landleute bestimmt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-64-s10-r1",
+          "typ": "Rechtssatz",
+          "satz": "Dem Gografen sechs Pfennige oder einen Schilling, je nachdem, wie es die Wahl der Landleute bestimmt.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "dem Gografen sechs Pfennige oder einen Schilling wetten",
+          "objekt": null,
+          "objekt_rolle": "rolle:gograf",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Deme gogreuen ses penninghe eder en schillingh, al weder dat der lantlude core stat.",
+          "beleg": "lr-iii-64 § 10",
+          "begriffe": [
+            "begriff:gewette",
+            "begriff:gogericht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-64-s11",
       "typ": "Paragraph",
       "nr": 11,
       "zitierform": "Ldr. III 64 § 11",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "86",
         "zeile": 4,
@@ -381,15 +862,77 @@
       },
       "text_ocr": "Den burmestere weddet men ses penninghe undc underwilen dre scillinghc uor hut unde uor bar, dat is der burmestere menc to drinkende.",
       "text_original": {
-        "text": "Den burmestere weddet men ses penninghe undc underwilen dre scillinghc uor hut unde uor bar, dat is der burmestere menc to drinkende.",
-        "provenienz": "quelle"
+        "text": "Den burmestere weddet men ses penninghe unde underwilen dre scillinghe uor hut unde uor har, dat is der burmestere mene to drinkende.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "undc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 86"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "scillinghc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "scillinghe",
+          "beleg_druck": "Druckbild Lübben S. 86"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bar,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "har,",
+          "beleg_druck": "Druckbild Lübben S. 86"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "menc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mene",
+          "beleg_druck": "Druckbild Lübben S. 86"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "der burmestere",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 86",
+          "hinweis": "Fn. 2: Richtiger die anderen Hss.: der bure(ge)mene"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Dem Bauermeister verwettet man sechs Pfennige und mitunter drei Schillinge für Haut und Haar; das ist der Bauermeister Gemeintrunk.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-64-s11-r1",
+          "typ": "Rechtssatz",
+          "satz": "Dem Bauermeister verwettet man sechs Pfennige und mitunter drei Schillinge für Haut und Haar; das ist der Bauermeister Gemeintrunk.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "dem Bauermeister sechs Pfennige, für Haut und Haar drei Schillinge wetten",
+          "objekt": null,
+          "objekt_rolle": "rolle:bauermeister",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Den burmestere weddet men ses penninghe unde underwilen dre scillinghe uor hut unde uor har, dat is der burmestere mene to drinkende.",
+          "beleg": "lr-iii-64 § 11",
+          "begriffe": [
+            "begriff:gewette"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

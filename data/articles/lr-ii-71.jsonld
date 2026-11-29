@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-71",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 71,
   "zitierform": "Ldr. II 71",
@@ -17,14 +17,44 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:waffen",
+      "begriff:friedensbruch",
+      "begriff:gerueftefolge",
+      "begriff:geruefte",
+      "begriff:burg",
+      "begriff:reichsacht",
+      "begriff:buergschaft"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:person",
+      "rolle:richter",
+      "rolle:bauermeister",
+      "rolle:bauer",
+      "rolle:priester",
+      "rolle:frau",
+      "rolle:hirte",
+      "rolle:taeter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-72",
+      "art": "inhaltlich",
+      "grund": "Burgen",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-ii-13",
+      "art": "inhaltlich",
+      "grund": "Strafe des Friedensbruchs",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-71-s1",
@@ -49,22 +79,55 @@
       },
       "text_ocr": "Swe den urede briet, dat sal men richten als hir uore gheredet is.",
       "text_original": {
-        "text": "Swe den urede briet, dat sal men richten als hir uore gheredet is.",
-        "provenienz": "quelle"
+        "text": "Swe den urede brict, dat sal men richten als hir uore gheredet is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "briet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "brict,",
+          "beleg_druck": "Druckbild Lübben S. 63"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer den Frieden bricht, über den soll man richten, wie hier vorher gesagt ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-71-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer den Frieden bricht, über den soll man richten, wie hier vorher gesagt ist.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "wird",
+          "handlung": "als Friedensbrecher nach dem zuvor gesagten Recht gerichtet",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe den urede brict, dat sal men richten als hir uore gheredet is.",
+          "beleg": "lr-ii-71 § 1",
+          "begriffe": [
+            "begriff:friedensbruch"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-71-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. II 71 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "X",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "63",
         "zeile": 28,
@@ -82,22 +145,91 @@
       },
       "text_ocr": "Binnen sworenen urede sal men nine wapen uoren, mer to des rikes deneste unde to torneye, ane swert Alle de ander wapen uoret, ouer de sal men richten; wante se in des rikes achte sin, ofte se dar mede gheuangen werdet. Swert ne mot men oc nicht dreghen an borghen noch an Steden noch an dorpen, alle de dar inne wonin cghe eder herberghe hebbet.",
       "text_original": {
-        "text": "Binnen sworenen urede sal men nine wapen uoren, mer to des rikes deneste unde to torneye, ane swert Alle de ander wapen uoret, ouer de sal men richten; wante se in des rikes achte sin, ofte se dar mede gheuangen werdet. Swert ne mot men oc nicht dreghen an borghen noch an Steden noch an dorpen, alle de dar inne wonin cghe eder herberghe hebbet.",
-        "provenienz": "quelle"
+        "text": "Binnen sworenen urede sal men nine wapen uoren, mer to des rikes deneste unde to torneye, ane swert. Alle de ander wapen uoret, ouer de sal men richten; wante se in des rikes achte sin, ofte se dar mede gheuangen werdet. Swert ne mot men oc nicht dreghen an borghen noch an steden noch an dorpen, alle de dar inne wonincghe eder herberghe hebbet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "swert",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "swert.",
+          "beleg_druck": "Druckbild Lübben S. 63"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Steden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "steden",
+          "beleg_druck": "Druckbild Lübben S. 63"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wonin cghe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wonincghe",
+          "beleg_druck": "Druckbild Lübben S. 63"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Innerhalb eines beschworenen Friedens soll man keine Waffen führen außer im Dienst des Reiches und zum Turnier, ausgenommen Schwerter. Über alle, die andere Waffen führen, soll man richten, denn sie sind in der Reichsacht, wenn sie damit gefangen werden. Schwerter darf man auch nicht in Burgen, Städten oder Dörfern tragen, alle, die dort wohnen oder Herberge haben.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-71-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Innerhalb eines beschworenen Friedens soll man keine Waffen führen außer im Dienst des Reiches und zum Turnier, ausgenommen Schwerter. Über alle, die andere Waffen führen, soll man richten, denn sie sind in der Reichsacht, wenn sie damit gefangen werden.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "im beschworenen Frieden Waffen führen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "Schwerter sowie im Reichsdienst und Turnier",
+          "wortlaut": "Binnen sworenen urede sal men nine wapen uoren, mer to des rikes deneste unde to torneye, ane swert. Alle de ander wapen uoret, ouer de sal men richten; wante se in des rikes achte sin, ofte se dar mede gheuangen werdet.",
+          "beleg": "lr-ii-71 § 2",
+          "begriffe": [
+            "begriff:waffen",
+            "begriff:reichsacht",
+            "begriff:friedensbruch"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-71-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Schwerter darf man auch nicht in Burgen, Städten oder Dörfern tragen, alle, die dort wohnen oder Herberge haben.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "in Burgen, Städten und Dörfern Schwerter tragen, wer dort wohnt oder Herberge hat",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swert ne mot men oc nicht dreghen an borghen noch an steden noch an dorpen, alle de dar inne wonincghe eder herberghe hebbet.",
+          "beleg": "lr-ii-71 § 2",
+          "begriffe": [
+            "begriff:waffen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-71-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. II 71 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "63",
         "zeile": 35,
@@ -116,22 +248,65 @@
       },
       "text_ocr": "Wapen mot men oc uoren, alse men den ruchte uolghet; deme solen dor recht uolghen al de to eren iaren comen sin, also uer dat se swert uorcn moghen, it ne beneme eme echte not, ane papen unde wif, kerkenere unde herde.",
       "text_original": {
-        "text": "Wapen mot men oc uoren, alse men den ruchte uolghet; deme solen dor recht uolghen al de to eren iaren comen sin, also uer dat se swert uorcn moghen, it ne beneme eme echte not, ane papen unde wif, kerkenere unde herde.",
-        "provenienz": "quelle"
+        "text": "Wapen mot men oc uoren, alse men den ruchte uolghet; deme solen dor recht uolghen al de to eren iaren comen sin, also uer dat se swert uoren moghen, it ne beneme eme echte not, ane papen unde wif, kerkenere unde herde.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uorcn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uoren",
+          "beleg_druck": "Druckbild Lübben S. 63–64"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "al de to eren",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 63–64",
+          "hinweis": "„to“ kursiv, fehlt Hs. (Fn. 1)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Waffen darf man auch führen, wenn man dem Gerüfte folgt; dem sollen von Rechts wegen alle folgen, die mündig sind, sofern sie Schwerter führen können, es sei denn, echte Not hindert sie, ausgenommen Priester, Frauen, Küster und Hirten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-71-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Waffen darf man auch führen, wenn man dem Gerüfte folgt; dem sollen von Rechts wegen alle folgen, die mündig sind, sofern sie Schwerter führen können, es sei denn, echte Not hindert sie, ausgenommen Priester, Frauen, Küster und Hirten.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "als mündiger Waffenfähiger dem Gerüfte folgen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "Priester, Frauen, Küster, Hirten; echte Not",
+          "wortlaut": "Wapen mot men oc uoren, alse men den ruchte uolghet; deme solen dor recht uolghen al de to eren iaren comen sin, also uer dat se swert uoren moghen, it ne beneme eme echte not, ane papen unde wif, kerkenere unde herde.",
+          "beleg": "lr-ii-71 § 3",
+          "begriffe": [
+            "begriff:gerueftefolge",
+            "begriff:waffen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-71-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Ldr. II 71 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "64",
         "zeile": 2,
@@ -149,15 +324,169 @@
       },
       "text_ocr": "Ofte se uolghet uor ene horch, (Ire daghe solen se ]) dar bliuen, manlik mit siner spise binnen den richte, de wile ghene uore gat eder rit, det ruchte gheseriet heuet, Is auer de ghewündet, dat he nicht uolghen ne mach, so solen de lüde uolghen hi plicbt, de wile se ghenen set, de den nredc ghehroken heuet; oft be dan in en ander richte ulut, moghen se ene uan Uppen uelde, dar dat uolk uan den lande nicht to ne come, se uoren ene weder.",
       "text_original": {
-        "text": "Ofte se uolghet uor ene horch, (Ire daghe solen se ]) dar bliuen, manlik mit siner spise binnen den richte, de wile ghene uore gat eder rit, det ruchte gheseriet heuet, Is auer de ghewündet, dat he nicht uolghen ne mach, so solen de lüde uolghen hi plicbt, de wile se ghenen set, de den nredc ghehroken heuet; oft be dan in en ander richte ulut, moghen se ene uan Uppen uelde, dar dat uolk uan den lande nicht to ne come, se uoren ene weder.",
-        "provenienz": "quelle"
+        "text": "Ofte se uolghet uor ene borch, dre daghe solen se dar bliuen, manlik mit siner spise binnen den richte, de wile ghene uore gat eder rit, det ruchte ghescriet heuet. Is auer de ghewundet, dat he nicht uolghen ne mach, so solen de lüde uolghen bi plicht, de wile se ghenen set, de den urede ghebroken heuet; oft he dan in en ander richte ulut, moghen se ene uan uppen uelde, dar dat uolk uan den lande nicht to ne come, se uoren ene weder.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "horch,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borch,",
+          "beleg_druck": "Druckbild Lübben S. 64"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "(Ire",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dre",
+          "beleg_druck": "Druckbild Lübben S. 64"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "]) dar",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dar",
+          "beleg_druck": "Druckbild Lübben S. 64"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gheseriet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghescriet",
+          "beleg_druck": "Druckbild Lübben S. 64"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "heuet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "heuet.",
+          "beleg_druck": "Druckbild Lübben S. 64"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghewündet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghewundet,",
+          "beleg_druck": "Druckbild Lübben S. 64"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hi",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bi",
+          "beleg_druck": "Druckbild Lübben S. 64"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "plicbt,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "plicht,",
+          "beleg_druck": "Druckbild Lübben S. 64"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nredc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "urede",
+          "beleg_druck": "Druckbild Lübben S. 64"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghehroken",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghebroken",
+          "beleg_druck": "Druckbild Lübben S. 64"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he",
+          "beleg_druck": "Druckbild Lübben S. 64"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Uppen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uppen",
+          "beleg_druck": "Druckbild Lübben S. 64"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "solen",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 64",
+          "hinweis": "„solen se dar“: „se“ kursiv, fehlt Hs. (Fn. 1)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Folgen sie bis vor eine Burg, so sollen sie drei Tage dort bleiben, jeder mit eigener Speise, innerhalb des Gerichts, solange derjenige vorangeht oder reitet, der das Gerüfte erhoben hat. Ist dieser aber so verwundet, dass er nicht folgen kann, so sollen die Leute pflichtgemäß folgen, solange sie den sehen, der den Frieden gebrochen hat; flieht er dann in ein anderes Gericht und können sie ihn auf freiem Feld fangen, wohin das Volk des Landes nicht kommt, so führen sie ihn zurück.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-71-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Folgen sie bis vor eine Burg, so sollen sie drei Tage dort bleiben, jeder mit eigener Speise, innerhalb des Gerichts, solange derjenige vorangeht oder reitet, der das Gerüfte erhoben hat.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "vor einer Burg drei Tage mit eigener Speise bleiben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ofte se uolghet uor ene borch, dre daghe solen se dar bliuen, manlik mit siner spise binnen den richte, de wile ghene uore gat eder rit, det ruchte ghescriet heuet.",
+          "beleg": "lr-ii-71 § 4",
+          "begriffe": [
+            "begriff:gerueftefolge",
+            "begriff:burg"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-71-s4-r2",
+          "typ": "Rechtssatz",
+          "satz": "Ist dieser aber so verwundet, dass er nicht folgen kann, so sollen die Leute pflichtgemäß folgen, solange sie den sehen, der den Frieden gebrochen hat; flieht er dann in ein anderes Gericht und können sie ihn auf freiem Feld fangen, wohin das Volk des Landes nicht kommt, so führen sie ihn zurück.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "dem sichtbaren Friedensbrecher folgen und darf ihn aus fremdem Gericht zurückführen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Is auer de ghewundet, dat he nicht uolghen ne mach, so solen de lüde uolghen bi plicht, de wile se ghenen set, de den urede ghebroken heuet; oft he dan in en ander richte ulut, moghen se ene uan uppen uelde, dar dat uolk uan den lande nicht to ne come, se uoren ene weder.",
+          "beleg": "lr-ii-71 § 4",
+          "begriffe": [
+            "begriff:gerueftefolge",
+            "begriff:friedensbruch"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-71-s5",
@@ -182,15 +511,121 @@
       },
       "text_ocr": "Vlut auer he to dorpe, to Steden oder to bürghen, men sal dat ruchte uornyen unde laden dar to den burmester unde de hure unde de göden knechte, de inen to der tit hehben mach, unde eschen ghenen ut to rechten richte, den sal men antworden, oft he in der hantbaften dat bestedeghet is, erste set ghetughen moghen mit seuen mannen, dat se eme gheuolghet hehben in der hanthaften dat ut eren richte dar, so solen se borghen setten uor des mannes wereghelt, of set nicht rechte ouer en ne richten; so uoren se ene weder unde don dar recht mede.",
       "text_original": {
-        "text": "Vlut auer he to dorpe, to Steden oder to bürghen, men sal dat ruchte uornyen unde laden dar to den burmester unde de hure unde de göden knechte, de inen to der tit hehben mach, unde eschen ghenen ut to rechten richte, den sal men antworden, oft he in der hantbaften dat bestedeghet is, erste set ghetughen moghen mit seuen mannen, dat se eme gheuolghet hehben in der hanthaften dat ut eren richte dar, so solen se borghen setten uor des mannes wereghelt, of set nicht rechte ouer en ne richten; so uoren se ene weder unde don dar recht mede.",
-        "provenienz": "quelle"
+        "text": "Vlut auer he to dorpe, to steden oder to bürghen, men sal dat ruchte uornyen unde laden dar to den burmester unde de bure unde de göden knechte, de men to der tit hebben mach, unde eschen ghenen ut to rechten richte, den sal men antworden, oft he in der hanthaften dat bestedeghet is, erste set ghetughen moghen mit seuen mannen, dat se eme gheuolghet hebben in der hanthaften dat ut eren richte dar, so solen se borghen setten uor des mannes wereghelt, of set nicht rechte ouer en ne richten; so uoren se ene weder unde don dar recht mede.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Steden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "steden",
+          "beleg_druck": "Druckbild Lübben S. 64"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hure",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bure",
+          "beleg_druck": "Druckbild Lübben S. 64"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "inen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "men",
+          "beleg_druck": "Druckbild Lübben S. 64"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hehben mach,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hebben mach,",
+          "beleg_druck": "Druckbild Lübben S. 64"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hantbaften",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hanthaften",
+          "beleg_druck": "Druckbild Lübben S. 64"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hehben in",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hebben in",
+          "beleg_druck": "Druckbild Lübben S. 64"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Flieht er aber in ein Dorf, eine Stadt oder eine Burg, so soll man das Gerüfte erneuern und den Bauermeister, die Bauern und die guten Ritter dazu rufen, die man zu dieser Zeit haben kann, und den Täter zu rechtem Gericht herausverlangen. Den soll man ausliefern, wenn er bei handhafter Tat festgehalten ist, sofern sie mit sieben Männern bezeugen können, dass sie ihm in handhafter Tat aus ihrem Gericht dorthin gefolgt sind; dann sollen sie Bürgen für das Wergeld des Mannes stellen, falls sie nicht nach Recht über ihn richten; so führen sie ihn zurück und verfahren mit ihm nach Recht.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-71-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Flieht er aber in ein Dorf, eine Stadt oder eine Burg, so soll man das Gerüfte erneuern und den Bauermeister, die Bauern und die guten Ritter dazu rufen, die man zu dieser Zeit haben kann, und den Täter zu rechtem Gericht herausverlangen.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "in Dorf, Stadt oder Burg das Gerüfte erneuern und den Täter herausfordern",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vlut auer he to dorpe, to steden oder to bürghen, men sal dat ruchte uornyen unde laden dar to den burmester unde de bure unde de göden knechte, de men to der tit hebben mach, unde eschen ghenen ut to rechten richte",
+          "beleg": "lr-ii-71 § 5",
+          "begriffe": [
+            "begriff:gerueftefolge",
+            "begriff:geruefte"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-71-s5-r2",
+          "typ": "Rechtssatz",
+          "satz": "Den soll man ausliefern, wenn er bei handhafter Tat festgehalten ist, sofern sie mit sieben Männern bezeugen können, dass sie ihm in handhafter Tat aus ihrem Gericht dorthin gefolgt sind; dann sollen sie Bürgen für das Wergeld des Mannes stellen, falls sie nicht nach Recht über ihn richten; so führen sie ihn zurück und verfahren mit ihm nach Recht.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "den Täter ausliefern, wenn die Verfolgung selbsiebt bezeugt ist; die Verfolger stellen Bürgen für dessen Wergeld",
+          "objekt": null,
+          "objekt_rolle": "rolle:taeter",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "den sal men antworden, oft he in der hanthaften dat bestedeghet is, erste set ghetughen moghen mit seuen mannen, dat se eme gheuolghet hebben in der hanthaften dat ut eren richte dar, so solen se borghen setten uor des mannes wereghelt, of set nicht rechte ouer en ne richten; so uoren se ene weder unde don dar recht mede.",
+          "beleg": "lr-ii-71 § 5",
+          "begriffe": [
+            "begriff:gerueftefolge",
+            "begriff:zeugenbeweis",
+            "begriff:buergschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

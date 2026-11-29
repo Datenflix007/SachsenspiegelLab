@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-39",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 39,
   "zitierform": "Ldr. III 39",
@@ -17,21 +17,42 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:schuldknechtschaft",
+      "begriff:nachlassschulden",
+      "begriff:gewette",
+      "begriff:klage"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:schuldner",
+      "rolle:glaeubiger",
+      "rolle:richter",
+      "rolle:beklagter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-70",
+      "art": "inhaltlich",
+      "grund": "Pfändung",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-39-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 39 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "74",
         "zeile": 30,
@@ -49,15 +70,129 @@
       },
       "text_ocr": "Swe so schult up enen uorderet uor gherichte, der he ghelden nicht ne mach noch borgben setten, de richtere sal eme den man antworden uor dat ghelt, den sal be balden liken sinen ingbesinne mit spise unde mit arebeyde. Wil be ene spannen mit ener beiden, dat mach be don, anders ne sal be ene nicht pinen.",
       "text_original": {
-        "text": "Swe so schult up enen uorderet uor gherichte, der he ghelden nicht ne mach noch borgben setten, de richtere sal eme den man antworden uor dat ghelt, den sal be balden liken sinen ingbesinne mit spise unde mit arebeyde. Wil be ene spannen mit ener beiden, dat mach be don, anders ne sal be ene nicht pinen.",
-        "provenienz": "quelle"
+        "text": "Swe so schult up enen uorderet uor gherichte, der he ghelden nicht ne mach noch borghen setten, de richtere sal eme den man antworden uor dat ghelt, den sal he halden liken sinen inghesinne mit spise unde mit arebeyde. Wil he ene spannen mit ener helden, dat mach he don, anders ne sal he ene nicht pinen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "borgben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borghen",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be balden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he halden",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ingbesinne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "inghesinne",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be ene spannen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he ene spannen",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beiden,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "helden,",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be don,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he don,",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be ene nicht",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he ene nicht",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Fordert jemand vor Gericht eine Schuld von einem, der nicht zahlen und keine Bürgen stellen kann, so soll ihm der Richter den Mann für das Geld überantworten; den soll er halten wie sein Gesinde mit Speise und Arbeit. Will er ihn mit einer Fessel binden, so darf er das tun, anders aber soll er ihn nicht quälen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-39-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer eine Schuld nicht zahlen und keine Bürgen stellen kann, den soll der Richter dem Gläubiger für das Geld überantworten.",
+          "adressat": "rolle:schuldner",
+          "modalitaet": "wird",
+          "handlung": "ohne Zahlung und Bürgen dem Gläubiger überantwortet",
+          "objekt": null,
+          "objekt_rolle": "rolle:glaeubiger",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe so schult up enen uorderet uor gherichte, der he ghelden nicht ne mach noch borghen setten, de richtere sal eme den man antworden uor dat ghelt",
+          "beleg": "lr-iii-39 § 1",
+          "begriffe": [
+            "begriff:schuldknechtschaft",
+            "begriff:nachlassschulden"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-39-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Der Gläubiger soll den überantworteten Schuldner wie sein Gesinde mit Speise und Arbeit halten.",
+          "adressat": "rolle:glaeubiger",
+          "modalitaet": "muss",
+          "handlung": "den Schuldner mit Speise und Arbeit wie sein Gesinde halten",
+          "objekt": null,
+          "objekt_rolle": "rolle:schuldner",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "den sal he halden liken sinen inghesinne mit spise unde mit arebeyde.",
+          "beleg": "lr-iii-39 § 1",
+          "begriffe": [
+            "begriff:schuldknechtschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-39-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Will er ihn mit einer Fessel binden, so darf er das tun, anders aber soll er ihn nicht quälen.",
+          "adressat": "rolle:glaeubiger",
+          "modalitaet": "darf",
+          "handlung": "den Schuldner mit einer Fessel binden, sonst aber nicht peinigen",
+          "objekt": null,
+          "objekt_rolle": "rolle:schuldner",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wil he ene spannen mit ener helden, dat mach he don, anders ne sal he ene nicht pinen.",
+          "beleg": "lr-iii-39 § 1",
+          "begriffe": [
+            "begriff:schuldknechtschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-39-s2",
@@ -82,31 +217,63 @@
       },
       "text_ocr": "Lat he ene eder untlopt be eme, dar ITL 75 mede nis he nicht ledich des gheldes, de wile he eme nicht uorgulden ne heuet, unde het nicht vulbringhen ne can, so is he ymber sin pant uor dat ghelt.",
       "text_original": {
-        "text": "Lat he ene eder untlopt be eme, dar ITL 75 mede nis he nicht ledich des gheldes, de wile he eme nicht uorgulden ne heuet, unde het nicht vulbringhen ne can, so is he ymber sin pant uor dat ghelt.",
-        "provenienz": "quelle"
+        "text": "Lat he ene eder untlopt he eme, dar mede nis he nicht ledich des gheldes, de wile he eme nicht uorgulden ne heuet, unde het nicht vulbringhen ne can, so is he ymber sin pant uor dat ghelt.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "dar ITL 75 mede",
-          "lesung": "dar mede",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "be eme,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he eme,",
+          "beleg_druck": "Druckbild Lübben S. 74–75"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ITL 75 mede",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mede",
+          "beleg_druck": "Druckbild Lübben S. 74–75"
         }
       ],
       "uebersetzung_frei": {
         "text": "Lässt er ihn gehen oder entläuft er ihm, so ist jener damit nicht vom Geld frei; solange er ihn nicht bezahlt hat und es nicht beweisen kann, bleibt er immer sein Pfand für das Geld.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-39-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Lässt er ihn gehen oder entläuft er ihm, so ist jener damit nicht vom Geld frei; solange er ihn nicht bezahlt hat und es nicht beweisen kann, bleibt er immer sein Pfand für das Geld.",
+          "adressat": "rolle:schuldner",
+          "modalitaet": "ist",
+          "handlung": "auch nach Entlassung oder Flucht weiter Pfand für das Geld",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn er die Zahlung beweist",
+          "wortlaut": "Lat he ene eder untlopt he eme, dar mede nis he nicht ledich des gheldes, de wile he eme nicht uorgulden ne heuet, unde het nicht vulbringhen ne can, so is he ymber sin pant uor dat ghelt.",
+          "beleg": "lr-iii-39 § 2",
+          "begriffe": [
+            "begriff:schuldknechtschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-39-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. III 39 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "75",
         "zeile": 3,
@@ -124,15 +291,53 @@
       },
       "text_ocr": "Swen men uor gherichte schuldeghet unde ene de richtere to rechter antworde bat, ne wil he nicht antworden noch oc mit rechte sie untreden, dat he icht antworden sole, so delt men ene weddehaft; also dot men to dem andren unde to deme derden male; ne antwordet he den noch nicht, so is he an der scult ghewunnen.",
       "text_original": {
-        "text": "Swen men uor gherichte schuldeghet unde ene de richtere to rechter antworde bat, ne wil he nicht antworden noch oc mit rechte sie untreden, dat he icht antworden sole, so delt men ene weddehaft; also dot men to dem andren unde to deme derden male; ne antwordet he den noch nicht, so is he an der scult ghewunnen.",
-        "provenienz": "quelle"
+        "text": "Swen men uor gherichte schuldeghet unde ene de richtere to rechter antworde but, ne wil he nicht antworden noch oc mit rechte sic untreden, dat he icht antworden sole, so delt men ene weddehaft; also dot men to dem andren unde to deme derden male; ne antwordet he den noch nicht, so is he an der scult ghewunnen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bat,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "but,",
+          "beleg_druck": "Druckbild Lübben S. 75"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 75"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wenn man jemanden vor Gericht beschuldigt und der Richter ihn zu rechter Antwort auffordert, und will er nicht antworten und sich auch nicht mit Recht davon befreien, dass er antworten müsse, so spricht man ihn gewettepflichtig; ebenso beim zweiten und dritten Mal; antwortet er dann noch nicht, so ist er in der Schuld überwunden.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-39-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wenn man jemanden vor Gericht beschuldigt und der Richter ihn zu rechter Antwort auffordert, und will er nicht antworten und sich auch nicht mit Recht davon befreien, dass er antworten müsse, so spricht man ihn gewettepflichtig; ebenso beim zweiten und dritten Mal; antwortet er dann noch nicht, so ist er in der Schuld überwunden.",
+          "adressat": "rolle:beklagter",
+          "modalitaet": "wird",
+          "handlung": "nach dreimal verweigerter Antwort überwunden und jeweils gewettepflichtig",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swen men uor gherichte schuldeghet unde ene de richtere to rechter antworde but, ne wil he nicht antworden noch oc mit rechte sic untreden, dat he icht antworden sole, so delt men ene weddehaft; also dot men to dem andren unde to deme derden male; ne antwordet he den noch nicht, so is he an der scult ghewunnen.",
+          "beleg": "lr-iii-39 § 3",
+          "begriffe": [
+            "begriff:klage",
+            "begriff:gewette"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-39-s4",
@@ -158,14 +363,35 @@
       "text_ocr": "Gad um auer de scult in dat lif eder an sine sunt, de mot de claghere sulf seuede up ene tughen.",
       "text_original": {
         "text": "Gad um auer de scult in dat lif eder an sine sunt, de mot de claghere sulf seuede up ene tughen.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Geht ihm aber die Beschuldigung an Leben oder Gesundheit, so muss der Kläger sie selbsiebt gegen ihn bezeugen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-39-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Geht ihm aber die Beschuldigung an Leben oder Gesundheit, so muss der Kläger sie selbsiebt gegen ihn bezeugen.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "muss",
+          "handlung": "bei Klage an Leib oder Gesundheit den Schweigenden selbsiebt überführen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Gad um auer de scult in dat lif eder an sine sunt, de mot de claghere sulf seuede up ene tughen.",
+          "beleg": "lr-iii-39 § 4",
+          "begriffe": [
+            "begriff:klage",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

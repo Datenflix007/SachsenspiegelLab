@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-13",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 13,
   "zitierform": "Ldr. II 13",
@@ -13,25 +13,61 @@
     "provenienz": "ki-entwurf"
   },
   "beschreibung_modern": {
-    "text": "Strafkatalog mit abgestuften Leibes- und Lebensstrafen nach Tat.",
+    "text": "Strafen: Galgen für Diebe, Haut und Haar für kleinen Diebstahl im Dorf, Rad für Mörder, Mordbrenner und Räuber an Pflug, Mühle und Kirche, Schwert für Totschlag, Raub, Notzucht, Friedensbruch und Ehebruch, Feuer für Zauberei und Giftmischerei. Der rechtsweigernde Richter verfällt derselben Strafe.",
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:strafe",
+      "begriff:diebstahl",
+      "begriff:raub",
+      "begriff:totschlag",
+      "begriff:friedensbruch",
+      "begriff:ungericht",
+      "begriff:rechtlosigkeit"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:taeter",
+      "rolle:bauermeister",
+      "rolle:richter",
+      "rolle:christ"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-14",
+      "art": "inhaltlich",
+      "grund": "Notwehr",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-ii-16",
+      "art": "inhaltlich",
+      "grund": "Verletzungen",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-38",
+      "art": "inhaltlich",
+      "grund": "Rechtlose",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-13-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 13 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "I",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "43",
         "zeile": 16,
@@ -49,15 +85,92 @@
       },
       "text_ocr": "Nu uornemet umme vngherichte, welic richte dar ouer ga. Den def sal men henghen, gheschut auer in den dorpe des daghes en duue, de min den drier schiliinghe werd is, dat mot de burmester wol richten des suluen daghes to hut unde to hare eder mit dren schillinghen to losende; so blift gbene erelos unde rechtlos.",
       "text_original": {
-        "text": "Nu uornemet umme vngherichte, welic richte dar ouer ga. Den def sal men henghen, gheschut auer in den dorpe des daghes en duue, de min den drier schiliinghe werd is, dat mot de burmester wol richten des suluen daghes to hut unde to hare eder mit dren schillinghen to losende; so blift gbene erelos unde rechtlos.",
-        "provenienz": "quelle"
+        "text": "Nu uornemet umme vngherichte, welic richte dar ouer ga. Den def sal men henghen, gheschut auer in den dorpe des daghes en duue, de min den drier schillinghe werd is, dat mot de burmester wol richten des suluen daghes to hut unde to hare eder mit dren schillinghen to losende; so blift ghene erelos unde rechtlos.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "schiliinghe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schillinghe",
+          "beleg_druck": "Druckbild Lübben S. 43"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbene",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghene",
+          "beleg_druck": "Druckbild Lübben S. 43"
+        }
+      ],
       "uebersetzung_frei": {
-        "text": "Nun hört von den Verbrechen, welches Gericht darüber ergeht. Den Dieb soll man hängen. Geschieht aber im Dorf bei Tag ein Diebstahl, der weniger als drei Schillinge wert ist, so darf der Bauermeister ihn am selben Tag richten, an Haut und Haar, oder mit drei Schillingen ablösen lassen; dann bleibt der Täter nicht ehrlos und rechtlos.",
-        "provenienz": "ki-entwurf"
+        "text": "Nun hört von den Verbrechen, welches Gericht darüber ergeht. Den Dieb soll man hängen. Geschieht aber im Dorf bei Tag ein Diebstahl, der weniger als drei Schillinge wert ist, so darf der Bauermeister ihn am selben Tag richten, an Haut und Haar, oder mit drei Schillingen ablösen lassen; so bleibt der Täter ehrlos und rechtlos.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "„so blift ghene erelos unde rechtlos“: frühere Übertragung „nicht ehrlos“ am Druck berichtigt."
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-13-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Den Dieb soll man hängen.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "wird",
+          "handlung": "als Dieb gehängt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Den def sal men henghen",
+          "beleg": "lr-ii-13 § 1",
+          "begriffe": [
+            "begriff:strafe",
+            "begriff:diebstahl"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-13-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Geschieht aber im Dorf bei Tag ein Diebstahl, der weniger als drei Schillinge wert ist, so darf der Bauermeister ihn am selben Tag richten, an Haut und Haar, oder mit drei Schillingen ablösen lassen; so bleibt der Täter ehrlos und rechtlos.",
+          "adressat": "rolle:bauermeister",
+          "modalitaet": "darf",
+          "handlung": "kleinen Diebstahl im Dorf bei Tag an Haut und Haar richten oder mit drei Schillingen lösen lassen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er unter drei Schillingen wert ist und am selben Tag gerichtet wird",
+          "ausnahme": null,
+          "wortlaut": "gheschut auer in den dorpe des daghes en duue, de min den drier schillinghe werd is, dat mot de burmester wol richten des suluen daghes to hut unde to hare eder mit dren schillinghen to losende",
+          "beleg": "lr-ii-13 § 1",
+          "begriffe": [
+            "begriff:strafe",
+            "begriff:diebstahl"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-13-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Wer wegen kleinen Diebstahls an Haut und Haar gerichtet ist oder sich mit drei Schillingen löst, bleibt ehrlos und rechtlos.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "wird",
+          "handlung": "nach Haut- und Haarstrafe ehrlos und rechtlos bleiben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "so blift ghene erelos unde rechtlos.",
+          "beleg": "lr-ii-13 § 1",
+          "begriffe": [
+            "begriff:rechtlosigkeit",
+            "begriff:diebstahl"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-13-s2",
@@ -83,21 +196,74 @@
       "text_ocr": "Dit is dat hogeste richte, dat de burmester heuet; des suluen ne mot he nicht richten, of id ouernachtich wirt na der claghe. Vmme mer penninghe unde vmme andre uarende haue mot he wol uorebat richten.",
       "text_original": {
         "text": "Dit is dat hogeste richte, dat de burmester heuet; des suluen ne mot he nicht richten, of id ouernachtich wirt na der claghe. Vmme mer penninghe unde vmme andre uarende haue mot he wol uorebat richten.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ouernachtich",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 43",
+          "hinweis": "Fn. 5: Hs. ouer nacht tid"
+        }
+      ],
       "uebersetzung_frei": {
-        "text": "Das ist die höchste Gerichtsbarkeit des Bauermeisters; auch diese darf er nicht ausüben, wenn die Sache nach der Klage übernächtig wird. Über mehr Pfennige und über andere fahrende Habe darf er nicht richten.",
-        "provenienz": "ki-entwurf"
+        "text": "Das ist die höchste Gerichtsbarkeit des Bauermeisters; auch diese darf er nicht ausüben, wenn die Sache nach der Klage übernächtig wird. Über mehr Pfennige und über andere fahrende Habe darf er wohl weiter richten.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "„mot he wol uorebat richten“: bejahend am Druck; frühere Übertragung „darf er nicht richten“ berichtigt."
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-13-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Das ist die höchste Gerichtsbarkeit des Bauermeisters; auch diese darf er nicht ausüben, wenn die Sache nach der Klage übernächtig wird.",
+          "adressat": "rolle:bauermeister",
+          "modalitaet": "darf_nicht",
+          "handlung": "den Diebstahl richten, wenn er nach der Klage übernächtig wird",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Dit is dat hogeste richte, dat de burmester heuet; des suluen ne mot he nicht richten, of id ouernachtich wirt na der claghe.",
+          "beleg": "lr-ii-13 § 2",
+          "begriffe": [
+            "begriff:diebstahl"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-13-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Über mehr Pfennige und über andere fahrende Habe darf er wohl weiter richten.",
+          "adressat": "rolle:bauermeister",
+          "modalitaet": "darf",
+          "handlung": "über mehr Pfennige und andere fahrende Habe weiter richten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vmme mer penninghe unde vmme andre uarende haue mot he wol uorebat richten.",
+          "beleg": "lr-ii-13 § 2",
+          "begriffe": [
+            "begriff:fahrende-habe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-13-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. II 13 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "II",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "43",
         "zeile": 25,
@@ -115,22 +281,55 @@
       },
       "text_ocr": "Dit sulne richte gat ouer unrechte mate unde unrechte waghe vnde ouer ualschen cop, oft men des orcunde wirt.",
       "text_original": {
-        "text": "Dit sulne richte gat ouer unrechte mate unde unrechte waghe vnde ouer ualschen cop, oft men des orcunde wirt.",
-        "provenienz": "quelle"
+        "text": "Dit sulue richte gat ouer unrechte mate unde unrechte waghe vnde ouer ualschen cop, oft men des orcunde wirt.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sulne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sulue",
+          "beleg_druck": "Druckbild Lübben S. 43"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Dasselbe Gericht ergeht über falsches Maß, falsches Gewicht und betrügerischen Handel, wenn man dessen überführt wird.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-13-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Dasselbe Gericht ergeht über falsches Maß, falsches Gewicht und betrügerischen Handel, wenn man dessen überführt wird.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "wird",
+          "handlung": "für falsches Maß, Gewicht und betrügerischen Kauf an Haut und Haar gerichtet",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er dessen überführt wird",
+          "ausnahme": null,
+          "wortlaut": "Dit sulue richte gat ouer unrechte mate unde unrechte waghe vnde ouer ualschen cop, oft men des orcunde wirt.",
+          "beleg": "lr-ii-13 § 3",
+          "begriffe": [
+            "begriff:strafe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-13-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Ldr. II 13 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "III",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "43",
         "zeile": 27,
@@ -149,22 +348,57 @@
       },
       "text_ocr": "Alle mordere vnde de de ploch, molen, kerken eder kerkhof rouet, uorredere, mortbernere eder de ere bodeschap weruet to eren uromen, de sal men alle ratbraken*",
       "text_original": {
-        "text": "Alle mordere vnde de de ploch, molen, kerken eder kerkhof rouet, uorredere, mortbernere eder de ere bodeschap weruet to eren uromen, de sal men alle ratbraken*",
-        "provenienz": "quelle"
+        "text": "Alle mordere vnde de de ploch, molen, kerken eder kerkhof rouet, uorredere, mortbernere eder de ere bodeschap weruet to eren uromen, de sal men alle ratbraken.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ratbraken*",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ratbraken.",
+          "beleg_druck": "Druckbild Lübben S. 43"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Alle Mörder und wer Pflug, Mühle, Kirche oder Kirchhof beraubt, Verräter, Mordbrenner und wer seine Botschaft zu eigenem Nutzen ausrichtet, die soll man alle rädern.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-13-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Alle Mörder und wer Pflug, Mühle, Kirche oder Kirchhof beraubt, Verräter, Mordbrenner und wer seine Botschaft zu eigenem Nutzen ausrichtet, die soll man alle rädern.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "wird",
+          "handlung": "als Mörder, Mordbrenner, Verräter oder Räuber an Pflug, Mühle, Kirche, Kirchhof gerädert",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Alle mordere vnde de de ploch, molen, kerken eder kerkhof rouet, uorredere, mortbernere eder de ere bodeschap weruet to eren uromen, de sal men alle ratbraken.",
+          "beleg": "lr-ii-13 § 4",
+          "begriffe": [
+            "begriff:strafe",
+            "begriff:totschlag",
+            "begriff:raub"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-13-s5",
       "typ": "Paragraph",
       "nr": 5,
       "zitierform": "Ldr. II 13 § 5",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "IIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "43",
         "zeile": 29,
@@ -180,31 +414,66 @@
       },
       "text_ocr": "De §-5. den man slat eder uat eder rouet eder bernet ane mortbrant eder wif eder maghet nodeghet unde de den urede hreket unde de in ouerhore ghegrepen werdet, den sal men dat houet afslan.",
       "text_original": {
-        "text": "De §-5. den man slat eder uat eder rouet eder bernet ane mortbrant eder wif eder maghet nodeghet unde de den urede hreket unde de in ouerhore ghegrepen werdet, den sal men dat houet afslan.",
-        "provenienz": "quelle"
+        "text": "De den man slat eder uat eder rouet eder bernet ane mortbrant eder wif eder maghet nodeghet unde de den urede breket unde de in ouerhore ghegrepen werdet, den sal men dat houet afslan.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "De §-5. den man",
-          "lesung": "De den man",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "§-5. den",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "den",
+          "beleg_druck": "Druckbild Lübben S. 43–44"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hreket",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "breket",
+          "beleg_druck": "Druckbild Lübben S. 43–44"
         }
       ],
       "uebersetzung_frei": {
         "text": "Wer einen Mann erschlägt oder gefangen nimmt oder beraubt oder ohne Mordbrand brandschatzt oder eine Frau oder Jungfrau vergewaltigt, wer den Frieden bricht und wer beim Ehebruch ergriffen wird, dem soll man das Haupt abschlagen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-13-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer einen Mann erschlägt oder gefangen nimmt oder beraubt oder ohne Mordbrand brandschatzt oder eine Frau oder Jungfrau vergewaltigt, wer den Frieden bricht und wer beim Ehebruch ergriffen wird, dem soll man das Haupt abschlagen.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "wird",
+          "handlung": "als Totschläger, Räuber, Brandstifter, Vergewaltiger, Friedensbrecher oder Ehebrecher enthauptet",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De den man slat eder uat eder rouet eder bernet ane mortbrant eder wif eder maghet nodeghet unde de den urede breket unde de in ouerhore ghegrepen werdet, den sal men dat houet afslan.",
+          "beleg": "lr-ii-13 § 5",
+          "begriffe": [
+            "begriff:strafe",
+            "begriff:totschlag",
+            "begriff:raub",
+            "begriff:friedensbruch"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-13-s6",
       "typ": "Paragraph",
       "nr": 6,
       "zitierform": "Ldr. II 13 § 6",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "V",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "44",
         "zeile": 1,
@@ -222,22 +491,90 @@
       },
       "text_ocr": "]) De duue eder rof hudet eder de se mit lielpe dar to sterket, werdet, se des uerwunnen, men sal ouer se richten alse ouer ghenen.",
       "text_original": {
-        "text": "]) De duue eder rof hudet eder de se mit lielpe dar to sterket, werdet, se des uerwunnen, men sal ouer se richten alse ouer ghenen.",
-        "provenienz": "quelle"
+        "text": "De düue eder rof hudet eder de se mit helpe dar to sterket, werdet se des uerwunnen, men sal ouer se richten alse ouer ghenen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "]) De",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "De",
+          "beleg_druck": "Druckbild Lübben S. 44"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "duue",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "düue",
+          "beleg_druck": "Druckbild Lübben S. 44"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lielpe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "helpe",
+          "beleg_druck": "Druckbild Lübben S. 44"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "werdet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "werdet",
+          "beleg_druck": "Druckbild Lübben S. 44"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "De",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 44",
+          "hinweis": "„De düue“: Fn. 1: Die Tafel beziffert diesen § nicht."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer Diebesgut oder Raub verbirgt oder den Tätern dabei hilft, über den soll man, wenn er dessen überführt wird, ebenso richten wie über jenen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-13-s6-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer Diebesgut oder Raub verbirgt oder den Tätern dabei hilft, über den soll man, wenn er dessen überführt wird, ebenso richten wie über jenen.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "wird",
+          "handlung": "als Hehler oder Helfer wie der Dieb oder Räuber gerichtet",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De düue eder rof hudet eder de se mit helpe dar to sterket, werdet se des uerwunnen, men sal ouer se richten alse ouer ghenen.",
+          "beleg": "lr-ii-13 § 6",
+          "begriffe": [
+            "begriff:strafe",
+            "begriff:diebstahl",
+            "begriff:raub"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-13-s7",
       "typ": "Paragraph",
       "nr": 7,
       "zitierform": "Ldr. II 13 § 7",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "44",
         "zeile": 3,
@@ -255,15 +592,60 @@
       },
       "text_ocr": "Swelik kersten man eder wif unghelouich is unde mit touere umme gad nnde mit uergifnisse unde dos verwunnen wirt, den sal men up ener bort bernen.",
       "text_original": {
-        "text": "Swelik kersten man eder wif unghelouich is unde mit touere umme gad nnde mit uergifnisse unde dos verwunnen wirt, den sal men up ener bort bernen.",
-        "provenienz": "quelle"
+        "text": "Swelik kersten man eder wif unghelouich is unde mit touere umme gad unde mit uergifnisse unde des verwunnen wirt, den sal men up ener hort bernen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nnde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 44"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dos",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "des",
+          "beleg_druck": "Druckbild Lübben S. 44"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bort",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hort",
+          "beleg_druck": "Druckbild Lübben S. 44"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Welcher Christ, Mann oder Frau, ungläubig ist und mit Zauberei oder Giftmischerei umgeht und dessen überführt wird, den soll man auf einem Scheiterhaufen verbrennen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-13-s7-r1",
+          "typ": "Rechtssatz",
+          "satz": "Welcher Christ, Mann oder Frau, ungläubig ist und mit Zauberei oder Giftmischerei umgeht und dessen überführt wird, den soll man auf einem Scheiterhaufen verbrennen.",
+          "adressat": "rolle:christ",
+          "modalitaet": "wird",
+          "handlung": "als Ungläubiger, Zauberer oder Giftmischer verbrannt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swelik kersten man eder wif unghelouich is unde mit touere umme gad unde mit uergifnisse unde des verwunnen wirt, den sal men up ener hort bernen.",
+          "beleg": "lr-ii-13 § 7",
+          "begriffe": [
+            "begriff:strafe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-13-s8",
@@ -288,15 +670,103 @@
       },
       "text_ocr": "Swelik riebtere rechte nicht ne richtet, de is des suluen richtes schuldicb, dat ouer ghenen solde gan. Niman nis plichtich des riebteres dinc to sokende noch rechtes eme to pleghende, de wile be suluen rechtes gheweygeret heuet",
       "text_original": {
-        "text": "Swelik riebtere rechte nicht ne richtet, de is des suluen richtes schuldicb, dat ouer ghenen solde gan. Niman nis plichtich des riebteres dinc to sokende noch rechtes eme to pleghende, de wile be suluen rechtes gheweygeret heuet",
-        "provenienz": "quelle"
+        "text": "Swelik richtere rechte nicht ne richtet, de is des suluen richtes schuldich, dat ouer ghenen solde gan. Niman nis plichtich des richteres dinc to sokende noch rechtes eme to pleghende, de wile he suluen rechtes gheweygeret heuet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "riebtere rechte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "richtere rechte",
+          "beleg_druck": "Druckbild Lübben S. 44"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "schuldicb,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schuldich,",
+          "beleg_druck": "Druckbild Lübben S. 44"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "riebteres",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "richteres",
+          "beleg_druck": "Druckbild Lübben S. 44"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he",
+          "beleg_druck": "Druckbild Lübben S. 44"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "heuet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "heuet.",
+          "beleg_druck": "Druckbild Lübben S. 44"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "rechte",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 44",
+          "hinweis": "„richtere rechte“: Fn. 2: ungerichte? So alle übrigen Hss."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Welcher Richter nicht nach Recht richtet, der ist desselben Gerichts schuldig, das über den anderen ergehen sollte. Niemand ist verpflichtet, das Gericht des Richters zu besuchen oder ihm Recht zu gewähren, solange er selbst Recht verweigert hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-13-s8-r1",
+          "typ": "Rechtssatz",
+          "satz": "Welcher Richter nicht nach Recht richtet, der ist desselben Gerichts schuldig, das über den anderen ergehen sollte.",
+          "adressat": "rolle:richter",
+          "modalitaet": "wird",
+          "handlung": "bei Rechtsverweigerung mit der Strafe belegt, die den Täter getroffen hätte",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swelik richtere rechte nicht ne richtet, de is des suluen richtes schuldich, dat ouer ghenen solde gan.",
+          "beleg": "lr-ii-13 § 8",
+          "begriffe": [
+            "begriff:strafe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-13-s8-r2",
+          "typ": "Rechtssatz",
+          "satz": "Niemand ist verpflichtet, das Gericht des Richters zu besuchen oder ihm Recht zu gewähren, solange er selbst Recht verweigert hat.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "dem Gericht fernbleiben, solange der Richter selbst Recht verweigert",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Niman nis plichtich des richteres dinc to sokende noch rechtes eme to pleghende, de wile he suluen rechtes gheweygeret heuet.",
+          "beleg": "lr-ii-13 § 8",
+          "begriffe": [
+            "begriff:gerichtspflicht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

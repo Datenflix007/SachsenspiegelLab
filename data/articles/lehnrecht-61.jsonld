@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-61",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 61,
   "zitierform": "Lnr. 61",
@@ -17,21 +17,41 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:gerichtsleihe",
+      "begriff:lehnsfaehigkeit",
+      "begriff:lehnsfrist"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:priester",
+      "rolle:frau",
+      "rolle:rechtloser",
+      "rolle:richter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-54",
+      "art": "inhaltlich",
+      "grund": "Gerichtslehen",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-61-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 61 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "128",
         "zeile": 15,
@@ -49,24 +69,54 @@
       },
       "text_ocr": "Leu ane richte ne mot nin pape noch wif noch eck- 1| telos man hebben.",
       "text_original": {
-        "text": "Leu ane richte ne mot nin pape noch wif noch eck- 1| telos man hebben.",
-        "provenienz": "quelle"
+        "text": "Len ane richte ne mot nin pape noch wif noch echtelos man hebben.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
+          "ocr": "Leu",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Len",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
           "ocr": "eck- 1| telos",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
           "lesung": "echtelos",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "beleg_druck": "Druckbild Lübben S. 128"
         }
       ],
       "uebersetzung_frei": {
         "text": "Lehen mit Gericht darf kein Priester, keine Frau und kein rechtloser Mann haben.",
-        "provenienz": "ki-entwurf"
+        "provenienz": "ki-entwurf",
+        "hinweis": "Im Druck „Len ane richte“ (wie Ldr. III 54 § 1); als Gerichtslehen verstanden. „echtelos“: ohne Recht/Ehre."
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-61-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Lehen mit Gericht darf kein Priester, keine Frau und kein rechtloser Mann haben.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "als Priester, Frau oder Rechtloser Gerichtslehen haben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Len ane richte ne mot nin pape noch wif noch echtelos man hebben.",
+          "beleg": "lehnrecht-61 § 1",
+          "begriffe": [
+            "begriff:gerichtsleihe",
+            "begriff:lehnsfaehigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-61-s2",
@@ -91,15 +141,89 @@
       },
       "text_ocr": "It ne mot oc nin mau richten, er he dat richte untfanghen hebbe. Swan het auer enes untfeyt, sterft sin herre eder let het np, he mot wol richten binnen siner iartale, dat he dat richte untfau sal anderwarue.",
       "text_original": {
-        "text": "It ne mot oc nin mau richten, er he dat richte untfanghen hebbe. Swan het auer enes untfeyt, sterft sin herre eder let het np, he mot wol richten binnen siner iartale, dat he dat richte untfau sal anderwarue.",
-        "provenienz": "quelle"
+        "text": "It ne mot oc nin man richten, er he dat richte untfanghen hebbe. Swan het auer enes untfeyt, sterft sin herre eder let het up, he mot wol richten binnen siner iartale, dat he dat richte untfan sal anderwarue.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mau",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "man",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "np,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "up,",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "untfau",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "untfan",
+          "beleg_druck": "Druckbild Lübben S. 128"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "het auer enes untfeyt",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 128",
+          "hinweis": "„t“ kursiv; Fn. 3: Hs. unfeyt"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Es darf auch niemand richten, bevor er das Gericht empfangen hat. Hat er es aber einmal empfangen und stirbt sein Herr oder lässt er es auf, so darf er wohl binnen seiner Jahresfrist richten, in der er das Gericht erneut empfangen soll.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-61-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Es darf auch niemand richten, bevor er das Gericht empfangen hat.",
+          "adressat": "rolle:richter",
+          "modalitaet": "darf_nicht",
+          "handlung": "vor Empfang des Gerichts richten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "It ne mot oc nin man richten, er he dat richte untfanghen hebbe.",
+          "beleg": "lehnrecht-61 § 2",
+          "begriffe": [
+            "begriff:gerichtsleihe",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-61-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Hat er es aber einmal empfangen und stirbt sein Herr oder lässt er es auf, so darf er wohl binnen seiner Jahresfrist richten, in der er das Gericht erneut empfangen soll.",
+          "adressat": "rolle:richter",
+          "modalitaet": "darf",
+          "handlung": "beim Herrenwechsel binnen der Jahresfrist weiter richten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swan het auer enes untfeyt, sterft sin herre eder let het up, he mot wol richten binnen siner iartale, dat he dat richte untfan sal anderwarue.",
+          "beleg": "lehnrecht-61 § 2",
+          "begriffe": [
+            "begriff:gerichtsleihe",
+            "begriff:lehnsfrist"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

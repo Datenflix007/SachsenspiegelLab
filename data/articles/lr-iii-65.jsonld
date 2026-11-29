@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-65",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 65,
   "zitierform": "Ldr. III 65",
@@ -17,21 +17,46 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:heerschild",
+      "begriff:urteilsschelte",
+      "begriff:zweikampf",
+      "begriff:ebenbuertigkeit"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:markgraf",
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-64",
+      "art": "inhaltlich",
+      "grund": "Gewette des Markgrafen",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-3",
+      "art": "inhaltlich",
+      "grund": "Heerschilde",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-65-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 65 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "86",
         "zeile": 6,
@@ -50,15 +75,96 @@
       },
       "text_ocr": "De maregreue dinghet bi sines sulucs hulden ouer ses weken, dar uint iewelich man ordel ouer den andren, den men an sinen rechte nicht bescheiden nc mach. Doch ne autwordet dar ninman to campe sinen unghenoten.",
       "text_original": {
-        "text": "De maregreue dinghet bi sines sulucs hulden ouer ses weken, dar uint iewelich man ordel ouer den andren, den men an sinen rechte nicht bescheiden nc mach. Doch ne autwordet dar ninman to campe sinen unghenoten.",
-        "provenienz": "quelle"
+        "text": "De marcgreue dinghet bi sines sulues hulden ouer ses weken, dar uint iewelich man ordel ouer den andren, den men an sinen rechte nicht beschelden ne mach. Doch ne antwordet dar ninman to campe sinen unghenoten.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "maregreue",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "marcgreue",
+          "beleg_druck": "Druckbild Lübben S. 86"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sulucs",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sulues",
+          "beleg_druck": "Druckbild Lübben S. 86"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bescheiden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "beschelden",
+          "beleg_druck": "Druckbild Lübben S. 86"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ne",
+          "beleg_druck": "Druckbild Lübben S. 86"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "autwordet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "antwordet",
+          "beleg_druck": "Druckbild Lübben S. 86"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Markgraf dingt bei seiner eigenen Huld alle sechs Wochen; dort findet jeder Mann über den anderen Urteile, den man an seinem Recht nicht anfechten kann. Doch antwortet dort niemand einem, der nicht seinesgleichen ist, zum Kampf.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-65-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Markgraf dingt bei seiner eigenen Huld alle sechs Wochen; dort findet jeder Mann über den anderen Urteile, den man an seinem Recht nicht anfechten kann.",
+          "adressat": "rolle:markgraf",
+          "modalitaet": "muss",
+          "handlung": "alle sechs Wochen bei eigener Huld dingen; jeder Unbescholtene findet Urteil",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De marcgreue dinghet bi sines sulues hulden ouer ses weken, dar uint iewelich man ordel ouer den andren, den men an sinen rechte nicht beschelden ne mach.",
+          "beleg": "lr-iii-65 § 1",
+          "begriffe": [
+            "begriff:echtes-ding",
+            "begriff:urteilsschelte"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-65-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Doch antwortet dort niemand einem, der nicht seinesgleichen ist, zum Kampf.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "im Markding dem Unebenbürtigen den Kampf verweigern",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Doch ne antwordet dar ninman to campe sinen unghenoten.",
+          "beleg": "lr-iii-65 § 1",
+          "begriffe": [
+            "begriff:zweikampf",
+            "begriff:ebenbuertigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-65-s2",
@@ -83,15 +189,53 @@
       },
       "text_ocr": "Wirt cn man sines ghenotes man, sine bort noch hintrecht ne heuet he nicht ghekrenket, sinen hereschilt heuet auer he ghenederet.",
       "text_original": {
-        "text": "Wirt cn man sines ghenotes man, sine bort noch hintrecht ne heuet he nicht ghekrenket, sinen hereschilt heuet auer he ghenederet.",
-        "provenienz": "quelle"
+        "text": "Wirt en man sines ghenotes man, sine bort noch lantrecht ne heuet he nicht ghekrenket, sinen hereschilt heuet auer he ghenederet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "cn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "en",
+          "beleg_druck": "Druckbild Lübben S. 86"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hintrecht",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lantrecht",
+          "beleg_druck": "Druckbild Lübben S. 86"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wird ein Mann der Lehnsmann seines Standesgenossen, so hat er weder seine Geburt noch sein Landrecht gemindert, wohl aber seinen Heerschild erniedrigt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-65-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wird ein Mann der Lehnsmann seines Standesgenossen, so hat er weder seine Geburt noch sein Landrecht gemindert, wohl aber seinen Heerschild erniedrigt.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "als Mann seines Genossen den Heerschild, nicht aber Geburt und Landrecht mindern",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wirt en man sines ghenotes man, sine bort noch lantrecht ne heuet he nicht ghekrenket, sinen hereschilt heuet auer he ghenederet.",
+          "beleg": "lr-iii-65 § 2",
+          "begriffe": [
+            "begriff:heerschild",
+            "begriff:lehnrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-19",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 19,
   "zitierform": "Ldr. III 19",
@@ -17,14 +17,29 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:zeugenbeweis",
+      "begriff:urteilsschelte",
+      "begriff:reich"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:dienstmann",
+      "rolle:schoeffenbarfreier",
+      "rolle:koenig"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-12",
+      "art": "inhaltlich",
+      "grund": "Urteilfinden",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-19-s1",
@@ -49,15 +64,130 @@
       },
       "text_ocr": "Vrie lüde unde des rikes denestman moten wol uor den rike tneh sin unde ordel uinden, dor dat se deme rike hulde dot ir iewelker na simo rechte. Doch ne mot des rikee dencstmau ouer den schepenbaren vrien man noch ordel ninden noch tacb wesen, dar it eme an Lif eder an ere eder an erue ga.",
       "text_original": {
-        "text": "Vrie lüde unde des rikes denestman moten wol uor den rike tneh sin unde ordel uinden, dor dat se deme rike hulde dot ir iewelker na simo rechte. Doch ne mot des rikee dencstmau ouer den schepenbaren vrien man noch ordel ninden noch tacb wesen, dar it eme an Lif eder an ere eder an erue ga.",
-        "provenienz": "quelle"
+        "text": "Vrie lüde unde des rikes denestman moten wol uor den rike tuch sin unde ordel uinden, dor dat se deme rike hulde dot ir iewelker na sime rechte. Doch ne mot des rikes denestman ouer den schepenbaren vrien man noch ordel uinden noch tuch wesen, dar it eme an lif eder an ere eder an erue ga.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tneh",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tuch",
+          "beleg_druck": "Druckbild Lübben S. 69–70"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "simo",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sime",
+          "beleg_druck": "Druckbild Lübben S. 69–70"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "rikee",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "rikes",
+          "beleg_druck": "Druckbild Lübben S. 69–70"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dencstmau",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "denestman",
+          "beleg_druck": "Druckbild Lübben S. 69–70"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ninden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uinden",
+          "beleg_druck": "Druckbild Lübben S. 69–70"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tacb",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tuch",
+          "beleg_druck": "Druckbild Lübben S. 69–70"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Lif",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lif",
+          "beleg_druck": "Druckbild Lübben S. 69–70"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Vrie lüde",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 69–70",
+          "hinweis": "Fn. 3: Hs. Vryie"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Freie Leute und Dienstleute des Reiches dürfen vor dem Reich Zeugen sein und Urteile finden, weil sie dem Reich huldigen, jeder nach seinem Recht. Doch darf ein Dienstmann des Reiches über einen schöffenbaren freien Mann weder Urteil finden noch Zeuge sein, wenn es ihm an Leib, Ehre oder Erbe geht.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-19-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Freie Leute und Dienstleute des Reiches dürfen vor dem Reich Zeugen sein und Urteile finden, weil sie dem Reich huldigen, jeder nach seinem Recht.",
+          "adressat": "rolle:dienstmann",
+          "modalitaet": "darf",
+          "handlung": "als Reichsdienstmann wie Freie vor dem Reich Zeuge sein und Urteil finden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vrie lüde unde des rikes denestman moten wol uor den rike tuch sin unde ordel uinden, dor dat se deme rike hulde dot ir iewelker na sime rechte.",
+          "beleg": "lr-iii-19 § 1",
+          "begriffe": [
+            "begriff:zeugenbeweis",
+            "begriff:urteilsschelte",
+            "begriff:reich"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-19-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Doch darf ein Dienstmann des Reiches über einen schöffenbaren freien Mann weder Urteil finden noch Zeuge sein, wenn es ihm an Leib, Ehre oder Erbe geht.",
+          "adressat": "rolle:dienstmann",
+          "modalitaet": "darf_nicht",
+          "handlung": "über einen Schöffenbarfreien an Leib, Ehre oder Erbe urteilen oder zeugen",
+          "objekt": null,
+          "objekt_rolle": "rolle:schoeffenbarfreier",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Doch ne mot des rikes denestman ouer den schepenbaren vrien man noch ordel uinden noch tuch wesen, dar it eme an lif eder an ere eder an erue ga.",
+          "beleg": "lr-iii-19 § 1",
+          "begriffe": [
+            "begriff:zeugenbeweis",
+            "begriff:urteilsschelte"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

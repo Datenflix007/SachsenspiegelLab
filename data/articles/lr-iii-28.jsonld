@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-28",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 28,
   "zitierform": "Ldr. III 28",
@@ -17,14 +17,28 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:ehelichkeit",
+      "begriff:rechtlosigkeit",
+      "begriff:zeugenbeweis"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:richter",
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-51",
+      "art": "inhaltlich",
+      "grund": "Ehelichkeit",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-28-s1",
@@ -49,15 +63,73 @@
       },
       "text_ocr": "Swenne men unecht schedet uan bort eder uan ammichte, dat mot up ene tughen, det dar seghet, sulf seuede mit vulneomenen luden an eren rechte. Doch mot de man sin echt unde sin recht bet behalden mit tughen, den men ene mit ghetughe dar af wisen io moghe.",
       "text_original": {
-        "text": "Swenne men unecht schedet uan bort eder uan ammichte, dat mot up ene tughen, det dar seghet, sulf seuede mit vulneomenen luden an eren rechte. Doch mot de man sin echt unde sin recht bet behalden mit tughen, den men ene mit ghetughe dar af wisen io moghe.",
-        "provenienz": "quelle"
+        "text": "Swenne men unecht schedet uan bort eder uan ammichte, dat mot up ene tughen, det dar seghet, sulf seuede mit vulncomenen luden an eren rechte. Doch mot de man sin echt unde sin recht bet behalden mit tughen, den men ene mit ghetughe dar af wisen io moghe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vulneomenen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vulncomenen",
+          "beleg_druck": "Druckbild Lübben S. 71"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "unecht schedet",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 71",
+          "hinweis": "Fn. 7: seghet? Fn. 8: Hs. ghetught"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wenn man jemanden wegen Geburt oder Amt für unecht erklärt, so muss der, der das behauptet, es selbsiebt mit an ihrem Recht vollkommenen Leuten gegen ihn bezeugen. Doch kann der Mann seine Echtheit und sein Recht eher mit Zeugen behaupten, als man ihn mit Zeugen davon abweisen kann.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-28-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wenn man jemanden wegen Geburt oder Amt für unecht erklärt, so muss der, der das behauptet, es selbsiebt mit an ihrem Recht vollkommenen Leuten gegen ihn bezeugen.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "die Bestreitung von Geburt oder Amt selbsiebt bezeugen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swenne men unecht schedet uan bort eder uan ammichte, dat mot up ene tughen, det dar seghet, sulf seuede mit vulncomenen luden an eren rechte.",
+          "beleg": "lr-iii-28 § 1",
+          "begriffe": [
+            "begriff:ehelichkeit",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-28-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Doch kann der Mann seine Echtheit und sein Recht eher mit Zeugen behaupten, als man ihn mit Zeugen davon abweisen kann.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "Echtheit und Recht eher mit Zeugen behaupten als der andere widerlegen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Doch mot de man sin echt unde sin recht bet behalden mit tughen, den men ene mit ghetughe dar af wisen io moghe.",
+          "beleg": "lr-iii-28 § 1",
+          "begriffe": [
+            "begriff:ehelichkeit",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-28-s2",
@@ -83,14 +155,37 @@
       "text_ocr": "Sprict men auer, dat he sin recht uorlorn hebbe uor gherichte mit duue eder mit roue, dat mot de richtere tughen sulf seuede.",
       "text_original": {
         "text": "Sprict men auer, dat he sin recht uorlorn hebbe uor gherichte mit duue eder mit roue, dat mot de richtere tughen sulf seuede.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Behauptet man aber, er habe sein Recht vor Gericht durch Diebstahl oder Raub verloren, so muss der Richter das selbsiebt bezeugen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-28-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Behauptet man aber, er habe sein Recht vor Gericht durch Diebstahl oder Raub verloren, so muss der Richter das selbsiebt bezeugen.",
+          "adressat": "rolle:richter",
+          "modalitaet": "muss",
+          "handlung": "den Rechtsverlust durch Diebstahl oder Raub selbsiebt bezeugen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sprict men auer, dat he sin recht uorlorn hebbe uor gherichte mit duue eder mit roue, dat mot de richtere tughen sulf seuede.",
+          "beleg": "lr-iii-28 § 2",
+          "begriffe": [
+            "begriff:rechtlosigkeit",
+            "begriff:zeugenbeweis",
+            "begriff:diebstahl",
+            "begriff:raub"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-28",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 28,
   "zitierform": "Ldr. II 28",
@@ -17,14 +17,36 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:nutzung",
+      "begriff:schadensersatz",
+      "begriff:diebstahl",
+      "begriff:strafe",
+      "begriff:pfaendung"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:person",
+      "rolle:taeter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-39",
+      "art": "inhaltlich",
+      "grund": "Korndiebstahl",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-ii-61",
+      "art": "inhaltlich",
+      "grund": "Forst und Jagd",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-28-s1",
@@ -50,21 +72,56 @@
       "text_ocr": "Swe holt hovt eder gras snit eder uischet in enes andren mannes watere in wilder waghe, sin wandel sint dre schillinghe; den schaden ghelt he uppe recht.",
       "text_original": {
         "text": "Swe holt hovt eder gras snit eder uischet in enes andren mannes watere in wilder waghe, sin wandel sint dre schillinghe; den schaden ghelt he uppe recht.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "enes andren",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 49",
+          "hinweis": "„andren“ kursiv, fehlt Hs. (S. 49 Fn. 1)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer in fremdem Wildwasser Holz haut, Gras schneidet oder fischt, dessen Wandel sind drei Schillinge; den Schaden ersetzt er nach Recht.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-28-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer in fremdem Wildwasser Holz haut, Gras schneidet oder fischt, dessen Wandel sind drei Schillinge; den Schaden ersetzt er nach Recht.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "muss",
+          "handlung": "für Holzhauen, Grasschneiden oder Fischen in fremdem Wildwasser drei Schillinge Wandel und Schaden zahlen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe holt hovt eder gras snit eder uischet in enes andren mannes watere in wilder waghe, sin wandel sint dre schillinghe; den schaden ghelt he uppe recht.",
+          "beleg": "lr-ii-28 § 1",
+          "begriffe": [
+            "begriff:nutzung",
+            "begriff:schadensersatz"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-28-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. II 28 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "49",
         "zeile": 31,
@@ -82,22 +139,75 @@
       },
       "text_ocr": "Vischet he auer in diken, eder hovt he holt, dat ghesat is, eder barende bome, eder brect he ouet, eder hovt he malbome, eder graft he stene up, de to marcstenen ghesat sin, he mot dertich schillinghe gheuen. Vint men ene in der stad, men mot ene wol panden eder uphalden uor den schaden ane des richtcrs orlof.",
       "text_original": {
-        "text": "Vischet he auer in diken, eder hovt he holt, dat ghesat is, eder barende bome, eder brect he ouet, eder hovt he malbome, eder graft he stene up, de to marcstenen ghesat sin, he mot dertich schillinghe gheuen. Vint men ene in der stad, men mot ene wol panden eder uphalden uor den schaden ane des richtcrs orlof.",
-        "provenienz": "quelle"
+        "text": "Vischet he auer in diken, eder hovt he holt, dat ghesat is, eder barende bome, eder brect he ouet, eder hovt he malbome, eder graft he stene up, de to marcstenen ghesat sin, he mot dertich schillinghe gheuen. Vint men ene in der stad, men mot ene wol panden eder uphalden uor den schaden ane des richters orlof.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "richtcrs",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "richters",
+          "beleg_druck": "Druckbild Lübben S. 49–50"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Fischt er aber in Teichen oder haut er gepflanztes Holz oder fruchttragende Bäume, bricht er Obst, haut er Grenzbäume oder gräbt er Steine aus, die als Marksteine gesetzt sind, so muss er dreißig Schillinge geben. Findet man ihn auf frischer Tat, so darf man ihn ohne Erlaubnis des Richters wegen des Schadens pfänden oder festhalten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-28-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Fischt er aber in Teichen oder haut er gepflanztes Holz oder fruchttragende Bäume, bricht er Obst, haut er Grenzbäume oder gräbt er Steine aus, die als Marksteine gesetzt sind, so muss er dreißig Schillinge geben.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "muss",
+          "handlung": "für Fischen in Teichen, Fällen gesetzter oder fruchttragender Bäume, Obst- und Grenzfrevel dreißig Schillinge geben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vischet he auer in diken, eder hovt he holt, dat ghesat is, eder barende bome, eder brect he ouet, eder hovt he malbome, eder graft he stene up, de to marcstenen ghesat sin, he mot dertich schillinghe gheuen.",
+          "beleg": "lr-ii-28 § 2",
+          "begriffe": [
+            "begriff:nutzung",
+            "begriff:schadensersatz"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-28-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Findet man ihn auf frischer Tat, so darf man ihn ohne Erlaubnis des Richters wegen des Schadens pfänden oder festhalten.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "den Täter auf frischer Tat ohne Richter pfänden oder festhalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vint men ene in der stad, men mot ene wol panden eder uphalden uor den schaden ane des richters orlof.",
+          "beleg": "lr-ii-28 § 2",
+          "begriffe": [
+            "begriff:pfaendung",
+            "begriff:handhafte-tat"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-28-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. II 28 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "50",
         "zeile": 1,
@@ -115,15 +225,45 @@
       },
       "text_ocr": "Swe nacbtes howen gras eder howen holt stelet, dat sal men richten mit der weden.",
       "text_original": {
-        "text": "Swe nacbtes howen gras eder howen holt stelet, dat sal men richten mit der weden.",
-        "provenienz": "quelle"
+        "text": "Swe nachtes howen gras eder howen holt stelet, dat sal men richten mit der weden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nacbtes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nachtes",
+          "beleg_druck": "Druckbild Lübben S. 50"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer nachts gemähtes Gras oder geschlagenes Holz stiehlt, den soll man mit dem Strang richten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-28-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer nachts gemähtes Gras oder geschlagenes Holz stiehlt, den soll man mit dem Strang richten.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "wird",
+          "handlung": "für nächtlichen Diebstahl von Gras oder Holz mit dem Strang gerichtet",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe nachtes howen gras eder howen holt stelet, dat sal men richten mit der weden.",
+          "beleg": "lr-ii-28 § 3",
+          "begriffe": [
+            "begriff:diebstahl",
+            "begriff:strafe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-28-s4",
@@ -148,24 +288,106 @@
       },
       "text_ocr": "Stelet het des daghes, it gat eme to hut unde to hare. Swelich water Stromes vlut, dat is mene inne to uarende unde to uischende. De vischere mot oc wol dat ( (f ertrike nutten, also uerre he enes striden mach ut den scheuen van der rechten stad.",
       "text_original": {
-        "text": "Stelet het des daghes, it gat eme to hut unde to hare. Swelich water Stromes vlut, dat is mene inne to uarende unde to uischende. De vischere mot oc wol dat ( (f ertrike nutten, also uerre he enes striden mach ut den scheuen van der rechten stad.",
-        "provenienz": "quelle"
+        "text": "Stelet het des daghes, it gat eme to hut unde to hare. Swelich water stromes vlut, dat is mene inne to uarende unde to uischende. De vischere mot oc wol dat ertrike nutten, also uerre he enes striden mach ut den schepen van der rechten stad.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
+          "ocr": "Stromes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "stromes",
+          "beleg_druck": "Druckbild Lübben S. 50"
+        },
+        {
+          "typ": "OcrHinweis",
           "ocr": "( (f ertrike",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
           "lesung": "ertrike",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "beleg_druck": "Druckbild Lübben S. 50"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "scheuen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schepen",
+          "beleg_druck": "Druckbild Lübben S. 50"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ertrike",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 50",
+          "hinweis": "fehlt Hs. (S. 50 Fn. 1)"
         }
       ],
       "uebersetzung_frei": {
         "text": "Stiehlt er es bei Tag, so geht es ihm an Haut und Haar. Jedes Wasser, das in einem Strom fließt, ist gemeinsam zum Befahren und Fischen. Der Fischer darf auch das Ufer nutzen, so weit er mit einem Schritt aus dem Kahn an die rechte Stelle reicht.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-28-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Stiehlt er es bei Tag, so geht es ihm an Haut und Haar.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "wird",
+          "handlung": "für solchen Diebstahl bei Tag an Haut und Haar gestraft",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Stelet het des daghes, it gat eme to hut unde to hare.",
+          "beleg": "lr-ii-28 § 4",
+          "begriffe": [
+            "begriff:diebstahl",
+            "begriff:strafe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-28-s4-r2",
+          "typ": "Rechtssatz",
+          "satz": "Jedes Wasser, das in einem Strom fließt, ist gemeinsam zum Befahren und Fischen.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "fließendes Wasser befahren und befischen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swelich water stromes vlut, dat is mene inne to uarende unde to uischende.",
+          "beleg": "lr-ii-28 § 4",
+          "begriffe": [
+            "begriff:nutzung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-28-s4-r3",
+          "typ": "Rechtssatz",
+          "satz": "Der Fischer darf auch das Ufer nutzen, so weit er mit einem Schritt aus dem Kahn an die rechte Stelle reicht.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "als Fischer das Ufer auf einen Schritt aus dem Schiff nutzen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De vischere mot oc wol dat ertrike nutten, also uerre he enes striden mach ut den schepen van der rechten stad.",
+          "beleg": "lr-ii-28 § 4",
+          "begriffe": [
+            "begriff:nutzung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

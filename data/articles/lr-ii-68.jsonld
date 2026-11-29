@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-68",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 68,
   "zitierform": "Ldr. II 68",
@@ -17,21 +17,37 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:nutzung",
+      "begriff:strasse"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:reisender"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-39",
+      "art": "inhaltlich",
+      "grund": "Flurschaden des Reisenden",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-68-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 68 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "63",
         "zeile": 19,
@@ -49,15 +65,45 @@
       },
       "text_ocr": "Irleghet enen manne, de wechuerdich is, sin perd, he mot wol sniden corn unde eme gheuen, alse uerre so he ghereken mach stände in den weghe mit enen uote; he ne sal es auer nicht dannen uoren.",
       "text_original": {
-        "text": "Irleghet enen manne, de wechuerdich is, sin perd, he mot wol sniden corn unde eme gheuen, alse uerre so he ghereken mach stände in den weghe mit enen uote; he ne sal es auer nicht dannen uoren.",
-        "provenienz": "quelle"
+        "text": "Irleghet enen manne, de wechuerdich is, sin perd, he mot wol sniden corn unde eme gheuen, alse uerre so he ghereken mach stande in den weghe mit enen uote; he ne sal es auer nicht dannen uoren.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "stände",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "stande",
+          "beleg_druck": "Druckbild Lübben S. 63"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Ermüdet einem Reisenden sein Pferd, so darf er Korn schneiden und ihm geben, so weit er es erreichen kann, während er mit einem Fuß auf dem Weg steht; er soll es aber nicht wegführen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-68-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Ermüdet einem Reisenden sein Pferd, so darf er Korn schneiden und ihm geben, so weit er es erreichen kann, während er mit einem Fuß auf dem Weg steht; er soll es aber nicht wegführen.",
+          "adressat": "rolle:reisender",
+          "modalitaet": "darf",
+          "handlung": "für sein ermattetes Pferd Korn schneiden, soweit er mit einem Fuß im Weg stehend reicht",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Irleghet enen manne, de wechuerdich is, sin perd, he mot wol sniden corn unde eme gheuen, alse uerre so he ghereken mach stande in den weghe mit enen uote; he ne sal es auer nicht dannen uoren.",
+          "beleg": "lr-ii-68 § 1",
+          "begriffe": [
+            "begriff:nutzung",
+            "begriff:strasse"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-9",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 9,
   "zitierform": "Ldr. II 9",
@@ -17,21 +17,40 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:klage",
+      "begriff:buergschaft",
+      "begriff:handhafte-tat"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:beklagter",
+      "rolle:richter",
+      "rolle:klaeger"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-61",
+      "art": "inhaltlich",
+      "grund": "Bürgen",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-9-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 9 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "40",
         "zeile": 10,
@@ -49,15 +68,62 @@
       },
       "text_ocr": "Swe so oc begint to antwordende vnde wirt eme en dinch gheleghet mit ordelen, ne cumpt he nicht uore, he is in der clagbe gbewunnen.",
       "text_original": {
-        "text": "Swe so oc begint to antwordende vnde wirt eme en dinch gheleghet mit ordelen, ne cumpt he nicht uore, he is in der clagbe gbewunnen.",
-        "provenienz": "quelle"
+        "text": "Swe so oc begint to antwordende vnde wirt eme en dinch gheleghet mit ordelen, ne cumpt he nicht uore, he is in der claghe ghewunnen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "clagbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "claghe",
+          "beleg_druck": "Druckbild Lübben S. 40"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbewunnen.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghewunnen.",
+          "beleg_druck": "Druckbild Lübben S. 40"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Swe so oc",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 40",
+          "hinweis": "Fn. 2: In der Tafel ist durch Überspringen der Zahl XVI die Bezifferung falsch."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer begonnen hat zu antworten und dem durch Urteile ein Termin gesetzt wird, der ist, wenn er nicht erscheint, in der Klage überwunden.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-9-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer begonnen hat zu antworten und dem durch Urteile ein Termin gesetzt wird, der ist, wenn er nicht erscheint, in der Klage überwunden.",
+          "adressat": "rolle:beklagter",
+          "modalitaet": "wird",
+          "handlung": "in der Klage überwunden, wenn er nach Einlassung zum Termin ausbleibt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe so oc begint to antwordende vnde wirt eme en dinch gheleghet mit ordelen, ne cumpt he nicht uore, he is in der claghe ghewunnen.",
+          "beleg": "lr-ii-9 § 1",
+          "begriffe": [
+            "begriff:klage",
+            "begriff:ladung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-9-s2",
@@ -82,15 +148,78 @@
       },
       "text_ocr": "De richtere sal oc borghen bebben uan deme claghere vnde uppe den de clagbe gat, dat se to rechte uore comen; se Scholen oc eres rechtes uppet gberichte sen.",
       "text_original": {
-        "text": "De richtere sal oc borghen bebben uan deme claghere vnde uppe den de clagbe gat, dat se to rechte uore comen; se Scholen oc eres rechtes uppet gberichte sen.",
-        "provenienz": "quelle"
+        "text": "De richtere sal oc borghen hebben uan deme claghere vnde uppe den de claghe gat, dat se to rechte uore comen; se scholen oc eres rechtes uppet gherichte sen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bebben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hebben",
+          "beleg_druck": "Druckbild Lübben S. 40"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "clagbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "claghe",
+          "beleg_druck": "Druckbild Lübben S. 40"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Scholen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "scholen",
+          "beleg_druck": "Druckbild Lübben S. 40"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gberichte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gherichte",
+          "beleg_druck": "Druckbild Lübben S. 40"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "se",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 40",
+          "hinweis": "„se scholen“: „se“ kursiv, fehlt Hs. (Fn. 3)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Richter soll auch vom Kläger und vom Beklagten Bürgen dafür nehmen, dass sie zu Recht erscheinen; sie sollen auch ihr Recht vor dem Gericht wahrnehmen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-9-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Richter soll auch vom Kläger und vom Beklagten Bürgen dafür nehmen, dass sie zu Recht erscheinen; sie sollen auch ihr Recht vor dem Gericht wahrnehmen.",
+          "adressat": "rolle:richter",
+          "modalitaet": "muss",
+          "handlung": "von Kläger und Beklagtem Bürgen nehmen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De richtere sal oc borghen hebben uan deme claghere vnde uppe den de claghe gat, dat se to rechte uore comen; se scholen oc eres rechtes uppet gherichte sen.",
+          "beleg": "lr-ii-9 § 2",
+          "begriffe": [
+            "begriff:buergschaft",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-9-s3",
@@ -116,14 +245,45 @@
       "text_ocr": "Swenne de claghe mit ordelen gheuerstet wirt bet in enen andren dach vmme den ghevanghenen man, so sal men ene to borghe don, he ne si in der hanthaften dat gheuanghen.",
       "text_original": {
         "text": "Swenne de claghe mit ordelen gheuerstet wirt bet in enen andren dach vmme den ghevanghenen man, so sal men ene to borghe don, he ne si in der hanthaften dat gheuanghen.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hanthaften dat",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 40",
+          "hinweis": "„dat“ kursiv, fehlt Hs. (Fn. 3)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wird die Klage um einen Gefangenen durch Urteile auf einen anderen Tag vertagt, so soll man ihn gegen Bürgen freigeben, es sei denn, er ist auf handhafter Tat gefangen worden.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-9-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wird die Klage um einen Gefangenen durch Urteile auf einen anderen Tag vertagt, so soll man ihn gegen Bürgen freigeben, es sei denn, er ist auf handhafter Tat gefangen worden.",
+          "adressat": "rolle:beklagter",
+          "modalitaet": "wird",
+          "handlung": "als Gefangener bei Vertagung gegen Bürgen freigegeben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn er auf handhafter Tat gefangen ist",
+          "wortlaut": "Swenne de claghe mit ordelen gheuerstet wirt bet in enen andren dach vmme den ghevanghenen man, so sal men ene to borghe don, he ne si in der hanthaften dat gheuanghen.",
+          "beleg": "lr-ii-9 § 3",
+          "begriffe": [
+            "begriff:buergschaft",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

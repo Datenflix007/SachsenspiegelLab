@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-26",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 26,
   "zitierform": "Ldr. III 26",
@@ -17,21 +17,51 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:gerichtsstand",
+      "begriff:schoeffenstuhl",
+      "begriff:hantgemal",
+      "begriff:zweikampf",
+      "begriff:gerichtspflicht"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:koenig",
+      "rolle:schoeffenbarfreier",
+      "rolle:schoeffe",
+      "rolle:vater",
+      "rolle:sohn",
+      "rolle:schwertmage"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-29",
+      "art": "inhaltlich",
+      "grund": "Hantgemal",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-iii-33",
+      "art": "inhaltlich",
+      "grund": "Recht vor dem König",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-26-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 26 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "71",
         "zeile": 12,
@@ -49,22 +79,65 @@
       },
       "text_ocr": "De coningh is en mene richtere euer al.",
       "text_original": {
-        "text": "De coningh is en mene richtere euer al.",
-        "provenienz": "quelle"
+        "text": "De coningh is en mene richtere ouer al.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "euer",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ouer",
+          "beleg_druck": "Druckbild Lübben S. 71"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mene",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 71",
+          "hinweis": "Fn. 1: Taf. is ghemene"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der König ist überall gemeiner Richter.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-26-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der König ist überall gemeiner Richter.",
+          "adressat": "rolle:koenig",
+          "modalitaet": "ist",
+          "handlung": "überall gemeiner Richter",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De coningh is en mene richtere ouer al.",
+          "beleg": "lr-iii-26 § 1",
+          "begriffe": [
+            "begriff:gerichtsstand",
+            "begriff:reich"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-26-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. III 26 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXVIII"
+      },
       "luebben": {
         "seite": "71",
         "zeile": 13,
@@ -83,15 +156,128 @@
       },
       "text_ocr": "In ninen utwendinghen richte ne anfordet nin schepenbare man nemende to campe. In deme richte mot he auer autworden, dar sin hantchemal leghet binnen. Heuet he schepenen stol dar, he is oc dineplichtich. De schepene, de des stoles dar nicht ne heuet, de sal des hoghesten richteres dinch soken, war he wonhaftich is.",
       "text_original": {
-        "text": "In ninen utwendinghen richte ne anfordet nin schepenbare man nemende to campe. In deme richte mot he auer autworden, dar sin hantchemal leghet binnen. Heuet he schepenen stol dar, he is oc dineplichtich. De schepene, de des stoles dar nicht ne heuet, de sal des hoghesten richteres dinch soken, war he wonhaftich is.",
-        "provenienz": "quelle"
+        "text": "In ninen utwendinghen richte ne antwordet nin schepenbare man nemende to campe. In deme richte mot he auer antworden, dar sin hantchemal leghet binnen. Heuet he schepenen stol dar, he is oc dincplichtich. De schepene, de des stoles dar nicht ne heuet, de sal des hoghesten richteres dinch soken, war he wonhaftich is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "anfordet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "antwordet",
+          "beleg_druck": "Druckbild Lübben S. 71"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "autworden,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "antworden,",
+          "beleg_druck": "Druckbild Lübben S. 71"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dineplichtich.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dincplichtich.",
+          "beleg_druck": "Druckbild Lübben S. 71"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nin",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 71",
+          "hinweis": "„ne antwordet nin“: „t“ kursiv; Fn. 3: Hs. anwordet; Fn. 2: Taf. utwendighen; Fn. 4: Hs. sint; Fn. 5: Hs. scepenen; Taf. de schepenen des stoles. Ist, wie andere Hss. haben, zu lesen: de des schepenen stoles?"
+        }
+      ],
       "uebersetzung_frei": {
-        "text": "In keinem auswärtigen Gericht fordert ein schöffenbarer Mann jemanden zum Kampf. In dem Gericht aber, in dem sein Hantgemal liegt, muss er antworten. Hat er dort einen Schöffenstuhl, so ist er auch dingpflichtig. Der Schöffe, der dort keinen Stuhl hat, soll das Ding des höchsten Richters besuchen, wo er wohnt.",
-        "provenienz": "ki-entwurf"
+        "text": "In keinem auswärtigen Gericht braucht ein schöffenbarer Mann jemandem zum Kampf zu antworten. In dem Gericht aber, in dem sein Hantgemal liegt, muss er antworten. Hat er dort einen Schöffenstuhl, so ist er auch dingpflichtig. Der Schöffe, der dort keinen Stuhl hat, soll das Ding des höchsten Richters besuchen, wo er wohnt.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "„ne antwordet“ (OCR „anfordet“): frühere Übertragung „fordert … zum Kampf“ am Druck berichtigt."
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-26-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "In keinem auswärtigen Gericht braucht ein schöffenbarer Mann jemandem zum Kampf zu antworten.",
+          "adressat": "rolle:schoeffenbarfreier",
+          "modalitaet": "darf",
+          "handlung": "in auswärtigem Gericht die Antwort zum Kampf verweigern",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "In ninen utwendinghen richte ne antwordet nin schepenbare man nemende to campe.",
+          "beleg": "lr-iii-26 § 2",
+          "begriffe": [
+            "begriff:zweikampf",
+            "begriff:gerichtsstand"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-26-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "In dem Gericht aber, in dem sein Hantgemal liegt, muss er antworten.",
+          "adressat": "rolle:schoeffenbarfreier",
+          "modalitaet": "muss",
+          "handlung": "im Gericht seines Hantgemals zum Kampf antworten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "In deme richte mot he auer antworden, dar sin hantchemal leghet binnen.",
+          "beleg": "lr-iii-26 § 2",
+          "begriffe": [
+            "begriff:zweikampf",
+            "begriff:hantgemal",
+            "begriff:gerichtsstand"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-26-s2-r3",
+          "typ": "Rechtssatz",
+          "satz": "Hat er dort einen Schöffenstuhl, so ist er auch dingpflichtig.",
+          "adressat": "rolle:schoeffe",
+          "modalitaet": "ist",
+          "handlung": "mit Schöffenstuhl dingpflichtig",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Heuet he schepenen stol dar, he is oc dincplichtich.",
+          "beleg": "lr-iii-26 § 2",
+          "begriffe": [
+            "begriff:schoeffenstuhl",
+            "begriff:gerichtspflicht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-26-s2-r4",
+          "typ": "Rechtssatz",
+          "satz": "Der Schöffe, der dort keinen Stuhl hat, soll das Ding des höchsten Richters besuchen, wo er wohnt.",
+          "adressat": "rolle:schoeffe",
+          "modalitaet": "muss",
+          "handlung": "ohne Stuhl das Ding des höchsten Richters am Wohnort besuchen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De schepene, de des stoles dar nicht ne heuet, de sal des hoghesten richteres dinch soken, war he wonhaftich is.",
+          "beleg": "lr-iii-26 § 2",
+          "begriffe": [
+            "begriff:gerichtspflicht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-26-s3",
@@ -116,15 +302,45 @@
       },
       "text_ocr": "Desen stol erft de uader uppen eldesten sonen; ne heuet he des sones nicht, uppe sinen eldesten im de den nesten euenbordeghen swertmach.",
       "text_original": {
-        "text": "Desen stol erft de uader uppen eldesten sonen; ne heuet he des sones nicht, uppe sinen eldesten im de den nesten euenbordeghen swertmach.",
-        "provenienz": "quelle"
+        "text": "Desen stol erft de uader uppen eldesten sonen; ne heuet he des sones nicht, uppe sinen eldesten unde den nesten euenbordeghen swertmach.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "im de",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 71"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Diesen Stuhl vererbt der Vater auf den ältesten Sohn; hat er keinen Sohn, so auf seinen ältesten nächsten ebenbürtigen Schwertmagen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-26-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Diesen Stuhl vererbt der Vater auf den ältesten Sohn; hat er keinen Sohn, so auf seinen ältesten nächsten ebenbürtigen Schwertmagen.",
+          "adressat": "rolle:vater",
+          "modalitaet": "wird",
+          "handlung": "den Schöffenstuhl auf den ältesten Sohn vererben, sonst auf den ältesten nächsten ebenbürtigen Schwertmagen",
+          "objekt": null,
+          "objekt_rolle": "rolle:sohn",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Desen stol erft de uader uppen eldesten sonen; ne heuet he des sones nicht, uppe sinen eldesten unde den nesten euenbordeghen swertmach.",
+          "beleg": "lr-iii-26 § 3",
+          "begriffe": [
+            "begriff:schoeffenstuhl",
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

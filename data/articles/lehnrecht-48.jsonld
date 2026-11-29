@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-48",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 48,
   "zitierform": "Lnr. 48",
@@ -17,21 +17,41 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:auflassung",
+      "begriff:lehnsfolge",
+      "begriff:lehnsfrist",
+      "begriff:gewaehrschaft"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsherr",
+      "rolle:lehnsmann",
+      "rolle:oberherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-28",
+      "art": "inhaltlich",
+      "grund": "Auflassung",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-48-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 48 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "IX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: X"
+      },
       "luebben": {
         "seite": "121",
         "zeile": 33,
@@ -49,22 +69,139 @@
       },
       "text_ocr": "Of en herre sines mannes göd uplet sime herren ane des mannes witschap, of it dan enen anderen ghelent is, de man uolghe binnen siner iartale sime gode. Des mannes iartale beginnt, als eme sin herre cundeghet uor sinen mannen, dat he sin god ghelaten hebbe, cder gbene dat eme but, den it dar gbelent is, eder sie des godcs nnderwint, unde dat eme mit des berren boden bewist wird.",
       "text_original": {
-        "text": "Of en herre sines mannes göd uplet sime herren ane des mannes witschap, of it dan enen anderen ghelent is, de man uolghe binnen siner iartale sime gode. Des mannes iartale beginnt, als eme sin herre cundeghet uor sinen mannen, dat he sin god ghelaten hebbe, cder gbene dat eme but, den it dar gbelent is, eder sie des godcs nnderwint, unde dat eme mit des berren boden bewist wird.",
-        "provenienz": "quelle"
+        "text": "Of en herre sines mannes göd uplet sime herren ane des mannes witschap, of it dan enen anderen ghelent is, de man uolghe binnen siner iartale sime gode. Des mannes iartale beghint, als eme sin herre cundeghet uor sinen mannen, dat he sin god ghelaten hebbe, eder ghene dat eme but, den it dar ghelent is, eder sic des gödes underwint, unde dat eme mit des herren boden bewist wird.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beginnt,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "beghint,",
+          "beleg_druck": "Druckbild Lübben S. 121–122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "cder",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eder",
+          "beleg_druck": "Druckbild Lübben S. 121–122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbene",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghene",
+          "beleg_druck": "Druckbild Lübben S. 121–122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbelent",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghelent",
+          "beleg_druck": "Druckbild Lübben S. 121–122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 121–122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "godcs",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gödes",
+          "beleg_druck": "Druckbild Lübben S. 121–122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nnderwint,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "underwint,",
+          "beleg_druck": "Druckbild Lübben S. 121–122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herren",
+          "beleg_druck": "Druckbild Lübben S. 121–122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Lässt ein Herr das Gut seines Mannes ohne dessen Wissen seinem Herrn auf und ist es dann einem anderen verliehen, so folge der Mann binnen seiner Jahresfrist seinem Gut. Die Jahresfrist des Mannes beginnt, wenn ihm sein Herr vor seinen Mannen ankündigt, dass er das Gut aufgelassen habe, oder wenn ihm der, dem es verliehen ist, es abfordert oder sich des Gutes bemächtigt und ihm das mit Boten des Herrn nachgewiesen wird.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-48-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Lässt ein Herr das Gut seines Mannes ohne dessen Wissen seinem Herrn auf und ist es dann einem anderen verliehen, so folge der Mann binnen seiner Jahresfrist seinem Gut.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "nach Auflassung durch seinen Herrn binnen Jahresfrist dem Gut folgen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Of en herre sines mannes göd uplet sime herren ane des mannes witschap, of it dan enen anderen ghelent is, de man uolghe binnen siner iartale sime gode.",
+          "beleg": "lehnrecht-48 § 1",
+          "begriffe": [
+            "begriff:auflassung",
+            "begriff:lehnsfolge",
+            "begriff:lehnsfrist"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-48-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Die Jahresfrist des Mannes beginnt, wenn ihm sein Herr vor seinen Mannen ankündigt, dass er das Gut aufgelassen habe, oder wenn ihm der, dem es verliehen ist, es abfordert oder sich des Gutes bemächtigt und ihm das mit Boten des Herrn nachgewiesen wird.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "ist",
+          "handlung": "die Frist beginnt mit Ankündigung, Anbieten oder Bemächtigung",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Des mannes iartale beghint, als eme sin herre cundeghet uor sinen mannen, dat he sin god ghelaten hebbe, eder ghene dat eme but, den it dar ghelent is, eder sic des gödes underwint, unde dat eme mit des herren boden bewist wird.",
+          "beleg": "lehnrecht-48 § 1",
+          "begriffe": [
+            "begriff:lehnsfrist"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-48-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 48 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XII"
+      },
       "luebben": {
         "seite": "122",
         "zeile": 5,
@@ -83,15 +220,267 @@
       },
       "text_ocr": "De man ne sal sines berren godcs sinnen an enen oueren berren, bc ne bore er sines berren wort, of bet gbelaten hebbe eder sie dar an uersumet. Ne bekaut es de berre niebt, de man mane ene uor sinen mannen mit ordelen, dat be sin god norsta binnen reebten degbedingben, dat is binnen ses weken, unde des sin gbewere si. Weygberet des de berre mit unrechte, unde beuet es de man hieb, be uolgbe sime gode unde bliues ane sebaden, of it sin berre dar na bebalt.",
       "text_original": {
-        "text": "De man ne sal sines berren godcs sinnen an enen oueren berren, bc ne bore er sines berren wort, of bet gbelaten hebbe eder sie dar an uersumet. Ne bekaut es de berre niebt, de man mane ene uor sinen mannen mit ordelen, dat be sin god norsta binnen reebten degbedingben, dat is binnen ses weken, unde des sin gbewere si. Weygberet des de berre mit unrechte, unde beuet es de man hieb, be uolgbe sime gode unde bliues ane sebaden, of it sin berre dar na bebalt.",
-        "provenienz": "quelle"
+        "text": "De man ne sal sines herren gödes sinnen an enen oueren herren, he ne hore er sines herren wort, of het ghelaten hebbe eder sic dar an uersumet. Ne bekant es de herre nicht, de man mane ene uor sinen mannen mit ordelen, dat he sin god uorsta binnen rechten deghedinghen, dat is binnen ses weken, unde des sin ghewere si. Weygheret des de herre mit unrechte, unde heuet es de man tuch, he uolghe sime gode unde bliues ane schaden, of it sin herre dar na behalt.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berren godcs",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herren gödes",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berren,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herren,",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bore",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hore",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berren wort,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herren wort,",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "het",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbelaten",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghelaten",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bekaut",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bekant",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre niebt,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre nicht,",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be sin",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he sin",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "norsta",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uorsta",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "reebten",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "rechten",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "degbedingben,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deghedinghen,",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbewere",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghewere",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Weygberet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Weygheret",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre mit",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre mit",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beuet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "heuet",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hieb,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tuch,",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be uolgbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he uolghe",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sebaden,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schaden,",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre dar",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre dar",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bebalt.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "behalt.",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "De man ne sal",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 122",
+          "hinweis": "„ne“ und „sic“ kursiv, fehlen Hs. (Fn. 1)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Mann soll das Gut seines Herrn nicht beim oberen Herrn muten, bevor er nicht das Wort seines Herrn gehört hat, dass er es aufgelassen habe oder sich daran versäumt habe. Erkennt der Herr das nicht an, so mahne ihn der Mann vor seinen Mannen mit Urteilen, dass er sein Gut binnen rechter Frist vertrete – das ist binnen sechs Wochen – und dafür Gewähr leiste. Weigert sich der Herr zu Unrecht und hat der Mann dafür Zeugnis, so folge er seinem Gut und bleibe ohne Schaden, auch wenn sein Herr es danach behält.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-48-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Mann soll das Gut seines Herrn nicht beim oberen Herrn muten, bevor er nicht das Wort seines Herrn gehört hat, dass er es aufgelassen habe oder sich daran versäumt habe.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf_nicht",
+          "handlung": "beim oberen Herrn muten, bevor sein Herr die Auflassung oder Versäumnis erklärt",
+          "objekt": null,
+          "objekt_rolle": "rolle:oberherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De man ne sal sines herren gödes sinnen an enen oueren herren, he ne hore er sines herren wort, of het ghelaten hebbe eder sic dar an uersumet.",
+          "beleg": "lehnrecht-48 § 2",
+          "begriffe": [
+            "begriff:mutung",
+            "begriff:lehnsfolge"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-48-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Erkennt der Herr das nicht an, so mahne ihn der Mann vor seinen Mannen mit Urteilen, dass er sein Gut binnen rechter Frist vertrete – das ist binnen sechs Wochen – und dafür Gewähr leiste.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "auf Mahnung das Gut binnen sechs Wochen vertreten und Gewähr leisten",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ne bekant es de herre nicht, de man mane ene uor sinen mannen mit ordelen, dat he sin god uorsta binnen rechten deghedinghen, dat is binnen ses weken, unde des sin ghewere si.",
+          "beleg": "lehnrecht-48 § 2",
+          "begriffe": [
+            "begriff:gewaehrschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-48-s2-r3",
+          "typ": "Rechtssatz",
+          "satz": "Weigert sich der Herr zu Unrecht und hat der Mann dafür Zeugnis, so folge er seinem Gut und bleibe ohne Schaden, auch wenn sein Herr es danach behält.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "bei unrechter Weigerung mit Zeugnis dem Gut folgen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Weygheret des de herre mit unrechte, unde heuet es de man tuch, he uolghe sime gode unde bliues ane schaden, of it sin herre dar na behalt.",
+          "beleg": "lehnrecht-48 § 2",
+          "begriffe": [
+            "begriff:lehnsfolge",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

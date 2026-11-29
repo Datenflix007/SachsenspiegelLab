@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-64",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 64,
   "zitierform": "Ldr. II 64",
@@ -17,21 +17,50 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:geruefte",
+      "begriff:klage",
+      "begriff:handhafte-tat",
+      "begriff:notzucht",
+      "begriff:raub",
+      "begriff:diebstahl"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:frau",
+      "rolle:maget",
+      "rolle:klaeger",
+      "rolle:richter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-62",
+      "art": "inhaltlich",
+      "grund": "Gerüfte",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-ii-35",
+      "art": "inhaltlich",
+      "grund": "Handhafte Tat",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-64-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 64 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "61",
         "zeile": 29,
@@ -49,22 +78,66 @@
       },
       "text_ocr": "Wif eder maget, de not uor richte clagbet, solen clagben mit gheruchte dor de hanthaften dat unde dor de not, de se dar bewisen solen.",
       "text_original": {
-        "text": "Wif eder maget, de not uor richte clagbet, solen clagben mit gheruchte dor de hanthaften dat unde dor de not, de se dar bewisen solen.",
-        "provenienz": "quelle"
+        "text": "Wif eder maget, de not uor richte claghet, solen claghen mit gheruchte dor de hanthaften dat unde dor de not, de se dar bewisen solen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "clagbet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "claghet,",
+          "beleg_druck": "Druckbild Lübben S. 61"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "clagben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "claghen",
+          "beleg_druck": "Druckbild Lübben S. 61"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Frauen oder Jungfrauen, die Notzucht vor Gericht klagen, sollen mit dem Gerüfte klagen wegen der handhaften Tat und wegen der Not, die sie dort nachweisen sollen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-64-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Frauen oder Jungfrauen, die Notzucht vor Gericht klagen, sollen mit dem Gerüfte klagen wegen der handhaften Tat und wegen der Not, die sie dort nachweisen sollen.",
+          "adressat": "rolle:frau",
+          "modalitaet": "muss",
+          "handlung": "Notzucht mit dem Gerüfte klagen und die Not nachweisen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wif eder maget, de not uor richte claghet, solen claghen mit gheruchte dor de hanthaften dat unde dor de not, de se dar bewisen solen.",
+          "beleg": "lr-ii-64 § 1",
+          "begriffe": [
+            "begriff:notzucht",
+            "begriff:geruefte",
+            "begriff:klage",
+            "begriff:handhafte-tat"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-64-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. II 64 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "61",
         "zeile": 32,
@@ -82,15 +155,55 @@
       },
       "text_ocr": "De oc mit duue eder mit roue vanghenen uor richte * bringhet, de solen claghen mit gheruchte dor de hanthaften dat, de se mit den luden uore bringhet.",
       "text_original": {
-        "text": "De oc mit duue eder mit roue vanghenen uor richte * bringhet, de solen claghen mit gheruchte dor de hanthaften dat, de se mit den luden uore bringhet.",
-        "provenienz": "quelle"
+        "text": "De oc mit düue eder mit roue vanghenen uor richte bringhet, de solen claghen mit gheruchte dor de hanthaften dat, de se mit den luden uore bringhet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "duue",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "düue",
+          "beleg_druck": "Druckbild Lübben S. 61"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "* bringhet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bringhet,",
+          "beleg_druck": "Druckbild Lübben S. 61"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer einen Gefangenen mit Diebes- oder Raubgut vor Gericht bringt, soll mit dem Gerüfte klagen wegen der handhaften Tat, die er mit den Leuten vorbringt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-64-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer einen Gefangenen mit Diebes- oder Raubgut vor Gericht bringt, soll mit dem Gerüfte klagen wegen der handhaften Tat, die er mit den Leuten vorbringt.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "muss",
+          "handlung": "beim Vorführen mit Diebes- oder Raubgut Gefangener mit dem Gerüfte klagen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De oc mit düue eder mit roue vanghenen uor richte bringhet, de solen claghen mit gheruchte dor de hanthaften dat, de se mit den luden uore bringhet.",
+          "beleg": "lr-ii-64 § 2",
+          "begriffe": [
+            "begriff:geruefte",
+            "begriff:handhafte-tat",
+            "begriff:diebstahl",
+            "begriff:raub"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-64-s3",
@@ -115,15 +228,54 @@
       },
       "text_ocr": "De oc doden uor richte bringhet unde claghet dat ungherichte, dat an en ghedan is, de solen claghen mit gberuchte dor de hanthafteo dat, de dar schinbare is.",
       "text_original": {
-        "text": "De oc doden uor richte bringhet unde claghet dat ungherichte, dat an en ghedan is, de solen claghen mit gberuchte dor de hanthafteo dat, de dar schinbare is.",
-        "provenienz": "quelle"
+        "text": "De oc doden uor richte bringhet unde claghet dat ungherichte, dat an en ghedan is, de solen claghen mit gheruchte dor de hanthaften dat, de dar schinbare is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gberuchte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheruchte",
+          "beleg_druck": "Druckbild Lübben S. 61–62"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hanthafteo",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hanthaften",
+          "beleg_druck": "Druckbild Lübben S. 61–62"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer einen Toten vor Gericht bringt und das Verbrechen klagt, das an ihm begangen ist, soll mit dem Gerüfte klagen wegen der handhaften Tat, die dort sichtbar ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-64-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer einen Toten vor Gericht bringt und das Verbrechen klagt, das an ihm begangen ist, soll mit dem Gerüfte klagen wegen der handhaften Tat, die dort sichtbar ist.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "muss",
+          "handlung": "beim Vorbringen eines Toten mit dem Gerüfte klagen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De oc doden uor richte bringhet unde claghet dat ungherichte, dat an en ghedan is, de solen claghen mit gheruchte dor de hanthaften dat, de dar schinbare is.",
+          "beleg": "lr-ii-64 § 3",
+          "begriffe": [
+            "begriff:geruefte",
+            "begriff:handhafte-tat",
+            "begriff:totschlag"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-64-s4",
@@ -149,15 +301,94 @@
       },
       "text_ocr": "De oe berouet is unde wet, wor sin rof gheuord is, wil ho, dat de lichtere uolghe dar, lie mot ene mit gberuchte dar laden unde claghen mit gberuchte dor de hanthafteo dat, de he dar bewisen wil.",
       "text_original": {
-        "text": "De oe berouet is unde wet, wor sin rof gheuord is, wil ho, dat de lichtere uolghe dar, lie mot ene mit gberuchte dar laden unde claghen mit gberuchte dor de hanthafteo dat, de he dar bewisen wil.",
-        "provenienz": "quelle"
+        "text": "De oc berouet is unde wet, wor sin rof gheuord is, wil he, dat de richtere uolghe dar, he mot ene mit gheruchte dar laden unde claghen mit gheruchte dor de hanthaften dat, de he dar bewisen wil.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "oe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "oc",
+          "beleg_druck": "Druckbild Lübben S. 62"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ho,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he,",
+          "beleg_druck": "Druckbild Lübben S. 62"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lichtere",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "richtere",
+          "beleg_druck": "Druckbild Lübben S. 62"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he",
+          "beleg_druck": "Druckbild Lübben S. 62"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gberuchte dar",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheruchte dar",
+          "beleg_druck": "Druckbild Lübben S. 62"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gberuchte dor",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheruchte dor",
+          "beleg_druck": "Druckbild Lübben S. 62"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hanthafteo",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hanthaften",
+          "beleg_druck": "Druckbild Lübben S. 62"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer beraubt ist und weiß, wohin sein Raub gebracht ist, und will, dass der Richter dorthin folgt, der muss ihn mit dem Gerüfte dorthin rufen und mit dem Gerüfte klagen wegen der handhaften Tat, die er dort nachweisen will.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-64-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer beraubt ist und weiß, wohin sein Raub gebracht ist, und will, dass der Richter dorthin folgt, der muss ihn mit dem Gerüfte dorthin rufen und mit dem Gerüfte klagen wegen der handhaften Tat, die er dort nachweisen will.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "muss",
+          "handlung": "als Beraubter den Richter mit dem Gerüfte zur Folge laden",
+          "objekt": null,
+          "objekt_rolle": "rolle:richter",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De oc berouet is unde wet, wor sin rof gheuord is, wil he, dat de richtere uolghe dar, he mot ene mit gheruchte dar laden unde claghen mit gheruchte dor de hanthaften dat, de he dar bewisen wil.",
+          "beleg": "lr-ii-64 § 4",
+          "begriffe": [
+            "begriff:geruefte",
+            "begriff:handhafte-tat",
+            "begriff:raub"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-64-s5",
@@ -182,15 +413,45 @@
       },
       "text_ocr": "Swar nin lianthafte dat nis, dar mot men ane ruchte claghen, ofte men es ane schaden bliuen wil.",
       "text_original": {
-        "text": "Swar nin lianthafte dat nis, dar mot men ane ruchte claghen, ofte men es ane schaden bliuen wil.",
-        "provenienz": "quelle"
+        "text": "Swar nin hanthafte dat nis, dar mot men ane ruchte claghen, ofte men es ane schaden bliuen wil.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lianthafte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hanthafte",
+          "beleg_druck": "Druckbild Lübben S. 62"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wo keine handhafte Tat vorliegt, muss man ohne Gerüfte klagen, wenn man ohne Schaden bleiben will.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-64-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wo keine handhafte Tat vorliegt, muss man ohne Gerüfte klagen, wenn man ohne Schaden bleiben will.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "muss",
+          "handlung": "ohne handhafte Tat ohne Gerüfte klagen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swar nin hanthafte dat nis, dar mot men ane ruchte claghen, ofte men es ane schaden bliuen wil.",
+          "beleg": "lr-ii-64 § 5",
+          "begriffe": [
+            "begriff:geruefte",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

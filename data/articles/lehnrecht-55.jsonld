@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-55",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 55,
   "zitierform": "Lnr. 55",
@@ -17,21 +17,47 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:satzung",
+      "begriff:mannlehen",
+      "begriff:auflassung",
+      "begriff:unschuldseid",
+      "begriff:zeugenbeweis",
+      "begriff:gewette",
+      "begriff:burglehen",
+      "begriff:gedinge"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsherr",
+      "rolle:lehnsmann",
+      "rolle:sohn",
+      "rolle:erbe",
+      "rolle:richter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-60",
+      "art": "inhaltlich",
+      "grund": "Verpfändung von Fahrnis",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-55-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 55 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXVII"
+      },
       "luebben": {
         "seite": "124",
         "zeile": 1,
@@ -50,16 +76,138 @@
       },
       "text_ocr": "Wirt enen manne god ghelent nppe sine krttwe, dat het uplate, wanne it sin herre lose to bescedener tid, dat göd mach de herre losen, of he wil, unde mach it laten. Sterft oc de man ane lencruen, dat g5d wirt deine herren ledich, unde de herre nis nicht plichtich to gheuende ghenea eruen de losinghe des gödes. Derne dit göd aldus ghelent wirt uppe sine truwe, wil he sine truwe ]) breken unde besaken, dat lies icht laten sole, dar mot he wol sine umschult uore don, men nc moghes cne uortughen, dat he binnen lenreebte ghelouct hebbe.",
       "text_original": {
-        "text": "Wirt enen manne god ghelent nppe sine krttwe, dat het uplate, wanne it sin herre lose to bescedener tid, dat göd mach de herre losen, of he wil, unde mach it laten. Sterft oc de man ane lencruen, dat g5d wirt deine herren ledich, unde de herre nis nicht plichtich to gheuende ghenea eruen de losinghe des gödes. Derne dit göd aldus ghelent wirt uppe sine truwe, wil he sine truwe ]) breken unde besaken, dat lies icht laten sole, dar mot he wol sine umschult uore don, men nc moghes cne uortughen, dat he binnen lenreebte ghelouct hebbe.",
-        "provenienz": "quelle"
+        "text": "Wirt enen manne god ghelent uppe sine truwe, dat het uplate, wanne it sin herre lose to bescedener tid, dat göd mach de herre losen, of he wil, unde mach it laten. Sterft oc de man ane leneruen, dat göd wirt deme herren ledich, unde de herre nis nicht plichtich to gheuende ghenes eruen de losinghe des gödes. Deme dit göd aldus ghelent wirt uppe sine truwe, wil he sine truwe breken unde besaken, dat hes icht laten sole, dar mot he wol sine unschult uore don, men ne moghes ene uortughen, dat he binnen lenrechte ghelouet hebbe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "dat g5d wirt",
-          "lesung": "dat göd wirt",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
+          "ocr": "nppe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uppe",
+          "beleg_druck": "Druckbild Lübben S. 124"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "krttwe,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "truwe,",
+          "beleg_druck": "Druckbild Lübben S. 124"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lencruen,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "leneruen,",
+          "beleg_druck": "Druckbild Lübben S. 124"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "g5d",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göd",
+          "beleg_druck": "Druckbild Lübben S. 124"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deme",
+          "beleg_druck": "Druckbild Lübben S. 124"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghenea",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghenes",
+          "beleg_druck": "Druckbild Lübben S. 124"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Derne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Deme",
+          "beleg_druck": "Druckbild Lübben S. 124"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "]) breken",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "breken",
+          "beleg_druck": "Druckbild Lübben S. 124"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lies",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hes",
+          "beleg_druck": "Druckbild Lübben S. 124"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "umschult",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unschult",
+          "beleg_druck": "Druckbild Lübben S. 124"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nc moghes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ne moghes",
+          "beleg_druck": "Druckbild Lübben S. 124"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "cne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ene",
+          "beleg_druck": "Druckbild Lübben S. 124"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lenreebte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lenrechte",
+          "beleg_druck": "Druckbild Lübben S. 124"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghelouct",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghelouet",
+          "beleg_druck": "Druckbild Lübben S. 124"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wil he sine truwe",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 124",
+          "hinweis": "kursiv, fehlt Hs. (Fn. 1)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
           "provenienz": "ki-entwurf"
         }
       ],
@@ -67,14 +215,57 @@
         "text": "Wird einem Mann Gut auf seine Treue hin verliehen, dass er es auflasse, wenn sein Herr es zu bestimmter Zeit einlöse, so kann der Herr dieses Gut einlösen, wenn er will, und es auch lassen. Stirbt der Mann ohne Lehnserben, so wird das Gut dem Herrn frei, und der Herr ist nicht verpflichtet, jenes Erben den Lösungspreis zu geben. Will der, dem das Gut so auf Treue verliehen wird, seine Treue brechen und leugnen, dass er es auflassen solle, so kann er dafür wohl seinen Unschuldseid leisten, es sei denn, man kann ihm bezeugen, dass er es im Lehngericht gelobt hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-55-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wird einem Mann Gut auf seine Treue hin verliehen, dass er es auflasse, wenn sein Herr es zu bestimmter Zeit einlöse, so kann der Herr dieses Gut einlösen, wenn er will, und es auch lassen. Stirbt der Mann ohne Lehnserben, so wird das Gut dem Herrn frei, und der Herr ist nicht verpflichtet, jenes Erben den Lösungspreis zu geben.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf",
+          "handlung": "auf Treue verliehenes Gut einlösen; stirbt der Mann erblos, wird es ohne Lösung ledig",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wirt enen manne god ghelent uppe sine truwe, dat het uplate, wanne it sin herre lose to bescedener tid, dat göd mach de herre losen, of he wil, unde mach it laten. Sterft oc de man ane leneruen, dat göd wirt deme herren ledich, unde de herre nis nicht plichtich to gheuende ghenes eruen de losinghe des gödes.",
+          "beleg": "lehnrecht-55 § 1",
+          "begriffe": [
+            "begriff:satzung",
+            "begriff:auflassung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-55-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Will der, dem das Gut so auf Treue verliehen wird, seine Treue brechen und leugnen, dass er es auflassen solle, so kann er dafür wohl seinen Unschuldseid leisten, es sei denn, man kann ihm bezeugen, dass er es im Lehngericht gelobt hat.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "das Auflassungsgelöbnis mit Unschuldseid leugnen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn es im Lehngericht bezeugt ist",
+          "wortlaut": "Deme dit göd aldus ghelent wirt uppe sine truwe, wil he sine truwe breken unde besaken, dat hes icht laten sole, dar mot he wol sine unschult uore don, men ne moghes ene uortughen, dat he binnen lenrechte ghelouet hebbe.",
+          "beleg": "lehnrecht-55 § 1",
+          "begriffe": [
+            "begriff:satzung",
+            "begriff:unschuldseid"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-55-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 55 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "124",
         "zeile": 10,
@@ -92,22 +283,93 @@
       },
       "text_ocr": "Al schuldeghinghe, de an ghewedde gad unde binnen lenrechte ghesched, mach de herre de ghetughen tippen man mit twen sinen mannen, de behalt de herre« Dar auer de man sin len bi uerlesen mach, dat mot de herre sulf seuede tughen siner manne.",
       "text_original": {
-        "text": "Al schuldeghinghe, de an ghewedde gad unde binnen lenrechte ghesched, mach de herre de ghetughen tippen man mit twen sinen mannen, de behalt de herre« Dar auer de man sin len bi uerlesen mach, dat mot de herre sulf seuede tughen siner manne.",
-        "provenienz": "quelle"
+        "text": "Al schuldeghinghe, de an ghewedde gad unde binnen lenrechte ghesched, mach de herre de ghetughen uppen man mit twen sinen mannen, de behalt de herre. Dar auer de man sin len bi uerlesen mach, dat mot de herre sulf seuede tughen siner manne.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tippen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uppen",
+          "beleg_druck": "Druckbild Lübben S. 124"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "herre«",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre.",
+          "beleg_druck": "Druckbild Lübben S. 124"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "siner manne",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 124",
+          "hinweis": "Fn. 2: § 3 fehlt, wie in vielen anderen Hss."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Jede Beschuldigung, die auf ein Gewette geht und im Lehngericht geschieht, kann der Herr gegen den Mann mit zwei seiner Mannen bezeugen; dann behält sie der Herr. Wo aber der Mann sein Lehen dadurch verlieren kann, muss der Herr selbsiebent mit seinen Mannen zeugen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-55-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Jede Beschuldigung, die auf ein Gewette geht und im Lehngericht geschieht, kann der Herr gegen den Mann mit zwei seiner Mannen bezeugen; dann behält sie der Herr.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf",
+          "handlung": "auf Gewette gehende Beschuldigung mit zwei Mannen bezeugen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Al schuldeghinghe, de an ghewedde gad unde binnen lenrechte ghesched, mach de herre de ghetughen uppen man mit twen sinen mannen, de behalt de herre.",
+          "beleg": "lehnrecht-55 § 2",
+          "begriffe": [
+            "begriff:zeugenbeweis",
+            "begriff:gewette",
+            "begriff:lehnsgericht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-55-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wo aber der Mann sein Lehen dadurch verlieren kann, muss der Herr selbsiebent mit seinen Mannen zeugen.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "selbsiebt zeugen, wenn es um den Verlust des Lehens geht",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Dar auer de man sin len bi uerlesen mach, dat mot de herre sulf seuede tughen siner manne.",
+          "beleg": "lehnrecht-55 § 2",
+          "begriffe": [
+            "begriff:zeugenbeweis",
+            "begriff:lehnsgericht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-55-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Lnr. 55 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "I",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "124",
         "zeile": 14,
@@ -125,22 +387,98 @@
       },
       "text_ocr": "Göd, dat den manne gbelent wird uppe sine truwe, dar macb he lenrecht mede don sime manne unde erft it uppe sinen sone unde de ne dornen it nicht uplaten deme herren umme losinghe, se ne hebben it suluen ghelouet,",
       "text_original": {
-        "text": "Göd, dat den manne gbelent wird uppe sine truwe, dar macb he lenrecht mede don sime manne unde erft it uppe sinen sone unde de ne dornen it nicht uplaten deme herren umme losinghe, se ne hebben it suluen ghelouet,",
-        "provenienz": "quelle"
+        "text": "Göd, dat den manne ghelent wird uppe sine truwe, dar mach he lenrecht mede don sime manne unde erft it uppe sinen sone unde de ne doruen it nicht uplaten deme herren umme losinghe, se ne hebben it suluen ghelouet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbelent",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghelent",
+          "beleg_druck": "Druckbild Lübben S. 124"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "macb",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mach",
+          "beleg_druck": "Druckbild Lübben S. 124"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dornen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "doruen",
+          "beleg_druck": "Druckbild Lübben S. 124"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghelouet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghelouet.",
+          "beleg_druck": "Druckbild Lübben S. 124"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "unde de ne",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 124",
+          "hinweis": "„de“ kursiv, fehlt Hs. (Fn. 1)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Mit Gut, das dem Mann auf seine Treue verliehen wird, kann er seinen Mann belehnen und es auf seinen Sohn vererben; diese brauchen es dem Herrn zur Einlösung nicht aufzulassen, es sei denn, sie haben es selbst gelobt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-55-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Mit Gut, das dem Mann auf seine Treue verliehen wird, kann er seinen Mann belehnen und es auf seinen Sohn vererben; diese brauchen es dem Herrn zur Einlösung nicht aufzulassen, es sei denn, sie haben es selbst gelobt.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "auf Treue verliehenes Gut verleihen und vererben; die Nachfolger müssen es nicht auflassen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn sie es selbst gelobt haben",
+          "wortlaut": "Göd, dat den manne ghelent wird uppe sine truwe, dar mach he lenrecht mede don sime manne unde erft it uppe sinen sone unde de ne doruen it nicht uplaten deme herren umme losinghe, se ne hebben it suluen ghelouet.",
+          "beleg": "lehnrecht-55 § 4",
+          "begriffe": [
+            "begriff:satzung",
+            "begriff:belehnung",
+            "begriff:lehnserbrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-55-s5",
       "typ": "Paragraph",
       "nr": 5,
       "zitierform": "Lnr. 55 § 5",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "II",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "124",
         "zeile": 18,
@@ -158,22 +496,56 @@
       },
       "text_ocr": "De man nis nicht plichtich sines berren louede to lestene, noch dat kint sines uader, umme sin god to latende.",
       "text_original": {
-        "text": "De man nis nicht plichtich sines berren louede to lestene, noch dat kint sines uader, umme sin god to latende.",
-        "provenienz": "quelle"
+        "text": "De man nis nicht plichtich sines herren louede to lestene, noch dat kint sines uader, umme sin god to latende.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herren",
+          "beleg_druck": "Druckbild Lübben S. 124"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Mann ist nicht verpflichtet, das Gelöbnis seines Herrn zu erfüllen, und das Kind nicht das seines Vaters, ihr Gut aufzulassen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-55-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Mann ist nicht verpflichtet, das Gelöbnis seines Herrn zu erfüllen, und das Kind nicht das seines Vaters, ihr Gut aufzulassen.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf_nicht",
+          "handlung": "durch das Gelöbnis seines Herrn, das Kind durch das des Vaters zur Auflassung verpflichtet werden",
+          "objekt": null,
+          "objekt_rolle": "rolle:kind",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De man nis nicht plichtich sines herren louede to lestene, noch dat kint sines uader, umme sin god to latende.",
+          "beleg": "lehnrecht-55 § 5",
+          "begriffe": [
+            "begriff:auflassung",
+            "begriff:buergschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-55-s6",
       "typ": "Paragraph",
       "nr": 6,
       "zitierform": "Lnr. 55 § 6",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "III",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "124",
         "zeile": 20,
@@ -191,22 +563,73 @@
       },
       "text_ocr": "Göd mach de herre setten ane manscap enen manne. Dat stat up des herren truwe, of het dem manne stede late; wil het auer eme breken mit siner unschult, dat mot he wol don, de man de nc moghe ene uortughen, dat het eme uor gerichte satte.",
       "text_original": {
-        "text": "Göd mach de herre setten ane manscap enen manne. Dat stat up des herren truwe, of het dem manne stede late; wil het auer eme breken mit siner unschult, dat mot he wol don, de man de nc moghe ene uortughen, dat het eme uor gerichte satte.",
-        "provenienz": "quelle"
+        "text": "Göd mach de herre setten ane manscap enen manne. Dat stat up des herren truwe, of het dem manne stede late; wil het auer eme breken mit siner unschult, dat mot he wol don, de man de ne moghe ene uortughen, dat het eme uor gerichte satte.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ne",
+          "beleg_druck": "Druckbild Lübben S. 124"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "enen manne",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 124",
+          "hinweis": "„enen manne“ kursiv, fehlt Hs. (Fn. 1); Fn. 3: Hs. gheritte"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Gut kann der Herr einem Mann ohne Mannschaft verpfänden. Das steht auf der Treue des Herrn, ob er es dem Mann beständig lässt; will er es aber mit seinem Unschuldseid brechen, so kann er das wohl, es sei denn, der Mann kann ihm bezeugen, dass er es ihm vor Gericht verpfändet hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-55-s6-r1",
+          "typ": "Rechtssatz",
+          "satz": "Gut kann der Herr einem Mann ohne Mannschaft verpfänden. Das steht auf der Treue des Herrn, ob er es dem Mann beständig lässt; will er es aber mit seinem Unschuldseid brechen, so kann er das wohl, es sei denn, der Mann kann ihm bezeugen, dass er es ihm vor Gericht verpfändet hat.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf",
+          "handlung": "Gut ohne Mannschaft versetzen und es mit Unschuldseid brechen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": "wenn die Satzung vor Gericht bezeugt ist",
+          "wortlaut": "Göd mach de herre setten ane manscap enen manne. Dat stat up des herren truwe, of het dem manne stede late; wil het auer eme breken mit siner unschult, dat mot he wol don, de man de ne moghe ene uortughen, dat het eme uor gerichte satte.",
+          "beleg": "lehnrecht-55 § 6",
+          "begriffe": [
+            "begriff:satzung",
+            "begriff:unschuldseid"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-55-s7",
       "typ": "Paragraph",
       "nr": 7,
       "zitierform": "Lnr. 55 § 7",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "IIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: V"
+      },
       "luebben": {
         "seite": "124",
         "zeile": 24,
@@ -225,22 +648,117 @@
       },
       "text_ocr": "Swat auer de herre manlike lent, dat stat uppe des mannes truwe, wer het late eder do na sime louede, de herre nc moghe cne uortugben, dat het binnen lenrechte louede. Deme aldus göd ghelent wird, he nis plichtich dat god up to latende umme losinghe deme sone des herren noch mmanne, in den dat gheboret na sines herren dode, he ne hebbet eme louet to latene.",
       "text_original": {
-        "text": "Swat auer de herre manlike lent, dat stat uppe des mannes truwe, wer het late eder do na sime louede, de herre nc moghe cne uortugben, dat het binnen lenrechte louede. Deme aldus göd ghelent wird, he nis plichtich dat god up to latende umme losinghe deme sone des herren noch mmanne, in den dat gheboret na sines herren dode, he ne hebbet eme louet to latene.",
-        "provenienz": "quelle"
+        "text": "Swat auer de herre manlike lent, dat stat uppe des mannes truwe, wer het late eder do na sime louede, de herre ne moghe ene uortughen, dat het binnen lenrechte louede. Deme aldus göd ghelent wird, he nis plichtich dat god up to latende umme losinghe deme sone des herren noch nimanne, in den dat gheboret na sines herren dode, he ne hebbet eme louet to latene.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ne",
+          "beleg_druck": "Druckbild Lübben S. 124"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "cne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ene",
+          "beleg_druck": "Druckbild Lübben S. 124"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uortugben,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uortughen,",
+          "beleg_druck": "Druckbild Lübben S. 124"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mmanne,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nimanne,",
+          "beleg_druck": "Druckbild Lübben S. 124"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dat god up",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 124",
+          "hinweis": "„dat god“ kursiv, fehlt Hs. (Fn. 1); Fn. 4: Taf. mallike; Fn. 5: Hs. des herren deme sone; Fn. 6: Hs. noch manne"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Was aber der Herr als Mannlehen verleiht, das steht auf der Treue des Mannes, ob er es auflässt oder seinem Gelöbnis gemäß handelt, es sei denn, der Herr kann ihm bezeugen, dass er es im Lehngericht gelobt hat. Wem Gut so verliehen wird, der ist nicht verpflichtet, es zur Einlösung dem Sohn des Herrn oder jemandem aufzulassen, an den es nach dem Tod seines Herrn gehört, es sei denn, er hat ihm gelobt, es aufzulassen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-55-s7-r1",
+          "typ": "Rechtssatz",
+          "satz": "Was aber der Herr als Mannlehen verleiht, das steht auf der Treue des Mannes, ob er es auflässt oder seinem Gelöbnis gemäß handelt, es sei denn, der Herr kann ihm bezeugen, dass er es im Lehngericht gelobt hat.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "Mannlehen behalten, wenn der Herr das Gelöbnis der Auflassung nicht bezeugt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swat auer de herre manlike lent, dat stat uppe des mannes truwe, wer het late eder do na sime louede, de herre ne moghe ene uortughen, dat het binnen lenrechte louede.",
+          "beleg": "lehnrecht-55 § 7",
+          "begriffe": [
+            "begriff:mannlehen",
+            "begriff:auflassung",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-55-s7-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wem Gut so verliehen wird, der ist nicht verpflichtet, es zur Einlösung dem Sohn des Herrn oder jemandem aufzulassen, an den es nach dem Tod seines Herrn gehört, es sei denn, er hat ihm gelobt, es aufzulassen.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf_nicht",
+          "handlung": "zur Auflassung an den Sohn des Herrn verpflichtet werden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn er es diesem gelobt hat",
+          "wortlaut": "Deme aldus göd ghelent wird, he nis plichtich dat god up to latende umme losinghe deme sone des herren noch nimanne, in den dat gheboret na sines herren dode, he ne hebbet eme louet to latene.",
+          "beleg": "lehnrecht-55 § 7",
+          "begriffe": [
+            "begriff:mannlehen",
+            "begriff:auflassung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-55-s8",
       "typ": "Paragraph",
       "nr": 8,
       "zitierform": "Lnr. 55 § 8",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "124",
         "zeile": 30,
@@ -256,22 +774,108 @@
       },
       "text_ocr": "Swe so seghet göd to sattinghe lent, de seghet unrechte, wante sattinghe ne mach neman lenen. Sal men göd setten, so dat it hclpcne si, dat mot sehen uor des laudes richtere, so dat men des de dingheplichtcn to tughe hebbe; sal auer leninghe sehen, de sal sehen uor des herren mannen, an den men des ghetuch hebbe. Ghelent sattun ghe dat nis weder len noch sattunghe.",
       "text_original": {
-        "text": "Swe so seghet göd to sattinghe lent, de seghet unrechte, wante sattinghe ne mach neman lenen. Sal men göd setten, so dat it hclpcne si, dat mot sehen uor des laudes richtere, so dat men des de dingheplichtcn to tughe hebbe; sal auer leninghe sehen, de sal sehen uor des herren mannen, an den men des ghetuch hebbe. Ghelent sattun ghe dat nis weder len noch sattunghe.",
-        "provenienz": "quelle"
+        "text": "Swe so seghet göd to sattinghe lent, de seghet unrechte, wante sattinghe ne mach neman lenen. Sal men göd setten, so dat it helpene si, dat mot sehen uor des landes richtere, so dat men des de dingheplichten to tughe hebbe; sal auer leninghe sehen, de sal sehen uor des herren mannen, an den men des ghetuch hebbe. Ghelent sattunghe dat nis weder len noch sattunghe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hclpcne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "helpene",
+          "beleg_druck": "Druckbild Lübben S. 124"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "laudes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "landes",
+          "beleg_druck": "Druckbild Lübben S. 124"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dingheplichtcn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dingheplichten",
+          "beleg_druck": "Druckbild Lübben S. 124"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sattun ghe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sattunghe",
+          "beleg_druck": "Druckbild Lübben S. 124"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer sagt, er verleihe Gut als Pfandsatzung, der spricht unrecht, denn eine Satzung kann niemand verleihen. Soll man Gut verpfänden, so dass es wirksam ist, muss das vor dem Landrichter geschehen, so dass man die Dingpflichtigen zu Zeugen hat; soll aber eine Belehnung geschehen, so soll sie vor den Mannen des Herrn geschehen, an denen man dafür Zeugnis hat. Eine verliehene Satzung ist weder Lehen noch Satzung.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-55-s8-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer sagt, er verleihe Gut als Pfandsatzung, der spricht unrecht, denn eine Satzung kann niemand verleihen.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "Satzung als Lehen verleihen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe so seghet göd to sattinghe lent, de seghet unrechte, wante sattinghe ne mach neman lenen.",
+          "beleg": "lehnrecht-55 § 8",
+          "begriffe": [
+            "begriff:satzung",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-55-s8-r2",
+          "typ": "Rechtssatz",
+          "satz": "Soll man Gut verpfänden, so dass es wirksam ist, muss das vor dem Landrichter geschehen, so dass man die Dingpflichtigen zu Zeugen hat; soll aber eine Belehnung geschehen, so soll sie vor den Mannen des Herrn geschehen, an denen man dafür Zeugnis hat.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "Gut vor dem Landrichter versetzen, vor den Mannen des Herrn verleihen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sal men göd setten, so dat it helpene si, dat mot sehen uor des landes richtere, so dat men des de dingheplichten to tughe hebbe; sal auer leninghe sehen, de sal sehen uor des herren mannen, an den men des ghetuch hebbe.",
+          "beleg": "lehnrecht-55 § 8",
+          "begriffe": [
+            "begriff:satzung",
+            "begriff:belehnung",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-55-s9",
       "typ": "Paragraph",
       "nr": 9,
       "zitierform": "Lnr. 55 § 9",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "125",
         "zeile": 2,
@@ -289,15 +893,87 @@
       },
       "text_ocr": "Swat de herre manlike J) lent, dat is recht len eder eruelen eder borchlen eder ghedinghe au enes benonieden naannes göde, swat so deme herren ledich werde.",
       "text_original": {
-        "text": "Swat de herre manlike J) lent, dat is recht len eder eruelen eder borchlen eder ghedinghe au enes benonieden naannes göde, swat so deme herren ledich werde.",
-        "provenienz": "quelle"
+        "text": "Swat de herre manlike lent, dat is recht len eder eruelen eder borchlen eder ghedinghe an enes benomeden mannes göde, swat so deme herren ledich werde.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "J) lent,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lent,",
+          "beleg_druck": "Druckbild Lübben S. 125"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "au",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "an",
+          "beleg_druck": "Druckbild Lübben S. 125"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "benonieden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "benomeden",
+          "beleg_druck": "Druckbild Lübben S. 125"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "naannes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mannes",
+          "beleg_druck": "Druckbild Lübben S. 125"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "manlike",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 125",
+          "hinweis": "„manlike lent“: S. 125 Fn. 1: Taf. mallike"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Was der Herr als Mannlehen verleiht, ist rechtes Lehen oder Erblehen oder Burglehen oder ein Gedinge am Gut eines benannten Mannes oder an dem, was dem Herrn zuerst frei wird.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-55-s9-r1",
+          "typ": "Rechtssatz",
+          "satz": "Was der Herr als Mannlehen verleiht, ist rechtes Lehen oder Erblehen oder Burglehen oder ein Gedinge am Gut eines benannten Mannes oder an dem, was dem Herrn zuerst frei wird.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "ist",
+          "handlung": "Mannlehen ist rechtes Lehen, Erblehen, Burglehen oder Gedinge",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swat de herre manlike lent, dat is recht len eder eruelen eder borchlen eder ghedinghe an enes benomeden mannes göde, swat so deme herren ledich werde.",
+          "beleg": "lehnrecht-55 § 9",
+          "begriffe": [
+            "begriff:mannlehen",
+            "begriff:burglehen",
+            "begriff:gedinge"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

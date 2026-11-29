@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-75",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 75,
   "zitierform": "Lnr. 75",
@@ -17,14 +17,31 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:gesamthand",
+      "begriff:lehnsfolge",
+      "begriff:heerschild",
+      "begriff:lehnsfaehigkeit",
+      "begriff:belehnung"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:frau",
+      "rolle:lehnsmann",
+      "rolle:lehnsherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-56",
+      "art": "inhaltlich",
+      "grund": "Lehen mit einer Frau",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-75-s1",
@@ -50,15 +67,98 @@
       },
       "text_ocr": "It is güt, dat en man der vrowen urünt ir göd mit ir untfa dor dat, of ir here sterft unde de urowe nicht uolghen ne mach, wente se des hereschildes daruet, dat de mau uolghe sime göde na sime rechte, wente he den hereschilt heuet. Sweliker der twier den andren uorleuet, de heuet lenrecht in deme göde keghen den herren, det en ghelent heuet. Had it auer de man to der vrowen hant untfanghen unde anders nicht, na der urowen dode ne heuet he dar nicht rechtes an.",
       "text_original": {
-        "text": "It is güt, dat en man der vrowen urünt ir göd mit ir untfa dor dat, of ir here sterft unde de urowe nicht uolghen ne mach, wente se des hereschildes daruet, dat de mau uolghe sime göde na sime rechte, wente he den hereschilt heuet. Sweliker der twier den andren uorleuet, de heuet lenrecht in deme göde keghen den herren, det en ghelent heuet. Had it auer de man to der vrowen hant untfanghen unde anders nicht, na der urowen dode ne heuet he dar nicht rechtes an.",
-        "provenienz": "quelle"
+        "text": "It is güt, dat en man der vrowen urünt ir göd mit ir untfa dor dat, of ir here sterft unde de urowe nicht uolghen ne mach, wente se des hereschildes daruet, dat de man uolghe sime göde na sime rechte, wente he den hereschilt heuet. Sweliker der twier den andren uorleuet, de heuet lenrecht in deme göde keghen den herren, det en ghelent heuet. Had it auer de man to der vrowen hant untfanghen unde anders nicht, na der urowen dode ne heuet he dar nicht rechtes an.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mau",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "man",
+          "beleg_druck": "Druckbild Lübben S. 143"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Es ist gut, dass ein Mann, der Freund der Frau, ihr Gut mit ihr empfängt, damit, wenn ihr Herr stirbt und die Frau nicht folgen kann, weil sie des Heerschilds entbehrt, der Mann dem Gut nach seinem Recht folge, da er den Heerschild hat. Wer von den beiden den anderen überlebt, hat Lehnrecht an dem Gut gegenüber dem Herrn, der es ihnen verliehen hat. Hat der Mann es aber nur zur Hand der Frau empfangen und nicht anders, so hat er nach dem Tod der Frau kein Recht daran.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-75-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Es ist gut, dass ein Mann, der Freund der Frau, ihr Gut mit ihr empfängt, damit, wenn ihr Herr stirbt und die Frau nicht folgen kann, weil sie des Heerschilds entbehrt, der Mann dem Gut nach seinem Recht folge, da er den Heerschild hat.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "als Freund der Frau ihr Gut mitempfangen und der Folge walten",
+          "objekt": null,
+          "objekt_rolle": "rolle:frau",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "It is güt, dat en man der vrowen urünt ir göd mit ir untfa dor dat, of ir here sterft unde de urowe nicht uolghen ne mach, wente se des hereschildes daruet, dat de man uolghe sime göde na sime rechte, wente he den hereschilt heuet.",
+          "beleg": "lehnrecht-75 § 1",
+          "begriffe": [
+            "begriff:gesamthand",
+            "begriff:lehnsfolge",
+            "begriff:heerschild"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-75-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wer von den beiden den anderen überlebt, hat Lehnrecht an dem Gut gegenüber dem Herrn, der es ihnen verliehen hat.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "als Überlebender der beiden das Lehen behalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sweliker der twier den andren uorleuet, de heuet lenrecht in deme göde keghen den herren, det en ghelent heuet.",
+          "beleg": "lehnrecht-75 § 1",
+          "begriffe": [
+            "begriff:gesamthand"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-75-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Hat der Mann es aber nur zur Hand der Frau empfangen und nicht anders, so hat er nach dem Tod der Frau kein Recht daran.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "bei Empfang nur zur Hand der Frau nach ihrem Tod kein Recht haben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Had it auer de man to der vrowen hant untfanghen unde anders nicht, na der urowen dode ne heuet he dar nicht rechtes an.",
+          "beleg": "lehnrecht-75 § 1",
+          "begriffe": [
+            "begriff:gesamthand"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-75-s2",
@@ -83,15 +183,127 @@
       },
       "text_ocr": "Of dit god cumpt in enen andren herren, lent het en beyden dan alse he uan rechte sal, wcntc «e beyde cn lenrecht dar an hebbet, so hebbet set uan eine, alse sc it uan den ersten lierren badden. Vorsprict auer de herre der vrowen uolghe unde lent het den manne al ene, de heuet vol lenrecht dar an to lenende unde to latenc mit der urowcn willen, went sc in den weren sit unde he mach it eruen sinen kinde.",
       "text_original": {
-        "text": "Of dit god cumpt in enen andren herren, lent het en beyden dan alse he uan rechte sal, wcntc «e beyde cn lenrecht dar an hebbet, so hebbet set uan eine, alse sc it uan den ersten lierren badden. Vorsprict auer de herre der vrowen uolghe unde lent het den manne al ene, de heuet vol lenrecht dar an to lenende unde to latenc mit der urowcn willen, went sc in den weren sit unde he mach it eruen sinen kinde.",
-        "provenienz": "quelle"
+        "text": "Of dit god cumpt in enen andren herren, lent het en beyden dan alse he uan rechte sal, wente se beyde en lenrecht dar an hebbet, so hebbet set uan eme, alse se it uan den ersten herren hadden. Vorsprict auer de herre der vrowen uolghe unde lent het den manne al ene, de heuet vol lenrecht dar an to lenende unde to latene mit der urowen willen, went se in den weren sit unde he mach it eruen sinen kinde.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wcntc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wente",
+          "beleg_druck": "Druckbild Lübben S. 143–144"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "«e",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "se",
+          "beleg_druck": "Druckbild Lübben S. 143–144"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "cn lenrecht",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "en lenrecht",
+          "beleg_druck": "Druckbild Lübben S. 143–144"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eine,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme,",
+          "beleg_druck": "Druckbild Lübben S. 143–144"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sc it",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "se it",
+          "beleg_druck": "Druckbild Lübben S. 143–144"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lierren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herren",
+          "beleg_druck": "Druckbild Lübben S. 143–144"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "badden.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hadden.",
+          "beleg_druck": "Druckbild Lübben S. 143–144"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "latenc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "latene",
+          "beleg_druck": "Druckbild Lübben S. 143–144"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "urowcn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "urowen",
+          "beleg_druck": "Druckbild Lübben S. 143–144"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sc in",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "se in",
+          "beleg_druck": "Druckbild Lübben S. 143–144"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beyde",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 143–144",
+          "hinweis": "„wente se beyde“: „se“ kursiv; S. 143 Fn. 8: Hs. eyn; S. 144 Fn. 1: Hs. he; Fn. 2: „de“ fehlt Hs."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Kommt dieses Gut an einen anderen Herrn und verleiht er es dann beiden, wie er von Rechts wegen soll, weil sie beide ein Lehnrecht daran haben, so haben sie es von ihm so, wie sie es vom ersten Herrn hatten. Verweigert aber der Herr der Frau die Folge und verleiht es dem Mann allein, so hat dieser volles Lehnrecht daran, mit dem Willen der Frau zu verleihen und aufzulassen, weil sie in der Gewere sitzt, und er kann es seinem Kind vererben.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-75-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Verweigert aber der Herr der Frau die Folge und verleiht es dem Mann allein, so hat dieser volles Lehnrecht daran, mit dem Willen der Frau zu verleihen und aufzulassen, weil sie in der Gewere sitzt, und er kann es seinem Kind vererben.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "bei Ablehnung der Frau das Gut allein mit ihrem Willen verleihen und vererben",
+          "objekt": null,
+          "objekt_rolle": "rolle:frau",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vorsprict auer de herre der vrowen uolghe unde lent het den manne al ene, de heuet vol lenrecht dar an to lenende unde to latene mit der urowen willen, went se in den weren sit unde he mach it eruen sinen kinde.",
+          "beleg": "lehnrecht-75 § 2",
+          "begriffe": [
+            "begriff:gesamthand",
+            "begriff:belehnung",
+            "begriff:lehnserbrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-75-s3",
@@ -116,15 +328,69 @@
       },
       "text_ocr": "Sprict en herre ener urowen göd an, dat se in ghewcren heuet eder ieman, de des hereschildes daruct unde seghet it eme de herre ledich uan siues mannes dode, unde seghet it ir de vrowe to uan enen andren, de noch leuet, gheweret se de herre des gödes na lenrechte, de urowe behalt it.",
       "text_original": {
-        "text": "Sprict en herre ener urowen göd an, dat se in ghewcren heuet eder ieman, de des hereschildes daruct unde seghet it eme de herre ledich uan siues mannes dode, unde seghet it ir de vrowe to uan enen andren, de noch leuet, gheweret se de herre des gödes na lenrechte, de urowe behalt it.",
-        "provenienz": "quelle"
+        "text": "Sprict en herre ener urowen göd an, dat se in gheweren heuet eder ieman, de des hereschildes daruet unde seghet it eme de herre ledich uan sines mannes dode, unde seghet it ir de vrowe to uan enen andren, de noch leuet, gheweret se de herre des gödes na lenrechte, de urowe behalt it.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghewcren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheweren",
+          "beleg_druck": "Druckbild Lübben S. 144"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "daruct",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "daruet",
+          "beleg_druck": "Druckbild Lübben S. 144"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "siues",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sines",
+          "beleg_druck": "Druckbild Lübben S. 144"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Spricht ein Herr Gut einer Frau an, das sie in Gewere hat, oder einer anderen Person, die des Heerschilds entbehrt, und erklärt der Herr es durch den Tod seines Mannes für frei, die Frau aber sagt, sie habe es von einem anderen, der noch lebt, so behält die Frau es, wenn dieser Herr ihr nach Lehnrecht für das Gut Gewähr leistet.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-75-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Spricht ein Herr Gut einer Frau an, das sie in Gewere hat, oder einer anderen Person, die des Heerschilds entbehrt, und erklärt der Herr es durch den Tod seines Mannes für frei, die Frau aber sagt, sie habe es von einem anderen, der noch lebt, so behält die Frau es, wenn dieser Herr ihr nach Lehnrecht für das Gut Gewähr leistet.",
+          "adressat": "rolle:frau",
+          "modalitaet": "darf",
+          "handlung": "ihr Gut behalten, wenn ihr lebender Herr Gewähr leistet",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sprict en herre ener urowen göd an, dat se in gheweren heuet eder ieman, de des hereschildes daruet unde seghet it eme de herre ledich uan sines mannes dode, unde seghet it ir de vrowe to uan enen andren, de noch leuet, gheweret se de herre des gödes na lenrechte, de urowe behalt it.",
+          "beleg": "lehnrecht-75 § 3",
+          "begriffe": [
+            "begriff:gewaehrschaft",
+            "begriff:lehnsgewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

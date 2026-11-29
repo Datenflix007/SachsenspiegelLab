@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-39",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 39,
   "zitierform": "Lnr. 39",
@@ -17,21 +17,41 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:auflassung",
+      "begriff:lehnsgewere",
+      "begriff:unschuldseid",
+      "begriff:lehnsfrist",
+      "begriff:zeugenbeweis"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsmann",
+      "rolle:lehnsherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-36",
+      "art": "inhaltlich",
+      "grund": "Bedingte Auflassung",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-39-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 39 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "119",
         "zeile": 1,
@@ -49,22 +69,92 @@
       },
       "text_ocr": "Swem sin göd mit, lenrechte wird uordelt eder het uplet, de sal der were daruen. Doch mach de man sime berren uorseken in der iartale, dat he eme ienich god ghelaten hebbe, dar he sine unscult dar to don. Lent auer de herre dat göd enen anderen in ghenes antworde, det ghelaten heuet ane rechte wedersprake, he ne mach nine unschult dar uore don ghene, det ghelaten heuet.",
       "text_original": {
-        "text": "Swem sin göd mit, lenrechte wird uordelt eder het uplet, de sal der were daruen. Doch mach de man sime berren uorseken in der iartale, dat he eme ienich god ghelaten hebbe, dar he sine unscult dar to don. Lent auer de herre dat göd enen anderen in ghenes antworde, det ghelaten heuet ane rechte wedersprake, he ne mach nine unschult dar uore don ghene, det ghelaten heuet.",
-        "provenienz": "quelle"
+        "text": "Swem sin göd mit lenrechte wird uordelt eder het uplet, de sal der were daruen. Doch mach de man sime herren uorseken in der iartale, dat he eme ienich god ghelaten hebbe, dar he sine unscult dar to don. Lent auer de herre dat göd enen anderen in ghenes antworde, det ghelaten heuet ane rechte wedersprake, he ne mach nine unschult dar uore don ghene, det ghelaten heuet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mit,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mit",
+          "beleg_druck": "Druckbild Lübben S. 119"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herren",
+          "beleg_druck": "Druckbild Lübben S. 119"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wem sein Gut nach Lehnrecht abgesprochen wird oder wer es auflässt, der soll der Gewere entbehren. Doch kann der Mann in der Jahresfrist gegenüber seinem Herrn bestreiten, dass er ihm irgendein Gut aufgelassen habe, und dafür seinen Unschuldseid leisten. Verleiht aber der Herr das Gut einem anderen in Gegenwart dessen, der es aufgelassen hat, ohne dessen rechten Widerspruch, so kann dieser dafür keinen Unschuldseid mehr leisten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-39-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wem sein Gut nach Lehnrecht abgesprochen wird oder wer es auflässt, der soll der Gewere entbehren.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "nach Urteil oder Auflassung der Gewere entbehren",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swem sin göd mit lenrechte wird uordelt eder het uplet, de sal der were daruen.",
+          "beleg": "lehnrecht-39 § 1",
+          "begriffe": [
+            "begriff:lehnsgewere",
+            "begriff:auflassung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-39-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Doch kann der Mann in der Jahresfrist gegenüber seinem Herrn bestreiten, dass er ihm irgendein Gut aufgelassen habe, und dafür seinen Unschuldseid leisten.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "binnen Jahresfrist die behauptete Auflassung mit Unschuldseid bestreiten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn das Gut in seiner Gegenwart unwidersprochen weiterverliehen wurde",
+          "wortlaut": "Doch mach de man sime herren uorseken in der iartale, dat he eme ienich god ghelaten hebbe, dar he sine unscult dar to don.",
+          "beleg": "lehnrecht-39 § 1",
+          "begriffe": [
+            "begriff:auflassung",
+            "begriff:unschuldseid",
+            "begriff:lehnsfrist"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-39-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 39 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "119",
         "zeile": 8,
@@ -83,21 +173,82 @@
       "text_ocr": "Dwinct de herre sinen man untruweliken, dat he eme late sin göd, des bliue de man ane scaden, of he den herren beclaghe umme de walt binnen siner iartale unde ene dar mit rechte uorwint. In willen unde in worden so nis nin dwanc, dar ne uolghe de dat.",
       "text_original": {
         "text": "Dwinct de herre sinen man untruweliken, dat he eme late sin göd, des bliue de man ane scaden, of he den herren beclaghe umme de walt binnen siner iartale unde ene dar mit rechte uorwint. In willen unde in worden so nis nin dwanc, dar ne uolghe de dat.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "of he den herren",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 119",
+          "hinweis": "„he“ und „n“ in „den“ kursiv; Fn. 1: Hs. of de; „mit“ fehlt Hs. (Fn. 2)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Zwingt der Herr seinen Mann untreu dazu, ihm sein Gut aufzulassen, so bleibt der Mann ohne Schaden, wenn er den Herrn binnen seiner Jahresfrist wegen der Gewalt verklagt und ihn darin mit Recht überführt. In Willen und Worten aber ist kein Zwang, wenn die Tat nicht folgt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-39-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Zwingt der Herr seinen Mann untreu dazu, ihm sein Gut aufzulassen, so bleibt der Mann ohne Schaden, wenn er den Herrn binnen seiner Jahresfrist wegen der Gewalt verklagt und ihn darin mit Recht überführt.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "bei erzwungener Auflassung ohne Schaden bleiben",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": "wenn er den Herrn binnen Jahresfrist der Gewalt überführt",
+          "ausnahme": null,
+          "wortlaut": "Dwinct de herre sinen man untruweliken, dat he eme late sin göd, des bliue de man ane scaden, of he den herren beclaghe umme de walt binnen siner iartale unde ene dar mit rechte uorwint.",
+          "beleg": "lehnrecht-39 § 2",
+          "begriffe": [
+            "begriff:auflassung",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-39-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "In Willen und Worten aber ist kein Zwang, wenn die Tat nicht folgt.",
+          "adressat": "rolle:person",
+          "modalitaet": "ist",
+          "handlung": "Zwang liegt nur vor, wenn die Tat folgt, nicht bei bloßen Worten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "In willen unde in worden so nis nin dwanc, dar ne uolghe de dat.",
+          "beleg": "lehnrecht-39 § 2",
+          "begriffe": [
+            "begriff:auflassung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-39-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Lnr. 39 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "119",
         "zeile": 12,
@@ -116,14 +267,53 @@
       "text_ocr": "Of en man eme andren göd uplet uor sime herren, tohant so heuet he de were des godes, de des ersten mannes was, de it let.",
       "text_original": {
         "text": "Of en man eme andren göd uplet uor sime herren, tohant so heuet he de were des godes, de des ersten mannes was, de it let.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "en man eme",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 119",
+          "hinweis": "„eme“ kursiv, fehlt Hs. (Fn. 2); Fn. 3: Hs. dest"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Lässt ein Mann einem anderen vor seinem Herrn Gut auf, so hat dieser sofort die Gewere des Gutes, die dem ersten Mann gehörte, der es aufließ.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-39-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Lässt ein Mann einem anderen vor seinem Herrn Gut auf, so hat dieser sofort die Gewere des Gutes, die dem ersten Mann gehörte, der es aufließ.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "durch Auflassung vor dem Herrn sofort die Gewere des ersten Mannes erhalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Of en man eme andren göd uplet uor sime herren, tohant so heuet he de were des godes, de des ersten mannes was, de it let.",
+          "beleg": "lehnrecht-39 § 3",
+          "begriffe": [
+            "begriff:auflassung",
+            "begriff:lehnsgewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-39-s4",
@@ -148,15 +338,44 @@
       },
       "text_ocr": "En man mach sinen husghenot menigher sake bet nortughen dan de herre den man.",
       "text_original": {
-        "text": "En man mach sinen husghenot menigher sake bet nortughen dan de herre den man.",
-        "provenienz": "quelle"
+        "text": "En man mach sinen husghenot menigher sake bet uortughen dan de herre den man.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nortughen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uortughen",
+          "beleg_druck": "Druckbild Lübben S. 119"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Ein Mann kann seinen Hausgenossen (Lehnsgenossen) in mancher Sache leichter durch Zeugnis überführen als der Herr den Mann.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-39-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Ein Mann kann seinen Hausgenossen (Lehnsgenossen) in mancher Sache leichter durch Zeugnis überführen als der Herr den Mann.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "seinen Hausgenossen leichter überführen als der Herr den Mann",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "En man mach sinen husghenot menigher sake bet uortughen dan de herre den man.",
+          "beleg": "lehnrecht-39 § 4",
+          "begriffe": [
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

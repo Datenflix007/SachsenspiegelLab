@@ -51,7 +51,7 @@ export async function loadConcepts() {
 /** knowledge.md → [{ id, titel, status, quellen, text }]; je „## Titel“ ein zitierfähiger Abschnitt. */
 export function parseKnowledge(md) {
   const out = [];
-  for (const part of md.replace(/\r/g, "").split(/^## /m).slice(1)) {
+  for (const part of md.replace(/\r/g, "").replace(/<!--[\s\S]*?-->/g, "").split(/^## /m).slice(1)) {
     const [head, ...rest] = part.split("\n");
     const titel = head.trim();
     const body = rest.join("\n").trim();

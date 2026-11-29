@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-22",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 22,
   "zitierform": "Ldr. III 22",
@@ -17,21 +17,45 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:leihe",
+      "begriff:schadensersatz",
+      "begriff:diebstahl"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:verleiher",
+      "rolle:verwahrer"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-5",
+      "art": "inhaltlich",
+      "grund": "Verwahrung und Leihe",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-ii-60",
+      "art": "inhaltlich",
+      "grund": "Verliehene Fahrnis",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-22-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 22 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "70",
         "zeile": 21,
@@ -49,24 +73,69 @@
       },
       "text_ocr": "Swe den andren lent perde eder cledere to beschedenen daghen, halt het ouer dat, nnde wirt he clor dat beelaghet, he sal it to hant weder gheuen unde beteren, ofte het ghe- | ergeret heuet.",
       "text_original": {
-        "text": "Swe den andren lent perde eder cledere to beschedenen daghen, halt het ouer dat, nnde wirt he clor dat beelaghet, he sal it to hant weder gheuen unde beteren, ofte het ghe- | ergeret heuet.",
-        "provenienz": "quelle"
+        "text": "Swe den andren lent perde eder cledere to beschedenen daghen, halt het ouer dat, unde wirt he dor dat beclaghet, he sal it to hant weder gheuen unde beteren, ofte het gheergeret heuet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
+          "ocr": "nnde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 70"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "clor",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dor",
+          "beleg_druck": "Druckbild Lübben S. 70"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beelaghet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "beclaghet,",
+          "beleg_druck": "Druckbild Lübben S. 70"
+        },
+        {
+          "typ": "OcrHinweis",
           "ocr": "ghe- | ergeret",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
           "lesung": "gheergeret",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "beleg_druck": "Druckbild Lübben S. 70"
         }
       ],
       "uebersetzung_frei": {
         "text": "Wer einem anderen Pferde oder Kleider für bestimmte Tage leiht und jener sie darüber hinaus behält und deswegen beklagt wird, der soll sie sofort zurückgeben und bessern, wenn er sie verschlechtert hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-22-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer einem anderen Pferde oder Kleider für bestimmte Tage leiht und jener sie darüber hinaus behält und deswegen beklagt wird, der soll sie sofort zurückgeben und bessern, wenn er sie verschlechtert hat.",
+          "adressat": "rolle:verwahrer",
+          "modalitaet": "muss",
+          "handlung": "über die Frist behaltenes Leihgut sofort zurückgeben und Verschlechterung bessern",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe den andren lent perde eder cledere to beschedenen daghen, halt het ouer dat, unde wirt he dor dat beclaghet, he sal it to hant weder gheuen unde beteren, ofte het gheergeret heuet.",
+          "beleg": "lr-iii-22 § 1",
+          "begriffe": [
+            "begriff:leihe",
+            "begriff:schadensersatz"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-22-s2",
@@ -91,15 +160,97 @@
       },
       "text_ocr": "Duue noch roucs ne mach men ene nicht tien daran, wante het eme lende. Vnderwinden mot sie wol en man sines gödes, war het sud, mit rechte, dat men eme mit unrechte norehalt ouer bescedene tid.",
       "text_original": {
-        "text": "Duue noch roucs ne mach men ene nicht tien daran, wante het eme lende. Vnderwinden mot sie wol en man sines gödes, war het sud, mit rechte, dat men eme mit unrechte norehalt ouer bescedene tid.",
-        "provenienz": "quelle"
+        "text": "Duue noch roues ne mach men ene nicht tien daran, wante het eme lende. Vnderwinden mot sic wol en man sines gödes, war het sud, mit rechte, dat men eme mit unrechte uorehalt ouer bescedene tid.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "roucs",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "roues",
+          "beleg_druck": "Druckbild Lübben S. 70"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 70"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "norehalt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uorehalt",
+          "beleg_druck": "Druckbild Lübben S. 70"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ene nicht tien",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 70",
+          "hinweis": "Fn. 3: Hs. tiyen; Fn. 4: Hs. dar"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Diebstahl oder Raub kann man ihm daran nicht vorwerfen, weil jener sie ihm lieh. Ein Mann darf sich aber seines Gutes, wo er es sieht, mit Recht bemächtigen, wenn man es ihm zu Unrecht über die bestimmte Zeit vorenthält.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-22-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Diebstahl oder Raub kann man ihm daran nicht vorwerfen, weil jener sie ihm lieh.",
+          "adressat": "rolle:verleiher",
+          "modalitaet": "darf_nicht",
+          "handlung": "den Entleiher des Diebstahls oder Raubes zeihen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Duue noch roues ne mach men ene nicht tien daran, wante het eme lende.",
+          "beleg": "lr-iii-22 § 2",
+          "begriffe": [
+            "begriff:leihe",
+            "begriff:diebstahl",
+            "begriff:raub"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-22-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Ein Mann darf sich aber seines Gutes, wo er es sieht, mit Recht bemächtigen, wenn man es ihm zu Unrecht über die bestimmte Zeit vorenthält.",
+          "adressat": "rolle:verleiher",
+          "modalitaet": "darf",
+          "handlung": "sich seines über die Zeit vorenthaltenen Gutes bemächtigen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vnderwinden mot sic wol en man sines gödes, war het sud, mit rechte, dat men eme mit unrechte uorehalt ouer bescedene tid.",
+          "beleg": "lr-iii-22 § 2",
+          "begriffe": [
+            "begriff:leihe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

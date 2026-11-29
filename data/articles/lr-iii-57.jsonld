@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-57",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 57,
   "zitierform": "Ldr. III 57",
@@ -17,21 +17,48 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:kirchenbann",
+      "begriff:koenigswahl",
+      "begriff:reich"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:kaiser",
+      "rolle:papst",
+      "rolle:koenig",
+      "rolle:kurfuerst",
+      "rolle:fuerst"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-52",
+      "art": "inhaltlich",
+      "grund": "Königswahl",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-iii-54",
+      "art": "inhaltlich",
+      "grund": "Wählbarkeit",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-57-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 57 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "83",
         "zeile": 5,
@@ -49,22 +76,79 @@
       },
       "text_ocr": "Den keyser ne mot de paues noch ninman bannen, dar na he wiet \\&} ane umme dre sake: of he an den loue tvviuelet, eder sin echte wif let, eder godes hus tostöret.",
       "text_original": {
-        "text": "Den keyser ne mot de paues noch ninman bannen, dar na he wiet \\&} ane umme dre sake: of he an den loue tvviuelet, eder sin echte wif let, eder godes hus tostöret.",
-        "provenienz": "quelle"
+        "text": "Den keyser ne mot de paues noch ninman bannen, dar na he wiet is, ane umme dre sake: of he an den loue twiuelet, eder sin echte wif let, eder godes hus tostoret.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "\\&}",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "is,",
+          "beleg_druck": "Druckbild Lübben S. 83"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tvviuelet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "twiuelet,",
+          "beleg_druck": "Druckbild Lübben S. 83"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tostöret.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tostoret.",
+          "beleg_druck": "Druckbild Lübben S. 83"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Den Kaiser darf weder der Papst noch sonst jemand bannen, nachdem er geweiht ist, außer aus drei Gründen: wenn er am Glauben zweifelt, seine Ehefrau verstößt oder ein Gotteshaus zerstört.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-57-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Den Kaiser darf weder der Papst noch sonst jemand bannen, nachdem er geweiht ist, außer aus drei Gründen: wenn er am Glauben zweifelt, seine Ehefrau verstößt oder ein Gotteshaus zerstört.",
+          "adressat": "rolle:papst",
+          "modalitaet": "darf_nicht",
+          "handlung": "den geweihten Kaiser bannen",
+          "objekt": null,
+          "objekt_rolle": "rolle:kaiser",
+          "bedingung": null,
+          "ausnahme": "Zweifel am Glauben, Verstoßen der Ehefrau, Zerstörung von Gotteshäusern",
+          "wortlaut": "Den keyser ne mot de paues noch ninman bannen, dar na he wiet is, ane umme dre sake: of he an den loue twiuelet, eder sin echte wif let, eder godes hus tostoret.",
+          "beleg": "lr-iii-57 § 1",
+          "begriffe": [
+            "begriff:kirchenbann"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-57-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. III 57 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XVIII, XIX"
+      },
       "luebben": {
         "seite": "83",
         "zeile": 8,
@@ -83,15 +167,115 @@
       },
       "text_ocr": "In des keyseres core sal de erste sin de bischop uan megkentzen, de andere uan trere, de dridde uan colne. Vnder den leyen is de erste core des pallenzgreuen uan den rine, des rikes droszete, de andere de marschalc, de hertoghe uan sassen, de derde de kemerere, de marcgreue uan brandenborch. De schenke des rikes, de coningh uan behem, de ne heuet ninen core, umme dat he nicht dudesch nis. Sint keset des rikes uorsten alle, papen unde leyen. De to den ersten an den core sint ghenant, de ne solen nicht kesen na eren motvvillen, men wen de uorsten alle to coninghe willet, den solen se erst bi namen kesen.",
       "text_original": {
-        "text": "In des keyseres core sal de erste sin de bischop uan megkentzen, de andere uan trere, de dridde uan colne. Vnder den leyen is de erste core des pallenzgreuen uan den rine, des rikes droszete, de andere de marschalc, de hertoghe uan sassen, de derde de kemerere, de marcgreue uan brandenborch. De schenke des rikes, de coningh uan behem, de ne heuet ninen core, umme dat he nicht dudesch nis. Sint keset des rikes uorsten alle, papen unde leyen. De to den ersten an den core sint ghenant, de ne solen nicht kesen na eren motvvillen, men wen de uorsten alle to coninghe willet, den solen se erst bi namen kesen.",
-        "provenienz": "quelle"
+        "text": "In des keyseres core sal de erste sin de bischop uan meghentzen, de andere uan trere, de dridde uan colne. Vnder den leyen is de erste core des pallenzgreuen uan den rine, des rikes droszete, de andere de marschalc, de hertoghe uan sassen, de derde de kemerere, de marcgreue uan brandenborch. De schenke des rikes, de coningh uan behem, de ne heuet ninen core, umme dat he nicht dudesch nis. Sint keset des rikes uorsten alle, papen unde leyen. De to den ersten an den core sint ghenant, de ne solen nicht kesen na eren motwillen, men wen de uorsten alle to coninghe willet, den solen se erst bi namen kesen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "megkentzen,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "meghentzen,",
+          "beleg_druck": "Druckbild Lübben S. 83"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "motvvillen,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "motwillen,",
+          "beleg_druck": "Druckbild Lübben S. 83"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "des keyseres core",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 83",
+          "hinweis": "Fn. 1: Taf. rikes; „se“ in „solen se“ fehlt Hs. (Fn. 2)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Bei der Wahl des Kaisers soll der erste der Bischof von Mainz sein, der zweite der von Trier, der dritte der von Köln. Unter den Laien hat die erste Stimme der Pfalzgraf bei Rhein, des Reiches Truchsess, die zweite der Marschall, der Herzog von Sachsen, die dritte der Kämmerer, der Markgraf von Brandenburg. Der Schenk des Reiches, der König von Böhmen, hat keine Stimme, weil er nicht deutsch ist. Danach wählen alle Fürsten des Reiches, Geistliche und Laien. Die zuerst bei der Wahl Genannten sollen nicht nach ihrem Mutwillen wählen, sondern wen die Fürsten alle zum König wollen, den sollen sie zuerst mit Namen wählen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-57-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Bei der Wahl des Kaisers soll der erste der Bischof von Mainz sein, der zweite der von Trier, der dritte der von Köln.",
+          "adressat": "rolle:kurfuerst",
+          "modalitaet": "darf",
+          "handlung": "als Bischof von Mainz, Trier oder Köln zuerst wählen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "In des keyseres core sal de erste sin de bischop uan meghentzen, de andere uan trere, de dridde uan colne.",
+          "beleg": "lr-iii-57 § 2",
+          "begriffe": [
+            "begriff:koenigswahl"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-57-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Unter den Laien hat die erste Stimme der Pfalzgraf bei Rhein, des Reiches Truchsess, die zweite der Marschall, der Herzog von Sachsen, die dritte der Kämmerer, der Markgraf von Brandenburg.",
+          "adressat": "rolle:kurfuerst",
+          "modalitaet": "darf",
+          "handlung": "als Pfalzgraf bei Rhein, Herzog von Sachsen oder Markgraf von Brandenburg als erster der Laien wählen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vnder den leyen is de erste core des pallenzgreuen uan den rine, des rikes droszete, de andere de marschalc, de hertoghe uan sassen, de derde de kemerere, de marcgreue uan brandenborch.",
+          "beleg": "lr-iii-57 § 2",
+          "begriffe": [
+            "begriff:koenigswahl"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-57-s2-r3",
+          "typ": "Rechtssatz",
+          "satz": "Der Schenk des Reiches, der König von Böhmen, hat keine Stimme, weil er nicht deutsch ist.",
+          "adressat": "rolle:koenig",
+          "modalitaet": "darf_nicht",
+          "handlung": "als König von Böhmen wählen, weil er nicht deutsch ist",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De schenke des rikes, de coningh uan behem, de ne heuet ninen core, umme dat he nicht dudesch nis.",
+          "beleg": "lr-iii-57 § 2",
+          "begriffe": [
+            "begriff:koenigswahl"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-57-s2-r4",
+          "typ": "Rechtssatz",
+          "satz": "Danach wählen alle Fürsten des Reiches, Geistliche und Laien. Die zuerst bei der Wahl Genannten sollen nicht nach ihrem Mutwillen wählen, sondern wen die Fürsten alle zum König wollen, den sollen sie zuerst mit Namen wählen.",
+          "adressat": "rolle:kurfuerst",
+          "modalitaet": "darf_nicht",
+          "handlung": "nach Mutwillen wählen, sondern nur, wen alle Fürsten wollen",
+          "objekt": null,
+          "objekt_rolle": "rolle:fuerst",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sint keset des rikes uorsten alle, papen unde leyen. De to den ersten an den core sint ghenant, de ne solen nicht kesen na eren motwillen, men wen de uorsten alle to coninghe willet, den solen se erst bi namen kesen.",
+          "beleg": "lr-iii-57 § 2",
+          "begriffe": [
+            "begriff:koenigswahl"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

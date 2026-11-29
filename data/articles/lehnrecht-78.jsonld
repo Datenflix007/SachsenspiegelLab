@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-78",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 78,
   "zitierform": "Lnr. 78",
@@ -13,18 +13,33 @@
     "provenienz": "ki-entwurf"
   },
   "beschreibung_modern": {
-    "text": "Persönliches Nachwort Eikes zur Rechtsaufzeichnung und ihren Gegnern.",
+    "text": "Schlusswort: Eine Belehnung währt auf Lebenszeit; befristete Schild- oder Baulehen gibt es nicht. Recht wäre leicht zu entscheiden, wenn nicht viele das Unrecht um ihres Vorteils willen für Recht ausgäben. Wer Recht spricht, gewinnt Hass; das Buch gewinnt Feinde, weil es Unrecht sichtbar macht.",
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:lehen",
+      "begriff:belehnung",
+      "begriff:gottesrecht"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsherr",
+      "rolle:lehnsmann",
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-prolog",
+      "art": "inhaltlich",
+      "grund": "Vorrede",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-78-s1",
@@ -49,15 +64,103 @@
       },
       "text_ocr": "Al lenrecht hebhe ic to ende bracht. Doch segghet summe lüde, dat mer lemVighe sin, de ende nemen to beschedener tid, alse schütten, dat ende mit deme scilde, unde bowlen ende, alse de man dar nicht mer uppe sit. Dit is al unrecht, wente leninghe, de de herre deme manne dot, sal waren to sime liue, he ne latet üp, eder it ne werde emc uordelt mit lcnrcchtc.",
       "text_original": {
-        "text": "Al lenrecht hebhe ic to ende bracht. Doch segghet summe lüde, dat mer lemVighe sin, de ende nemen to beschedener tid, alse schütten, dat ende mit deme scilde, unde bowlen ende, alse de man dar nicht mer uppe sit. Dit is al unrecht, wente leninghe, de de herre deme manne dot, sal waren to sime liue, he ne latet üp, eder it ne werde emc uordelt mit lcnrcchtc.",
-        "provenienz": "quelle"
+        "text": "Al lenrecht hebbe ic to ende bracht. Doch segghet summe lüde, dat mer leninghe sin, de ende nemen to beschedener tid, alse schiltlen, dat ende mit deme scilde, unde bowlen ende, alse de man dar nicht mer uppe sit. Dit is al unrecht, wente leninghe, de de herre deme manne dot, sal waren to sime liue, he ne latet up, eder it ne werde eme uordelt mit lenrechte.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hebhe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hebbe",
+          "beleg_druck": "Druckbild Lübben S. 146"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lemVighe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "leninghe",
+          "beleg_druck": "Druckbild Lübben S. 146"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "schütten,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schiltlen,",
+          "beleg_druck": "Druckbild Lübben S. 146"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "üp,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "up,",
+          "beleg_druck": "Druckbild Lübben S. 146"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "emc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme",
+          "beleg_druck": "Druckbild Lübben S. 146"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lcnrcchtc.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lenrechte.",
+          "beleg_druck": "Druckbild Lübben S. 146"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "leninghe",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 146",
+          "hinweis": "„mer leninghe“: „in“ kursiv; Fn. 1: Hs. dar; Fn. 2: Hs. lenghe; „mer“ fehlt Hs. (Fn. 3)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
-        "text": "Alles Lehnrecht habe ich zu Ende gebracht. Doch sagen manche Leute, es gebe mehr Belehnungen, die zu bestimmter Zeit enden, wie das Schultheißenamt, das mit dem Schild endet, und Burglehen, die enden, wenn der Mann nicht mehr darauf sitzt. Das ist alles unrecht, denn eine Belehnung, die der Herr dem Mann gibt, soll zu dessen Lebzeiten währen, es sei denn, er lässt sie auf oder sie wird ihm nach Lehnrecht abgesprochen.",
-        "provenienz": "ki-entwurf"
+        "text": "Alles Lehnrecht habe ich zu Ende gebracht. Doch sagen manche Leute, es gebe noch andere Belehnungen, die zu bestimmter Zeit enden, wie das Schildlehen, das mit dem Schild endet, und das Baulehen, das endet, wenn der Mann nicht mehr darauf sitzt. Das ist alles unrecht, denn eine Belehnung, die der Herr dem Mann gibt, soll zu dessen Lebzeiten währen, es sei denn, er lässt sie auf oder sie wird ihm nach Lehnrecht abgesprochen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "„schiltlen“ (OCR „schütten“) und „bowlen“ am Druck gelesen; frühere Übertragung „Schultheißenamt“/„Burglehen“ berichtigt."
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-78-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Doch sagen manche Leute, es gebe noch andere Belehnungen, die zu bestimmter Zeit enden, wie das Schildlehen, das mit dem Schild endet, und das Baulehen, das endet, wenn der Mann nicht mehr darauf sitzt. Das ist alles unrecht, denn eine Belehnung, die der Herr dem Mann gibt, soll zu dessen Lebzeiten währen, es sei denn, er lässt sie auf oder sie wird ihm nach Lehnrecht abgesprochen.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "ist",
+          "handlung": "auf Lebenszeit belehnt; befristete Schild- oder Baulehen gibt es nicht",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "Auflassung oder Urteil",
+          "wortlaut": "Doch segghet summe lüde, dat mer leninghe sin, de ende nemen to beschedener tid, alse schiltlen, dat ende mit deme scilde, unde bowlen ende, alse de man dar nicht mer uppe sit. Dit is al unrecht, wente leninghe, de de herre deme manne dot, sal waren to sime liue, he ne latet up, eder it ne werde eme uordelt mit lenrechte.",
+          "beleg": "lehnrecht-78 § 1",
+          "begriffe": [
+            "begriff:lehen",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-78-s2",
@@ -82,15 +185,108 @@
       },
       "text_ocr": "Kecht were lichte beseheden, ne were der so ucle nicht, de unrechtes gheret nndc dot dor iren uromen, unde dat se to rechte segghet. Dcde men ene dat, it duchte en unrecht, wente it nis niraan so unrecht, it ne dunke eme unbildic sin, dot men eme unrecht. Dor dat bedarf men menichualder rede, er men de lüde des in künde bringe, war an men rechte do, unde er men se lere, wo se unrecht mit rechte uorleggben unde to rechte bringhen.",
       "text_original": {
-        "text": "Kecht were lichte beseheden, ne were der so ucle nicht, de unrechtes gheret nndc dot dor iren uromen, unde dat se to rechte segghet. Dcde men ene dat, it duchte en unrecht, wente it nis niraan so unrecht, it ne dunke eme unbildic sin, dot men eme unrecht. Dor dat bedarf men menichualder rede, er men de lüde des in künde bringe, war an men rechte do, unde er men se lere, wo se unrecht mit rechte uorleggben unde to rechte bringhen.",
-        "provenienz": "quelle"
+        "text": "Recht were lichte bescheden, ne were der so uele nicht, de unrechtes gheret unde dot dor iren uromen, unde dat se to rechte segghet. Dede men ene dat, it duchte en unrecht, wente it nis niman so unrecht, it ne dunke eme unbildic sin, dot men eme unrecht. Dor dat bedarf men menichualder rede, er men de lüde des in kunde bringe, war an men rechte do, unde er men se lere, wo se unrecht mit rechte uorlegghen unde to rechte bringhen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Kecht",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Recht",
+          "beleg_druck": "Druckbild Lübben S. 146"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beseheden,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bescheden,",
+          "beleg_druck": "Druckbild Lübben S. 146"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ucle",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uele",
+          "beleg_druck": "Druckbild Lübben S. 146"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nndc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 146"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Dcde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Dede",
+          "beleg_druck": "Druckbild Lübben S. 146"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "niraan",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "niman",
+          "beleg_druck": "Druckbild Lübben S. 146"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "künde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "kunde",
+          "beleg_druck": "Druckbild Lübben S. 146"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uorleggben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uorlegghen",
+          "beleg_druck": "Druckbild Lübben S. 146"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Recht wäre leicht zu entscheiden, wenn es nicht so viele gäbe, die Unrecht begehren und tun um ihres Vorteils willen und es für Recht ausgeben. Täte man ihnen dasselbe an, so dünkte es sie Unrecht; denn niemand ist so ungerecht, dass es ihn nicht ungebührlich dünkt, wenn man ihm Unrecht tut. Darum bedarf es vieler Worte, bevor man die Leute dahin bringt zu erkennen, worin man recht handelt, und bevor man sie lehrt, wie sie Unrecht mit Recht abwehren und zu Recht bringen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-78-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Täte man ihnen dasselbe an, so dünkte es sie Unrecht; denn niemand ist so ungerecht, dass es ihn nicht ungebührlich dünkt, wenn man ihm Unrecht tut.",
+          "adressat": "rolle:person",
+          "modalitaet": "ist",
+          "handlung": "niemand so ungerecht, dass ihn eigenes erlittenes Unrecht nicht ungebührlich dünkte",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Dede men ene dat, it duchte en unrecht, wente it nis niman so unrecht, it ne dunke eme unbildic sin, dot men eme unrecht.",
+          "beleg": "lehnrecht-78 § 2",
+          "begriffe": [
+            "begriff:gottesrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-78-s3",
@@ -115,15 +311,60 @@
       },
       "text_ocr": "Swe to allen dinghen gherne rechte sprect, de wint dar af manighen hat. Des sal sie de urome man trösten dor got unde dor sine ere. Dit bok wint manighen vient, wente alle de weder got vnde weder recht streuet, de werdet desen boke gram, wente en is let dat recht, dat it imber openet wird, wante ir unrecht daruan schinbar wird.",
       "text_original": {
-        "text": "Swe to allen dinghen gherne rechte sprect, de wint dar af manighen hat. Des sal sie de urome man trösten dor got unde dor sine ere. Dit bok wint manighen vient, wente alle de weder got vnde weder recht streuet, de werdet desen boke gram, wente en is let dat recht, dat it imber openet wird, wante ir unrecht daruan schinbar wird.",
-        "provenienz": "quelle"
+        "text": "Swe to allen dinghen gherne rechte sprect, de wint dar af manighen hat. Des sal sic de urome man trosten dor got unde dor sine ere. Dit bok wint manighen vient, wente alle de weder got vnde weder recht streuet, de werdet desen boke gram, wente en is let dat recht, dat it imber openet wird, wante ir unrecht daruan schinbar wird.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 146"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "trösten",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "trosten",
+          "beleg_druck": "Druckbild Lübben S. 146"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer in allen Dingen gern Recht spricht, gewinnt dadurch viel Hass. Darüber soll sich der rechtschaffene Mann um Gottes und seiner Ehre willen trösten. Dieses Buch gewinnt viele Feinde, denn alle, die gegen Gott und gegen das Recht streben, werden diesem Buch gram, weil ihnen das Recht leid ist, wenn es immer offengelegt wird, da ihr Unrecht dadurch sichtbar wird.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-78-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer in allen Dingen gern Recht spricht, gewinnt dadurch viel Hass. Darüber soll sich der rechtschaffene Mann um Gottes und seiner Ehre willen trösten.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "als Rechtsprechender Hass ernten und soll sich um Gottes und der Ehre willen trösten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe to allen dinghen gherne rechte sprect, de wint dar af manighen hat. Des sal sic de urome man trosten dor got unde dor sine ere.",
+          "beleg": "lehnrecht-78 § 3",
+          "begriffe": [
+            "begriff:gottesrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

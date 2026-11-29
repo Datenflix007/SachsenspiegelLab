@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-44",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 44,
   "zitierform": "Lnr. 44",
@@ -17,21 +17,41 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:ausziehen",
+      "begriff:lehnserbrecht",
+      "begriff:lehnsfolge",
+      "begriff:lehnsfrist"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsmann",
+      "rolle:sohn",
+      "rolle:lehnsherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-27",
+      "art": "inhaltlich",
+      "grund": "Tod in der Frist",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-44-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 44 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "(XXIIII)",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "120",
         "zeile": 17,
@@ -49,22 +69,125 @@
       },
       "text_ocr": "Sterft de man in der iartale, dat he sin god utten sal, be erft dat uppen sone unde uolghet an enen anderen heren, of sin herre sterft eder of bet uplet eder uoreoft eder it eme untseghet, Nicht ne mach he auer ledeghes gödes uorlenen, he ne hebbet utgbetoghen kegen den herren.",
       "text_original": {
-        "text": "Sterft de man in der iartale, dat he sin god utten sal, be erft dat uppen sone unde uolghet an enen anderen heren, of sin herre sterft eder of bet uplet eder uoreoft eder it eme untseghet, Nicht ne mach he auer ledeghes gödes uorlenen, he ne hebbet utgbetoghen kegen den herren.",
-        "provenienz": "quelle"
+        "text": "Sterft de man in der iartale, dat he sin god utten sal, he erft dat uppen sone unde uolghet an enen anderen heren, of sin herre sterft eder of het uplet eder uorcoft eder it eme untseghet. Nicht ne mach he auer ledeghes gödes uorlenen, he ne hebbet utghetoghen kegen den herren.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be erft",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he erft",
+          "beleg_druck": "Druckbild Lübben S. 120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bet uplet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "het uplet",
+          "beleg_druck": "Druckbild Lübben S. 120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uoreoft",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uorcoft",
+          "beleg_druck": "Druckbild Lübben S. 120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "untseghet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "untseghet.",
+          "beleg_druck": "Druckbild Lübben S. 120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "utgbetoghen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "utghetoghen",
+          "beleg_druck": "Druckbild Lübben S. 120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Sterft de man",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 120",
+          "hinweis": "Fn. 6: Die Bezeichnung der Abschnitte mit Zahlen fehlt im Texte von XXIIII bis I, nicht aber in der Tafel."
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Stirbt der Mann in der Jahresfrist, in der er sein Gut herausziehen soll, so vererbt er das auf den Sohn und folgt einem anderen Herrn, wenn sein Herr stirbt oder es aufgelassen oder verkauft oder ihm abgesprochen hat. Er kann aber freies Gut nicht weiterverleihen, bevor er es gegen den Herrn herausgezogen hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-44-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Stirbt der Mann in der Jahresfrist, in der er sein Gut herausziehen soll, so vererbt er das auf den Sohn und folgt einem anderen Herrn, wenn sein Herr stirbt oder es aufgelassen oder verkauft oder ihm abgesprochen hat.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "während der Ausziehfrist das Gut vererben und ihm folgen können",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sterft de man in der iartale, dat he sin god utten sal, he erft dat uppen sone unde uolghet an enen anderen heren, of sin herre sterft eder of het uplet eder uorcoft eder it eme untseghet.",
+          "beleg": "lehnrecht-44 § 1",
+          "begriffe": [
+            "begriff:ausziehen",
+            "begriff:lehnserbrecht",
+            "begriff:lehnsfolge"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-44-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Er kann aber freies Gut nicht weiterverleihen, bevor er es gegen den Herrn herausgezogen hat.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf_nicht",
+          "handlung": "lediges Gut vor dem Ausziehen verleihen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Nicht ne mach he auer ledeghes gödes uorlenen, he ne hebbet utghetoghen kegen den herren.",
+          "beleg": "lehnrecht-44 § 1",
+          "begriffe": [
+            "begriff:ausziehen",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-44-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 44 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "(XXV)",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "120",
         "zeile": 22,
@@ -83,21 +206,83 @@
       "text_ocr": "Cumpt it auer an enen andren herren, de man ne darf it nicht keghen en utten, he sal eme auer uolghen mit lenrechte. De sone ne darf in des uader stad nicht utten sin göd keghen den herren, of de uader sterft.",
       "text_original": {
         "text": "Cumpt it auer an enen andren herren, de man ne darf it nicht keghen en utten, he sal eme auer uolghen mit lenrechte. De sone ne darf in des uader stad nicht utten sin göd keghen den herren, of de uader sterft.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mit lenrechte",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 120",
+          "hinweis": "Fn. 7: Hs. rechte lene; „keghen den herren“ fehlt Hs. (Fn. 8); Fn. 9: Hs. of te"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Kommt es aber an einen anderen Herrn, so braucht der Mann es nicht gegen diesen herauszuziehen, er soll ihm aber nach Lehnrecht folgen. Der Sohn braucht an Stelle des Vaters sein Gut nicht gegen den Herrn herauszuziehen, wenn der Vater stirbt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-44-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Kommt es aber an einen anderen Herrn, so braucht der Mann es nicht gegen diesen herauszuziehen, er soll ihm aber nach Lehnrecht folgen.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "beim Herrenwechsel dem neuen Herrn folgen, braucht aber nicht auszuziehen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Cumpt it auer an enen andren herren, de man ne darf it nicht keghen en utten, he sal eme auer uolghen mit lenrechte.",
+          "beleg": "lehnrecht-44 § 2",
+          "begriffe": [
+            "begriff:lehnsfolge",
+            "begriff:ausziehen"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-44-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Der Sohn braucht an Stelle des Vaters sein Gut nicht gegen den Herrn herauszuziehen, wenn der Vater stirbt.",
+          "adressat": "rolle:sohn",
+          "modalitaet": "darf",
+          "handlung": "das Ausziehen an Stelle des verstorbenen Vaters unterlassen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De sone ne darf in des uader stad nicht utten sin göd keghen den herren, of de uader sterft.",
+          "beleg": "lehnrecht-44 § 2",
+          "begriffe": [
+            "begriff:ausziehen",
+            "begriff:lehnserbrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-44-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Lnr. 44 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "(XXVI)",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "120",
         "zeile": 26,
@@ -115,15 +300,53 @@
       },
       "text_ocr": "Alse dicke alse enes mannes leu an enen andren herren cumpt, also dicke uornyet sie sin iartale.",
       "text_original": {
-        "text": "Alse dicke alse enes mannes leu an enen andren herren cumpt, also dicke uornyet sie sin iartale.",
-        "provenienz": "quelle"
+        "text": "Alse dicke alse enes mannes len an enen andren herren cumpt, also dicke uornyet sic sin iartale.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "leu",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "len",
+          "beleg_druck": "Druckbild Lübben S. 120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 120"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "So oft das Lehen eines Mannes an einen anderen Herrn kommt, so oft erneuert sich seine Jahresfrist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-44-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "So oft das Lehen eines Mannes an einen anderen Herrn kommt, so oft erneuert sich seine Jahresfrist.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "mit jedem Herrenwechsel eine neue Jahresfrist erhalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Alse dicke alse enes mannes len an enen andren herren cumpt, also dicke uornyet sic sin iartale.",
+          "beleg": "lehnrecht-44 § 3",
+          "begriffe": [
+            "begriff:lehnsfrist",
+            "begriff:lehnsfolge"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

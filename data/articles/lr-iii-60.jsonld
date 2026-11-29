@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-60",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 60,
   "zitierform": "Ldr. III 60",
@@ -17,21 +17,50 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:belehnung",
+      "begriff:gerichtsleihe",
+      "begriff:zoll",
+      "begriff:muenze",
+      "begriff:reichsacht",
+      "begriff:gerichtsstand"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:kaiser",
+      "rolle:koenig",
+      "rolle:richter",
+      "rolle:gefangener"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-53",
+      "art": "inhaltlich",
+      "grund": "Fahnenlehen",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-iii-26",
+      "art": "inhaltlich",
+      "grund": "König als Richter",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-60-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 60 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXII"
+      },
       "luebben": {
         "seite": "83",
         "zeile": 31,
@@ -49,22 +78,83 @@
       },
       "text_ocr": "De keyser lent al gestlic uorstenlen mit den seeptre, al worlic uanenlen mit den uanen. Nin uanenlen mot he oc ledich hebben iar unde dach.",
       "text_original": {
-        "text": "De keyser lent al gestlic uorstenlen mit den seeptre, al worlic uanenlen mit den uanen. Nin uanenlen mot he oc ledich hebben iar unde dach.",
-        "provenienz": "quelle"
+        "text": "De keyser lent al gestlic uorstenlen mit den sceptre, al worlic uanenlen mit den uanen. Nin uanenlen mot he oc ledich hebben iar unde dach.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "seeptre,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sceptre,",
+          "beleg_druck": "Druckbild Lübben S. 83"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "worlic",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 83",
+          "hinweis": "Fn. 3: d. i. worlt-, werltlik; „ledich“ fehlt Hs. (Fn. 2)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Kaiser verleiht alle geistlichen Fürstenlehen mit dem Zepter, alle weltlichen Fahnenlehen mit der Fahne. Kein Fahnenlehen darf er auch Jahr und Tag ledig halten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-60-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Kaiser verleiht alle geistlichen Fürstenlehen mit dem Zepter, alle weltlichen Fahnenlehen mit der Fahne.",
+          "adressat": "rolle:kaiser",
+          "modalitaet": "darf",
+          "handlung": "geistliche Fürstenlehen mit dem Zepter, weltliche mit der Fahne verleihen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De keyser lent al gestlic uorstenlen mit den sceptre, al worlic uanenlen mit den uanen.",
+          "beleg": "lr-iii-60 § 1",
+          "begriffe": [
+            "begriff:belehnung",
+            "begriff:gerichtsleihe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-60-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Kein Fahnenlehen darf er auch Jahr und Tag ledig halten.",
+          "adressat": "rolle:kaiser",
+          "modalitaet": "darf_nicht",
+          "handlung": "ein Fahnenlehen Jahr und Tag ledig halten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Nin uanenlen mot he oc ledich hebben iar unde dach.",
+          "beleg": "lr-iii-60 § 1",
+          "begriffe": [
+            "begriff:gerichtsleihe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-60-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. III 60 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "83",
         "zeile": 33,
@@ -83,22 +173,82 @@
       },
       "text_ocr": "In welike stat des rikes de coningh cumpt binnen den rike, dar is eme ledich toln unde munte, unde in welich lant he cumpt, dar is emc ledicli dat richte, dat he wo! richten mot alle de claghe, de uor richte nicht begunt, oc nicht ent ne sin.",
       "text_original": {
-        "text": "In welike stat des rikes de coningh cumpt binnen den rike, dar is eme ledich toln unde munte, unde in welich lant he cumpt, dar is emc ledicli dat richte, dat he wo! richten mot alle de claghe, de uor richte nicht begunt, oc nicht ent ne sin.",
-        "provenienz": "quelle"
+        "text": "In welike stat des rikes de coningh cumpt binnen den rike, dar is eme ledich toln unde munte, unde in welich lant he cumpt, dar is eme ledich dat richte, dat he wol richten mot alle de claghe, de uor richte nicht begunt, oc nicht ent ne sin.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "emc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme",
+          "beleg_druck": "Druckbild Lübben S. 83–84"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ledicli",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ledich",
+          "beleg_druck": "Druckbild Lübben S. 83–84"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wo!",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wol",
+          "beleg_druck": "Druckbild Lübben S. 83–84"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "alle de claghe",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 83–84",
+          "hinweis": "S. 84 Fn. 1: Hs. ghe; Fn. 2: d. i. endet"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "In welche Stadt des Reiches der König innerhalb des Reiches kommt, dort sind ihm Zoll und Münze ledig, und in welches Land er kommt, dort ist ihm das Gericht ledig, so dass er alle Klagen richten darf, die vor Gericht nicht begonnen oder noch nicht beendet sind.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-60-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "In welche Stadt des Reiches der König innerhalb des Reiches kommt, dort sind ihm Zoll und Münze ledig, und in welches Land er kommt, dort ist ihm das Gericht ledig, so dass er alle Klagen richten darf, die vor Gericht nicht begonnen oder noch nicht beendet sind.",
+          "adressat": "rolle:koenig",
+          "modalitaet": "ist",
+          "handlung": "in jeder Reichsstadt, in die er kommt, sind ihm Zoll, Münze und Gericht ledig",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "In welike stat des rikes de coningh cumpt binnen den rike, dar is eme ledich toln unde munte, unde in welich lant he cumpt, dar is eme ledich dat richte, dat he wol richten mot alle de claghe, de uor richte nicht begunt, oc nicht ent ne sin.",
+          "beleg": "lr-iii-60 § 2",
+          "begriffe": [
+            "begriff:zoll",
+            "begriff:muenze",
+            "begriff:gerichtsstand"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-60-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. III 60 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "84",
         "zeile": 3,
@@ -116,15 +266,152 @@
       },
       "text_ocr": "Swen de coningh oc aller erst in dat lant campt, so solen eme ledich sin alle uanghenen uppe recht, unde men Bai se uor eme hringhen unde mit rechte uorwinnen eder mit reclite laten, so men se erst besenden mach, se« er der tid, dat se de I coningh eschede to rechte eder sine hoden, to den manne suluen eder to den houe eder to den hus, dar se uanghen sin eder hehbet ghewesen. Weygheret men se uore to hringhende, sint men se to rechte eschet heuet, unde men des tuch heuet an des coninghes hoden, men dot to hant in achte alle de se uenghen, unde borch unde lüde, de se weder recht haldet.",
       "text_original": {
-        "text": "Swen de coningh oc aller erst in dat lant campt, so solen eme ledich sin alle uanghenen uppe recht, unde men Bai se uor eme hringhen unde mit rechte uorwinnen eder mit reclite laten, so men se erst besenden mach, se« er der tid, dat se de I coningh eschede to rechte eder sine hoden, to den manne suluen eder to den houe eder to den hus, dar se uanghen sin eder hehbet ghewesen. Weygheret men se uore to hringhende, sint men se to rechte eschet heuet, unde men des tuch heuet an des coninghes hoden, men dot to hant in achte alle de se uenghen, unde borch unde lüde, de se weder recht haldet.",
-        "provenienz": "quelle"
+        "text": "Swen de coningh oc aller erst in dat lant cumpt, so solen eme ledich sin alle uanghenen uppe recht, unde men sal se uor eme bringhen unde mit rechte uorwinnen eder mit rechte laten, so men se erst besenden mach, seder der tid, dat se de coningh eschede to rechte eder sine boden, to den manne suluen eder to den houe eder to den hus, dar se uanghen sin eder hebbet ghewesen. Weygheret men se uore to bringhende, sint men se to rechte eschet heuet, unde men des tuch heuet an des coninghes boden, men dot to hant in achte alle de se uenghen, unde borch unde lüde, de se weder recht haldet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "campt,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "cumpt,",
+          "beleg_druck": "Druckbild Lübben S. 84"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Bai",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sal",
+          "beleg_druck": "Druckbild Lübben S. 84"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hringhen unde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bringhen unde",
+          "beleg_druck": "Druckbild Lübben S. 84"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "reclite",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "rechte",
+          "beleg_druck": "Druckbild Lübben S. 84"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "se« er",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "seder",
+          "beleg_druck": "Druckbild Lübben S. 84"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "I coningh",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "coningh",
+          "beleg_druck": "Druckbild Lübben S. 84"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hoden, to",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "boden, to",
+          "beleg_druck": "Druckbild Lübben S. 84"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hehbet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hebbet",
+          "beleg_druck": "Druckbild Lübben S. 84"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hringhende,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bringhende,",
+          "beleg_druck": "Druckbild Lübben S. 84"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hoden, men",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "boden, men",
+          "beleg_druck": "Druckbild Lübben S. 84"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Swen",
+          "provenienz": "ki-entwurf",
+          "art": "unsicher",
+          "lesung": "seder",
+          "beleg_druck": "Druckbild Lübben S. 84",
+          "hinweis": "„seder“: Im Druck beschädigt („se..er“); als „seder“ gelesen"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wenn der König zum ersten Mal in das Land kommt, sollen ihm alle Gefangenen nach Recht ledig sein, und man soll sie vor ihn bringen und mit Recht überführen oder mit Recht freilassen, sobald man sie herbeischaffen kann, seit der Zeit, dass der König oder seine Boten sie zu Recht forderten bei den Männern selbst, am Hof oder im Haus, wo sie gefangen sind oder gewesen sind. Verweigert man, sie vorzuführen, nachdem man sie zu Recht gefordert hat, und hat man dafür Zeugen an des Königs Boten, so tut man sofort alle in die Acht, die sie fingen, und Burg und Leute, die sie gegen das Recht festhalten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-60-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wenn der König zum ersten Mal in das Land kommt, sollen ihm alle Gefangenen nach Recht ledig sein, und man soll sie vor ihn bringen und mit Recht überführen oder mit Recht freilassen, sobald man sie herbeischaffen kann, seit der Zeit, dass der König oder seine Boten sie zu Recht forderten bei den Männern selbst, am Hof oder im Haus, wo sie gefangen sind oder gewesen sind.",
+          "adressat": "rolle:koenig",
+          "modalitaet": "ist",
+          "handlung": "beim ersten Kommen ins Land sind ihm alle Gefangenen ledig und werden vor ihn gebracht",
+          "objekt": null,
+          "objekt_rolle": "rolle:gefangener",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swen de coningh oc aller erst in dat lant cumpt, so solen eme ledich sin alle uanghenen uppe recht, unde men sal se uor eme bringhen unde mit rechte uorwinnen eder mit rechte laten, so men se erst besenden mach, seder der tid, dat se de coningh eschede to rechte eder sine boden, to den manne suluen eder to den houe eder to den hus, dar se uanghen sin eder hebbet ghewesen.",
+          "beleg": "lr-iii-60 § 3",
+          "begriffe": [
+            "begriff:gerichtsstand"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-60-s3-r2",
+          "typ": "Rechtssatz",
+          "satz": "Verweigert man, sie vorzuführen, nachdem man sie zu Recht gefordert hat, und hat man dafür Zeugen an des Königs Boten, so tut man sofort alle in die Acht, die sie fingen, und Burg und Leute, die sie gegen das Recht festhalten.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "in die Acht getan, wenn sie dem König Gefangene verweigert",
+          "objekt": null,
+          "objekt_rolle": "rolle:gefangener",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Weygheret men se uore to bringhende, sint men se to rechte eschet heuet, unde men des tuch heuet an des coninghes boden, men dot to hant in achte alle de se uenghen, unde borch unde lüde, de se weder recht haldet.",
+          "beleg": "lr-iii-60 § 3",
+          "begriffe": [
+            "begriff:reichsacht",
+            "begriff:burg"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-36",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 36,
   "zitierform": "Lnr. 36",
@@ -17,21 +17,38 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:auflassung",
+      "begriff:belehnung"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsmann",
+      "rolle:lehnsherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-39",
+      "art": "inhaltlich",
+      "grund": "Auflassung",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-36-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 36 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "V",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "118",
         "zeile": 6,
@@ -50,15 +67,93 @@
       },
       "text_ocr": "V* Let en man sirne berren göd up also beschedenlike, dat liet enen andren lene, wil it de berre suluen bebalden unde gheneme nicht lenen, he ne heuet dar nin recht to, wante it nis eme nicht upghelaten, mer gheneme to lenende.",
       "text_original": {
-        "text": "V* Let en man sirne berren göd up also beschedenlike, dat liet enen andren lene, wil it de berre suluen bebalden unde gheneme nicht lenen, he ne heuet dar nin recht to, wante it nis eme nicht upghelaten, mer gheneme to lenende.",
-        "provenienz": "quelle"
+        "text": "Let en man sime herren göd up also beschedenlike, dat het enen andren lene, wil it de herre suluen behalden unde gheneme nicht lenen, he ne heuet dar nin recht to, wante it nis eme nicht upghelaten, mer gheneme to lenende.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "V* Let",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Let",
+          "beleg_druck": "Druckbild Lübben S. 118"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sirne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sime",
+          "beleg_druck": "Druckbild Lübben S. 118"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herren",
+          "beleg_druck": "Druckbild Lübben S. 118"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "liet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "het",
+          "beleg_druck": "Druckbild Lübben S. 118"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre suluen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre suluen",
+          "beleg_druck": "Druckbild Lübben S. 118"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bebalden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "behalden",
+          "beleg_druck": "Druckbild Lübben S. 118"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Lässt ein Mann seinem Herrn Gut unter der Bedingung auf, dass er es einem anderen verleihe, und will der Herr es selbst behalten und niemandem verleihen, so hat er kein Recht dazu; denn es ist ihm nicht aufgelassen, sondern um es jenem zu verleihen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-36-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Lässt ein Mann seinem Herrn Gut unter der Bedingung auf, dass er es einem anderen verleihe, und will der Herr es selbst behalten und niemandem verleihen, so hat er kein Recht dazu; denn es ist ihm nicht aufgelassen, sondern um es jenem zu verleihen.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf_nicht",
+          "handlung": "bedingt aufgelassenes Gut selbst behalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Let en man sime herren göd up also beschedenlike, dat het enen andren lene, wil it de herre suluen behalden unde gheneme nicht lenen, he ne heuet dar nin recht to, wante it nis eme nicht upghelaten, mer gheneme to lenende.",
+          "beleg": "lehnrecht-36 § 1",
+          "begriffe": [
+            "begriff:auflassung",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

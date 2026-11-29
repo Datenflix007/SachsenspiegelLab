@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-16",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 16,
   "zitierform": "Ldr. III 16",
@@ -17,14 +17,32 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:klage",
+      "begriff:vormundschaft",
+      "begriff:rechtlosigkeit",
+      "begriff:reichsacht",
+      "begriff:verfestung"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:richter",
+      "rolle:rechtloser",
+      "rolle:verfesteter",
+      "rolle:klaeger"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-48",
+      "art": "inhaltlich",
+      "grund": "Kein Vormund für Rechtlose",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-16-s1",
@@ -50,14 +68,34 @@
       "text_ocr": "De richtere noch nin man ne mach nemende uan siner claghe wisen, ane de, uppe den de claghe gad.",
       "text_original": {
         "text": "De richtere noch nin man ne mach nemende uan siner claghe wisen, ane de, uppe den de claghe gad.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Weder der Richter noch sonst jemand kann einen Mann von seiner Klage abweisen außer dem, gegen den die Klage geht.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-16-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Weder der Richter noch sonst jemand kann einen Mann von seiner Klage abweisen außer dem, gegen den die Klage geht.",
+          "adressat": "rolle:richter",
+          "modalitaet": "darf_nicht",
+          "handlung": "jemanden von seiner Klage abweisen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "der Beklagte",
+          "wortlaut": "De richtere noch nin man ne mach nemende uan siner claghe wisen, ane de, uppe den de claghe gad.",
+          "beleg": "lr-iii-16 § 1",
+          "begriffe": [
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-16-s2",
@@ -83,21 +121,55 @@
       "text_ocr": "Rechtelose lüde ne solen ninen uoremunden hebben.",
       "text_original": {
         "text": "Rechtelose lüde ne solen ninen uoremunden hebben.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Rechtlose Leute sollen keinen Vormund haben.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-16-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Rechtlose Leute sollen keinen Vormund haben.",
+          "adressat": "rolle:rechtloser",
+          "modalitaet": "darf_nicht",
+          "handlung": "einen Vormund haben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Rechtelose lüde ne solen ninen uoremunden hebben.",
+          "beleg": "lr-iii-16 § 2",
+          "begriffe": [
+            "begriff:vormundschaft",
+            "begriff:rechtlosigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-16-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. III 16 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "69",
         "zeile": 18,
@@ -116,14 +188,55 @@
       "text_ocr": "Des rikes achteren unde uoruesten luden ne darf nin man antworden, of se claghet. Claghet men uppe se, se moten antworden binnen deme richte, dar se uoruestet sin.",
       "text_original": {
         "text": "Des rikes achteren unde uoruesten luden ne darf nin man antworden, of se claghet. Claghet men uppe se, se moten antworden binnen deme richte, dar se uoruestet sin.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Den Geächteten des Reiches und Verfesteten braucht niemand zu antworten, wenn sie klagen. Klagt man gegen sie, so müssen sie innerhalb des Gerichts antworten, in dem sie verfestet sind.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-16-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Den Geächteten des Reiches und Verfesteten braucht niemand zu antworten, wenn sie klagen.",
+          "adressat": "rolle:verfesteter",
+          "modalitaet": "darf_nicht",
+          "handlung": "ebenso wie der Reichsächter Antwort auf seine Klage verlangen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Des rikes achteren unde uoruesten luden ne darf nin man antworden, of se claghet.",
+          "beleg": "lr-iii-16 § 3",
+          "begriffe": [
+            "begriff:verfestung",
+            "begriff:reichsacht",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-16-s3-r2",
+          "typ": "Rechtssatz",
+          "satz": "Klagt man gegen sie, so müssen sie innerhalb des Gerichts antworten, in dem sie verfestet sind.",
+          "adressat": "rolle:verfesteter",
+          "modalitaet": "muss",
+          "handlung": "im Gericht der Verfestung auf Klagen antworten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Claghet men uppe se, se moten antworden binnen deme richte, dar se uoruestet sin.",
+          "beleg": "lr-iii-16 § 3",
+          "begriffe": [
+            "begriff:verfestung",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

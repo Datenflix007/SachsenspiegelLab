@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-79",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 79,
   "zitierform": "Ldr. III 79",
@@ -17,21 +17,46 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:dorfrecht",
+      "begriff:zins",
+      "begriff:gerichtsstand"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:bauer",
+      "rolle:dorfherr",
+      "rolle:richter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-55",
+      "art": "inhaltlich",
+      "grund": "Dorfgemeinde",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-iii-86",
+      "art": "inhaltlich",
+      "grund": "Allmende",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-79-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 79 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "91",
         "zeile": 6,
@@ -49,22 +74,116 @@
       },
       "text_ocr": "Swar bure en nye dorp besettet uan wilder wortelen, den mach des dovpes herre wol gheuen eruetinsrecht an den göde, al ne sin se tu den göde nicht gheboren. Nin recht ne mach he auer en gheuen noch se suluen kesen, dar se des Landes richtere sin recht mede breken eder sin wedde mede minueren ofte meren moghen.",
       "text_original": {
-        "text": "Swar bure en nye dorp besettet uan wilder wortelen, den mach des dovpes herre wol gheuen eruetinsrecht an den göde, al ne sin se tu den göde nicht gheboren. Nin recht ne mach he auer en gheuen noch se suluen kesen, dar se des Landes richtere sin recht mede breken eder sin wedde mede minueren ofte meren moghen.",
-        "provenienz": "quelle"
+        "text": "Swar bure en nye dorp besettet uan wilder wortelen, den mach des dorpes herre wol gheuen eruetinsrecht an den göde, al ne sin se to den göde nicht gheboren. Nin recht ne mach he auer en gheuen noch se suluen kesen, dar se des landes richtere sin recht mede breken eder sin wedde mede minneren ofte meren moghen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dovpes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dorpes",
+          "beleg_druck": "Druckbild Lübben S. 91"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tu",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "to",
+          "beleg_druck": "Druckbild Lübben S. 91"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Landes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "landes",
+          "beleg_druck": "Druckbild Lübben S. 91"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "minueren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "minneren",
+          "beleg_druck": "Druckbild Lübben S. 91"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "meren moghen",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 91",
+          "hinweis": "„moghen“ kursiv, fehlt Hs. (Fn. 1)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wo Bauern ein neues Dorf aus wilder Wurzel besiedeln, denen kann der Herr des Dorfes Erbzinsrecht an dem Gut geben, auch wenn sie zu dem Gut nicht geboren sind. Er kann ihnen aber kein Recht geben, noch können sie selbst eines wählen, durch das sie das Recht des Landrichters brechen oder sein Gewette mindern oder mehren könnten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-79-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wo Bauern ein neues Dorf aus wilder Wurzel besiedeln, denen kann der Herr des Dorfes Erbzinsrecht an dem Gut geben, auch wenn sie zu dem Gut nicht geboren sind.",
+          "adressat": "rolle:dorfherr",
+          "modalitaet": "darf",
+          "handlung": "Siedlern aus wilder Wurzel Erbzinsrecht geben",
+          "objekt": null,
+          "objekt_rolle": "rolle:bauer",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swar bure en nye dorp besettet uan wilder wortelen, den mach des dorpes herre wol gheuen eruetinsrecht an den göde, al ne sin se to den göde nicht gheboren.",
+          "beleg": "lr-iii-79 § 1",
+          "begriffe": [
+            "begriff:dorfrecht",
+            "begriff:zins"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-79-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Er kann ihnen aber kein Recht geben, noch können sie selbst eines wählen, durch das sie das Recht des Landrichters brechen oder sein Gewette mindern oder mehren könnten.",
+          "adressat": "rolle:dorfherr",
+          "modalitaet": "darf_nicht",
+          "handlung": "ein Dorfrecht geben, das das Recht oder Gewette des Landrichters beeinträchtigt",
+          "objekt": null,
+          "objekt_rolle": "rolle:richter",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Nin recht ne mach he auer en gheuen noch se suluen kesen, dar se des landes richtere sin recht mede breken eder sin wedde mede minneren ofte meren moghen.",
+          "beleg": "lr-iii-79 § 1",
+          "begriffe": [
+            "begriff:dorfrecht",
+            "begriff:gewette"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-79-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. III 79 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "91",
         "zeile": 11,
@@ -82,15 +201,69 @@
       },
       "text_ocr": "Nin vtwendich man is plichtich in den dorpe to antwordene na eren snnderliken dorprechte, mer na menen lautrechte, he ne clagiie dar uppe erue eder uppe göt eder uppe schult.",
       "text_original": {
-        "text": "Nin vtwendich man is plichtich in den dorpe to antwordene na eren snnderliken dorprechte, mer na menen lautrechte, he ne clagiie dar uppe erue eder uppe göt eder uppe schult.",
-        "provenienz": "quelle"
+        "text": "Nin vtwendich man is plichtich in den dorpe to antwordene na eren sunderliken dorprechte, mer na menen lantrechte, he ne claghe dar uppe erue eder uppe göt eder uppe schult.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "snnderliken",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sunderliken",
+          "beleg_druck": "Druckbild Lübben S. 91"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lautrechte,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lantrechte,",
+          "beleg_druck": "Druckbild Lübben S. 91"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "clagiie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "claghe",
+          "beleg_druck": "Druckbild Lübben S. 91"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Kein Auswärtiger ist verpflichtet, im Dorf nach ihrem besonderen Dorfrecht zu antworten, sondern nach gemeinem Landrecht, es sei denn, er klagt dort auf Erbe, Gut oder Schuld.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-79-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Kein Auswärtiger ist verpflichtet, im Dorf nach ihrem besonderen Dorfrecht zu antworten, sondern nach gemeinem Landrecht, es sei denn, er klagt dort auf Erbe, Gut oder Schuld.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "als Auswärtiger die Antwort nach Dorfrecht verweigern",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wer dort auf Erbe, Gut oder Schuld klagt",
+          "wortlaut": "Nin vtwendich man is plichtich in den dorpe to antwordene na eren sunderliken dorprechte, mer na menen lantrechte, he ne claghe dar uppe erue eder uppe göt eder uppe schult.",
+          "beleg": "lr-iii-79 § 2",
+          "begriffe": [
+            "begriff:dorfrecht",
+            "begriff:gerichtsstand"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-79-s3",
@@ -116,14 +289,34 @@
       "text_ocr": "Swar de man claghet, dar mot he antworden ane to camprechte, of men up ene claghet.",
       "text_original": {
         "text": "Swar de man claghet, dar mot he antworden ane to camprechte, of men up ene claghet.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Wo der Mann klagt, dort muss er auch antworten, außer im Kampfrecht, wenn man gegen ihn klagt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-79-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wo der Mann klagt, dort muss er auch antworten, außer im Kampfrecht, wenn man gegen ihn klagt.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "muss",
+          "handlung": "dort auch antworten, wo er klagt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "Kampf",
+          "wortlaut": "Swar de man claghet, dar mot he antworden ane to camprechte, of men up ene claghet.",
+          "beleg": "lr-iii-79 § 3",
+          "begriffe": [
+            "begriff:gerichtsstand"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

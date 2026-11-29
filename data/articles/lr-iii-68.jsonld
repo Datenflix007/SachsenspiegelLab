@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-68",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 68,
   "zitierform": "Ldr. III 68",
@@ -17,21 +17,40 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:burg",
+      "begriff:strafe",
+      "begriff:geruefte"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:richter",
+      "rolle:bauer",
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-66",
+      "art": "inhaltlich",
+      "grund": "Burgenbau",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-68-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 68 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "87",
         "zeile": 2,
@@ -50,15 +69,80 @@
       },
       "text_ocr": "De richtere sal to ersten mit enen bile dre slaghe slan an ene borch eder an en bowe, dat mit ordelen uordelt is; dar solen de lantlude to helpen mit howende unde mit rammende; nicht ne sal men bernen, noch holt noch sten dannen uoren, noch nicht des dar up is, it ne si rofliken dar up gheuort. Tud sie dar ieman mit rechte to, de uoret dannen. Den grauen unde den berch sal men euenen mit Spaden.",
       "text_original": {
-        "text": "De richtere sal to ersten mit enen bile dre slaghe slan an ene borch eder an en bowe, dat mit ordelen uordelt is; dar solen de lantlude to helpen mit howende unde mit rammende; nicht ne sal men bernen, noch holt noch sten dannen uoren, noch nicht des dar up is, it ne si rofliken dar up gheuort. Tud sie dar ieman mit rechte to, de uoret dannen. Den grauen unde den berch sal men euenen mit Spaden.",
-        "provenienz": "quelle"
+        "text": "De richtere sal to ersten mit enen bile dre slaghe slan an ene borch eder an en bowe, dat mit ordelen uordelt is; dar solen de lantlude to helpen mit howende unde mit rammende; nicht ne sal men bernen, noch holt noch sten dannen uoren, noch nicht des dar up is, it ne si rofliken dar up gheuort. Tud sic dar ieman mit rechte to, de uoret dannen. Den grauen unde den berch sal men euenen mit spaden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 87"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Spaden.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "spaden.",
+          "beleg_druck": "Druckbild Lübben S. 87"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "to ersten",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 87",
+          "hinweis": "Fn. 1: Tafel: to den ersten"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Richter soll zuerst mit einem Beil drei Schläge an eine Burg oder ein Gebäude schlagen, das mit Urteilen verurteilt ist; dazu sollen die Landleute mit Hauen und Rammen helfen. Man soll nichts verbrennen, weder Holz noch Stein wegführen, noch etwas, das darauf ist, es sei denn, es ist als Raubgut hinaufgebracht worden. Beansprucht es jemand mit Recht, so führe er es weg. Den Graben und den Wall soll man mit Spaten einebnen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-68-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Richter soll zuerst mit einem Beil drei Schläge an eine Burg oder ein Gebäude schlagen, das mit Urteilen verurteilt ist; dazu sollen die Landleute mit Hauen und Rammen helfen.",
+          "adressat": "rolle:richter",
+          "modalitaet": "muss",
+          "handlung": "an der verurteilten Burg die ersten drei Schläge tun; die Landleute helfen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De richtere sal to ersten mit enen bile dre slaghe slan an ene borch eder an en bowe, dat mit ordelen uordelt is; dar solen de lantlude to helpen mit howende unde mit rammende;",
+          "beleg": "lr-iii-68 § 1",
+          "begriffe": [
+            "begriff:burg",
+            "begriff:strafe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-68-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Man soll nichts verbrennen, weder Holz noch Stein wegführen, noch etwas, das darauf ist, es sei denn, es ist als Raubgut hinaufgebracht worden.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "beim Burgenbruch brennen oder Sachen wegführen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "Raubgut",
+          "wortlaut": "nicht ne sal men bernen, noch holt noch sten dannen uoren, noch nicht des dar up is, it ne si rofliken dar up gheuort.",
+          "beleg": "lr-iii-68 § 1",
+          "begriffe": [
+            "begriff:burg"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-68-s2",
@@ -84,14 +168,36 @@
       "text_ocr": "Al de in den richte seten sin, solen dar to helpen bi eres sulues spise, of se dar to ladet werdet mit gheruchte.",
       "text_original": {
         "text": "Al de in den richte seten sin, solen dar to helpen bi eres sulues spise, of se dar to ladet werdet mit gheruchte.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Alle, die im Gericht ansässig sind, sollen auf eigene Kost dabei helfen, wenn sie mit dem Gerüfte dazu geladen werden.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-68-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Alle, die im Gericht ansässig sind, sollen auf eigene Kost dabei helfen, wenn sie mit dem Gerüfte dazu geladen werden.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "als Gerichtseingesessener auf eigene Kost beim Burgenbruch helfen, wenn mit dem Gerüfte geladen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Al de in den richte seten sin, solen dar to helpen bi eres sulues spise, of se dar to ladet werdet mit gheruchte.",
+          "beleg": "lr-iii-68 § 2",
+          "begriffe": [
+            "begriff:burg",
+            "begriff:geruefte",
+            "begriff:gerichtspflicht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-28",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 28,
   "zitierform": "Lnr. 28",
@@ -17,21 +17,40 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:auflassung",
+      "begriff:lehnsfolge"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:sohn",
+      "rolle:lehnsherr",
+      "rolle:lehnsmann",
+      "rolle:oberherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-56",
+      "art": "inhaltlich",
+      "grund": "Teilung des Lehens",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-28-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 28 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "115",
         "zeile": 26,
@@ -49,22 +68,64 @@
       },
       "text_ocr": "De sone ne mot oc des mannes göd nicht * twien mit latene, it ne si dat het uan mer herren hebbe dan uan enen. Lat auer het weder recht, de minnere del uolghet deme merren.",
       "text_original": {
-        "text": "De sone ne mot oc des mannes göd nicht * twien mit latene, it ne si dat het uan mer herren hebbe dan uan enen. Lat auer het weder recht, de minnere del uolghet deme merren.",
-        "provenienz": "quelle"
+        "text": "De sone ne mot oc des mannes göd nicht twien mit latene, it ne si dat het uan mer herren hebbe dan uan enen. Lat auer het weder recht, de minnere del uolghet deme merren.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "* twien",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "twien",
+          "beleg_druck": "Druckbild Lübben S. 115"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Sohn darf auch das Gut des Mannes nicht durch Auflassung teilen, es sei denn, er hat es von mehr als einem Herrn. Lässt er es aber gegen das Recht auf, so folgt der kleinere Teil dem größeren.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-28-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Sohn darf auch das Gut des Mannes nicht durch Auflassung teilen, es sei denn, er hat es von mehr als einem Herrn. Lässt er es aber gegen das Recht auf, so folgt der kleinere Teil dem größeren.",
+          "adressat": "rolle:sohn",
+          "modalitaet": "darf_nicht",
+          "handlung": "das Gut des Mannes durch Auflassung teilen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": "wenn er es von mehreren Herren hat",
+          "wortlaut": "De sone ne mot oc des mannes göd nicht twien mit latene, it ne si dat het uan mer herren hebbe dan uan enen. Lat auer het weder recht, de minnere del uolghet deme merren.",
+          "beleg": "lehnrecht-28 § 1",
+          "begriffe": [
+            "begriff:auflassung",
+            "begriff:lehnsfolge"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-28-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 28 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "115",
         "zeile": 29,
@@ -83,14 +144,35 @@
       "text_ocr": "Of de herre lat des mannes god den minneren del, den he uan eme heuet, dat ne darf he uan nemene untfan wan uan deme oueren herren.",
       "text_original": {
         "text": "Of de herre lat des mannes god den minneren del, den he uan eme heuet, dat ne darf he uan nemene untfan wan uan deme oueren herren.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Lässt der Herr den kleineren Teil des Gutes seines Mannes auf, den dieser von ihm hat, so braucht der Mann ihn von niemandem zu empfangen außer vom oberen Herrn.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-28-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Lässt der Herr den kleineren Teil des Gutes seines Mannes auf, den dieser von ihm hat, so braucht der Mann ihn von niemandem zu empfangen außer vom oberen Herrn.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "den aufgelassenen kleineren Teil allein vom oberen Herrn empfangen",
+          "objekt": null,
+          "objekt_rolle": "rolle:oberherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Of de herre lat des mannes god den minneren del, den he uan eme heuet, dat ne darf he uan nemene untfan wan uan deme oueren herren.",
+          "beleg": "lehnrecht-28 § 2",
+          "begriffe": [
+            "begriff:auflassung",
+            "begriff:lehnsfolge"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

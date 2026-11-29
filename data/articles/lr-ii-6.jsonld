@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-6",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 6,
   "zitierform": "Ldr. II 6",
@@ -17,14 +17,35 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:busse-wergeld",
+      "begriff:zeugenbeweis",
+      "begriff:gerichtspflicht",
+      "begriff:urteilsschelte",
+      "begriff:verfuegung"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-65",
+      "art": "inhaltlich",
+      "grund": "Beweis der Zahlung",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-ii-12",
+      "art": "inhaltlich",
+      "grund": "Urteilsschelte",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-6-s1",
@@ -41,22 +62,71 @@
       },
       "text_ocr": "Swe sine rechten böte uorsprekt uor gherichte, de ne heuet nine böte mer.",
       "text_original": {
-        "text": "Swe sine rechten böte uorsprekt uor gherichte, de ne heuet nine böte mer.",
-        "provenienz": "quelle"
+        "text": "Swe sine rechten bote uorsprekt uor gherichte, de ne heuet nine bote mer.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte uorsprekt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote uorsprekt",
+          "beleg_druck": "Druckbild Lübben S. 39"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte mer.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote mer.",
+          "beleg_druck": "Druckbild Lübben S. 39"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer seine rechte Buße vor Gericht durch Worte verwirkt, hat keine Buße mehr.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-6-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer seine rechte Buße vor Gericht durch Worte verwirkt, hat keine Buße mehr.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "die Buße verlieren, wenn er sie vor Gericht mit Worten verwirkt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe sine rechten bote uorsprekt uor gherichte, de ne heuet nine bote mer.",
+          "beleg": "lr-ii-6 § 1",
+          "begriffe": [
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-6-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. II 6 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": null,
       "handschrift": {
         "seiten": [
@@ -66,22 +136,56 @@
       },
       "text_ocr": "Alle uorguldene schult sal de man vulbringheu sulf dridde, de it saghen unde horden.",
       "text_original": {
-        "text": "Alle uorguldene schult sal de man vulbringheu sulf dridde, de it saghen unde horden.",
-        "provenienz": "quelle"
+        "text": "Alle uorguldene schult sal de man vulbringhen sulf dridde, de it saghen unde horden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vulbringheu",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vulbringhen",
+          "beleg_druck": "Druckbild Lübben S. 39"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Jede bezahlte Schuld soll der Mann selbdritt beweisen, mit Leuten, die es gesehen und gehört haben.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-6-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Jede bezahlte Schuld soll der Mann selbdritt beweisen, mit Leuten, die es gesehen und gehört haben.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "bezahlte Schuld selbdritt beweisen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Alle uorguldene schult sal de man vulbringhen sulf dridde, de it saghen unde horden.",
+          "beleg": "lr-ii-6 § 2",
+          "begriffe": [
+            "begriff:zeugenbeweis",
+            "begriff:nachlassschulden"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-6-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. II 6 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": null,
       "handschrift": {
         "seiten": [
@@ -91,15 +195,45 @@
       },
       "text_ocr": "Swe to dinghe nicht ne cumpt, den delt men weddehaft, ofte he dar plichtich is to comende, he ne moghet mit rechte untredem",
       "text_original": {
-        "text": "Swe to dinghe nicht ne cumpt, den delt men weddehaft, ofte he dar plichtich is to comende, he ne moghet mit rechte untredem",
-        "provenienz": "quelle"
+        "text": "Swe to dinghe nicht ne cumpt, den delt men weddehaft, ofte he dar plichtich is to comende, he ne moghet mit rechte untreden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "untredem",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "untreden.",
+          "beleg_druck": "Druckbild Lübben S. 39"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer nicht zum Ding kommt, obwohl er dazu verpflichtet ist, den erklärt man für gewettepflichtig, es sei denn, er kann sich mit Recht entschuldigen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-6-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer nicht zum Ding kommt, obwohl er dazu verpflichtet ist, den erklärt man für gewettepflichtig, es sei denn, er kann sich mit Recht entschuldigen.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "gewettepflichtig, wenn er pflichtwidrig nicht zum Ding kommt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn er sich mit Recht entschuldigt",
+          "wortlaut": "Swe to dinghe nicht ne cumpt, den delt men weddehaft, ofte he dar plichtich is to comende, he ne moghet mit rechte untreden.",
+          "beleg": "lr-ii-6 § 3",
+          "begriffe": [
+            "begriff:gerichtspflicht",
+            "begriff:gewette"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-6-s4",
@@ -116,15 +250,79 @@
       },
       "text_ocr": "Swelke gaue de man sud, eder swelik ordel he vinden hört, ne wederredet het to haut nicht, seder ne mach hes mäht wederreden.",
       "text_original": {
-        "text": "Swelke gaue de man sud, eder swelik ordel he vinden hört, ne wederredet het to haut nicht, seder ne mach hes mäht wederreden.",
-        "provenienz": "quelle"
+        "text": "Swelke gaue de man sud, eder swelik ordel he vinden hort, ne wederredet het to hant nicht, seder ne mach hes nicht wederreden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hört,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hort,",
+          "beleg_druck": "Druckbild Lübben S. 39"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "haut",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hant",
+          "beleg_druck": "Druckbild Lübben S. 39"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mäht",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nicht",
+          "beleg_druck": "Druckbild Lübben S. 39"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wederreden",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 39",
+          "hinweis": "„nicht wederreden“: „t“ kursiv; Fn. 3: Hs. nich"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Welche Gabe jemand geschehen sieht oder welches Urteil er finden hört, wenn er dem nicht sofort widerspricht, so kann er es später nicht mehr anfechten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-6-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Welche Gabe jemand geschehen sieht oder welches Urteil er finden hört, wenn er dem nicht sofort widerspricht, so kann er es später nicht mehr anfechten.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "einer Gabe oder einem Urteil sofort widersprechen, sonst ist es endgültig",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swelke gaue de man sud, eder swelik ordel he vinden hort, ne wederredet het to hant nicht, seder ne mach hes nicht wederreden.",
+          "beleg": "lr-ii-6 § 4",
+          "begriffe": [
+            "begriff:verfuegung",
+            "begriff:urteilsschelte",
+            "begriff:verschweigung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

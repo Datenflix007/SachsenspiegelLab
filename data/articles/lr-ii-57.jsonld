@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-57",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 57,
   "zitierform": "Ldr. II 57",
@@ -17,21 +17,37 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:gewere",
+      "begriff:busse-wergeld"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-44",
+      "art": "inhaltlich",
+      "grund": "Gewere",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-57-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 57 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "59",
         "zeile": 5,
@@ -49,15 +65,79 @@
       },
       "text_ocr": "Alne si en god manighes maunes, also dat it ene uan den andren hebbe, swat so men uppe den göde dot, dat sal Dien den beteren, det göt in ledechliken weren heuet, unde anders nimanue.",
       "text_original": {
-        "text": "Alne si en god manighes maunes, also dat it ene uan den andren hebbe, swat so men uppe den göde dot, dat sal Dien den beteren, det göt in ledechliken weren heuet, unde anders nimanue.",
-        "provenienz": "quelle"
+        "text": "Alne si en god manighes mannes, also dat it ene uan den andren hebbe, swat so men uppe den göde dot, dat sal men den beteren, det göt in ledechliken weren heuet, unde anders nimanne.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "maunes,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mannes,",
+          "beleg_druck": "Druckbild Lübben S. 59"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Dien",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "men",
+          "beleg_druck": "Druckbild Lübben S. 59"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nimanue.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nimanne.",
+          "beleg_druck": "Druckbild Lübben S. 59"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dat it ene",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 59",
+          "hinweis": "Fn. 2: Hs. eme"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
-        "text": "Auch wenn ein Gut vielen Männern gehört, so dass es einer vom anderen hat: Was man auf dem Gut tut, soll der bessern, der das Gut in lediger Gewere hat, und niemand sonst.",
-        "provenienz": "ki-entwurf"
+        "text": "Auch wenn ein Gut vielen Männern gehört, so dass es einer vom anderen hat: Was man auf dem Gut tut, soll man dem bessern, der das Gut in lediger Gewere hat, und niemandem sonst.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "„dat sal men den beteren“: Büßer ist der Täter, Empfänger der Inhaber der ledigen Gewere; frühere Übertragung am Druck berichtigt."
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-57-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Auch wenn ein Gut vielen Männern gehört, so dass es einer vom anderen hat: Was man auf dem Gut tut, soll man dem bessern, der das Gut in lediger Gewere hat, und niemandem sonst.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "Frevel auf dem Gut dem in lediger Gewere büßen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Alne si en god manighes mannes, also dat it ene uan den andren hebbe, swat so men uppe den göde dot, dat sal men den beteren, det göt in ledechliken weren heuet, unde anders nimanne.",
+          "beleg": "lr-ii-57 § 1",
+          "begriffe": [
+            "begriff:gewere",
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

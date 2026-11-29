@@ -85,7 +85,7 @@ export function renderAsk(ctx) {
         <textarea id="askQ" name="q" rows="1" placeholder="Frage zum Sachsenspiegel, z. B. „Wer ist Vormund einer Witwe?“" autocomplete="off">${q0}</textarea>
         <button class="btn btn--primary" type="submit" data-send>Fragen</button>
       </form>
-      <p class="chat-note">Ausgewertet sind bisher Ldr. I 1–3, 31 und 41–47; Übersetzungen und Rechtssätze sind KI-Entwürfe. Kein Rechtsrat.</p>
+      <p class="chat-note">Ausgewertet sind alle 313 Artikel (Vorrede, Landrecht I–III, Lehnrecht); Übersetzungen und Rechtssätze sind KI-Entwürfe. Kein Rechtsrat.</p>
     </section>
   </div>`;
 

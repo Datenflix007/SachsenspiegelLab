@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-79",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 79,
   "zitierform": "Lnr. 79",
@@ -17,14 +17,36 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:lehnstag",
+      "begriff:ladung",
+      "begriff:reichsdienst",
+      "begriff:echte-not",
+      "begriff:gerichtspflicht"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsherr",
+      "rolle:lehnsmann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-4",
+      "art": "inhaltlich",
+      "grund": "Reichsdienst",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lehnrecht-65",
+      "art": "inhaltlich",
+      "grund": "Lehnstag",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-79-s1",
@@ -51,14 +73,53 @@
       "text_ocr": "Swen en here deghedinghet sime manne to lenrechte unde sinen mannen bud mit ordelen dar to comende, binnen den deghedinghen ne mach he nin ander utlegghen, dat he en beden moghe to sokende. En ne mach nin ander er herre deghedinghen binnen deghedinghen, wen se in des rikes deneste sin, de wile se irme herren lenrechtes helpen solen uan des rikes haluen af irme gode. Dit moten se auer uppen hilighen gheweren, se suluen eder ere boden.",
       "text_original": {
         "text": "Swen en here deghedinghet sime manne to lenrechte unde sinen mannen bud mit ordelen dar to comende, binnen den deghedinghen ne mach he nin ander utlegghen, dat he en beden moghe to sokende. En ne mach nin ander er herre deghedinghen binnen deghedinghen, wen se in des rikes deneste sin, de wile se irme herren lenrechtes helpen solen uan des rikes haluen af irme gode. Dit moten se auer uppen hilighen gheweren, se suluen eder ere boden.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Wenn ein Herr seinen Mann zum Lehngericht lädt und seinen Mannen mit Urteilen gebietet, dorthin zu kommen, so kann er während dieses Verfahrens kein anderes ansetzen, das er ihnen zu besuchen gebieten könnte. Auch kann ein anderer Herr sie während des Verfahrens nicht laden, wenn sie im Reichsdienst sind, solange sie ihrem Herrn wegen ihres Gutes vom Reich aus zum Lehnrecht helfen sollen. Das müssen sie aber auf die Heiligen beschwören, sie selbst oder ihre Boten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-79-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wenn ein Herr seinen Mann zum Lehngericht lädt und seinen Mannen mit Urteilen gebietet, dorthin zu kommen, so kann er während dieses Verfahrens kein anderes ansetzen, das er ihnen zu besuchen gebieten könnte.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf_nicht",
+          "handlung": "während eines Lehnstags einen weiteren ansetzen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swen en here deghedinghet sime manne to lenrechte unde sinen mannen bud mit ordelen dar to comende, binnen den deghedinghen ne mach he nin ander utlegghen, dat he en beden moghe to sokende.",
+          "beleg": "lehnrecht-79 § 1",
+          "begriffe": [
+            "begriff:lehnstag"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-79-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Auch kann ein anderer Herr sie während des Verfahrens nicht laden, wenn sie im Reichsdienst sind, solange sie ihrem Herrn wegen ihres Gutes vom Reich aus zum Lehnrecht helfen sollen.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf_nicht",
+          "handlung": "fremd geladene Mannen während des Lehnstags laden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn sie es beschwören",
+          "ausnahme": null,
+          "wortlaut": "En ne mach nin ander er herre deghedinghen binnen deghedinghen, wen se in des rikes deneste sin, de wile se irme herren lenrechtes helpen solen uan des rikes haluen af irme gode.",
+          "beleg": "lehnrecht-79 § 1",
+          "begriffe": [
+            "begriff:lehnstag",
+            "begriff:ladung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-79-s2",
@@ -83,24 +144,119 @@
       },
       "text_ocr": "Wirt aucr des rikes hereuart eder hofuart urghe/^ghet undd fJkkheme mit ordelen (jlwboden to rechter tid, deine sin herre deghedinghet heuet to lenrechte, he is des deghedinghes ledieh, wente it emc des rikes not benimpt, erste de not werde bcsccncghet na rechte to den lenrechte.",
       "text_original": {
-        "text": "Wirt aucr des rikes hereuart eder hofuart urghe/^ghet undd fJkkheme mit ordelen (jlwboden to rechter tid, deine sin herre deghedinghet heuet to lenrechte, he is des deghedinghes ledieh, wente it emc des rikes not benimpt, erste de not werde bcsccncghet na rechte to den lenrechte.",
-        "provenienz": "quelle"
+        "text": "Wirt auer des rikes hereuart eder hofuart utgheleghet unde gheneme mit ordelen gheboden to rechter tid, deme sin herre deghedinghet heuet to lenrechte, he is des deghedinghes ledich, wente it eme des rikes not benimpt, erste de not werde besceneghet na rechte to den lenrechte.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "urghe/^ghet undd fJkkheme mit ordelen (jlwboden",
-          "lesung": "utgheleghet unde gheneme mit ordelen gheboden",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "aucr",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "auer",
+          "beleg_druck": "Druckbild Lübben S. 146"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "urghe/^ghet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "utgheleghet",
+          "beleg_druck": "Druckbild Lübben S. 146"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "undd",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 146"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "fJkkheme",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheneme",
+          "beleg_druck": "Druckbild Lübben S. 146"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "(jlwboden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheboden",
+          "beleg_druck": "Druckbild Lübben S. 146"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deme",
+          "beleg_druck": "Druckbild Lübben S. 146"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ledieh,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ledich,",
+          "beleg_druck": "Druckbild Lübben S. 146"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "emc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme",
+          "beleg_druck": "Druckbild Lübben S. 146"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bcsccncghet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "besceneghet",
+          "beleg_druck": "Druckbild Lübben S. 146"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "rikes hereuart",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 146",
+          "hinweis": "„le“ (in utgheleghet), „unde gheneme“ und „gheboden“ kursiv; Fn. 4: Hs. gheghet; die übrigen fehlen Hs. (Fn. 3)"
         }
       ],
       "uebersetzung_frei": {
         "text": "Wird aber eine Reichsheerfahrt oder Hoffahrt angesetzt und dem mit Urteilen zu rechter Zeit geboten, den sein Herr zum Lehngericht geladen hat, so ist er von der Ladung frei, weil ihn die Not des Reiches hindert, sofern die Not nach Recht vor dem Lehngericht glaubhaft gemacht wird.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-79-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wird aber eine Reichsheerfahrt oder Hoffahrt angesetzt und dem mit Urteilen zu rechter Zeit geboten, den sein Herr zum Lehngericht geladen hat, so ist er von der Ladung frei, weil ihn die Not des Reiches hindert, sofern die Not nach Recht vor dem Lehngericht glaubhaft gemacht wird.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "durch gebotene Reichsheerfahrt oder Hoffahrt vom Lehnstag frei",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn die Not rechtmäßig bezeugt wird",
+          "ausnahme": null,
+          "wortlaut": "Wirt auer des rikes hereuart eder hofuart utgheleghet unde gheneme mit ordelen gheboden to rechter tid, deme sin herre deghedinghet heuet to lenrechte, he is des deghedinghes ledich, wente it eme des rikes not benimpt, erste de not werde besceneghet na rechte to den lenrechte.",
+          "beleg": "lehnrecht-79 § 2",
+          "begriffe": [
+            "begriff:lehnstag",
+            "begriff:reichsdienst",
+            "begriff:echte-not"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-79-s3",
@@ -117,15 +273,69 @@
       },
       "text_ocr": "Lantrechtes aucr nc mach en man mit des rikes deneste nicht ledich werden, vvante he mot lantrecht liden ouer sie, de wile he in des rikes deneste is.",
       "text_original": {
-        "text": "Lantrechtes aucr nc mach en man mit des rikes deneste nicht ledich werden, vvante he mot lantrecht liden ouer sie, de wile he in des rikes deneste is.",
-        "provenienz": "quelle"
+        "text": "Lantrechtes auer ne mach en man mit des rikes deneste nicht ledich werden, wante he mot lantrecht liden ouer sic, de wile he in des rikes deneste is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "aucr",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "auer",
+          "beleg_druck": "Druckbild Lübben S. 146–147"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ne",
+          "beleg_druck": "Druckbild Lübben S. 146–147"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vvante",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wante",
+          "beleg_druck": "Druckbild Lübben S. 146–147"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic,",
+          "beleg_druck": "Druckbild Lübben S. 146–147"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Vom Landrecht aber kann ein Mann durch Reichsdienst nicht frei werden, denn er muss das Landrecht über sich ergehen lassen, auch während er im Reichsdienst ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-79-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Vom Landrecht aber kann ein Mann durch Reichsdienst nicht frei werden, denn er muss das Landrecht über sich ergehen lassen, auch während er im Reichsdienst ist.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "auch im Reichsdienst nach Landrecht antworten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Lantrechtes auer ne mach en man mit des rikes deneste nicht ledich werden, wante he mot lantrecht liden ouer sic, de wile he in des rikes deneste is.",
+          "beleg": "lehnrecht-79 § 3",
+          "begriffe": [
+            "begriff:reichsdienst",
+            "begriff:gerichtspflicht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

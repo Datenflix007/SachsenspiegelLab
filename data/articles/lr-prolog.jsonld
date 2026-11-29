@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-prolog",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 0,
   "zitierform": "Ldr. Vorr.",
@@ -17,21 +17,47 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:gottesrecht",
+      "begriff:reich"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:richter",
+      "rolle:koenig",
+      "rolle:christ",
+      "rolle:person",
+      "rolle:sachse"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-1",
+      "art": "inhaltlich",
+      "grund": "Zwei Schwerter",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lehnrecht-78",
+      "art": "inhaltlich",
+      "grund": "Schlusswort",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-prolog-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. Vorr. § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "I",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "11",
         "zeile": 3,
@@ -49,22 +75,129 @@
       },
       "text_ocr": "Des hilighen geystes minne, de Sterke mine sinne, dat ik recht und vnreebt der sassen bescede na godes hulden vnde na der worlde uroraen. Des ne kan ich al ene nicht ghedon, darvmme bid ich tbo helpe alle gode lade de rechtes gered, oft cn ienich rede beiechene, de min dumme sin vormyde, dar dit bok nicht af ne spricht, dat sc dat na rechte besceden na irme sinne/ so set recht weten. Van rechte ne sal nemanne wisen leue noch lede, torn noch gyft.",
       "text_original": {
-        "text": "Des hilighen geystes minne, de Sterke mine sinne, dat ik recht und vnreebt der sassen bescede na godes hulden vnde na der worlde uroraen. Des ne kan ich al ene nicht ghedon, darvmme bid ich tbo helpe alle gode lade de rechtes gered, oft cn ienich rede beiechene, de min dumme sin vormyde, dar dit bok nicht af ne spricht, dat sc dat na rechte besceden na irme sinne/ so set recht weten. Van rechte ne sal nemanne wisen leue noch lede, torn noch gyft.",
-        "provenienz": "quelle"
+        "text": "Des hilighen geystes minne, de sterke mine sinne, dat ik recht und vnrecht der sassen bescede na godes hulden vnde na der worlde uromen. Des ne kan ich al ene nicht ghedon, darvmme bid ich tho helpe alle gode lude de rechtes gered, oft en ienich rede beiechene, de min dumme sin vormyde, dar dit bok nicht af ne spricht, dat se dat na rechte besceden na irme sinne, so set recht weten. Van rechte ne sal nemanne wisen leue noch lede, torn noch gyft.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Sterke",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sterke",
+          "beleg_druck": "Druckbild Lübben S. 11"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vnreebt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vnrecht",
+          "beleg_druck": "Druckbild Lübben S. 11"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uroraen.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uromen.",
+          "beleg_druck": "Druckbild Lübben S. 11"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tbo",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tho",
+          "beleg_druck": "Druckbild Lübben S. 11"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lade",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lude",
+          "beleg_druck": "Druckbild Lübben S. 11"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "cn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "en",
+          "beleg_druck": "Druckbild Lübben S. 11"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sc dat",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "se dat",
+          "beleg_druck": "Druckbild Lübben S. 11"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sinne/",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sinne,",
+          "beleg_druck": "Druckbild Lübben S. 11"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Die Liebe des Heiligen Geistes stärke meine Sinne, damit ich Recht und Unrecht der Sachsen unterscheide, nach Gottes Gnade und zum Nutzen der Welt. Allein vermag ich das nicht; darum bitte ich alle guten Leute, denen am Recht liegt, um Hilfe: Begegnet ihnen ein Fall, den mein schlichter Verstand übergangen hat und von dem dieses Buch nicht spricht, so mögen sie ihn nach bestem Wissen so entscheiden, wie sie es als Recht erkennen. Vom Recht soll niemanden abbringen Liebe noch Leid, Zorn noch Geschenk.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-prolog-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Vom Recht soll niemanden Liebe oder Leid, Zorn oder Gabe abbringen.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "sich vom Recht durch Liebe, Leid, Zorn oder Gabe abbringen lassen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Van rechte ne sal nemanne wisen leue noch lede, torn noch gyft.",
+          "beleg": "lr-prolog § 1",
+          "begriffe": [
+            "begriff:gottesrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-prolog-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Alle guten Leute, die Recht begehren, sollen Fälle, die das Buch nicht behandelt, nach ihrem Verstand und nach Recht entscheiden.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "Fälle, die das Buch nicht behandelt, nach bestem Wissen und Recht entscheiden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "oft en ienich rede beiechene, de min dumme sin vormyde, dar dit bok nicht af ne spricht, dat se dat na rechte besceden na irme sinne, so set recht weten.",
+          "beleg": "lr-prolog § 1",
+          "begriffe": [
+            "begriff:gottesrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-prolog-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. Vorr. § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "II",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "11",
         "zeile": 10,
@@ -82,22 +215,64 @@
       },
       "text_ocr": "God is seinen regt, darumme is eme regt lef; dor dat sen se sich alle uore, den en gherichte van godes haluen beuolen si, dat se also richten, aise godes torn vnde sin gerichte genedeliken ouer se irgan mothe,",
       "text_original": {
-        "text": "God is seinen regt, darumme is eme regt lef; dor dat sen se sich alle uore, den en gherichte van godes haluen beuolen si, dat se also richten, aise godes torn vnde sin gerichte genedeliken ouer se irgan mothe,",
-        "provenienz": "quelle"
+        "text": "God is seinen regt, darumme is eme regt lef; dor dat sen se sich alle uore, den en gherichte van godes haluen beuolen si, dat se also richten, alse godes torn vnde sin gerichte genedeliken ouer se irgan mothe,",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "aise",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "alse",
+          "beleg_druck": "Druckbild Lübben S. 11"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "God is",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 11",
+          "hinweis": "Fn. 1: Hs. gőd"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Gott ist selbst Recht, darum ist ihm das Recht lieb. Deshalb sollen sich alle, denen von Gottes wegen das Gericht anvertraut ist, sehr in Acht nehmen und so richten, dass Gottes Zorn und sein Gericht gnädig über sie ergehe.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-prolog-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Alle, denen von Gottes wegen Gericht anvertraut ist, sollen so richten, dass Gottes Zorn und Gericht gnädig über sie ergeht.",
+          "adressat": "rolle:richter",
+          "modalitaet": "muss",
+          "handlung": "so richten, dass Gottes Zorn und Gericht gnädig über ihn ergeht",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "dor dat sen se sich alle uore, den en gherichte van godes haluen beuolen si, dat se also richten, alse godes torn vnde sin gerichte genedeliken ouer se irgan mothe",
+          "beleg": "lr-prolog § 2",
+          "begriffe": [
+            "begriff:gottesrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-prolog-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. Vorr. § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "III",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: IIII"
+      },
       "luebben": {
         "seite": "11",
         "zeile": 14,
@@ -115,15 +290,117 @@
       },
       "text_ocr": "God, de dar is begyn vnd ende aller goden dinege, de makede alier erst byrnel vnd erden vnde makede den minschen in erdrike vnde satte ene in den paradis. De brak den horsam uns allen tho scaden; dor dat ginege wi also de herdelosen scap bet an de tid, dat vns got irlosdc mit siner martere. Nu auer wi bekart sin vnd vns got weder geladet heuet, nu halde wi syne e vnde sin bot, dat vns sine wissaghen gcleret hebbet vnde gode gestlike lüde vnd och kerstene couinge gesät hebbet, constantin vnde karl, an den sassen lant noch ires regtes tud.",
       "text_original": {
-        "text": "God, de dar is begyn vnd ende aller goden dinege, de makede alier erst byrnel vnd erden vnde makede den minschen in erdrike vnde satte ene in den paradis. De brak den horsam uns allen tho scaden; dor dat ginege wi also de herdelosen scap bet an de tid, dat vns got irlosdc mit siner martere. Nu auer wi bekart sin vnd vns got weder geladet heuet, nu halde wi syne e vnde sin bot, dat vns sine wissaghen gcleret hebbet vnde gode gestlike lüde vnd och kerstene couinge gesät hebbet, constantin vnde karl, an den sassen lant noch ires regtes tud.",
-        "provenienz": "quelle"
+        "text": "God, de dar is begyn vnd ende aller goden dincge, de makede aller erst hymel vnd erden vnde makede den minschen in erdrike vnde satte ene in den paradis. De brak den horsam uns allen tho scaden; dor dat gincge wi also de herdelosen scap bet an de tid, dat vns got irlosde mit siner martere. Nu auer wi bekart sin vnd vns got weder geladet heuet, nu halde wi syne e vnde sin bot, dat vns sine wissaghen geleret hebbet vnde gode gestlike lüde vnd och kerstene coninge gesat hebbet, constantin vnde karl, an den sassen lant noch ires regtes tud.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dinege,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dincge,",
+          "beleg_druck": "Druckbild Lübben S. 11"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "alier",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "aller",
+          "beleg_druck": "Druckbild Lübben S. 11"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "byrnel",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hymel",
+          "beleg_druck": "Druckbild Lübben S. 11"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ginege",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gincge",
+          "beleg_druck": "Druckbild Lübben S. 11"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "irlosdc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "irlosde",
+          "beleg_druck": "Druckbild Lübben S. 11"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gcleret",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "geleret",
+          "beleg_druck": "Druckbild Lübben S. 11"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "couinge",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "coninge",
+          "beleg_druck": "Druckbild Lübben S. 11"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gesät",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gesat",
+          "beleg_druck": "Druckbild Lübben S. 11"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "noch ires regtes",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 11",
+          "hinweis": "Fn. 2: „ires“ steht doppelt."
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Gott, der Anfang und Ende aller guten Dinge ist, schuf zuerst Himmel und Erde, schuf den Menschen auf der Erde und setzte ihn ins Paradies. Der brach den Gehorsam, uns allen zum Schaden; darum irrten wir wie Schafe ohne Hirten, bis Gott uns durch sein Leiden erlöste. Nun aber, da wir bekehrt sind und Gott uns wieder zu sich gerufen hat, halten wir sein Gesetz und sein Gebot, das uns seine Propheten gelehrt und gute geistliche Leute und auch christliche Könige gesetzt haben – Konstantin und Karl –, auf die das Land Sachsen sein Recht noch heute zurückführt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-prolog-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Nun, da wir bekehrt sind, halten wir Gottes Gesetz und Gebot, das Propheten, gute Geistliche und die christlichen Könige Konstantin und Karl gelehrt und gesetzt haben.",
+          "adressat": "rolle:christ",
+          "modalitaet": "muss",
+          "handlung": "Gottes Gesetz und Gebot halten, wie es Propheten, Geistliche und die Könige Konstantin und Karl gesetzt haben",
+          "objekt": null,
+          "objekt_rolle": "rolle:koenig",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "nu halde wi syne e vnde sin bot, dat vns sine wissaghen geleret hebbet vnde gode gestlike lüde vnd och kerstene coninge gesat hebbet, constantin vnde karl, an den sassen lant noch ires regtes tud.",
+          "beleg": "lr-prolog § 3",
+          "begriffe": [
+            "begriff:gottesrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

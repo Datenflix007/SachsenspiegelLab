@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-34",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 34,
   "zitierform": "Ldr. III 34",
@@ -17,21 +17,46 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:reichsacht",
+      "begriff:verfestung",
+      "begriff:friedensbruch"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:verfesteter",
+      "rolle:koenig",
+      "rolle:richter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-38",
+      "art": "inhaltlich",
+      "grund": "Reichsacht",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-iii-17",
+      "art": "inhaltlich",
+      "grund": "Lösung aus der Verfestung",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-34-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 34 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "73",
         "zeile": 18,
@@ -49,15 +74,87 @@
       },
       "text_ocr": "Swen en richtere uoruest unde mit siner uoruestinghe in des coninghes achte brinet, tut sie ghene ut der achte, he sal deme houe uolghen ses weken, so sal eme de coninch urede werken, unde he sal sweren uor deme richtere to coraende, de ene uorueste unde in de achte brachte; uor den sal he sie to rechte beden binnen uerteynachten na der tid, dat he to lande comen is. Des coninghes bref sal he oc mede brineghen unde sin ingheseghel, de deme richtere dat to wetende do, dat he der achte ledich si.",
       "text_original": {
-        "text": "Swen en richtere uoruest unde mit siner uoruestinghe in des coninghes achte brinet, tut sie ghene ut der achte, he sal deme houe uolghen ses weken, so sal eme de coninch urede werken, unde he sal sweren uor deme richtere to coraende, de ene uorueste unde in de achte brachte; uor den sal he sie to rechte beden binnen uerteynachten na der tid, dat he to lande comen is. Des coninghes bref sal he oc mede brineghen unde sin ingheseghel, de deme richtere dat to wetende do, dat he der achte ledich si.",
-        "provenienz": "quelle"
+        "text": "Swen en richtere uoruest unde mit siner uoruestinghe in des coninghes achte brinet, tut sic ghene ut der achte, he sal deme houe uolghen ses weken, so sal eme de coninch urede werken, unde he sal sweren uor deme richtere to comende, de ene uorueste unde in de achte brachte; uor den sal he sic to rechte beden binnen uerteynachten na der tid, dat he to lande comen is. Des coninghes bref sal he oc mede brincghen unde sin ingheseghel, de deme richtere dat to wetende do, dat he der achte ledich si.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie ghene",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic ghene",
+          "beleg_druck": "Druckbild Lübben S. 73"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "coraende,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "comende,",
+          "beleg_druck": "Druckbild Lübben S. 73"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie to",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic to",
+          "beleg_druck": "Druckbild Lübben S. 73"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "brineghen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "brincghen",
+          "beleg_druck": "Druckbild Lübben S. 73"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wenn ein Richter verfestet und mit seiner Verfestung in des Königs Acht bringt, und zieht sich der Betroffene aus der Acht, so soll er sechs Wochen dem Hof folgen; dann soll ihm der König Frieden gewähren, und er soll schwören, vor den Richter zu kommen, der ihn verfestete und in die Acht brachte; vor diesem soll er sich binnen vierzehn Nächten nach seiner Rückkehr ins Land zu Recht erbieten. Den Brief des Königs mit seinem Siegel soll er mitbringen, der dem Richter kundtut, dass er der Acht ledig sei.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-34-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wenn ein Richter verfestet und mit seiner Verfestung in des Königs Acht bringt, und zieht sich der Betroffene aus der Acht, so soll er sechs Wochen dem Hof folgen; dann soll ihm der König Frieden gewähren, und er soll schwören, vor den Richter zu kommen, der ihn verfestete und in die Acht brachte; vor diesem soll er sich binnen vierzehn Nächten nach seiner Rückkehr ins Land zu Recht erbieten.",
+          "adressat": "rolle:verfesteter",
+          "modalitaet": "muss",
+          "handlung": "zur Lösung aus der Reichsacht sechs Wochen dem Hof folgen und sich binnen vierzehn Nächten dem Richter stellen",
+          "objekt": null,
+          "objekt_rolle": "rolle:koenig",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swen en richtere uoruest unde mit siner uoruestinghe in des coninghes achte brinet, tut sic ghene ut der achte, he sal deme houe uolghen ses weken, so sal eme de coninch urede werken, unde he sal sweren uor deme richtere to comende, de ene uorueste unde in de achte brachte; uor den sal he sic to rechte beden binnen uerteynachten na der tid, dat he to lande comen is.",
+          "beleg": "lr-iii-34 § 1",
+          "begriffe": [
+            "begriff:reichsacht",
+            "begriff:verfestung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-34-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Den Brief des Königs mit seinem Siegel soll er mitbringen, der dem Richter kundtut, dass er der Acht ledig sei.",
+          "adressat": "rolle:verfesteter",
+          "modalitaet": "muss",
+          "handlung": "Brief und Siegel des Königs mitbringen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Des coninghes bref sal he oc mede brincghen unde sin ingheseghel, de deme richtere dat to wetende do, dat he der achte ledich si.",
+          "beleg": "lr-iii-34 § 1",
+          "begriffe": [
+            "begriff:reichsacht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-34-s2",
@@ -82,15 +179,53 @@
       },
       "text_ocr": "Swe so to achte wirt ghedan ane uestinghe, tut he sie ut, he sal uolghen den houe ses weken unde is dar mede ledich.",
       "text_original": {
-        "text": "Swe so to achte wirt ghedan ane uestinghe, tut he sie ut, he sal uolghen den houe ses weken unde is dar mede ledich.",
-        "provenienz": "quelle"
+        "text": "Swe so to achte wirt ghedan ane uestinghe, tut he sic ut, he sal uolghen den houe ses weken unde is dar mede ledich.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 73"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Swe so to achte",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 73",
+          "hinweis": "„to“ kursiv, fehlt Hs. (Fn. 1)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer ohne Verfestung in die Acht getan wird und sich herauszieht, soll sechs Wochen dem Hof folgen und ist damit frei.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-34-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer ohne Verfestung in die Acht getan wird und sich herauszieht, soll sechs Wochen dem Hof folgen und ist damit frei.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "nach Acht ohne Verfestung durch sechs Wochen Hoffolge frei",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe so to achte wirt ghedan ane uestinghe, tut he sic ut, he sal uolghen den houe ses weken unde is dar mede ledich.",
+          "beleg": "lr-iii-34 § 2",
+          "begriffe": [
+            "begriff:reichsacht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-34-s3",
@@ -116,15 +251,53 @@
       },
       "text_ocr": "Swe sie ut der achte tut unde rechtes nicht ne pleghet, wirt hes uorwunnen, men dot ene in ouerachte, als of he iar unde dach in achte ghewesen hebbe.",
       "text_original": {
-        "text": "Swe sie ut der achte tut unde rechtes nicht ne pleghet, wirt hes uorwunnen, men dot ene in ouerachte, als of he iar unde dach in achte ghewesen hebbe.",
-        "provenienz": "quelle"
+        "text": "Swe sic ut der achte tut unde rechtes nicht ne pleghet, wirt hes uorwunnen, men dot ene in ouerachte, als of he iar unde dach in achte ghewesen hebbe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 73"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "men dot ene in",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 73",
+          "hinweis": "Fn. 4: Hs. ene on in; Fn. 5: Hs. hebben"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer sich aus der Acht zieht und kein Recht leistet, den tut man, wenn er dessen überführt wird, in die Oberacht, als ob er Jahr und Tag in der Acht gewesen wäre.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-34-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer sich aus der Acht zieht und kein Recht leistet, den tut man, wenn er dessen überführt wird, in die Oberacht, als ob er Jahr und Tag in der Acht gewesen wäre.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "in die Oberacht getan, wenn er nach der Lösung kein Recht leistet",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe sic ut der achte tut unde rechtes nicht ne pleghet, wirt hes uorwunnen, men dot ene in ouerachte, als of he iar unde dach in achte ghewesen hebbe.",
+          "beleg": "lr-iii-34 § 3",
+          "begriffe": [
+            "begriff:reichsacht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

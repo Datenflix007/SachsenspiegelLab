@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-10",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 10,
   "zitierform": "Lnr. 10",
@@ -17,21 +17,40 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:gedinge",
+      "begriff:belehnung",
+      "begriff:zuweisung",
+      "begriff:lehnsgewere"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsherr",
+      "rolle:lehnsmann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-5",
+      "art": "inhaltlich",
+      "grund": "Gedinge",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-10-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 10 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "105",
         "zeile": 6,
@@ -49,22 +68,89 @@
       },
       "text_ocr": "Ittelike lüde segget, dat men nyn ghedinghe lenen ne mote ane ghenes bede, det göd in gheweren heuet; des nis nicht, wante de man ghctu^t sine leningbe, of hes bedaruet, unde nemannes bede.",
       "text_original": {
-        "text": "Ittelike lüde segget, dat men nyn ghedinghe lenen ne mote ane ghenes bede, det göd in gheweren heuet; des nis nicht, wante de man ghctu^t sine leningbe, of hes bedaruet, unde nemannes bede.",
-        "provenienz": "quelle"
+        "text": "Ittelike lüde segget, dat men nyn ghedinghe lenen ne mote ane ghenes bede, det göd in gheweren heuet; des nis nicht, wante de man ghetuget sine leninghe, of hes bedaruet, unde nemannes bede.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghctu^t",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghetuget",
+          "beleg_druck": "Druckbild Lübben S. 105"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "leningbe,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "leninghe,",
+          "beleg_druck": "Druckbild Lübben S. 105"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Ittelike",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 105",
+          "hinweis": "„ghetuget“: „ge“ kursiv; Fn. 2: Hs. ghetut"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Manche Leute sagen, man könne kein Gedinge verleihen ohne die Bitte dessen, der das Gut in Gewere hat; das stimmt nicht, denn der Mann bezeugt seine Belehnung, wenn er dessen bedarf, und nicht jemandes Bitte.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-10-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Manche Leute sagen, man könne kein Gedinge verleihen ohne die Bitte dessen, der das Gut in Gewere hat; das stimmt nicht, denn der Mann bezeugt seine Belehnung, wenn er dessen bedarf, und nicht jemandes Bitte.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf",
+          "handlung": "ein Gedinge ohne Bitte des Inhabers der Gewere leihen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ittelike lüde segget, dat men nyn ghedinghe lenen ne mote ane ghenes bede, det göd in gheweren heuet; des nis nicht, wante de man ghetuget sine leninghe, of hes bedaruet, unde nemannes bede.",
+          "beleg": "lehnrecht-10 § 1",
+          "begriffe": [
+            "begriff:gedinge",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-10-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 10 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "105",
         "zeile": 9,
@@ -83,21 +169,56 @@
       "text_ocr": "Is oc en man belent uan sime herren mit enen punde eder mit twen, war it eme erst ledich wirt, lenrecht heuet he dar an; noch groter recht heuet dese dar an, dem it gheleghen is unde benomet wird.",
       "text_original": {
         "text": "Is oc en man belent uan sime herren mit enen punde eder mit twen, war it eme erst ledich wirt, lenrecht heuet he dar an; noch groter recht heuet dese dar an, dem it gheleghen is unde benomet wird.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "benomet wird",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 105",
+          "hinweis": "Fn. 3: Hs. benomen"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Ist ein Mann von seinem Herrn mit einem oder zwei Pfund belehnt, wo es ihm zuerst frei wird, so hat er Lehnrecht daran; noch größeres Recht daran hat aber der, dem es lokalisiert und benannt wird.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-10-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Ist ein Mann von seinem Herrn mit einem oder zwei Pfund belehnt, wo es ihm zuerst frei wird, so hat er Lehnrecht daran; noch größeres Recht daran hat aber der, dem es lokalisiert und benannt wird.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "ist",
+          "handlung": "mit örtlich benanntem Gut in besserem Recht als mit unbestimmtem",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Is oc en man belent uan sime herren mit enen punde eder mit twen, war it eme erst ledich wirt, lenrecht heuet he dar an; noch groter recht heuet dese dar an, dem it gheleghen is unde benomet wird.",
+          "beleg": "lehnrecht-10 § 2",
+          "begriffe": [
+            "begriff:gedinge",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-10-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Lnr. 10 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "105",
         "zeile": 13,
@@ -115,16 +236,25 @@
       },
       "text_ocr": "Swan en herre sinen manne göd bewiset, dat he eme lent, tohant heuet de man de ghewere des godes, dat des herren was7 er het eme lende.",
       "text_original": {
-        "text": "Swan en herre sinen manne göd bewiset, dat he eme lent, tohant heuet de man de ghewere des godes, dat des herren was7 er het eme lende.",
-        "provenienz": "quelle"
+        "text": "Swan en herre sinen manne göd bewiset, dat he eme lent, tohant heuet de man de ghewere des godes, dat des herren was, er het eme lende.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "herren was7 er",
-          "lesung": "herren was, er",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
+          "ocr": "was7",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "was,",
+          "beleg_druck": "Druckbild Lübben S. 105"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
           "provenienz": "ki-entwurf"
         }
       ],
@@ -132,7 +262,27 @@
         "text": "Wenn ein Herr seinem Mann das Gut zuweist, das er ihm verleiht, so hat der Mann sofort die Gewere des Gutes, die vorher der Herr hatte, bevor er es ihm verlieh.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-10-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wenn ein Herr seinem Mann das Gut zuweist, das er ihm verleiht, so hat der Mann sofort die Gewere des Gutes, die vorher der Herr hatte, bevor er es ihm verlieh.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "mit der Zuweisung sofort die Gewere erhalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swan en herre sinen manne göd bewiset, dat he eme lent, tohant heuet de man de ghewere des godes, dat des herren was, er het eme lende.",
+          "beleg": "lehnrecht-10 § 3",
+          "begriffe": [
+            "begriff:zuweisung",
+            "begriff:lehnsgewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-10-s4",
@@ -157,15 +307,62 @@
       },
       "text_ocr": "Swem auer de herre weygheret to bewisene sodan göd, alse he eme ghelent heuet, de man underwinde sie sogedanes godes, alse eme de herre ghelent heuet, war it eme ledich si, sunder bewisinghe.",
       "text_original": {
-        "text": "Swem auer de herre weygheret to bewisene sodan göd, alse he eme ghelent heuet, de man underwinde sie sogedanes godes, alse eme de herre ghelent heuet, war it eme ledich si, sunder bewisinghe.",
-        "provenienz": "quelle"
+        "text": "Swem auer de herre weygheret to bewisene sodan göd, alse he eme ghelent heuet, de man underwinde sic sogedanes godes, alse eme de herre ghelent heuet, war it eme ledich si, sunder bewisinghe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 105"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "de man underwinde",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 105",
+          "hinweis": "„de man … ghelent heuet“ kursiv, fehlt Hs. (Fn. 4)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wem aber der Herr verweigert, solches Gut zuzuweisen, wie er es ihm verliehen hat, der Mann bemächtige sich solchen Gutes, wie ihm der Herr verliehen hat, wo es ihm frei ist, ohne Zuweisung.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-10-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wem aber der Herr verweigert, solches Gut zuzuweisen, wie er es ihm verliehen hat, der Mann bemächtige sich solchen Gutes, wie ihm der Herr verliehen hat, wo es ihm frei ist, ohne Zuweisung.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "sich bei verweigerter Zuweisung solchen Gutes selbst bemächtigen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swem auer de herre weygheret to bewisene sodan göd, alse he eme ghelent heuet, de man underwinde sic sogedanes godes, alse eme de herre ghelent heuet, war it eme ledich si, sunder bewisinghe.",
+          "beleg": "lehnrecht-10 § 4",
+          "begriffe": [
+            "begriff:zuweisung",
+            "begriff:lehnsgewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-10-s5",
@@ -190,15 +387,96 @@
       },
       "text_ocr": "Heuet auer de herre en dorp eder ene stad bescheden, dar he eme sin god inne ghelent heuet, de man ne mot nicht in ene andere stad uami. Behalt he dat god, des he sie dus underwint ane bewisineghe iar unde dach ane rechte wedersprake sines herren, de herre ne mach dat eme nicht wandelen.",
       "text_original": {
-        "text": "Heuet auer de herre en dorp eder ene stad bescheden, dar he eme sin god inne ghelent heuet, de man ne mot nicht in ene andere stad uami. Behalt he dat god, des he sie dus underwint ane bewisineghe iar unde dach ane rechte wedersprake sines herren, de herre ne mach dat eme nicht wandelen.",
-        "provenienz": "quelle"
+        "text": "Heuet auer de herre en dorp eder ene stad bescheden, dar he eme sin göd inne ghelent heuet, de man ne mot nicht in ene andere stad uaren. Behalt he dat god, des he sic dus underwint ane bewisincghe iar unde dach ane rechte wedersprake sines herren, de herre ne mach dat eme nicht wandelen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "god inne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göd inne",
+          "beleg_druck": "Druckbild Lübben S. 105"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uami.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uaren.",
+          "beleg_druck": "Druckbild Lübben S. 105"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 105"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bewisineghe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bewisincghe",
+          "beleg_druck": "Druckbild Lübben S. 105"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "stad",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 105",
+          "hinweis": "„stad uaren“: „re“ kursiv; Fn. 5: Hs. uan. Es ist wohl nur das Abbreviationszeichen für „er“ vergessen."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Hat aber der Herr ein Dorf oder einen Ort bestimmt, wo er ihm sein Gut verliehen hat, so darf der Mann nicht an einen anderen Ort greifen. Behält er das Gut, dessen er sich so ohne Zuweisung bemächtigt, Jahr und Tag ohne rechten Widerspruch seines Herrn, so kann der Herr es ihm nicht mehr ändern.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-10-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Hat aber der Herr ein Dorf oder einen Ort bestimmt, wo er ihm sein Gut verliehen hat, so darf der Mann nicht an einen anderen Ort greifen.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf_nicht",
+          "handlung": "an einen anderen als den bestimmten Ort greifen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Heuet auer de herre en dorp eder ene stad bescheden, dar he eme sin göd inne ghelent heuet, de man ne mot nicht in ene andere stad uaren.",
+          "beleg": "lehnrecht-10 § 5",
+          "begriffe": [
+            "begriff:zuweisung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-10-s5-r2",
+          "typ": "Rechtssatz",
+          "satz": "Behält er das Gut, dessen er sich so ohne Zuweisung bemächtigt, Jahr und Tag ohne rechten Widerspruch seines Herrn, so kann der Herr es ihm nicht mehr ändern.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf_nicht",
+          "handlung": "das Jahr und Tag unwidersprochen besessene Gut ändern",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Behalt he dat god, des he sic dus underwint ane bewisincghe iar unde dach ane rechte wedersprake sines herren, de herre ne mach dat eme nicht wandelen.",
+          "beleg": "lehnrecht-10 § 5",
+          "begriffe": [
+            "begriff:zuweisung",
+            "begriff:rechte-gewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

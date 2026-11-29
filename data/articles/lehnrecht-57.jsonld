@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-57",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 57,
   "zitierform": "Lnr. 57",
@@ -17,21 +17,47 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:gedinge",
+      "begriff:lehnsgewere",
+      "begriff:zeugenbeweis",
+      "begriff:lehnsfrist",
+      "begriff:lehnsfolge"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsherr",
+      "rolle:lehnsmann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-5",
+      "art": "inhaltlich",
+      "grund": "Gedinge",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lehnrecht-7",
+      "art": "inhaltlich",
+      "grund": "Gedinge",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-57-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 57 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "125",
         "zeile": 28,
@@ -49,16 +75,65 @@
       },
       "text_ocr": "Lent en §. L herre wiue eder manne ghedinghe an enes manncs göde, sterft ghene dar na, det in gheweren heuet, de ghewere des gödes ist uorstoruen uppe den, deme dat ghedinghe dar an ghelent was. Er was it sin len under ghedinghe unde under den bescede, of de ane leneruen storue, det in gheweren hadde; do he starf, do was it sin len ane ghedinghe, erste lies den herren innere, of lies nicht ne bekant, binnen siner rechten iartale, mit twier manne tughe, de de leninghe saghen unde horden, do liet eine ane were let.",
       "text_original": {
-        "text": "Lent en §. L herre wiue eder manne ghedinghe an enes manncs göde, sterft ghene dar na, det in gheweren heuet, de ghewere des gödes ist uorstoruen uppe den, deme dat ghedinghe dar an ghelent was. Er was it sin len under ghedinghe unde under den bescede, of de ane leneruen storue, det in gheweren hadde; do he starf, do was it sin len ane ghedinghe, erste lies den herren innere, of lies nicht ne bekant, binnen siner rechten iartale, mit twier manne tughe, de de leninghe saghen unde horden, do liet eine ane were let.",
-        "provenienz": "quelle"
+        "text": "Lent en herre wiue eder manne ghedinghe an enes mannes göde, sterft ghene dar na, det in gheweren heuet, de ghewere des gödes ist uorstoruen uppe den, deme dat ghedinghe dar an ghelent was. Er was it sin len under ghedinghe unde under den bescede, of de ane leneruen storue, det in gheweren hadde; do he starf, do was it sin len ane ghedinghe, erste hes den herren innere, of hes nicht ne bekant, binnen siner rechten iartale, mit twier manne tughe, de de leninghe saghen unde horden, do het eme ane were let.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "Lent en §. L herre",
-          "lesung": "Lent en herre",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
+          "ocr": "§. L herre",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre",
+          "beleg_druck": "Druckbild Lübben S. 125–126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "manncs",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mannes",
+          "beleg_druck": "Druckbild Lübben S. 125–126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lies den",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hes den",
+          "beleg_druck": "Druckbild Lübben S. 125–126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lies nicht",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hes nicht",
+          "beleg_druck": "Druckbild Lübben S. 125–126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "liet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "het",
+          "beleg_druck": "Druckbild Lübben S. 125–126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme",
+          "beleg_druck": "Druckbild Lübben S. 125–126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
           "provenienz": "ki-entwurf"
         }
       ],
@@ -66,14 +141,58 @@
         "text": "Verleiht ein Herr einer Frau oder einem Mann ein Gedinge am Gut eines Mannes und stirbt danach der, der es in Gewere hat, so ist die Gewere des Gutes auf den übergegangen, dem das Gedinge daran verliehen war. Vorher war es sein Lehen unter Gedinge und unter der Bedingung, dass der Inhaber ohne Lehnserben sterbe; als dieser starb, wurde es sein Lehen ohne Gedinge, sofern er den Herrn – wenn dieser es nicht anerkennt – binnen seiner rechten Jahresfrist mit dem Zeugnis zweier Mannen daran erinnert, die die Belehnung sahen und hörten, als er sie ihm ohne Gewere erteilte.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-57-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Verleiht ein Herr einer Frau oder einem Mann ein Gedinge am Gut eines Mannes und stirbt danach der, der es in Gewere hat, so ist die Gewere des Gutes auf den übergegangen, dem das Gedinge daran verliehen war.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "mit dem Tod des Inhabers rechter Lehnsmann statt Inhaber des Gedinges",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Lent en herre wiue eder manne ghedinghe an enes mannes göde, sterft ghene dar na, det in gheweren heuet, de ghewere des gödes ist uorstoruen uppe den, deme dat ghedinghe dar an ghelent was.",
+          "beleg": "lehnrecht-57 § 1",
+          "begriffe": [
+            "begriff:gedinge",
+            "begriff:lehnsgewere"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-57-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Erkennt der Herr das Gedinge nicht an, muss der Belehnte ihn binnen rechter Jahresfrist mit dem Zeugnis zweier Mannen erinnern, die die Belehnung sahen und hörten.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "den Herrn binnen Jahresfrist mit zwei Zeugen an die Belehnung erinnern",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "erste hes den herren innere, of hes nicht ne bekant, binnen siner rechten iartale, mit twier manne tughe, de de leninghe saghen unde horden, do het eme ane were let.",
+          "beleg": "lehnrecht-57 § 1",
+          "begriffe": [
+            "begriff:gedinge",
+            "begriff:zeugenbeweis",
+            "begriff:lehnsfrist"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-57-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 57 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "126",
         "zeile": 2,
@@ -91,22 +210,104 @@
       },
       "text_ocr": "Üwen de steift ane eruen, det göd in ghewere heuet, de herre mot es sie wol underwinden, of lies sie nicht uorsint, dat he dat ghcdinglic dar an iemene lent hebbe.",
       "text_original": {
-        "text": "Üwen de steift ane eruen, det göd in ghewere heuet, de herre mot es sie wol underwinden, of lies sie nicht uorsint, dat he dat ghcdinglic dar an iemene lent hebbe.",
-        "provenienz": "quelle"
+        "text": "Swen de sterft ane eruen, det göd in ghewere heuet, de herre mot es sic wol underwinden, of hes sic nicht uorsint, dat he dat ghedinghe dar an iemene lent hebbe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Üwen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Swen",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "steift",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sterft",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie wol",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic wol",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lies",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hes",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie nicht",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic nicht",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghcdinglic",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghedinghe",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wenn der, der das Gut in Gewere hat, ohne Erben stirbt, kann sich der Herr dessen wohl bemächtigen, wenn er sich nicht erinnert, dass er das Gedinge daran jemandem verliehen hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-57-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wenn der, der das Gut in Gewere hat, ohne Erben stirbt, kann sich der Herr dessen wohl bemächtigen, wenn er sich nicht erinnert, dass er das Gedinge daran jemandem verliehen hat.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf",
+          "handlung": "sich erblos gewordenen Gutes bemächtigen, wenn er sich keines Gedinges entsinnt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swen de sterft ane eruen, det göd in ghewere heuet, de herre mot es sic wol underwinden, of hes sic nicht uorsint, dat he dat ghedinghe dar an iemene lent hebbe.",
+          "beleg": "lehnrecht-57 § 2",
+          "begriffe": [
+            "begriff:gedinge",
+            "begriff:lehnsgewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-57-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Lnr. 57 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "126",
         "zeile": 5,
@@ -125,22 +326,137 @@
       },
       "text_ocr": "Vnderwint oc sie es ghene, dem en wardinghe eder cn ghcdinglic dar an ghelent is er den v) de herre, he ne missedot nicht, erste het tohant uorsta unde sin recht dar an berede keghen sinen herren, wan hc ene dar umme sculdeghet* Niner iartale ne sal he denne dar mede beden, wente alsc hc sine iartale mit sinnene lcurt, also cortet sc de herre, of he eme dar uan recht but.",
       "text_original": {
-        "text": "Vnderwint oc sie es ghene, dem en wardinghe eder cn ghcdinglic dar an ghelent is er den v) de herre, he ne missedot nicht, erste het tohant uorsta unde sin recht dar an berede keghen sinen herren, wan hc ene dar umme sculdeghet* Niner iartale ne sal he denne dar mede beden, wente alsc hc sine iartale mit sinnene lcurt, also cortet sc de herre, of he eme dar uan recht but.",
-        "provenienz": "quelle"
+        "text": "Vnderwint oc sic es ghene, dem en wardinghe eder en ghedinghe dar an ghelent is er den de herre, he ne missedot nicht, erste het tohant uorsta unde sin recht dar an berede keghen sinen herren, wan he ene dar umme sculdeghet. Niner iartale ne sal he denne dar mede beden, wente alse he sine iartale mit sinnene lenet, also cortet se de herre, of he eme dar uan recht but.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "cn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "en",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghcdinglic",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghedinghe",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "v) de",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "de",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hc ene",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he ene",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sculdeghet*",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sculdeghet.",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "alsc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "alse",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hc sine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he sine",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lcurt,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lenet,",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sc de",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "se de",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "den",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 126",
+          "hinweis": "„er den de“: „den“ und „he denne“ kursiv, fehlen Hs. (Fn. 1); Fn. 2: Hs. lent"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Bemächtigt sich auch dessen der, dem eine Anwartschaft oder ein Gedinge daran verliehen ist, früher als der Herr, so tut er nichts Unrechtes, sofern er es sofort vertritt und sein Recht daran gegen seinen Herrn beweist, wenn dieser ihn deswegen beschuldigt. Er soll dann keine Jahresfrist verlangen; denn so wie er seine Frist mit dem Muten verlängert, so verkürzt sie der Herr, wenn er ihm dafür Recht anbietet.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-57-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Bemächtigt sich auch dessen der, dem eine Anwartschaft oder ein Gedinge daran verliehen ist, früher als der Herr, so tut er nichts Unrechtes, sofern er es sofort vertritt und sein Recht daran gegen seinen Herrn beweist, wenn dieser ihn deswegen beschuldigt.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "sich als Inhaber des Gedinges vor dem Herrn des Gutes bemächtigen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er es sofort vertritt und sein Recht beweist",
+          "ausnahme": null,
+          "wortlaut": "Vnderwint oc sic es ghene, dem en wardinghe eder en ghedinghe dar an ghelent is er den de herre, he ne missedot nicht, erste het tohant uorsta unde sin recht dar an berede keghen sinen herren, wan he ene dar umme sculdeghet.",
+          "beleg": "lehnrecht-57 § 3",
+          "begriffe": [
+            "begriff:gedinge",
+            "begriff:lehnsgewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-57-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Lnr. 57 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XX"
+      },
       "luebben": {
         "seite": "126",
         "zeile": 12,
@@ -158,16 +474,146 @@
       },
       "text_ocr": "Sterft cn herre eder let he up sines mannes göd hinnen der iartale, als it den man an irstoruen is, vnde he den herren der leninghe inneren sal, he nolghc sime göde nicht uor en ghcdinglic mer uor cn recht len, alse hc an ene mit rechte gewist is. Derne ersten herren sal auer he beden dat göd to behaldenc mit tnghe; XX. wedersprect het mit unrechte, so behalt hc dat göd mit rechte, dar eme rechtes af ghewcyghered is unde heuet dar rechte uolghe an. Was it auer ghelatcn bi icnes liue, det in gheweren hadde, unde Avas he redelike unde rechte an ienen ghewist, dem it de herre let, eder hadde het uan eme untfanghen, so is al ghedinghe gebroken, dat de erste herre ghelent hadde in deme gode.. 58.",
       "text_original": {
-        "text": "Sterft cn herre eder let he up sines mannes göd hinnen der iartale, als it den man an irstoruen is, vnde he den herren der leninghe inneren sal, he nolghc sime göde nicht uor en ghcdinglic mer uor cn recht len, alse hc an ene mit rechte gewist is. Derne ersten herren sal auer he beden dat göd to behaldenc mit tnghe; XX. wedersprect het mit unrechte, so behalt hc dat göd mit rechte, dar eme rechtes af ghewcyghered is unde heuet dar rechte uolghe an. Was it auer ghelatcn bi icnes liue, det in gheweren hadde, unde Avas he redelike unde rechte an ienen ghewist, dem it de herre let, eder hadde het uan eme untfanghen, so is al ghedinghe gebroken, dat de erste herre ghelent hadde in deme gode.. 58.",
-        "provenienz": "quelle"
+        "text": "Sterft en herre eder let he up sines mannes göd binnen der iartale, als it den man an irstoruen is, vnde he den herren der leninghe inneren sal, he uolghe sime göde nicht uor en ghedinghe mer uor en recht len, alse he an ene mit rechte gewist is. Deme ersten herren sal auer he beden dat göd to behaldene mit tughe; wedersprect het mit unrechte, so behalt he dat göd mit rechte, dar eme rechtes af gheweyghered is unde heuet dar rechte uolghe an. Was it auer ghelaten bi ienes liue, det in gheweren hadde, unde was he redelike unde rechte an ienen ghewist, dem it de herre let, eder hadde het uan eme untfanghen, so is al ghedinghe gebroken, dat de erste herre ghelent hadde in deme gode.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
+          "ocr": "cn herre",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "en herre",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hinnen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "binnen",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nolghc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uolghe",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghcdinglic",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghedinghe",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "cn recht",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "en recht",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hc an",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he an",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Derne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Deme",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "behaldenc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "behaldene",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tnghe; XX.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tughe;",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hc dat",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he dat",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghewcyghered",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheweyghered",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghelatcn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghelaten",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "icnes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ienes",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Avas",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "was",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
           "ocr": "gode.. 58.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
           "lesung": "gode.",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
+          "beleg_druck": "Druckbild Lübben S. 126"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "is al ghedinghe",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 126",
+          "hinweis": "Fn. 3: Hs. dat; Fn. 4: Hs. so is he a. g. iebroken; Fn. 5: Hier hört in der Tafel die Bezifferung auf."
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
           "provenienz": "ki-entwurf"
         }
       ],
@@ -175,7 +621,47 @@
         "text": "Stirbt ein Herr oder lässt er das Gut seines Mannes auf, binnen der Jahresfrist, nachdem es dem Mann angestorben ist und er den Herrn an die Belehnung erinnern soll, so folge er seinem Gut nicht als Gedinge, sondern als rechtes Lehen, wie er an ihn mit Recht gewiesen ist. Dem ersten Herrn soll er aber anbieten, das Gut mit Zeugnis zu behaupten; widerspricht dieser zu Unrecht, so behält er das Gut mit Recht, weil ihm Recht verweigert wurde, und hat daran rechte Folge. Wurde es aber zu Lebzeiten dessen aufgelassen, der es in Gewere hatte, und war dieser ordnungsgemäß an jenen gewiesen, dem es der Herr aufließ, oder hatte er es von ihm empfangen, so ist alles Gedinge gebrochen, das der erste Herr an dem Gut verliehen hatte.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-57-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Stirbt ein Herr oder lässt er das Gut seines Mannes auf, binnen der Jahresfrist, nachdem es dem Mann angestorben ist und er den Herrn an die Belehnung erinnern soll, so folge er seinem Gut nicht als Gedinge, sondern als rechtes Lehen, wie er an ihn mit Recht gewiesen ist.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "beim Herrenwechsel in der Frist dem Gut als rechtem Lehen folgen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sterft en herre eder let he up sines mannes göd binnen der iartale, als it den man an irstoruen is, vnde he den herren der leninghe inneren sal, he uolghe sime göde nicht uor en ghedinghe mer uor en recht len, alse he an ene mit rechte gewist is.",
+          "beleg": "lehnrecht-57 § 4",
+          "begriffe": [
+            "begriff:gedinge",
+            "begriff:lehnsfolge"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-57-s4-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wurde es aber zu Lebzeiten dessen aufgelassen, der es in Gewere hatte, und war dieser ordnungsgemäß an jenen gewiesen, dem es der Herr aufließ, oder hatte er es von ihm empfangen, so ist alles Gedinge gebrochen, das der erste Herr an dem Gut verliehen hatte.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "das Gedinge verlieren, wenn das Gut zu Lebzeiten des Inhabers aufgelassen und dieser weitergewiesen wurde",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Was it auer ghelaten bi ienes liue, det in gheweren hadde, unde was he redelike unde rechte an ienen ghewist, dem it de herre let, eder hadde het uan eme untfanghen, so is al ghedinghe gebroken, dat de erste herre ghelent hadde in deme gode.",
+          "beleg": "lehnrecht-57 § 4",
+          "begriffe": [
+            "begriff:gedinge",
+            "begriff:auflassung",
+            "begriff:weisung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

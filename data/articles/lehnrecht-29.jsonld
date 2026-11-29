@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-29",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 29,
   "zitierform": "Lnr. 29",
@@ -17,14 +17,31 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:belehnung",
+      "begriff:lehnserbrecht",
+      "begriff:lehnsfrist"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsherr",
+      "rolle:oberherr",
+      "rolle:lehnsmann",
+      "rolle:kind",
+      "rolle:bruder"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-32",
+      "art": "inhaltlich",
+      "grund": "Gesamthand",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-29-s1",
@@ -49,31 +66,80 @@
       },
       "text_ocr": "De man ne Art. \"29*§. 1. darf oc nicht wan uan enen des herren sone sin god untfan, al si it en allen ghelent; de ouere herre mot dat auer bescheden, an welik eren he se wise, of sie de beienden herren dar umme nicht ne uorenet»",
       "text_original": {
-        "text": "De man ne Art. \"29*§. 1. darf oc nicht wan uan enen des herren sone sin god untfan, al si it en allen ghelent; de ouere herre mot dat auer bescheden, an welik eren he se wise, of sie de beienden herren dar umme nicht ne uorenet»",
-        "provenienz": "quelle"
+        "text": "De man ne darf oc nicht wan uan enen des herren sone sin god untfan, al si it en allen ghelent; de ouere herre mot dat auer bescheden, an welik eren he se wise, of sic de belenden herren dar umme nicht ne uorenet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "De man ne Art. \"29*§. 1. darf",
-          "lesung": "De man ne darf",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "Art. \"29*§. 1. darf",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "darf",
+          "beleg_druck": "Druckbild Lübben S. 115"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 115"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beienden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "belenden",
+          "beleg_druck": "Druckbild Lübben S. 115"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uorenet»",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uorenet.",
+          "beleg_druck": "Druckbild Lübben S. 115"
         }
       ],
       "uebersetzung_frei": {
-        "text": "Der Mann braucht sein Gut auch nur von einem der Söhne des Herrn zu empfangen, auch wenn es ihnen allen verliehen ist; der obere Herr muss aber entscheiden, an welchen er ihn weist, wenn die beiden Herren sich darüber nicht einigen.",
+        "text": "Der Mann braucht sein Gut auch nur von einem der Söhne des Herrn zu empfangen, auch wenn es ihnen allen verliehen ist; der obere Herr muss aber entscheiden, an welchen er ihn weist, wenn die belehnten Herren sich darüber nicht einigen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-29-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Mann braucht sein Gut auch nur von einem der Söhne des Herrn zu empfangen, auch wenn es ihnen allen verliehen ist; der obere Herr muss aber entscheiden, an welchen er ihn weist, wenn die belehnten Herren sich darüber nicht einigen.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "sein Gut nur von einem der Söhne des Herrn empfangen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De man ne darf oc nicht wan uan enen des herren sone sin god untfan, al si it en allen ghelent; de ouere herre mot dat auer bescheden, an welik eren he se wise, of sic de belenden herren dar umme nicht ne uorenet.",
+          "beleg": "lehnrecht-29 § 1",
+          "begriffe": [
+            "begriff:belehnung",
+            "begriff:weisung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-29-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 29 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": null,
       "handschrift": {
         "seiten": [
@@ -83,22 +149,164 @@
       },
       "text_ocr": "De herre nis nicht plichtich mer kinderen den enen to lenende eres nader göd na sime dode. Binnen der kindere iartale stet dat an eren koie, dat de herre belene, welleken sc willen, Cunipt it auer ut der iartale, so stat it an des herren kore, wcllekeren lic belene wille der, des mit reelitc an ene liebbet gbesunnen.",
       "text_original": {
-        "text": "De herre nis nicht plichtich mer kinderen den enen to lenende eres nader göd na sime dode. Binnen der kindere iartale stet dat an eren koie, dat de herre belene, welleken sc willen, Cunipt it auer ut der iartale, so stat it an des herren kore, wcllekeren lic belene wille der, des mit reelitc an ene liebbet gbesunnen.",
-        "provenienz": "quelle"
+        "text": "De herre nis nicht plichtich mer kinderen den enen to lenende eres uader göd na sime dode. Binnen der kindere iartale stet dat an eren kore, dat de herre belene, welleken se willen. Cumpt it auer ut der iartale, so stat it an des herren kore, wellekeren he belenen wille der, des mit rechte an ene hebbet ghesunnen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nader",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uader",
+          "beleg_druck": "Druckbild Lübben S. 115–116"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "koie,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "kore,",
+          "beleg_druck": "Druckbild Lübben S. 115–116"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "se",
+          "beleg_druck": "Druckbild Lübben S. 115–116"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "willen,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "willen.",
+          "beleg_druck": "Druckbild Lübben S. 115–116"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Cunipt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Cumpt",
+          "beleg_druck": "Druckbild Lübben S. 115–116"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wcllekeren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wellekeren",
+          "beleg_druck": "Druckbild Lübben S. 115–116"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lic belene wille",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he belenen wille",
+          "beleg_druck": "Druckbild Lübben S. 115–116"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "reelitc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "rechte",
+          "beleg_druck": "Druckbild Lübben S. 115–116"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "liebbet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hebbet",
+          "beleg_druck": "Druckbild Lübben S. 115–116"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbesunnen.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghesunnen.",
+          "beleg_druck": "Druckbild Lübben S. 115–116"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wille",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 115–116",
+          "hinweis": "„he belenen wille“: „en“ kursiv; Fn. 1: Hs. belen"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Herr ist nicht verpflichtet, nach dem Tod des Vaters mehr als einem Kind dessen Gut zu verleihen. Innerhalb der Jahresfrist der Kinder steht es in ihrer Wahl, welchen der Herr belehnen soll. Läuft die Jahresfrist ab, so steht es in der Wahl des Herrn, welchen er belehnen will von denen, die es mit Recht von ihm gemutet haben.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-29-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Herr ist nicht verpflichtet, nach dem Tod des Vaters mehr als einem Kind dessen Gut zu verleihen.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "nur einem Kind das Gut des Vaters leihen",
+          "objekt": null,
+          "objekt_rolle": "rolle:kind",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De herre nis nicht plichtich mer kinderen den enen to lenende eres uader göd na sime dode.",
+          "beleg": "lehnrecht-29 § 2",
+          "begriffe": [
+            "begriff:belehnung",
+            "begriff:lehnserbrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-29-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Innerhalb der Jahresfrist der Kinder steht es in ihrer Wahl, welchen der Herr belehnen soll. Läuft die Jahresfrist ab, so steht es in der Wahl des Herrn, welchen er belehnen will von denen, die es mit Recht von ihm gemutet haben.",
+          "adressat": "rolle:kind",
+          "modalitaet": "darf",
+          "handlung": "binnen der Jahresfrist mit den Geschwistern wählen, wen der Herr belehnt; danach wählt der Herr",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Binnen der kindere iartale stet dat an eren kore, dat de herre belene, welleken se willen. Cumpt it auer ut der iartale, so stat it an des herren kore, wellekeren he belenen wille der, des mit rechte an ene hebbet ghesunnen.",
+          "beleg": "lehnrecht-29 § 2",
+          "begriffe": [
+            "begriff:lehnsfrist",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-29-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Lnr. 29 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "116",
         "zeile": 6,
@@ -116,15 +324,52 @@
       },
       "text_ocr": "Lent de herre göd enen kinde na sinen willen. nicht na rechte, dat ne scadet nicht den andren er god to untfande*",
       "text_original": {
-        "text": "Lent de herre göd enen kinde na sinen willen. nicht na rechte, dat ne scadet nicht den andren er god to untfande*",
-        "provenienz": "quelle"
+        "text": "Lent de herre göd enen kinde na sinen willen. nicht na rechte, dat ne scadet nicht den andren er god to untfande.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "untfande*",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "untfande.",
+          "beleg_druck": "Druckbild Lübben S. 116"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Verleiht der Herr das Gut einem Kind nach seinem Willen, nicht nach dem Recht, so schadet das den anderen nicht daran, ihr Gut zu empfangen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-29-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Verleiht der Herr das Gut einem Kind nach seinem Willen, nicht nach dem Recht, so schadet das den anderen nicht daran, ihr Gut zu empfangen.",
+          "adressat": "rolle:kind",
+          "modalitaet": "wird",
+          "handlung": "durch willkürliche Belehnung eines Geschwisters nicht geschädigt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Lent de herre göd enen kinde na sinen willen. nicht na rechte, dat ne scadet nicht den andren er god to untfande.",
+          "beleg": "lehnrecht-29 § 3",
+          "begriffe": [
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-29-s4",
@@ -149,22 +394,72 @@
       },
       "text_ocr": "Swelik der kindere sine iartale uersumet, uan demc si de herre ledich, he nc benemes sie uppen hilghen.",
       "text_original": {
-        "text": "Swelik der kindere sine iartale uersumet, uan demc si de herre ledich, he nc benemes sie uppen hilghen.",
-        "provenienz": "quelle"
+        "text": "Swelik der kindere sine iartale uersumet, uan deme si de herre ledich, he ne benemes sic uppen hilghen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "demc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deme",
+          "beleg_druck": "Druckbild Lübben S. 116"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ne",
+          "beleg_druck": "Druckbild Lübben S. 116"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 116"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Welches der Kinder seine Jahresfrist versäumt, von dem ist der Herr frei, es sei denn, es entschuldigt sich mit Eid auf die Heiligen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-29-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Welches der Kinder seine Jahresfrist versäumt, von dem ist der Herr frei, es sei denn, es entschuldigt sich mit Eid auf die Heiligen.",
+          "adressat": "rolle:kind",
+          "modalitaet": "wird",
+          "handlung": "bei versäumter Jahresfrist das Recht verlieren",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn es sich mit Eid entschuldigt",
+          "wortlaut": "Swelik der kindere sine iartale uersumet, uan deme si de herre ledich, he ne benemes sic uppen hilghen.",
+          "beleg": "lehnrecht-29 § 4",
+          "begriffe": [
+            "begriff:lehnsfrist",
+            "begriff:verschweigung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-29-s5",
       "typ": "Paragraph",
       "nr": 5,
       "zitierform": "Lnr. 29 § 5",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "116",
         "zeile": 10,
@@ -183,15 +478,87 @@
       },
       "text_ocr": "Sint enes mannes sone, de to sinen iaren comen is, godes an sinen herren undc heuet he brodere, de binnen eren iaren sin, he mot derae herren louen, dat sine brodere des godes uertyen, er het eme lene, im de den herren nicht ne bedeghedinghen dar umme, swan se comen to iren iaren. Breket dit de kindere unde uorderet se dat göd to lenrechte, de herre sal beyde ene unde gheneme uordeghedinghen, de de ansprake uorlouede, unde uordelen eme sin göd, of he de, ansprake nicht irlecht.",
       "text_original": {
-        "text": "Sint enes mannes sone, de to sinen iaren comen is, godes an sinen herren undc heuet he brodere, de binnen eren iaren sin, he mot derae herren louen, dat sine brodere des godes uertyen, er het eme lene, im de den herren nicht ne bedeghedinghen dar umme, swan se comen to iren iaren. Breket dit de kindere unde uorderet se dat göd to lenrechte, de herre sal beyde ene unde gheneme uordeghedinghen, de de ansprake uorlouede, unde uordelen eme sin göd, of he de, ansprake nicht irlecht.",
-        "provenienz": "quelle"
+        "text": "Sint enes mannes sone, de to sinen iaren comen is, godes an sinen herren unde heuet he brodere, de binnen eren iaren sin, he mot deme herren louen, dat sine brodere des godes uertyen, er het eme lene, unde den herren nicht ne bedeghedinghen dar umme, swan se comen to iren iaren. Breket dit de kindere unde uorderet se dat göd to lenrechte, de herre sal beyde ene unde gheneme uordeghedinghen, de de ansprake uorlouede, unde uordelen eme sin göd, of he de ansprake nicht irlecht.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "undc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 116"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "derae",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deme",
+          "beleg_druck": "Druckbild Lübben S. 116"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "im de",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 116"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "de, ansprake",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "de ansprake",
+          "beleg_druck": "Druckbild Lübben S. 116"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bedeghedinghen dar",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 116",
+          "hinweis": "Fn. 2: Hs. dar darumme"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Mutet der mündige Sohn eines Mannes das Gut bei seinem Herrn und hat er Brüder, die noch unmündig sind, so muss er dem Herrn geloben, dass seine Brüder auf das Gut verzichten, bevor dieser es ihm verleiht, damit sie den Herrn nicht deswegen belangen, wenn sie mündig werden. Brechen die Kinder das und fordern sie das Gut nach Lehnrecht, so soll der Herr sowohl sie als auch den belangen, der für den Verzicht gelobt hatte, und ihm sein Gut absprechen lassen, wenn er die Ansprache nicht abwendet.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-29-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Mutet der mündige Sohn eines Mannes das Gut bei seinem Herrn und hat er Brüder, die noch unmündig sind, so muss er dem Herrn geloben, dass seine Brüder auf das Gut verzichten, bevor dieser es ihm verleiht, damit sie den Herrn nicht deswegen belangen, wenn sie mündig werden.",
+          "adressat": "rolle:sohn",
+          "modalitaet": "muss",
+          "handlung": "dem Herrn den Verzicht seiner unmündigen Brüder geloben",
+          "objekt": null,
+          "objekt_rolle": "rolle:bruder",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sint enes mannes sone, de to sinen iaren comen is, godes an sinen herren unde heuet he brodere, de binnen eren iaren sin, he mot deme herren louen, dat sine brodere des godes uertyen, er het eme lene, unde den herren nicht ne bedeghedinghen dar umme, swan se comen to iren iaren.",
+          "beleg": "lehnrecht-29 § 5",
+          "begriffe": [
+            "begriff:belehnung",
+            "begriff:buergschaft",
+            "begriff:muendigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

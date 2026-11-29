@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-75",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 75,
   "zitierform": "Ldr. III 75",
@@ -17,21 +17,40 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:leibzucht",
+      "begriff:eigen",
+      "begriff:lehen"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:ehefrau",
+      "rolle:witwe",
+      "rolle:mann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-21",
+      "art": "inhaltlich",
+      "grund": "Leibzucht",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-75-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 75 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "89",
         "zeile": 4,
@@ -49,15 +68,55 @@
       },
       "text_ocr": "In egbene is recht liftucht der urowen, want it eme niman breken ne mach to eren liue, unde an lene nicht, want it eme to manigher wis ghebroken mach werden.",
       "text_original": {
-        "text": "In egbene is recht liftucht der urowen, want it eme niman breken ne mach to eren liue, unde an lene nicht, want it eme to manigher wis ghebroken mach werden.",
-        "provenienz": "quelle"
+        "text": "In eghene is recht liftucht der urowen, want it eme niman breken ne mach to eren liue, unde an lene nicht, want it eme to manigher wis ghebroken mach werden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "egbene",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eghene",
+          "beleg_druck": "Druckbild Lübben S. 89"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "In",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 89",
+          "hinweis": "„In eghene“: Fn. 1: Tafel: an"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Am Eigen ist die Leibzucht der Frau sicher, weil sie ihr niemand auf Lebenszeit brechen kann, am Lehen aber nicht, weil sie ihr auf mancherlei Weise gebrochen werden kann.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-75-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Am Eigen ist die Leibzucht der Frau sicher, weil sie ihr niemand auf Lebenszeit brechen kann, am Lehen aber nicht, weil sie ihr auf mancherlei Weise gebrochen werden kann.",
+          "adressat": "rolle:ehefrau",
+          "modalitaet": "ist",
+          "handlung": "am Eigen in sicherer Leibzucht, am Lehen nicht",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "In eghene is recht liftucht der urowen, want it eme niman breken ne mach to eren liue, unde an lene nicht, want it eme to manigher wis ghebroken mach werden.",
+          "beleg": "lr-iii-75 § 1",
+          "begriffe": [
+            "begriff:leibzucht",
+            "begriff:eigen",
+            "begriff:lehen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-75-s2",
@@ -83,14 +142,45 @@
       "text_ocr": "Len bi eres mannes liue is ir ghedinghe; na eres mannes dode ist ir rechte len.",
       "text_original": {
         "text": "Len bi eres mannes liue is ir ghedinghe; na eres mannes dode ist ir rechte len.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "is ir ghedinghe",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 89",
+          "hinweis": "„ir“ kursiv, fehlt Hs. (Fn. 2); Fn. 3: ist = is it"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Lehen ist zu Lebzeiten ihres Mannes ihr Gedinge; nach dem Tod ihres Mannes ist es ihr rechtes Lehen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-75-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Lehen ist zu Lebzeiten ihres Mannes ihr Gedinge; nach dem Tod ihres Mannes ist es ihr rechtes Lehen.",
+          "adressat": "rolle:ehefrau",
+          "modalitaet": "ist",
+          "handlung": "am Lehen zu Lebzeiten des Mannes im Gedinge, danach in rechtem Lehen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Len bi eres mannes liue is ir ghedinghe; na eres mannes dode ist ir rechte len.",
+          "beleg": "lr-iii-75 § 2",
+          "begriffe": [
+            "begriff:leibzucht",
+            "begriff:lehen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-75-s3",
@@ -116,14 +206,34 @@
       "text_ocr": "Neweder man noch wif ne hebbet lenghere len den to eren liue, al erft de man unde dat wif nicht.",
       "text_original": {
         "text": "Neweder man noch wif ne hebbet lenghere len den to eren liue, al erft de man unde dat wif nicht.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Weder Mann noch Frau haben Lehen länger als auf Lebenszeit, auch wenn Mann und Frau es nicht vererben.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-75-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Weder Mann noch Frau haben Lehen länger als auf Lebenszeit, auch wenn Mann und Frau es nicht vererben.",
+          "adressat": "rolle:person",
+          "modalitaet": "ist",
+          "handlung": "Lehen haben Mann und Frau nur auf Lebenszeit",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Neweder man noch wif ne hebbet lenghere len den to eren liue, al erft de man unde dat wif nicht.",
+          "beleg": "lr-iii-75 § 3",
+          "begriffe": [
+            "begriff:lehen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

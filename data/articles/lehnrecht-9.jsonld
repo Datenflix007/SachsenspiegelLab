@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-9",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 9,
   "zitierform": "Lnr. 9",
@@ -17,21 +17,40 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:lehnsgericht",
+      "begriff:urteilsschelte",
+      "begriff:buergschaft"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsmann",
+      "rolle:vorsprecher",
+      "rolle:buerge"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-12",
+      "art": "inhaltlich",
+      "grund": "Urteilsschelte",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-9-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 9 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "104",
         "zeile": 32,
@@ -49,22 +68,108 @@
       },
       "text_ocr": "Swe enes herren man is, uorespreke mot he wol sin unde ordel vinclen bin lenrechte, al ne bebbe he nin göd uan den herren. Ordel siner manne ne mot he auer nicht scelden, he ne sette borghen enen beienden manne des herren, dat he mit rechte vulcome eder dat ordel mit rechte late.",
       "text_original": {
-        "text": "Swe enes herren man is, uorespreke mot he wol sin unde ordel vinclen bin lenrechte, al ne bebbe he nin göd uan den herren. Ordel siner manne ne mot he auer nicht scelden, he ne sette borghen enen beienden manne des herren, dat he mit rechte vulcome eder dat ordel mit rechte late.",
-        "provenienz": "quelle"
+        "text": "Swe enes herren man is, uorespreke mot he wol sin unde ordel vinden bin lenrechte, al ne hebbe he nin göd uan den herren. Ordel siner manne ne mot he auer nicht scelden, he ne sette borghen enen belenden manne des herren, dat he mit rechte vulcome eder dat ordel mit rechte late.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vinclen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vinden",
+          "beleg_druck": "Druckbild Lübben S. 104–105"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bebbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hebbe",
+          "beleg_druck": "Druckbild Lübben S. 104–105"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beienden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "belenden",
+          "beleg_druck": "Druckbild Lübben S. 104–105"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "he nin göd",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 104–105",
+          "hinweis": "„nin“ kursiv, fehlt Hs. (Fn. 1)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer eines Herrn Mann ist, darf Vorsprecher sein und im Lehnrecht Urteile finden, auch wenn er kein Gut vom Herrn hat. Das Urteil seiner Lehnsgenossen darf er aber nicht schelten, es sei denn, er stellt einen belehnten Mann des Herrn als Bürgen dafür, dass er es mit Recht durchsetzt oder das Urteil mit Recht fallen lässt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-9-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer eines Herrn Mann ist, darf Vorsprecher sein und im Lehnrecht Urteile finden, auch wenn er kein Gut vom Herrn hat.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "auch ohne Gut Vorsprecher sein und Urteil finden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe enes herren man is, uorespreke mot he wol sin unde ordel vinden bin lenrechte, al ne hebbe he nin göd uan den herren.",
+          "beleg": "lehnrecht-9 § 1",
+          "begriffe": [
+            "begriff:lehnsgericht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-9-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Das Urteil seiner Lehnsgenossen darf er aber nicht schelten, es sei denn, er stellt einen belehnten Mann des Herrn als Bürgen dafür, dass er es mit Recht durchsetzt oder das Urteil mit Recht fallen lässt.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf_nicht",
+          "handlung": "ohne Bürgen das Urteil der Mannen schelten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ordel siner manne ne mot he auer nicht scelden, he ne sette borghen enen belenden manne des herren, dat he mit rechte vulcome eder dat ordel mit rechte late.",
+          "beleg": "lehnrecht-9 § 1",
+          "begriffe": [
+            "begriff:lehnsgericht",
+            "begriff:urteilsschelte",
+            "begriff:buergschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-9-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 9 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "105",
         "zeile": 2,
@@ -83,15 +188,62 @@
       },
       "text_ocr": "Swelik man drie ordel scheid nnde eine dat weder vunden wirt, dat het nicht also beschulden ne hebbe als it eme helpene si, nyn ordel ne mot he mer scelden, he ne hebbe ghebeteret, dat he an den dren ordelen missedede.",
       "text_original": {
-        "text": "Swelik man drie ordel scheid nnde eine dat weder vunden wirt, dat het nicht also beschulden ne hebbe als it eme helpene si, nyn ordel ne mot he mer scelden, he ne hebbe ghebeteret, dat he an den dren ordelen missedede.",
-        "provenienz": "quelle"
+        "text": "Swelik man drie ordel scheid unde eme dat weder vunden wirt, dat het nicht also beschulden ne hebbe als it eme helpene si, nyn ordel ne mot he mer scelden, he ne hebbe ghebeteret, dat he an den dren ordelen missedede.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nnde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 105"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme",
+          "beleg_druck": "Druckbild Lübben S. 105"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "an den dren",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 105",
+          "hinweis": "„den“ kursiv; Fn. 1: Hs. dat he andren"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer drei Urteile schilt und dem wieder gefunden wird, dass er sie nicht so gescholten habe, wie es ihm hilfreich sei, der darf kein Urteil mehr schelten, bevor er nicht gebessert hat, worin er bei den drei Urteilen fehlte.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-9-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer drei Urteile schilt und dem wieder gefunden wird, dass er sie nicht so gescholten habe, wie es ihm hilfreich sei, der darf kein Urteil mehr schelten, bevor er nicht gebessert hat, worin er bei den drei Urteilen fehlte.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf_nicht",
+          "handlung": "nach drei erfolglosen Schelten ohne Besserung weiter schelten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swelik man drie ordel scheid unde eme dat weder vunden wirt, dat het nicht also beschulden ne hebbe als it eme helpene si, nyn ordel ne mot he mer scelden, he ne hebbe ghebeteret, dat he an den dren ordelen missedede.",
+          "beleg": "lehnrecht-9 § 2",
+          "begriffe": [
+            "begriff:urteilsschelte",
+            "begriff:lehnsgericht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

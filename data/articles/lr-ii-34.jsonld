@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-34",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 34,
   "zitierform": "Ldr. II 34",
@@ -17,21 +17,40 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:koerperverletzung",
+      "begriff:busse-wergeld",
+      "begriff:eid"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:taeter",
+      "rolle:gesinde",
+      "rolle:dienstherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-32",
+      "art": "inhaltlich",
+      "grund": "Dienst und Lohn",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-34-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 34 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": null,
       "handschrift": {
         "seiten": [
@@ -42,16 +61,123 @@
       },
       "text_ocr": "Swe enes andren knecht sleyt, vat eder rouet nicht den dor des herren schult, na rechte sal he eme beyden beteren, he ne dorre dat uppen hilighen beweren, dat het den herren to lästere noch to schänden ne hebbe dan, so is he der enen böte ledich. To lästere seg ik dar umme: ofte he ene sleyt dor des herren schult unde nicht des knechtes eder dor ere beyde?\" schult; to schänden seg ik: ofte he n. 51 ene also slaghen heuet, dat sin herre sines denestes an eme ghehinderet is; dat sal he den herren beteren, also de kneght scholde } ofte he ut des herren deneste ane recht ghecomen were, unde mit böte beteren, he ne neme sie af des lasteres unde des schaden uppen hilghen keghen des knecktes herren, den he slaghen eder gheuanghen heuet.",
       "text_original": {
-        "text": "Swe enes andren knecht sleyt, vat eder rouet nicht den dor des herren schult, na rechte sal he eme beyden beteren, he ne dorre dat uppen hilighen beweren, dat het den herren to lästere noch to schänden ne hebbe dan, so is he der enen böte ledich. To lästere seg ik dar umme: ofte he ene sleyt dor des herren schult unde nicht des knechtes eder dor ere beyde?\" schult; to schänden seg ik: ofte he n. 51 ene also slaghen heuet, dat sin herre sines denestes an eme ghehinderet is; dat sal he den herren beteren, also de kneght scholde } ofte he ut des herren deneste ane recht ghecomen were, unde mit böte beteren, he ne neme sie af des lasteres unde des schaden uppen hilghen keghen des knecktes herren, den he slaghen eder gheuanghen heuet.",
-        "provenienz": "quelle"
+        "text": "Swe enes andren knecht sleyt, vat eder rouet nicht den dor des herren schult, na rechte sal he eme beyden beteren, he ne dorre dat uppen hilighen beweren, dat het den herren to lastere noch to schanden ne hebbe dan, so is he der enen bote ledich. To lastere seg ik dar umme: ofte he ene sleyt dor des herren schult unde nicht des knechtes eder dor ere beyder schult; to schanden seg ik: ofte he ene also slaghen heuet, dat sin herre sines denestes an eme ghehinderet is; dat sal he den herren beteren, also de kneght scholde, ofte he ut des herren deneste ane recht ghecomen were, unde mit bote beteren, he ne neme sic af des lasteres unde des schaden uppen hilghen keghen des knechtes herren, den he slaghen eder gheuanghen heuet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "ofte he n. 51 ene",
-          "lesung": "ofte he ene",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
+          "ocr": "lästere noch",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lastere noch",
+          "beleg_druck": "Druckbild Lübben S. 50–51"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "schänden ne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schanden ne",
+          "beleg_druck": "Druckbild Lübben S. 50–51"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte ledich.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote ledich.",
+          "beleg_druck": "Druckbild Lübben S. 50–51"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lästere seg",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lastere seg",
+          "beleg_druck": "Druckbild Lübben S. 50–51"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beyde?\"",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "beyder",
+          "beleg_druck": "Druckbild Lübben S. 50–51"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "schänden seg",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schanden seg",
+          "beleg_druck": "Druckbild Lübben S. 50–51"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "n. 51 ene",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ene",
+          "beleg_druck": "Druckbild Lübben S. 50–51"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "scholde }",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "scholde,",
+          "beleg_druck": "Druckbild Lübben S. 50–51"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte beteren,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote beteren,",
+          "beleg_druck": "Druckbild Lübben S. 50–51"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 50–51"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "knecktes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "knechtes",
+          "beleg_druck": "Druckbild Lübben S. 50–51"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sal he eme beyden",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 50–51",
+          "hinweis": "„he“ kursiv, fehlt Hs. (Fn. 7); Fn. 8: Hs. sek; Fn. 9: Hs. beyde; Fn. 10: fehlt Hs."
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "kneght scholde",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 50–51",
+          "hinweis": "„scholde“ kursiv, fehlt Hs. (S. 51 Fn. 1); Fn. 2: Hs. kneghen"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
           "provenienz": "ki-entwurf"
         }
       ],
@@ -59,14 +185,57 @@
         "text": "Wer eines anderen Knecht schlägt, fängt oder beraubt, nur wegen der Schuld des Herrn, der soll nach Recht beiden Buße leisten, es sei denn, er wagt auf die Heiligen zu schwören, dass er es dem Herrn weder zur Schmach noch zum Schaden getan hat; dann ist er von der einen Buße frei. „Zur Schmach“ sage ich, wenn er ihn wegen der Schuld des Herrn schlägt und nicht wegen der des Knechtes oder wegen beider. „Zum Schaden“ sage ich, wenn er ihn so geschlagen hat, dass sein Herr an seinem Dienst gehindert ist; das soll er dem Herrn bessern, so wie es der Knecht müsste, wenn er unrechtmäßig aus dem Dienst des Herrn gegangen wäre, und mit Buße, es sei denn, er befreit sich von Schmach und Schaden mit Eid auf die Heiligen gegenüber dem Herrn des Knechts, den er geschlagen oder gefangen hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-34-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer eines anderen Knecht schlägt, fängt oder beraubt, nur wegen der Schuld des Herrn, der soll nach Recht beiden Buße leisten, es sei denn, er wagt auf die Heiligen zu schwören, dass er es dem Herrn weder zur Schmach noch zum Schaden getan hat; dann ist er von der einen Buße frei.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "muss",
+          "handlung": "für Gewalt gegen einen Knecht wegen der Schuld des Herrn beiden Buße leisten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn er schwört, es nicht zu Schmach oder Schaden des Herrn getan zu haben",
+          "wortlaut": "Swe enes andren knecht sleyt, vat eder rouet nicht den dor des herren schult, na rechte sal he eme beyden beteren, he ne dorre dat uppen hilighen beweren, dat het den herren to lastere noch to schanden ne hebbe dan, so is he der enen bote ledich.",
+          "beleg": "lr-ii-34 § 1",
+          "begriffe": [
+            "begriff:koerperverletzung",
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-34-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "„Zum Schaden“ sage ich, wenn er ihn so geschlagen hat, dass sein Herr an seinem Dienst gehindert ist; das soll er dem Herrn bessern, so wie es der Knecht müsste, wenn er unrechtmäßig aus dem Dienst des Herrn gegangen wäre, und mit Buße, es sei denn, er befreit sich von Schmach und Schaden mit Eid auf die Heiligen gegenüber dem Herrn des Knechts, den er geschlagen oder gefangen hat.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "muss",
+          "handlung": "dem Herrn den entgangenen Dienst des Knechts ersetzen",
+          "objekt": null,
+          "objekt_rolle": "rolle:dienstherr",
+          "bedingung": null,
+          "ausnahme": "wenn er sich mit Eid reinigt",
+          "wortlaut": "to schanden seg ik: ofte he ene also slaghen heuet, dat sin herre sines denestes an eme ghehinderet is; dat sal he den herren beteren, also de kneght scholde, ofte he ut des herren deneste ane recht ghecomen were, unde mit bote beteren, he ne neme sic af des lasteres unde des schaden uppen hilghen keghen des knechtes herren, den he slaghen eder gheuanghen heuet.",
+          "beleg": "lr-ii-34 § 1",
+          "begriffe": [
+            "begriff:schadensersatz",
+            "begriff:dienst-lohn"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-34-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. II 34 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": null,
       "handschrift": {
         "seiten": [
@@ -76,15 +245,52 @@
       },
       "text_ocr": "Swe enen man gheuaughen heft, de mot antworden ieweliken sinen herren, ieweliken sinen maghe unde sinen wiue, wirt he dar vmme sckuldighet, de wile he ene in hechte heuet.",
       "text_original": {
-        "text": "Swe enen man gheuaughen heft, de mot antworden ieweliken sinen herren, ieweliken sinen maghe unde sinen wiue, wirt he dar vmme sckuldighet, de wile he ene in hechte heuet.",
-        "provenienz": "quelle"
+        "text": "Swe enen man gheuanghen heft, de mot antworden ieweliken sinen herren, ieweliken sinen maghe unde sinen wiue, wirt he dar vmme schuldighet, de wile he ene in hechte heuet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gheuaughen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheuanghen",
+          "beleg_druck": "Druckbild Lübben S. 51"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sckuldighet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schuldighet,",
+          "beleg_druck": "Druckbild Lübben S. 51"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer einen Mann gefangen hat, muss jedem seiner Herren, jedem seiner Verwandten und seiner Frau Rede und Antwort stehen, wenn er deswegen beschuldigt wird, solange er ihn in Haft hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-34-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer einen Mann gefangen hat, muss jedem seiner Herren, jedem seiner Verwandten und seiner Frau Rede und Antwort stehen, wenn er deswegen beschuldigt wird, solange er ihn in Haft hat.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "für einen Gefangenen dessen Herren, Verwandten und Frau Rede stehen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "solange er ihn in Haft hat",
+          "ausnahme": null,
+          "wortlaut": "Swe enen man gheuanghen heft, de mot antworden ieweliken sinen herren, ieweliken sinen maghe unde sinen wiue, wirt he dar vmme schuldighet, de wile he ene in hechte heuet.",
+          "beleg": "lr-ii-34 § 2",
+          "begriffe": [
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

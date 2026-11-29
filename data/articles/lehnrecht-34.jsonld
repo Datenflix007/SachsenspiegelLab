@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-34",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 34,
   "zitierform": "Lnr. 34",
@@ -17,21 +17,39 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:reichsdienst",
+      "begriff:heersteuer",
+      "begriff:lehnsfrist"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:frau",
+      "rolle:maget"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-4",
+      "art": "inhaltlich",
+      "grund": "Reichsdienst",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-34-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 34 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "II",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "117",
         "zeile": 25,
@@ -50,14 +68,35 @@
       "text_ocr": "Belent wif eder maghet ne sint nicht plichtich hereuart to denende, mer heresture solen se gheuen na setten rechte; uare solen se ledich sin binnen lenrechte.",
       "text_original": {
         "text": "Belent wif eder maghet ne sint nicht plichtich hereuart to denende, mer heresture solen se gheuen na setten rechte; uare solen se ledich sin binnen lenrechte.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Belehnte Frauen oder Mädchen sind nicht verpflichtet, Heerfahrt zu leisten, sie sollen aber Heersteuer nach festgesetztem Recht geben; von Fristen (Gefahr der Versäumnis) sollen sie im Lehnrecht frei sein.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-34-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Belehnte Frauen oder Mädchen sind nicht verpflichtet, Heerfahrt zu leisten, sie sollen aber Heersteuer nach festgesetztem Recht geben; von Fristen (Gefahr der Versäumnis) sollen sie im Lehnrecht frei sein.",
+          "adressat": "rolle:frau",
+          "modalitaet": "ist",
+          "handlung": "als Belehnte von der Heerfahrt frei, zahlt aber Heersteuer",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Belent wif eder maghet ne sint nicht plichtich hereuart to denende, mer heresture solen se gheuen na setten rechte; uare solen se ledich sin binnen lenrechte.",
+          "beleg": "lehnrecht-34 § 1",
+          "begriffe": [
+            "begriff:reichsdienst",
+            "begriff:heersteuer"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

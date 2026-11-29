@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-18",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 18,
   "zitierform": "Ldr. II 18",
@@ -17,14 +17,30 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:ausstattung",
+      "begriff:eid",
+      "begriff:rechtlosigkeit"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:vater",
+      "rolle:sohn",
+      "rolle:eigenmann",
+      "rolle:lehnsherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-17",
+      "art": "inhaltlich",
+      "grund": "Entlastung des Sohnes",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-18-s1",
@@ -50,21 +66,55 @@
       "text_ocr": "De uader mach wol den sone uan eme sunderen uor gherichte mit iewelikeme sinen gode, dat de sone annamen wil, wo klene it si.",
       "text_original": {
         "text": "De uader mach wol den sone uan eme sunderen uor gherichte mit iewelikeme sinen gode, dat de sone annamen wil, wo klene it si.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wo klene it si",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 46",
+          "hinweis": "Im Druck ist dieser Absatz als „II, 19, §. 1“ bezeichnet (nicht II 18). Fn. 2: Hs. he; die Quedl. Hs. hat auch „her“."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Vater darf den Sohn vor Gericht mit jedem seiner Güter von sich absondern, das der Sohn annehmen will, wie klein es auch sei.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-18-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Vater darf den Sohn vor Gericht mit jedem seiner Güter von sich absondern, das der Sohn annehmen will, wie klein es auch sei.",
+          "adressat": "rolle:vater",
+          "modalitaet": "darf",
+          "handlung": "den Sohn vor Gericht mit jedem Gut absondern, das dieser annimmt",
+          "objekt": null,
+          "objekt_rolle": "rolle:sohn",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De uader mach wol den sone uan eme sunderen uor gherichte mit iewelikeme sinen gode, dat de sone annamen wil, wo klene it si.",
+          "beleg": "lr-ii-18 § 1",
+          "begriffe": [
+            "begriff:ausstattung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-18-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. II 18 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "46",
         "zeile": 6,
@@ -82,15 +132,96 @@
       },
       "text_ocr": "De herre mot oc wol utnemen enes sinen cghcnen man, swen he uordelt is, oftc het gheweren wil dar uppen hilighen, dat he sin inghebom eghen si, unde dat he der dat unschuldich si, dar mede he beclaghet is. So « blift ghene rechtlos unde erenlos.",
       "text_original": {
-        "text": "De herre mot oc wol utnemen enes sinen cghcnen man, swen he uordelt is, oftc het gheweren wil dar uppen hilighen, dat he sin inghebom eghen si, unde dat he der dat unschuldich si, dar mede he beclaghet is. So « blift ghene rechtlos unde erenlos.",
-        "provenienz": "quelle"
+        "text": "De herre mot oc wol utnemen enes sinen eghenen man, swen he uordelt is, ofte het gheweren wil dar uppen hilighen, dat he sin ingheborn eghen si, unde dat he der dat unschuldich si, dar mede he beclaghet is. So blift ghene rechtlos unde erenlos.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "cghcnen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eghenen",
+          "beleg_druck": "Druckbild Lübben S. 46"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "oftc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ofte",
+          "beleg_druck": "Druckbild Lübben S. 46"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "inghebom",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ingheborn",
+          "beleg_druck": "Druckbild Lübben S. 46"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "« blift",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "blift",
+          "beleg_druck": "Druckbild Lübben S. 46"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dar uppen hilighen",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 46",
+          "hinweis": "Im Druck „II, 19, §. 2“. Fn. 3: Wahrscheinlich ist entweder „wil“ oder „dar“ zu streichen; Fn. 4: „dat“ steht doppelt."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Herr darf auch einen seiner Eigenleute auslösen, wenn dieser verurteilt ist, sofern er darauf auf die Heiligen schwören will, dass er sein angeborener Eigenmann ist und an der Tat unschuldig ist, wegen der er verklagt ist. Dann bleibt jener rechtlos und ehrlos.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-18-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Herr darf auch einen seiner Eigenleute auslösen, wenn dieser verurteilt ist, sofern er darauf auf die Heiligen schwören will, dass er sein angeborener Eigenmann ist und an der Tat unschuldig ist, wegen der er verklagt ist.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf",
+          "handlung": "seinen verurteilten Eigenmann mit Eid auslösen",
+          "objekt": null,
+          "objekt_rolle": "rolle:eigenmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De herre mot oc wol utnemen enes sinen eghenen man, swen he uordelt is, ofte het gheweren wil dar uppen hilighen, dat he sin ingheborn eghen si, unde dat he der dat unschuldich si, dar mede he beclaghet is.",
+          "beleg": "lr-ii-18 § 2",
+          "begriffe": [
+            "begriff:eid",
+            "begriff:ungericht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-18-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Dann bleibt jener rechtlos und ehrlos.",
+          "adressat": "rolle:eigenmann",
+          "modalitaet": "wird",
+          "handlung": "nach der Auslösung rechtlos und ehrlos bleiben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "So blift ghene rechtlos unde erenlos.",
+          "beleg": "lr-ii-18 § 2",
+          "begriffe": [
+            "begriff:rechtlosigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

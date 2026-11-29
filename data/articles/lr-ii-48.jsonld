@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-48",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 48,
   "zitierform": "Ldr. II 48",
@@ -17,21 +17,46 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:zehnt",
+      "begriff:weide",
+      "begriff:schadensersatz"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:hirte",
+      "rolle:zehntherr",
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-54",
+      "art": "inhaltlich",
+      "grund": "Dorfhirte",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-ii-58",
+      "art": "inhaltlich",
+      "grund": "Fälligkeit",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-48-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 48 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "56",
         "zeile": 6,
@@ -50,21 +75,46 @@
       "text_ocr": "Swat so de herde in siner hode uorluset, dat sal he gelden.",
       "text_original": {
         "text": "Swat so de herde in siner hode uorluset, dat sal he gelden.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Was der Hirte in seiner Hut verliert, das soll er ersetzen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-48-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Was der Hirte in seiner Hut verliert, das soll er ersetzen.",
+          "adressat": "rolle:hirte",
+          "modalitaet": "muss",
+          "handlung": "ersetzen, was er in seiner Hut verliert",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swat so de herde in siner hode uorluset, dat sal he gelden.",
+          "beleg": "lr-ii-48 § 1",
+          "begriffe": [
+            "begriff:weide",
+            "begriff:schadensersatz"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-48-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. II 48 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "56",
         "zeile": 7,
@@ -82,15 +132,60 @@
       },
       "text_ocr": "Lat en man sin com dar ute stan, alse alle lüde ere corn inne hebbet, wert it gbetred eder gheuretted, men ne gelt es eme nicht.",
       "text_original": {
-        "text": "Lat en man sin com dar ute stan, alse alle lüde ere corn inne hebbet, wert it gbetred eder gheuretted, men ne gelt es eme nicht.",
-        "provenienz": "quelle"
+        "text": "Lat en man sin corn dar ute stan, alse alle lüde ere corn inne hebbet, wert it ghetred eder gheuretted, men ne gelt es eme nicht.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "com",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "corn",
+          "beleg_druck": "Druckbild Lübben S. 56"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbetred",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghetred",
+          "beleg_druck": "Druckbild Lübben S. 56"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Lässt ein Mann sein Korn draußen stehen, wenn alle Leute ihr Korn eingebracht haben, und wird es zertreten oder abgefressen, so ersetzt man es ihm nicht.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-48-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Lässt ein Mann sein Korn draußen stehen, wenn alle Leute ihr Korn eingebracht haben, und wird es zertreten oder abgefressen, so ersetzt man es ihm nicht.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "Ersatz für Korn fordern, das nach der Ernte noch draußen steht",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Lat en man sin corn dar ute stan, alse alle lüde ere corn inne hebbet, wert it ghetred eder gheuretted, men ne gelt es eme nicht.",
+          "beleg": "lr-ii-48 § 2",
+          "begriffe": [
+            "begriff:schadensersatz"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-48-s3",
@@ -116,21 +211,46 @@
       "text_ocr": "Dat sulue dot men umme tegheden, oft ene de teghedere nicht nemen ne wil, ofte de man, de ene gheuen sal, uppen uelde ene lat stan, unde dene sinen buren bewiset.",
       "text_original": {
         "text": "Dat sulue dot men umme tegheden, oft ene de teghedere nicht nemen ne wil, ofte de man, de ene gheuen sal, uppen uelde ene lat stan, unde dene sinen buren bewiset.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Dasselbe gilt für den Zehnten, wenn der Zehntherr ihn nicht nehmen will oder wenn der Mann, der ihn geben soll, ihn auf dem Feld stehen lässt und ihn seinen Nachbarn zeigt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-48-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Dasselbe gilt für den Zehnten, wenn der Zehntherr ihn nicht nehmen will oder wenn der Mann, der ihn geben soll, ihn auf dem Feld stehen lässt und ihn seinen Nachbarn zeigt.",
+          "adressat": "rolle:zehntherr",
+          "modalitaet": "darf_nicht",
+          "handlung": "Ersatz für nicht abgeholten, den Nachbarn gezeigten Zehnt fordern",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Dat sulue dot men umme tegheden, oft ene de teghedere nicht nemen ne wil, ofte de man, de ene gheuen sal, uppen uelde ene lat stan, unde dene sinen buren bewiset.",
+          "beleg": "lr-ii-48 § 3",
+          "begriffe": [
+            "begriff:zehnt",
+            "begriff:schadensersatz"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-48-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Ldr. II 48 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "56",
         "zeile": 12,
@@ -148,22 +268,64 @@
       },
       "text_ocr": "lewelich ue, wan it sine iunghen ghewint, war it des auendes to herberghen cumpt, dar sal men dat uortegheden. De sat uorteghedet men uppen uelde, dat ue in den dorpe in iewelikes mannes hus, dar dat ue gheworpen wirt.",
       "text_original": {
-        "text": "lewelich ue, wan it sine iunghen ghewint, war it des auendes to herberghen cumpt, dar sal men dat uortegheden. De sat uorteghedet men uppen uelde, dat ue in den dorpe in iewelikes mannes hus, dar dat ue gheworpen wirt.",
-        "provenienz": "quelle"
+        "text": "Iewelich ue, wan it sine iunghen ghewint, war it des auendes to herberghen cumpt, dar sal men dat uortegheden. De sat uorteghedet men uppen uelde, dat ue in den dorpe in iewelikes mannes hus, dar dat ue gheworpen wirt.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lewelich",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Iewelich",
+          "beleg_druck": "Druckbild Lübben S. 56"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sine iunghen",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 56",
+          "hinweis": "Fn. 1: Hs. sinen; die Taf.: sine"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Bei jedem Vieh, wenn es seine Jungen wirft, soll man den Zehnten dort geben, wo es abends zur Herberge kommt. Die Saat verzehntet man auf dem Feld, das Vieh im Dorf, im Haus jedes Mannes, wo das Vieh geworfen wird.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-48-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Bei jedem Vieh, wenn es seine Jungen wirft, soll man den Zehnten dort geben, wo es abends zur Herberge kommt. Die Saat verzehntet man auf dem Feld, das Vieh im Dorf, im Haus jedes Mannes, wo das Vieh geworfen wird.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "Saat auf dem Feld, Vieh am Ort des Wurfs im Dorf verzehnten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Iewelich ue, wan it sine iunghen ghewint, war it des auendes to herberghen cumpt, dar sal men dat uortegheden. De sat uorteghedet men uppen uelde, dat ue in den dorpe in iewelikes mannes hus, dar dat ue gheworpen wirt.",
+          "beleg": "lr-ii-48 § 4",
+          "begriffe": [
+            "begriff:zehnt"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-48-s5",
       "typ": "Paragraph",
       "nr": 5,
       "zitierform": "Ldr. II 48 § 5",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "56",
         "zeile": 16,
@@ -181,22 +343,71 @@
       },
       "text_ocr": "XXilil. Iewelikes ues gliift men tegheden ane honre. Iewelken hof, wort unde hus uorteghedet men mit enen hone in suute mertenes daghe.",
       "text_original": {
-        "text": "XXilil. Iewelikes ues gliift men tegheden ane honre. Iewelken hof, wort unde hus uorteghedet men mit enen hone in suute mertenes daghe.",
-        "provenienz": "quelle"
+        "text": "Iewelikes ues ghift men tegheden ane honre. Iewelken hof, wort unde hus uorteghedet men mit enen hone in sunte mertenes daghe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "XXilil. Iewelikes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Iewelikes",
+          "beleg_druck": "Druckbild Lübben S. 56"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gliift",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghift",
+          "beleg_druck": "Druckbild Lübben S. 56"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "suute",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sunte",
+          "beleg_druck": "Druckbild Lübben S. 56"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Von jedem Vieh gibt man Zehnt außer von Hühnern. Jeden Hof, jede Hofstätte und jedes Haus verzehntet man mit einem Huhn am Martinstag.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-48-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Von jedem Vieh gibt man Zehnt außer von Hühnern. Jeden Hof, jede Hofstätte und jedes Haus verzehntet man mit einem Huhn am Martinstag.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "von allem Vieh außer Hühnern Zehnt, von Hof und Haus ein Huhn am Martinstag geben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Iewelikes ues ghift men tegheden ane honre. Iewelken hof, wort unde hus uorteghedet men mit enen hone in sunte mertenes daghe.",
+          "beleg": "lr-ii-48 § 5",
+          "begriffe": [
+            "begriff:zehnt"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-48-s6",
       "typ": "Paragraph",
       "nr": 6,
       "zitierform": "Ldr. II 48 § 6",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "56",
         "zeile": 19,
@@ -216,14 +427,43 @@
       "text_ocr": "Swar men rechten tegheden uppen uelde ghift, dar sal men gheuen dat teghede scok like göd den andren, eder de tegheden garuen.",
       "text_original": {
         "text": "Swar men rechten tegheden uppen uelde ghift, dar sal men gheuen dat teghede scok like göd den andren, eder de tegheden garuen.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wo man den rechten Zehnten auf dem Feld gibt, soll man die Zehntstiege gleich gut wie die anderen geben, oder die Zehntgarben.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-48-s6-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wo man den rechten Zehnten auf dem Feld gibt, soll man die Zehntstiege gleich gut wie die anderen geben, oder die Zehntgarben.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "den Kornzehnt gleich gut wie die übrigen Garben geben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swar men rechten tegheden uppen uelde ghift, dar sal men gheuen dat teghede scok like göd den andren, eder de tegheden garuen.",
+          "beleg": "lr-ii-48 § 6",
+          "begriffe": [
+            "begriff:zehnt"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-48-s7",
@@ -248,15 +488,70 @@
       },
       "text_ocr": "Swan en man sin corn in uoren wil, dat sal he I cundeghen den teghedere, ofte he in den «dorpe eder uppen uelde is. Ne wardet he dan sines tegheden nicht, de man uorteghede eme suluen, alse he sinen ed dar an beware, ofte men ene uan eme hebben wille, unde bewise ene twen sinen buren unde lat ene dar ute stan, so blift hes ane scaden, ofte he seder ergheret wirt eder uorlorn.",
       "text_original": {
-        "text": "Swan en man sin corn in uoren wil, dat sal he I cundeghen den teghedere, ofte he in den «dorpe eder uppen uelde is. Ne wardet he dan sines tegheden nicht, de man uorteghede eme suluen, alse he sinen ed dar an beware, ofte men ene uan eme hebben wille, unde bewise ene twen sinen buren unde lat ene dar ute stan, so blift hes ane scaden, ofte he seder ergheret wirt eder uorlorn.",
-        "provenienz": "quelle"
+        "text": "Swan en man sin corn in uoren wil, dat sal he cundeghen den teghedere, ofte he in den dorpe eder uppen uelde is. Ne wardet he dan sines tegheden nicht, de man uorteghede eme suluen, alse he sinen ed dar an beware, ofte men ene uan eme hebben wille, unde bewise ene twen sinen buren unde lat ene dar ute stan, so blift hes ane scaden, ofte he seder ergheret wirt eder uorlorn.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "I cundeghen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "cundeghen",
+          "beleg_druck": "Druckbild Lübben S. 56"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "«dorpe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dorpe",
+          "beleg_druck": "Druckbild Lübben S. 56"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wenn ein Mann sein Korn einfahren will, soll er es dem Zehntherrn ankündigen, ob dieser im Dorf oder auf dem Feld ist. Wartet dieser dann nicht auf seinen Zehnten, so verzehnte der Mann selbst, wobei er seinen Eid wahrt, wenn man ihn von ihm haben will, zeige ihn zwei Nachbarn und lasse ihn draußen stehen; dann bleibt er ohne Schaden, wenn er später verdirbt oder verloren geht.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-48-s7-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wenn ein Mann sein Korn einfahren will, soll er es dem Zehntherrn ankündigen, ob dieser im Dorf oder auf dem Feld ist.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "das Einfahren dem Zehntherrn ankündigen",
+          "objekt": null,
+          "objekt_rolle": "rolle:zehntherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swan en man sin corn in uoren wil, dat sal he cundeghen den teghedere, ofte he in den dorpe eder uppen uelde is.",
+          "beleg": "lr-ii-48 § 7",
+          "begriffe": [
+            "begriff:zehnt"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-48-s7-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wartet dieser dann nicht auf seinen Zehnten, so verzehnte der Mann selbst, wobei er seinen Eid wahrt, wenn man ihn von ihm haben will, zeige ihn zwei Nachbarn und lasse ihn draußen stehen; dann bleibt er ohne Schaden, wenn er später verdirbt oder verloren geht.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "bei Säumnis des Zehntherrn selbst verzehnten und den Zehnt stehen lassen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ne wardet he dan sines tegheden nicht, de man uorteghede eme suluen, alse he sinen ed dar an beware, ofte men ene uan eme hebben wille, unde bewise ene twen sinen buren unde lat ene dar ute stan, so blift hes ane scaden, ofte he seder ergheret wirt eder uorlorn.",
+          "beleg": "lr-ii-48 § 7",
+          "begriffe": [
+            "begriff:zehnt"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-48-s8",
@@ -281,22 +576,63 @@
       },
       "text_ocr": "Men ghift menegher wTeghene heschedene scok to tegheden uor de houe unde en lam uan der scapeherde, de in enen hof gad.",
       "text_original": {
-        "text": "Men ghift menegher wTeghene heschedene scok to tegheden uor de houe unde en lam uan der scapeherde, de in enen hof gad.",
-        "provenienz": "quelle"
+        "text": "Men ghift menegher weghene beschedene scok to tegheden uor de houe unde en lam uan der scapeherde, de in enen hof gad.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wTeghene",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "weghene",
+          "beleg_druck": "Druckbild Lübben S. 56"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "heschedene",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "beschedene",
+          "beleg_druck": "Druckbild Lübben S. 56"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Mancherorts gibt man bestimmte Stiegen als Zehnt für die Höfe und ein Lamm von der Schafherde, die zu einem Hof gehört.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-48-s8-r1",
+          "typ": "Rechtssatz",
+          "satz": "Mancherorts gibt man bestimmte Stiegen als Zehnt für die Höfe und ein Lamm von der Schafherde, die zu einem Hof gehört.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "mancherorts bestimmte Stiegen und ein Lamm als Zehnt geben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Men ghift menegher weghene beschedene scok to tegheden uor de houe unde en lam uan der scapeherde, de in enen hof gad.",
+          "beleg": "lr-ii-48 § 8",
+          "begriffe": [
+            "begriff:zehnt"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-48-s9",
       "typ": "Paragraph",
       "nr": 9,
       "zitierform": "Ldr. II 48 § 9",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "56",
         "zeile": 30,
@@ -314,15 +650,77 @@
       },
       "text_ocr": "Swar men corn tegheden ghift, dar sal dat sei, dar de garue mede blinden is; wesen ener dumelen lanc twischen den twen cnopen, wan dat sei gherect is in winter corne.",
       "text_original": {
-        "text": "Swar men corn tegheden ghift, dar sal dat sei, dar de garue mede blinden is; wesen ener dumelen lanc twischen den twen cnopen, wan dat sei gherect is in winter corne.",
-        "provenienz": "quelle"
+        "text": "Swar men corn tegheden ghift, dar sal dat sel, dar de garue mede bunden is, wesen ener dumelen lanc twischen den twen cnopen, wan dat sel gherect is in winter corne.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sei,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sel,",
+          "beleg_druck": "Druckbild Lübben S. 56"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "blinden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bunden",
+          "beleg_druck": "Druckbild Lübben S. 56"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "is;",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "is,",
+          "beleg_druck": "Druckbild Lübben S. 56"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sei gherect",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sel gherect",
+          "beleg_druck": "Druckbild Lübben S. 56"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "men corn",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 56",
+          "hinweis": "Fn. 2: Hs. core"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wo man Kornzehnt gibt, soll das Seil, mit dem die Garbe gebunden ist, eine Daumelle lang zwischen den zwei Knoten sein, wenn das Seil beim Winterkorn ausgestreckt ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-48-s9-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wo man Kornzehnt gibt, soll das Seil, mit dem die Garbe gebunden ist, eine Daumelle lang zwischen den zwei Knoten sein, wenn das Seil beim Winterkorn ausgestreckt ist.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "das Garbenseil im Kornzehnt eine Daumelle lang halten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swar men corn tegheden ghift, dar sal dat sel, dar de garue mede bunden is, wesen ener dumelen lanc twischen den twen cnopen, wan dat sel gherect is in winter corne.",
+          "beleg": "lr-ii-48 § 9",
+          "begriffe": [
+            "begriff:zehnt"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-48-s10",
@@ -348,21 +746,55 @@
       "text_ocr": "Swe den tegheden na rechter wonheyt ghift, de heuet ene wol ghegheuen.",
       "text_original": {
         "text": "Swe den tegheden na rechter wonheyt ghift, de heuet ene wol ghegheuen.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Swe den",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 56",
+          "hinweis": "Fn. 3: Hs. swen"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer den Zehnten nach rechter Gewohnheit gibt, der hat ihn richtig gegeben.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-48-s10-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer den Zehnten nach rechter Gewohnheit gibt, der hat ihn richtig gegeben.",
+          "adressat": "rolle:person",
+          "modalitaet": "ist",
+          "handlung": "mit dem Zehnt nach rechter Gewohnheit frei",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe den tegheden na rechter wonheyt ghift, de heuet ene wol ghegheuen.",
+          "beleg": "lr-ii-48 § 10",
+          "begriffe": [
+            "begriff:zehnt"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-48-s11",
       "typ": "Paragraph",
       "nr": 11,
       "zitierform": "Ldr. II 48 § 11",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "56",
         "zeile": 34,
@@ -380,15 +812,68 @@
       },
       "text_ocr": "Van ben unde uan allerhande ue nimpt de teghedere sinen tegheden, ofte hes beden wil uan iare to iare, bet he eme bore uan den hus, dar men ene uan ghelden solde. Ne wil lies aucr nicht beden, so sal inen eme gbeuen, dat em iarlikes boret.",
       "text_original": {
-        "text": "Van ben unde uan allerhande ue nimpt de teghedere sinen tegheden, ofte hes beden wil uan iare to iare, bet he eme bore uan den hus, dar men ene uan ghelden solde. Ne wil lies aucr nicht beden, so sal inen eme gbeuen, dat em iarlikes boret.",
-        "provenienz": "quelle"
+        "text": "Van ben unde uan allerhande ue nimpt de teghedere sinen tegheden, ofte hes beden wil uan iare to iare, bet he eme bore uan den hus, dar men ene uan ghelden solde. Ne wil hes auer nicht beden, so sal men eme gheuen, dat em iarlikes boret.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lies",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hes",
+          "beleg_druck": "Druckbild Lübben S. 56–57"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "aucr",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "auer",
+          "beleg_druck": "Druckbild Lübben S. 56–57"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "inen eme",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "men eme",
+          "beleg_druck": "Druckbild Lübben S. 56–57"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbeuen,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheuen,",
+          "beleg_druck": "Druckbild Lübben S. 56–57"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Von Bienen und von allerlei Vieh nimmt der Zehntherr seinen Zehnten, wenn er von Jahr zu Jahr warten will, bis er ihm von dem Haus zusteht, von dem man ihn geben soll. Will er aber nicht warten, so soll man ihm geben, was ihm jährlich zusteht.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-48-s11-r1",
+          "typ": "Rechtssatz",
+          "satz": "Von Bienen und von allerlei Vieh nimmt der Zehntherr seinen Zehnten, wenn er von Jahr zu Jahr warten will, bis er ihm von dem Haus zusteht, von dem man ihn geben soll. Will er aber nicht warten, so soll man ihm geben, was ihm jährlich zusteht.",
+          "adressat": "rolle:zehntherr",
+          "modalitaet": "darf",
+          "handlung": "von Bienen und Vieh den Zehnt erwarten oder jährliche Zahlung verlangen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Van ben unde uan allerhande ue nimpt de teghedere sinen tegheden, ofte hes beden wil uan iare to iare, bet he eme bore uan den hus, dar men ene uan ghelden solde. Ne wil hes auer nicht beden, so sal men eme gheuen, dat em iarlikes boret.",
+          "beleg": "lr-ii-48 § 11",
+          "begriffe": [
+            "begriff:zehnt"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-48-s12",
@@ -413,15 +898,95 @@
       },
       "text_ocr": "Van iewelker uolne unde mnlen enen penninch; uan den calae unde esele unde tzeghen unde schap unde nerkene enen haluen penninch, oft er uiue sin eder dar beneden; sint er auer sesse eder dar bouen, so ninipt de teghedere en to losende, dat seste mit twen pennincgen, dat seuede mit anderhaluen, dat achtede mit enen, dat neghede mit enen haluen. Iene auer, des dat ue is, nimpt to uoren ut twe under sessen, dre under neghenen, er de teghedere kese. To der suluen wis uorteghedet men de gense to hellinghen.",
       "text_original": {
-        "text": "Van iewelker uolne unde mnlen enen penninch; uan den calae unde esele unde tzeghen unde schap unde nerkene enen haluen penninch, oft er uiue sin eder dar beneden; sint er auer sesse eder dar bouen, so ninipt de teghedere en to losende, dat seste mit twen pennincgen, dat seuede mit anderhaluen, dat achtede mit enen, dat neghede mit enen haluen. Iene auer, des dat ue is, nimpt to uoren ut twe under sessen, dre under neghenen, er de teghedere kese. To der suluen wis uorteghedet men de gense to hellinghen.",
-        "provenienz": "quelle"
+        "text": "Van iewelker uolne unde mulen enen penninch; uan den calue unde esele unde tzeghen unde schap unde uerkene enen haluen penninch, oft er uiue sin eder dar beneden; sint er auer sesse eder dar bouen, so nimpt de teghedere en to losende, dat seste mit twen pennincgen, dat seuede mit anderhaluen, dat achtede mit enen, dat neghede mit enen haluen. Iene auer, des dat ue is, nimpt to uoren ut twe under sessen, dre under neghenen, er de teghedere kese. To der suluen wis uorteghedet men de gense to hellinghen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mnlen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mulen",
+          "beleg_druck": "Druckbild Lübben S. 57"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "calae",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "calue",
+          "beleg_druck": "Druckbild Lübben S. 57"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nerkene",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uerkene",
+          "beleg_druck": "Druckbild Lübben S. 57"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ninipt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nimpt",
+          "beleg_druck": "Druckbild Lübben S. 57"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Van iewelker",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 57",
+          "hinweis": "Fn. 1: iewelkem?"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Von jedem Fohlen und Maultier einen Pfennig; von Kalb, Esel, Ziege, Schaf und Ferkel einen halben Pfennig, wenn es fünf oder weniger sind; sind es aber sechs oder mehr, so nimmt der Zehntherr eines zur Ablösung: das sechste mit zwei Pfennigen, das siebente mit anderthalb, das achte mit einem, das neunte mit einem halben. Derjenige aber, dem das Vieh gehört, nimmt vorweg zwei unter sechsen, drei unter neunen heraus, bevor der Zehntherr wählt. Auf dieselbe Weise verzehntet man die Gänse mit Hellern.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-48-s12-r1",
+          "typ": "Rechtssatz",
+          "satz": "Von jedem Fohlen und Maultier einen Pfennig; von Kalb, Esel, Ziege, Schaf und Ferkel einen halben Pfennig, wenn es fünf oder weniger sind; sind es aber sechs oder mehr, so nimmt der Zehntherr eines zur Ablösung: das sechste mit zwei Pfennigen, das siebente mit anderthalb, das achte mit einem, das neunte mit einem halben.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "vom Fohlen und Maultier einen Pfennig, vom Kleinvieh einen halben Pfennig Zehnt geben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Van iewelker uolne unde mulen enen penninch; uan den calue unde esele unde tzeghen unde schap unde uerkene enen haluen penninch, oft er uiue sin eder dar beneden; sint er auer sesse eder dar bouen, so nimpt de teghedere en to losende, dat seste mit twen pennincgen, dat seuede mit anderhaluen, dat achtede mit enen, dat neghede mit enen haluen.",
+          "beleg": "lr-ii-48 § 12",
+          "begriffe": [
+            "begriff:zehnt"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-48-s12-r2",
+          "typ": "Rechtssatz",
+          "satz": "Derjenige aber, dem das Vieh gehört, nimmt vorweg zwei unter sechsen, drei unter neunen heraus, bevor der Zehntherr wählt.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "vor der Wahl des Zehntherrn Tiere vorwegnehmen",
+          "objekt": null,
+          "objekt_rolle": "rolle:zehntherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Iene auer, des dat ue is, nimpt to uoren ut twe under sessen, dre under neghenen, er de teghedere kese.",
+          "beleg": "lr-ii-48 § 12",
+          "begriffe": [
+            "begriff:zehnt"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

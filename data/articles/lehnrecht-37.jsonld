@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-37",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 37,
   "zitierform": "Lnr. 37",
@@ -17,21 +17,40 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:auflassung",
+      "begriff:lehnserbrecht",
+      "begriff:lehnsgewere"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:vater",
+      "rolle:sohn",
+      "rolle:lehnsmann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-6",
+      "art": "inhaltlich",
+      "grund": "Vererbung",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-37-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 37 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "118",
         "zeile": 9,
@@ -49,22 +68,64 @@
       },
       "text_ocr": "Let de uader sime sone göd up uan sime berren, eruelen ne heuet de sone dar nicht an, al was it sines uader, went it up ene nicht ne erft is.",
       "text_original": {
-        "text": "Let de uader sime sone göd up uan sime berren, eruelen ne heuet de sone dar nicht an, al was it sines uader, went it up ene nicht ne erft is.",
-        "provenienz": "quelle"
+        "text": "Let de uader sime sone göd up uan sime herren, eruelen ne heuet de sone dar nicht an, al was it sines uader, went it up ene nicht ne erft is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berren,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herren,",
+          "beleg_druck": "Druckbild Lübben S. 118"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Lässt der Vater dem Sohn Gut vom Herrn her auf, so hat der Sohn daran kein Erbe, obwohl es seinem Vater gehörte, weil es nicht auf ihn vererbt ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-37-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Lässt der Vater dem Sohn Gut vom Herrn her auf, so hat der Sohn daran kein Erbe, obwohl es seinem Vater gehörte, weil es nicht auf ihn vererbt ist.",
+          "adressat": "rolle:sohn",
+          "modalitaet": "darf_nicht",
+          "handlung": "vom Vater aufgelassenes Lehen als Erblehen beanspruchen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Let de uader sime sone göd up uan sime herren, eruelen ne heuet de sone dar nicht an, al was it sines uader, went it up ene nicht ne erft is.",
+          "beleg": "lehnrecht-37 § 1",
+          "begriffe": [
+            "begriff:auflassung",
+            "begriff:lehnserbrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-37-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 37 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "118",
         "zeile": 12,
@@ -83,14 +144,72 @@
       "text_ocr": "Swe sin eruelen uplet unde it anderwarf untfad, eruelen ne heuet he dar an nicht. Swelik man oc eme ander recht an göde seghet dan he daran hebbe, he ne vulcome des rechtes, he heuet al recht an deme göde uorlorn.",
       "text_original": {
         "text": "Swe sin eruelen uplet unde it anderwarf untfad, eruelen ne heuet he dar an nicht. Swelik man oc eme ander recht an göde seghet dan he daran hebbe, he ne vulcome des rechtes, he heuet al recht an deme göde uorlorn.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "des rechtes",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 118",
+          "hinweis": "„rechtes“ kursiv, fehlt Hs. (Fn. 2)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer sein Erbe auflässt und es erneut empfängt, hat daran kein Erbe. Wer sich auch ein anderes Recht an einem Gut zuschreibt, als er daran hat, und dieses Recht nicht beweist, der hat alles Recht an dem Gut verloren.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-37-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer sein Erbe auflässt und es erneut empfängt, hat daran kein Erbe.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "das Erblehen durch Auflassung und Neuempfang verlieren",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe sin eruelen uplet unde it anderwarf untfad, eruelen ne heuet he dar an nicht.",
+          "beleg": "lehnrecht-37 § 2",
+          "begriffe": [
+            "begriff:auflassung",
+            "begriff:lehnserbrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-37-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wer sich auch ein anderes Recht an einem Gut zuschreibt, als er daran hat, und dieses Recht nicht beweist, der hat alles Recht an dem Gut verloren.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "alles Recht verlieren, wenn er ein anderes Recht am Gut behauptet und nicht beweist",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swelik man oc eme ander recht an göde seghet dan he daran hebbe, he ne vulcome des rechtes, he heuet al recht an deme göde uorlorn.",
+          "beleg": "lehnrecht-37 § 2",
+          "begriffe": [
+            "begriff:zeugenbeweis",
+            "begriff:lehnsgewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-37-s3",
@@ -116,14 +235,44 @@
       "text_ocr": "Swe de rechten ghewere an eme göde heuet, de behalt it mit mer rechte den ghene, de der rechten ghewere daruet.",
       "text_original": {
         "text": "Swe de rechten ghewere an eme göde heuet, de behalt it mit mer rechte den ghene, de der rechten ghewere daruet.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer die rechte Gewere an einem Gut hat, der behält es mit mehr Recht als derjenige, der der rechten Gewere entbehrt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-37-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer die rechte Gewere an einem Gut hat, der behält es mit mehr Recht als derjenige, der der rechten Gewere entbehrt.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "mit rechter Gewere das Gut besser behalten als ohne",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe de rechten ghewere an eme göde heuet, de behalt it mit mer rechte den ghene, de der rechten ghewere daruet.",
+          "beleg": "lehnrecht-37 § 3",
+          "begriffe": [
+            "begriff:rechte-gewere",
+            "begriff:lehnsgewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

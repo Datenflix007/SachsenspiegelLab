@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-70",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 70,
   "zitierform": "Ldr. III 70",
@@ -17,21 +17,40 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:urteilsschelte",
+      "begriff:zeugenbeweis",
+      "begriff:handhafte-tat"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:sachse",
+      "rolle:wende",
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-71",
+      "art": "inhaltlich",
+      "grund": "Sprache vor Gericht",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-70-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 70 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "87",
         "zeile": 23,
@@ -49,22 +68,72 @@
       },
       "text_ocr": "Swar men nicht ne dinghet under coninghes banne, dar mot ieioelk man ordel uinden ouer den andren, den men nicht rechtlos bescheiden ne mach, ane de went uppen sassen unde de sasse uppen went.",
       "text_original": {
-        "text": "Swar men nicht ne dinghet under coninghes banne, dar mot ieioelk man ordel uinden ouer den andren, den men nicht rechtlos bescheiden ne mach, ane de went uppen sassen unde de sasse uppen went.",
-        "provenienz": "quelle"
+        "text": "Swar men nicht ne dinghet under coninghes banne, dar mot iewelk man ordel uinden ouer den andren, den men nicht rechtlos beschelden ne mach, ane de went uppen sassen unde de sasse uppen went.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ieioelk",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "iewelk",
+          "beleg_druck": "Druckbild Lübben S. 87"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bescheiden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "beschelden",
+          "beleg_druck": "Druckbild Lübben S. 87"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Swar men nicht",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 87",
+          "hinweis": "§ 1 kursiv: fehlt im Texte nur durch ein Versehen des Schreibers, denn der Anfang steht sowohl in der Tafel als über den Bildern (Fn. 3)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wo man nicht unter Königsbann dingt, darf jeder Mann über den anderen Urteile finden, den man nicht als rechtlos anfechten kann, außer der Wende über den Sachsen und der Sachse über den Wenden.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-70-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wo man nicht unter Königsbann dingt, darf jeder Mann über den anderen Urteile finden, den man nicht als rechtlos anfechten kann, außer der Wende über den Sachsen und der Sachse über den Wenden.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "ohne Königsbann über jeden Urteil finden, der nicht rechtlos ist",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "Wende über Sachse und Sachse über Wende",
+          "wortlaut": "Swar men nicht ne dinghet under coninghes banne, dar mot iewelk man ordel uinden ouer den andren, den men nicht rechtlos beschelden ne mach, ane de went uppen sassen unde de sasse uppen went.",
+          "beleg": "lr-iii-70 § 1",
+          "begriffe": [
+            "begriff:urteilsschelte"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-70-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. III 70 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "87",
         "zeile": 26,
@@ -82,15 +151,63 @@
       },
       "text_ocr": "Wird auer de sasse eder de went mit ungerechte gheuanghen in der hantha/ten dat unde mit ruchte braght uor richte, de sasse tughet uppe den went unde de went uppe den sassen unde mot ir ieweder des andren ordel liden, de also uaughen werdet.",
       "text_original": {
-        "text": "Wird auer de sasse eder de went mit ungerechte gheuanghen in der hantha/ten dat unde mit ruchte braght uor richte, de sasse tughet uppe den went unde de went uppe den sassen unde mot ir ieweder des andren ordel liden, de also uaughen werdet.",
-        "provenienz": "quelle"
+        "text": "Wird auer de sasse eder de went mit ungerechte gheuanghen in der hanthaften dat unde mit ruchte braght uor richte, de sasse tughet uppe den went unde de went uppe den sassen unde mot ir ieweder des andren ordel liden, de also uanghen werdet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hantha/ten",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hanthaften",
+          "beleg_druck": "Druckbild Lübben S. 87"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uaughen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uanghen",
+          "beleg_druck": "Druckbild Lübben S. 87"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Wird",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 87",
+          "hinweis": "„hanthaften“: „f“ kursiv; Fn. 4: Hs. hanthaten"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wird aber der Sachse oder der Wende wegen eines Verbrechens bei handhafter Tat gefangen und mit dem Gerüfte vor Gericht gebracht, so zeugt der Sachse gegen den Wenden und der Wende gegen den Sachsen, und jeder muss das Urteil des anderen dulden, die so gefangen werden.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-70-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wird aber der Sachse oder der Wende wegen eines Verbrechens bei handhafter Tat gefangen und mit dem Gerüfte vor Gericht gebracht, so zeugt der Sachse gegen den Wenden und der Wende gegen den Sachsen, und jeder muss das Urteil des anderen dulden, die so gefangen werden.",
+          "adressat": "rolle:sachse",
+          "modalitaet": "darf",
+          "handlung": "bei handhafter Tat gegen den Wenden zeugen und urteilen, und umgekehrt",
+          "objekt": null,
+          "objekt_rolle": "rolle:wende",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wird auer de sasse eder de went mit ungerechte gheuanghen in der hanthaften dat unde mit ruchte braght uor richte, de sasse tughet uppe den went unde de went uppe den sassen unde mot ir ieweder des andren ordel liden, de also uanghen werdet.",
+          "beleg": "lr-iii-70 § 2",
+          "begriffe": [
+            "begriff:urteilsschelte",
+            "begriff:zeugenbeweis",
+            "begriff:handhafte-tat"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

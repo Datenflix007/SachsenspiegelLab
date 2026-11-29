@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-5",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 5,
   "zitierform": "Ldr. III 5",
@@ -17,21 +17,48 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:verwahrung",
+      "begriff:leihe",
+      "begriff:zeugenbeweis",
+      "begriff:schadensersatz",
+      "begriff:eid"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:verwahrer",
+      "rolle:verleiher",
+      "rolle:klaeger"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-60",
+      "art": "inhaltlich",
+      "grund": "Verliehene Fahrnis",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-iii-22",
+      "art": "inhaltlich",
+      "grund": "Überzogene Leihe",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-5-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 5 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "66",
         "zeile": 7,
@@ -49,22 +76,161 @@
       },
       "text_ocr": "Swat men enen manne lent eder dot openbare to behaldende, mach het ghetughen sulf derde, men ne mach ene düue noch roncs nicht daran tien. Dries ouer uerteynacht sal men auer ghenen uore laden sin god uore to stände, oft he wille; ne dot hes nicht, men weldeghet des ghenen, de dar u p claghet; den dach sal auer cundeghen, det got under eme heuet; den, det eme dede mit orcunde to hone unde to huse, ofte hes ane scaden bliuen wille,",
       "text_original": {
-        "text": "Swat men enen manne lent eder dot openbare to behaldende, mach het ghetughen sulf derde, men ne mach ene düue noch roncs nicht daran tien. Dries ouer uerteynacht sal men auer ghenen uore laden sin god uore to stände, oft he wille; ne dot hes nicht, men weldeghet des ghenen, de dar u p claghet; den dach sal auer cundeghen, det got under eme heuet; den, det eme dede mit orcunde to hone unde to huse, ofte hes ane scaden bliuen wille,",
-        "provenienz": "quelle"
+        "text": "Swat men enen manne lent eder dot openbare to behaldende, mach het ghetughen sulf derde, men ne mach ene düue noch roues nicht daran tien. Dries ouer uerteynacht sal men auer ghenen uore laden sin göd uore to stande, oft he wille; ne dot hes nicht, men weldeghet des ghenen, de dar up claghet; den dach sal auer cundeghen, det göt under eme heuet; den, det eme dede mit orcunde to houe unde to huse, ofte hes ane scaden bliuen wille.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "roncs",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "roues",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "god",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göd",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "stände,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "stande,",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "u p",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "up",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "got",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göt",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hone",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "houe",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wille,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wille.",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Dries ouer",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 66",
+          "hinweis": "Fn. 2: Hs. auer; Fn. 3: Hs. scande"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Was man einem Mann öffentlich leiht oder zur Verwahrung gibt, kann er selbdritt bezeugen; dann kann man ihn deswegen nicht des Diebstahls oder Raubes zeihen. Dreimal binnen vierzehn Nächten soll man aber den Eigentümer laden, für sein Gut einzustehen, wenn er will; tut er es nicht, so setzt man den Kläger in den Besitz. Den Termin soll aber derjenige, der das Gut in Händen hat, dem, der es ihm gab, mit Zeugen an Hof und Haus ankündigen, wenn er ohne Schaden bleiben will.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-5-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Was man einem Mann öffentlich leiht oder zur Verwahrung gibt, kann er selbdritt bezeugen; dann kann man ihn deswegen nicht des Diebstahls oder Raubes zeihen.",
+          "adressat": "rolle:verwahrer",
+          "modalitaet": "darf_nicht",
+          "handlung": "des Diebstahls gezichtigt werden, wenn er Leihe oder Verwahrung selbdritt bezeugt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swat men enen manne lent eder dot openbare to behaldende, mach het ghetughen sulf derde, men ne mach ene düue noch roues nicht daran tien.",
+          "beleg": "lr-iii-5 § 1",
+          "begriffe": [
+            "begriff:verwahrung",
+            "begriff:leihe",
+            "begriff:zeugenbeweis",
+            "begriff:diebstahl"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-5-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Den Termin soll aber derjenige, der das Gut in Händen hat, dem, der es ihm gab, mit Zeugen an Hof und Haus ankündigen, wenn er ohne Schaden bleiben will.",
+          "adressat": "rolle:verwahrer",
+          "modalitaet": "muss",
+          "handlung": "dem Eigentümer den Termin mit Zeugen an Hof und Haus ankündigen",
+          "objekt": null,
+          "objekt_rolle": "rolle:verleiher",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "den dach sal auer cundeghen, det göt under eme heuet; den, det eme dede mit orcunde to houe unde to huse, ofte hes ane scaden bliuen wille.",
+          "beleg": "lr-iii-5 § 1",
+          "begriffe": [
+            "begriff:verwahrung",
+            "begriff:ladung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-5-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Dreimal binnen vierzehn Nächten soll man aber den Eigentümer laden, für sein Gut einzustehen, wenn er will; tut er es nicht, so setzt man den Kläger in den Besitz.",
+          "adressat": "rolle:verleiher",
+          "modalitaet": "wird",
+          "handlung": "dreimal über vierzehn Nächte geladen und verliert bei Säumnis an den Kläger",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Dries ouer uerteynacht sal men auer ghenen uore laden sin göd uore to stande, oft he wille; ne dot hes nicht, men weldeghet des ghenen, de dar up claghet;",
+          "beleg": "lr-iii-5 § 1",
+          "begriffe": [
+            "begriff:verwahrung",
+            "begriff:ladung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-5-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. III 5 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "66",
         "zeile": 14,
@@ -82,22 +248,80 @@
       },
       "text_ocr": "Leninghe mot he oc den ersten weder bringhen den, det eme gbelent heuet, oft he sin hus wet, dar de claghere to iegbenwarde si,",
       "text_original": {
-        "text": "Leninghe mot he oc den ersten weder bringhen den, det eme gbelent heuet, oft he sin hus wet, dar de claghere to iegbenwarde si,",
-        "provenienz": "quelle"
+        "text": "Leninghe mot he oc den ersten weder bringhen den, det eme ghelent heuet, oft he sin hus wet, dar de claghere to ieghenwarde si.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbelent",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghelent",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "iegbenwarde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ieghenwarde",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "si,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "si.",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Leninghe",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 66",
+          "hinweis": "Fn. 4: Die Hs. im Texte: penninghe; in der Tafel: leninghe"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Auch Geliehenes muss er zuerst dem zurückbringen, der es ihm geliehen hat, wenn er dessen Haus kennt, wo der Kläger anwesend ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-5-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Auch Geliehenes muss er zuerst dem zurückbringen, der es ihm geliehen hat, wenn er dessen Haus kennt, wo der Kläger anwesend ist.",
+          "adressat": "rolle:verwahrer",
+          "modalitaet": "muss",
+          "handlung": "Geliehenes zuerst dem Verleiher zurückbringen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Leninghe mot he oc den ersten weder bringhen den, det eme ghelent heuet, oft he sin hus wet, dar de claghere to ieghenwarde si.",
+          "beleg": "lr-iii-5 § 2",
+          "begriffe": [
+            "begriff:leihe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-5-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. III 5 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "66",
         "zeile": 16,
@@ -116,15 +340,85 @@
       },
       "text_ocr": "Swelich man den anderen dot sin god to bebaldcnde, wirt it eme uerstolcn eder uorbrant eder afgherouet, eder steift it, oft it uc is, he blift des ane wandel, dar he sin recht dar to don, dat it ane sine schult gesehen si.",
       "text_original": {
-        "text": "Swelich man den anderen dot sin god to bebaldcnde, wirt it eme uerstolcn eder uorbrant eder afgherouet, eder steift it, oft it uc is, he blift des ane wandel, dar he sin recht dar to don, dat it ane sine schult gesehen si.",
-        "provenienz": "quelle"
+        "text": "Swelich man den anderen dot sin göd to behaldende, wirt it eme uerstolen eder uorbrant eder afgherouet, eder sterft it, oft it ue is, he blift des ane wandel, dar he sin recht dar to don, dat it ane sine schult geschen si.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "god",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göd",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bebaldcnde,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "behaldende,",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uerstolcn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uerstolen",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "steift",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sterft",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ue",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gesehen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "geschen",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer einem anderen sein Gut zur Verwahrung gibt, und wird es ihm gestohlen, verbrannt oder geraubt, oder stirbt es, wenn es Vieh ist, so bleibt jener ohne Wandel, wenn er seinen Eid darauf leistet, dass es ohne seine Schuld geschehen ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-5-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer einem anderen sein Gut zur Verwahrung gibt, und wird es ihm gestohlen, verbrannt oder geraubt, oder stirbt es, wenn es Vieh ist, so bleibt jener ohne Wandel, wenn er seinen Eid darauf leistet, dass es ohne seine Schuld geschehen ist.",
+          "adressat": "rolle:verwahrer",
+          "modalitaet": "wird",
+          "handlung": "für schuldlosen Verlust verwahrten Gutes nicht haften",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er beschwört, dass es ohne seine Schuld geschah",
+          "ausnahme": null,
+          "wortlaut": "Swelich man den anderen dot sin göd to behaldende, wirt it eme uerstolen eder uorbrant eder afgherouet, eder sterft it, oft it ue is, he blift des ane wandel, dar he sin recht dar to don, dat it ane sine schult geschen si.",
+          "beleg": "lr-iii-5 § 3",
+          "begriffe": [
+            "begriff:verwahrung",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-5-s4",
@@ -150,21 +444,46 @@
       "text_ocr": "Swat men auer den manne lent eder sat, dat sal he unuorderft weder bringhen eder ghelden na sinen werde.",
       "text_original": {
         "text": "Swat men auer den manne lent eder sat, dat sal he unuorderft weder bringhen eder ghelden na sinen werde.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Was man aber einem Mann leiht oder verpfändet, das soll er unverdorben zurückbringen oder nach seinem Wert ersetzen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-5-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Was man aber einem Mann leiht oder verpfändet, das soll er unverdorben zurückbringen oder nach seinem Wert ersetzen.",
+          "adressat": "rolle:verwahrer",
+          "modalitaet": "muss",
+          "handlung": "Geliehenes oder Versetztes unverdorben zurückgeben oder ersetzen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swat men auer den manne lent eder sat, dat sal he unuorderft weder bringhen eder ghelden na sinen werde.",
+          "beleg": "lr-iii-5 § 4",
+          "begriffe": [
+            "begriff:leihe",
+            "begriff:schadensersatz"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-5-s5",
       "typ": "Paragraph",
       "nr": 5,
       "zitierform": "Ldr. III 5 § 5",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "66",
         "zeile": 22,
@@ -182,15 +501,45 @@
       },
       "text_ocr": "Steift auer pert eder ue binnen sattinghe ane ghenes schult, det under eme heuet, bewiset het unde dar he sin recht dar to don, he ne geltes nicht; he heuet auer sin gelt uorlorn, dar it eme uore stont, ir ghelouede ne stonde anders.",
       "text_original": {
-        "text": "Steift auer pert eder ue binnen sattinghe ane ghenes schult, det under eme heuet, bewiset het unde dar he sin recht dar to don, he ne geltes nicht; he heuet auer sin gelt uorlorn, dar it eme uore stont, ir ghelouede ne stonde anders.",
-        "provenienz": "quelle"
+        "text": "Sterft auer pert eder ue binnen sattinghe ane ghenes schult, det under eme heuet, bewiset het unde dar he sin recht dar to don, he ne geltes nicht; he heuet auer sin gelt uorlorn, dar it eme uore stont, ir ghelouede ne stonde anders.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Steift",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Sterft",
+          "beleg_druck": "Druckbild Lübben S. 66"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Stirbt aber ein Pferd oder Vieh während der Verpfändung ohne Schuld dessen, der es hat, und weist er das nach und leistet seinen Eid, so ersetzt er es nicht; er hat aber sein Geld verloren, für das es ihm haftete, es sei denn, ihre Abrede lautete anders.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-5-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Stirbt aber ein Pferd oder Vieh während der Verpfändung ohne Schuld dessen, der es hat, und weist er das nach und leistet seinen Eid, so ersetzt er es nicht; er hat aber sein Geld verloren, für das es ihm haftete, es sei denn, ihre Abrede lautete anders.",
+          "adressat": "rolle:verwahrer",
+          "modalitaet": "wird",
+          "handlung": "schuldlos gestorbenes Pfandvieh nicht ersetzen, verliert aber sein Geld",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "bei anderer Abrede",
+          "wortlaut": "Sterft auer pert eder ue binnen sattinghe ane ghenes schult, det under eme heuet, bewiset het unde dar he sin recht dar to don, he ne geltes nicht; he heuet auer sin gelt uorlorn, dar it eme uore stont, ir ghelouede ne stonde anders.",
+          "beleg": "lr-iii-5 § 5",
+          "begriffe": [
+            "begriff:leihe",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

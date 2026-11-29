@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-52",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 52,
   "zitierform": "Ldr. II 52",
@@ -17,21 +17,36 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:nachbarrecht"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-49",
+      "art": "inhaltlich",
+      "grund": "Traufe und Zaun",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-52-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 52 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "57",
         "zeile": 23,
@@ -50,14 +65,34 @@
       "text_ocr": "Vlechtet de hoppe ouer den tun, we de wortelen an sinen houe heuet, de gripe den tune, so he nahest moghe, unde te den hoppen; wat es eme uolghet, dat is sin; wat es in anderhalf blift, dat is sines nabures.",
       "text_original": {
         "text": "Vlechtet de hoppe ouer den tun, we de wortelen an sinen houe heuet, de gripe den tune, so he nahest moghe, unde te den hoppen; wat es eme uolghet, dat is sin; wat es in anderhalf blift, dat is sines nabures.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Rankt der Hopfen über den Zaun, so soll der, der die Wurzeln in seinem Hof hat, so nah wie möglich an den Zaun greifen und den Hopfen ziehen; was ihm folgt, gehört ihm; was auf der anderen Seite bleibt, gehört seinem Nachbarn.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-52-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Rankt der Hopfen über den Zaun, so soll der, der die Wurzeln in seinem Hof hat, so nah wie möglich an den Zaun greifen und den Hopfen ziehen; was ihm folgt, gehört ihm; was auf der anderen Seite bleibt, gehört seinem Nachbarn.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "über den Zaun gewachsenen Hopfen zu sich ziehen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vlechtet de hoppe ouer den tun, we de wortelen an sinen houe heuet, de gripe den tune, so he nahest moghe, unde te den hoppen; wat es eme uolghet, dat is sin; wat es in anderhalf blift, dat is sines nabures.",
+          "beleg": "lr-ii-52 § 1",
+          "begriffe": [
+            "begriff:nachbarrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-52-s2",
@@ -82,15 +117,44 @@
       },
       "text_ocr": "Sinei* bome telghen ne solen ouer tun oc nicht gan, sinen nabure to schaden.",
       "text_original": {
-        "text": "Sinei* bome telghen ne solen ouer tun oc nicht gan, sinen nabure to schaden.",
-        "provenienz": "quelle"
+        "text": "Siner bome telghen ne solen ouer tun oc nicht gan, sinen nabure to schaden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Sinei*",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Siner",
+          "beleg_druck": "Druckbild Lübben S. 57"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Auch die Äste seiner Bäume sollen nicht zum Schaden seines Nachbarn über den Zaun ragen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-52-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Auch die Äste seiner Bäume sollen nicht zum Schaden seines Nachbarn über den Zaun ragen.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "Baumäste zum Schaden des Nachbarn über den Zaun ragen lassen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Siner bome telghen ne solen ouer tun oc nicht gan, sinen nabure to schaden.",
+          "beleg": "lr-ii-52 § 2",
+          "begriffe": [
+            "begriff:nachbarrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

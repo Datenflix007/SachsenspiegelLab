@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-47",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 47,
   "zitierform": "Ldr. II 47",
@@ -17,21 +17,43 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:weide",
+      "begriff:tierschaden",
+      "begriff:schadensersatz",
+      "begriff:pfaendung",
+      "begriff:busse-wergeld"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:person",
+      "rolle:tierhalter",
+      "rolle:geschaedigter",
+      "rolle:bauer"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-40",
+      "art": "inhaltlich",
+      "grund": "Tierschaden",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-47-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 47 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "55",
         "zeile": 26,
@@ -49,15 +71,46 @@
       },
       "text_ocr": "Swe sin ue drift up enes andren mannes com eder uppe sin gras, he sal eme gelden den scaden uppe recht, unde boten mit dren schillinghen.",
       "text_original": {
-        "text": "Swe sin ue drift up enes andren mannes com eder uppe sin gras, he sal eme gelden den scaden uppe recht, unde boten mit dren schillinghen.",
-        "provenienz": "quelle"
+        "text": "Swe sin ue drift up enes andren mannes corn eder uppe sin gras, he sal eme gelden den scaden uppe recht, unde boten mit dren schillinghen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "com",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "corn",
+          "beleg_druck": "Druckbild Lübben S. 55"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer sein Vieh auf eines anderen Mannes Korn oder Gras treibt, soll ihm den Schaden nach Recht ersetzen und mit drei Schillingen büßen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-47-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer sein Vieh auf eines anderen Mannes Korn oder Gras treibt, soll ihm den Schaden nach Recht ersetzen und mit drei Schillingen büßen.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "für Viehtrieb auf fremdes Korn oder Gras Schaden und drei Schillinge zahlen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe sin ue drift up enes andren mannes corn eder uppe sin gras, he sal eme gelden den scaden uppe recht, unde boten mit dren schillinghen.",
+          "beleg": "lr-ii-47 § 1",
+          "begriffe": [
+            "begriff:weide",
+            "begriff:schadensersatz",
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-47-s2",
@@ -82,22 +135,73 @@
       },
       "text_ocr": "Nis auer he dar to antworde nicht, dar dat ue scadet heuet, unde wirt it gbepandet, den scaden solen gelden de, der dat ue is, ofte men ene to hant bewiset, na der bure core, unde ses penninghe ghift ghene to böte uor sin ue.",
       "text_original": {
-        "text": "Nis auer he dar to antworde nicht, dar dat ue scadet heuet, unde wirt it gbepandet, den scaden solen gelden de, der dat ue is, ofte men ene to hant bewiset, na der bure core, unde ses penninghe ghift ghene to böte uor sin ue.",
-        "provenienz": "quelle"
+        "text": "Nis auer he dar to antworde nicht, dar dat ue scadet heuet, unde wirt it ghepandet, den scaden solen gelden de, der dat ue is, ofte men ene to hant bewiset, na der bure core, unde ses penninghe ghift ghene to bote uor sin ue.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbepandet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghepandet,",
+          "beleg_druck": "Druckbild Lübben S. 55"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote",
+          "beleg_druck": "Druckbild Lübben S. 55"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Ist er aber nicht anwesend, wo das Vieh Schaden angerichtet hat, und wird es gepfändet, so sollen den Schaden die ersetzen, denen das Vieh gehört, wenn man ihn sofort nachweist, nach Schätzung der Bauern, und sechs Pfennige gibt jener als Buße für sein Vieh.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-47-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Ist er aber nicht anwesend, wo das Vieh Schaden angerichtet hat, und wird es gepfändet, so sollen den Schaden die ersetzen, denen das Vieh gehört, wenn man ihn sofort nachweist, nach Schätzung der Bauern, und sechs Pfennige gibt jener als Buße für sein Vieh.",
+          "adressat": "rolle:tierhalter",
+          "modalitaet": "muss",
+          "handlung": "für gepfändetes Vieh Schaden nach Schätzung der Bauern und sechs Pfennige Buße zahlen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Nis auer he dar to antworde nicht, dar dat ue scadet heuet, unde wirt it ghepandet, den scaden solen gelden de, der dat ue is, ofte men ene to hant bewiset, na der bure core, unde ses penninghe ghift ghene to bote uor sin ue.",
+          "beleg": "lr-ii-47 § 2",
+          "begriffe": [
+            "begriff:tierschaden",
+            "begriff:schadensersatz",
+            "begriff:pfaendung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-47-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. II 47 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "55",
         "zeile": 33,
@@ -115,22 +219,73 @@
       },
       "text_ocr": "Is auer dat ue so ghedan, dat men it nicht indriuen ne mach, alse perde, de rensch sin, eder gans eder ber, so lade he dar to twe man unde bewise eme den scaden unde uolghe den ue in sines herren hus undc schuldeghe ene dar ummc, so mot lie beteren uor dat ue, als oft it ghepandet were.",
       "text_original": {
-        "text": "Is auer dat ue so ghedan, dat men it nicht indriuen ne mach, alse perde, de rensch sin, eder gans eder ber, so lade he dar to twe man unde bewise eme den scaden unde uolghe den ue in sines herren hus undc schuldeghe ene dar ummc, so mot lie beteren uor dat ue, als oft it ghepandet were.",
-        "provenienz": "quelle"
+        "text": "Is auer dat ue so ghedan, dat men it nicht indriuen ne mach, alse perde, de rensch sin, eder gans eder ber, so lade he dar to twe man unde bewise eme den scaden unde uolghe den ue in sines herren hus unde schuldeghe ene dar umme, so mot he beteren uor dat ue, als oft it ghepandet were.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "undc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 55–56"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ummc,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "umme,",
+          "beleg_druck": "Druckbild Lübben S. 55–56"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he",
+          "beleg_druck": "Druckbild Lübben S. 55–56"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Ist das Vieh aber so beschaffen, dass man es nicht eintreiben kann, wie Pferde, die wild sind, oder Gänse oder Eber, so lade er zwei Männer hinzu und zeige ihnen den Schaden, folge dem Vieh ins Haus seines Herrn und beschuldige ihn dort deswegen; dann muss dieser für das Vieh bessern, als wäre es gepfändet worden.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-47-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Ist das Vieh aber so beschaffen, dass man es nicht eintreiben kann, wie Pferde, die wild sind, oder Gänse oder Eber, so lade er zwei Männer hinzu und zeige ihnen den Schaden, folge dem Vieh ins Haus seines Herrn und beschuldige ihn dort deswegen; dann muss dieser für das Vieh bessern, als wäre es gepfändet worden.",
+          "adressat": "rolle:geschaedigter",
+          "modalitaet": "darf",
+          "handlung": "bei nicht eintreibbarem Vieh zwei Zeugen laden und dem Vieh ins Haus folgen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Is auer dat ue so ghedan, dat men it nicht indriuen ne mach, alse perde, de rensch sin, eder gans eder ber, so lade he dar to twe man unde bewise eme den scaden unde uolghe den ue in sines herren hus unde schuldeghe ene dar umme, so mot he beteren uor dat ue, als oft it ghepandet were.",
+          "beleg": "lr-ii-47 § 3",
+          "begriffe": [
+            "begriff:tierschaden",
+            "begriff:pfaendung",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-47-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Ldr. II 47 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "56",
         "zeile": 3,
@@ -148,22 +303,72 @@
       },
       "text_ocr": "Swe sin ue drift up ene andere marke up ene mene weydc, wirt lie gliepandet, he ghift ses penninghe.",
       "text_original": {
-        "text": "Swe sin ue drift up ene andere marke up ene mene weydc, wirt lie gliepandet, he ghift ses penninghe.",
-        "provenienz": "quelle"
+        "text": "Swe sin ue drift up ene andere marke up ene mene weyde, wirt he ghepandet, he ghift ses penninghe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "weydc,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "weyde,",
+          "beleg_druck": "Druckbild Lübben S. 56"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lie gliepandet, he",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he",
+          "beleg_druck": "Druckbild Lübben S. 56"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghift",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghepandet, he ghift",
+          "beleg_druck": "Druckbild Lübben S. 56"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer sein Vieh in eine andere Mark auf eine gemeinsame Weide treibt und gepfändet wird, gibt sechs Pfennige.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-47-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer sein Vieh in eine andere Mark auf eine gemeinsame Weide treibt und gepfändet wird, gibt sechs Pfennige.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "für Viehtrieb auf die gemeine Weide einer anderen Mark bei Pfändung sechs Pfennige geben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe sin ue drift up ene andere marke up ene mene weyde, wirt he ghepandet, he ghift ses penninghe.",
+          "beleg": "lr-ii-47 § 4",
+          "begriffe": [
+            "begriff:weide",
+            "begriff:pfaendung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-47-s5",
       "typ": "Paragraph",
       "nr": 5,
       "zitierform": "Ldr. II 47 § 5",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "56",
         "zeile": 5,
@@ -181,15 +386,52 @@
       },
       "text_ocr": "Vngbewunnen lant, we dar ouer uaret, it ne si en ghebeghet wese, he blift es ane wandel.",
       "text_original": {
-        "text": "Vngbewunnen lant, we dar ouer uaret, it ne si en ghebeghet wese, he blift es ane wandel.",
-        "provenienz": "quelle"
+        "text": "Vnghewunnen lant, we dar ouer uaret, it ne si en gheheghet wese, he blift es ane wandel.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Vngbewunnen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Vnghewunnen",
+          "beleg_druck": "Druckbild Lübben S. 56"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghebeghet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheheghet",
+          "beleg_druck": "Druckbild Lübben S. 56"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer über unbebautes Land fährt, das nicht eine eingehegte Wiese ist, bleibt ohne Wandel.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-47-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer über unbebautes Land fährt, das nicht eine eingehegte Wiese ist, bleibt ohne Wandel.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "unbebautes Land befahren",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "eingehegte Wiese",
+          "wortlaut": "Vnghewunnen lant, we dar ouer uaret, it ne si en gheheghet wese, he blift es ane wandel.",
+          "beleg": "lr-ii-47 § 5",
+          "begriffe": [
+            "begriff:nutzung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

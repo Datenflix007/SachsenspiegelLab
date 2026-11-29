@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-45",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 45,
   "zitierform": "Ldr. III 45",
@@ -17,21 +17,64 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:busse-wergeld",
+      "begriff:scheinbusse",
+      "begriff:vormundschaft",
+      "begriff:rechtlosigkeit",
+      "begriff:gewette"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:fuerst",
+      "rolle:freier-herr",
+      "rolle:schoeffenbarfreier",
+      "rolle:frau",
+      "rolle:ehemann",
+      "rolle:ehefrau",
+      "rolle:pfleghafter",
+      "rolle:landsasse",
+      "rolle:tageloehner",
+      "rolle:spielmann",
+      "rolle:kaempe",
+      "rolle:rechtloser",
+      "rolle:fronbote"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-3",
+      "art": "inhaltlich",
+      "grund": "Stände",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-ii-16",
+      "art": "inhaltlich",
+      "grund": "Buße",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-38",
+      "art": "inhaltlich",
+      "grund": "Rechtlose",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-45-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 45 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XV"
+      },
       "luebben": {
         "seite": "78",
         "zeile": 7,
@@ -49,15 +92,176 @@
       },
       "text_ocr": "Nu uornemet aller lüde weregbelt unde böte. Vorsten, urieherren, sebepenbare lüde ? de sin ghelic in böte unde in wereghelde. Doch cret men uorsten unde urieherren mit golde to gheuende, unde ghift eine twelf güldenen penninghe to böte, der sal iewelik en dre penninghwecht sulucrs weghen. Dat penninchwechte goldes nam men do uor teync sulueres, dus waren de twelf penninghe dertich schillincge wert. Den schepenbaren urien luden ghift men dertich schillinghe pundegher penninghe, der solen twintich schillinghe ene mark weghen. Ir weregbelt sint achteyn punt pundigher penninghe.",
       "text_original": {
-        "text": "Nu uornemet aller lüde weregbelt unde böte. Vorsten, urieherren, sebepenbare lüde ? de sin ghelic in böte unde in wereghelde. Doch cret men uorsten unde urieherren mit golde to gheuende, unde ghift eine twelf güldenen penninghe to böte, der sal iewelik en dre penninghwecht sulucrs weghen. Dat penninchwechte goldes nam men do uor teync sulueres, dus waren de twelf penninghe dertich schillincge wert. Den schepenbaren urien luden ghift men dertich schillinghe pundegher penninghe, der solen twintich schillinghe ene mark weghen. Ir weregbelt sint achteyn punt pundigher penninghe.",
-        "provenienz": "quelle"
+        "text": "Nu uornemet aller lüde wereghelt unde bote. Vorsten, urieherren, schepenbare lüde, de sin ghelic in bote unde in wereghelde. Doch eret men uorsten unde urieherren mit golde to gheuende, unde ghift eme twelf guldenen penninghe to bote, der sal iewelik en dre penninghwecht suluers weghen. Dat penninchwechte goldes nam men do uor teyne sulueres, dus waren de twelf penninghe dertich schillincge wert. Den schepenbaren urien luden ghift men dertich schillinghe pundegher penninghe, der solen twintich schillinghe ene mark weghen. Ir wereghelt sint achteyn punt pundigher penninghe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "weregbelt unde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wereghelt unde",
+          "beleg_druck": "Druckbild Lübben S. 78"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote.",
+          "beleg_druck": "Druckbild Lübben S. 78"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sebepenbare lüde ?",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schepenbare lüde,",
+          "beleg_druck": "Druckbild Lübben S. 78"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte unde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote unde",
+          "beleg_druck": "Druckbild Lübben S. 78"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "cret",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eret",
+          "beleg_druck": "Druckbild Lübben S. 78"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme",
+          "beleg_druck": "Druckbild Lübben S. 78"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "güldenen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "guldenen",
+          "beleg_druck": "Druckbild Lübben S. 78"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote,",
+          "beleg_druck": "Druckbild Lübben S. 78"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sulucrs",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "suluers",
+          "beleg_druck": "Druckbild Lübben S. 78"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "teync",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "teyne",
+          "beleg_druck": "Druckbild Lübben S. 78"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "weregbelt sint",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wereghelt sint",
+          "beleg_druck": "Druckbild Lübben S. 78"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Nun hört aller Leute Wergeld und Buße. Fürsten, freie Herren und schöffenbare Leute sind gleich an Buße und Wergeld. Doch ehrt man Fürsten und freie Herren damit, dass man ihnen in Gold gibt: Man gibt ihnen zwölf goldene Pfennige als Buße, von denen jeder drei Pfennig-Gewicht Silber wiegen soll. Ein Pfennig-Gewicht Gold rechnete man damals für zehn Silber; so waren die zwölf Pfennige dreißig Schillinge wert. Den schöffenbaren freien Leuten gibt man dreißig Schillinge vollwichtiger Pfennige, von denen zwanzig Schillinge eine Mark wiegen sollen. Ihr Wergeld sind achtzehn Pfund vollwichtiger Pfennige.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-45-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Fürsten, freie Herren und schöffenbare Leute sind gleich an Buße und Wergeld.",
+          "adressat": "rolle:fuerst",
+          "modalitaet": "ist",
+          "handlung": "mit Freiherren und Schöffenbarfreien an Buße und Wergeld gleich",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vorsten, urieherren, schepenbare lüde, de sin ghelic in bote unde in wereghelde.",
+          "beleg": "lr-iii-45 § 1",
+          "begriffe": [
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-45-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Doch ehrt man Fürsten und freie Herren damit, dass man ihnen in Gold gibt: Man gibt ihnen zwölf goldene Pfennige als Buße, von denen jeder drei Pfennig-Gewicht Silber wiegen soll.",
+          "adressat": "rolle:fuerst",
+          "modalitaet": "wird",
+          "handlung": "mit zwölf goldenen Pfennigen gebüßt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Doch eret men uorsten unde urieherren mit golde to gheuende, unde ghift eme twelf guldenen penninghe to bote, der sal iewelik en dre penninghwecht suluers weghen.",
+          "beleg": "lr-iii-45 § 1",
+          "begriffe": [
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-45-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Den schöffenbaren Freien gibt man dreißig Schillinge vollwichtiger Pfennige als Buße; ihr Wergeld sind achtzehn Pfund.",
+          "adressat": "rolle:schoeffenbarfreier",
+          "modalitaet": "wird",
+          "handlung": "mit dreißig Schillingen Buße und achtzehn Pfund Wergeld gesühnt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Den schepenbaren urien luden ghift men dertich schillinghe pundegher penninghe, der solen twintich schillinghe ene mark weghen. Ir wereghelt sint achteyn punt pundigher penninghe.",
+          "beleg": "lr-iii-45 § 1",
+          "begriffe": [
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-45-s2",
@@ -82,15 +286,112 @@
       },
       "text_ocr": "Iewelik wif heuet eres mannes halue böte und wTereghelt. lewelich maghet unde vnghemannet wif heuet halne böte na den se gheboren is.",
       "text_original": {
-        "text": "Iewelik wif heuet eres mannes halue böte und wTereghelt. lewelich maghet unde vnghemannet wif heuet halne böte na den se gheboren is.",
-        "provenienz": "quelle"
+        "text": "Iewelik wif heuet eres mannes halue bote und wereghelt. Iewelich maghet unde vnghemannet wif heuet halue bote na den se gheboren is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte und",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote und",
+          "beleg_druck": "Druckbild Lübben S. 78"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wTereghelt.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wereghelt.",
+          "beleg_druck": "Druckbild Lübben S. 78"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lewelich",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Iewelich",
+          "beleg_druck": "Druckbild Lübben S. 78"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "halne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "halue",
+          "beleg_druck": "Druckbild Lübben S. 78"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte na",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote na",
+          "beleg_druck": "Druckbild Lübben S. 78"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "na den",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 78",
+          "hinweis": "Fn. 2: fehlt dat? (na den dat)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Jede Frau hat die halbe Buße und das halbe Wergeld ihres Mannes. Jede Jungfrau und unverheiratete Frau hat die halbe Buße nach ihrer Geburt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-45-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Jede Frau hat die halbe Buße und das halbe Wergeld ihres Mannes.",
+          "adressat": "rolle:ehefrau",
+          "modalitaet": "ist",
+          "handlung": "zu halber Buße und halbem Wergeld ihres Mannes berechtigt",
+          "objekt": null,
+          "objekt_rolle": "rolle:ehemann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Iewelik wif heuet eres mannes halue bote und wereghelt.",
+          "beleg": "lr-iii-45 § 2",
+          "begriffe": [
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-45-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Jede Jungfrau und unverheiratete Frau hat die halbe Buße nach ihrer Geburt.",
+          "adressat": "rolle:unverheiratete-frau",
+          "modalitaet": "ist",
+          "handlung": "zur halben Buße nach ihrer Geburt berechtigt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Iewelich maghet unde vnghemannet wif heuet halue bote na den se gheboren is.",
+          "beleg": "lr-iii-45 § 2",
+          "begriffe": [
+            "begriff:busse-wergeld",
+            "begriff:geburtsrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-45-s3",
@@ -116,21 +417,75 @@
       "text_ocr": "De man is oc uoremunde sines wiues, also se eme ghetruwet is, unde is ghenotinne, alse se in sin bedde tred; na des mannes dode is se ledich uan sime rechte.",
       "text_original": {
         "text": "De man is oc uoremunde sines wiues, also se eme ghetruwet is, unde is ghenotinne, alse se in sin bedde tred; na des mannes dode is se ledich uan sime rechte.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "unde is",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 78",
+          "hinweis": "Fn. 3: fehlt dat wif (oder se) … des mannes?"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Mann ist auch Vormund seiner Frau, sobald sie ihm angetraut ist, und sie ist seine Standesgenossin, sobald sie in sein Bett tritt; nach dem Tod des Mannes ist sie von seinem Recht frei.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-45-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Mann ist Vormund seiner Frau, sobald sie ihm angetraut ist.",
+          "adressat": "rolle:ehemann",
+          "modalitaet": "ist",
+          "handlung": "Vormund seiner Frau, sobald sie ihm angetraut ist",
+          "objekt": null,
+          "objekt_rolle": "rolle:ehefrau",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De man is oc uoremunde sines wiues, also se eme ghetruwet is",
+          "beleg": "lr-iii-45 § 3",
+          "begriffe": [
+            "begriff:vormundschaft",
+            "begriff:ehe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-45-s3-r2",
+          "typ": "Rechtssatz",
+          "satz": "Die Frau ist Standesgenossin des Mannes, sobald sie in sein Bett tritt; nach seinem Tod ist sie von seinem Recht frei.",
+          "adressat": "rolle:ehefrau",
+          "modalitaet": "ist",
+          "handlung": "Standesgenossin ihres Mannes, sobald sie sein Bett betritt, bis zu seinem Tod",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "unde is ghenotinne, alse se in sin bedde tred; na des mannes dode is se ledich uan sime rechte.",
+          "beleg": "lr-iii-45 § 3",
+          "begriffe": [
+            "begriff:ehe",
+            "begriff:ebenbuertigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-45-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Ldr. III 45 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "78",
         "zeile": 22,
@@ -148,15 +503,68 @@
       },
       "text_ocr": "De berghelden unde de plechaften beten unde des scbulteten dincg soket, den ghift men uifteyn schillinghe to böte, teyn punt to wereghelde.",
       "text_original": {
-        "text": "De berghelden unde de plechaften beten unde des scbulteten dincg soket, den ghift men uifteyn schillinghe to böte, teyn punt to wereghelde.",
-        "provenienz": "quelle"
+        "text": "De berghelden unde de plechaften heten unde des schulteten dincg soket, den ghift men uifteyn schillinghe to bote, teyn punt to wereghelde.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beten",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "heten",
+          "beleg_druck": "Druckbild Lübben S. 78"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "scbulteten",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schulteten",
+          "beleg_druck": "Druckbild Lübben S. 78"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote,",
+          "beleg_druck": "Druckbild Lübben S. 78"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Den Biergelden und Pfleghaften, die das Ding des Schultheißen besuchen, gibt man fünfzehn Schillinge als Buße und zehn Pfund als Wergeld.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-45-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Den Biergelden und Pfleghaften, die das Ding des Schultheißen besuchen, gibt man fünfzehn Schillinge als Buße und zehn Pfund als Wergeld.",
+          "adressat": "rolle:pfleghafter",
+          "modalitaet": "wird",
+          "handlung": "wie die Biergelden mit fünfzehn Schillingen Buße und zehn Pfund Wergeld gesühnt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De berghelden unde de plechaften heten unde des schulteten dincg soket, den ghift men uifteyn schillinghe to bote, teyn punt to wereghelde.",
+          "beleg": "lr-iii-45 § 4",
+          "begriffe": [
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-45-s5",
@@ -181,22 +589,63 @@
       },
       "text_ocr": "Uuder den mot men wol kesen enen uronen boden, of men des bedarf, de min den dre houe hebbe. Den sal kesen de lichtere unde de schepenen.",
       "text_original": {
-        "text": "Uuder den mot men wol kesen enen uronen boden, of men des bedarf, de min den dre houe hebbe. Den sal kesen de lichtere unde de schepenen.",
-        "provenienz": "quelle"
+        "text": "Under den mot men wol kesen enen uronen boden, of men des bedarf, de min den dre houe hebbe. Den sal kesen de richtere unde de schepenen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Uuder",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Under",
+          "beleg_druck": "Druckbild Lübben S. 78"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lichtere",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "richtere",
+          "beleg_druck": "Druckbild Lübben S. 78"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Unter ihnen darf man einen Fronboten wählen, wenn man dessen bedarf, der weniger als drei Hufen hat. Den sollen der Richter und die Schöffen wählen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-45-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Unter ihnen darf man einen Fronboten wählen, wenn man dessen bedarf, der weniger als drei Hufen hat. Den sollen der Richter und die Schöffen wählen.",
+          "adressat": "rolle:richter",
+          "modalitaet": "darf",
+          "handlung": "mit den Schöffen aus ihnen einen Fronboten mit weniger als drei Hufen wählen",
+          "objekt": null,
+          "objekt_rolle": "rolle:fronbote",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Under den mot men wol kesen enen uronen boden, of men des bedarf, de min den dre houe hebbe. Den sal kesen de richtere unde de schepenen.",
+          "beleg": "lr-iii-45 § 5",
+          "begriffe": [
+            "begriff:gerichtspflicht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-45-s6",
       "typ": "Paragraph",
       "nr": 6,
       "zitierform": "Ldr. III 45 § 6",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "78",
         "zeile": 26,
@@ -215,22 +664,88 @@
       },
       "text_ocr": "Andren vri luden, de lantseten betet, de comet unde uaret gastes wise unde ne hebbet nin eghen in deme lande, den ghift men oc uifteyn schillinghe böte, teyn punt is ere weregbelt.",
       "text_original": {
-        "text": "Andren vri luden, de lantseten betet, de comet unde uaret gastes wise unde ne hebbet nin eghen in deme lande, den ghift men oc uifteyn schillinghe böte, teyn punt is ere weregbelt.",
-        "provenienz": "quelle"
+        "text": "Andren vri luden, de lantseten hetet, de comet unde uaret gastes wise unde ne hebbet nin eghen in deme lande, den ghift men oc uifteyn schillinghe bote, teyn punt is ere wereghelt.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "betet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hetet,",
+          "beleg_druck": "Druckbild Lübben S. 78"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote,",
+          "beleg_druck": "Druckbild Lübben S. 78"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "weregbelt.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wereghelt.",
+          "beleg_druck": "Druckbild Lübben S. 78"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ere",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 78",
+          "hinweis": "„is ere wereghelt“: „ere“ kursiv, fehlt Hs. (Fn. 1)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Anderen freien Leuten, die man Landsassen nennt, die als Gäste kommen und gehen und kein Eigen im Land haben, gibt man ebenfalls fünfzehn Schillinge Buße; zehn Pfund ist ihr Wergeld.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-45-s6-r1",
+          "typ": "Rechtssatz",
+          "satz": "Anderen freien Leuten, die man Landsassen nennt, die als Gäste kommen und gehen und kein Eigen im Land haben, gibt man ebenfalls fünfzehn Schillinge Buße; zehn Pfund ist ihr Wergeld.",
+          "adressat": "rolle:landsasse",
+          "modalitaet": "wird",
+          "handlung": "mit fünfzehn Schillingen Buße und zehn Pfund Wergeld gesühnt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Andren vri luden, de lantseten hetet, de comet unde uaret gastes wise unde ne hebbet nin eghen in deme lande, den ghift men oc uifteyn schillinghe bote, teyn punt is ere wereghelt.",
+          "beleg": "lr-iii-45 § 6",
+          "begriffe": [
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-45-s8",
       "typ": "Paragraph",
       "nr": 8,
       "zitierform": "Ldr. III 45 § 8",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "78",
         "zeile": 29,
@@ -248,22 +763,121 @@
       },
       "text_ocr": "Twene wullene hantschen unde eyn mesgrepe is des dac//worcbten böte; sin weregbelt is eyn bereb vul wetes uan twelf roden, alse iewelich rode sta uan der anderen enes uademes lanc; iewelich rode sal hebben twelf naghele upwart; iewelich naghel sal uan den andren stan also de man laue is bet an de schulderen, dor dat men den berch boren moghe uan naghelen to naghelen; iewelich naghel sal hebben twel/ budele-, iewelich budel twelf schillinghe.",
       "text_original": {
-        "text": "Twene wullene hantschen unde eyn mesgrepe is des dac//worcbten böte; sin weregbelt is eyn bereb vul wetes uan twelf roden, alse iewelich rode sta uan der anderen enes uademes lanc; iewelich rode sal hebben twelf naghele upwart; iewelich naghel sal uan den andren stan also de man laue is bet an de schulderen, dor dat men den berch boren moghe uan naghelen to naghelen; iewelich naghel sal hebben twel/ budele-, iewelich budel twelf schillinghe.",
-        "provenienz": "quelle"
+        "text": "Twene wullene hantschen unde eyn mesgrepe is des dachworchten bote; sin wereghelt is eyn berch vul wetes uan twelf roden, alse iewelich rode sta uan der anderen enes uademes lanc; iewelich rode sal hebben twelf naghele upwart; iewelich naghel sal uan den andren stan also de man lanc is bet an de schulderen, dor dat men den berch boren moghe uan naghelen to naghelen; iewelich naghel sal hebben twelf budele; iewelich budel twelf schillinghe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dac//worcbten",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dachworchten",
+          "beleg_druck": "Druckbild Lübben S. 78–79"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte;",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote;",
+          "beleg_druck": "Druckbild Lübben S. 78–79"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "weregbelt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wereghelt",
+          "beleg_druck": "Druckbild Lübben S. 78–79"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bereb",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "berch",
+          "beleg_druck": "Druckbild Lübben S. 78–79"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "laue",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lanc",
+          "beleg_druck": "Druckbild Lübben S. 78–79"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "twel/",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "twelf",
+          "beleg_druck": "Druckbild Lübben S. 78–79"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "budele-,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "budele;",
+          "beleg_druck": "Druckbild Lübben S. 78–79"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Twene",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 78–79",
+          "hinweis": "„dachworchten“: „h“ kursiv; Fn. 5: Hs. dacw.; Fn. 4: § 7 fehlt, wie in vielen andern Hss.; im Cod. gloss. heißt er: Twintich schillinghe unde ses penninghe unde en hellinch is der late bote, unde negen punt is ere wereghelt. S. 79 Fn. 1: Hs. twel"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Zwei wollene Handschuhe und eine Mistgabel sind die Buße des Tagelöhners; sein Wergeld ist ein Haufen Weizen von zwölf Ruten, wobei jede Rute von der anderen eine Klafter entfernt steht; jede Rute soll zwölf Nägel nach oben haben; jeder Nagel soll vom anderen so weit stehen, wie ein Mann bis an die Schultern lang ist, damit man den Haufen von Nagel zu Nagel heben kann; jeder Nagel soll zwölf Beutel haben, jeder Beutel zwölf Schillinge.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-45-s8-r1",
+          "typ": "Rechtssatz",
+          "satz": "Zwei wollene Handschuhe und eine Mistgabel sind die Buße des Tagelöhners; sein Wergeld ist ein Haufen Weizen von zwölf Ruten, wobei jede Rute von der anderen eine Klafter entfernt steht; jede Rute soll zwölf Nägel nach oben haben; jeder Nagel soll vom anderen so weit stehen, wie ein Mann bis an die Schultern lang ist, damit man den Haufen von Nagel zu Nagel heben kann; jeder Nagel soll zwölf Beutel haben, jeder Beutel zwölf Schillinge.",
+          "adressat": "rolle:tageloehner",
+          "modalitaet": "wird",
+          "handlung": "mit zwei Wollhandschuhen und einer Mistgabel gebüßt; sein Wergeld ist ein Berg Weizen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Twene wullene hantschen unde eyn mesgrepe is des dachworchten bote; sin wereghelt is eyn berch vul wetes uan twelf roden, alse iewelich rode sta uan der anderen enes uademes lanc; iewelich rode sal hebben twelf naghele upwart; iewelich naghel sal uan den andren stan also de man lanc is bet an de schulderen, dor dat men den berch boren moghe uan naghelen to naghelen; iewelich naghel sal hebben twelf budele; iewelich budel twelf schillinghe.",
+          "beleg": "lr-iii-45 § 8",
+          "begriffe": [
+            "begriff:busse-wergeld",
+            "begriff:scheinbusse"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-45-s9",
       "typ": "Paragraph",
       "nr": 9,
       "zitierform": "Ldr. III 45 § 9",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XX, XVI"
+      },
       "luebben": {
         "seite": "79",
         "zeile": 4,
@@ -281,15 +895,157 @@
       },
       "text_ocr": "Papen kindren unde al den, de unechte gheboren sin, den gift men to böte en uoder howes, alse twe iarighe ossen ton moghen. Spelluden unde alle den, de sie to egliene gheuen, den gift men to böte de[n] scede enes mannes. Kempen unde eren kinderen den blic uan enen campschilde keghen de sunnen. Twe besmen unde en schere is der böte, de ir recht mit duue eder mit roue eder mit andren dinghen uorwerket.",
       "text_original": {
-        "text": "Papen kindren unde al den, de unechte gheboren sin, den gift men to böte en uoder howes, alse twe iarighe ossen ton moghen. Spelluden unde alle den, de sie to egliene gheuen, den gift men to böte de[n] scede enes mannes. Kempen unde eren kinderen den blic uan enen campschilde keghen de sunnen. Twe besmen unde en schere is der böte, de ir recht mit duue eder mit roue eder mit andren dinghen uorwerket.",
-        "provenienz": "quelle"
+        "text": "Papen kindren unde al den, de unechte gheboren sin, den gift men to bote en uoder howes, alse twe iarighe ossen ten moghen. Spelluden unde alle den, de sic to eghene gheuen, den gift men to bote den scede enes mannes. Kempen unde eren kinderen den blic uan enen campschilde keghen de sunnen. Twe besmen unde en schere is der bote, de ir recht mit duue eder mit roue eder mit andren dinghen uorwerket.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte en",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote en",
+          "beleg_druck": "Druckbild Lübben S. 79"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ton",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ten",
+          "beleg_druck": "Druckbild Lübben S. 79"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 79"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "egliene",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eghene",
+          "beleg_druck": "Druckbild Lübben S. 79"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte de[n]",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote den",
+          "beleg_druck": "Druckbild Lübben S. 79"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote,",
+          "beleg_druck": "Druckbild Lübben S. 79"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Spelluden",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 79",
+          "hinweis": "„Spelluden … mannes“ kursiv: fehlt in der Hs.; das dazu gehörige Bild ist aber daneben gezeichnet. Ergänzt nach dem cod. gloss. (Fn. 2); Fn. 3: Hs. dure"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Pfaffenkindern und allen, die unehelich geboren sind, gibt man als Buße ein Fuder Heu, so viel zwei jährige Ochsen ziehen können. Spielleuten und allen, die sich zu eigen geben, gibt man als Buße den Schatten eines Mannes. Kämpen und ihren Kindern den Blick von einem Kampfschild gegen die Sonne. Zwei Besen und eine Schere ist die Buße dessen, der sein Recht durch Diebstahl, Raub oder anderes verwirkt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-45-s9-r1",
+          "typ": "Rechtssatz",
+          "satz": "Pfaffenkindern und allen, die unehelich geboren sind, gibt man als Buße ein Fuder Heu, so viel zwei jährige Ochsen ziehen können.",
+          "adressat": "rolle:rechtloser",
+          "modalitaet": "wird",
+          "handlung": "als Pfaffenkind oder unehelich Geborener mit einem Fuder Heu gebüßt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Papen kindren unde al den, de unechte gheboren sin, den gift men to bote en uoder howes, alse twe iarighe ossen ten moghen.",
+          "beleg": "lr-iii-45 § 9",
+          "begriffe": [
+            "begriff:scheinbusse",
+            "begriff:ehelichkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-45-s9-r2",
+          "typ": "Rechtssatz",
+          "satz": "Spielleuten und allen, die sich zu eigen geben, gibt man als Buße den Schatten eines Mannes.",
+          "adressat": "rolle:spielmann",
+          "modalitaet": "wird",
+          "handlung": "wie der sich zu eigen Gebende mit dem Schatten eines Mannes gebüßt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Spelluden unde alle den, de sic to eghene gheuen, den gift men to bote den scede enes mannes.",
+          "beleg": "lr-iii-45 § 9",
+          "begriffe": [
+            "begriff:scheinbusse"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-45-s9-r3",
+          "typ": "Rechtssatz",
+          "satz": "Kämpen und ihren Kindern den Blick von einem Kampfschild gegen die Sonne.",
+          "adressat": "rolle:kaempe",
+          "modalitaet": "wird",
+          "handlung": "mit dem Blick von einem Kampfschild gegen die Sonne gebüßt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Kempen unde eren kinderen den blic uan enen campschilde keghen de sunnen.",
+          "beleg": "lr-iii-45 § 9",
+          "begriffe": [
+            "begriff:scheinbusse"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-45-s9-r4",
+          "typ": "Rechtssatz",
+          "satz": "Zwei Besen und eine Schere ist die Buße dessen, der sein Recht durch Diebstahl, Raub oder anderes verwirkt.",
+          "adressat": "rolle:rechtloser",
+          "modalitaet": "wird",
+          "handlung": "nach Diebstahl oder Raub mit zwei Besen und einer Schere gebüßt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Twe besmen unde en schere is der bote, de ir recht mit duue eder mit roue eder mit andren dinghen uorwerket.",
+          "beleg": "lr-iii-45 § 9",
+          "begriffe": [
+            "begriff:scheinbusse",
+            "begriff:rechtlosigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-45-s10",
@@ -314,15 +1070,77 @@
       },
       "text_ocr": "Vnechter lüde böte heuet denen uromen unde sin doch dor dat ghesat, dat ere böte des richteres wedde uolghe.",
       "text_original": {
-        "text": "Vnechter lüde böte heuet denen uromen unde sin doch dor dat ghesat, dat ere böte des richteres wedde uolghe.",
-        "provenienz": "quelle"
+        "text": "Vnechter lüde bote heuet clenen uromen unde sin doch dor dat ghesat, dat ere bote des richteres wedde uolghe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte heuet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote heuet",
+          "beleg_druck": "Druckbild Lübben S. 79"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "denen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "clenen",
+          "beleg_druck": "Druckbild Lübben S. 79"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte des",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote des",
+          "beleg_druck": "Druckbild Lübben S. 79"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
-        "text": "Die Buße unehrlicher Leute hat keinen Nutzen und ist doch deshalb gesetzt, damit dem Richter auf ihre Buße das Gewette folgt.",
+        "text": "Die Buße unehrlicher Leute hat geringen Nutzen und ist doch deshalb gesetzt, damit dem Richter auf ihre Buße das Gewette folgt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-45-s10-r1",
+          "typ": "Rechtssatz",
+          "satz": "Die Buße unehrlicher Leute hat geringen Nutzen und ist doch deshalb gesetzt, damit dem Richter auf ihre Buße das Gewette folgt.",
+          "adressat": "rolle:rechtloser",
+          "modalitaet": "ist",
+          "handlung": "Scheinbuße ist gesetzt, damit dem Richter das Gewette folgt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vnechter lüde bote heuet clenen uromen unde sin doch dor dat ghesat, dat ere bote des richteres wedde uolghe.",
+          "beleg": "lr-iii-45 § 10",
+          "begriffe": [
+            "begriff:scheinbusse",
+            "begriff:gewette"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-45-s11",
@@ -348,14 +1166,63 @@
       "text_ocr": "Ane wereghelt sin unechte lüde. Doch we er enen wundet eder rouet eder dodet eder unechte wif nodeghet unde den urede an en brect, men sal ouer ene richten na uredes rechte.",
       "text_original": {
         "text": "Ane wereghelt sin unechte lüde. Doch we er enen wundet eder rouet eder dodet eder unechte wif nodeghet unde den urede an en brect, men sal ouer ene richten na uredes rechte.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Ohne Wergeld sind unehrliche Leute. Doch wer einen von ihnen verwundet, beraubt, tötet oder eine unehrliche Frau vergewaltigt und den Frieden an ihnen bricht, über den soll man nach Friedensrecht richten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-45-s11-r1",
+          "typ": "Rechtssatz",
+          "satz": "Ohne Wergeld sind unehrliche Leute.",
+          "adressat": "rolle:rechtloser",
+          "modalitaet": "ist",
+          "handlung": "ohne Wergeld",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ane wereghelt sin unechte lüde.",
+          "beleg": "lr-iii-45 § 11",
+          "begriffe": [
+            "begriff:busse-wergeld",
+            "begriff:rechtlosigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-45-s11-r2",
+          "typ": "Rechtssatz",
+          "satz": "Doch wer einen von ihnen verwundet, beraubt, tötet oder eine unehrliche Frau vergewaltigt und den Frieden an ihnen bricht, über den soll man nach Friedensrecht richten.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "wird",
+          "handlung": "auch bei Friedensbruch an Unehrlichen nach Friedensrecht gerichtet",
+          "objekt": null,
+          "objekt_rolle": "rolle:rechtloser",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Doch we er enen wundet eder rouet eder dodet eder unechte wif nodeghet unde den urede an en brect, men sal ouer ene richten na uredes rechte.",
+          "beleg": "lr-iii-45 § 11",
+          "begriffe": [
+            "begriff:friedensbruch",
+            "begriff:strafe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

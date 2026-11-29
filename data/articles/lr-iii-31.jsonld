@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-31",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 31,
   "zitierform": "Ldr. III 31",
@@ -17,21 +17,40 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:nachlassschulden",
+      "begriff:klage",
+      "begriff:koerperverletzung"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:erbe",
+      "rolle:klaeger",
+      "rolle:beklagter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-6",
+      "art": "inhaltlich",
+      "grund": "Nachlassschulden",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-31-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 31 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "II",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "72",
         "zeile": 8,
@@ -50,15 +69,61 @@
       },
       "text_ocr": "Swat en man den andren schuldich is eder nimpt, dar mot men deine eruen uore ant worden, of de ghene steinet.",
       "text_original": {
-        "text": "Swat en man den andren schuldich is eder nimpt, dar mot men deine eruen uore ant worden, of de ghene steinet.",
-        "provenienz": "quelle"
+        "text": "Swat en man den andren schuldich is eder nimpt, dar mot men deme eruen uore antworden, of de ghene steruet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deme",
+          "beleg_druck": "Druckbild Lübben S. 72"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ant worden,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "antworden,",
+          "beleg_druck": "Druckbild Lübben S. 72"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "steinet.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "steruet.",
+          "beleg_druck": "Druckbild Lübben S. 72"
+        }
+      ],
       "uebersetzung_frei": {
-        "text": "Was ein Mann dem anderen schuldet oder ihm nimmt, dafür muss man dessen Erben antworten, wenn jener stirbt.",
+        "text": "Was ein Mann dem anderen schuldet oder ihm nimmt, dafür muss man dem Erben antworten, wenn jener stirbt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-31-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Was ein Mann dem anderen schuldet oder ihm nimmt, dafür muss man dem Erben antworten, wenn jener stirbt.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "dem Erben für Schuld oder Genommenes antworten",
+          "objekt": null,
+          "objekt_rolle": "rolle:erbe",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swat en man den andren schuldich is eder nimpt, dar mot men deme eruen uore antworden, of de ghene steruet.",
+          "beleg": "lr-iii-31 § 1",
+          "begriffe": [
+            "begriff:nachlassschulden",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-31-s2",
@@ -83,22 +148,71 @@
       },
       "text_ocr": "Sterft auer ghene, uppe den de claghe gad, sine eruen ne antwordet dar uore nicht, se ne hebben dat god ander en, dar imune ghene beclaghet was.",
       "text_original": {
-        "text": "Sterft auer ghene, uppe den de claghe gad, sine eruen ne antwordet dar uore nicht, se ne hebben dat god ander en, dar imune ghene beclaghet was.",
-        "provenienz": "quelle"
+        "text": "Sterft auer ghene, uppe den de claghe gad, sine eruen ne antwordet dar uore nicht, se ne hebben dat göd under en, dar umme ghene beclaghet was.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "god",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göd",
+          "beleg_druck": "Druckbild Lübben S. 72"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ander",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "under",
+          "beleg_druck": "Druckbild Lübben S. 72"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "imune",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "umme",
+          "beleg_druck": "Druckbild Lübben S. 72"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Stirbt aber der, gegen den die Klage geht, so antworten seine Erben dafür nicht, es sei denn, sie haben das Gut, um das jener beklagt war.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-31-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Stirbt aber der, gegen den die Klage geht, so antworten seine Erben dafür nicht, es sei denn, sie haben das Gut, um das jener beklagt war.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "darf",
+          "handlung": "die Antwort auf Klagen gegen den Verstorbenen verweigern",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn er das beklagte Gut hat",
+          "wortlaut": "Sterft auer ghene, uppe den de claghe gad, sine eruen ne antwordet dar uore nicht, se ne hebben dat göd under en, dar umme ghene beclaghet was.",
+          "beleg": "lr-iii-31 § 2",
+          "begriffe": [
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-31-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. III 31 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "III",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "72",
         "zeile": 12,
@@ -117,14 +231,35 @@
       "text_ocr": "Swe den anderen uat unde eme nicht ne nimpt, eder wundet eder sleyt ane dotslach unde ane lemnesce, sinen eruen ne heuet he dar umme nicht to antworden, ofte he na der iartale sterft, ghene ne hebbe uor gherichte der claghe begunt, er he storue.",
       "text_original": {
         "text": "Swe den anderen uat unde eme nicht ne nimpt, eder wundet eder sleyt ane dotslach unde ane lemnesce, sinen eruen ne heuet he dar umme nicht to antworden, ofte he na der iartale sterft, ghene ne hebbe uor gherichte der claghe begunt, er he storue.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Wer einen anderen fängt, ohne ihm etwas zu nehmen, oder ihn verwundet oder schlägt ohne Totschlag und Lähmung, dessen Erben muss er dafür nicht antworten, wenn jener nach Jahresfrist stirbt, es sei denn, jener hat die Klage vor Gericht begonnen, bevor er starb.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-31-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer einen anderen fängt, ohne ihm etwas zu nehmen, oder ihn verwundet oder schlägt ohne Totschlag und Lähmung, dessen Erben muss er dafür nicht antworten, wenn jener nach Jahresfrist stirbt, es sei denn, jener hat die Klage vor Gericht begonnen, bevor er starb.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "darf_nicht",
+          "handlung": "wegen Gefangennahme oder Wunden ohne Lähmung klagen, wenn der Verletzte nach Jahresfrist stirbt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn dieser die Klage selbst begonnen hatte",
+          "wortlaut": "Swe den anderen uat unde eme nicht ne nimpt, eder wundet eder sleyt ane dotslach unde ane lemnesce, sinen eruen ne heuet he dar umme nicht to antworden, ofte he na der iartale sterft, ghene ne hebbe uor gherichte der claghe begunt, er he storue.",
+          "beleg": "lr-iii-31 § 3",
+          "begriffe": [
+            "begriff:klage",
+            "begriff:koerperverletzung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

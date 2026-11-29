@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-12",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 12,
   "zitierform": "Ldr. III 12",
@@ -17,21 +17,38 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:klage",
+      "begriff:buergschaft"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:klaeger",
+      "rolle:beklagter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-61",
+      "art": "inhaltlich",
+      "grund": "Klage und Bürgen",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-12-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 12 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "68",
         "zeile": 21,
@@ -49,15 +66,44 @@
       },
       "text_ocr": "Swelik man uppen anderen claghet, vncle ghene weder up ene, de erst claghet, ne heuet eme nicht to antwordende, he ne si erst uan eme ledich.",
       "text_original": {
-        "text": "Swelik man uppen anderen claghet, vncle ghene weder up ene, de erst claghet, ne heuet eme nicht to antwordende, he ne si erst uan eme ledich.",
-        "provenienz": "quelle"
+        "text": "Swelik man uppen anderen claghet, vnde ghene weder up ene, de erst claghet, ne heuet eme nicht to antwordende, he ne si erst uan eme ledich.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vncle",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vnde",
+          "beleg_druck": "Druckbild Lübben S. 68"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Klagt ein Mann gegen einen anderen und dieser seinerseits gegen ihn, so braucht der, der zuerst klagt, ihm nicht zu antworten, bevor er von ihm frei ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-12-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Klagt ein Mann gegen einen anderen und dieser seinerseits gegen ihn, so braucht der, der zuerst klagt, ihm nicht zu antworten, bevor er von ihm frei ist.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "darf",
+          "handlung": "die Antwort auf eine Widerklage verweigern, bis er vom Gegner frei ist",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swelik man uppen anderen claghet, vnde ghene weder up ene, de erst claghet, ne heuet eme nicht to antwordende, he ne si erst uan eme ledich.",
+          "beleg": "lr-iii-12 § 1",
+          "begriffe": [
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-12-s2",
@@ -82,15 +128,112 @@
       },
       "text_ocr": "Claghet oc uele lüde up enen man nngherichte, he ne heuet den andren nicht to antwordende, er he des ersten ledich is. Wirt oe de claghe gbedaghet, he ne darf ninen borgben setten men uor sin weregelt, alnc si der claghe uele»",
       "text_original": {
-        "text": "Claghet oc uele lüde up enen man nngherichte, he ne heuet den andren nicht to antwordende, er he des ersten ledich is. Wirt oe de claghe gbedaghet, he ne darf ninen borgben setten men uor sin weregelt, alnc si der claghe uele»",
-        "provenienz": "quelle"
+        "text": "Claghet oc uele lüde up enen man ungherichte, he ne heuet den andren nicht to antwordende, er he des ersten ledich is. Wirt oc de claghe ghedaghet, he ne darf ninen borghen setten men uor sin weregelt, alne si der claghe uele.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nngherichte,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ungherichte,",
+          "beleg_druck": "Druckbild Lübben S. 68"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "oe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "oc",
+          "beleg_druck": "Druckbild Lübben S. 68"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbedaghet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghedaghet,",
+          "beleg_druck": "Druckbild Lübben S. 68"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "borgben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borghen",
+          "beleg_druck": "Druckbild Lübben S. 68"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "alnc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "alne",
+          "beleg_druck": "Druckbild Lübben S. 68"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uele»",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uele.",
+          "beleg_druck": "Druckbild Lübben S. 68"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Klagen auch viele Leute gegen einen Mann wegen eines Verbrechens, so muss er den anderen nicht antworten, bevor er vom ersten frei ist. Wird die Klage verhandelt, so braucht er Bürgen nur für sein Wergeld zu stellen, auch wenn es viele Klagen sind.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-12-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Klagen auch viele Leute gegen einen Mann wegen eines Verbrechens, so muss er den anderen nicht antworten, bevor er vom ersten frei ist.",
+          "adressat": "rolle:beklagter",
+          "modalitaet": "darf",
+          "handlung": "weiteren Klägern die Antwort verweigern, bis er des ersten ledig ist",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Claghet oc uele lüde up enen man ungherichte, he ne heuet den andren nicht to antwordende, er he des ersten ledich is.",
+          "beleg": "lr-iii-12 § 2",
+          "begriffe": [
+            "begriff:klage",
+            "begriff:ungericht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-12-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wird die Klage verhandelt, so braucht er Bürgen nur für sein Wergeld zu stellen, auch wenn es viele Klagen sind.",
+          "adressat": "rolle:beklagter",
+          "modalitaet": "muss",
+          "handlung": "auch bei vielen Klagen nur bis zu seinem Wergeld Bürgen stellen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wirt oc de claghe ghedaghet, he ne darf ninen borghen setten men uor sin weregelt, alne si der claghe uele.",
+          "beleg": "lr-iii-12 § 2",
+          "begriffe": [
+            "begriff:buergschaft",
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

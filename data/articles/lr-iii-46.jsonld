@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-46",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 46,
   "zitierform": "Ldr. III 46",
@@ -17,21 +17,46 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:notzucht",
+      "begriff:strafe",
+      "begriff:koerperverletzung"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:frau",
+      "rolle:taeter",
+      "rolle:klaeger"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-64",
+      "art": "inhaltlich",
+      "grund": "Klage der Notzucht",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-iii-1",
+      "art": "inhaltlich",
+      "grund": "Notzucht",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-46-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 46 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "79",
         "zeile": 16,
@@ -50,21 +75,46 @@
       "text_ocr": "An uarenden wiuen unde an siner amien mach en man not don unde sin lif uorwerken, of he se ane eren danc beleghet.",
       "text_original": {
         "text": "An uarenden wiuen unde an siner amien mach en man not don unde sin lif uorwerken, of he se ane eren danc beleghet.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "An fahrenden Frauen und an seiner Geliebten kann ein Mann Notzucht begehen und sein Leben verwirken, wenn er gegen ihren Willen bei ihnen liegt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-46-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "An fahrenden Frauen und an seiner Geliebten kann ein Mann Notzucht begehen und sein Leben verwirken, wenn er gegen ihren Willen bei ihnen liegt.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "wird",
+          "handlung": "auch für Notzucht an fahrenden Frauen und an der Geliebten sein Leben verwirken",
+          "objekt": null,
+          "objekt_rolle": "rolle:frau",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "An uarenden wiuen unde an siner amien mach en man not don unde sin lif uorwerken, of he se ane eren danc beleghet.",
+          "beleg": "lr-iii-46 § 1",
+          "begriffe": [
+            "begriff:notzucht",
+            "begriff:strafe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-46-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. III 46 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "79",
         "zeile": 18,
@@ -82,15 +132,45 @@
       },
       "text_ocr": "Vmme ene wunden ne mach men nicht men enen man beclaghen-, doch mach men rades unde helpe manighen tien.",
       "text_original": {
-        "text": "Vmme ene wunden ne mach men nicht men enen man beclaghen-, doch mach men rades unde helpe manighen tien.",
-        "provenienz": "quelle"
+        "text": "Vmme ene wunden ne mach men nicht men enen man beclaghen; doch mach men rades unde helpe manighen tien.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beclaghen-,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "beclaghen;",
+          "beleg_druck": "Druckbild Lübben S. 79"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wegen einer Wunde kann man nur einen Mann verklagen; doch kann man mehreren Rat und Hilfe zur Last legen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-46-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wegen einer Wunde kann man nur einen Mann verklagen; doch kann man mehreren Rat und Hilfe zur Last legen.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "darf",
+          "handlung": "wegen einer Wunde nur einen verklagen, mehrere aber wegen Rat und Hilfe",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vmme ene wunden ne mach men nicht men enen man beclaghen; doch mach men rades unde helpe manighen tien.",
+          "beleg": "lr-iii-46 § 2",
+          "begriffe": [
+            "begriff:koerperverletzung",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

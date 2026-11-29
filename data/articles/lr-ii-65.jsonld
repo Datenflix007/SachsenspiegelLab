@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-65",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 65,
   "zitierform": "Ldr. II 65",
@@ -17,21 +17,48 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:muendigkeit",
+      "begriff:busse-wergeld",
+      "begriff:schadensersatz",
+      "begriff:strafe",
+      "begriff:koerperverletzung"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:kind",
+      "rolle:vormund",
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-38",
+      "art": "inhaltlich",
+      "grund": "Fahrlässiger Schaden",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-iii-3",
+      "art": "inhaltlich",
+      "grund": "Schwangere und Geisteskranke",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-65-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 65 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "62",
         "zeile": 7,
@@ -49,22 +76,100 @@
       },
       "text_ocr": "Nin kint nc mach binnen sinen iaren nicht don, dar it sinen lif medc uorwerke. Sleyt it enen man eder belcmet it enen, sin uoremunde sal dat beteren mit ghenes weregelde, oft it up ene vullenbracht wirt. Swelken schaden it dot, den sal he gelden na sinen werde mit des kindes gode.",
       "text_original": {
-        "text": "Nin kint nc mach binnen sinen iaren nicht don, dar it sinen lif medc uorwerke. Sleyt it enen man eder belcmet it enen, sin uoremunde sal dat beteren mit ghenes weregelde, oft it up ene vullenbracht wirt. Swelken schaden it dot, den sal he gelden na sinen werde mit des kindes gode.",
-        "provenienz": "quelle"
+        "text": "Nin kint ne mach binnen sinen iaren nicht don, dar it sinen lif mede uorwerke. Sleyt it enen man eder belemet it enen, sin uoremunde sal dat beteren mit ghenes weregelde, oft it up ene vullenbracht wirt. Swelken schaden it dot, den sal he gelden na sinen werde mit des kindes göde.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ne",
+          "beleg_druck": "Druckbild Lübben S. 62"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "medc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mede",
+          "beleg_druck": "Druckbild Lübben S. 62"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "belcmet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "belemet",
+          "beleg_druck": "Druckbild Lübben S. 62"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gode.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göde.",
+          "beleg_druck": "Druckbild Lübben S. 62"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Ein Kind kann in seiner Unmündigkeit nichts tun, womit es sein Leben verwirkt. Erschlägt oder lähmt es einen Mann, so soll sein Vormund das mit dem Wergeld des Verletzten bessern, wenn es gegen das Kind erwiesen wird. Welchen Schaden es anrichtet, den soll er nach dessen Wert aus dem Gut des Kindes ersetzen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-65-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Ein Kind kann in seiner Unmündigkeit nichts tun, womit es sein Leben verwirkt.",
+          "adressat": "rolle:kind",
+          "modalitaet": "darf_nicht",
+          "handlung": "unmündig sein Leben verwirken",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Nin kint ne mach binnen sinen iaren nicht don, dar it sinen lif mede uorwerke.",
+          "beleg": "lr-ii-65 § 1",
+          "begriffe": [
+            "begriff:muendigkeit",
+            "begriff:strafe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-65-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Erschlägt oder lähmt es einen Mann, so soll sein Vormund das mit dem Wergeld des Verletzten bessern, wenn es gegen das Kind erwiesen wird. Welchen Schaden es anrichtet, den soll er nach dessen Wert aus dem Gut des Kindes ersetzen.",
+          "adressat": "rolle:vormund",
+          "modalitaet": "muss",
+          "handlung": "Tötung oder Lähmung durch das Kind mit dem Wergeld bessern und Schaden aus dessen Gut ersetzen",
+          "objekt": null,
+          "objekt_rolle": "rolle:kind",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sleyt it enen man eder belemet it enen, sin uoremunde sal dat beteren mit ghenes weregelde, oft it up ene vullenbracht wirt. Swelken schaden it dot, den sal he gelden na sinen werde mit des kindes göde.",
+          "beleg": "lr-ii-65 § 1",
+          "begriffe": [
+            "begriff:muendigkeit",
+            "begriff:busse-wergeld",
+            "begriff:schadensersatz"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-65-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. II 65 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "62",
         "zeile": 12,
@@ -82,15 +187,113 @@
       },
       "text_ocr": "Sleyt auer en man cn kint dot, he sal sin vulle weregek gheuen. {Scheit auer cn man en kint eder roft het eder sleyt het mit besmen dor missedat, he blift es ane wandel, dar het gbeweren uppen hilghen, dat het dor anders nicht gheslaghen ne hebbe mer dor sine missedaf.",
       "text_original": {
-        "text": "Sleyt auer en man cn kint dot, he sal sin vulle weregek gheuen. {Scheit auer cn man en kint eder roft het eder sleyt het mit besmen dor missedat, he blift es ane wandel, dar het gbeweren uppen hilghen, dat het dor anders nicht gheslaghen ne hebbe mer dor sine missedaf.",
-        "provenienz": "quelle"
+        "text": "Sleyt auer en man en kint dot, he sal sin vulle weregelt gheuen. Schelt auer en man en kint eder roft het eder sleyt het mit besmen dor missedat, he blift es ane wandel, dar het gheweren uppen hilghen, dat het dor anders nicht gheslaghen ne hebbe mer dor sine missedat.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "cn kint",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "en kint",
+          "beleg_druck": "Druckbild Lübben S. 62"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "weregek",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "weregelt",
+          "beleg_druck": "Druckbild Lübben S. 62"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "{Scheit",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Schelt",
+          "beleg_druck": "Druckbild Lübben S. 62"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "cn man",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "en man",
+          "beleg_druck": "Druckbild Lübben S. 62"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbeweren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheweren",
+          "beleg_druck": "Druckbild Lübben S. 62"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "missedaf.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "missedat.",
+          "beleg_druck": "Druckbild Lübben S. 62"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Sleyt",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 62",
+          "hinweis": "„weregelt“: „t“ kursiv; Fn. 1: Hs. weregel"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Erschlägt aber ein Mann ein Kind, so soll er sein volles Wergeld geben. Schilt aber ein Mann ein Kind oder rauft es oder schlägt es mit Ruten wegen einer Missetat, so bleibt er ohne Wandel, wenn er auf die Heiligen schwört, dass er es aus keinem anderen Grund als wegen seiner Missetat geschlagen hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-65-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Erschlägt aber ein Mann ein Kind, so soll er sein volles Wergeld geben.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "für ein erschlagenes Kind dessen volles Wergeld geben",
+          "objekt": null,
+          "objekt_rolle": "rolle:kind",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sleyt auer en man en kint dot, he sal sin vulle weregelt gheuen.",
+          "beleg": "lr-ii-65 § 2",
+          "begriffe": [
+            "begriff:busse-wergeld",
+            "begriff:totschlag"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-65-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Schilt aber ein Mann ein Kind oder rauft es oder schlägt es mit Ruten wegen einer Missetat, so bleibt er ohne Wandel, wenn er auf die Heiligen schwört, dass er es aus keinem anderen Grund als wegen seiner Missetat geschlagen hat.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "ein Kind wegen Missetat schelten, raufen oder mit Ruten schlagen",
+          "objekt": null,
+          "objekt_rolle": "rolle:kind",
+          "bedingung": "wenn er beschwört, es nur deswegen geschlagen zu haben",
+          "ausnahme": null,
+          "wortlaut": "Schelt auer en man en kint eder roft het eder sleyt het mit besmen dor missedat, he blift es ane wandel, dar het gheweren uppen hilghen, dat het dor anders nicht gheslaghen ne hebbe mer dor sine missedat.",
+          "beleg": "lr-ii-65 § 2",
+          "begriffe": [
+            "begriff:koerperverletzung",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

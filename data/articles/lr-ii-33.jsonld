@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-33",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 33,
   "zitierform": "Ldr. II 33",
@@ -17,21 +17,39 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:dienst-lohn",
+      "begriff:ehe",
+      "begriff:vormundschaft"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:gesinde",
+      "rolle:vormund"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-32",
+      "art": "inhaltlich",
+      "grund": "Dienst und Lohn",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-33-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 33 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "II",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "53",
         "zeile": 12,
@@ -50,14 +68,36 @@
       "text_ocr": "Swelich knecht auer elich wif nimpt, eder en uoremuntscap an sterft uan kinderen, de binnen eren iaren sin, de mot wol ut sines herren deneste comen unde behalt so uele lones, als eme boret bet an de tid. Is auer eme mer ghegheuen, dat sal he weder gheuen ane wandel.",
       "text_original": {
         "text": "Swelich knecht auer elich wif nimpt, eder en uoremuntscap an sterft uan kinderen, de binnen eren iaren sin, de mot wol ut sines herren deneste comen unde behalt so uele lones, als eme boret bet an de tid. Is auer eme mer ghegheuen, dat sal he weder gheuen ane wandel.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Nimmt ein Knecht eine Ehefrau oder fällt ihm die Vormundschaft über unmündige Kinder an, so darf er aus dem Dienst seines Herrn ausscheiden und behält so viel Lohn, wie ihm bis dahin zusteht. Ist ihm aber mehr gegeben worden, so soll er es ohne Wandel zurückgeben.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-33-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Nimmt ein Knecht eine Ehefrau oder fällt ihm die Vormundschaft über unmündige Kinder an, so darf er aus dem Dienst seines Herrn ausscheiden und behält so viel Lohn, wie ihm bis dahin zusteht. Ist ihm aber mehr gegeben worden, so soll er es ohne Wandel zurückgeben.",
+          "adressat": "rolle:gesinde",
+          "modalitaet": "darf",
+          "handlung": "bei Heirat oder angefallener Vormundschaft aus dem Dienst ausscheiden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swelich knecht auer elich wif nimpt, eder en uoremuntscap an sterft uan kinderen, de binnen eren iaren sin, de mot wol ut sines herren deneste comen unde behalt so uele lones, als eme boret bet an de tid. Is auer eme mer ghegheuen, dat sal he weder gheuen ane wandel.",
+          "beleg": "lr-ii-33 § 1",
+          "begriffe": [
+            "begriff:dienst-lohn",
+            "begriff:ehe",
+            "begriff:vormundschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

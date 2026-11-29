@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-i-60",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 60,
   "zitierform": "Ldr. I 60",
@@ -17,14 +17,26 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:klage"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:vorsprecher",
+      "rolle:richter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-61",
+      "art": "inhaltlich",
+      "grund": "Vorsprecher und Bürgen",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-i-60-s1",
@@ -49,22 +61,111 @@
       },
       "text_ocr": "En man mot wol ane uorespraken claghen unde antwerden, ofte he sie des schaden trösten wil, de eme dar af comcn magh, ofte he sie vorspickt, des he sie irholden ne mach7 alse he bi den uorespraken wol mot, de wile he an sin wort nicht nc ied.",
       "text_original": {
-        "text": "En man mot wol ane uorespraken claghen unde antwerden, ofte he sie des schaden trösten wil, de eme dar af comcn magh, ofte he sie vorspickt, des he sie irholden ne mach7 alse he bi den uorespraken wol mot, de wile he an sin wort nicht nc ied.",
-        "provenienz": "quelle"
+        "text": "En man mot wol ane uorespraken claghen unde antwerden, ofte he sic des schaden trosten wil, de eme dar af comen magh, ofte he sic vorsprekt, des he sic irholden ne mach, alse he bi den uorespraken wol mot, de wile he an sin wort nicht ne ied.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie des",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic des",
+          "beleg_druck": "Druckbild Lübben S. 31–32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "trösten",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "trosten",
+          "beleg_druck": "Druckbild Lübben S. 31–32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "comcn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "comen",
+          "beleg_druck": "Druckbild Lübben S. 31–32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie vorspickt,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic vorsprekt,",
+          "beleg_druck": "Druckbild Lübben S. 31–32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie irholden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic irholden",
+          "beleg_druck": "Druckbild Lübben S. 31–32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mach7",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mach,",
+          "beleg_druck": "Druckbild Lübben S. 31–32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ne",
+          "beleg_druck": "Druckbild Lübben S. 31–32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Jemand darf auch ohne Vorsprecher klagen und antworten, wenn er bereit ist, den Schaden zu tragen, der ihm daraus entstehen kann, wenn er sich verspricht und es nicht zurücknehmen kann, wie er es mit einem Vorsprecher dürfte, solange er dessen Wort nicht bestätigt hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-60-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Jemand darf auch ohne Vorsprecher klagen und antworten, wenn er bereit ist, den Schaden zu tragen, der ihm daraus entstehen kann, wenn er sich verspricht und es nicht zurücknehmen kann, wie er es mit einem Vorsprecher dürfte, solange er dessen Wort nicht bestätigt hat.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "ohne Vorsprecher klagen und antworten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er das Risiko eigener Versprecher trägt",
+          "ausnahme": null,
+          "wortlaut": "En man mot wol ane uorespraken claghen unde antwerden",
+          "beleg": "lr-i-60 § 1",
+          "begriffe": [
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-60-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. I 60 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "32",
         "zeile": 3,
@@ -83,15 +184,126 @@
       },
       "text_ocr": "De richtere sal to uorespraken gheuen, wen nien erst biddet unde ninen andren, he De werde des ledieh mit rechte. Voresprake nc mach nin man weygheren to wesende binnen den richte, dar he wonaehtich is eder g5d binnen heuet, eder dar he recht uorderet ane appe sinen mach eder uppc sinen herren vnde uppe sinen man, ofte de claghe an lif eder an sunt eder au sin recht gad.",
       "text_original": {
-        "text": "De richtere sal to uorespraken gheuen, wen nien erst biddet unde ninen andren, he De werde des ledieh mit rechte. Voresprake nc mach nin man weygheren to wesende binnen den richte, dar he wonaehtich is eder g5d binnen heuet, eder dar he recht uorderet ane appe sinen mach eder uppc sinen herren vnde uppe sinen man, ofte de claghe an lif eder an sunt eder au sin recht gad.",
-        "provenienz": "quelle"
+        "text": "De richtere sal to uorespraken gheuen, wen men erst biddet unde ninen andren, he ne werde des ledich mit rechte. Voresprake ne mach nin man weygheren to wesende binnen den richte, dar he wonachtich is eder göd binnen heuet, eder dar he recht uorderet ane uppe sinen mach eder uppe sinen herren vnde uppe sinen man, ofte de claghe an lif eder an sunt eder an sin recht gad.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nien",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "men",
+          "beleg_druck": "Druckbild Lübben S. 32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "De werde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ne werde",
+          "beleg_druck": "Druckbild Lübben S. 32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ledieh",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ledich",
+          "beleg_druck": "Druckbild Lübben S. 32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ne",
+          "beleg_druck": "Druckbild Lübben S. 32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wonaehtich",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wonachtich",
+          "beleg_druck": "Druckbild Lübben S. 32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "g5d",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göd",
+          "beleg_druck": "Druckbild Lübben S. 32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "appe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uppe",
+          "beleg_druck": "Druckbild Lübben S. 32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uppc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uppe",
+          "beleg_druck": "Druckbild Lübben S. 32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "au",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "an",
+          "beleg_druck": "Druckbild Lübben S. 32"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Richter soll den zum Vorsprecher geben, um den man zuerst bittet, und keinen anderen, es sei denn, dieser wird mit Recht davon befreit. Niemand darf es ablehnen, Vorsprecher zu sein innerhalb des Gerichts, in dem er wohnt oder Gut hat oder in dem er selbst Recht fordert – außer gegen seinen Verwandten, gegen seinen Herrn und gegen seinen Lehnsmann, wenn die Klage an Leib, Gesundheit oder an sein Recht geht.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-60-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Richter soll den zum Vorsprecher geben, um den man zuerst bittet, und keinen anderen, es sei denn, dieser wird mit Recht davon befreit.",
+          "adressat": "rolle:richter",
+          "modalitaet": "muss",
+          "handlung": "den zuerst Erbetenen zum Vorsprecher geben",
+          "objekt": null,
+          "objekt_rolle": "rolle:vorsprecher",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De richtere sal to uorespraken gheuen, wen men erst biddet unde ninen andren, he ne werde des ledich mit rechte.",
+          "beleg": "lr-i-60 § 2",
+          "begriffe": [
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-60-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Niemand darf es ablehnen, Vorsprecher zu sein innerhalb des Gerichts, in dem er wohnt oder Gut hat oder in dem er selbst Recht fordert – außer gegen seinen Verwandten, gegen seinen Herrn und gegen seinen Lehnsmann, wenn die Klage an Leib, Gesundheit oder an sein Recht geht.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "den Dienst als Vorsprecher verweigern",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "innerhalb des Gerichts, in dem er wohnt, Gut hat oder Recht fordert",
+          "ausnahme": "gegen Verwandte, Herrn oder Mann, wenn es an Leib, Gesundheit oder Recht geht",
+          "wortlaut": "Voresprake ne mach nin man weygheren to wesende binnen den richte, dar he wonachtich is eder göd binnen heuet, eder dar he recht uorderet ane uppe sinen mach eder uppe sinen herren vnde uppe sinen man, ofte de claghe an lif eder an sunt eder an sin recht gad.",
+          "beleg": "lr-i-60 § 2",
+          "begriffe": [
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-60-s3",
@@ -117,14 +329,34 @@
       "text_ocr": "Swar de man recht uorderet, dar sal he rechtes pleghen unde helpen.",
       "text_original": {
         "text": "Swar de man recht uorderet, dar sal he rechtes pleghen unde helpen.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Wo jemand Recht fordert, dort soll er auch Recht gewähren und helfen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-60-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wo jemand Recht fordert, dort soll er auch Recht gewähren und helfen.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "dort Recht leisten, wo er selbst Recht fordert",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swar de man recht uorderet, dar sal he rechtes pleghen unde helpen.",
+          "beleg": "lr-i-60 § 3",
+          "begriffe": [
+            "begriff:gerichtspflicht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

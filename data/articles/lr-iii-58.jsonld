@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-58",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 58,
   "zitierform": "Ldr. III 58",
@@ -17,14 +17,28 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:belehnung",
+      "begriff:lehen",
+      "begriff:gerichtsleihe"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:fuerst",
+      "rolle:koenig"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-60",
+      "art": "inhaltlich",
+      "grund": "Belehnung durch den Kaiser",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-58-s1",
@@ -49,15 +63,45 @@
       },
       "text_ocr": "Des rikes uorsten ne solen ninen mau, de leye si, to heren hebben, mer den coningh.",
       "text_original": {
-        "text": "Des rikes uorsten ne solen ninen mau, de leye si, to heren hebben, mer den coningh.",
-        "provenienz": "quelle"
+        "text": "Des rikes uorsten ne solen ninen man, de leye si, to heren hebben, mer den coningh.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mau,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "man,",
+          "beleg_druck": "Druckbild Lübben S. 83"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Die Fürsten des Reiches sollen keinen Mann, der Laie ist, zum Herrn haben außer dem König.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-58-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Die Fürsten des Reiches sollen keinen Mann, der Laie ist, zum Herrn haben außer dem König.",
+          "adressat": "rolle:fuerst",
+          "modalitaet": "darf_nicht",
+          "handlung": "einen anderen Laien als den König zum Herrn haben",
+          "objekt": null,
+          "objekt_rolle": "rolle:koenig",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Des rikes uorsten ne solen ninen man, de leye si, to heren hebben, mer den coningh.",
+          "beleg": "lr-iii-58 § 1",
+          "begriffe": [
+            "begriff:lehen",
+            "begriff:reich"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-58-s2",
@@ -82,15 +126,53 @@
       },
       "text_ocr": "It nis nin uanenlen, dar de man af uorste moghe sin, he ne untfat uan den coninghe. JSwat so en andere man uor enie untfat, dar nis ghene de uordereste an deme lene nicht, want it en andere uor eme untfenc, unde ne mach des rikes uorste dar af sin.",
       "text_original": {
-        "text": "It nis nin uanenlen, dar de man af uorste moghe sin, he ne untfat uan den coninghe. JSwat so en andere man uor enie untfat, dar nis ghene de uordereste an deme lene nicht, want it en andere uor eme untfenc, unde ne mach des rikes uorste dar af sin.",
-        "provenienz": "quelle"
+        "text": "It nis nin uanenlen, dar de man af uorste moghe sin, he ne untfat uan den coninghe. Swat so en andere man uor eme untfat, dar nis ghene de uordereste an deme lene nicht, want it en andere uor eme untfenc, unde ne mach des rikes uorste dar af sin.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "JSwat",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Swat",
+          "beleg_druck": "Druckbild Lübben S. 83"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "enie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme",
+          "beleg_druck": "Druckbild Lübben S. 83"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Es ist kein Fahnenlehen, von dem ein Mann Fürst sein kann, wenn er es nicht vom König empfängt. Was ein anderer vor ihm empfängt, daran ist er nicht der vorderste, weil ein anderer es vor ihm empfing, und kann davon nicht Reichsfürst sein.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-58-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Es ist kein Fahnenlehen, von dem ein Mann Fürst sein kann, wenn er es nicht vom König empfängt. Was ein anderer vor ihm empfängt, daran ist er nicht der vorderste, weil ein anderer es vor ihm empfing, und kann davon nicht Reichsfürst sein.",
+          "adressat": "rolle:fuerst",
+          "modalitaet": "muss",
+          "handlung": "das Fahnenlehen vom König selbst empfangen, um Fürst zu sein",
+          "objekt": null,
+          "objekt_rolle": "rolle:koenig",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "It nis nin uanenlen, dar de man af uorste moghe sin, he ne untfat uan den coninghe. Swat so en andere man uor eme untfat, dar nis ghene de uordereste an deme lene nicht, want it en andere uor eme untfenc, unde ne mach des rikes uorste dar af sin.",
+          "beleg": "lr-iii-58 § 2",
+          "begriffe": [
+            "begriff:belehnung",
+            "begriff:gerichtsleihe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

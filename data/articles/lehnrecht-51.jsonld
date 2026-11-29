@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-51",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 51,
   "zitierform": "Lnr. 51",
@@ -17,21 +17,40 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:gewette",
+      "begriff:lehnsfrist",
+      "begriff:eid",
+      "begriff:zeugenbeweis"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsmann",
+      "rolle:lehnsherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-68",
+      "art": "inhaltlich",
+      "grund": "Gewette",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-51-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 51 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "123",
         "zeile": 8,
@@ -49,15 +68,62 @@
       },
       "text_ocr": "In » rechter iartale mach de man alle ghewedde, de np ene irdelt sin ane sine iegbenwarde, untsegghen uppen hilighen keghen den herren, de herre ne behalde se mit ghetughe, alse hir uore gheredet is.",
       "text_original": {
-        "text": "In » rechter iartale mach de man alle ghewedde, de np ene irdelt sin ane sine iegbenwarde, untsegghen uppen hilighen keghen den herren, de herre ne behalde se mit ghetughe, alse hir uore gheredet is.",
-        "provenienz": "quelle"
+        "text": "In rechter iartale mach de man alle ghewedde, de up ene irdelt sin ane sine ieghenwarde, untsegghen uppen hilighen keghen den herren, de herre ne behalde se mit ghetughe, alse hir uore gheredet is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "» rechter",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "rechter",
+          "beleg_druck": "Druckbild Lübben S. 123"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "np",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "up",
+          "beleg_druck": "Druckbild Lübben S. 123"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "iegbenwarde,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ieghenwarde,",
+          "beleg_druck": "Druckbild Lübben S. 123"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "In rechter Jahresfrist kann der Mann alle Gewette, die ohne seine Anwesenheit gegen ihn erkannt sind, gegenüber dem Herrn auf die Heiligen abschwören, es sei denn, der Herr behauptet sie mit Zeugnis, wie hier zuvor gesagt ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-51-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "In rechter Jahresfrist kann der Mann alle Gewette, die ohne seine Anwesenheit gegen ihn erkannt sind, gegenüber dem Herrn auf die Heiligen abschwören, es sei denn, der Herr behauptet sie mit Zeugnis, wie hier zuvor gesagt ist.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "in Abwesenheit erteilte Gewette binnen Jahresfrist abschwören",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": "wenn der Herr sie bezeugt",
+          "wortlaut": "In rechter iartale mach de man alle ghewedde, de up ene irdelt sin ane sine ieghenwarde, untsegghen uppen hilighen keghen den herren, de herre ne behalde se mit ghetughe, alse hir uore gheredet is.",
+          "beleg": "lehnrecht-51 § 1",
+          "begriffe": [
+            "begriff:gewette",
+            "begriff:eid",
+            "begriff:lehnsfrist"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

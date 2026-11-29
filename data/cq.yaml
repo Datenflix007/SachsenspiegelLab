@@ -29,7 +29,7 @@
       ?rs a ssp:Rechtssatz ; ssp:objektRolle rolle:ehefrau ; ssp:betrifftBegriff begriff:vormundschaft ;
           ssp:belegtIn/ssp:teilVon ?artikel .
     }
-  erwartet: [lr-i-42, lr-i-45]
+  erwartet: [lr-i-42, lr-i-45, lr-iii-45]
   kern: [Mann]
   im_pilot: true
 
@@ -40,7 +40,7 @@
     SELECT DISTINCT ?artikel WHERE {
       ?rs ssp:adressat rolle:ehefrau ; ssp:modalitaet ssp:darf_nicht ; ssp:belegtIn/ssp:teilVon ?artikel .
     }
-  erwartet: [lr-i-31, lr-i-45]
+  erwartet: [lr-i-31, lr-i-45, lr-iii-38, lr-iii-74]
   kern: [verkaufen, Leibzucht]
   im_pilot: true
 
@@ -276,7 +276,7 @@
     SELECT DISTINCT ?artikel WHERE {
       ?rs ssp:adressat rolle:koenig ; ssp:betrifftBegriff begriff:heerschild ; ssp:belegtIn/ssp:teilVon ?artikel .
     }
-  erwartet: [lr-i-3]
+  erwartet: [lehnrecht-1, lehnrecht-69, lr-i-3]
   kern: [König]
   im_pilot: true
 
@@ -288,7 +288,7 @@
       ?rs ssp:adressat rolle:kaiser ; ssp:modalitaet ssp:ist ; ssp:betrifftBegriff begriff:zwei-schwerter ;
           ssp:belegtIn/ssp:teilVon ?artikel .
     }
-  erwartet: [lr-i-1]
+  erwartet: [lr-i-1, lr-iii-44]
   kern: [Kaiser]
   im_pilot: true
 
@@ -314,7 +314,7 @@
       ?rs ssp:adressat ?a ; ssp:belegtIn/ssp:teilVon ?artikel .
       ?a skos:broader* rolle:frau .
     }
-  erwartet: [lr-i-5, lr-i-11, lr-i-17, lr-i-20, lr-i-21, lr-i-22, lr-i-24, lr-i-25, lr-i-27, lr-i-31, lr-i-32, lr-i-33, lr-i-41, lr-i-45, lr-i-46, lr-i-47, lr-i-51, lr-i-52]  # wächst mit jeder vertieften Tranche
+  erwartet: [lehnrecht-31, lehnrecht-34, lehnrecht-56, lehnrecht-75, lr-i-11, lr-i-17, lr-i-20, lr-i-21, lr-i-22, lr-i-24, lr-i-25, lr-i-27, lr-i-31, lr-i-32, lr-i-33, lr-i-41, lr-i-45, lr-i-46, lr-i-47, lr-i-5, lr-i-51, lr-i-52, lr-ii-21, lr-ii-23, lr-ii-63, lr-ii-64, lr-iii-3, lr-iii-38, lr-iii-45, lr-iii-74, lr-iii-75, lr-iii-76]  # wächst mit jeder vertieften Tranche
   kern: [Vormund]
   im_pilot: true
 
@@ -416,7 +416,7 @@
   kategorie: recht
   sparql: |
     SELECT DISTINCT ?artikel WHERE {
-      ?rs ssp:adressat rolle:sachse ; ssp:modalitaet ?m ; ssp:belegtIn/ssp:teilVon ?artikel .
+      ?rs ssp:adressat rolle:sachse ; ssp:modalitaet ?m ; ssp:belegtIn/ssp:teilVon ?artikel ; ssp:handlung ?h . FILTER(CONTAINS(STR(?h), "Karls"))
       FILTER(?m IN (ssp:ist, ssp:darf))
     }
   erwartet: [lr-i-18]
@@ -480,7 +480,7 @@
       ?rs ssp:adressat rolle:ehefrau ; ssp:betrifftBegriff begriff:leibzucht ; ssp:satz ?s ; ssp:belegtIn/ssp:teilVon ?artikel .
       FILTER(CONTAINS(LCASE(?s), "geschieden"))
     }
-  erwartet: [lr-i-21]
+  erwartet: [lr-i-21, lr-iii-74]
   kern: [Leibzucht, behält]
   im_pilot: true
 
@@ -491,7 +491,7 @@
     SELECT DISTINCT ?artikel WHERE {
       ?rs ssp:betrifftBegriff begriff:erbloses-gut ; ssp:belegtIn/ssp:teilVon ?artikel .
     }
-  erwartet: [lr-i-28]
+  erwartet: [lr-i-28, lr-iii-56, lr-iii-80]
   kern: [Richter, Jahr und Tag]
   im_pilot: true
 
@@ -524,7 +524,7 @@
   sparql: |
     SELECT DISTINCT ?artikel WHERE {
       ?rs ssp:adressat rolle:witwe ; ssp:modalitaet ssp:darf ; ssp:betrifftBegriff begriff:gerade ;
-          ssp:belegtIn/ssp:teilVon ?artikel .
+          ssp:belegtIn/ssp:teilVon ?artikel ; ssp:handlung ?h . FILTER(CONTAINS(STR(?h), "zur Gerade"))
     }
   erwartet: [lr-i-24]
   kern: [Schafe, Gänse, Kleider]
@@ -560,7 +560,7 @@
   kategorie: verfahren
   sparql: |
     SELECT DISTINCT ?artikel WHERE {
-      ?rs ssp:betrifftBegriff begriff:gottesurteil ; ssp:belegtIn/ssp:teilVon ?artikel .
+      ?rs ssp:betrifftBegriff begriff:gottesurteil ; ssp:adressat rolle:rechtloser ; ssp:belegtIn/ssp:teilVon ?artikel .
     }
   erwartet: [lr-i-39]
   kern: [Eisen, Kessel]
@@ -624,7 +624,7 @@
       ?rs ssp:betrifftBegriff begriff:gewette ; ssp:modalitaet ssp:muss ; ssp:adressat rolle:person ;
           ssp:belegtIn/ssp:teilVon ?artikel .
     }
-  erwartet: [lr-i-53]
+  erwartet: [lr-i-53, lr-ii-11, lr-ii-12, lr-ii-22, lr-ii-29, lr-ii-42, lr-ii-5, lr-ii-61, lr-iii-15, lr-iii-23, lr-iii-64]
   kern: [Gerüfte, Ding]
   im_pilot: true
 
@@ -634,7 +634,7 @@
   sparql: |
     SELECT DISTINCT ?artikel WHERE {
       ?rs ssp:adressat rolle:zinsmann ; ssp:modalitaet ssp:muss ; ssp:betrifftBegriff begriff:zins ;
-          ssp:belegtIn/ssp:teilVon ?artikel .
+          ssp:belegtIn/ssp:teilVon ?artikel ; ssp:handlung ?h . FILTER(CONTAINS(STR(?h), "doppelt"))
     }
   erwartet: [lr-i-54]
   kern: [doppelt]
@@ -672,4 +672,642 @@
     }
   erwartet: [lr-i-51]
   kern: [Ehefrau, ebenbürtig]
+  im_pilot: true
+
+- id: cq-57
+  frage: "Wann muss ein Vorsprecher Bürgen stellen?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:buergschaft ; ssp:adressat rolle:vorsprecher ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-61]
+  kern: [Erbe]
+  im_pilot: true
+
+- id: cq-58
+  frage: "Wann wird jemand verfestet?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:verfestung, begriff:ladung ; ssp:adressat rolle:beklagter ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-67]
+  kern: [Ding]
+  im_pilot: true
+
+- id: cq-59
+  frage: "Was geschieht mit einem Verfesteten, der ungefangen vor Gericht erscheint?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:verfesteter ; ssp:modalitaet ssp:darf ; ssp:betrifftBegriff begriff:verfestung ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-68, lr-ii-4, lr-iii-17]
+  kern: [Recht]
+  im_pilot: true
+
+- id: cq-60
+  frage: "Was muss der Bürge zahlen, wenn er den Verklagten nicht vor Gericht bringt?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:buerge ; ssp:modalitaet ssp:muss ; ssp:betrifftBegriff begriff:busse-wergeld ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-i-65, lr-iii-9]
+  kern: [Wergeld]
+  im_pilot: true
+
+- id: cq-61
+  frage: "Welche Gründe gelten als echte Not?"
+  kategorie: begriff
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:echte-not ; ssp:modalitaet ssp:ist ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-ii-7]
+  kern: [Krankheit, Reichsdienst]
+  im_pilot: true
+
+- id: cq-62
+  frage: "Welche Strafe bekommt ein Dieb?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:strafe, begriff:diebstahl ; ssp:adressat rolle:taeter ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-ii-13, lr-ii-28, lr-ii-39]
+  kern: [hängen]
+  im_pilot: true
+
+- id: cq-63
+  frage: "Was geschieht, wenn jemand einen anderen in Not erschlägt?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:notwehr ; ssp:adressat rolle:taeter ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-ii-14]
+  kern: [Wergeld]
+  im_pilot: true
+
+- id: cq-64
+  frage: "Wohin zieht man ein gescholtenes Urteil?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:urteilsschelte ; ssp:betrifftRolle rolle:koenig ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lehnrecht-69, lr-ii-12]
+  kern: [König]
+  im_pilot: true
+
+- id: cq-65
+  frage: "Wie viel ist für einen abgeschlagenen Finger zu zahlen?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:koerperverletzung, begriff:busse-wergeld ; ssp:adressat rolle:taeter ; ssp:belegtIn/ssp:teilVon ?artikel ; ssp:handlung ?h . FILTER(CONTAINS(STR(?h), "Finger"))
+    }
+  erwartet: [lr-ii-16]
+  kern: [zehnte]
+  im_pilot: true
+
+- id: cq-66
+  frage: "Wer haftet, wenn ein Hund oder Ochse jemanden verletzt?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:tierschaden ; ssp:adressat rolle:tierhalter ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-ii-40, lr-ii-47, lr-ii-54, lr-ii-62, lr-iii-49]
+  kern: [Herr]
+  im_pilot: true
+
+- id: cq-67
+  frage: "Was geschieht mit einem Münzmeister, der falsche Pfennige ausgibt?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:muenze, begriff:strafe ; ssp:adressat rolle:muenzmeister ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-ii-26]
+  kern: [Hals]
+  im_pilot: true
+
+- id: cq-68
+  frage: "Wer ist vom Zoll befreit?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:zoll ; ssp:modalitaet ssp:ist ; ssp:belegtIn/ssp:teilVon ?artikel ; ssp:handlung ?h . FILTER(CONTAINS(STR(?h), "zollfrei"))
+    }
+  erwartet: [lr-ii-27]
+  kern: [Priester, Ritter]
+  im_pilot: true
+
+- id: cq-69
+  frage: "Wie bekomme ich mein gestohlenes Gut von einem Käufer zurück?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:anefang ; ssp:adressat rolle:geschaedigter ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-ii-36]
+  kern: [Markt, Gewährsmann]
+  im_pilot: true
+
+- id: cq-70
+  frage: "Was bekommt ein Knecht, den der Herr vertreibt?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:dienst-lohn ; ssp:adressat rolle:dienstherr ; ssp:modalitaet ssp:muss ; ssp:belegtIn/ssp:teilVon ?artikel ; ssp:handlung ?h . FILTER(CONTAINS(STR(?h), "vertrieben"))
+    }
+  erwartet: [lr-ii-32]
+  kern: [Lohn]
+  im_pilot: true
+
+- id: cq-71
+  frage: "Was muss man mit gefundenen Sachen tun?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:fund ; ssp:adressat rolle:person ; ssp:modalitaet ssp:muss ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-ii-29, lr-ii-37]
+  kern: [aufbieten]
+  im_pilot: true
+
+- id: cq-72
+  frage: "Was muss der Dorfhirte ersetzen?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:hirte ; ssp:modalitaet ssp:muss ; ssp:betrifftBegriff begriff:schadensersatz ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-ii-48, lr-ii-54]
+  kern: [Vieh]
+  im_pilot: true
+
+- id: cq-73
+  frage: "Kann die Minderheit im Dorf einem Beschluss widersprechen?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:gemeinde ; ssp:modalitaet ssp:darf_nicht ; ssp:adressat rolle:bauer ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-ii-55]
+  kern: [Mehrheit]
+  im_pilot: true
+
+- id: cq-74
+  frage: "Wie weit müssen Ofen und Schweinestall vom Zaun entfernt sein?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:nachbarrecht ; ssp:modalitaet ssp:muss ; ssp:adressat rolle:person ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-ii-49, lr-ii-50, lr-ii-51]
+  kern: [drei Fuß]
+  im_pilot: true
+
+- id: cq-75
+  frage: "Wann hat man an einem Gut rechte Gewere?"
+  kategorie: begriff
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:rechte-gewere ; ssp:modalitaet ssp:ist ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-ii-44]
+  kern: [Jahr, Tag]
+  im_pilot: true
+
+- id: cq-76
+  frage: "Wer muss den Damm gegen die Flut befestigen?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:deich ; ssp:modalitaet ssp:muss ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-ii-56]
+  kern: [Dorf]
+  im_pilot: true
+
+- id: cq-77
+  frage: "Wer weicht auf der Straße wem aus?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:strasse ; ssp:adressat rolle:reisender ; ssp:modalitaet ssp:muss ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-ii-59]
+  kern: [Wagen, Reiter]
+  im_pilot: true
+
+- id: cq-78
+  frage: "Darf eine Frau Vorsprecherin vor Gericht sein?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:frau ; ssp:modalitaet ssp:darf_nicht ; ssp:betrifftBegriff begriff:klage ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-ii-63]
+  kern: [Calefurnia]
+  im_pilot: true
+
+- id: cq-79
+  frage: "Kann ein Kind wegen einer Tat sein Leben verwirken?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:kind ; ssp:betrifftBegriff begriff:strafe ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-ii-65]
+  kern: [Vormund]
+  im_pilot: true
+
+- id: cq-80
+  frage: "Welche Orte und Personen stehen unter dem alten Frieden?"
+  kategorie: begriff
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:alter-friede ; ssp:modalitaet ssp:ist ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-ii-66]
+  kern: [Kirchen, Juden]
+  im_pilot: true
+
+- id: cq-81
+  frage: "Wann wird eine Burg verfestet?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:burg, begriff:verfestung ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-ii-72]
+  kern: [Friedensbrecher]
+  im_pilot: true
+
+- id: cq-82
+  frage: "In welchen Wäldern ist das Jagen verboten?"
+  kategorie: begriff
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:jagd, begriff:koenigsbann ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-ii-61]
+  kern: [Harz]
+  im_pilot: true
+
+- id: cq-83
+  frage: "Wie wird eine schwangere Frau bestraft?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:schwangere ; ssp:betrifftBegriff begriff:strafe ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-iii-3]
+  kern: [Haut, Haar]
+  im_pilot: true
+
+- id: cq-84
+  frage: "Was gilt, wenn ein Jude gestohlene Sachen gekauft hat?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:judenrecht, begriff:kauf ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-iii-7]
+  kern: [Tageslicht, Pfennige]
+  im_pilot: true
+
+- id: cq-85
+  frage: "Muss der Verwahrer gestohlenes Gut ersetzen?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:verwahrung, begriff:eid ; ssp:adressat rolle:verwahrer ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-iii-5]
+  kern: [Schuld]
+  im_pilot: true
+
+- id: cq-86
+  frage: "Woher kommt nach Eike von Repgow die Unfreiheit?"
+  kategorie: begriff
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:unfreiheit ; ssp:modalitaet ssp:ist ; ssp:adressat rolle:person ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-iii-42]
+  kern: [Zwang, Gewalt]
+  im_pilot: true
+
+- id: cq-87
+  frage: "Wie viel Wergeld hat ein Schöffenbarfreier?"
+  kategorie: begriff
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:busse-wergeld ; ssp:adressat rolle:schoeffenbarfreier ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-iii-45]
+  kern: [achtzehn Pfund]
+  im_pilot: true
+
+- id: cq-88
+  frage: "Welche Buße bekommt ein Spielmann?"
+  kategorie: begriff
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:scheinbusse ; ssp:adressat rolle:spielmann ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-iii-45]
+  kern: [Schatten]
+  im_pilot: true
+
+- id: cq-89
+  frage: "Wer ist Richter über den Kaiser?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftRolle rolle:kaiser ; ssp:adressat rolle:pfalzgraf ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-iii-52]
+  kern: [Pfalzgraf]
+  im_pilot: true
+
+- id: cq-90
+  frage: "Was geschieht mit einem Schuldner, der nicht zahlen kann?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:schuldknechtschaft ; ssp:adressat rolle:schuldner ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-iii-39]
+  kern: [Gläubiger]
+  im_pilot: true
+
+- id: cq-91
+  frage: "Was kostet ein getötetes Huhn?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:tierwergeld ; ssp:adressat rolle:taeter ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-iii-48, lr-iii-51]
+  kern: [Pfennig]
+  im_pilot: true
+
+- id: cq-92
+  frage: "Wer wählt den König?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:koenigswahl ; ssp:modalitaet ssp:darf ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-iii-52, lr-iii-57]
+  kern: [Mainz, Pfalzgraf]
+  im_pilot: true
+
+- id: cq-93
+  frage: "Wer darf nicht zum König gewählt werden?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:koenigswahl ; ssp:modalitaet ssp:darf_nicht ; ssp:adressat rolle:person ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-iii-54]
+  kern: [Lahme, Aussätzige]
+  im_pilot: true
+
+- id: cq-94
+  frage: "Aus welchen Gründen darf der Papst den Kaiser bannen?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:adressat rolle:papst ; ssp:betrifftRolle rolle:kaiser ; ssp:modalitaet ssp:darf_nicht ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-iii-57]
+  kern: [Glaube, Ehefrau, Gotteshaus]
+  im_pilot: true
+
+- id: cq-95
+  frage: "Darf man ohne Erlaubnis eine Burg bauen?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:befestigung ; ssp:modalitaet ssp:darf_nicht ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lehnrecht-72, lr-iii-66]
+  kern: [Richter]
+  im_pilot: true
+
+- id: cq-96
+  frage: "Welche Pfalzen gibt es in Sachsen?"
+  kategorie: begriff
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:reichsgliederung, begriff:hoftag ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-iii-62]
+  kern: [Grone, Merseburg]
+  im_pilot: true
+
+- id: cq-97
+  frage: "Darf man dem König oder Richter Widerstand leisten?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:widerstand, begriff:treue ; ssp:modalitaet ssp:darf ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-iii-78]
+  kern: [Unrecht, Treue]
+  im_pilot: true
+
+- id: cq-98
+  frage: "Was behält eine geschiedene Frau?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:scheidung, begriff:leibzucht ; ssp:adressat rolle:ehefrau ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-iii-74]
+  kern: [Leibzucht]
+  im_pilot: true
+
+- id: cq-99
+  frage: "Muss ein Wende auf Deutsch antworten?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:gerichtssprache ; ssp:adressat rolle:beklagter ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-iii-71]
+  kern: [Sprache]
+  im_pilot: true
+
+- id: cq-100
+  frage: "Verliert ein Mörder sein Erbe am Opfer?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:anwartschaft, begriff:totschlag ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-iii-84]
+  kern: [Anwartschaft]
+  im_pilot: true
+
+- id: cq-101
+  frage: "Darf der Richter dem Land neue Abgaben auferlegen?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:landesbewilligung ; ssp:adressat rolle:richter ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lr-iii-91]
+  kern: [Bewilligung]
+  im_pilot: true
+
+- id: cq-102
+  frage: "Wer hat kein Lehnrecht?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:lehnsfaehigkeit ; ssp:modalitaet ssp:ist ; ssp:adressat rolle:person ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lehnrecht-2]
+  kern: [Priester, Frauen]
+  im_pilot: true
+
+- id: cq-103
+  frage: "Wie lange muss ein Lehnsmann dem Reich auf eigene Kosten dienen?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:reichsdienst ; ssp:adressat rolle:lehnsmann ; ssp:modalitaet ssp:muss ; ssp:belegtIn/ssp:teilVon ?artikel ; ssp:handlung ?h . FILTER(CONTAINS(STR(?h), "Wochen"))
+    }
+  erwartet: [lehnrecht-4]
+  kern: [sechs Wochen]
+  im_pilot: true
+
+- id: cq-104
+  frage: "Was ist ein Gedinge im Lehnrecht?"
+  kategorie: begriff
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:gedinge, begriff:belehnung ; ssp:adressat rolle:lehnsherr ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lehnrecht-5, lehnrecht-10]
+  kern: [Gewere]
+  im_pilot: true
+
+- id: cq-105
+  frage: "Was muss ein Lehnsmann seinem Herrn schwören?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:huldigung, begriff:treue ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lehnrecht-3]
+  kern: [Treue]
+  im_pilot: true
+
+- id: cq-106
+  frage: "Innerhalb welcher Frist muss ein Sohn sein Lehen beim Herrn muten?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:mutung, begriff:lehnsfrist ; ssp:adressat rolle:sohn ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lehnrecht-22]
+  kern: [Jahr und Tag]
+  im_pilot: true
+
+- id: cq-107
+  frage: "Wann darf der Herr die Mannschaft ablehnen?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:mutung ; ssp:adressat rolle:lehnsherr ; ssp:modalitaet ssp:darf_nicht ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lehnrecht-23]
+  kern: [Heerschild, Acht]
+  im_pilot: true
+
+- id: cq-108
+  frage: "Was passiert mit dem Lehen, wenn der Herr dem Mann die Treue aufsagt?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:absage, begriff:lehnsfolge ; ssp:adressat rolle:lehnsherr ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lehnrecht-76]
+  kern: [oberer Herr]
+  im_pilot: true
+
+- id: cq-109
+  frage: "Muss ein Burgmann Heerfahrt leisten?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:burglehen, begriff:reichsdienst ; ssp:adressat rolle:burgmann ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lehnrecht-71]
+  kern: [Burg]
+  im_pilot: true
+
+- id: cq-110
+  frage: "Was ist ein Fluchtsal?"
+  kategorie: begriff
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:fluchtsal ; ssp:modalitaet ssp:ist ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lehnrecht-58]
+  kern: [Krankheit]
+  im_pilot: true
+
+- id: cq-111
+  frage: "Darf der Lehnsherr im Haus oder in einer Burg Lehngericht halten?"
+  kategorie: verfahren
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:lehnsgericht, begriff:burg ; ssp:adressat rolle:lehnsherr ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lehnrecht-65]
+  kern: [Dach]
+  im_pilot: true
+
+- id: cq-112
+  frage: "Ab welchem Alter ist ein Kind im Lehnrecht mündig?"
+  kategorie: begriff
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:muendigkeit, begriff:lehnsfrist ; ssp:modalitaet ssp:ist ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lehnrecht-26]
+  kern: [dreizehn Jahre, sechs Wochen]
+  im_pilot: true
+
+- id: cq-113
+  frage: "Wie viel Gewette zahlt ein Lehnsmann seinem Herrn?"
+  kategorie: pflicht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:gewette ; ssp:adressat rolle:lehnsmann ; ssp:belegtIn <https://datenflix007.github.io/SachsenspiegelLab/id/lehnrecht-68-s8> ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lehnrecht-68]
+  kern: [zehn Pfund]
+  im_pilot: true
+
+- id: cq-114
+  frage: "Können Brüder ein Lehen gemeinsam empfangen?"
+  kategorie: recht
+  sparql: |
+    SELECT DISTINCT ?artikel WHERE {
+      ?rs ssp:betrifftBegriff begriff:gesamthand ; ssp:adressat rolle:bruder ; ssp:modalitaet ssp:darf ; ssp:belegtIn/ssp:teilVon ?artikel .
+    }
+  erwartet: [lehnrecht-32]
+  kern: [gesamte Hand]
   im_pilot: true

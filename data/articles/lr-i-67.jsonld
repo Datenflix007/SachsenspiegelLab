@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-i-67",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 67,
   "zitierform": "Ldr. I 67",
@@ -17,21 +17,46 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:ladung",
+      "begriff:verfestung",
+      "begriff:koenigsbann",
+      "begriff:echtes-ding"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:beklagter",
+      "rolle:schoeffenbarfreier"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-68",
+      "art": "inhaltlich",
+      "grund": "Gründe der Verfestung",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-ii-3",
+      "art": "inhaltlich",
+      "grund": "Ladung und Frist",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-i-67-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. I 67 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXI"
+      },
       "luebben": {
         "seite": "36",
         "zeile": 22,
@@ -50,15 +75,109 @@
       },
       "text_ocr": "Swen men uor gherichte uorclaghet, nis he dar nicht, men sal ene deghedinghen to den nesten dinghe. Swen men auer beclaghet umme ungherichte, den sal men deghedinghen drie imber ouer uerteynaghtem Claghet men ungherichte ouer enen vry schepenbarerc man, deine sal men deghedinghen drie imber ouer ses weken under coninghes banne unde to echter dinchstad.",
       "text_original": {
-        "text": "Swen men uor gherichte uorclaghet, nis he dar nicht, men sal ene deghedinghen to den nesten dinghe. Swen men auer beclaghet umme ungherichte, den sal men deghedinghen drie imber ouer uerteynaghtem Claghet men ungherichte ouer enen vry schepenbarerc man, deine sal men deghedinghen drie imber ouer ses weken under coninghes banne unde to echter dinchstad.",
-        "provenienz": "quelle"
+        "text": "Swen men uor gherichte uorclaghet, nis he dar nicht, men sal ene deghedinghen to den nesten dinghe. Swen men auer beclaghet umme ungherichte, den sal men deghedinghen drie imber ouer uerteynaghten. Claghet men ungherichte ouer enen vry schepenbaren man, deme sal men deghedinghen drie imber ouer ses weken under coninghes banne unde to echter dinchstad.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uerteynaghtem",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uerteynaghten.",
+          "beleg_druck": "Druckbild Lübben S. 36"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "schepenbarerc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schepenbaren",
+          "beleg_druck": "Druckbild Lübben S. 36"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deme",
+          "beleg_druck": "Druckbild Lübben S. 36"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Swen",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 36",
+          "hinweis": "„schepenbaren“: „n“ kursiv; Fn. 2: Hs. schebenbare"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wen man vor Gericht verklagt und wer dort nicht anwesend ist, den soll man zum nächsten Ding laden. Wen man aber wegen eines Verbrechens verklagt, den soll man dreimal laden, jeweils mit einer Frist von vierzehn Nächten. Klagt man gegen einen freien schöffenbaren Mann wegen eines Verbrechens, so soll man ihn dreimal laden, jeweils mit einer Frist von sechs Wochen, unter Königsbann und an echter Dingstätte.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-67-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wen man vor Gericht verklagt und wer dort nicht anwesend ist, den soll man zum nächsten Ding laden.",
+          "adressat": "rolle:beklagter",
+          "modalitaet": "wird",
+          "handlung": "abwesend zum nächsten Ding geladen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swen men uor gherichte uorclaghet, nis he dar nicht, men sal ene deghedinghen to den nesten dinghe.",
+          "beleg": "lr-i-67 § 1",
+          "begriffe": [
+            "begriff:ladung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-67-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wen man aber wegen eines Verbrechens verklagt, den soll man dreimal laden, jeweils mit einer Frist von vierzehn Nächten.",
+          "adressat": "rolle:beklagter",
+          "modalitaet": "wird",
+          "handlung": "wegen Ungerichts dreimal mit je vierzehn Nächten Frist geladen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swen men auer beclaghet umme ungherichte, den sal men deghedinghen drie imber ouer uerteynaghten.",
+          "beleg": "lr-i-67 § 1",
+          "begriffe": [
+            "begriff:ladung",
+            "begriff:ungericht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-67-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Klagt man gegen einen freien schöffenbaren Mann wegen eines Verbrechens, so soll man ihn dreimal laden, jeweils mit einer Frist von sechs Wochen, unter Königsbann und an echter Dingstätte.",
+          "adressat": "rolle:schoeffenbarfreier",
+          "modalitaet": "wird",
+          "handlung": "wegen Ungerichts dreimal mit je sechs Wochen unter Königsbann an echter Dingstätte geladen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Claghet men ungherichte ouer enen vry schepenbaren man, deme sal men deghedinghen drie imber ouer ses weken under coninghes banne unde to echter dinchstad.",
+          "beleg": "lr-i-67 § 1",
+          "begriffe": [
+            "begriff:ladung",
+            "begriff:ungericht",
+            "begriff:koenigsbann",
+            "begriff:echtes-ding"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-67-s2",
@@ -83,15 +202,45 @@
       },
       "text_ocr": "Swe nicht uore ne cumpt to den derden dinghe, den uoruestet mem",
       "text_original": {
-        "text": "Swe nicht uore ne cumpt to den derden dinghe, den uoruestet mem",
-        "provenienz": "quelle"
+        "text": "Swe nicht uore ne cumpt to den derden dinghe, den uoruestet men.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mem",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "men.",
+          "beleg_druck": "Druckbild Lübben S. 36"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer zum dritten Ding nicht erscheint, den verfestet man.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-67-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer zum dritten Ding nicht erscheint, den verfestet man.",
+          "adressat": "rolle:beklagter",
+          "modalitaet": "wird",
+          "handlung": "verfestet, wenn er zum dritten Ding nicht erscheint",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe nicht uore ne cumpt to den derden dinghe, den uoruestet men.",
+          "beleg": "lr-i-67 § 2",
+          "begriffe": [
+            "begriff:verfestung",
+            "begriff:ladung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

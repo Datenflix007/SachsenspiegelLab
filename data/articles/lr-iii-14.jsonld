@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-14",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 14,
   "zitierform": "Ldr. III 14",
@@ -17,14 +17,34 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:klage",
+      "begriff:gewaehrschaft"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:beklagter",
+      "rolle:klaeger",
+      "rolle:vorsprecher"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-63",
+      "art": "inhaltlich",
+      "grund": "Gewähr",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-60",
+      "art": "inhaltlich",
+      "grund": "Vorsprecher",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-14-s1",
@@ -47,15 +67,44 @@
       },
       "text_ocr": "Ofte de man an sines uorespraken wort nicht ne icd, de wile bliue he ane schaden sines uorespraken wordes.",
       "text_original": {
-        "text": "Ofte de man an sines uorespraken wort nicht ne icd, de wile bliue he ane schaden sines uorespraken wordes.",
-        "provenienz": "quelle"
+        "text": "Ofte de man an sines uorespraken wort nicht ne ied, de wile bliue he ane schaden sines uorespraken wordes.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "icd,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ied,",
+          "beleg_druck": "Druckbild Lübben S. 68–69"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Solange der Mann das Wort seines Vorsprechers nicht bestätigt, bleibt er ohne Schaden durch dessen Wort.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-14-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Solange der Mann das Wort seines Vorsprechers nicht bestätigt, bleibt er ohne Schaden durch dessen Wort.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "ohne Schaden durch das Wort des Vorsprechers bleiben, solange er es nicht bestätigt",
+          "objekt": null,
+          "objekt_rolle": "rolle:vorsprecher",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ofte de man an sines uorespraken wort nicht ne ied, de wile bliue he ane schaden sines uorespraken wordes.",
+          "beleg": "lr-iii-14 § 1",
+          "begriffe": [
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-14-s2",
@@ -80,15 +129,88 @@
       },
       "text_ocr": "We so dor ungheriehte beclaghet wirr, de bidde to ersten der ghewere; de wile de were unghelouet is, so mach de clagbere beteren sine claghe, nnde dar na nicht.",
       "text_original": {
-        "text": "We so dor ungheriehte beclaghet wirr, de bidde to ersten der ghewere; de wile de were unghelouet is, so mach de clagbere beteren sine claghe, nnde dar na nicht.",
-        "provenienz": "quelle"
+        "text": "We so dor ungherichte beclaghet wirt, de bidde to ersten der ghewere; de wile de were unghelouet is, so mach de claghere beteren sine claghe, unde dar na nicht.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ungheriehte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ungherichte",
+          "beleg_druck": "Druckbild Lübben S. 69"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wirr,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wirt,",
+          "beleg_druck": "Druckbild Lübben S. 69"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "clagbere",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "claghere",
+          "beleg_druck": "Druckbild Lübben S. 69"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nnde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 69"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer wegen eines Verbrechens beklagt wird, bitte zuerst um Gewähr; solange die Gewähr nicht gelobt ist, darf der Kläger seine Klage bessern, danach nicht mehr.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-14-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer wegen Ungerichts beklagt wird, soll zuerst um Gewähr bitten.",
+          "adressat": "rolle:beklagter",
+          "modalitaet": "darf",
+          "handlung": "bei Klage um Ungericht zuerst Gewähr verlangen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "We so dor ungherichte beclaghet wirt, de bidde to ersten der ghewere;",
+          "beleg": "lr-iii-14 § 2",
+          "begriffe": [
+            "begriff:gewaehrschaft",
+            "begriff:ungericht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-14-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Solange die Gewähr nicht gelobt ist, darf der Kläger seine Klage bessern, danach nicht mehr.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "darf",
+          "handlung": "seine Klage bessern, solange die Gewähr nicht gelobt ist",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "de wile de were unghelouet is, so mach de claghere beteren sine claghe, unde dar na nicht.",
+          "beleg": "lr-iii-14 § 2",
+          "begriffe": [
+            "begriff:gewaehrschaft",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

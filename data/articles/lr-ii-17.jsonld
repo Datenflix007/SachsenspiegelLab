@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-17",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 17,
   "zitierform": "Ldr. II 17",
@@ -17,14 +17,30 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:ungericht",
+      "begriff:eid",
+      "begriff:unschuldseid",
+      "begriff:urteilsschelte"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:sohn",
+      "rolle:vater",
+      "rolle:richter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-18",
+      "art": "inhaltlich",
+      "grund": "Absonderung des Sohnes",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-17-s1",
@@ -50,21 +66,45 @@
       "text_ocr": "De sone ne antwordet uor den uader nicht, swen he sterft, swat ungherichtes he dan heuet.",
       "text_original": {
         "text": "De sone ne antwordet uor den uader nicht, swen he sterft, swat ungherichtes he dan heuet.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Der Sohn haftet nicht für den Vater, wenn dieser stirbt, für welches Verbrechen er auch begangen hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-17-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Sohn haftet nicht für den Vater, wenn dieser stirbt, für welches Verbrechen er auch begangen hat.",
+          "adressat": "rolle:sohn",
+          "modalitaet": "darf_nicht",
+          "handlung": "für Ungericht des verstorbenen Vaters haftbar gemacht werden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De sone ne antwordet uor den uader nicht, swen he sterft, swat ungherichtes he dan heuet.",
+          "beleg": "lr-ii-17 § 1",
+          "begriffe": [
+            "begriff:ungericht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-17-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. II 17 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "45",
         "zeile": 29,
@@ -82,16 +122,74 @@
       },
       "text_ocr": "De uader mach den sonen enes utnemen, ofte he umme ungherichte beclaghet wirt, de wile he uan eme nicht ghesunderet nis, also dat he swere uppen hilighen, dat de sone der dat unschuldich si. Wirt auer beyde uader unde sone beclaghet umme ene dat, dar ne mach he ene nicht afnemen, he ne hebbe sie suluen erst untredet. Men ne sal nicht uinden to rechte, wo men ouer enen man richten scole, he ne si alrest also uerre uerwunncn; dat men ouer enc rechten sole. Men ne sal oc nicht uinden to rechte, wo men en god eder ene werc des gödes tughen sole, cme ne si alrest mit ordelen II, lf», tuch irdelt.",
       "text_original": {
-        "text": "De uader mach den sonen enes utnemen, ofte he umme ungherichte beclaghet wirt, de wile he uan eme nicht ghesunderet nis, also dat he swere uppen hilighen, dat de sone der dat unschuldich si. Wirt auer beyde uader unde sone beclaghet umme ene dat, dar ne mach he ene nicht afnemen, he ne hebbe sie suluen erst untredet. Men ne sal nicht uinden to rechte, wo men ouer enen man richten scole, he ne si alrest also uerre uerwunncn; dat men ouer enc rechten sole. Men ne sal oc nicht uinden to rechte, wo men en god eder ene werc des gödes tughen sole, cme ne si alrest mit ordelen II, lf», tuch irdelt.",
-        "provenienz": "quelle"
+        "text": "De uader mach den sonen enes utnemen, ofte he umme ungherichte beclaghet wirt, de wile he uan eme nicht ghesunderet nis, also dat he swere uppen hilighen, dat de sone der dat unschuldich si. Wirt auer beyde uader unde sone beclaghet umme ene dat, dar ne mach he ene nicht afnemen, he ne hebbe sic suluen erst untredet. Men ne sal nicht uinden to rechte, wo men ouer enen man richten scole, he ne si alrest also uerre uerwunnen, dat men ouer ene rechten sole. Men ne sal oc nicht uinden to rechte, wo men en god eder ene were des gödes tughen sole, eme ne si alrest mit ordelen tuch irdelt.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "II, lf», ",
-          "lesung": "",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 45–46"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uerwunncn;",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uerwunnen,",
+          "beleg_druck": "Druckbild Lübben S. 45–46"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "enc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ene",
+          "beleg_druck": "Druckbild Lübben S. 45–46"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "werc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "were",
+          "beleg_druck": "Druckbild Lübben S. 45–46"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "cme",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme",
+          "beleg_druck": "Druckbild Lübben S. 45–46"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "II, lf», tuch",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tuch",
+          "beleg_druck": "Druckbild Lübben S. 45–46"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ouer enen man",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 45–46",
+          "hinweis": "„enen“ kursiv, fehlt Hs. (Fn. 2); S. 46 Fn. 1: Hs. se. Lübben zählt den folgenden Absatz („De uader mach wol …“) als II 19; die Sätze „Men ne sal nicht uinden …“ entsprechen also dem II 18 anderer Zählung."
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
           "provenienz": "ki-entwurf"
         }
       ],
@@ -99,7 +197,85 @@
         "text": "Der Vater kann einen seiner Söhne entlasten, wenn dieser wegen eines Verbrechens verklagt wird, solange er von ihm nicht abgesondert ist, indem er auf die Heiligen schwört, dass der Sohn an der Tat unschuldig sei. Werden aber Vater und Sohn beide wegen derselben Tat verklagt, so kann er ihn nicht entlasten, bevor er sich nicht selbst gereinigt hat. Man soll nicht als Recht finden, wie man über einen Mann richten soll, bevor er nicht so weit überführt ist, dass man über ihn richten muss. Man soll auch nicht als Recht finden, wie man ein Gut oder eine Gewere daran bezeugen soll, bevor einem nicht durch Urteil das Zeugnis zuerkannt ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-17-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Vater kann einen seiner Söhne entlasten, wenn dieser wegen eines Verbrechens verklagt wird, solange er von ihm nicht abgesondert ist, indem er auf die Heiligen schwört, dass der Sohn an der Tat unschuldig sei.",
+          "adressat": "rolle:vater",
+          "modalitaet": "darf",
+          "handlung": "einen nicht abgesonderten Sohn mit Eid von einer Klage entlasten",
+          "objekt": null,
+          "objekt_rolle": "rolle:sohn",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De uader mach den sonen enes utnemen, ofte he umme ungherichte beclaghet wirt, de wile he uan eme nicht ghesunderet nis, also dat he swere uppen hilighen, dat de sone der dat unschuldich si.",
+          "beleg": "lr-ii-17 § 2",
+          "begriffe": [
+            "begriff:eid",
+            "begriff:ungericht",
+            "begriff:unschuldseid"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-17-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Werden aber Vater und Sohn beide wegen derselben Tat verklagt, so kann er ihn nicht entlasten, bevor er sich nicht selbst gereinigt hat.",
+          "adressat": "rolle:vater",
+          "modalitaet": "darf_nicht",
+          "handlung": "den Sohn entlasten, wenn beide verklagt sind, bevor er sich selbst gereinigt hat",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wirt auer beyde uader unde sone beclaghet umme ene dat, dar ne mach he ene nicht afnemen, he ne hebbe sic suluen erst untredet.",
+          "beleg": "lr-ii-17 § 2",
+          "begriffe": [
+            "begriff:eid",
+            "begriff:ungericht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-17-s2-r3",
+          "typ": "Rechtssatz",
+          "satz": "Man soll nicht als Recht finden, wie man über einen Mann richten soll, bevor er nicht so weit überführt ist, dass man über ihn richten muss.",
+          "adressat": "rolle:urteilsfinder",
+          "modalitaet": "darf_nicht",
+          "handlung": "vor der Überführung finden, wie zu richten ist",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Men ne sal nicht uinden to rechte, wo men ouer enen man richten scole, he ne si alrest also uerre uerwunnen, dat men ouer ene rechten sole.",
+          "beleg": "lr-ii-17 § 2",
+          "begriffe": [
+            "begriff:urteilsschelte"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-17-s2-r4",
+          "typ": "Rechtssatz",
+          "satz": "Man soll auch nicht als Recht finden, wie man ein Gut oder eine Gewere daran bezeugen soll, bevor einem nicht durch Urteil das Zeugnis zuerkannt ist.",
+          "adressat": "rolle:urteilsfinder",
+          "modalitaet": "darf_nicht",
+          "handlung": "vor zuerkanntem Zeugnis finden, wie Gut oder Gewere zu bezeugen ist",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Men ne sal oc nicht uinden to rechte, wo men en god eder ene were des gödes tughen sole, eme ne si alrest mit ordelen tuch irdelt.",
+          "beleg": "lr-ii-17 § 2",
+          "begriffe": [
+            "begriff:urteilsschelte",
+            "begriff:zeugenbeweis",
+            "begriff:gewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

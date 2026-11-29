@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-23",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 23,
   "zitierform": "Ldr. III 23",
@@ -17,21 +17,39 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:verfestung",
+      "begriff:gewette",
+      "begriff:unschuldseid"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:verfesteter",
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-68",
+      "art": "inhaltlich",
+      "grund": "Verfestung",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-23-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 23 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "70",
         "zeile": 28,
@@ -49,15 +67,61 @@
       },
       "text_ocr": "Swe herberget unde spiset witliken enen uoruesten man, he mot dar umme wedden. Ne wet lies auer nicht, hc mitredet dat ghewedde mit siner unschult.",
       "text_original": {
-        "text": "Swe herberget unde spiset witliken enen uoruesten man, he mot dar umme wedden. Ne wet lies auer nicht, hc mitredet dat ghewedde mit siner unschult.",
-        "provenienz": "quelle"
+        "text": "Swe herberget unde spiset witliken enen uoruesten man, he mot dar umme wedden. Ne wet hes auer nicht, he untredet dat ghewedde mit siner unschult.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lies",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hes",
+          "beleg_druck": "Druckbild Lübben S. 70"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he",
+          "beleg_druck": "Druckbild Lübben S. 70"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mitredet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "untredet",
+          "beleg_druck": "Druckbild Lübben S. 70"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer wissentlich einen verfesteten Mann beherbergt und speist, muss dafür Gewette zahlen. Wusste er es aber nicht, so befreit er sich vom Gewette mit seinem Unschuldseid.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-23-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer wissentlich einen verfesteten Mann beherbergt und speist, muss dafür Gewette zahlen. Wusste er es aber nicht, so befreit er sich vom Gewette mit seinem Unschuldseid.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "für wissentliche Beherbergung eines Verfesteten Gewette zahlen",
+          "objekt": null,
+          "objekt_rolle": "rolle:verfesteter",
+          "bedingung": null,
+          "ausnahme": "wenn er sein Unwissen beschwört",
+          "wortlaut": "Swe herberget unde spiset witliken enen uoruesten man, he mot dar umme wedden. Ne wet hes auer nicht, he untredet dat ghewedde mit siner unschult.",
+          "beleg": "lr-iii-23 § 1",
+          "begriffe": [
+            "begriff:verfestung",
+            "begriff:gewette"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

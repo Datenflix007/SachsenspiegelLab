@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-i-61",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 61,
   "zitierform": "Ldr. I 61",
@@ -17,21 +17,48 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:klage",
+      "begriff:buergschaft",
+      "begriff:gewette"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:vorsprecher",
+      "rolle:richter",
+      "rolle:klaeger",
+      "rolle:buerge",
+      "rolle:priester"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-60",
+      "art": "inhaltlich",
+      "grund": "Vorsprecher",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-62",
+      "art": "inhaltlich",
+      "grund": "Verfahrensregeln",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-i-61-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. I 61 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "32",
         "zeile": 22,
@@ -49,22 +76,92 @@
       },
       "text_ocr": "Nin claghere ne darf borgben setten, er de clagh« ghedaghet wirt. Swe ninen borghen hebben ne mach, dar he nin erue ne heuet, den sal des uronen walt behalden, ofte he dor ungherichte claghet eder de claghe up ene gad.",
       "text_original": {
-        "text": "Nin claghere ne darf borgben setten, er de clagh« ghedaghet wirt. Swe ninen borghen hebben ne mach, dar he nin erue ne heuet, den sal des uronen walt behalden, ofte he dor ungherichte claghet eder de claghe up ene gad.",
-        "provenienz": "quelle"
+        "text": "Nin claghere ne darf borghen setten, er de claghe ghedaghet wirt. Swe ninen borghen hebben ne mach, dar he nin erue ne heuet, den sal des uronen walt behalden, ofte he dor ungherichte claghet eder de claghe up ene gad.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "borgben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borghen",
+          "beleg_druck": "Druckbild Lübben S. 32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "clagh«",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "claghe",
+          "beleg_druck": "Druckbild Lübben S. 32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "clagh«",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 32",
+          "hinweis": "Hs. clagh (Fn. 2)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Kein Kläger muss Bürgen stellen, bevor die Klage verhandelt wird. Wer keine Bürgen haben kann, weil er dort kein Erbe besitzt, den soll der Fronbote in Gewahrsam nehmen, wenn er wegen eines Verbrechens klagt oder die Klage gegen ihn gerichtet ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-61-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Kein Kläger muss Bürgen stellen, bevor die Klage verhandelt wird.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "muss",
+          "handlung": "erst nach Verhandlung der Klage Bürgen stellen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Nin claghere ne darf borghen setten, er de claghe ghedaghet wirt.",
+          "beleg": "lr-i-61 § 1",
+          "begriffe": [
+            "begriff:buergschaft",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-61-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wer keine Bürgen haben kann, weil er dort kein Erbe besitzt, den soll der Fronbote in Gewahrsam nehmen, wenn er wegen eines Verbrechens klagt oder die Klage gegen ihn gerichtet ist.",
+          "adressat": "rolle:klaeger",
+          "modalitaet": "wird",
+          "handlung": "vom Fronboten verwahrt, wenn er bei Ungericht keine Bürgen hat",
+          "objekt": null,
+          "objekt_rolle": "rolle:fronbote",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe ninen borghen hebben ne mach, dar he nin erue ne heuet, den sal des uronen walt behalden, ofte he dor ungherichte claghet eder de claghe up ene gad.",
+          "beleg": "lr-i-61 § 1",
+          "begriffe": [
+            "begriff:buergschaft",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-61-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. I 61 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": null,
       "handschrift": {
         "seiten": [
@@ -74,22 +171,112 @@
       },
       "text_ocr": "Biddet twe man uorespraken to male, dat stad an demc richtere, wellekern he erst ghenen wil. Clagliet sc och to male, dat stad an den richtere, wellekern he erst hören wille, it ne si, dat er en de ersten claghe tughen moghe.",
       "text_original": {
-        "text": "Biddet twe man uorespraken to male, dat stad an demc richtere, wellekern he erst ghenen wil. Clagliet sc och to male, dat stad an den richtere, wellekern he erst hören wille, it ne si, dat er en de ersten claghe tughen moghe.",
-        "provenienz": "quelle"
+        "text": "Biddet twe man uorespraken to male, dat stad an deme richtere, wellekern he erst gheuen wil. Claghet se och to male, dat stad an den richtere, wellekern he erst horen wille, it ne si, dat er en de ersten claghe tüghen moghe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "demc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deme",
+          "beleg_druck": "Druckbild Lübben S. 32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghenen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheuen",
+          "beleg_druck": "Druckbild Lübben S. 32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Clagliet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Claghet",
+          "beleg_druck": "Druckbild Lübben S. 32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "se",
+          "beleg_druck": "Druckbild Lübben S. 32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hören",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "horen",
+          "beleg_druck": "Druckbild Lübben S. 32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tughen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tüghen",
+          "beleg_druck": "Druckbild Lübben S. 32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Biddet",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 32",
+          "hinweis": "Fn. 1: In der Hs. ist die Ordnung (von I 60 § 3 bis 62) so, wie hier gedruckt; in anderen Hss. anders."
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Bitten zwei Männer zugleich um einen Vorsprecher, so entscheidet der Richter, wem er ihn zuerst geben will. Klagen sie auch zugleich, so entscheidet der Richter, wen er zuerst hören will, es sei denn, einer von ihnen kann beweisen, dass er zuerst geklagt hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-61-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Bitten zwei Männer zugleich um einen Vorsprecher, so entscheidet der Richter, wem er ihn zuerst geben will. Klagen sie auch zugleich, so entscheidet der Richter, wen er zuerst hören will, es sei denn, einer von ihnen kann beweisen, dass er zuerst geklagt hat.",
+          "adressat": "rolle:richter",
+          "modalitaet": "darf",
+          "handlung": "bei gleichzeitigen Bitten oder Klagen die Reihenfolge bestimmen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn einer seine frühere Klage beweisen kann",
+          "wortlaut": "Biddet twe man uorespraken to male, dat stad an deme richtere, wellekern he erst gheuen wil. Claghet se och to male, dat stad an den richtere, wellekern he erst horen wille, it ne si, dat er en de ersten claghe tüghen moghe.",
+          "beleg": "lr-i-61 § 2",
+          "begriffe": [
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-61-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. I 61 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": null,
       "handschrift": {
         "seiten": [
@@ -99,22 +286,87 @@
       },
       "text_ocr": "De stamerc man, missespreket he, he mach sie wol irhalen; versüunet he oc ieneghen man, des uoresprake he is, he mot sie wol irhalen mit enen andren uorespraken.",
       "text_original": {
-        "text": "De stamerc man, missespreket he, he mach sie wol irhalen; versüunet he oc ieneghen man, des uoresprake he is, he mot sie wol irhalen mit enen andren uorespraken.",
-        "provenienz": "quelle"
+        "text": "De stamere man, missespreket he, he mach sic wol irhalen; versümet he oc ieneghen man, des uoresprake he is, he mot sic wol irhalen mit enen andren uorespraken.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "stamerc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "stamere",
+          "beleg_druck": "Druckbild Lübben S. 32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie wol irhalen;",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic wol irhalen;",
+          "beleg_druck": "Druckbild Lübben S. 32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "versüunet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "versümet",
+          "beleg_druck": "Druckbild Lübben S. 32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie wol irhalen mit",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic wol irhalen mit",
+          "beleg_druck": "Druckbild Lübben S. 32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Ein stammelnder Mann darf, wenn er sich verspricht, seine Rede wiederholen; versäumt er jemanden, dessen Vorsprecher er ist, so darf dieser es mit einem anderen Vorsprecher wiederholen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-61-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Ein stammelnder Mann darf, wenn er sich verspricht, seine Rede wiederholen; versäumt er jemanden, dessen Vorsprecher er ist, so darf dieser es mit einem anderen Vorsprecher wiederholen.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "als Stammler seine Rede wiederholen; die Partei darf mit anderem Vorsprecher wiederholen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De stamere man, missespreket he, he mach sic wol irhalen; versümet he oc ieneghen man, des uoresprake he is, he mot sic wol irhalen mit enen andren uorespraken.",
+          "beleg": "lr-i-61 § 3",
+          "begriffe": [
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-61-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Ldr. I 61 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": null,
       "handschrift": {
         "seiten": [
@@ -124,15 +376,96 @@
       },
       "text_ocr": "Iewelik man mot wol uoresprake sin in deme lande to sassen to lantrechte, den men an sinen rechte nicht bescheiden ne mach, ane papen. Borglien mot he auer selten, dar he nin erue ne heuet, uor des richteres wedde unde uor böte, ofte he se uorboret, unde er nicht.",
       "text_original": {
-        "text": "Iewelik man mot wol uoresprake sin in deme lande to sassen to lantrechte, den men an sinen rechte nicht bescheiden ne mach, ane papen. Borglien mot he auer selten, dar he nin erue ne heuet, uor des richteres wedde unde uor böte, ofte he se uorboret, unde er nicht.",
-        "provenienz": "quelle"
+        "text": "Iewelik man mot wol uoresprake sin in deme lande to sassen to lantrechte, den men an sinen rechte nicht beschelden ne mach, ane papen. Borghen mot he auer setten, dar he nin erue ne heuet, uor des richteres wedde unde uor bote, ofte he se uorboret, unde er nicht.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bescheiden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "beschelden",
+          "beleg_druck": "Druckbild Lübben S. 32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Borglien",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Borghen",
+          "beleg_druck": "Druckbild Lübben S. 32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "selten,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "setten,",
+          "beleg_druck": "Druckbild Lübben S. 32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote,",
+          "beleg_druck": "Druckbild Lübben S. 32"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Jeder Mann darf im Land Sachsen nach Landrecht Vorsprecher sein, sofern man ihn an seinem Recht nicht anfechten kann, ausgenommen Priester. Bürgen muss er aber stellen, wo er kein Erbe hat, für das Gewette des Richters und für die Buße, falls er sie verwirkt, sonst nicht.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-61-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Jeder Mann darf im Land Sachsen nach Landrecht Vorsprecher sein, sofern man ihn an seinem Recht nicht anfechten kann, ausgenommen Priester.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "im Land Sachsen nach Landrecht Vorsprecher sein",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er an seinem Recht unbescholten ist",
+          "ausnahme": "Priester",
+          "wortlaut": "Iewelik man mot wol uoresprake sin in deme lande to sassen to lantrechte, den men an sinen rechte nicht beschelden ne mach, ane papen.",
+          "beleg": "lr-i-61 § 4",
+          "begriffe": [
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-61-s4-r2",
+          "typ": "Rechtssatz",
+          "satz": "Bürgen muss er aber stellen, wo er kein Erbe hat, für das Gewette des Richters und für die Buße, falls er sie verwirkt, sonst nicht.",
+          "adressat": "rolle:vorsprecher",
+          "modalitaet": "muss",
+          "handlung": "Bürgen für Gewette und Buße stellen, wo er kein Erbe hat",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Borghen mot he auer setten, dar he nin erue ne heuet, uor des richteres wedde unde uor bote, ofte he se uorboret, unde er nicht.",
+          "beleg": "lr-i-61 § 4",
+          "begriffe": [
+            "begriff:buergschaft",
+            "begriff:gewette",
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-61-s5",
@@ -157,15 +490,44 @@
       },
       "text_ocr": "Swen de man to uorespraken nimpt, de mot sin wort spreken um alle de claghe, de men up ene claghen wil eder de he to claghende heued, de wile he eme mit rechte nicht benomen ne werd, eder er en des anderen nicht af nc gad.",
       "text_original": {
-        "text": "Swen de man to uorespraken nimpt, de mot sin wort spreken um alle de claghe, de men up ene claghen wil eder de he to claghende heued, de wile he eme mit rechte nicht benomen ne werd, eder er en des anderen nicht af nc gad.",
-        "provenienz": "quelle"
+        "text": "Swen de man to uorespraken nimpt, de mot sin wort spreken um alle de claghe, de men up ene claghen wil eder de he to claghende heued, de wile he eme mit rechte nicht benomen ne werd, eder er en des anderen nicht af ne gad.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ne",
+          "beleg_druck": "Druckbild Lübben S. 32"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wen jemand zum Vorsprecher nimmt, der muss für ihn in allen Klagen sprechen, die man gegen ihn erheben will oder die er selbst zu klagen hat, solange er ihm nicht mit Recht abgenommen wird oder einer vom anderen zurücktritt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-61-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wen jemand zum Vorsprecher nimmt, der muss für ihn in allen Klagen sprechen, die man gegen ihn erheben will oder die er selbst zu klagen hat, solange er ihm nicht mit Recht abgenommen wird oder einer vom anderen zurücktritt.",
+          "adressat": "rolle:vorsprecher",
+          "modalitaet": "muss",
+          "handlung": "in allen Klagen für seine Partei sprechen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "bis er ihm mit Recht abgenommen wird oder einer zurücktritt",
+          "ausnahme": null,
+          "wortlaut": "Swen de man to uorespraken nimpt, de mot sin wort spreken um alle de claghe, de men up ene claghen wil eder de he to claghende heued, de wile he eme mit rechte nicht benomen ne werd, eder er en des anderen nicht af ne gad.",
+          "beleg": "lr-i-61 § 5",
+          "begriffe": [
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

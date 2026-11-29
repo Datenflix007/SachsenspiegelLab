@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-11",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 11,
   "zitierform": "Ldr. II 11",
@@ -17,14 +17,31 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:eid",
+      "begriff:nachlassschulden",
+      "begriff:gewette",
+      "begriff:busse-wergeld",
+      "begriff:gebundene-tage"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:person",
+      "rolle:richter",
+      "rolle:klaeger"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-10",
+      "art": "inhaltlich",
+      "grund": "Gebundene Tage",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-11-s1",
@@ -50,22 +67,92 @@
       },
       "text_ocr": "Swe so ede louet uor schult unde lestet he der nicht to rechter tid, he is an der scult uorwunnen, dar de ed nore louet was, it ne beneme eme eghte not, de men bewisen moghe. Was de ed uor richte ghelouet, men mot den richtere wedden vnde den manne sine böte gheuen, den he den ed ghelouet hadde.",
       "text_original": {
-        "text": "Swe so ede louet uor schult unde lestet he der nicht to rechter tid, he is an der scult uorwunnen, dar de ed nore louet was, it ne beneme eme eghte not, de men bewisen moghe. Was de ed uor richte ghelouet, men mot den richtere wedden vnde den manne sine böte gheuen, den he den ed ghelouet hadde.",
-        "provenienz": "quelle"
+        "text": "Swe so ede louet uor schult unde lestet he der nicht to rechter tid, he is an der scult uorwunnen, dar de ed uore louet was, it ne beneme eme eghte not, de men bewisen moghe. Was de ed uor richte ghelouet, men mot den richtere wedden vnde den manne sine bote gheuen, den he den ed ghelouet hadde.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nore",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uore",
+          "beleg_druck": "Druckbild Lübben S. 41"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote",
+          "beleg_druck": "Druckbild Lübben S. 41"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer einen Eid für eine Schuld gelobt und ihn nicht zur rechten Zeit leistet, der ist in der Schuld überwunden, für die er den Eid gelobt hatte, es sei denn, echte Not hindert ihn, die man nachweisen kann. War der Eid vor Gericht gelobt, so muss er dem Richter Gewette und dem Mann, dem er den Eid gelobt hatte, Buße geben.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-11-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer einen Eid für eine Schuld gelobt und ihn nicht zur rechten Zeit leistet, der ist in der Schuld überwunden, für die er den Eid gelobt hatte, es sei denn, echte Not hindert ihn, die man nachweisen kann.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "in der Schuld überwunden, wenn er den gelobten Eid nicht rechtzeitig leistet",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "echte Not",
+          "wortlaut": "Swe so ede louet uor schult unde lestet he der nicht to rechter tid, he is an der scult uorwunnen, dar de ed uore louet was, it ne beneme eme eghte not, de men bewisen moghe.",
+          "beleg": "lr-ii-11 § 1",
+          "begriffe": [
+            "begriff:eid",
+            "begriff:nachlassschulden"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-11-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "War der Eid vor Gericht gelobt, so muss er dem Richter Gewette und dem Mann, dem er den Eid gelobt hatte, Buße geben.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "beim vor Gericht gelobten, versäumten Eid Gewette und Buße zahlen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Was de ed uor richte ghelouet, men mot den richtere wedden vnde den manne sine bote gheuen, den he den ed ghelouet hadde.",
+          "beleg": "lr-ii-11 § 1",
+          "begriffe": [
+            "begriff:eid",
+            "begriff:gewette",
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-11-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. II 11 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "41",
         "zeile": 6,
@@ -84,21 +171,46 @@
       "text_ocr": "Is de man rede to lestende sinen ed, den he louet heuet, to rechter tid, vnde ne wil es ghene nicht, eder nis he dar nicht, dar men ene don sal, des edes is he los vnde der schult, dar he den ed vore louede, ofte hes tuch heuet.",
       "text_original": {
         "text": "Is de man rede to lestende sinen ed, den he louet heuet, to rechter tid, vnde ne wil es ghene nicht, eder nis he dar nicht, dar men ene don sal, des edes is he los vnde der schult, dar he den ed vore louede, ofte hes tuch heuet.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Ist der Mann bereit, seinen gelobten Eid zur rechten Zeit zu leisten, und will der andere ihn nicht abnehmen oder ist er nicht dort, wo der Eid zu leisten ist, so ist er des Eides und der Schuld ledig, für die er den Eid gelobt hatte, wenn er dafür Zeugen hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-11-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Ist der Mann bereit, seinen gelobten Eid zur rechten Zeit zu leisten, und will der andere ihn nicht abnehmen oder ist er nicht dort, wo der Eid zu leisten ist, so ist er des Eides und der Schuld ledig, für die er den Eid gelobt hatte, wenn er dafür Zeugen hat.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "des Eides und der Schuld ledig, wenn der Gegner den angebotenen Eid nicht abnimmt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er dafür Zeugen hat",
+          "ausnahme": null,
+          "wortlaut": "Is de man rede to lestende sinen ed, den he louet heuet, to rechter tid, vnde ne wil es ghene nicht, eder nis he dar nicht, dar men ene don sal, des edes is he los vnde der schult, dar he den ed vore louede, ofte hes tuch heuet.",
+          "beleg": "lr-ii-11 § 2",
+          "begriffe": [
+            "begriff:eid",
+            "begriff:nachlassschulden"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-11-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. II 11 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "41",
         "zeile": 10,
@@ -117,21 +229,63 @@
       "text_ocr": "Swen men auer suluer eder penninghe gelden sal, ne wardet hes ton rechten daghe nicht, eder ne annamet hes nicht, he ne uerluset dar mede sin gelt nicht, den dach heuet he auer dar mede uerlorn. Hadde he oc ghenen ghelouet dar uore in to ridende, he is des inridendes ledich vnde nicht des geldes noch der schult, dar he uore inriden solde.",
       "text_original": {
         "text": "Swen men auer suluer eder penninghe gelden sal, ne wardet hes ton rechten daghe nicht, eder ne annamet hes nicht, he ne uerluset dar mede sin gelt nicht, den dach heuet he auer dar mede uerlorn. Hadde he oc ghenen ghelouet dar uore in to ridende, he is des inridendes ledich vnde nicht des geldes noch der schult, dar he uore inriden solde.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Wenn man aber Silber oder Pfennige zahlen soll und der Gläubiger am rechten Tag nicht wartet oder sie nicht annimmt, so verliert er damit nicht sein Geld, wohl aber den Termin. Hatte der Schuldner auch gelobt, dafür einzureiten (Einlager zu halten), so ist er des Einreitens ledig, nicht aber des Geldes oder der Schuld, für die er einreiten sollte.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-11-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wenn man aber Silber oder Pfennige zahlen soll und der Gläubiger am rechten Tag nicht wartet oder sie nicht annimmt, so verliert er damit nicht sein Geld, wohl aber den Termin.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "als Gläubiger, der die Zahlung nicht annimmt, den Termin verlieren, nicht das Geld",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swen men auer suluer eder penninghe gelden sal, ne wardet hes ton rechten daghe nicht, eder ne annamet hes nicht, he ne uerluset dar mede sin gelt nicht, den dach heuet he auer dar mede uerlorn.",
+          "beleg": "lr-ii-11 § 3",
+          "begriffe": [
+            "begriff:nachlassschulden"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-11-s3-r2",
+          "typ": "Rechtssatz",
+          "satz": "Hatte der Schuldner auch gelobt, dafür einzureiten (Einlager zu halten), so ist er des Einreitens ledig, nicht aber des Geldes oder der Schuld, für die er einreiten sollte.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "als Schuldner des Einreitens ledig, nicht der Schuld",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Hadde he oc ghenen ghelouet dar uore in to ridende, he is des inridendes ledich vnde nicht des geldes noch der schult, dar he uore inriden solde.",
+          "beleg": "lr-ii-11 § 3",
+          "begriffe": [
+            "begriff:nachlassschulden"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-11-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Ldr. II 11 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "41",
         "zeile": 16,
@@ -150,14 +304,34 @@
       "text_ocr": "An ghebundenen daghen ne mot men nicht dinghen.",
       "text_original": {
         "text": "An ghebundenen daghen ne mot men nicht dinghen.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "An gebundenen Tagen darf man kein Gericht halten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-11-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "An gebundenen Tagen darf man kein Gericht halten.",
+          "adressat": "rolle:richter",
+          "modalitaet": "darf_nicht",
+          "handlung": "an gebundenen Tagen Gericht halten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "An ghebundenen daghen ne mot men nicht dinghen.",
+          "beleg": "lr-ii-11 § 4",
+          "begriffe": [
+            "begriff:gebundene-tage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

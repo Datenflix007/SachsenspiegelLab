@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-16",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 16,
   "zitierform": "Lnr. 16",
@@ -17,21 +17,37 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:belehnung",
+      "begriff:lehnsgewere"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsmann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-22",
+      "art": "inhaltlich",
+      "grund": "Mutung",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-16-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 16 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "108",
         "zeile": 22,
@@ -49,15 +65,53 @@
       },
       "text_ocr": "Niman ne darf anderwarf entfan en göd, dat eme sin herre ghelent heuet, of het uplet eder uoreoft unde it auer weder untfeyt, he ne darue der were ses weken unde en iar.",
       "text_original": {
-        "text": "Niman ne darf anderwarf entfan en göd, dat eme sin herre ghelent heuet, of het uplet eder uoreoft unde it auer weder untfeyt, he ne darue der were ses weken unde en iar.",
-        "provenienz": "quelle"
+        "text": "Niman ne darf anderwarf entfan en göd, dat eme sin herre ghelent heuet, of het uplet eder uorcoft unde it auer weder untfeyt, he ne darue der were ses weken unde en iar.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uoreoft",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uorcoft",
+          "beleg_druck": "Druckbild Lübben S. 108"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Niemand braucht ein Gut, das ihm sein Herr verliehen hat, ein zweites Mal zu empfangen, wenn er es auflässt oder verkauft und es dann wieder empfängt, es sei denn, er war ein Jahr und sechs Wochen ohne die Gewere.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-16-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Niemand braucht ein Gut, das ihm sein Herr verliehen hat, ein zweites Mal zu empfangen, wenn er es auflässt oder verkauft und es dann wieder empfängt, es sei denn, er war ein Jahr und sechs Wochen ohne die Gewere.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "auf erneuten Empfang eines zurückerworbenen Lehens verzichten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn er Jahr und sechs Wochen ohne Gewere war",
+          "wortlaut": "Niman ne darf anderwarf entfan en göd, dat eme sin herre ghelent heuet, of het uplet eder uorcoft unde it auer weder untfeyt, he ne darue der were ses weken unde en iar.",
+          "beleg": "lehnrecht-16 § 1",
+          "begriffe": [
+            "begriff:belehnung",
+            "begriff:lehnsgewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

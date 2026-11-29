@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-11",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 11,
   "zitierform": "Lnr. 11",
@@ -17,21 +17,42 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:lehnsfolge",
+      "begriff:lehnserbrecht",
+      "begriff:zuweisung",
+      "begriff:lehnsgewere",
+      "begriff:schadensersatz"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsmann",
+      "rolle:lehnsherr",
+      "rolle:sohn"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-10",
+      "art": "inhaltlich",
+      "grund": "Zuweisung",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-11-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 11 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXIII"
+      },
       "luebben": {
         "seite": "105",
         "zeile": 24,
@@ -50,22 +71,94 @@
       },
       "text_ocr": "Swelik god de man an sinen weren nicht ne heuet unde eme nicht ne bewiset is, deme ne mach he nicht uolghen an enen andren herren noch eruen an sinen sone. Swelik göd men auer nimpt deme manne mit ghewalt, unde het iruolghet mit rechter claghe, dat göd erft he uppe sinen sone unde uolghet eme suluen an enen andren herren, al darue he der ghewere, of he de rechten claghe tughet.",
       "text_original": {
-        "text": "Swelik god de man an sinen weren nicht ne heuet unde eme nicht ne bewiset is, deme ne mach he nicht uolghen an enen andren herren noch eruen an sinen sone. Swelik göd men auer nimpt deme manne mit ghewalt, unde het iruolghet mit rechter claghe, dat göd erft he uppe sinen sone unde uolghet eme suluen an enen andren herren, al darue he der ghewere, of he de rechten claghe tughet.",
-        "provenienz": "quelle"
+        "text": "Swelik göd de man an sinen weren nicht ne heuet unde eme nicht ne bewiset is, deme ne mach he nicht uolghen an enen andren herren noch eruen an sinen sone. Swelik göd men auer nimpt deme manne mit ghewalt, unde het iruolghet mit rechter claghe, dat göd erft he uppe sinen sone unde uolghet eme suluen an enen andren herren, al darue he der ghewere, of he de rechten claghe tughet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "god",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göd",
+          "beleg_druck": "Druckbild Lübben S. 105"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bewiset is",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 105",
+          "hinweis": "„is“ kursiv, fehlt Hs. (Fn. 4)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Welches Gut der Mann nicht in seiner Gewere hat und ihm nicht zugewiesen ist, dem kann er nicht an einen anderen Herrn folgen, noch es auf seinen Sohn vererben. Welches Gut man aber dem Mann mit Gewalt nimmt und er mit rechter Klage verfolgt, das vererbt er auf seinen Sohn und folgt ihm selbst an einen anderen Herrn, auch wenn er der Gewere entbehrt, sofern er die rechte Klage bezeugt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-11-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Welches Gut der Mann nicht in seiner Gewere hat und ihm nicht zugewiesen ist, dem kann er nicht an einen anderen Herrn folgen, noch es auf seinen Sohn vererben.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf_nicht",
+          "handlung": "nicht zugewiesenem Gut ohne Gewere folgen oder es vererben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swelik göd de man an sinen weren nicht ne heuet unde eme nicht ne bewiset is, deme ne mach he nicht uolghen an enen andren herren noch eruen an sinen sone.",
+          "beleg": "lehnrecht-11 § 1",
+          "begriffe": [
+            "begriff:lehnsfolge",
+            "begriff:lehnserbrecht",
+            "begriff:zuweisung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-11-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Welches Gut man aber dem Mann mit Gewalt nimmt und er mit rechter Klage verfolgt, das vererbt er auf seinen Sohn und folgt ihm selbst an einen anderen Herrn, auch wenn er der Gewere entbehrt, sofern er die rechte Klage bezeugt.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "gewaltsam genommenes, eingeklagtes Gut vererben und ihm folgen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swelik göd men auer nimpt deme manne mit ghewalt, unde het iruolghet mit rechter claghe, dat göd erft he uppe sinen sone unde uolghet eme suluen an enen andren herren, al darue he der ghewere, of he de rechten claghe tughet.",
+          "beleg": "lehnrecht-11 § 1",
+          "begriffe": [
+            "begriff:lehnsfolge",
+            "begriff:lehnserbrecht",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-11-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 11 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "105",
         "zeile": 31,
@@ -84,21 +177,47 @@
       "text_ocr": "Of de herre sinen manne lent en gantz dorp eder wingarden eder tegheden eder gherichte eder soghedanes dinghes icht, eder al dat he ledich heuet in ener stad, den lene uolghet de man unde erft it, al darue he der wisinghe.",
       "text_original": {
         "text": "Of de herre sinen manne lent en gantz dorp eder wingarden eder tegheden eder gherichte eder soghedanes dinghes icht, eder al dat he ledich heuet in ener stad, den lene uolghet de man unde erft it, al darue he der wisinghe.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Verleiht der Herr seinem Mann ein ganzes Dorf oder Weingärten oder Zehnten oder ein Gericht oder dergleichen, oder alles, was er an einem Ort frei hat, so folgt der Mann diesem Lehen und vererbt es, auch wenn er der Zuweisung entbehrt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-11-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Verleiht der Herr seinem Mann ein ganzes Dorf oder Weingärten oder Zehnten oder ein Gericht oder dergleichen, oder alles, was er an einem Ort frei hat, so folgt der Mann diesem Lehen und vererbt es, auch wenn er der Zuweisung entbehrt.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "ganzem Dorf, Weingarten, Zehnt oder Gericht ohne Zuweisung folgen und es vererben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Of de herre sinen manne lent en gantz dorp eder wingarden eder tegheden eder gherichte eder soghedanes dinghes icht, eder al dat he ledich heuet in ener stad, den lene uolghet de man unde erft it, al darue he der wisinghe.",
+          "beleg": "lehnrecht-11 § 2",
+          "begriffe": [
+            "begriff:lehnsfolge",
+            "begriff:lehnserbrecht",
+            "begriff:zuweisung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-11-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Lnr. 11 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "106",
         "zeile": 1,
@@ -116,24 +235,154 @@
       },
       "text_ocr": "In moleii linde in munte unde in tolne und»' in wingarden unde in teglieden eder in duschedanen dinghen, of en man belent wirt; den lene uolghet he nnde erft it, al bebbe de heri'C des leiieS Sind in siner (///eirall l<> hestadende.",
       "text_original": {
-        "text": "In moleii linde in munte unde in tolne und»' in wingarden unde in teglieden eder in duschedanen dinghen, of en man belent wirt; den lene uolghet he nnde erft it, al bebbe de heri'C des leiieS Sind in siner (///eirall l<> hestadende.",
-        "provenienz": "quelle"
+        "text": "In molen unde in munte unde in tolne unde in wingarden unde in tegheden eder in duschedanen dinghen, of en man belent wirt, den lene uolghet he unde erft it, al hebbe de herre des lenes stad in siner ghewalt to bestadende.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "al bebbe de heri'C des leiieS Sind in siner (///eirall l<> hestadende.",
-          "lesung": "al hebbe de herre des lenes stad in siner ghewalt to bestadende.",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "moleii",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "molen",
+          "beleg_druck": "Druckbild Lübben S. 106"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "linde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 106"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "und»'",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 106"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "teglieden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tegheden",
+          "beleg_druck": "Druckbild Lübben S. 106"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wirt;",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wirt,",
+          "beleg_druck": "Druckbild Lübben S. 106"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nnde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 106"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bebbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hebbe",
+          "beleg_druck": "Druckbild Lübben S. 106"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "heri'C",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre",
+          "beleg_druck": "Druckbild Lübben S. 106"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "leiieS",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lenes",
+          "beleg_druck": "Druckbild Lübben S. 106"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Sind",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "stad",
+          "beleg_druck": "Druckbild Lübben S. 106"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "(///eirall",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghewalt",
+          "beleg_druck": "Druckbild Lübben S. 106"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "l<>",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "to",
+          "beleg_druck": "Druckbild Lübben S. 106"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hestadende.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bestadende.",
+          "beleg_druck": "Druckbild Lübben S. 106"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "In",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 106",
+          "hinweis": "„In molen“: Fn. 1: Taf. an; „in siner ghewalt … lenes stad“ kursiv, fehlt Hs. (Fn. 2): Die Auslassung ist wohl veranlasst durch die wiederkehrenden Worte „des lenes stad“."
         }
       ],
       "uebersetzung_frei": {
         "text": "Mit Mühlen, Münze, Zoll, Weingärten, Zehnten oder dergleichen, wenn ein Mann damit belehnt wird, folgt er diesem Lehen und vererbt es, auch wenn der Herr die Stätte des Lehens in seiner Gewalt hat, um sie zu vergeben.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-11-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Mit Mühlen, Münze, Zoll, Weingärten, Zehnten oder dergleichen, wenn ein Mann damit belehnt wird, folgt er diesem Lehen und vererbt es, auch wenn der Herr die Stätte des Lehens in seiner Gewalt hat, um sie zu vergeben.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "Mühle, Münze, Zoll, Weingarten und Zehnt folgen und sie vererben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "In molen unde in munte unde in tolne unde in wingarden unde in tegheden eder in duschedanen dinghen, of en man belent wirt, den lene uolghet he unde erft it, al hebbe de herre des lenes stad in siner ghewalt to bestadende.",
+          "beleg": "lehnrecht-11 § 3",
+          "begriffe": [
+            "begriff:lehnsfolge",
+            "begriff:lehnserbrecht",
+            "begriff:muehle",
+            "begriff:muenze",
+            "begriff:zoll",
+            "begriff:zehnt"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-11-s4",
@@ -158,31 +407,112 @@
       },
       "text_ocr": "Sicor aller den mannen an creme Jene ghebrict, de wile de herve heuet an siner ghewalt des lenes stad, undc de bestadet, de wile sal de herre den mannen irvnllen iren seaden.",
       "text_original": {
-        "text": "Sicor aller den mannen an creme Jene ghebrict, de wile de herve heuet an siner ghewalt des lenes stad, undc de bestadet, de wile sal de herre den mannen irvnllen iren seaden.",
-        "provenienz": "quelle"
+        "text": "Swar auer den mannen an ereme lene ghebrict, de wile de herre heuet an siner ghewalt des lenes stad, unde de bestadet, de wile sal de herre den mannen irvullen iren scaden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "Sicor aller den mannen an creme Jene",
-          "lesung": "Swar aller den mannen an ereme lene",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "Sicor",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Swar",
+          "beleg_druck": "Druckbild Lübben S. 106"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "aller",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "auer",
+          "beleg_druck": "Druckbild Lübben S. 106"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "creme",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ereme",
+          "beleg_druck": "Druckbild Lübben S. 106"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Jene",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lene",
+          "beleg_druck": "Druckbild Lübben S. 106"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "herve",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre",
+          "beleg_druck": "Druckbild Lübben S. 106"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "undc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 106"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "irvnllen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "irvullen",
+          "beleg_druck": "Druckbild Lübben S. 106"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "seaden.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "scaden.",
+          "beleg_druck": "Druckbild Lübben S. 106"
         }
       ],
       "uebersetzung_frei": {
-        "text": "Was aber allen Mannen an ihrem Lehen fehlt, solange der Herr die Stätte des Lehens in seiner Gewalt hat und vergibt, so lange soll der Herr den Mannen ihren Schaden ersetzen.",
+        "text": "Wo aber den Mannen an ihrem Lehen etwas fehlt, solange der Herr die Stätte des Lehens in seiner Gewalt hat und vergibt, so lange soll der Herr den Mannen ihren Schaden ersetzen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-11-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wo aber den Mannen an ihrem Lehen etwas fehlt, solange der Herr die Stätte des Lehens in seiner Gewalt hat und vergibt, so lange soll der Herr den Mannen ihren Schaden ersetzen.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "den Mannen fehlendes Lehen ersetzen, solange er die Stätte vergibt",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swar auer den mannen an ereme lene ghebrict, de wile de herre heuet an siner ghewalt des lenes stad, unde de bestadet, de wile sal de herre den mannen irvullen iren scaden.",
+          "beleg": "lehnrecht-11 § 4",
+          "begriffe": [
+            "begriff:schadensersatz",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-11-s5",
       "typ": "Paragraph",
       "nr": 5,
       "zitierform": "Lnr. 11 § 5",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "106",
         "zeile": 7,
@@ -200,15 +530,78 @@
       },
       "text_ocr": "Lent auer de herre dar ut mer den he dar inne hebbe, de de ersten leninghe dar inne hebbet, de solen ir göd an der snluen stad hebben, unde de na bej lent werdet unde des dar inne nicht ne hebbet, de solen den herren irstadingbe manen.",
       "text_original": {
-        "text": "Lent auer de herre dar ut mer den he dar inne hebbe, de de ersten leninghe dar inne hebbet, de solen ir göd an der snluen stad hebben, unde de na bej lent werdet unde des dar inne nicht ne hebbet, de solen den herren irstadingbe manen.",
-        "provenienz": "quelle"
+        "text": "Lent auer de herre dar ut mer den he dar inne hebbe, de de ersten leninghe dar inne hebbet, de solen ir göd an der suluen stad hebben, unde de na belent werdet unde des dar inne nicht ne hebbet, de solen den herren irstadinghe manen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "snluen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "suluen",
+          "beleg_druck": "Druckbild Lübben S. 106"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bej lent",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "belent",
+          "beleg_druck": "Druckbild Lübben S. 106"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "irstadingbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "irstadinghe",
+          "beleg_druck": "Druckbild Lübben S. 106"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dar ut",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 106",
+          "hinweis": "Fn. 3: Hs. dat"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Verleiht der Herr aber mehr daraus, als er darin hat, so sollen die, die die ersten Belehnungen darin haben, ihr Gut an derselben Stätte haben, und die danach belehnt werden und darin nichts haben, sollen den Herrn um Ersatz mahnen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-11-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Verleiht der Herr aber mehr daraus, als er darin hat, so sollen die, die die ersten Belehnungen darin haben, ihr Gut an derselben Stätte haben, und die danach belehnt werden und darin nichts haben, sollen den Herrn um Ersatz mahnen.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "den später Belehnten Ersatz leisten, wenn er mehr verleiht, als er hat",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Lent auer de herre dar ut mer den he dar inne hebbe, de de ersten leninghe dar inne hebbet, de solen ir göd an der suluen stad hebben, unde de na belent werdet unde des dar inne nicht ne hebbet, de solen den herren irstadinghe manen.",
+          "beleg": "lehnrecht-11 § 5",
+          "begriffe": [
+            "begriff:belehnung",
+            "begriff:schadensersatz"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

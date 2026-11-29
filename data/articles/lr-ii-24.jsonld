@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-24",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 24,
   "zitierform": "Ldr. II 24",
@@ -17,21 +17,47 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:gewere",
+      "begriff:verfuegung",
+      "begriff:klage",
+      "begriff:ladung",
+      "begriff:lehnrecht"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:person",
+      "rolle:richter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-70",
+      "art": "inhaltlich",
+      "grund": "Einweisung",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-ii-25",
+      "art": "inhaltlich",
+      "grund": "Räuberische Gewere",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-24-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 24 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "47",
         "zeile": 35,
@@ -49,22 +75,97 @@
       },
       "text_ocr": "Men ne sal ninen man ut sinen weren wiseu II (f* uan richtes haluen, allen ne si he dar mit unrechte ine eomen, men ne breke se eme mit rechter claghe, dar he suluen ieghenwardich si, eder men ne lade ene vore uan richtes halucn to sinen rechten deghedinghen unde he dan nicht uore ne coine, so ucrdelt men eme de were mit rechte.",
       "text_original": {
-        "text": "Men ne sal ninen man ut sinen weren wiseu II (f* uan richtes haluen, allen ne si he dar mit unrechte ine eomen, men ne breke se eme mit rechter claghe, dar he suluen ieghenwardich si, eder men ne lade ene vore uan richtes halucn to sinen rechten deghedinghen unde he dan nicht uore ne coine, so ucrdelt men eme de were mit rechte.",
-        "provenienz": "quelle"
+        "text": "Men ne sal ninen man ut sinen weren wisen uan richtes haluen, allen ne si he dar mit unrechte ine comen, men ne breke se eme mit rechter claghe, dar he suluen ieghenwardich si, eder men ne lade ene vore uan richtes haluen to sinen rechten deghedinghen unde he dan nicht uore ne come, so uerdelt men eme de were mit rechte.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wiseu II (f*",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wisen",
+          "beleg_druck": "Druckbild Lübben S. 47–48"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eomen,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "comen,",
+          "beleg_druck": "Druckbild Lübben S. 47–48"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "halucn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "haluen",
+          "beleg_druck": "Druckbild Lübben S. 47–48"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "coine,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "come,",
+          "beleg_druck": "Druckbild Lübben S. 47–48"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ucrdelt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uerdelt",
+          "beleg_druck": "Druckbild Lübben S. 47–48"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "allen ne si he",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 47–48",
+          "hinweis": "Fn. 7: Hs. se"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Man soll niemanden von Gerichts wegen aus seiner Gewere weisen, auch wenn er zu Unrecht hineingekommen ist, es sei denn, man bricht sie ihm mit rechter Klage, bei der er selbst anwesend ist, oder man lädt ihn von Gerichts wegen zu seinen rechten Terminen, und er erscheint nicht; dann spricht man ihm die Gewere mit Recht ab.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-24-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Man soll niemanden von Gerichts wegen aus seiner Gewere weisen, auch wenn er zu Unrecht hineingekommen ist, es sei denn, man bricht sie ihm mit rechter Klage, bei der er selbst anwesend ist, oder man lädt ihn von Gerichts wegen zu seinen rechten Terminen, und er erscheint nicht; dann spricht man ihm die Gewere mit Recht ab.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "von Gerichts wegen aus der Gewere gewiesen werden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn sie ihm mit rechter Klage oder nach Ladung und Ausbleiben abgesprochen wird",
+          "wortlaut": "Men ne sal ninen man ut sinen weren wisen uan richtes haluen, allen ne si he dar mit unrechte ine comen, men ne breke se eme mit rechter claghe, dar he suluen ieghenwardich si, eder men ne lade ene vore uan richtes haluen to sinen rechten deghedinghen unde he dan nicht uore ne come, so uerdelt men eme de were mit rechte.",
+          "beleg": "lr-ii-24 § 1",
+          "begriffe": [
+            "begriff:gewere",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-24-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. II 24 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "I",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: II"
+      },
       "luebben": {
         "seite": "48",
         "zeile": 5,
@@ -82,15 +183,99 @@
       },
       "text_ocr": "lewelich man mach sines rechten godes wol anicli werden mit rechte, ofte het ouereoft eder uorsat eder uplet eder sie uoriaret keghen sinen herren eder it eme uerdelt wirt to lantrechte eder to lenrechte, eder to weliker wis he des af gad vnbedwunghen, so is he der were gheloset mit rechte, Dor dat ne mot men nemene sine were mit rechte af tughen ghenen, de de were heuet, se ne werde eme mit rechte af ghewunnen, dar he to antworde si, eder he ne werde dor dat beclaghet unde gheladet to sinen rechten deghedinghen.",
       "text_original": {
-        "text": "lewelich man mach sines rechten godes wol anicli werden mit rechte, ofte het ouereoft eder uorsat eder uplet eder sie uoriaret keghen sinen herren eder it eme uerdelt wirt to lantrechte eder to lenrechte, eder to weliker wis he des af gad vnbedwunghen, so is he der were gheloset mit rechte, Dor dat ne mot men nemene sine were mit rechte af tughen ghenen, de de were heuet, se ne werde eme mit rechte af ghewunnen, dar he to antworde si, eder he ne werde dor dat beclaghet unde gheladet to sinen rechten deghedinghen.",
-        "provenienz": "quelle"
+        "text": "Iewelich man mach sines rechten godes wol anich werden mit rechte, ofte het ouereoft eder uorsat eder uplet eder sic uoriaret keghen sinen herren eder it eme uerdelt wirt to lantrechte eder to lenrechte, eder to weliker wis he des af gad vnbedwunghen, so is he der were gheloset mit rechte. Dor dat ne mot men nemene sine were mit rechte af tughen ghenen, de de were heuet, se ne werde eme mit rechte af ghewunnen, dar he to antworde si, eder he ne werde dor dat beclaghet unde gheladet to sinen rechten deghedinghen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lewelich",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Iewelich",
+          "beleg_druck": "Druckbild Lübben S. 48"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "anicli",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "anich",
+          "beleg_druck": "Druckbild Lübben S. 48"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 48"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "rechte, Dor",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "rechte. Dor",
+          "beleg_druck": "Druckbild Lübben S. 48"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Dor dat ne mot",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 48",
+          "hinweis": "Fn. 1: Hs. Vor; die Tafel hat richtig „Dor“."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Jeder Mann kann seines rechten Gutes mit Recht verlustig werden, wenn er es verkauft, verpfändet, auflässt, es gegenüber seinem Herrn verjähren lässt oder es ihm nach Landrecht oder Lehnrecht abgesprochen wird oder er auf welche Weise auch immer ungezwungen davon ablässt; dann ist er der Gewere mit Recht verlustig. Darum darf man niemandem seine Gewere mit Recht abstreiten, der die Gewere hat, es sei denn, sie wird ihm mit Recht abgewonnen, während er zur Antwort anwesend ist, oder er wird deswegen verklagt und zu seinen rechten Terminen geladen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-24-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Jeder Mann kann seines rechten Gutes mit Recht verlustig werden, wenn er es verkauft, verpfändet, auflässt, es gegenüber seinem Herrn verjähren lässt oder es ihm nach Landrecht oder Lehnrecht abgesprochen wird oder er auf welche Weise auch immer ungezwungen davon ablässt; dann ist er der Gewere mit Recht verlustig.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "sein Gut durch Verkauf, Verpfändung, Auflassung, Verjährung oder Urteil verlieren",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Iewelich man mach sines rechten godes wol anich werden mit rechte, ofte het ouereoft eder uorsat eder uplet eder sic uoriaret keghen sinen herren eder it eme uerdelt wirt to lantrechte eder to lenrechte, eder to weliker wis he des af gad vnbedwunghen, so is he der were gheloset mit rechte.",
+          "beleg": "lr-ii-24 § 2",
+          "begriffe": [
+            "begriff:gewere",
+            "begriff:verfuegung",
+            "begriff:verschweigung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-24-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Darum darf man niemandem seine Gewere mit Recht abstreiten, der die Gewere hat, es sei denn, sie wird ihm mit Recht abgewonnen, während er zur Antwort anwesend ist, oder er wird deswegen verklagt und zu seinen rechten Terminen geladen.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "dem Besitzer die Gewere ohne Klage und Ladung abzeugen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Dor dat ne mot men nemene sine were mit rechte af tughen ghenen, de de were heuet, se ne werde eme mit rechte af ghewunnen, dar he to antworde si, eder he ne werde dor dat beclaghet unde gheladet to sinen rechten deghedinghen.",
+          "beleg": "lr-ii-24 § 2",
+          "begriffe": [
+            "begriff:gewere",
+            "begriff:klage",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-31",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 31,
   "zitierform": "Ldr. II 31",
@@ -17,21 +17,41 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:erbe",
+      "begriff:strafe",
+      "begriff:diebstahl",
+      "begriff:raub"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:erbe",
+      "rolle:richter",
+      "rolle:taeter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-13",
+      "art": "inhaltlich",
+      "grund": "Strafen",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-31-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 31 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "50",
         "zeile": 20,
@@ -50,14 +70,45 @@
       "text_ocr": "Swe uan richtes haluen dat lif uerleset, sin neste ghedelinc nimpt sin erue.",
       "text_original": {
         "text": "Swe uan richtes haluen dat lif uerleset, sin neste ghedelinc nimpt sin erue.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sin neste",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 50",
+          "hinweis": "„n“ kursiv; Fn. 3: Hs. si"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer von Gerichts wegen sein Leben verliert, dessen Erbe nimmt sein nächster Verwandter.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-31-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer von Gerichts wegen sein Leben verliert, dessen Erbe nimmt sein nächster Verwandter.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "darf",
+          "handlung": "das Erbe eines Hingerichteten nehmen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe uan richtes haluen dat lif uerleset, sin neste ghedelinc nimpt sin erue.",
+          "beleg": "lr-ii-31 § 1",
+          "begriffe": [
+            "begriff:erbe",
+            "begriff:strafe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-31-s2",
@@ -82,22 +133,107 @@
       },
       "text_ocr": "Swe oc suluen sie uan den Hue dot, sine eruen nemet sin göd. Duue eder rof, de men under eme uindet, sal de richtere behalden iar unde dach, ne tud sie niman dar to under des na rechte, de richtere keret an sine nut.",
       "text_original": {
-        "text": "Swe oc suluen sie uan den Hue dot, sine eruen nemet sin göd. Duue eder rof, de men under eme uindet, sal de richtere behalden iar unde dach, ne tud sie niman dar to under des na rechte, de richtere keret an sine nut.",
-        "provenienz": "quelle"
+        "text": "Swe oc suluen sic uan den liue dot, sine eruen nemet sin göd. Düue eder rof, de men under eme uindet, sal de richtere behalden iar unde dach, ne tud sic niman dar to under des na rechte, de richtere keret an sine nut.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie uan",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic uan",
+          "beleg_druck": "Druckbild Lübben S. 50"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Hue",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "liue",
+          "beleg_druck": "Druckbild Lübben S. 50"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Duue",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Düue",
+          "beleg_druck": "Druckbild Lübben S. 50"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie niman",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic niman",
+          "beleg_druck": "Druckbild Lübben S. 50"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer sich selbst das Leben nimmt, dessen Gut nehmen seine Erben. Diebes- oder Raubgut, das man bei ihm findet, soll der Richter Jahr und Tag aufbewahren; beansprucht es in dieser Zeit niemand nach Recht, so wendet der Richter es zu seinem Nutzen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-31-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer sich selbst das Leben nimmt, dessen Gut nehmen seine Erben.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "darf",
+          "handlung": "das Gut eines Selbstmörders nehmen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe oc suluen sic uan den liue dot, sine eruen nemet sin göd.",
+          "beleg": "lr-ii-31 § 2",
+          "begriffe": [
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-31-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Diebes- oder Raubgut, das man bei ihm findet, soll der Richter Jahr und Tag aufbewahren; beansprucht es in dieser Zeit niemand nach Recht, so wendet der Richter es zu seinem Nutzen.",
+          "adressat": "rolle:richter",
+          "modalitaet": "muss",
+          "handlung": "beim Toten gefundenes Diebes- oder Raubgut Jahr und Tag verwahren",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Düue eder rof, de men under eme uindet, sal de richtere behalden iar unde dach, ne tud sic niman dar to under des na rechte, de richtere keret an sine nut.",
+          "beleg": "lr-ii-31 § 2",
+          "begriffe": [
+            "begriff:diebstahl",
+            "begriff:raub",
+            "begriff:fund"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-31-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. II 31 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "50",
         "zeile": 25,
@@ -115,15 +251,70 @@
       },
       "text_ocr": "Niman ne mach uorwerken enes anderen göd I ofte het under eme heuet, dennoch he sin lif '*) uorweret.",
       "text_original": {
-        "text": "Niman ne mach uorwerken enes anderen göd I ofte het under eme heuet, dennoch he sin lif '*) uorweret.",
-        "provenienz": "quelle"
+        "text": "Niman ne mach uorwerken enes anderen göd ofte het under eme heuet, dennoch he sin lif uorweret.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "I ofte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ofte",
+          "beleg_druck": "Druckbild Lübben S. 50"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "'*) uorweret.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uorweret.",
+          "beleg_druck": "Druckbild Lübben S. 50"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dennoch he sin lif",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 50",
+          "hinweis": "Fn. 4: Hs. de noch; „lif“ fehlt Hs. (Fn. 5); Fn. 6: Art. 32 u. 33 stehen nach Art. 39."
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Niemand kann fremdes Gut verwirken, das er in Händen hat, auch wenn er sein Leben verwirkt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-31-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Niemand kann fremdes Gut verwirken, das er in Händen hat, auch wenn er sein Leben verwirkt.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "fremdes Gut verwirken, das er in Händen hat",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Niman ne mach uorwerken enes anderen göd ofte het under eme heuet, dennoch he sin lif uorweret.",
+          "beleg": "lr-ii-31 § 3",
+          "begriffe": [
+            "begriff:strafe",
+            "begriff:gewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-i-65",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 65,
   "zitierform": "Ldr. I 65",
@@ -17,14 +17,37 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:zweikampf",
+      "begriff:buergschaft",
+      "begriff:busse-wergeld",
+      "begriff:rechtlosigkeit",
+      "begriff:nachlassschulden"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:beklagter",
+      "rolle:buerge",
+      "rolle:rechtloser"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-63",
+      "art": "inhaltlich",
+      "grund": "Kampf",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-38",
+      "art": "inhaltlich",
+      "grund": "Rechtlose",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-i-65-s1",
@@ -50,22 +73,74 @@
       },
       "text_ocr": "Also hir uore gheredet is, also verwint men dene ok, de to campe gheuanghen unde ghegrot is, unde louet tincle borglien sat uore to comende, unde ne cumpt nicht uore to rechten deghedinghen.",
       "text_original": {
-        "text": "Also hir uore gheredet is, also verwint men dene ok, de to campe gheuanghen unde ghegrot is, unde louet tincle borglien sat uore to comende, unde ne cumpt nicht uore to rechten deghedinghen.",
-        "provenienz": "quelle"
+        "text": "Also hir uore gheredet is, also verwint men dene ok, de to campe gheuanghen unde ghegrot is, unde louet unde borghen sat uore to comende, unde ne cumpt nicht uore to rechten deghedinghen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tincle",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 35–36"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "borglien",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "borghen",
+          "beleg_druck": "Druckbild Lübben S. 35–36"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "verwint men dene",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 35–36",
+          "hinweis": "„men dene“ kursiv, fehlt Hs. (Fn. 8)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wie hier zuvor gesagt ist, so überführt man auch den, der zum Kampf ergriffen und herausgefordert worden ist, gelobt und Bürgen stellt, zu erscheinen, und zu den rechten Terminen nicht erscheint.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-65-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wie hier zuvor gesagt ist, so überführt man auch den, der zum Kampf ergriffen und herausgefordert worden ist, gelobt und Bürgen stellt, zu erscheinen, und zu den rechten Terminen nicht erscheint.",
+          "adressat": "rolle:beklagter",
+          "modalitaet": "wird",
+          "handlung": "überführt, wenn er nach Gelöbnis und Bürgen zum Kampf nicht erscheint",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Also hir uore gheredet is, also verwint men dene ok, de to campe gheuanghen unde ghegrot is, unde louet unde borghen sat uore to comende, unde ne cumpt nicht uore to rechten deghedinghen.",
+          "beleg": "lr-i-65 § 1",
+          "begriffe": [
+            "begriff:zweikampf",
+            "begriff:buergschaft",
+            "begriff:ladung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-65-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. I 65 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "36",
         "zeile": 2,
@@ -84,21 +159,45 @@
       "text_ocr": "Swe lif eder hant ledeghet, dat eme mit rechte verdelt is, de is rechtlos.",
       "text_original": {
         "text": "Swe lif eder hant ledeghet, dat eme mit rechte verdelt is, de is rechtlos.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Wer eine Leibes- oder Handstrafe ablöst, die ihm mit Recht auferlegt wurde, der ist rechtlos.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-65-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer eine Leibes- oder Handstrafe ablöst, die ihm mit Recht auferlegt wurde, der ist rechtlos.",
+          "adressat": "rolle:person",
+          "modalitaet": "ist",
+          "handlung": "rechtlos, wenn er eine Leibes- oder Handstrafe ablöst",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe lif eder hant ledeghet, dat eme mit rechte verdelt is, de is rechtlos.",
+          "beleg": "lr-i-65 § 2",
+          "begriffe": [
+            "begriff:rechtlosigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-65-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. I 65 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "36",
         "zeile": 4,
@@ -116,22 +215,72 @@
       },
       "text_ocr": "Swe oc borghet enen man vmme ungherichte uore to bringhcnde, nc mach he ene nicht uorebringhen, he mot sin wereghelt gheuen vnde ne schadet deme to sinen rechte nicht, de ene gheborghct hadde.",
       "text_original": {
-        "text": "Swe oc borghet enen man vmme ungherichte uore to bringhcnde, nc mach he ene nicht uorebringhen, he mot sin wereghelt gheuen vnde ne schadet deme to sinen rechte nicht, de ene gheborghct hadde.",
-        "provenienz": "quelle"
+        "text": "Swe oc borghet enen man vmme ungherichte uore to bringhende, ne mach he ene nicht uorebringhen, he mot sin wereghelt gheuen vnde ne schadet deme to sinen rechte nicht, de ene gheborghet hadde.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bringhcnde,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bringhende,",
+          "beleg_druck": "Druckbild Lübben S. 36"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ne",
+          "beleg_druck": "Druckbild Lübben S. 36"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gheborghct",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheborghet",
+          "beleg_druck": "Druckbild Lübben S. 36"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer für einen Mann wegen eines Verbrechens bürgt, ihn vor Gericht zu bringen, und ihn nicht vorführen kann, der muss sein Wergeld zahlen; das schadet dem Bürgen aber nicht an seinem Recht.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-65-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer für einen Mann wegen eines Verbrechens bürgt, ihn vor Gericht zu bringen, und ihn nicht vorführen kann, der muss sein Wergeld zahlen; das schadet dem Bürgen aber nicht an seinem Recht.",
+          "adressat": "rolle:buerge",
+          "modalitaet": "muss",
+          "handlung": "sein Wergeld zahlen, wenn er den Verbürgten nicht vorführt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe oc borghet enen man vmme ungherichte uore to bringhende, ne mach he ene nicht uorebringhen, he mot sin wereghelt gheuen vnde ne schadet deme to sinen rechte nicht, de ene gheborghet hadde.",
+          "beleg": "lr-i-65 § 3",
+          "begriffe": [
+            "begriff:buergschaft",
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-65-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Ldr. I 65 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "36",
         "zeile": 7,
@@ -149,15 +298,112 @@
       },
       "text_ocr": "Wcregelt gelt man ouer twelf weken van der tid, dat it ghewunnen wird. Alle schult mot men wol gclden, den men se gelden sal, er den daghe, dat men se gelden solde, erste men se ghelde in der stede, dar se ghene, den men sc gelden sal, umbecumberet dennen moghe bringhen. Des sal auer he tüch hebben an twen mannen, ofte hes bedarf, de dat saghen, dat he uorgalt eder to geldende bot mit suluere eder mit penninghen, de ginghe unde gheue do weren, unde is ghene do weygerede mit unrechte to nemende»",
       "text_original": {
-        "text": "Wcregelt gelt man ouer twelf weken van der tid, dat it ghewunnen wird. Alle schult mot men wol gclden, den men se gelden sal, er den daghe, dat men se gelden solde, erste men se ghelde in der stede, dar se ghene, den men sc gelden sal, umbecumberet dennen moghe bringhen. Des sal auer he tüch hebben an twen mannen, ofte hes bedarf, de dat saghen, dat he uorgalt eder to geldende bot mit suluere eder mit penninghen, de ginghe unde gheue do weren, unde is ghene do weygerede mit unrechte to nemende»",
-        "provenienz": "quelle"
+        "text": "Weregelt gelt man ouer twelf weken van der tid, dat it ghewunnen wird. Alle schult mot men wol gelden, den men se gelden sal, er den daghe, dat men se gelden solde, erste men se ghelde in der stede, dar se ghene, den men se gelden sal, umbecumberet dennen moghe bringhen. Des sal auer he tüch hebben an twen mannen, ofte hes bedarf, de dat saghen, dat he uorgalt eder to geldende bot mit suluere eder mit penninghen, de ginghe unde gheue do weren, unde is ghene do weygerede mit unrechte to nemende.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Wcregelt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Weregelt",
+          "beleg_druck": "Druckbild Lübben S. 36"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gclden,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gelden,",
+          "beleg_druck": "Druckbild Lübben S. 36"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sc gelden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "se gelden",
+          "beleg_druck": "Druckbild Lübben S. 36"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nemende»",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nemende.",
+          "beleg_druck": "Druckbild Lübben S. 36"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wergeld zahlt man binnen zwölf Wochen von dem Zeitpunkt an, an dem es zuerkannt wurde. Jede Schuld darf man auch vor dem Fälligkeitstag bezahlen, sofern man sie an einem Ort zahlt, von dem derjenige, dem sie zusteht, sie unbehelligt wegbringen kann. Dafür soll der Zahlende aber, wenn nötig, das Zeugnis von zwei Männern haben, die gesehen haben, dass er bezahlt oder die Zahlung mit Silber oder mit damals gängigen Pfennigen angeboten hat und dass der andere sich damals zu Unrecht weigerte, sie anzunehmen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-65-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wergeld zahlt man binnen zwölf Wochen von dem Zeitpunkt an, an dem es zuerkannt wurde.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "Wergeld binnen zwölf Wochen nach dem Urteil zahlen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Weregelt gelt man ouer twelf weken van der tid, dat it ghewunnen wird.",
+          "beleg": "lr-i-65 § 4",
+          "begriffe": [
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-65-s4-r2",
+          "typ": "Rechtssatz",
+          "satz": "Jede Schuld darf man auch vor dem Fälligkeitstag bezahlen, sofern man sie an einem Ort zahlt, von dem derjenige, dem sie zusteht, sie unbehelligt wegbringen kann.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "Schulden vor dem Fälligkeitstag zahlen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn der Gläubiger das Geld dort unbehelligt wegbringen kann",
+          "ausnahme": null,
+          "wortlaut": "Alle schult mot men wol gelden, den men se gelden sal, er den daghe, dat men se gelden solde, erste men se ghelde in der stede, dar se ghene, den men se gelden sal, umbecumberet dennen moghe bringhen.",
+          "beleg": "lr-i-65 § 4",
+          "begriffe": [
+            "begriff:nachlassschulden"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-65-s4-r3",
+          "typ": "Rechtssatz",
+          "satz": "Dafür soll der Zahlende aber, wenn nötig, das Zeugnis von zwei Männern haben, die gesehen haben, dass er bezahlt oder die Zahlung mit Silber oder mit damals gängigen Pfennigen angeboten hat und dass der andere sich damals zu Unrecht weigerte, sie anzunehmen.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "Zahlung oder verweigerte Annahme mit zwei Zeugen beweisen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn es nötig ist",
+          "ausnahme": null,
+          "wortlaut": "Des sal auer he tüch hebben an twen mannen, ofte hes bedarf, de dat saghen, dat he uorgalt eder to geldende bot mit suluere eder mit penninghen, de ginghe unde gheue do weren, unde is ghene do weygerede mit unrechte to nemende.",
+          "beleg": "lr-i-65 § 4",
+          "begriffe": [
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

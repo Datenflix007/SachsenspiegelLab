@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-77",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 77,
   "zitierform": "Lnr. 77",
@@ -17,14 +17,31 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:lehnserbrecht",
+      "begriff:lehnsfolge",
+      "begriff:lehnsfaehigkeit",
+      "begriff:weisung",
+      "begriff:zeugenbeweis"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:bauermeister",
+      "rolle:sohn",
+      "rolle:lehnsherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-2",
+      "art": "inhaltlich",
+      "grund": "Lehnsfähigkeit",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-77-s1",
@@ -50,15 +67,132 @@
       },
       "text_ocr": "Len to burmesterschap ghelent erft de burmester uppen sone, al darue he des hereschildes, unde uolghet dar mede in enen andren herren; nicht ne mach het auer uorlenen. Mit den lene mach men ene wisen in cnen andren herren. Ninen herren nc mach be uorspreken in der uolghe, it si wif eder man. Van deme lene nc mach he nin tuch sin noch ordel ninden oucr cnen man vulcomen in deme herescilde.",
       "text_original": {
-        "text": "Len to burmesterschap ghelent erft de burmester uppen sone, al darue he des hereschildes, unde uolghet dar mede in enen andren herren; nicht ne mach het auer uorlenen. Mit den lene mach men ene wisen in cnen andren herren. Ninen herren nc mach be uorspreken in der uolghe, it si wif eder man. Van deme lene nc mach he nin tuch sin noch ordel ninden oucr cnen man vulcomen in deme herescilde.",
-        "provenienz": "quelle"
+        "text": "Len to burmesterschap ghelent erft de burmester uppen sone, al darue he des hereschildes, unde uolghet dar mede in enen andren herren; nicht ne mach het auer uorlenen. Mit den lene mach men ene wisen in enen andren herren. Ninen herren ne mach he uorspreken in der uolghe, it si wif eder man. Van deme lene ne mach he nin tuch sin noch ordel uinden ouer enen man vulcomen in deme herescilde.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "cnen andren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "enen andren",
+          "beleg_druck": "Druckbild Lübben S. 145–146"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nc mach be",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ne mach he",
+          "beleg_druck": "Druckbild Lübben S. 145–146"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nc mach he",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ne mach he",
+          "beleg_druck": "Druckbild Lübben S. 145–146"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ninden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uinden",
+          "beleg_druck": "Druckbild Lübben S. 145–146"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "oucr",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ouer",
+          "beleg_druck": "Druckbild Lübben S. 145–146"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "cnen man",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "enen man",
+          "beleg_druck": "Druckbild Lübben S. 145–146"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Len to",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 145–146",
+          "hinweis": "Fn. 6: Hs. Lent; Fn. 7: Die Schlusszeilen des Endblattes (f. 135) wiederholen den Anfang von f. 132: ein Versehen des Schreibers, nicht des Buchbinders."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Ein Lehen, das zum Bauermeisteramt verliehen ist, vererbt der Bauermeister auf seinen Sohn, auch wenn er des Heerschilds entbehrt, und folgt damit einem anderen Herrn; weiterverleihen kann er es aber nicht. Mit diesem Lehen kann man ihn an einen anderen Herrn weisen. Er kann bei der Folge keinen Herrn ablehnen, sei es Frau oder Mann. Von diesem Lehen aus kann er weder Zeuge sein noch Urteil finden über einen im Heerschild vollkommenen Mann.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-77-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Ein Lehen, das zum Bauermeisteramt verliehen ist, vererbt der Bauermeister auf seinen Sohn, auch wenn er des Heerschilds entbehrt, und folgt damit einem anderen Herrn; weiterverleihen kann er es aber nicht.",
+          "adressat": "rolle:bauermeister",
+          "modalitaet": "darf",
+          "handlung": "das Bauermeisterlehen vererben und ihm folgen, aber nicht weiterverleihen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Len to burmesterschap ghelent erft de burmester uppen sone, al darue he des hereschildes, unde uolghet dar mede in enen andren herren; nicht ne mach het auer uorlenen.",
+          "beleg": "lehnrecht-77 § 1",
+          "begriffe": [
+            "begriff:lehnserbrecht",
+            "begriff:lehnsfolge"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-77-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Er kann bei der Folge keinen Herrn ablehnen, sei es Frau oder Mann.",
+          "adressat": "rolle:bauermeister",
+          "modalitaet": "darf_nicht",
+          "handlung": "bei der Folge einen Herrn ablehnen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ninen herren ne mach he uorspreken in der uolghe, it si wif eder man.",
+          "beleg": "lehnrecht-77 § 1",
+          "begriffe": [
+            "begriff:lehnsfolge",
+            "begriff:weisung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-77-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Von diesem Lehen aus kann er weder Zeuge sein noch Urteil finden über einen im Heerschild vollkommenen Mann.",
+          "adressat": "rolle:bauermeister",
+          "modalitaet": "darf_nicht",
+          "handlung": "über einen im Heerschild Vollkommenen zeugen oder urteilen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Van deme lene ne mach he nin tuch sin noch ordel uinden ouer enen man vulcomen in deme herescilde.",
+          "beleg": "lehnrecht-77 § 1",
+          "begriffe": [
+            "begriff:lehnsfaehigkeit",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-35",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 35,
   "zitierform": "Ldr. III 35",
@@ -17,21 +17,42 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:handhafte-tat",
+      "begriff:gewaehrschaft",
+      "begriff:anefang",
+      "begriff:diebstahl",
+      "begriff:zweikampf"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:beklagter",
+      "rolle:geschaedigter",
+      "rolle:gewaehrsmann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-36",
+      "art": "inhaltlich",
+      "grund": "Anefang",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-35-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 35 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "73",
         "zeile": 31,
@@ -49,15 +70,47 @@
       },
       "text_ocr": "Swe mit der hanthaften dat ghe-; uanghen wirt mit duue eder mit roue, des ne mach he an ninen gheweren then.",
       "text_original": {
-        "text": "Swe mit der hanthaften dat ghe-; uanghen wirt mit duue eder mit roue, des ne mach he an ninen gheweren then.",
-        "provenienz": "quelle"
+        "text": "Swe mit der hanthaften dat gheuanghen wirt mit duue eder mit roue, des ne mach he an ninen gheweren then.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghe-; uanghen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheuanghen",
+          "beleg_druck": "Druckbild Lübben S. 73"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer bei handhafter Tat mit Diebes- oder Raubgut gefangen wird, kann sich auf keinen Gewährsmann berufen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-35-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer bei handhafter Tat mit Diebes- oder Raubgut gefangen wird, kann sich auf keinen Gewährsmann berufen.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "darf_nicht",
+          "handlung": "bei handhafter Tat sich auf einen Gewährsmann berufen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe mit der hanthaften dat gheuanghen wirt mit duue eder mit roue, des ne mach he an ninen gheweren then.",
+          "beleg": "lr-iii-35 § 1",
+          "begriffe": [
+            "begriff:handhafte-tat",
+            "begriff:gewaehrschaft",
+            "begriff:diebstahl",
+            "begriff:raub"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-35-s2",
@@ -80,15 +133,54 @@
       },
       "text_ocr": "Vint auer en man sin göd under ghenen, dat eme af gherouet eder ghestolen is, den he niner hanthaften dat schuldeghen ne mach, de mot an sinen wercn then, of men ene den camplike dar umme grot.",
       "text_original": {
-        "text": "Vint auer en man sin göd under ghenen, dat eme af gherouet eder ghestolen is, den he niner hanthaften dat schuldeghen ne mach, de mot an sinen wercn then, of men ene den camplike dar umme grot.",
-        "provenienz": "quelle"
+        "text": "Vint auer en man sin göd under ghenen, dat eme af gherouet eder ghestolen is, den he niner hanthaften dat schuldeghen ne mach, de mot an sinen weren then, of men ene den camplike dar umme grot.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wercn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "weren",
+          "beleg_druck": "Druckbild Lübben S. 73–74"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Findet aber ein Mann sein Gut, das ihm geraubt oder gestohlen ist, bei jemandem, den er keiner handhaften Tat beschuldigen kann, so darf dieser sich auf seinen Gewährsmann ziehen, wenn man ihn darum kämpflich herausfordert.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-35-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Findet aber ein Mann sein Gut, das ihm geraubt oder gestohlen ist, bei jemandem, den er keiner handhaften Tat beschuldigen kann, so darf dieser sich auf seinen Gewährsmann ziehen, wenn man ihn darum kämpflich herausfordert.",
+          "adressat": "rolle:beklagter",
+          "modalitaet": "darf",
+          "handlung": "ohne handhafte Tat sich auf den Gewährsmann ziehen, auch bei Kampfforderung",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vint auer en man sin göd under ghenen, dat eme af gherouet eder ghestolen is, den he niner hanthaften dat schuldeghen ne mach, de mot an sinen weren then, of men ene den camplike dar umme grot.",
+          "beleg": "lr-iii-35 § 2",
+          "begriffe": [
+            "begriff:anefang",
+            "begriff:gewaehrschaft",
+            "begriff:zweikampf"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-42",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 42,
   "zitierform": "Lnr. 42",
@@ -17,21 +17,41 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:verschweigung",
+      "begriff:lehnsfrist",
+      "begriff:unschuldseid",
+      "begriff:ausziehen",
+      "begriff:zeugenbeweis"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsherr",
+      "rolle:lehnsmann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-22",
+      "art": "inhaltlich",
+      "grund": "Mutung",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-42-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 42 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": null,
       "handschrift": {
         "seiten": [
@@ -41,22 +61,115 @@
       },
       "text_ocr": "Of de herre den man schuldeghet, » dat he sin göd hebbc an sinnende uoriaret eder an uttcnde, dat beha/t mit siner nnscbtilt de man, de herre ne moghet ghetughen, dat ime na der iartale uor sinen mannen al ansprake des godes si uordelt. Dat sal be don mit ses mannen.",
       "text_original": {
-        "text": "Of de herre den man schuldeghet, » dat he sin göd hebbc an sinnende uoriaret eder an uttcnde, dat beha/t mit siner nnscbtilt de man, de herre ne moghet ghetughen, dat ime na der iartale uor sinen mannen al ansprake des godes si uordelt. Dat sal be don mit ses mannen.",
-        "provenienz": "quelle"
+        "text": "Of de herre den man schuldeghet, dat he sin göd hebbe an sinnende uoriaret eder an uttende, dat behalt mit siner unschult de man, de herre ne moghet ghetughen, dat ime na der iartale uor sinen mannen al ansprake des godes si uordelt. Dat sal he don mit ses mannen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "» dat",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dat",
+          "beleg_druck": "Druckbild Lübben S. 119–120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hebbc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hebbe",
+          "beleg_druck": "Druckbild Lübben S. 119–120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uttcnde,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uttende,",
+          "beleg_druck": "Druckbild Lübben S. 119–120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beha/t",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "behalt",
+          "beleg_druck": "Druckbild Lübben S. 119–120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nnscbtilt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unschult",
+          "beleg_druck": "Druckbild Lübben S. 119–120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be don",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he don",
+          "beleg_druck": "Druckbild Lübben S. 119–120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mit",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 119–120",
+          "hinweis": "„behalt mit“: „n“ in „sinnende“ und „l“ in „behalt“ kursiv; Fn. 1: Hs. sinende; Fn. 2: Hs. behat"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Beschuldigt der Herr den Mann, er habe sein Gut beim Muten oder beim Herausziehen verjähren lassen, so behält es der Mann mit seinem Unschuldseid, es sei denn, der Herr kann bezeugen, dass ihm nach der Jahresfrist vor seinen Mannen jeder Anspruch auf das Gut abgesprochen wurde. Das soll er mit sechs Mannen tun.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-42-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Beschuldigt der Herr den Mann, sein Gut beim Muten oder Ausziehen versäumt zu haben, behält es der Mann mit seinem Unschuldseid, außer der Herr bezeugt mit sechs Mannen, dass ihm nach der Jahresfrist aller Anspruch abgesprochen ist.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "den Vorwurf der Fristversäumnis mit Unschuldseid abwehren",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": "wenn der Herr das Urteil mit sechs Mannen bezeugt",
+          "wortlaut": "Of de herre den man schuldeghet, dat he sin göd hebbe an sinnende uoriaret eder an uttende, dat behalt mit siner unschult de man, de herre ne moghet ghetughen, dat ime na der iartale uor sinen mannen al ansprake des godes si uordelt. Dat sal he don mit ses mannen.",
+          "beleg": "lehnrecht-42 § 1",
+          "begriffe": [
+            "begriff:verschweigung",
+            "begriff:unschuldseid",
+            "begriff:lehnsfrist",
+            "begriff:ausziehen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-42-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 42 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "120",
         "zeile": 5,
@@ -75,15 +188,127 @@
       },
       "text_ocr": "Segnet de herre, dat be sime manne al ansprake des gödes uordelt hebbc unde segnet de man, dat lies ghesunnen eder utgbetogben binnen siner iartale, mach de man deses vnllencoincn, he uorlegbet des herren tuen mit sime tughe.",
       "text_original": {
-        "text": "Segnet de herre, dat be sime manne al ansprake des gödes uordelt hebbc unde segnet de man, dat lies ghesunnen eder utgbetogben binnen siner iartale, mach de man deses vnllencoincn, he uorlegbet des herren tuen mit sime tughe.",
-        "provenienz": "quelle"
+        "text": "Seghet de herre, dat he sime manne al ansprake des gödes uordelt hebbe unde seghet de man, dat hes ghesunnen eder utghetoghen binnen siner iartale, mach de man deses vullencomen, he uorleghet des herren tuch mit sime tughe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Segnet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Seghet",
+          "beleg_druck": "Druckbild Lübben S. 120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be sime",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he sime",
+          "beleg_druck": "Druckbild Lübben S. 120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hebbc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hebbe",
+          "beleg_druck": "Druckbild Lübben S. 120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "segnet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "seghet",
+          "beleg_druck": "Druckbild Lübben S. 120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lies",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hes",
+          "beleg_druck": "Druckbild Lübben S. 120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "utgbetogben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "utghetoghen",
+          "beleg_druck": "Druckbild Lübben S. 120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vnllencoincn,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vullencomen,",
+          "beleg_druck": "Druckbild Lübben S. 120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uorlegbet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uorleghet",
+          "beleg_druck": "Druckbild Lübben S. 120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tuen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tuch",
+          "beleg_druck": "Druckbild Lübben S. 120"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghesunnen",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 120",
+          "hinweis": "„dat hes ghesunnen“: Fn. 3: Hs. ghesinnen; Fn. 4: Vor „mach“ steht noch „den“. Andere Hss.: iartale, unde but dat to tughende na siner manne rechte, mach etc."
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Sagt der Herr, er habe seinem Mann jeden Anspruch auf das Gut absprechen lassen, und sagt der Mann, er habe es binnen seiner Jahresfrist gemutet oder herausgezogen, und kann der Mann das beweisen, so weist er das Zeugnis des Herrn mit seinem Zeugnis ab.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-42-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Sagt der Herr, er habe seinem Mann jeden Anspruch auf das Gut absprechen lassen, und sagt der Mann, er habe es binnen seiner Jahresfrist gemutet oder herausgezogen, und kann der Mann das beweisen, so weist er das Zeugnis des Herrn mit seinem Zeugnis ab.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "mit dem Beweis der Mutung oder des Ausziehens das Zeugnis des Herrn abweisen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Seghet de herre, dat he sime manne al ansprake des gödes uordelt hebbe unde seghet de man, dat hes ghesunnen eder utghetoghen binnen siner iartale, mach de man deses vullencomen, he uorleghet des herren tuch mit sime tughe.",
+          "beleg": "lehnrecht-42 § 2",
+          "begriffe": [
+            "begriff:mutung",
+            "begriff:ausziehen",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

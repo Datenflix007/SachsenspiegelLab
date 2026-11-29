@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-44",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 44,
   "zitierform": "Ldr. III 44",
@@ -13,25 +13,52 @@
     "provenienz": "ki-entwurf"
   },
   "beschreibung_modern": {
-    "text": "Geschichtstheologische Herleitung des Reiches und sozialer Gruppen.",
+    "text": "Vier Weltreiche folgen aufeinander: Babylon, Persien, Griechenland, Rom, das weltliches und geistliches Schwert behalten hat. Die Sachsen stammen der Sage nach aus Alexanders Heer; aus den bei der Landnahme verschonten thüringischen Bauern wurden die Laten, aus Laten, die ihr Recht verwirkten, die Tagelöhner.",
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:weltgeschichte",
+      "begriff:reich",
+      "begriff:zwei-schwerter"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:sachse",
+      "rolle:late",
+      "rolle:tageloehner",
+      "rolle:kaiser",
+      "rolle:papst"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-1",
+      "art": "inhaltlich",
+      "grund": "Zwei Schwerter",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-iii-53",
+      "art": "inhaltlich",
+      "grund": "Königreiche und Herzogtümer",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-44-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 44 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "X",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XI"
+      },
       "luebben": {
         "seite": "77",
         "zeile": 21,
@@ -49,22 +76,89 @@
       },
       "text_ocr": "To babilonie hof sie dat rike, de was weldich ouer alle de laut, de touorde cyrus unde kerde dat rike in persyam; dar stunt it bet in darium den lesten, den uorseghede allexander unde kerde dat rike in kreken; dar stunt it, bet es sie rome underwant unde iulius keyser wart Daruan hebbet rome noch behalden dat wertlike swert, unde uan sunte peters haluen dat gestlike, dar uan het se houet al der werkle.",
       "text_original": {
-        "text": "To babilonie hof sie dat rike, de was weldich ouer alle de laut, de touorde cyrus unde kerde dat rike in persyam; dar stunt it bet in darium den lesten, den uorseghede allexander unde kerde dat rike in kreken; dar stunt it, bet es sie rome underwant unde iulius keyser wart Daruan hebbet rome noch behalden dat wertlike swert, unde uan sunte peters haluen dat gestlike, dar uan het se houet al der werkle.",
-        "provenienz": "quelle"
+        "text": "To babilonie hof sic dat rike, de was weldich ouer alle de lant, de touorde cyrus unde kerde dat rike in persyam; dar stunt it bet in darium den lesten, den uorseghede allexander unde kerde dat rike in kreken; dar stunt it, bet es sic rome underwant unde iulius keyser wart. Daruan hebbet rome noch behalden dat wertlike swert, unde uan sunte peters haluen dat gestlike, dar uan het se houet al der werlde.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie dat",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic dat",
+          "beleg_druck": "Druckbild Lübben S. 77"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "laut,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lant,",
+          "beleg_druck": "Druckbild Lübben S. 77"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie rome",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic rome",
+          "beleg_druck": "Druckbild Lübben S. 77"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wart",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wart.",
+          "beleg_druck": "Druckbild Lübben S. 77"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "werkle.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "werlde.",
+          "beleg_druck": "Druckbild Lübben S. 77"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Zu Babylon erhob sich das Reich, das über alle Länder herrschte; das zerstörte Kyros und verlegte das Reich nach Persien; dort stand es bis zu Darius, dem letzten; den besiegte Alexander und verlegte das Reich nach Griechenland; dort stand es, bis Rom sich seiner bemächtigte und Julius Kaiser wurde. Davon hat Rom noch das weltliche Schwert behalten und von Sankt Peters wegen das geistliche; darum heißt es Haupt der ganzen Welt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-44-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Davon hat Rom noch das weltliche Schwert behalten und von Sankt Peters wegen das geistliche; darum heißt es Haupt der ganzen Welt.",
+          "adressat": "rolle:kaiser",
+          "modalitaet": "ist",
+          "handlung": "Rom hat das weltliche Schwert und von Sankt Peter das geistliche behalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Daruan hebbet rome noch behalden dat wertlike swert, unde uan sunte peters haluen dat gestlike, dar uan het se houet al der werlde.",
+          "beleg": "lr-iii-44 § 1",
+          "begriffe": [
+            "begriff:reich",
+            "begriff:weltgeschichte",
+            "begriff:zwei-schwerter"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-44-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. III 44 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "77",
         "zeile": 28,
@@ -83,22 +177,63 @@
       },
       "text_ocr": "Vnse uorderen, de her to lande quamen unde de doringe ouerdreuen, de hadden allexanders her ghewesen, mit ir helpe bedwanc he al asyam. Do allexander starf, do ne dorsten se sie nicht to don in den lande clor des landes hat, unde schepeden altomale mit dren hundert kelen; de uordoruen alle uppe uere unde uiftich. Der quamen achteyne to prutzen unde besatten dat; twelue to ruyan; uere unde twintich quamen her to lande.",
       "text_original": {
-        "text": "Vnse uorderen, de her to lande quamen unde de doringe ouerdreuen, de hadden allexanders her ghewesen, mit ir helpe bedwanc he al asyam. Do allexander starf, do ne dorsten se sie nicht to don in den lande clor des landes hat, unde schepeden altomale mit dren hundert kelen; de uordoruen alle uppe uere unde uiftich. Der quamen achteyne to prutzen unde besatten dat; twelue to ruyan; uere unde twintich quamen her to lande.",
-        "provenienz": "quelle"
+        "text": "Vnse uorderen, de her to lande quamen unde de doringe ouerdreuen, de hadden allexanders her ghewesen, mit ir helpe bedwanc he al asyam. Do allexander starf, do ne dorsten se sic nicht to don in den lande dor des landes hat, unde schepeden altomale mit dren hundert kelen; de uordoruen alle uppe uere unde uiftich. Der quamen achteyne to prutzen unde besatten dat; twelue to ruyan; uere unde twintich quamen her to lande.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 77"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "clor",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dor",
+          "beleg_druck": "Druckbild Lübben S. 77"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Unsere Vorfahren, die hierher ins Land kamen und die Thüringer vertrieben, waren im Heer Alexanders gewesen; mit ihrer Hilfe bezwang er ganz Asien. Als Alexander starb, wagten sie wegen des Hasses im Land nicht, sich dort niederzulassen, und schifften sich alle mit dreihundert Schiffen ein; die verdarben alle bis auf vierundfünfzig. Davon kamen achtzehn nach Preußen und besiedelten es, zwölf nach Rügen, vierundzwanzig kamen hierher ins Land.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-44-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Unsere Vorfahren, die hierher ins Land kamen und die Thüringer vertrieben, waren im Heer Alexanders gewesen; mit ihrer Hilfe bezwang er ganz Asien.",
+          "adressat": "rolle:sachse",
+          "modalitaet": "ist",
+          "handlung": "der Sage nach aus Alexanders Heer ins Land gekommen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vnse uorderen, de her to lande quamen unde de doringe ouerdreuen, de hadden allexanders her ghewesen, mit ir helpe bedwanc he al asyam.",
+          "beleg": "lr-iii-44 § 2",
+          "begriffe": [
+            "begriff:weltgeschichte"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-44-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. III 44 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "77",
         "zeile": 35,
@@ -116,24 +251,128 @@
       },
       "text_ocr": "Do er so uele nicht ne was, dat se den acker mochten werken, do se de ]) dorinebeseben Herren sloghen nnde uordreuen, do leten se de bure sitten ungbeslagheD undc bestadeden eme den acker to sodanen rechte, alse ene noeb de lateD hebbet; dar af quemen de laten. Van den laten, de sie uorwrochten an eren rechte, sin comen de dachworchten., 45,",
       "text_original": {
-        "text": "Do er so uele nicht ne was, dat se den acker mochten werken, do se de ]) dorinebeseben Herren sloghen nnde uordreuen, do leten se de bure sitten ungbeslagheD undc bestadeden eme den acker to sodanen rechte, alse ene noeb de lateD hebbet; dar af quemen de laten. Van den laten, de sie uorwrochten an eren rechte, sin comen de dachworchten., 45,",
-        "provenienz": "quelle"
+        "text": "Do er so uele nicht ne was, dat se den acker mochten werken, do se de dorincheschen herren sloghen unde uordreuen, do leten se de bure sitten ungheslaghen unde bestadeden eme den acker to sodanen rechte, alse ene noch de laten hebbet; dar af quemen de laten. Van den laten, de sic uorwrochten an eren rechte, sin comen de dachworchten.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
+          "ocr": "]) dorinebeseben Herren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dorincheschen herren",
+          "beleg_druck": "Druckbild Lübben S. 77–78"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nnde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 77–78"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ungbeslagheD",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ungheslaghen",
+          "beleg_druck": "Druckbild Lübben S. 77–78"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "undc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 77–78"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "noeb",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "noch",
+          "beleg_druck": "Druckbild Lübben S. 77–78"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lateD",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "laten",
+          "beleg_druck": "Druckbild Lübben S. 77–78"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 77–78"
+        },
+        {
+          "typ": "OcrHinweis",
           "ocr": "dachworchten., 45,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
           "lesung": "dachworchten.",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "beleg_druck": "Druckbild Lübben S. 77–78"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "do se de",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 77–78",
+          "hinweis": "„de“ kursiv, fehlt Hs. (Fn. 1)"
         }
       ],
       "uebersetzung_frei": {
         "text": "Da sie nicht so viele waren, dass sie den Acker bestellen konnten, als sie die thüringischen Herren erschlugen und vertrieben, ließen sie die Bauern unerschlagen sitzen und übertrugen ihnen den Acker zu solchem Recht, wie ihn die Laten noch haben; daraus kamen die Laten. Von den Laten, die sich an ihrem Recht verwirkten, kommen die Tagelöhner.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-44-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Da sie nicht so viele waren, dass sie den Acker bestellen konnten, als sie die thüringischen Herren erschlugen und vertrieben, ließen sie die Bauern unerschlagen sitzen und übertrugen ihnen den Acker zu solchem Recht, wie ihn die Laten noch haben; daraus kamen die Laten.",
+          "adressat": "rolle:late",
+          "modalitaet": "ist",
+          "handlung": "Nachkomme der verschonten thüringischen Bauern",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Do er so uele nicht ne was, dat se den acker mochten werken, do se de dorincheschen herren sloghen unde uordreuen, do leten se de bure sitten ungheslaghen unde bestadeden eme den acker to sodanen rechte, alse ene noch de laten hebbet; dar af quemen de laten.",
+          "beleg": "lr-iii-44 § 3",
+          "begriffe": [
+            "begriff:weltgeschichte"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-44-s3-r2",
+          "typ": "Rechtssatz",
+          "satz": "Von den Laten, die sich an ihrem Recht verwirkten, kommen die Tagelöhner.",
+          "adressat": "rolle:tageloehner",
+          "modalitaet": "ist",
+          "handlung": "Nachkomme von Laten, die ihr Recht verwirkten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Van den laten, de sic uorwrochten an eren rechte, sin comen de dachworchten.",
+          "beleg": "lr-iii-44 § 3",
+          "begriffe": [
+            "begriff:weltgeschichte",
+            "begriff:rechtlosigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

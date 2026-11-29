@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-41",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 41,
   "zitierform": "Ldr. II 41",
@@ -17,21 +17,47 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:fronung",
+      "begriff:gewette",
+      "begriff:eigen",
+      "begriff:verschweigung"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:richter",
+      "rolle:fronbote",
+      "rolle:erbe"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-53",
+      "art": "inhaltlich",
+      "grund": "Gewette",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-70",
+      "art": "inhaltlich",
+      "grund": "Pfändung",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-41-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 41 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "53",
         "zeile": 37,
@@ -49,22 +75,65 @@
       },
       "text_ocr": "Swar de richtere sin wedde nicht ut panden ne mach up enes mannes eghene, dat also clene ghelt, dat sal des uronen bode mit enen cruce beuronen, dat he nppet dor stekcn sal na der schepenen ordele.",
       "text_original": {
-        "text": "Swar de richtere sin wedde nicht ut panden ne mach up enes mannes eghene, dat also clene ghelt, dat sal des uronen bode mit enen cruce beuronen, dat he nppet dor stekcn sal na der schepenen ordele.",
-        "provenienz": "quelle"
+        "text": "Swar de richtere sin wedde nicht ut panden ne mach up enes mannes eghene, dat also clene ghelt, dat sal des uronen bode mit enen cruce beuronen, dat he uppet dor steken sal na der schepenen ordele.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nppet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uppet",
+          "beleg_druck": "Druckbild Lübben S. 53–54"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "stekcn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "steken",
+          "beleg_druck": "Druckbild Lübben S. 53–54"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Kann der Richter sein Gewette auf jemandes Eigen nicht auspfänden, weil es so wenig einbringt, so soll der Fronbote es mit einem Kreuz fronen, das er nach dem Urteil der Schöffen auf die Tür stecken soll.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-41-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Kann der Richter sein Gewette auf jemandes Eigen nicht auspfänden, weil es so wenig einbringt, so soll der Fronbote es mit einem Kreuz fronen, das er nach dem Urteil der Schöffen auf die Tür stecken soll.",
+          "adressat": "rolle:fronbote",
+          "modalitaet": "muss",
+          "handlung": "nicht auspfändbares Eigen mit einem Kreuz fronen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swar de richtere sin wedde nicht ut panden ne mach up enes mannes eghene, dat also clene ghelt, dat sal des uronen bode mit enen cruce beuronen, dat he uppet dor steken sal na der schepenen ordele.",
+          "beleg": "lr-ii-41 § 1",
+          "begriffe": [
+            "begriff:fronung",
+            "begriff:gewette",
+            "begriff:eigen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-41-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. II 41 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "54",
         "zeile": 3,
@@ -82,15 +151,134 @@
       },
       "text_ocr": "Ne tud it ghene, des it dar is, nicht ut binnen iar undc daghe, mon uerdelt eme sin recht dar an. Dar na binnen iar undc daghe come sin erue uor richte unde te sie to sinen erue alse en recht is uppen hilighen undc gelde de schult, de de lichtere dar up ghetughen mach unde ghewunnen heuet binnen ghedinghe sulf derde. Nine hoghere schult ne mach he dar up tughen mer dre wedde eder en weregelt.",
       "text_original": {
-        "text": "Ne tud it ghene, des it dar is, nicht ut binnen iar undc daghe, mon uerdelt eme sin recht dar an. Dar na binnen iar undc daghe come sin erue uor richte unde te sie to sinen erue alse en recht is uppen hilighen undc gelde de schult, de de lichtere dar up ghetughen mach unde ghewunnen heuet binnen ghedinghe sulf derde. Nine hoghere schult ne mach he dar up tughen mer dre wedde eder en weregelt.",
-        "provenienz": "quelle"
+        "text": "Ne tud it ghene, des it dar is, nicht ut binnen iar unde daghe, men uerdelt eme sin recht dar an. Dar na binnen iar unde daghe come sin erue uor richte unde te sic to sinen erue alse en recht is uppen hilighen unde gelde de schult, de de richtere dar up ghetughen mach unde ghewunnen heuet binnen ghedinghe sulf derde. Nine hoghere schult ne mach he dar up tughen mer dre wedde eder en weregelt.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "undc daghe,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde daghe,",
+          "beleg_druck": "Druckbild Lübben S. 54"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mon",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "men",
+          "beleg_druck": "Druckbild Lübben S. 54"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "undc daghe come",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde daghe come",
+          "beleg_druck": "Druckbild Lübben S. 54"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 54"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "undc gelde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde gelde",
+          "beleg_druck": "Druckbild Lübben S. 54"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lichtere",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "richtere",
+          "beleg_druck": "Druckbild Lübben S. 54"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mach unde ghewunnen",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 54",
+          "hinweis": "„unde“ kursiv, fehlt Hs. (Fn. 1): Oder ist „heuet“ zu streichen, das in vielen Hss. fehlt?"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Löst es derjenige, dem es gehört, nicht binnen Jahr und Tag, so spricht man ihm sein Recht daran ab. Danach komme binnen Jahr und Tag sein Erbe vor Gericht, nehme es nach Recht mit Eid auf die Heiligen als sein Erbe in Anspruch und bezahle die Schuld, die der Richter darauf bezeugen kann und innerhalb des Dings selbdritt erstritten hat. Eine höhere Schuld als drei Gewette oder ein Wergeld kann er darauf nicht bezeugen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-41-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Löst es derjenige, dem es gehört, nicht binnen Jahr und Tag, so spricht man ihm sein Recht daran ab.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "gefrontes Eigen verlieren, wenn er es nicht binnen Jahr und Tag löst",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ne tud it ghene, des it dar is, nicht ut binnen iar unde daghe, men uerdelt eme sin recht dar an.",
+          "beleg": "lr-ii-41 § 2",
+          "begriffe": [
+            "begriff:fronung",
+            "begriff:eigen",
+            "begriff:verschweigung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-41-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Danach komme binnen Jahr und Tag sein Erbe vor Gericht, nehme es nach Recht mit Eid auf die Heiligen als sein Erbe in Anspruch und bezahle die Schuld, die der Richter darauf bezeugen kann und innerhalb des Dings selbdritt erstritten hat.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "darf",
+          "handlung": "gefrontes Erbe binnen Jahr und Tag mit Eid beanspruchen und die Schuld zahlen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Dar na binnen iar unde daghe come sin erue uor richte unde te sic to sinen erue alse en recht is uppen hilighen unde gelde de schult, de de richtere dar up ghetughen mach unde ghewunnen heuet binnen ghedinghe sulf derde.",
+          "beleg": "lr-ii-41 § 2",
+          "begriffe": [
+            "begriff:fronung",
+            "begriff:erbe",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-41-s2-r3",
+          "typ": "Rechtssatz",
+          "satz": "Eine höhere Schuld als drei Gewette oder ein Wergeld kann er darauf nicht bezeugen.",
+          "adressat": "rolle:richter",
+          "modalitaet": "darf_nicht",
+          "handlung": "mehr als drei Gewette oder ein Wergeld darauf bezeugen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Nine hoghere schult ne mach he dar up tughen mer dre wedde eder en weregelt.",
+          "beleg": "lr-ii-41 § 2",
+          "begriffe": [
+            "begriff:fronung",
+            "begriff:gewette"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

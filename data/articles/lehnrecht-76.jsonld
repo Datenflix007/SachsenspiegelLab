@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-76",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 76,
   "zitierform": "Lnr. 76",
@@ -17,14 +17,40 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:absage",
+      "begriff:treue",
+      "begriff:pfaendung",
+      "begriff:rechtsverweigerung",
+      "begriff:lehnsfolge",
+      "begriff:gedinge",
+      "begriff:geleit"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsmann",
+      "rolle:lehnsherr",
+      "rolle:oberherr",
+      "rolle:richter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-78",
+      "art": "inhaltlich",
+      "grund": "Treue",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lehnrecht-20",
+      "art": "inhaltlich",
+      "grund": "Absage des Herrn",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-76-s1",
@@ -49,15 +75,55 @@
       },
       "text_ocr": "De man mot wol sinen herren panden dor schult unde uor unrecht beclaghen, dar he eme rechtes umme weygheret heuet uor sinen mannen unde hes tnch heuet.",
       "text_original": {
-        "text": "De man mot wol sinen herren panden dor schult unde uor unrecht beclaghen, dar he eme rechtes umme weygheret heuet uor sinen mannen unde hes tnch heuet.",
-        "provenienz": "quelle"
+        "text": "De man mot wol sinen herren panden dor schult unde uor unrecht beclaghen, dar he eme rechtes umme weygheret heuet uor sinen mannen unde hes tuch heuet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tnch",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tuch",
+          "beleg_druck": "Druckbild Lübben S. 144"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uor unrecht",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 144",
+          "hinweis": "Fn. 3: Die anderen Hss. gherichte"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Mann kann seinen Herrn wohl um Schuld pfänden und wegen Unrecht verklagen, wenn ihm dieser darum vor seinen Mannen das Recht verweigert hat und er dafür Zeugnis hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-76-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Mann kann seinen Herrn wohl um Schuld pfänden und wegen Unrecht verklagen, wenn ihm dieser darum vor seinen Mannen das Recht verweigert hat und er dafür Zeugnis hat.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "seinen Herrn pfänden und verklagen, wenn ihm dieser Recht verweigert",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": "wenn er dafür Zeugnis hat",
+          "ausnahme": null,
+          "wortlaut": "De man mot wol sinen herren panden dor schult unde uor unrecht beclaghen, dar he eme rechtes umme weygheret heuet uor sinen mannen unde hes tuch heuet.",
+          "beleg": "lehnrecht-76 § 1",
+          "begriffe": [
+            "begriff:pfaendung",
+            "begriff:rechtsverweigerung",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-76-s2",
@@ -82,15 +148,63 @@
       },
       "text_ocr": "Rouet auer de herre den man, he mot dat wol unde iewelik ungherecht up ene claghen uor sinen lantrichtere, unde mot sie eme wol weren unde ne dar im dor dat sin göd nicht laten, of he den herren sinen mannen also uerre heuet beclaghet, dat he eme rechtes weygheret heuet.",
       "text_original": {
-        "text": "Rouet auer de herre den man, he mot dat wol unde iewelik ungherecht up ene claghen uor sinen lantrichtere, unde mot sie eme wol weren unde ne dar im dor dat sin göd nicht laten, of he den herren sinen mannen also uerre heuet beclaghet, dat he eme rechtes weygheret heuet.",
-        "provenienz": "quelle"
+        "text": "Rouet auer de herre den man, he mot dat wol unde iewelik ungherecht up ene claghen uor sinen lantrichtere, unde mot sic eme wol weren unde ne dar im dor dat sin göd nicht laten, of he den herren sinen mannen also uerre heuet beclaghet, dat he eme rechtes weygheret heuet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 144"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "he mot dat wol",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 144",
+          "hinweis": "„dat“ kursiv, fehlt Hs. (Fn. 2)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Beraubt aber der Herr den Mann, so kann dieser das und jedes Unrecht vor seinem Landrichter gegen ihn einklagen und sich wohl gegen ihn wehren, und braucht deswegen sein Gut nicht aufzulassen, wenn er den Herrn vor seinen Mannen so weit verklagt hat, dass dieser ihm das Recht verweigerte.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-76-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Beraubt aber der Herr den Mann, so kann dieser das und jedes Unrecht vor seinem Landrichter gegen ihn einklagen und sich wohl gegen ihn wehren, und braucht deswegen sein Gut nicht aufzulassen, wenn er den Herrn vor seinen Mannen so weit verklagt hat, dass dieser ihm das Recht verweigerte.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "den raubenden Herrn vor dem Landrichter verklagen und sich wehren, ohne das Gut aufzulassen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": "wenn ihm der Herr vor den Mannen Recht verweigert hat",
+          "ausnahme": null,
+          "wortlaut": "Rouet auer de herre den man, he mot dat wol unde iewelik ungherecht up ene claghen uor sinen lantrichtere, unde mot sic eme wol weren unde ne dar im dor dat sin göd nicht laten, of he den herren sinen mannen also uerre heuet beclaghet, dat he eme rechtes weygheret heuet.",
+          "beleg": "lehnrecht-76 § 2",
+          "begriffe": [
+            "begriff:raub",
+            "begriff:widerstand",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-76-s3",
@@ -116,15 +230,101 @@
       },
       "text_ocr": "Untseghet de man deme herren, dat göd si deme herren ledich, dat he uan ene hadde. Untseghet oc de herre den manne, he heuet dat god uorlorn, dat de man uan eme hadde, it ne si des herren eghen, unde de man uolghe dar mede in den oueren herren. Is it auer enes herren eghen oder bort it in en godeshus, dar it nicht ut comen ne mach, unde de man dar mede nicht uorbat uolghen ne mach, dat göd behalt de man ane denest to sime liue unde erft it in sin kint unde dot dar lenrecht mede, of de herre deme manne untseghet unde de man den herren nicht.",
       "text_original": {
-        "text": "Untseghet de man deme herren, dat göd si deme herren ledich, dat he uan ene hadde. Untseghet oc de herre den manne, he heuet dat god uorlorn, dat de man uan eme hadde, it ne si des herren eghen, unde de man uolghe dar mede in den oueren herren. Is it auer enes herren eghen oder bort it in en godeshus, dar it nicht ut comen ne mach, unde de man dar mede nicht uorbat uolghen ne mach, dat göd behalt de man ane denest to sime liue unde erft it in sin kint unde dot dar lenrecht mede, of de herre deme manne untseghet unde de man den herren nicht.",
-        "provenienz": "quelle"
+        "text": "Untseghet de man deme herren, dat göd si deme herren ledich, dat he uan ene hadde. Untseghet oc de herre den manne, he heuet dat god uorlorn, dat de man uan eme hadde, it ne si des herren eghen, unde de man uolghe dar mede in den oueren herren. Is it auer enes herren eghen oder hort it in en godeshus, dar it nicht ut comen ne mach, unde de man dar mede nicht uorbat uolghen ne mach, dat göd behalt de man ane denest to sime liue unde erft it in sin kint unde dot dar lenrecht mede, of de herre deme manne untseghet unde de man den herren nicht.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bort",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hort",
+          "beleg_druck": "Druckbild Lübben S. 144"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "unde erft it",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 144",
+          "hinweis": "„t“ kursiv; Fn. 4: Hs. erf; Fn. 5: Dieses Blatt (f. 135) befindet sich am Schluss der Handschrift; der richtigen Folge nach müsste es f. 132 sein."
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Sagt der Mann dem Herrn ab, so wird das Gut, das er von ihm hatte, dem Herrn frei. Sagt aber der Herr dem Mann ab, so hat er das Gut verloren, das der Mann von ihm hatte, wenn es nicht Eigen des Herrn ist, und der Mann folgt damit dem oberen Herrn. Ist es aber Eigen eines Herrn oder gehört es einem Gotteshaus, aus dem es nicht herauskommen kann, und kann der Mann damit nicht weiter folgen, so behält der Mann das Gut ohne Dienst auf Lebenszeit, vererbt es auf sein Kind und übt damit Lehnrecht, wenn der Herr dem Mann absagt und nicht der Mann dem Herrn.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-76-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Sagt der Mann dem Herrn ab, so wird das Gut, das er von ihm hatte, dem Herrn frei.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "durch Absage an den Herrn das Gut verlieren",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Untseghet de man deme herren, dat göd si deme herren ledich, dat he uan ene hadde.",
+          "beleg": "lehnrecht-76 § 3",
+          "begriffe": [
+            "begriff:absage",
+            "begriff:lehen"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-76-s3-r2",
+          "typ": "Rechtssatz",
+          "satz": "Sagt aber der Herr dem Mann ab, so hat er das Gut verloren, das der Mann von ihm hatte, wenn es nicht Eigen des Herrn ist, und der Mann folgt damit dem oberen Herrn.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "wird",
+          "handlung": "durch Absage an den Mann das Gut verlieren; der Mann folgt dem oberen Herrn",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": "Eigen des Herrn",
+          "wortlaut": "Untseghet oc de herre den manne, he heuet dat god uorlorn, dat de man uan eme hadde, it ne si des herren eghen, unde de man uolghe dar mede in den oueren herren.",
+          "beleg": "lehnrecht-76 § 3",
+          "begriffe": [
+            "begriff:absage",
+            "begriff:lehnsfolge"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-76-s3-r3",
+          "typ": "Rechtssatz",
+          "satz": "Ist es aber Eigen eines Herrn oder gehört es einem Gotteshaus, aus dem es nicht herauskommen kann, und kann der Mann damit nicht weiter folgen, so behält der Mann das Gut ohne Dienst auf Lebenszeit, vererbt es auf sein Kind und übt damit Lehnrecht, wenn der Herr dem Mann absagt und nicht der Mann dem Herrn.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "Eigen oder Kirchengut nach Absage des Herrn ohne Dienst behalten und vererben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Is it auer enes herren eghen oder hort it in en godeshus, dar it nicht ut comen ne mach, unde de man dar mede nicht uorbat uolghen ne mach, dat göd behalt de man ane denest to sime liue unde erft it in sin kint unde dot dar lenrecht mede, of de herre deme manne untseghet unde de man den herren nicht.",
+          "beleg": "lehnrecht-76 § 3",
+          "begriffe": [
+            "begriff:absage",
+            "begriff:eigenlehen",
+            "begriff:lehnserbrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-76-s4",
@@ -149,15 +349,54 @@
       },
       "text_ocr": "Swe göd sime herren uplet eder untseget eder im uordelt wirf sulik göd, alse he uan eme heuet, de sal daruen allerhande dinghetes mit sament deme gode, dat he uan eme hadde.",
       "text_original": {
-        "text": "Swe göd sime herren uplet eder untseget eder im uordelt wirf sulik göd, alse he uan eme heuet, de sal daruen allerhande dinghetes mit sament deme gode, dat he uan eme hadde.",
-        "provenienz": "quelle"
+        "text": "Swe göd sime herren uplet eder untseget eder im uordelt wirt sulik göd, alse he uan eme heuet, de sal daruen allerhande dinghetes mit sament deme gode, dat he uan eme hadde.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wirf",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wirt",
+          "beleg_druck": "Druckbild Lübben S. 144"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer seinem Herrn Gut auflässt oder absagt oder wem solches Gut abgesprochen wird, wie er es von ihm hat, der soll aller Gedinge zusammen mit dem Gut entbehren, das er von ihm hatte.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-76-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer seinem Herrn Gut auflässt oder absagt oder wem solches Gut abgesprochen wird, wie er es von ihm hat, der soll aller Gedinge zusammen mit dem Gut entbehren, das er von ihm hatte.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "mit Auflassung, Absage oder Urteil auch alle Gedinge verlieren",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe göd sime herren uplet eder untseget eder im uordelt wirt sulik göd, alse he uan eme heuet, de sal daruen allerhande dinghetes mit sament deme gode, dat he uan eme hadde.",
+          "beleg": "lehnrecht-76 § 4",
+          "begriffe": [
+            "begriff:gedinge",
+            "begriff:absage",
+            "begriff:auflassung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-76-s5",
@@ -180,15 +419,45 @@
       },
       "text_ocr": "De man ne sal den herren noch de herre den manne dor recht nicht untseggen, wan he suluen emc suluen, unde dar na ne sal ir nin den andren schaden binnen enen daghe unde binnen ener nacht.",
       "text_original": {
-        "text": "De man ne sal den herren noch de herre den manne dor recht nicht untseggen, wan he suluen emc suluen, unde dar na ne sal ir nin den andren schaden binnen enen daghe unde binnen ener nacht.",
-        "provenienz": "quelle"
+        "text": "De man ne sal den herren noch de herre den manne dor recht nicht untseggen, wan he suluen eme suluen, unde dar na ne sal ir nin den andren schaden binnen enen daghe unde binnen ener nacht.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "emc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme",
+          "beleg_druck": "Druckbild Lübben S. 144"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Mann soll dem Herrn und der Herr dem Mann von Rechts wegen nur persönlich absagen, und danach soll keiner dem anderen binnen eines Tages und einer Nacht schaden.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-76-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Mann soll dem Herrn und der Herr dem Mann von Rechts wegen nur persönlich absagen, und danach soll keiner dem anderen binnen eines Tages und einer Nacht schaden.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "persönlich absagen, ebenso der Herr, und danach Tag und Nacht Schaden unterlassen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De man ne sal den herren noch de herre den manne dor recht nicht untseggen, wan he suluen eme suluen, unde dar na ne sal ir nin den andren schaden binnen enen daghe unde binnen ener nacht.",
+          "beleg": "lehnrecht-76 § 5",
+          "begriffe": [
+            "begriff:absage",
+            "begriff:treue"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-76-s6",
@@ -213,15 +482,102 @@
       },
       "text_ocr": "Gbebut auer de herre sine sanininghe uppen man eder de man uppen herren, er he eme untsegge, unde untsegbet he eme dan, als he sie beret heuet to ghenes scaden, unde uaret he up ene mit der samninghe, he dot untruwelike, wente de herre sime manne noch de man sime berren mit rade noch mit dade nicht scbaden ne sal, er he em untseggbe. Heren unde mannes valsche rat gheliket wol untruer dat.",
       "text_original": {
-        "text": "Gbebut auer de herre sine sanininghe uppen man eder de man uppen herren, er he eme untsegge, unde untsegbet he eme dan, als he sie beret heuet to ghenes scaden, unde uaret he up ene mit der samninghe, he dot untruwelike, wente de herre sime manne noch de man sime berren mit rade noch mit dade nicht scbaden ne sal, er he em untseggbe. Heren unde mannes valsche rat gheliket wol untruer dat.",
-        "provenienz": "quelle"
+        "text": "Ghebut auer de herre sine samninghe uppen man eder de man uppen herren, er he eme untsegge, unde untseghet he eme dan, als he sic beret heuet to ghenes scaden, unde uaret he up ene mit der samninghe, he dot untruwelike, wente de herre sime manne noch de man sime herren mit rade noch mit dade nicht schaden ne sal, er he em untsegghe. Heren unde mannes valsche rat gheliket wol untruer dat.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Gbebut",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Ghebut",
+          "beleg_druck": "Druckbild Lübben S. 145"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sanininghe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "samninghe",
+          "beleg_druck": "Druckbild Lübben S. 145"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "untsegbet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "untseghet",
+          "beleg_druck": "Druckbild Lübben S. 145"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 145"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herren",
+          "beleg_druck": "Druckbild Lübben S. 145"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "scbaden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schaden",
+          "beleg_druck": "Druckbild Lübben S. 145"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "untseggbe.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "untsegghe.",
+          "beleg_druck": "Druckbild Lübben S. 145"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "valsche rat",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 145",
+          "hinweis": "„valsche“ kursiv, fehlt Hs. (Fn. 1); Fn. 2: Hs. gheliken; Fn. 3: Hs. in truer dat"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Bietet aber der Herr seine Mannschaft gegen den Mann auf oder der Mann gegen den Herrn, bevor er ihm absagt, und sagt er ihm dann ab, nachdem er sich zu dessen Schaden gerüstet hat, und zieht er mit dem Aufgebot gegen ihn, so handelt er untreu, denn der Herr soll seinem Mann und der Mann seinem Herrn weder mit Rat noch mit Tat schaden, bevor er ihm absagt. Falscher Rat von Herrn und Mann gleicht wohl der Untreue.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-76-s6-r1",
+          "typ": "Rechtssatz",
+          "satz": "Bietet aber der Herr seine Mannschaft gegen den Mann auf oder der Mann gegen den Herrn, bevor er ihm absagt, und sagt er ihm dann ab, nachdem er sich zu dessen Schaden gerüstet hat, und zieht er mit dem Aufgebot gegen ihn, so handelt er untreu, denn der Herr soll seinem Mann und der Mann seinem Herrn weder mit Rat noch mit Tat schaden, bevor er ihm absagt.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "als Herr oder Mann vor der Absage gegen den anderen rüsten; es ist Untreue",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ghebut auer de herre sine samninghe uppen man eder de man uppen herren, er he eme untsegge, unde untseghet he eme dan, als he sic beret heuet to ghenes scaden, unde uaret he up ene mit der samninghe, he dot untruwelike, wente de herre sime manne noch de man sime herren mit rade noch mit dade nicht schaden ne sal, er he em untsegghe.",
+          "beleg": "lehnrecht-76 § 6",
+          "begriffe": [
+            "begriff:absage",
+            "begriff:treue"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-76-s7",
@@ -247,16 +603,138 @@
       },
       "text_ocr": "Bedet de man leydes den berren uan emc unde to eme to comenc, alse he eme untsegghen wil, dat sal he eme gheuen. Weygheret hes (f 1351') mit unrechte, so untseege eme de man to sime nesten hus eder to sime nesten houe, dat it boren, de dar inne sin, oder he untseggbe eme, dar des landes richtere unde berren degbedinc hebbet, unde late sime herren sin god up in der suluen stad. Deses untseggendes sal de man tuch hebben an twen des berren manneu, of hes bedarf, unde ne sal deme berren nicht scaden binnen ses weken. Dit sulue do de herre, of he den manne dus untsegbet. Wil is auer de man uorseken, dat he sime herren untsegbet hebbe aldus, des mot de man bet unschuldich werden, den is ene de herre mote uor tughen, lieft he eme untsegbet in sine antworde, unde of de herre den heuet sin göd uorlent, dar he to ieghenwarde was.",
       "text_original": {
-        "text": "Bedet de man leydes den berren uan emc unde to eme to comenc, alse he eme untsegghen wil, dat sal he eme gheuen. Weygheret hes (f 1351') mit unrechte, so untseege eme de man to sime nesten hus eder to sime nesten houe, dat it boren, de dar inne sin, oder he untseggbe eme, dar des landes richtere unde berren degbedinc hebbet, unde late sime herren sin god up in der suluen stad. Deses untseggendes sal de man tuch hebben an twen des berren manneu, of hes bedarf, unde ne sal deme berren nicht scaden binnen ses weken. Dit sulue do de herre, of he den manne dus untsegbet. Wil is auer de man uorseken, dat he sime herren untsegbet hebbe aldus, des mot de man bet unschuldich werden, den is ene de herre mote uor tughen, lieft he eme untsegbet in sine antworde, unde of de herre den heuet sin göd uorlent, dar he to ieghenwarde was.",
-        "provenienz": "quelle"
+        "text": "Bedet de man leydes den herren uan eme unde to eme to comene, alse he eme untsegghen wil, dat sal he eme gheuen. Weygheret hes mit unrechte, so untsecge eme de man to sime nesten hus eder to sime nesten houe, dat it horen, de dar inne sin, oder he untsegghe eme, dar des landes richtere unde herren deghedinc hebbet, unde late sime herren sin god up in der suluen stad. Deses untseggendes sal de man tuch hebben an twen des herren mannen, of hes bedarf, unde ne sal deme herren nicht scaden binnen ses weken. Dit sulue do de herre, of he den manne dus untseghet. Wil is auer de man uorseken, dat he sime herren untseghet hebbe aldus, des mot de man bet unschuldich werden, den is ene de herre mote uortughen, heft he eme untseghet in sine antworde, unde of de herre den heuet sin göd uorlent, dar he to ieghenwarde was.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "Weygheret hes (f 1351') mit",
-          "lesung": "Weygheret hes mit",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
+          "ocr": "berren uan",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herren uan",
+          "beleg_druck": "Druckbild Lübben S. 145"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "emc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme",
+          "beleg_druck": "Druckbild Lübben S. 145"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "comenc,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "comene,",
+          "beleg_druck": "Druckbild Lübben S. 145"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "(f 1351') mit",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mit",
+          "beleg_druck": "Druckbild Lübben S. 145"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "untseege",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "untsecge",
+          "beleg_druck": "Druckbild Lübben S. 145"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "boren,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "horen,",
+          "beleg_druck": "Druckbild Lübben S. 145"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "untseggbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "untsegghe",
+          "beleg_druck": "Druckbild Lübben S. 145"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berren degbedinc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herren deghedinc",
+          "beleg_druck": "Druckbild Lübben S. 145"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berren manneu,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herren mannen,",
+          "beleg_druck": "Druckbild Lübben S. 145"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berren nicht",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herren nicht",
+          "beleg_druck": "Druckbild Lübben S. 145"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "untsegbet.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "untseghet.",
+          "beleg_druck": "Druckbild Lübben S. 145"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "untsegbet hebbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "untseghet hebbe",
+          "beleg_druck": "Druckbild Lübben S. 145"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uor tughen, lieft",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uortughen, heft",
+          "beleg_druck": "Druckbild Lübben S. 145"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "untsegbet in",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "untseghet in",
+          "beleg_druck": "Druckbild Lübben S. 145"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "he",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 145",
+          "hinweis": "„heft he“: Fn. 4: Es ist zu lesen: he ne heft (oder hebbe), wie die anderen Hss. haben; „sin“ fehlt Hs. (Fn. 1)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
           "provenienz": "ki-entwurf"
         }
       ],
@@ -264,7 +742,65 @@
         "text": "Bittet der Mann den Herrn um Geleit von ihm weg und zu ihm hin, wenn er ihm absagen will, so soll er es ihm geben. Verweigert er es zu Unrecht, so sage ihm der Mann in seinem nächsten Haus oder seinem nächsten Hof ab, so dass es die hören, die darin sind, oder er sage ihm dort ab, wo der Landrichter und Herren Gericht halten, und lasse seinem Herrn sein Gut am selben Ort auf. Für diese Absage soll der Mann Zeugnis an zwei Mannen des Herrn haben, wenn er es braucht, und soll dem Herrn binnen sechs Wochen nicht schaden. Dasselbe tue der Herr, wenn er dem Mann so absagt. Will aber der Mann leugnen, dass er seinem Herrn so abgesagt habe, so kann sich der Mann leichter entlasten, als der Herr es ihm bezeugen kann – es sei denn, er hat ihm in seiner Gegenwart abgesagt, oder der Herr hat sein Gut in seiner Gegenwart weiterverliehen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-76-s7-r1",
+          "typ": "Rechtssatz",
+          "satz": "Bittet der Mann den Herrn um Geleit von ihm weg und zu ihm hin, wenn er ihm absagen will, so soll er es ihm geben.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "dem absagenden Mann Geleit geben",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Bedet de man leydes den herren uan eme unde to eme to comene, alse he eme untsegghen wil, dat sal he eme gheuen.",
+          "beleg": "lehnrecht-76 § 7",
+          "begriffe": [
+            "begriff:absage",
+            "begriff:geleit"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-76-s7-r2",
+          "typ": "Rechtssatz",
+          "satz": "Verweigert er es zu Unrecht, so sage ihm der Mann in seinem nächsten Haus oder seinem nächsten Hof ab, so dass es die hören, die darin sind, oder er sage ihm dort ab, wo der Landrichter und Herren Gericht halten, und lasse seinem Herrn sein Gut am selben Ort auf.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "bei verweigertem Geleit im Haus des Herrn oder vor Gericht absagen und das Gut auflassen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Weygheret hes mit unrechte, so untsecge eme de man to sime nesten hus eder to sime nesten houe, dat it horen, de dar inne sin, oder he untsegghe eme, dar des landes richtere unde herren deghedinc hebbet, unde late sime herren sin god up in der suluen stad.",
+          "beleg": "lehnrecht-76 § 7",
+          "begriffe": [
+            "begriff:absage",
+            "begriff:auflassung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-76-s7-r3",
+          "typ": "Rechtssatz",
+          "satz": "Für diese Absage soll der Mann Zeugnis an zwei Mannen des Herrn haben, wenn er es braucht, und soll dem Herrn binnen sechs Wochen nicht schaden.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "zwei Zeugen der Absage haben und sechs Wochen Schaden unterlassen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Deses untseggendes sal de man tuch hebben an twen des herren mannen, of hes bedarf, unde ne sal deme herren nicht scaden binnen ses weken.",
+          "beleg": "lehnrecht-76 § 7",
+          "begriffe": [
+            "begriff:absage",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-76-s8",
@@ -289,15 +825,105 @@
       },
       "text_ocr": "Tud en man sin göd ut kegben sinen herren, dat eme uordelt was, de heuet al gedinghe, dat eme was gbelent, dar mede utghetoghen. Lent auer eme de herre dat god anderwarf, dat he mit rechte uorloren hadde, an dem gbedinghe ne heuet he nicht, dat he eme lent hadde, he ne uutfad anderwarf na ghedinges rechte.",
       "text_original": {
-        "text": "Tud en man sin göd ut kegben sinen herren, dat eme uordelt was, de heuet al gedinghe, dat eme was gbelent, dar mede utghetoghen. Lent auer eme de herre dat god anderwarf, dat he mit rechte uorloren hadde, an dem gbedinghe ne heuet he nicht, dat he eme lent hadde, he ne uutfad anderwarf na ghedinges rechte.",
-        "provenienz": "quelle"
+        "text": "Tud en man sin göd ut keghen sinen herren, dat eme uordelt was, de heuet al gedinghe, dat eme was ghelent, dar mede utghetoghen. Lent auer eme de herre dat god anderwarf, dat he mit rechte uorloren hadde, an dem ghedinghe ne heuet he nicht, dat he eme lent hadde, he ne untfad anderwarf na ghedinges rechte.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "kegben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "keghen",
+          "beleg_druck": "Druckbild Lübben S. 145"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbelent,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghelent,",
+          "beleg_druck": "Druckbild Lübben S. 145"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbedinghe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghedinghe",
+          "beleg_druck": "Druckbild Lübben S. 145"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uutfad",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "untfad",
+          "beleg_druck": "Druckbild Lübben S. 145"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ut",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 145",
+          "hinweis": "„ut keghen“: Fn. 5: Hs. kighen; „eme“ fehlt Hs. (Fn. 1)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Zieht ein Mann sein Gut gegen seinen Herrn heraus, das ihm abgesprochen war, so hat er alle Gedinge, die ihm verliehen waren, damit mit herausgezogen. Verleiht ihm aber der Herr das Gut, das er mit Recht verloren hatte, ein zweites Mal, so hat er an dem Gedinge, das er ihm verliehen hatte, kein Recht, es sei denn, er empfängt es erneut nach Gedingerecht.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-76-s8-r1",
+          "typ": "Rechtssatz",
+          "satz": "Zieht ein Mann sein Gut gegen seinen Herrn heraus, das ihm abgesprochen war, so hat er alle Gedinge, die ihm verliehen waren, damit mit herausgezogen.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "mit dem ausgezogenen Gut auch die Gedinge zurückerhalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Tud en man sin göd ut keghen sinen herren, dat eme uordelt was, de heuet al gedinghe, dat eme was ghelent, dar mede utghetoghen.",
+          "beleg": "lehnrecht-76 § 8",
+          "begriffe": [
+            "begriff:ausziehen",
+            "begriff:gedinge"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-76-s8-r2",
+          "typ": "Rechtssatz",
+          "satz": "Verleiht ihm aber der Herr das Gut, das er mit Recht verloren hatte, ein zweites Mal, so hat er an dem Gedinge, das er ihm verliehen hatte, kein Recht, es sei denn, er empfängt es erneut nach Gedingerecht.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "bei Neuverleihung verlorenen Gutes die Gedinge nicht zurückerhalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Lent auer eme de herre dat god anderwarf, dat he mit rechte uorloren hadde, an dem ghedinghe ne heuet he nicht, dat he eme lent hadde, he ne untfad anderwarf na ghedinges rechte.",
+          "beleg": "lehnrecht-76 § 8",
+          "begriffe": [
+            "begriff:gedinge",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-3",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 3,
   "zitierform": "Ldr. III 3",
@@ -17,21 +17,45 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:strafe",
+      "begriff:schadensersatz"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:schwangere",
+      "rolle:unzurechnungsfaehiger",
+      "rolle:vormund"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-65",
+      "art": "inhaltlich",
+      "grund": "Kinder",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-4",
+      "art": "inhaltlich",
+      "grund": "Unzurechnungsfähige",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-3-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 3 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXIII"
+      },
       "luebben": {
         "seite": "65",
         "zeile": 27,
@@ -49,15 +73,63 @@
       },
       "text_ocr": "Men ne sal ouer nin wif richten, de leuendich kint dreghet, hogher den to hut unde to hare. Ouer rechten doren unde sinnelosen man ne sal men oc nicht richten, wen se auer scaden dot, ere uoreniunde sal dat gelden.",
       "text_original": {
-        "text": "Men ne sal ouer nin wif richten, de leuendich kint dreghet, hogher den to hut unde to hare. Ouer rechten doren unde sinnelosen man ne sal men oc nicht richten, wen se auer scaden dot, ere uoreniunde sal dat gelden.",
-        "provenienz": "quelle"
+        "text": "Men ne sal ouer nin wif richten, de leuendich kint dreghet, hogher den to hut unde to hare. Ouer rechten doren unde sinnelosen man ne sal men oc nicht richten, wen se auer scaden dot, ere uoremunde sal dat gelden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uoreniunde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uoremunde",
+          "beleg_druck": "Druckbild Lübben S. 65"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Über eine Frau, die ein lebendes Kind trägt, soll man nicht höher richten als an Haut und Haar. Über wirkliche Toren und sinnlose Menschen soll man auch nicht richten; richten sie aber Schaden an, so soll ihr Vormund ihn ersetzen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-3-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Über eine Frau, die ein lebendes Kind trägt, soll man nicht höher richten als an Haut und Haar.",
+          "adressat": "rolle:schwangere",
+          "modalitaet": "darf_nicht",
+          "handlung": "höher als an Haut und Haar gerichtet werden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Men ne sal ouer nin wif richten, de leuendich kint dreghet, hogher den to hut unde to hare.",
+          "beleg": "lr-iii-3 § 1",
+          "begriffe": [
+            "begriff:strafe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-3-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Über wirkliche Toren und sinnlose Menschen soll man auch nicht richten; richten sie aber Schaden an, so soll ihr Vormund ihn ersetzen.",
+          "adressat": "rolle:unzurechnungsfaehiger",
+          "modalitaet": "darf_nicht",
+          "handlung": "gerichtet werden; der Vormund ersetzt den Schaden",
+          "objekt": null,
+          "objekt_rolle": "rolle:vormund",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ouer rechten doren unde sinnelosen man ne sal men oc nicht richten, wen se auer scaden dot, ere uoremunde sal dat gelden.",
+          "beleg": "lr-iii-3 § 1",
+          "begriffe": [
+            "begriff:strafe",
+            "begriff:schadensersatz"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

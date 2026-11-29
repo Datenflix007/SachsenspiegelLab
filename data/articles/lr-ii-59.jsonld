@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-59",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 59,
   "zitierform": "Ldr. II 59",
@@ -17,21 +17,48 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:zins",
+      "begriff:strasse",
+      "begriff:muehle",
+      "begriff:gewaehrschaft"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:zinsmann",
+      "rolle:lehnsherr",
+      "rolle:erbe",
+      "rolle:reisender"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-54",
+      "art": "inhaltlich",
+      "grund": "Zinsleute",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-ii-53",
+      "art": "inhaltlich",
+      "grund": "Abzug des Zinsmanns",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-59-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 59 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "60",
         "zeile": 4,
@@ -49,22 +76,80 @@
       },
       "text_ocr": "Wil en herre wisen sinen tinsman uan sinen gode, de to den gode nicht gheborn nis, dat sal he eme cundeghen to lechlmissen. Dat sulue sal de man don, ofte he dat laut laten wil.",
       "text_original": {
-        "text": "Wil en herre wisen sinen tinsman uan sinen gode, de to den gode nicht gheborn nis, dat sal he eme cundeghen to lechlmissen. Dat sulue sal de man don, ofte he dat laut laten wil.",
-        "provenienz": "quelle"
+        "text": "Wil en herre wisen sinen tinsman uan sinen gode, de to den göde nicht gheborn nis, dat sal he eme cundeghen to lechtmissen. Dat sulue sal de man don, ofte he dat lant laten wil.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gode nicht",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göde nicht",
+          "beleg_druck": "Druckbild Lübben S. 60"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lechlmissen.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lechtmissen.",
+          "beleg_druck": "Druckbild Lübben S. 60"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "laut",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lant",
+          "beleg_druck": "Druckbild Lübben S. 60"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sinen tinsman",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 60",
+          "hinweis": "„sinen“ kursiv, fehlt im Text; in der Tafel steht es (Fn. 1)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Will ein Herr seinen Zinsmann, der nicht zu dem Gut geboren ist, von seinem Gut weisen, so soll er es ihm zu Lichtmess ankündigen. Dasselbe soll der Mann tun, wenn er das Land aufgeben will.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-59-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Will ein Herr seinen Zinsmann, der nicht zu dem Gut geboren ist, von seinem Gut weisen, so soll er es ihm zu Lichtmess ankündigen. Dasselbe soll der Mann tun, wenn er das Land aufgeben will.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "dem Zinsmann zu Lichtmess kündigen, ebenso dieser dem Herrn",
+          "objekt": null,
+          "objekt_rolle": "rolle:zinsmann",
+          "bedingung": "wenn der Zinsmann nicht zu dem Gut geboren ist",
+          "ausnahme": null,
+          "wortlaut": "Wil en herre wisen sinen tinsman uan sinen gode, de to den göde nicht gheborn nis, dat sal he eme cundeghen to lechtmissen. Dat sulue sal de man don, ofte he dat lant laten wil.",
+          "beleg": "lr-ii-59 § 1",
+          "begriffe": [
+            "begriff:zins"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-59-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. II 59 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "60",
         "zeile": 7,
@@ -83,22 +168,123 @@
       },
       "text_ocr": "Steift de tinsman des berren, sin eme tred in sine stede nnde ghelt uan den gode, alse ghene solde. Streft oc de herre, de man gift sinen tins, den he den herren ghelouet hadde, gbenemc, an den dat god gript, unde ne bedarf nemencs, de ene ghewere wan sine ploch.",
       "text_original": {
-        "text": "Steift de tinsman des berren, sin eme tred in sine stede nnde ghelt uan den gode, alse ghene solde. Streft oc de herre, de man gift sinen tins, den he den herren ghelouet hadde, gbenemc, an den dat god gript, unde ne bedarf nemencs, de ene ghewere wan sine ploch.",
-        "provenienz": "quelle"
+        "text": "Sterft de tinsman des herren, sin erue tred in sine stede unde ghelt uan den gode, alse ghene solde. Streft oc de herre, de man gift sinen tins, den he den herren ghelouet hadde, gheneme, an den dat göd gript, unde ne bedarf nemenes, de ene ghewere wan sine ploch.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Steift",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Sterft",
+          "beleg_druck": "Druckbild Lübben S. 60"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berren,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herren,",
+          "beleg_druck": "Druckbild Lübben S. 60"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eme tred",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "erue tred",
+          "beleg_druck": "Druckbild Lübben S. 60"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nnde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 60"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbenemc,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheneme,",
+          "beleg_druck": "Druckbild Lübben S. 60"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "god gript,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göd gript,",
+          "beleg_druck": "Druckbild Lübben S. 60"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nemencs,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nemenes,",
+          "beleg_druck": "Druckbild Lübben S. 60"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Stirbt der Zinsmann des Herrn, so tritt sein Erbe an seine Stelle und gibt von dem Gut, was jener geben sollte. Stirbt der Herr, so gibt der Mann seinen Zins, den er dem Herrn versprochen hatte, dem, an den das Gut fällt, und braucht niemanden als Gewährsmann außer seinem Pflug.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-59-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Stirbt der Zinsmann des Herrn, so tritt sein Erbe an seine Stelle und gibt von dem Gut, was jener geben sollte.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "darf",
+          "handlung": "an die Stelle des verstorbenen Zinsmanns treten und zinst weiter",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sterft de tinsman des herren, sin erue tred in sine stede unde ghelt uan den gode, alse ghene solde.",
+          "beleg": "lr-ii-59 § 2",
+          "begriffe": [
+            "begriff:zins",
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-59-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Stirbt der Herr, so gibt der Mann seinen Zins, den er dem Herrn versprochen hatte, dem, an den das Gut fällt, und braucht niemanden als Gewährsmann außer seinem Pflug.",
+          "adressat": "rolle:zinsmann",
+          "modalitaet": "muss",
+          "handlung": "nach dem Tod des Herrn dem Nachfolger zinsen und braucht keinen Gewährsmann als den Pflug",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Streft oc de herre, de man gift sinen tins, den he den herren ghelouet hadde, gheneme, an den dat göd gript, unde ne bedarf nemenes, de ene ghewere wan sine ploch.",
+          "beleg": "lr-ii-59 § 2",
+          "begriffe": [
+            "begriff:zins",
+            "begriff:gewaehrschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-59-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. II 59 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "60",
         "zeile": 12,
@@ -116,15 +302,138 @@
       },
       "text_ocr": "Des coninghes strate sal sin also bred, dat en waghen den anderen rnmen moghe. De ydele waghen rume den ladenen, unde de min gbeladene den swarren; de ridene wike den waghene unde de gande den ridenen. Sin se auer in enen enghen wrcghe eder up ener brueghen, unde iaghet men enen ridenen eder to uot, so sal de waghen stille stan, bet se uore comen moghen. Swelik waghen erst uppe de bruegen cumpt, de sal erst ouer ghan, he si idel eder gbeladen.",
       "text_original": {
-        "text": "Des coninghes strate sal sin also bred, dat en waghen den anderen rnmen moghe. De ydele waghen rume den ladenen, unde de min gbeladene den swarren; de ridene wike den waghene unde de gande den ridenen. Sin se auer in enen enghen wrcghe eder up ener brueghen, unde iaghet men enen ridenen eder to uot, so sal de waghen stille stan, bet se uore comen moghen. Swelik waghen erst uppe de bruegen cumpt, de sal erst ouer ghan, he si idel eder gbeladen.",
-        "provenienz": "quelle"
+        "text": "Des coninghes strate sal sin also bred, dat en waghen den anderen rumen moghe. De ydele waghen rume den ladenen, unde de min gheladene den swarren; de ridene wike den waghene unde de gande den ridenen. Sin se auer in enen enghen weghe eder up ener brucghen, unde iaghet men enen ridenen eder to uot, so sal de waghen stille stan, bet se uore comen moghen. Swelik waghen erst uppe de brucgen cumpt, de sal erst ouer ghan, he si idel eder gheladen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "rnmen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "rumen",
+          "beleg_druck": "Druckbild Lübben S. 60"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbeladene",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheladene",
+          "beleg_druck": "Druckbild Lübben S. 60"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wrcghe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "weghe",
+          "beleg_druck": "Druckbild Lübben S. 60"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "brueghen,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "brucghen,",
+          "beleg_druck": "Druckbild Lübben S. 60"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bruegen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "brucgen",
+          "beleg_druck": "Druckbild Lübben S. 60"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbeladen.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheladen.",
+          "beleg_druck": "Druckbild Lübben S. 60"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Des Königs Straße soll so breit sein, dass ein Wagen dem anderen ausweichen kann. Der leere Wagen weiche dem beladenen und der weniger beladene dem schwereren; der Reiter weiche dem Wagen und der Fußgänger dem Reiter. Sind sie aber auf einem engen Weg oder auf einer Brücke, und jagt man einem Reiter oder Fußgänger nach, so soll der Wagen stillstehen, bis sie vorbeikommen können. Welcher Wagen zuerst auf die Brücke kommt, der soll zuerst hinüberfahren, ob er leer oder beladen ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-59-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Des Königs Straße soll so breit sein, dass ein Wagen dem anderen ausweichen kann.",
+          "adressat": "rolle:person",
+          "modalitaet": "ist",
+          "handlung": "Des Königs Straße muss so breit sein, dass ein Wagen dem anderen ausweichen kann",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Des coninghes strate sal sin also bred, dat en waghen den anderen rumen moghe.",
+          "beleg": "lr-ii-59 § 3",
+          "begriffe": [
+            "begriff:strasse"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-59-s3-r2",
+          "typ": "Rechtssatz",
+          "satz": "Der leere Wagen weiche dem beladenen und der weniger beladene dem schwereren; der Reiter weiche dem Wagen und der Fußgänger dem Reiter.",
+          "adressat": "rolle:reisender",
+          "modalitaet": "muss",
+          "handlung": "leer dem Beladenen, als Reiter dem Wagen, als Fußgänger dem Reiter ausweichen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De ydele waghen rume den ladenen, unde de min gheladene den swarren; de ridene wike den waghene unde de gande den ridenen.",
+          "beleg": "lr-ii-59 § 3",
+          "begriffe": [
+            "begriff:strasse"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-59-s3-r3",
+          "typ": "Rechtssatz",
+          "satz": "Sind sie aber auf einem engen Weg oder auf einer Brücke, und jagt man einem Reiter oder Fußgänger nach, so soll der Wagen stillstehen, bis sie vorbeikommen können.",
+          "adressat": "rolle:reisender",
+          "modalitaet": "muss",
+          "handlung": "auf engem Weg stehen bleiben, wenn Verfolgte vorbei müssen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sin se auer in enen enghen weghe eder up ener brucghen, unde iaghet men enen ridenen eder to uot, so sal de waghen stille stan, bet se uore comen moghen.",
+          "beleg": "lr-ii-59 § 3",
+          "begriffe": [
+            "begriff:strasse"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-59-s3-r4",
+          "typ": "Rechtssatz",
+          "satz": "Welcher Wagen zuerst auf die Brücke kommt, der soll zuerst hinüberfahren, ob er leer oder beladen ist.",
+          "adressat": "rolle:reisender",
+          "modalitaet": "darf",
+          "handlung": "als Erster auf der Brücke zuerst hinüberfahren",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swelik waghen erst uppe de brucgen cumpt, de sal erst ouer ghan, he si idel eder gheladen.",
+          "beleg": "lr-ii-59 § 3",
+          "begriffe": [
+            "begriff:strasse"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-59-s4",
@@ -150,14 +459,34 @@
       "text_ocr": "De erst to der molen cumpt, de sal erst malen.",
       "text_original": {
         "text": "De erst to der molen cumpt, de sal erst malen.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Wer zuerst zur Mühle kommt, soll zuerst mahlen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-59-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer zuerst zur Mühle kommt, soll zuerst mahlen.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "zuerst mahlen, wenn er zuerst zur Mühle kommt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De erst to der molen cumpt, de sal erst malen.",
+          "beleg": "lr-ii-59 § 4",
+          "begriffe": [
+            "begriff:muehle"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

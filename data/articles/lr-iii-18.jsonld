@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-18",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 18,
   "zitierform": "Ldr. III 18",
@@ -17,21 +17,42 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:verfestung",
+      "begriff:zeugenbeweis",
+      "begriff:koenigsbann"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:verfesteter",
+      "rolle:richter",
+      "rolle:schultheiss",
+      "rolle:fronbote",
+      "rolle:schoeffe"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-4",
+      "art": "inhaltlich",
+      "grund": "Lösung aus der Verfestung",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-18-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 18 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "69",
         "zeile": 27,
@@ -50,31 +71,96 @@
       },
       "text_ocr": "Swe so uor gherichte seghet, he hebbe sie ut der in, 18, uestinghe toghen, unde ne vuleumpt lies nicht mit ghetughe mit deme richtere eder mit deme schulteten eder mit des uronen boden in des lichteres stat unde mit twen mannen, de claghere ne darf nine uestinghe mer up ene tnghen.",
       "text_original": {
-        "text": "Swe so uor gherichte seghet, he hebbe sie ut der in, 18, uestinghe toghen, unde ne vuleumpt lies nicht mit ghetughe mit deme richtere eder mit deme schulteten eder mit des uronen boden in des lichteres stat unde mit twen mannen, de claghere ne darf nine uestinghe mer up ene tnghen.",
-        "provenienz": "quelle"
+        "text": "Swe so uor gherichte seghet, he hebbe sic ut der uestinghe toghen, unde ne vulcumpt hes nicht mit ghetughe mit deme richtere eder mit deme schulteten eder mit des uronen boden in des richteres stat unde mit twen mannen, de claghere ne darf nine uestinghe mer up ene tughen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "ut der in, 18, uestinghe",
-          "lesung": "ut der uestinghe",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 69"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "in, 18, uestinghe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uestinghe",
+          "beleg_druck": "Druckbild Lübben S. 69"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vuleumpt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vulcumpt",
+          "beleg_druck": "Druckbild Lübben S. 69"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lies",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hes",
+          "beleg_druck": "Druckbild Lübben S. 69"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lichteres",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "richteres",
+          "beleg_druck": "Druckbild Lübben S. 69"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tnghen.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tughen.",
+          "beleg_druck": "Druckbild Lübben S. 69"
         }
       ],
       "uebersetzung_frei": {
         "text": "Wer vor Gericht sagt, er habe sich aus der Verfestung gezogen, und es nicht mit Zeugnis des Richters oder des Schultheißen oder des Fronboten an Stelle des Richters und mit zwei Männern beweist, gegen den braucht der Kläger keine Verfestung mehr zu bezeugen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-18-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer vor Gericht sagt, er habe sich aus der Verfestung gezogen, und es nicht mit Zeugnis des Richters oder des Schultheißen oder des Fronboten an Stelle des Richters und mit zwei Männern beweist, gegen den braucht der Kläger keine Verfestung mehr zu bezeugen.",
+          "adressat": "rolle:verfesteter",
+          "modalitaet": "muss",
+          "handlung": "die Lösung mit Richter, Schultheiß oder Fronbote und zwei Männern beweisen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe so uor gherichte seghet, he hebbe sic ut der uestinghe toghen, unde ne vulcumpt hes nicht mit ghetughe mit deme richtere eder mit deme schulteten eder mit des uronen boden in des richteres stat unde mit twen mannen, de claghere ne darf nine uestinghe mer up ene tughen.",
+          "beleg": "lr-iii-18 § 1",
+          "begriffe": [
+            "begriff:verfestung",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-18-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. III 18 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "69",
         "zeile": 31,
@@ -92,15 +178,46 @@
       },
       "text_ocr": "Swe auer under coninghes banne uoruestet wirt, de bedarf twier schepenen unde des richteres to tughe, swan he sie utthud.",
       "text_original": {
-        "text": "Swe auer under coninghes banne uoruestet wirt, de bedarf twier schepenen unde des richteres to tughe, swan he sie utthud.",
-        "provenienz": "quelle"
+        "text": "Swe auer under coninghes banne uoruestet wirt, de bedarf twier schepenen unde des richteres to tughe, swan he sic utthud.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 69"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer aber unter Königsbann verfestet wurde, braucht zwei Schöffen und den Richter als Zeugen, wenn er sich herauszieht.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-18-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer aber unter Königsbann verfestet wurde, braucht zwei Schöffen und den Richter als Zeugen, wenn er sich herauszieht.",
+          "adressat": "rolle:verfesteter",
+          "modalitaet": "muss",
+          "handlung": "unter Königsbann die Lösung mit zwei Schöffen und dem Richter bezeugen",
+          "objekt": null,
+          "objekt_rolle": "rolle:schoeffe",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe auer under coninghes banne uoruestet wirt, de bedarf twier schepenen unde des richteres to tughe, swan he sic utthud.",
+          "beleg": "lr-iii-18 § 2",
+          "begriffe": [
+            "begriff:verfestung",
+            "begriff:koenigsbann",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

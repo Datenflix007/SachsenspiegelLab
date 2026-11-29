@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-83",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 83,
   "zitierform": "Ldr. III 83",
@@ -17,21 +17,47 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:gewaehrschaft",
+      "begriff:auflassung",
+      "begriff:kauf",
+      "begriff:gewere"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:veraeusserer",
+      "rolle:erwerber",
+      "rolle:gewaehrsmann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-9",
+      "art": "inhaltlich",
+      "grund": "Auflassung",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-iii-4",
+      "art": "inhaltlich",
+      "grund": "Kauf",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-83-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 83 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "I",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "92",
         "zeile": 13,
@@ -49,15 +75,53 @@
       },
       "text_ocr": "L Swat men manne eder wiue gift, dat solen se besitten dre daghe. Swat se mit claghe iruorderet, eder uppe se erft wirt, des ne dornen se nicht besitten.",
       "text_original": {
-        "text": "L Swat men manne eder wiue gift, dat solen se besitten dre daghe. Swat se mit claghe iruorderet, eder uppe se erft wirt, des ne dornen se nicht besitten.",
-        "provenienz": "quelle"
+        "text": "Swat men manne eder wiue gift, dat solen se besitten dre daghe. Swat se mit claghe iruorderet, eder uppe se erft wirt, des ne doruen se nicht besitten.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "L Swat",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Swat",
+          "beleg_druck": "Druckbild Lübben S. 92"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dornen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "doruen",
+          "beleg_druck": "Druckbild Lübben S. 92"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Was man Mann oder Frau gibt, das sollen sie drei Tage besitzen. Was sie mit Klage erstreiten oder was ihnen vererbt wird, das brauchen sie nicht zu besitzen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-83-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Was man Mann oder Frau gibt, das sollen sie drei Tage besitzen.",
+          "adressat": "rolle:erwerber",
+          "modalitaet": "muss",
+          "handlung": "Gegebenes drei Tage besitzen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "Erstrittenes und Geerbtes",
+          "wortlaut": "Swat men manne eder wiue gift, dat solen se besitten dre daghe.",
+          "beleg": "lr-iii-83 § 1",
+          "begriffe": [
+            "begriff:auflassung",
+            "begriff:gewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-83-s2",
@@ -84,21 +148,46 @@
       "text_ocr": "Swe en god lent eder lat enen anderen, he sal es eme waren iar unde dach.",
       "text_original": {
         "text": "Swe en god lent eder lat enen anderen, he sal es eme waren iar unde dach.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Wer einem anderen ein Gut leiht oder auflässt, soll es ihm Jahr und Tag gewähren.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-83-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer einem anderen ein Gut leiht oder auflässt, soll es ihm Jahr und Tag gewähren.",
+          "adressat": "rolle:veraeusserer",
+          "modalitaet": "muss",
+          "handlung": "verliehenes oder aufgelassenes Gut Jahr und Tag gewähren",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe en god lent eder lat enen anderen, he sal es eme waren iar unde dach.",
+          "beleg": "lr-iii-83 § 2",
+          "begriffe": [
+            "begriff:gewaehrschaft",
+            "begriff:auflassung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-83-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. III 83 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "II",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "92",
         "zeile": 17,
@@ -116,15 +205,72 @@
       },
       "text_ocr": "Swe eghen eder uarende haue uoreoft, de sal es warent sin de wile he leuet; men sal auer eme dat god laten in sine were to behaldene unde to uorlesene, de wile het uorstan sal; wante he ne mach dar nicht anspreken, den it ie ghenen is, mer ene gaue.",
       "text_original": {
-        "text": "Swe eghen eder uarende haue uoreoft, de sal es warent sin de wile he leuet; men sal auer eme dat god laten in sine were to behaldene unde to uorlesene, de wile het uorstan sal; wante he ne mach dar nicht anspreken, den it ie ghenen is, mer ene gaue.",
-        "provenienz": "quelle"
+        "text": "Swe eghen eder uarende haue uorcoft, de sal es warent sin de wile he leuet; men sal auer eme dat göd laten in sine were to behaldene unde to uorlesene, de wile het uorstan sal; wante he ne mach dar nicht anspreken, den it ie gheuen is, mer ene gaue.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uoreoft,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uorcoft,",
+          "beleg_druck": "Druckbild Lübben S. 92"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "god",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göd",
+          "beleg_druck": "Druckbild Lübben S. 92"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghenen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheuen",
+          "beleg_druck": "Druckbild Lübben S. 92"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "den",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 92",
+          "hinweis": "„den it ie gheuen“: Fn. 1: „ie“ steht übergeschrieben."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer Eigen oder fahrende Habe verkauft, soll dafür Gewährsmann sein, solange er lebt; man soll ihm aber das Gut in seine Gewere zum Behalten oder Verlieren lassen, solange er dafür einstehen soll; denn er kann es nicht anders ansprechen als jemand, dem es je gegeben wurde, nämlich als Gabe.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-83-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer Eigen oder fahrende Habe verkauft, soll dafür Gewährsmann sein, solange er lebt; man soll ihm aber das Gut in seine Gewere zum Behalten oder Verlieren lassen, solange er dafür einstehen soll; denn er kann es nicht anders ansprechen als jemand, dem es je gegeben wurde, nämlich als Gabe.",
+          "adressat": "rolle:veraeusserer",
+          "modalitaet": "muss",
+          "handlung": "für verkauftes Eigen oder Fahrhabe lebenslang Gewähr leisten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe eghen eder uarende haue uorcoft, de sal es warent sin de wile he leuet;",
+          "beleg": "lr-iii-83 § 3",
+          "begriffe": [
+            "begriff:gewaehrschaft",
+            "begriff:kauf",
+            "begriff:eigen",
+            "begriff:fahrende-habe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

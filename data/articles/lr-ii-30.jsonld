@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-30",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 30,
   "zitierform": "Ldr. II 30",
@@ -17,21 +17,38 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:erbe",
+      "begriff:buergschaft",
+      "begriff:zeugenbeweis"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:erbe"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-7",
+      "art": "inhaltlich",
+      "grund": "Gelöbnis",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-30-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 30 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "50",
         "zeile": 17,
@@ -49,15 +66,70 @@
       },
       "text_ocr": "Swe so eme erue to segnet nicht uau sibbe haluen mer uan louedes haluen, dat heft men uor unrecht, men ne moghe tughen, dat dat ^louede uor richte stedeghet si.",
       "text_original": {
-        "text": "Swe so eme erue to segnet nicht uau sibbe haluen mer uan louedes haluen, dat heft men uor unrecht, men ne moghe tughen, dat dat ^louede uor richte stedeghet si.",
-        "provenienz": "quelle"
+        "text": "Swe so eme erue to seghet nicht uan sibbe haluen mer uan louedes haluen, dat heft men uor unrecht, men ne moghe tughen, dat dat gelouede uor richte stedeghet si.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "segnet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "seghet",
+          "beleg_druck": "Druckbild Lübben S. 50"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uau",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uan",
+          "beleg_druck": "Druckbild Lübben S. 50"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "^louede",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gelouede",
+          "beleg_druck": "Druckbild Lübben S. 50"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dat",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 50",
+          "hinweis": "„dat gelouede“: „ge“ kursiv; Fn. 2: Hs. de louede. Vielleicht ist das „de“ gänzlich zu streichen."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer Erbe nicht aufgrund der Verwandtschaft, sondern aufgrund eines Gelöbnisses für sich beansprucht, dem hält man das für Unrecht, es sei denn, man kann bezeugen, dass das Gelöbnis vor Gericht bestätigt wurde.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-30-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer Erbe nicht aufgrund der Verwandtschaft, sondern aufgrund eines Gelöbnisses für sich beansprucht, dem hält man das für Unrecht, es sei denn, man kann bezeugen, dass das Gelöbnis vor Gericht bestätigt wurde.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "Erbe aufgrund eines Gelöbnisses beanspruchen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn das Gelöbnis vor Gericht bestätigt ist",
+          "wortlaut": "Swe so eme erue to seghet nicht uan sibbe haluen mer uan louedes haluen, dat heft men uor unrecht, men ne moghe tughen, dat dat gelouede uor richte stedeghet si.",
+          "beleg": "lr-ii-30 § 1",
+          "begriffe": [
+            "begriff:erbe",
+            "begriff:buergschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

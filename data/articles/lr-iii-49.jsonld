@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-49",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 49,
   "zitierform": "Ldr. III 49",
@@ -17,21 +17,37 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:tierschaden",
+      "begriff:schadensersatz"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:tierhalter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-40",
+      "art": "inhaltlich",
+      "grund": "Tierhalterhaftung",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-49-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 49 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "80",
         "zeile": 9,
@@ -49,24 +65,53 @@
       },
       "text_ocr": "Swelich hunt to uelde gat, den sal men in den banden balden, dor dat he nemende ne schade. Dot he schaden, den sal ghelden de, den de hunt uolghet, eder sin herre, dar he nicht ghelden IIJ, 50. ne mach.",
       "text_original": {
-        "text": "Swelich hunt to uelde gat, den sal men in den banden balden, dor dat he nemende ne schade. Dot he schaden, den sal ghelden de, den de hunt uolghet, eder sin herre, dar he nicht ghelden IIJ, 50. ne mach.",
-        "provenienz": "quelle"
+        "text": "Swelich hunt to uelde gat, den sal men in den banden halden, dor dat he nemende ne schade. Dot he schaden, den sal ghelden de, den de hunt uolghet, eder sin herre, dar he nicht ghelden ne mach.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "ghelden IIJ, 50. ne mach.",
-          "lesung": "ghelden ne mach.",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "balden,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "halden,",
+          "beleg_druck": "Druckbild Lübben S. 80"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "IIJ, 50. ne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ne",
+          "beleg_druck": "Druckbild Lübben S. 80"
         }
       ],
       "uebersetzung_frei": {
         "text": "Jeden Hund, der aufs Feld geht, soll man an der Leine halten, damit er niemandem schadet. Richtet er Schaden an, so soll ihn der ersetzen, dem der Hund folgt, oder sein Herr, wenn jener nicht zahlen kann.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-49-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Jeden Hund, der aufs Feld geht, soll man an der Leine halten, damit er niemandem schadet. Richtet er Schaden an, so soll ihn der ersetzen, dem der Hund folgt, oder sein Herr, wenn jener nicht zahlen kann.",
+          "adressat": "rolle:tierhalter",
+          "modalitaet": "muss",
+          "handlung": "Hunde auf dem Feld an der Leine halten und Schaden ersetzen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swelich hunt to uelde gat, den sal men in den banden halden, dor dat he nemende ne schade. Dot he schaden, den sal ghelden de, den de hunt uolghet, eder sin herre, dar he nicht ghelden ne mach.",
+          "beleg": "lr-iii-49 § 1",
+          "begriffe": [
+            "begriff:tierschaden",
+            "begriff:schadensersatz"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

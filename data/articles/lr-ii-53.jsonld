@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-53",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 53,
   "zitierform": "Ldr. II 53",
@@ -17,14 +17,33 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:gebaeude",
+      "begriff:zins"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:zinsmann",
+      "rolle:erbe"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-21",
+      "art": "inhaltlich",
+      "grund": "Gebäude auf Zinsgut",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-ii-59",
+      "art": "inhaltlich",
+      "grund": "Kündigung",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-53-s1",
@@ -49,15 +68,45 @@
       },
       "text_ocr": "Swat de man heuet uppe uromeden gode, dar he tins af ghift, dat mot he wol afbreken, ofte he dannen uaret, unde sin erue na sinen dode, ane den tun hindene unde uore unde dat hus unde den mes; dat sal de herre losen na der hure core. Ne dot hes nicht, he uort dat ene mit den andren enwech.",
       "text_original": {
-        "text": "Swat de man heuet uppe uromeden gode, dar he tins af ghift, dat mot he wol afbreken, ofte he dannen uaret, unde sin erue na sinen dode, ane den tun hindene unde uore unde dat hus unde den mes; dat sal de herre losen na der hure core. Ne dot hes nicht, he uort dat ene mit den andren enwech.",
-        "provenienz": "quelle"
+        "text": "Swat de man heuet uppe uromeden gode, dar he tins af ghift, dat mot he wol afbreken, ofte he dannen uaret, unde sin erue na sinen dode, ane den tun hindene unde uore unde dat hus unde den mes; dat sal de herre losen na der bure core. Ne dot hes nicht, he uort dat ene mit den andren enwech.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hure",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bure",
+          "beleg_druck": "Druckbild Lübben S. 57"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Was der Mann auf fremdem Gut hat, von dem er Zins gibt, das darf er abbrechen, wenn er wegzieht, und ebenso sein Erbe nach seinem Tod, ausgenommen den Zaun hinten und vorn, das Haus und den Mist; das soll der Herr nach Schätzung der Bauern ablösen. Tut er das nicht, so führt der Mann das eine mit dem anderen weg.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-53-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Was der Mann auf fremdem Gut hat, von dem er Zins gibt, das darf er abbrechen, wenn er wegzieht, und ebenso sein Erbe nach seinem Tod, ausgenommen den Zaun hinten und vorn, das Haus und den Mist; das soll der Herr nach Schätzung der Bauern ablösen. Tut er das nicht, so führt der Mann das eine mit dem anderen weg.",
+          "adressat": "rolle:zinsmann",
+          "modalitaet": "darf",
+          "handlung": "beim Wegzug abbrechen, was er auf dem Gut hat",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "Zaun, Haus und Mist, wenn der Herr sie ablöst",
+          "wortlaut": "Swat de man heuet uppe uromeden gode, dar he tins af ghift, dat mot he wol afbreken, ofte he dannen uaret, unde sin erue na sinen dode, ane den tun hindene unde uore unde dat hus unde den mes; dat sal de herre losen na der bure core. Ne dot hes nicht, he uort dat ene mit den andren enwech.",
+          "beleg": "lr-ii-53 § 1",
+          "begriffe": [
+            "begriff:gebaeude",
+            "begriff:zins"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

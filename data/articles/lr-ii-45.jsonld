@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-45",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 45,
   "zitierform": "Ldr. II 45",
@@ -17,21 +17,38 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:gerichtspflicht",
+      "begriff:verfestung",
+      "begriff:klage"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:beklagter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-67",
+      "art": "inhaltlich",
+      "grund": "Verfestung",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-45-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 45 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "55",
         "zeile": 14,
@@ -50,14 +67,36 @@
       "text_ocr": "Swen men schuldeghet uor gherichte an sine antwarde, wirt he dincvluchtich, he is in der claghe uorwunnen. Is he um ungherichte beschuldeghet, men sal ene to hant uoruesten.",
       "text_original": {
         "text": "Swen men schuldeghet uor gherichte an sine antwarde, wirt he dincvluchtich, he is in der claghe uorwunnen. Is he um ungherichte beschuldeghet, men sal ene to hant uoruesten.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Wen man in seiner Anwesenheit vor Gericht beschuldigt und wer dann vor dem Ding flieht, der ist in der Klage überwunden. Ist er wegen eines Verbrechens beschuldigt, so soll man ihn sofort verfesten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-45-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wen man in seiner Anwesenheit vor Gericht beschuldigt und wer dann vor dem Ding flieht, der ist in der Klage überwunden. Ist er wegen eines Verbrechens beschuldigt, so soll man ihn sofort verfesten.",
+          "adressat": "rolle:beklagter",
+          "modalitaet": "wird",
+          "handlung": "bei Dingflucht in der Klage überwunden, bei Ungericht sofort verfestet",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swen men schuldeghet uor gherichte an sine antwarde, wirt he dincvluchtich, he is in der claghe uorwunnen. Is he um ungherichte beschuldeghet, men sal ene to hant uoruesten.",
+          "beleg": "lr-ii-45 § 1",
+          "begriffe": [
+            "begriff:klage",
+            "begriff:verfestung",
+            "begriff:ungericht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

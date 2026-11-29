@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-17",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 17,
   "zitierform": "Lnr. 17",
@@ -17,21 +17,38 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:belehnung",
+      "begriff:verschweigung"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsherr",
+      "rolle:lehnsmann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-13",
+      "art": "inhaltlich",
+      "grund": "Lehnsgewere",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-17-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 17 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "108",
         "zeile": 25,
@@ -50,14 +67,44 @@
       "text_ocr": "Swelikes mannes göd de herre enwech lent in sine antworde, des dat god is, ane des mannes rechte wedersprake, nin recht ne mach he mer an deme gode bereden, des len it er was.",
       "text_original": {
         "text": "Swelikes mannes göd de herre enwech lent in sine antworde, des dat god is, ane des mannes rechte wedersprake, nin recht ne mach he mer an deme gode bereden, des len it er was.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wessen Gut der Herr in dessen Gegenwart weiterverleiht, ohne rechten Widerspruch des Mannes, dem das Gut gehört, der kann an dem Gut kein Recht mehr beweisen, dessen Lehen es zuvor war.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-17-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wessen Gut der Herr in dessen Gegenwart weiterverleiht, ohne rechten Widerspruch des Mannes, dem das Gut gehört, der kann an dem Gut kein Recht mehr beweisen, dessen Lehen es zuvor war.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "sein Lehen verlieren, wenn es in seiner Gegenwart unwidersprochen weiterverliehen wird",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swelikes mannes göd de herre enwech lent in sine antworde, des dat god is, ane des mannes rechte wedersprake, nin recht ne mach he mer an deme gode bereden, des len it er was.",
+          "beleg": "lehnrecht-17 § 1",
+          "begriffe": [
+            "begriff:belehnung",
+            "begriff:verschweigung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

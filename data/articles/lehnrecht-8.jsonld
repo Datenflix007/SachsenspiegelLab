@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-8",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 8,
   "zitierform": "Lnr. 8",
@@ -17,21 +17,39 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:gemeinschaftsgut",
+      "begriff:reichsdienst",
+      "begriff:gewette"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsmann",
+      "rolle:lehnsherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-32",
+      "art": "inhaltlich",
+      "grund": "Gemeinsames Lehen",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-8-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 8 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "104",
         "zeile": 23,
@@ -49,22 +67,89 @@
       },
       "text_ocr": "Of se twene mit enen lene belent des gödes wat le«t eneme manne, ir ne weder ne mach au den andren an deme göde sime manne nicht uordelen noch uplaten sinen herren, also als it deine andren scade, de wile se an deme gode unbedelt sin.",
       "text_original": {
-        "text": "Of se twene mit enen lene belent des gödes wat le«t eneme manne, ir ne weder ne mach au den andren an deme göde sime manne nicht uordelen noch uplaten sinen herren, also als it deine andren scade, de wile se an deme gode unbedelt sin.",
-        "provenienz": "quelle"
+        "text": "Of se twene mit enen lene belent des gödes wat lent eneme manne, ir ne weder ne mach an den andren an deme göde sime manne nicht uordelen noch uplaten sinen herren, also als it deme andren scade, de wile se an deme gode unbedelt sin.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "le«t",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lent",
+          "beleg_druck": "Druckbild Lübben S. 104"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "au",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "an",
+          "beleg_druck": "Druckbild Lübben S. 104"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deme",
+          "beleg_druck": "Druckbild Lübben S. 104"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lene belent",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 104",
+          "hinweis": "„belent“ kursiv, fehlt Hs. (Fn. 1); Fn. 4: Taf. twe; Fn. 5: Hs. let; Fn. 6: Hs. eme"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Sind zwei mit einem Lehen belehnt und verleihen sie davon einem Mann etwas, so kann keiner von beiden dem anderen an dem Gut seinen Mann verwirken oder ihn seinem Herrn auflassen, so dass es dem anderen schadet, solange sie an dem Gut ungeteilt sind.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-8-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Sind zwei mit einem Lehen belehnt und verleihen sie davon einem Mann etwas, so kann keiner von beiden dem anderen an dem Gut seinen Mann verwirken oder ihn seinem Herrn auflassen, so dass es dem anderen schadet, solange sie an dem Gut ungeteilt sind.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf_nicht",
+          "handlung": "als ungeteilter Mitbelehnter dem anderen zum Schaden das Gut aufgeben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Of se twene mit enen lene belent des gödes wat lent eneme manne, ir ne weder ne mach an den andren an deme göde sime manne nicht uordelen noch uplaten sinen herren, also als it deme andren scade, de wile se an deme gode unbedelt sin.",
+          "beleg": "lehnrecht-8 § 1",
+          "begriffe": [
+            "begriff:gemeinschaftsgut",
+            "begriff:auflassung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-8-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 8 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "104",
         "zeile": 27,
@@ -82,15 +167,102 @@
       },
       "text_ocr": "De herre mot wol sinen mannen beden mit ordelen, de en göd uan eme hebbet, dat se sie binnen ses wTeken besceden, dat bet wete, uppe wen be sines denstes se, unde ne dot ses nicht, se werdet wecldehaft dar umme, unde men uordelt en ere göd,, of en ere here mit lenreebte uolghet.",
       "text_original": {
-        "text": "De herre mot wol sinen mannen beden mit ordelen, de en göd uan eme hebbet, dat se sie binnen ses wTeken besceden, dat bet wete, uppe wen be sines denstes se, unde ne dot ses nicht, se werdet wecldehaft dar umme, unde men uordelt en ere göd,, of en ere here mit lenreebte uolghet.",
-        "provenienz": "quelle"
+        "text": "De herre mot wol sinen mannen beden mit ordelen, de en göd uan eme hebbet, dat se sic binnen ses weken besceden, dat het wete, uppe wen he sines denstes se, unde ne dot ses nicht, se werdet weddehaft dar umme, unde men uordelt en ere göd, of en ere here mit lenrechte uolghet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 104"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wTeken",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "weken",
+          "beleg_druck": "Druckbild Lübben S. 104"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bet wete,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "het wete,",
+          "beleg_druck": "Druckbild Lübben S. 104"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be sines",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he sines",
+          "beleg_druck": "Druckbild Lübben S. 104"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wecldehaft",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "weddehaft",
+          "beleg_druck": "Druckbild Lübben S. 104"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "göd,,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göd,",
+          "beleg_druck": "Druckbild Lübben S. 104"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lenreebte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lenrechte",
+          "beleg_druck": "Druckbild Lübben S. 104"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Herr kann seinen Lehnsleuten, die ein Gut von ihm haben, mit Urteilen gebieten, sich binnen sechs Wochen zu erklären, damit er wisse, von wem er seinen Dienst erwarten kann; tun sie es nicht, so werden sie deswegen gewettepflichtig, und man spricht ihnen ihr Gut ab, wenn ihr Herr es nach Lehnrecht verfolgt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-8-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Herr kann seinen Lehnsleuten, die ein Gut von ihm haben, mit Urteilen gebieten, sich binnen sechs Wochen zu erklären, damit er wisse, von wem er seinen Dienst erwarten kann; tun sie es nicht, so werden sie deswegen gewettepflichtig, und man spricht ihnen ihr Gut ab, wenn ihr Herr es nach Lehnrecht verfolgt.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf",
+          "handlung": "Mitbelehnten gebieten, sich binnen sechs Wochen über den Dienst zu erklären",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De herre mot wol sinen mannen beden mit ordelen, de en göd uan eme hebbet, dat se sic binnen ses weken besceden, dat het wete, uppe wen he sines denstes se, unde ne dot ses nicht, se werdet weddehaft dar umme, unde men uordelt en ere göd, of en ere here mit lenrechte uolghet.",
+          "beleg": "lehnrecht-8 § 2",
+          "begriffe": [
+            "begriff:gemeinschaftsgut",
+            "begriff:reichsdienst",
+            "begriff:gewette"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

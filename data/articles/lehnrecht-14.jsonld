@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-14",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 14,
   "zitierform": "Lnr. 14",
@@ -17,21 +17,41 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:lehnsgewere",
+      "begriff:lehnsfolge",
+      "begriff:zeugenbeweis",
+      "begriff:gewaehrschaft"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsherr",
+      "rolle:oberherr",
+      "rolle:lehnsmann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-15",
+      "art": "inhaltlich",
+      "grund": "Folge an den Oberherrn",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-14-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 14 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "107",
         "zeile": 13,
@@ -49,22 +69,106 @@
       },
       "text_ocr": "En göd mach manighes herren, sin, also dat it en uan den andren Lebbc; doch mot enes de ghewere sin. Swet in mit unde in gulde heuet vnde den tins dar ut nimpt, it si wif eder man, de heuet de ghewere dar an; deme sal men dar af antworden, of dar ieman uppe niisse-dot. Doch ne het dat nyn recht were, dat de man mit ghewalt besit, ofte men de walt iruolghet mit rechter claghe unde dat ghetughen mach.",
       "text_original": {
-        "text": "En göd mach manighes herren, sin, also dat it en uan den andren Lebbc; doch mot enes de ghewere sin. Swet in mit unde in gulde heuet vnde den tins dar ut nimpt, it si wif eder man, de heuet de ghewere dar an; deme sal men dar af antworden, of dar ieman uppe niisse-dot. Doch ne het dat nyn recht were, dat de man mit ghewalt besit, ofte men de walt iruolghet mit rechter claghe unde dat ghetughen mach.",
-        "provenienz": "quelle"
+        "text": "En göd mach manighes herren sin, also dat it en uan den andren hebbe; doch mot enes de ghewere sin. Swet in nut unde in gulde heuet vnde den tins dar ut nimpt, it si wif eder man, de heuet de ghewere dar an; deme sal men dar af antworden, of dar ieman uppe missedot. Doch ne het dat nyn recht were, dat de man mit ghewalt besit, ofte men de walt iruolghet mit rechter claghe unde dat ghetughen mach.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "herren,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herren",
+          "beleg_druck": "Druckbild Lübben S. 107"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Lebbc;",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hebbe;",
+          "beleg_druck": "Druckbild Lübben S. 107"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mit unde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nut unde",
+          "beleg_druck": "Druckbild Lübben S. 107"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "niisse-dot.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "missedot.",
+          "beleg_druck": "Druckbild Lübben S. 107"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Ein Gut kann vielen Herren gehören, so dass es einer vom anderen hat; doch muss einer die Gewere haben. Wer es nutzt und den Zins daraus nimmt, sei es Frau oder Mann, der hat die Gewere daran; ihm soll man dafür antworten, wenn sich jemand daran vergeht. Doch ist das keine rechte Gewere, die ein Mann mit Gewalt besitzt, wenn man die Gewalt mit rechter Klage verfolgt und bezeugen kann.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-14-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer es nutzt und den Zins daraus nimmt, sei es Frau oder Mann, der hat die Gewere daran; ihm soll man dafür antworten, wenn sich jemand daran vergeht.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "ist",
+          "handlung": "mit Nutzung und Zinsbezug in der Gewere des Gutes",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swet in nut unde in gulde heuet vnde den tins dar ut nimpt, it si wif eder man, de heuet de ghewere dar an; deme sal men dar af antworden, of dar ieman uppe missedot.",
+          "beleg": "lehnrecht-14 § 1",
+          "begriffe": [
+            "begriff:lehnsgewere"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-14-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Doch ist das keine rechte Gewere, die ein Mann mit Gewalt besitzt, wenn man die Gewalt mit rechter Klage verfolgt und bezeugen kann.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "gewaltsamen, eingeklagten Besitz als rechte Gewere behaupten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Doch ne het dat nyn recht were, dat de man mit ghewalt besit, ofte men de walt iruolghet mit rechter claghe unde dat ghetughen mach.",
+          "beleg": "lehnrecht-14 § 1",
+          "begriffe": [
+            "begriff:lehnsgewere",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-14-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 14 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "107",
         "zeile": 20,
@@ -82,15 +186,101 @@
       },
       "text_ocr": "Seghet eme en man göd uan enen andren herren an in sines herren ieghenwarde uan deme het heuet, heuet es de Lerre tncL siner manne, an deme gode ne heuet de man nin recht mer, gLene ne bebaldet, uan deme Let eine to segbet.",
       "text_original": {
-        "text": "Seghet eme en man göd uan enen andren herren an in sines herren ieghenwarde uan deme het heuet, heuet es de Lerre tncL siner manne, an deme gode ne heuet de man nin recht mer, gLene ne bebaldet, uan deme Let eine to segbet.",
-        "provenienz": "quelle"
+        "text": "Seghet eme en man göd uan enen andren herren an in sines herren ieghenwarde uan deme het heuet, heuet es de herre tuch siner manne, an deme gode ne heuet de man nin recht mer, ghene ne behaldet, uan deme het eme to seghet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Lerre",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre",
+          "beleg_druck": "Druckbild Lübben S. 107"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tncL",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tuch",
+          "beleg_druck": "Druckbild Lübben S. 107"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gLene",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghene",
+          "beleg_druck": "Druckbild Lübben S. 107"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bebaldet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "behaldet,",
+          "beleg_druck": "Druckbild Lübben S. 107"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Let",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "het",
+          "beleg_druck": "Druckbild Lübben S. 107"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme",
+          "beleg_druck": "Druckbild Lübben S. 107"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "segbet.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "seghet.",
+          "beleg_druck": "Druckbild Lübben S. 107"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Spricht ein Mann ein Gut in Gegenwart seines Herrn, von dem er es hat, einem anderen Herrn zu, und hat der Herr dafür das Zeugnis seiner Mannen, so hat der Mann an dem Gut kein Recht mehr; jener, dem er es zuspricht, behält es auch nicht.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-14-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Spricht ein Mann ein Gut in Gegenwart seines Herrn, von dem er es hat, einem anderen Herrn zu, und hat der Herr dafür das Zeugnis seiner Mannen, so hat der Mann an dem Gut kein Recht mehr; jener, dem er es zuspricht, behält es auch nicht.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "das Gut verlieren, wenn er es vor seinem Herrn einem anderen Herrn zuspricht",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Seghet eme en man göd uan enen andren herren an in sines herren ieghenwarde uan deme het heuet, heuet es de herre tuch siner manne, an deme gode ne heuet de man nin recht mer, ghene ne behaldet, uan deme het eme to seghet.",
+          "beleg": "lehnrecht-14 § 2",
+          "begriffe": [
+            "begriff:lehnsgewere",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-14-s3",
@@ -116,22 +306,172 @@
       },
       "text_ocr": "Dar umme ne sal niman sines lenes gheweren benomen uor deme ouersten herren, de wile lies mit lenrechte weygLeren mach; wante de man nis nicht plichtich umme sines herren god den ouersten herren to antwordene, dat he an sinen weren heuet, al si he oc wol sin man. Mach auer de ouerste Lerre tugLen, dat sin man eme dat god upgLelaten Lcbbc eder eme mit reclite uordelt si, gliene, de de gliewere dar an Leuet, mot dat göd uorstan unde eme uolgLen an den ouersten Lerren»",
       "text_original": {
-        "text": "Dar umme ne sal niman sines lenes gheweren benomen uor deme ouersten herren, de wile lies mit lenrechte weygLeren mach; wante de man nis nicht plichtich umme sines herren god den ouersten herren to antwordene, dat he an sinen weren heuet, al si he oc wol sin man. Mach auer de ouerste Lerre tugLen, dat sin man eme dat god upgLelaten Lcbbc eder eme mit reclite uordelt si, gliene, de de gliewere dar an Leuet, mot dat göd uorstan unde eme uolgLen an den ouersten Lerren»",
-        "provenienz": "quelle"
+        "text": "Dar umme ne sal niman sines lenes gheweren benomen uor deme ouersten herren, de wile hes mit lenrechte weygheren mach; wante de man nis nicht plichtich umme sines herren god den ouersten herren to antwordene, dat he an sinen weren heuet, al si he oc wol sin man. Mach auer de ouerste herre tughen, dat sin man eme dat god upghelaten hebbe eder eme mit rechte uordelt si, ghene, de de ghewere dar an heuet, mot dat göd uorstan unde eme uolghen an den ouersten herren.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lies",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hes",
+          "beleg_druck": "Druckbild Lübben S. 107"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "weygLeren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "weygheren",
+          "beleg_druck": "Druckbild Lübben S. 107"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Lerre tugLen,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre tughen,",
+          "beleg_druck": "Druckbild Lübben S. 107"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "upgLelaten",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "upghelaten",
+          "beleg_druck": "Druckbild Lübben S. 107"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Lcbbc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hebbe",
+          "beleg_druck": "Druckbild Lübben S. 107"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "reclite",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "rechte",
+          "beleg_druck": "Druckbild Lübben S. 107"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gliene,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghene,",
+          "beleg_druck": "Druckbild Lübben S. 107"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gliewere",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghewere",
+          "beleg_druck": "Druckbild Lübben S. 107"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Leuet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "heuet,",
+          "beleg_druck": "Druckbild Lübben S. 107"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uolgLen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uolghen",
+          "beleg_druck": "Druckbild Lübben S. 107"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Lerren»",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herren.",
+          "beleg_druck": "Druckbild Lübben S. 107"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dat",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 107",
+          "hinweis": "„dat god upghelaten“: „he oc“ und „god“ kursiv, fehlen Hs. (Fn. 2)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Darum soll niemand vor dem obersten Herrn die Gewährsleute seines Lehens benennen, solange er es nach Lehnrecht verweigern kann; denn der Mann ist nicht verpflichtet, dem obersten Herrn wegen des Gutes seines Herrn zu antworten, das er in seiner Gewere hat, auch wenn er sein Mann ist. Kann aber der oberste Herr bezeugen, dass ihm sein Mann das Gut aufgelassen hat oder dass es ihm mit Recht abgesprochen ist, so muss der, der die Gewere daran hat, das Gut vertreten und ihm an den obersten Herrn folgen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-14-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Darum soll niemand vor dem obersten Herrn die Gewährsleute seines Lehens benennen, solange er es nach Lehnrecht verweigern kann; denn der Mann ist nicht verpflichtet, dem obersten Herrn wegen des Gutes seines Herrn zu antworten, das er in seiner Gewere hat, auch wenn er sein Mann ist.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "die Antwort über das Gut seines Herrn vor dem obersten Herrn verweigern",
+          "objekt": null,
+          "objekt_rolle": "rolle:oberherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Dar umme ne sal niman sines lenes gheweren benomen uor deme ouersten herren, de wile hes mit lenrechte weygheren mach; wante de man nis nicht plichtich umme sines herren god den ouersten herren to antwordene, dat he an sinen weren heuet, al si he oc wol sin man.",
+          "beleg": "lehnrecht-14 § 3",
+          "begriffe": [
+            "begriff:lehnsgericht",
+            "begriff:gewaehrschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-14-s3-r2",
+          "typ": "Rechtssatz",
+          "satz": "Kann aber der oberste Herr bezeugen, dass ihm sein Mann das Gut aufgelassen hat oder dass es ihm mit Recht abgesprochen ist, so muss der, der die Gewere daran hat, das Gut vertreten und ihm an den obersten Herrn folgen.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "dem obersten Herrn folgen, wenn diesem das Gut aufgelassen oder zugesprochen ist",
+          "objekt": null,
+          "objekt_rolle": "rolle:oberherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Mach auer de ouerste herre tughen, dat sin man eme dat god upghelaten hebbe eder eme mit rechte uordelt si, ghene, de de ghewere dar an heuet, mot dat göd uorstan unde eme uolghen an den ouersten herren.",
+          "beleg": "lehnrecht-14 § 3",
+          "begriffe": [
+            "begriff:lehnsfolge",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-14-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Lnr. 14 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "X",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XI"
+      },
       "luebben": {
         "seite": "107",
         "zeile": 32,
@@ -149,15 +489,177 @@
       },
       "text_ocr": "Swenne en man sime Lerren göd besäet unde it eme untseglict uor sinen mannen, dat he uan eme heuet, dat god sal sime herren ledich sin. Heuet auer het uorlent unde underwint es sie de ouerste herre, de man, det göd in gheweren heuet, de Bai sinen herren mit ordelen Dianen, dat he sin göd aorsta unde des ouersten herren ansprake irleggbe mit rechte; dat sal lic don durch recht binnen ses weken. Weygberet auer de herre des to dondc weder recht, de man uolghe an den ouersten herren sime göde unde nc uorlese dar mede nicht, of it sin herre dar na behalde.",
       "text_original": {
-        "text": "Swenne en man sime Lerren göd besäet unde it eme untseglict uor sinen mannen, dat he uan eme heuet, dat god sal sime herren ledich sin. Heuet auer het uorlent unde underwint es sie de ouerste herre, de man, det göd in gheweren heuet, de Bai sinen herren mit ordelen Dianen, dat he sin göd aorsta unde des ouersten herren ansprake irleggbe mit rechte; dat sal lic don durch recht binnen ses weken. Weygberet auer de herre des to dondc weder recht, de man uolghe an den ouersten herren sime göde unde nc uorlese dar mede nicht, of it sin herre dar na behalde.",
-        "provenienz": "quelle"
+        "text": "Swenne en man sime Lerren göd besact unde it eme untseghet uor sinen mannen, dat he uan eme heuet, dat god sal sime herren ledich sin. Heuet auer het uorlent unde underwint es sic de ouerste herre, de man, det göd in gheweren heuet, de sal sinen herren mit ordelen manen, dat he sin göd uorsta unde des ouersten herren ansprake irlegghe mit rechte; dat sal he don durch recht binnen ses weken. Weygheret auer de herre des to donde weder recht, de man uolghe an den ouersten herren sime göde unde ne uorlese dar mede nicht, of it sin herre dar na behalde.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "besäet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "besact",
+          "beleg_druck": "Druckbild Lübben S. 107–108"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "untseglict",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "untseghet",
+          "beleg_druck": "Druckbild Lübben S. 107–108"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 107–108"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Bai",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sal",
+          "beleg_druck": "Druckbild Lübben S. 107–108"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Dianen,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "manen,",
+          "beleg_druck": "Druckbild Lübben S. 107–108"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "aorsta",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uorsta",
+          "beleg_druck": "Druckbild Lübben S. 107–108"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "irleggbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "irlegghe",
+          "beleg_druck": "Druckbild Lübben S. 107–108"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lic don",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he don",
+          "beleg_druck": "Druckbild Lübben S. 107–108"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Weygberet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Weygheret",
+          "beleg_druck": "Druckbild Lübben S. 107–108"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dondc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "donde",
+          "beleg_druck": "Druckbild Lübben S. 107–108"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ne",
+          "beleg_druck": "Druckbild Lübben S. 107–108"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "auer het uorlent",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 107–108",
+          "hinweis": "Fn. 4: Hs. Leuet"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wenn ein Mann seinem Herrn das Gut, das er von ihm hat, vor seinen Mannen bestreitet und es ihm abspricht, so soll das Gut seinem Herrn frei sein. Hat er es aber weiterverliehen und bemächtigt sich der oberste Herr dessen, so soll der Mann, der das Gut in Gewere hat, seinen Herrn mit Urteilen mahnen, dass er sein Gut vertrete und die Ansprache des obersten Herrn mit Recht widerlege; das soll er von Rechts wegen binnen sechs Wochen tun. Verweigert der Herr das gegen das Recht, so folge der Mann mit seinem Gut dem obersten Herrn und verliere damit nichts, auch wenn sein Herr es danach behält.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-14-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wenn ein Mann seinem Herrn das Gut, das er von ihm hat, vor seinen Mannen bestreitet und es ihm abspricht, so soll das Gut seinem Herrn frei sein.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "das seinem Herrn abgesprochene Gut an diesen verlieren",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swenne en man sime Lerren göd besact unde it eme untseghet uor sinen mannen, dat he uan eme heuet, dat god sal sime herren ledich sin.",
+          "beleg": "lehnrecht-14 § 4",
+          "begriffe": [
+            "begriff:lehnsgewere"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-14-s4-r2",
+          "typ": "Rechtssatz",
+          "satz": "Hat er es aber weiterverliehen und bemächtigt sich der oberste Herr dessen, so soll der Mann, der das Gut in Gewere hat, seinen Herrn mit Urteilen mahnen, dass er sein Gut vertrete und die Ansprache des obersten Herrn mit Recht widerlege; das soll er von Rechts wegen binnen sechs Wochen tun.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "auf Mahnung das Gut seines Mannes binnen sechs Wochen gegen den obersten Herrn vertreten",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Heuet auer het uorlent unde underwint es sic de ouerste herre, de man, det göd in gheweren heuet, de sal sinen herren mit ordelen manen, dat he sin göd uorsta unde des ouersten herren ansprake irlegghe mit rechte; dat sal he don durch recht binnen ses weken.",
+          "beleg": "lehnrecht-14 § 4",
+          "begriffe": [
+            "begriff:gewaehrschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-14-s4-r3",
+          "typ": "Rechtssatz",
+          "satz": "Verweigert der Herr das gegen das Recht, so folge der Mann mit seinem Gut dem obersten Herrn und verliere damit nichts, auch wenn sein Herr es danach behält.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "bei verweigerter Vertretung dem obersten Herrn folgen",
+          "objekt": null,
+          "objekt_rolle": "rolle:oberherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Weygheret auer de herre des to donde weder recht, de man uolghe an den ouersten herren sime göde unde ne uorlese dar mede nicht, of it sin herre dar na behalde.",
+          "beleg": "lehnrecht-14 § 4",
+          "begriffe": [
+            "begriff:lehnsfolge"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-i-68",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-i",
   "artikel": 68,
   "zitierform": "Ldr. I 68",
@@ -17,21 +17,47 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:verfestung",
+      "begriff:ungericht",
+      "begriff:zweikampf"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:verfesteter",
+      "rolle:richter",
+      "rolle:fronbote",
+      "rolle:bauermeister"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-67",
+      "art": "inhaltlich",
+      "grund": "Ladung und Verfestung",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-i-66",
+      "art": "inhaltlich",
+      "grund": "Überführung des Verfesteten",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-i-68-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. I 68 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "36",
         "zeile": 29,
@@ -49,22 +75,56 @@
       },
       "text_ocr": "Dor anders nine clagke ne sal men den man uoruesten ane umbe de, de an dat lif eder an de hant gad.",
       "text_original": {
-        "text": "Dor anders nine clagke ne sal men den man uoruesten ane umbe de, de an dat lif eder an de hant gad.",
-        "provenienz": "quelle"
+        "text": "Dor anders nine claghe ne sal men den man uoruesten ane umbe de, de an dat lif eder an de hant gad.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "clagke",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "claghe",
+          "beleg_druck": "Druckbild Lübben S. 36"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wegen keiner anderen Klage soll man jemanden verfesten als wegen einer, die an Leib oder Hand geht.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-68-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wegen keiner anderen Klage soll man jemanden verfesten als wegen einer, die an Leib oder Hand geht.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "verfestet werden, außer wegen Klagen an Leib oder Hand",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Dor anders nine claghe ne sal men den man uoruesten ane umbe de, de an dat lif eder an de hant gad.",
+          "beleg": "lr-i-68 § 1",
+          "begriffe": [
+            "begriff:verfestung",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-68-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. I 68 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "36",
         "zeile": 31,
@@ -82,15 +142,54 @@
       },
       "text_ocr": "Swe auer den andren mit cnuppelen sleyt, so dat eme de slaghe swillet, oder we den andren blotrinnighe maket ane vleschwunden, claghet het den richtere, eder des uronen boden, eder den burmestere unde den buren, unde bewiset het in der verschen dat, unde ne cumpt ghene nicht uore binnen sinen rechten deghedinghen sie to antwerdende eder to beterende na reghte, men sal ene uoruesten.",
       "text_original": {
-        "text": "Swe auer den andren mit cnuppelen sleyt, so dat eme de slaghe swillet, oder we den andren blotrinnighe maket ane vleschwunden, claghet het den richtere, eder des uronen boden, eder den burmestere unde den buren, unde bewiset het in der verschen dat, unde ne cumpt ghene nicht uore binnen sinen rechten deghedinghen sie to antwerdende eder to beterende na reghte, men sal ene uoruesten.",
-        "provenienz": "quelle"
+        "text": "Swe auer den andren mit cnuppelen sleyt, so dat eme de slaghe swillet, oder we den andren blotrinnighe maket ane vleschwunden, claghet het den richtere, eder des uronen boden, eder den burmestere unde den buren, unde bewiset het in der verschen dat, unde ne cumpt ghene nicht uore binnen sinen rechten deghedinghen sic to antwerdende eder to beterende na reghte, men sal ene uoruesten.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 36–37"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "den buren",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 36–37",
+          "hinweis": "„n“ kursiv; Fn. (2/3): Hs. de"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer aber einen anderen mit Knüppeln schlägt, so dass die Schläge anschwellen, oder wer einen anderen blutig schlägt ohne Fleischwunde: Klagt der Verletzte es dem Richter oder dem Fronboten oder dem Bauermeister und den Bauern, zeigt er es bei frischer Tat vor und erscheint der Täter nicht binnen seiner rechten Fristen, um sich zu verantworten oder nach Recht Buße zu leisten, so soll man ihn verfesten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-68-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer aber einen anderen mit Knüppeln schlägt, so dass die Schläge anschwellen, oder wer einen anderen blutig schlägt ohne Fleischwunde: Klagt der Verletzte es dem Richter oder dem Fronboten oder dem Bauermeister und den Bauern, zeigt er es bei frischer Tat vor und erscheint der Täter nicht binnen seiner rechten Fristen, um sich zu verantworten oder nach Recht Buße zu leisten, so soll man ihn verfesten.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "wegen Knüppelschlägen oder Blutwunden verfestet, wenn er nicht fristgerecht erscheint",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn die Tat sofort geklagt und vorgezeigt wurde",
+          "ausnahme": null,
+          "wortlaut": "Swe auer den andren mit cnuppelen sleyt, so dat eme de slaghe swillet, oder we den andren blotrinnighe maket ane vleschwunden, claghet het den richtere, eder des uronen boden, eder den burmestere unde den buren, unde bewiset het in der verschen dat, unde ne cumpt ghene nicht uore binnen sinen rechten deghedinghen sic to antwerdende eder to beterende na reghte, men sal ene uoruesten.",
+          "beleg": "lr-i-68 § 2",
+          "begriffe": [
+            "begriff:verfestung",
+            "begriff:ungericht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-68-s3",
@@ -115,22 +214,55 @@
       },
       "text_ocr": "Mit der blodighen wunden ane vleschwunden eder dan mit den naren der wunden unde mit campliken worden magh en man den anderen to campe uam",
       "text_original": {
-        "text": "Mit der blodighen wunden ane vleschwunden eder dan mit den naren der wunden unde mit campliken worden magh en man den anderen to campe uam",
-        "provenienz": "quelle"
+        "text": "Mit der blodighen wunden ane vleschwunden eder dan mit den naren der wunden unde mit campliken worden magh en man den anderen to campe uan.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uam",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uan.",
+          "beleg_druck": "Druckbild Lübben S. 37"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Mit einer blutigen Wunde ohne Fleischwunde, oder auch mit den Narben der Wunde und mit den förmlichen Kampfworten, kann ein Mann den anderen zum Kampf fordern.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-68-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Mit einer blutigen Wunde ohne Fleischwunde, oder auch mit den Narben der Wunde und mit den förmlichen Kampfworten, kann ein Mann den anderen zum Kampf fordern.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "mit Blutwunde oder Narben und Kampfworten zum Kampf fordern",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Mit der blodighen wunden ane vleschwunden eder dan mit den naren der wunden unde mit campliken worden magh en man den anderen to campe uan.",
+          "beleg": "lr-i-68 § 3",
+          "begriffe": [
+            "begriff:zweikampf"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-68-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Ldr. I 68 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "37",
         "zeile": 6,
@@ -148,15 +280,45 @@
       },
       "text_ocr": "Ane uleschwunden mach men enen man oc doden eder lernen mit slaghen eder mit stoten eder mit worpen, unde anders to manigher wis, dar he hant eder lif an uorboret vnde der uestinghe schult.",
       "text_original": {
-        "text": "Ane uleschwunden mach men enen man oc doden eder lernen mit slaghen eder mit stoten eder mit worpen, unde anders to manigher wis, dar he hant eder lif an uorboret vnde der uestinghe schult.",
-        "provenienz": "quelle"
+        "text": "Ane uleschwunden mach men enen man oc doden eder lemen mit slaghen eder mit stoten eder mit worpen, unde anders to manigher wis, dar he hant eder lif an uorboret vnde der uestinghe schult.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lernen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lemen",
+          "beleg_druck": "Druckbild Lübben S. 37"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Auch ohne Fleischwunde kann man einen Menschen töten oder lähmen, mit Schlägen, Stößen, Würfen und auf vielerlei andere Weise, wodurch man Hand oder Leben verwirkt und der Verfestung verfällt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-68-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Auch ohne Fleischwunde kann man einen Menschen töten oder lähmen, mit Schlägen, Stößen, Würfen und auf vielerlei andere Weise, wodurch man Hand oder Leben verwirkt und der Verfestung verfällt.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "auch für Tötung oder Lähmung ohne Fleischwunde Hand oder Leben verwirken und der Verfestung verfallen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ane uleschwunden mach men enen man oc doden eder lemen mit slaghen eder mit stoten eder mit worpen, unde anders to manigher wis, dar he hant eder lif an uorboret vnde der uestinghe schult.",
+          "beleg": "lr-i-68 § 4",
+          "begriffe": [
+            "begriff:verfestung",
+            "begriff:ungericht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-i-68-s5",
@@ -181,15 +343,70 @@
       },
       "text_ocr": "Umbe wellekerhande schult de man uoruestet wirt, wirt he in der uestinghe uanghen unde uor richte bracht, it geyt eme an den lif, ofte he der dat vnde der uestinghe uertughet wirt. Tut he auer sie ut der uestinghe unde cumpt he ungheuanghen uor gherichte, he cumpt to sinen rechte, also ofte he ne uoruestet ne wurde.",
       "text_original": {
-        "text": "Umbe wellekerhande schult de man uoruestet wirt, wirt he in der uestinghe uanghen unde uor richte bracht, it geyt eme an den lif, ofte he der dat vnde der uestinghe uertughet wirt. Tut he auer sie ut der uestinghe unde cumpt he ungheuanghen uor gherichte, he cumpt to sinen rechte, also ofte he ne uoruestet ne wurde.",
-        "provenienz": "quelle"
+        "text": "Umbe wellekerhande schult de man uoruestet wirt, wirt he in der uestinghe uanghen unde uor richte bracht, it geyt eme an den lif, ofte he der dat vnde der uestinghe uertüghet wirt. Tut he auer sic ut der uestinghe unde cumpt he ungheuanghen uor gherichte, he cumpt to sinen rechte, also ofte he ne uoruestet ne wurde.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uertughet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uertüghet",
+          "beleg_druck": "Druckbild Lübben S. 37"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 37"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Aus welchem Grund auch immer jemand verfestet wird: Wird er während der Verfestung gefangen und vor Gericht gebracht, so geht es ihm ans Leben, wenn er der Tat und der Verfestung überführt wird. Löst er sich aber aus der Verfestung und erscheint ungefangen vor Gericht, so erhält er sein Recht, als wäre er nie verfestet worden.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-i-68-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wird ein Verfesteter gefangen vor Gericht gebracht und der Tat und der Verfestung überführt, geht es ihm ans Leben.",
+          "adressat": "rolle:verfesteter",
+          "modalitaet": "wird",
+          "handlung": "am Leben gestraft, wenn er gefangen vor Gericht kommt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn er der Tat und der Verfestung überführt wird",
+          "ausnahme": null,
+          "wortlaut": "wirt he in der uestinghe uanghen unde uor richte bracht, it geyt eme an den lif, ofte he der dat vnde der uestinghe uertüghet wirt.",
+          "beleg": "lr-i-68 § 5",
+          "begriffe": [
+            "begriff:verfestung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-i-68-s5-r2",
+          "typ": "Rechtssatz",
+          "satz": "Löst sich ein Verfesteter aus der Verfestung und erscheint ungefangen vor Gericht, erhält er sein Recht, als wäre er nie verfestet worden.",
+          "adressat": "rolle:verfesteter",
+          "modalitaet": "darf",
+          "handlung": "zu seinem Recht kommen, wenn er sich löst und ungefangen erscheint",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Tut he auer sic ut der uestinghe unde cumpt he ungheuanghen uor gherichte, he cumpt to sinen rechte, also ofte he ne uoruestet ne wurde.",
+          "beleg": "lr-i-68 § 5",
+          "begriffe": [
+            "begriff:verfestung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

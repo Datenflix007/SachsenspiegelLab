@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-32",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 32,
   "zitierform": "Ldr. III 32",
@@ -17,21 +17,50 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:unfreiheit",
+      "begriff:eid",
+      "begriff:zeugenbeweis",
+      "begriff:gewere",
+      "begriff:gewette"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:eigenmann",
+      "rolle:freier-herr",
+      "rolle:zugezogener",
+      "rolle:erbe",
+      "rolle:richter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-16",
+      "art": "inhaltlich",
+      "grund": "Freilassung",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-iii-42",
+      "art": "inhaltlich",
+      "grund": "Ursprung der Unfreiheit",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-32-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 32 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "IIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "72",
         "zeile": 16,
@@ -49,22 +78,56 @@
       },
       "text_ocr": "Swelik incomen man sie uri seghet, den sal men uor uri hebben, men ne moghe ene mit tughe uorlegghen.",
       "text_original": {
-        "text": "Swelik incomen man sie uri seghet, den sal men uor uri hebben, men ne moghe ene mit tughe uorlegghen.",
-        "provenienz": "quelle"
+        "text": "Swelik incomen man sic uri seghet, den sal men uor uri hebben, men ne moghe ene mit tughe uorlegghen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 72"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Jeder zugezogene Mann, der sich frei nennt, den soll man für frei halten, es sei denn, man kann ihn mit Zeugen widerlegen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-32-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Jeder zugezogene Mann, der sich frei nennt, den soll man für frei halten, es sei denn, man kann ihn mit Zeugen widerlegen.",
+          "adressat": "rolle:zugezogener",
+          "modalitaet": "ist",
+          "handlung": "als frei zu halten, wenn er sich frei nennt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn man ihn mit Zeugen widerlegt",
+          "wortlaut": "Swelik incomen man sic uri seghet, den sal men uor uri hebben, men ne moghe ene mit tughe uorlegghen.",
+          "beleg": "lr-iii-32 § 1",
+          "begriffe": [
+            "begriff:unfreiheit",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-32-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. III 32 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "V",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "72",
         "zeile": 18,
@@ -82,15 +145,61 @@
       },
       "text_ocr": "Swe sie uri seghet unde en ander seghet, he si sin eghen, so dat he sie eme gheuen hebbe, des mot ghene wol unschuldicb werden, it ne si uor gherichte sehen.",
       "text_original": {
-        "text": "Swe sie uri seghet unde en ander seghet, he si sin eghen, so dat he sie eme gheuen hebbe, des mot ghene wol unschuldicb werden, it ne si uor gherichte sehen.",
-        "provenienz": "quelle"
+        "text": "Swe sic uri seghet unde en ander seghet, he si sin eghen, so dat he sic eme gheuen hebbe, des mot ghene wol unschuldich werden, it ne si uor gherichte sehen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie uri",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic uri",
+          "beleg_druck": "Druckbild Lübben S. 72"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie eme",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic eme",
+          "beleg_druck": "Druckbild Lübben S. 72"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "unschuldicb",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unschuldich",
+          "beleg_druck": "Druckbild Lübben S. 72"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Nennt sich jemand frei und sagt ein anderer, er sei sein Eigenmann, weil er sich ihm ergeben habe, so kann jener sich mit seinem Unschuldseid befreien, es sei denn, es ist vor Gericht geschehen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-32-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Nennt sich jemand frei und sagt ein anderer, er sei sein Eigenmann, weil er sich ihm ergeben habe, so kann jener sich mit seinem Unschuldseid befreien, es sei denn, es ist vor Gericht geschehen.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "sich gegen behauptete Ergebung in Eigenschaft mit Unschuldseid befreien",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn es vor Gericht geschah",
+          "wortlaut": "Swe sic uri seghet unde en ander seghet, he si sin eghen, so dat he sic eme gheuen hebbe, des mot ghene wol unschuldich werden, it ne si uor gherichte sehen.",
+          "beleg": "lr-iii-32 § 2",
+          "begriffe": [
+            "begriff:unfreiheit",
+            "begriff:unschuldseid"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-32-s3",
@@ -116,14 +225,35 @@
       "text_ocr": "Sprict he auer, dat he sin ingheborene eghen si, he mot ene behalden uppen hilighen mit twen sinen eghenen mannen.",
       "text_original": {
         "text": "Sprict he auer, dat he sin ingheborene eghen si, he mot ene behalden uppen hilighen mit twen sinen eghenen mannen.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Sagt jener aber, er sei sein angeborener Eigenmann, so muss er ihn mit Eid auf die Heiligen und zwei seiner Eigenleute behaupten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-32-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Sagt jener aber, er sei sein angeborener Eigenmann, so muss er ihn mit Eid auf die Heiligen und zwei seiner Eigenleute behaupten.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "den angeborenen Eigenmann mit Eid und zwei Eigenleuten behaupten",
+          "objekt": null,
+          "objekt_rolle": "rolle:eigenmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sprict he auer, dat he sin ingheborene eghen si, he mot ene behalden uppen hilighen mit twen sinen eghenen mannen.",
+          "beleg": "lr-iii-32 § 3",
+          "begriffe": [
+            "begriff:unfreiheit",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-32-s4",
@@ -148,15 +278,53 @@
       },
       "text_ocr": "Sprict ene en andere here an, ieghen den mot he ene behalden sulf scuede siner ghenoten eder warhafter lüde.",
       "text_original": {
-        "text": "Sprict ene en andere here an, ieghen den mot he ene behalden sulf scuede siner ghenoten eder warhafter lüde.",
-        "provenienz": "quelle"
+        "text": "Sprict ene en andere here an, ieghen den mot he ene behalden sulf seuede siner ghenoten eder warhafter lüde.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "scuede",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "seuede",
+          "beleg_druck": "Druckbild Lübben S. 72"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Spricht ihn ein anderer Herr an, so muss er ihn gegen diesen selbsiebt mit seinesgleichen oder glaubwürdigen Leuten behaupten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-32-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Spricht ihn ein anderer Herr an, so muss er ihn gegen diesen selbsiebt mit seinesgleichen oder glaubwürdigen Leuten behaupten.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "den Eigenmann gegen einen anderen Herrn selbsiebt behaupten",
+          "objekt": null,
+          "objekt_rolle": "rolle:eigenmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sprict ene en andere here an, ieghen den mot he ene behalden sulf seuede siner ghenoten eder warhafter lüde.",
+          "beleg": "lr-iii-32 § 4",
+          "begriffe": [
+            "begriff:unfreiheit",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-32-s5",
@@ -182,14 +350,36 @@
       "text_ocr": "Mach auer ghene sulf seuede sin uri behalden, de sine maghe sin, dre uan uader unde dre uan moder, he behalt sin uri unde uorleghet en al eren tuch.",
       "text_original": {
         "text": "Mach auer ghene sulf seuede sin uri behalden, de sine maghe sin, dre uan uader unde dre uan moder, he behalt sin uri unde uorleghet en al eren tuch.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Kann aber jener selbsiebt mit seinen Verwandten, drei von väterlicher und drei von mütterlicher Seite, seine Freiheit behaupten, so behält er seine Freiheit und widerlegt ihr ganzes Zeugnis.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-32-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Kann aber jener selbsiebt mit seinen Verwandten, drei von väterlicher und drei von mütterlicher Seite, seine Freiheit behaupten, so behält er seine Freiheit und widerlegt ihr ganzes Zeugnis.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "seine Freiheit selbsiebt mit drei Vater- und drei Muttermagen behaupten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Mach auer ghene sulf seuede sin uri behalden, de sine maghe sin, dre uan uader unde dre uan moder, he behalt sin uri unde uorleghet en al eren tuch.",
+          "beleg": "lr-iii-32 § 5",
+          "begriffe": [
+            "begriff:unfreiheit",
+            "begriff:zeugenbeweis",
+            "begriff:sippe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-32-s6",
@@ -215,21 +405,56 @@
       "text_ocr": "We de were heuet an enen manne, de mot ene mit mereme rechte uortughen dan ghene, de der ghewere daruet.",
       "text_original": {
         "text": "We de were heuet an enen manne, de mot ene mit mereme rechte uortughen dan ghene, de der ghewere daruet.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "de der ghewere",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 72",
+          "hinweis": "Fn. 2: Hs. dar"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer die Gewere an einem Mann hat, kann ihn mit besserem Recht überführen als der, der keine Gewere hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-32-s6-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer die Gewere an einem Mann hat, kann ihn mit besserem Recht überführen als der, der keine Gewere hat.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf",
+          "handlung": "als Inhaber der Gewere an einem Mann diesen mit besserem Recht überführen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "We de were heuet an enen manne, de mot ene mit mereme rechte uortughen dan ghene, de der ghewere daruet.",
+          "beleg": "lr-iii-32 § 6",
+          "begriffe": [
+            "begriff:unfreiheit",
+            "begriff:gewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-32-s7",
       "typ": "Paragraph",
       "nr": 7,
       "zitierform": "Ldr. III 32 § 7",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "72",
         "zeile": 29,
@@ -247,15 +472,44 @@
       },
       "text_ocr": "Swe sie uor gherichte to eghene gift, sin erue mach it wol wederreden mit rechte unde bringhen ene an sin uri.",
       "text_original": {
-        "text": "Swe sie uor gherichte to eghene gift, sin erue mach it wol wederreden mit rechte unde bringhen ene an sin uri.",
-        "provenienz": "quelle"
+        "text": "Swe sic uor gherichte to eghene gift, sin erue mach it wol wederreden mit rechte unde bringhen ene an sin uri.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 72"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer sich vor Gericht zu Eigen gibt, dessen Erbe kann das mit Recht widerrufen und ihn in seine Freiheit zurückbringen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-32-s7-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer sich vor Gericht zu Eigen gibt, dessen Erbe kann das mit Recht widerrufen und ihn in seine Freiheit zurückbringen.",
+          "adressat": "rolle:erbe",
+          "modalitaet": "darf",
+          "handlung": "die Ergebung in Eigenschaft widerrufen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe sic uor gherichte to eghene gift, sin erue mach it wol wederreden mit rechte unde bringhen ene an sin uri.",
+          "beleg": "lr-iii-32 § 7",
+          "begriffe": [
+            "begriff:unfreiheit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-32-s8",
@@ -280,22 +534,56 @@
       },
       "text_ocr": "Behalt ene auer sin here bet an sinen dot, he nimpt sin erue na sime dode unde sine kindere, ofte se na eme boret, de he na der gaue wan.",
       "text_original": {
-        "text": "Behalt ene auer sin here bet an sinen dot, he nimpt sin erue na sime dode unde sine kindere, ofte se na eme boret, de he na der gaue wan.",
-        "provenienz": "quelle"
+        "text": "Behalt ene auer sin here bet an sinen dot, he nimpt sin erue na sime dode unde sine kindere, ofte se na eme horet, de he na der gaue wan.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "boret,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "horet,",
+          "beleg_druck": "Druckbild Lübben S. 72"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Behält ihn aber sein Herr bis zu seinem Tod, so nimmt er nach dessen Tod sein Erbe und seine Kinder, wenn sie ihm folgen, die er nach der Ergebung gewann.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-32-s8-r1",
+          "typ": "Rechtssatz",
+          "satz": "Behält ihn aber sein Herr bis zu seinem Tod, so nimmt er nach dessen Tod sein Erbe und seine Kinder, wenn sie ihm folgen, die er nach der Ergebung gewann.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf",
+          "handlung": "Erbe und nachgeborene, ihm gehörige Kinder des Ergebenen nehmen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Behalt ene auer sin here bet an sinen dot, he nimpt sin erue na sime dode unde sine kindere, ofte se na eme horet, de he na der gaue wan.",
+          "beleg": "lr-iii-32 § 8",
+          "begriffe": [
+            "begriff:unfreiheit",
+            "begriff:erbe"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-32-s9",
       "typ": "Paragraph",
       "nr": 9,
       "zitierform": "Ldr. III 32 § 9",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "72",
         "zeile": 33,
@@ -314,31 +602,113 @@
       },
       "text_ocr": "Swe so enen herren sie untseghet unde den andren sie to seghet, uorderet men ene uor gherichte, unde ne cumpt sin berre nicht in. 73 uore, dem he sie to segnet, dat he ene uore sta na rechte, ghene, de up ene sprict, behalt ene sulf derde siner maghe, of he se heuet. Ne heuet he er nicht, he uortughet ene mit twen sineu inborenen eghenen mannen. Swenne he ene uortughet heuet, so sal he sie sin underwinden to rechte mit enen halsslaghe, of he wil.",
       "text_original": {
-        "text": "Swe so enen herren sie untseghet unde den andren sie to seghet, uorderet men ene uor gherichte, unde ne cumpt sin berre nicht in. 73 uore, dem he sie to segnet, dat he ene uore sta na rechte, ghene, de up ene sprict, behalt ene sulf derde siner maghe, of he se heuet. Ne heuet he er nicht, he uortughet ene mit twen sineu inborenen eghenen mannen. Swenne he ene uortughet heuet, so sal he sie sin underwinden to rechte mit enen halsslaghe, of he wil.",
-        "provenienz": "quelle"
+        "text": "Swe so enen herren sic untseghet unde den andren sic to seghet, uorderet men ene uor gherichte, unde ne cumpt sin herre nicht uore, dem he sic to seghet, dat he ene uore sta na rechte, ghene, de up ene sprict, behalt ene sulf derde siner maghe, of he se heuet. Ne heuet he er nicht, he uortughet ene mit twen sinen inborenen eghenen mannen. Swenne he ene uortughet heuet, so sal he sic sin underwinden to rechte mit enen halsslaghe, of he wil.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "nicht in. 73 uore",
-          "lesung": "nicht uore",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "sie untseghet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic untseghet",
+          "beleg_druck": "Druckbild Lübben S. 72–73"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie to seghet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic to seghet,",
+          "beleg_druck": "Druckbild Lübben S. 72–73"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre",
+          "beleg_druck": "Druckbild Lübben S. 72–73"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "in. 73 uore,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uore,",
+          "beleg_druck": "Druckbild Lübben S. 72–73"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie to segnet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic to seghet,",
+          "beleg_druck": "Druckbild Lübben S. 72–73"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sineu",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sinen",
+          "beleg_druck": "Druckbild Lübben S. 72–73"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie sin",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic sin",
+          "beleg_druck": "Druckbild Lübben S. 72–73"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sal",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 72–73",
+          "hinweis": "„sal he sic“: „sic“ kursiv, fehlt Hs. (S. 73 Fn. 1)"
         }
       ],
       "uebersetzung_frei": {
         "text": "Wer sich einem Herrn abspricht und einem anderen zuspricht, und wird er vor Gericht gefordert, und kommt der Herr, dem er sich zugesprochen hat, nicht, um ihn nach Recht zu vertreten, so behält ihn der, der ihn anspricht, selbdritt mit seinen Verwandten, wenn er solche hat. Hat er keine, so überführt er ihn mit zwei seiner eingeborenen Eigenleute. Wenn er ihn überführt hat, darf er sich seiner nach Recht mit einem Halsschlag bemächtigen, wenn er will.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-32-s9-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer sich einem Herrn abspricht und einem anderen zuspricht, und wird er vor Gericht gefordert, und kommt der Herr, dem er sich zugesprochen hat, nicht, um ihn nach Recht zu vertreten, so behält ihn der, der ihn anspricht, selbdritt mit seinen Verwandten, wenn er solche hat. Hat er keine, so überführt er ihn mit zwei seiner eingeborenen Eigenleute. Wenn er ihn überführt hat, darf er sich seiner nach Recht mit einem Halsschlag bemächtigen, wenn er will.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf",
+          "handlung": "den sich Entziehenden selbdritt überführen und sich seiner mit einem Halsschlag bemächtigen",
+          "objekt": null,
+          "objekt_rolle": "rolle:eigenmann",
+          "bedingung": "wenn der andere Herr ihn nicht vertritt",
+          "ausnahme": null,
+          "wortlaut": "Swe so enen herren sic untseghet unde den andren sic to seghet, uorderet men ene uor gherichte, unde ne cumpt sin herre nicht uore, dem he sic to seghet, dat he ene uore sta na rechte, ghene, de up ene sprict, behalt ene sulf derde siner maghe, of he se heuet. Ne heuet he er nicht, he uortughet ene mit twen sinen inborenen eghenen mannen. Swenne he ene uortughet heuet, so sal he sic sin underwinden to rechte mit enen halsslaghe, of he wil.",
+          "beleg": "lr-iii-32 § 9",
+          "begriffe": [
+            "begriff:unfreiheit",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-32-s10",
       "typ": "Paragraph",
       "nr": 10,
       "zitierform": "Ldr. III 32 § 10",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "73",
         "zeile": 6,
@@ -356,15 +726,61 @@
       },
       "text_ocr": "Vppe wen de claghere böte eder wereghelt wint uor gherichte, uppe den heuet de richtere oc sin gbewedde, of het wil uorderen.",
       "text_original": {
-        "text": "Vppe wen de claghere böte eder wereghelt wint uor gherichte, uppe den heuet de richtere oc sin gbewedde, of het wil uorderen.",
-        "provenienz": "quelle"
+        "text": "Vppe wen de claghere bote eder wereghelt wint uor gherichte, uppe den heuet de richtere oc sin ghewedde, of het wil uorderen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote",
+          "beleg_druck": "Druckbild Lübben S. 73"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbewedde,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghewedde,",
+          "beleg_druck": "Druckbild Lübben S. 73"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Gegen wen der Kläger vor Gericht Buße oder Wergeld gewinnt, gegen den hat der Richter auch sein Gewette, wenn er es fordern will.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-32-s10-r1",
+          "typ": "Rechtssatz",
+          "satz": "Gegen wen der Kläger vor Gericht Buße oder Wergeld gewinnt, gegen den hat der Richter auch sein Gewette, wenn er es fordern will.",
+          "adressat": "rolle:richter",
+          "modalitaet": "darf",
+          "handlung": "Gewette fordern, wo der Kläger Buße oder Wergeld gewinnt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vppe wen de claghere bote eder wereghelt wint uor gherichte, uppe den heuet de richtere oc sin ghewedde, of het wil uorderen.",
+          "beleg": "lr-iii-32 § 10",
+          "begriffe": [
+            "begriff:gewette",
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

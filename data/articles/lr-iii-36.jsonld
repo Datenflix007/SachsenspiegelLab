@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-36",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 36,
   "zitierform": "Ldr. III 36",
@@ -17,21 +17,38 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:zweikampf",
+      "begriff:friedensbruch"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:person",
+      "rolle:taeter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-63",
+      "art": "inhaltlich",
+      "grund": "Kampfverfahren",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-36-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 36 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "74",
         "zeile": 2,
@@ -49,15 +66,53 @@
       },
       "text_ocr": "Swene en man uor gherichte to campe uat nnde wirt de claghe mit ordelen gheurist, so weret men en beiden urede, nnde wirt be broken, men sal ene aller erst beteren ane camp na rechte.",
       "text_original": {
-        "text": "Swene en man uor gherichte to campe uat nnde wirt de claghe mit ordelen gheurist, so weret men en beiden urede, nnde wirt be broken, men sal ene aller erst beteren ane camp na rechte.",
-        "provenienz": "quelle"
+        "text": "Swene en man uor gherichte to campe uat unde wirt de claghe mit ordelen gheurist, so weret men en beiden urede, unde wirt he broken, men sal ene aller erst beteren ane camp na rechte.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nnde wirt de",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde wirt de",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nnde wirt be broken,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde wirt he broken,",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wenn ein Mann einen anderen vor Gericht zum Kampf ergreift und die Klage mit Urteilen vertagt wird, so gebietet man beiden Frieden; wird er gebrochen, so soll man ihn zuerst ohne Kampf nach Recht bessern.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-36-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wenn ein Mann einen anderen vor Gericht zum Kampf ergreift und die Klage mit Urteilen vertagt wird, so gebietet man beiden Frieden; wird er gebrochen, so soll man ihn zuerst ohne Kampf nach Recht bessern.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "bei vertagter Kampfklage unter Frieden gestellt; sein Bruch ist zuerst ohne Kampf zu bessern",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swene en man uor gherichte to campe uat unde wirt de claghe mit ordelen gheurist, so weret men en beiden urede, unde wirt he broken, men sal ene aller erst beteren ane camp na rechte.",
+          "beleg": "lr-iii-36 § 1",
+          "begriffe": [
+            "begriff:zweikampf",
+            "begriff:friedensbruch"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-36-s2",
@@ -82,15 +137,61 @@
       },
       "text_ocr": "Wirt auer de uredebrekere gbeuangben in der uersehen dat, men richtet ouer ene na uredes reebte.",
       "text_original": {
-        "text": "Wirt auer de uredebrekere gbeuangben in der uersehen dat, men richtet ouer ene na uredes reebte.",
-        "provenienz": "quelle"
+        "text": "Wirt auer de uredebrekere gheuanghen in der uerschen dat, men richtet ouer ene na uredes rechte.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbeuangben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheuanghen",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uersehen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uerschen",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "reebte.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "rechte.",
+          "beleg_druck": "Druckbild Lübben S. 74"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wird aber der Friedensbrecher bei frischer Tat gefangen, so richtet man über ihn nach Friedensrecht.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-36-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wird aber der Friedensbrecher bei frischer Tat gefangen, so richtet man über ihn nach Friedensrecht.",
+          "adressat": "rolle:taeter",
+          "modalitaet": "wird",
+          "handlung": "als bei frischer Tat gefangener Friedensbrecher nach Friedensrecht gerichtet",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wirt auer de uredebrekere gheuanghen in der uerschen dat, men richtet ouer ene na uredes rechte.",
+          "beleg": "lr-iii-36 § 2",
+          "begriffe": [
+            "begriff:friedensbruch",
+            "begriff:handhafte-tat"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-38",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 38,
   "zitierform": "Lnr. 38",
@@ -17,21 +17,42 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:auflassung",
+      "begriff:lehnsgewere",
+      "begriff:zeugenbeweis",
+      "begriff:verschweigung",
+      "begriff:eid"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsmann",
+      "rolle:lehnsherr",
+      "rolle:oberherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-14",
+      "art": "inhaltlich",
+      "grund": "Mehrere Herren",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-38-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 38 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "IX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: X"
+      },
       "luebben": {
         "seite": "118",
         "zeile": 18,
@@ -50,21 +71,75 @@
       "text_ocr": "Swe dem oueren heren uplat solik god, alse he uan den nederen herren heuet, untfeit het suluen weder to lene eder en ander, unde besit he dar mede iar unde dach ane rechte wedersprake unde ne wet des ghene nicht, an den dat göd dript, nicht ne mach he dar bi uorlesen, of he dat sweret binnen siner iartale, dat hes nicht ne wiste, dat sin man dat göd ghelaten hadde. Begript he dat mit claghe, alse it eme erst to wetene wirt, swelik ere den keghen den oueren herren de ersten lenes were ghetughen mach mit ses mannen, de he gehat hebbe uan deme oueren herren, de behalt dat göd.",
       "text_original": {
         "text": "Swe dem oueren heren uplat solik god, alse he uan den nederen herren heuet, untfeit het suluen weder to lene eder en ander, unde besit he dar mede iar unde dach ane rechte wedersprake unde ne wet des ghene nicht, an den dat göd dript, nicht ne mach he dar bi uorlesen, of he dat sweret binnen siner iartale, dat hes nicht ne wiste, dat sin man dat göd ghelaten hadde. Begript he dat mit claghe, alse it eme erst to wetene wirt, swelik ere den keghen den oueren herren de ersten lenes were ghetughen mach mit ses mannen, de he gehat hebbe uan deme oueren herren, de behalt dat göd.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer dem oberen Herrn solches Gut auflässt, wie er es vom niederen Herrn hat, und es selbst wieder zu Lehen empfängt oder ein anderer, und besitzt er es Jahr und Tag ohne rechten Widerspruch, und weiß der nichts davon, dem das Gut gehört, so verliert dieser dabei nichts, wenn er binnen seiner Jahresfrist schwört, er habe nicht gewusst, dass sein Mann das Gut aufgelassen hatte. Ergreift er es mit Klage, sobald er davon erfährt, so behält das Gut derjenige von beiden, der gegen den oberen Herrn die erste Lehnsgewere mit sechs Mannen bezeugen kann, die er vom oberen Herrn hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-38-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer dem oberen Herrn solches Gut auflässt, wie er es vom niederen Herrn hat, und es selbst wieder zu Lehen empfängt oder ein anderer, und besitzt er es Jahr und Tag ohne rechten Widerspruch, und weiß der nichts davon, dem das Gut gehört, so verliert dieser dabei nichts, wenn er binnen seiner Jahresfrist schwört, er habe nicht gewusst, dass sein Mann das Gut aufgelassen hatte.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "wird",
+          "handlung": "durch heimliche Auflassung seines Mannes an den oberen Herrn nichts verlieren",
+          "objekt": null,
+          "objekt_rolle": "rolle:oberherr",
+          "bedingung": "wenn er binnen der Jahresfrist sein Unwissen beschwört",
+          "ausnahme": null,
+          "wortlaut": "Swe dem oueren heren uplat solik god, alse he uan den nederen herren heuet, untfeit het suluen weder to lene eder en ander, unde besit he dar mede iar unde dach ane rechte wedersprake unde ne wet des ghene nicht, an den dat göd dript, nicht ne mach he dar bi uorlesen, of he dat sweret binnen siner iartale, dat hes nicht ne wiste, dat sin man dat göd ghelaten hadde.",
+          "beleg": "lehnrecht-38 § 1",
+          "begriffe": [
+            "begriff:auflassung",
+            "begriff:verschweigung",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-38-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Ergreift er es mit Klage, sobald er davon erfährt, so behält das Gut derjenige von beiden, der gegen den oberen Herrn die erste Lehnsgewere mit sechs Mannen bezeugen kann, die er vom oberen Herrn hat.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "mit älterer Lehnsgewere, durch sechs Mannen bezeugt, das Gut behalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Begript he dat mit claghe, alse it eme erst to wetene wirt, swelik ere den keghen den oueren herren de ersten lenes were ghetughen mach mit ses mannen, de he gehat hebbe uan deme oueren herren, de behalt dat göd.",
+          "beleg": "lehnrecht-38 § 1",
+          "begriffe": [
+            "begriff:lehnsgewere",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-38-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 38 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "118",
         "zeile": 28,
@@ -82,22 +157,65 @@
       },
       "text_ocr": "Mach auer de man dat tughen, dat deme herren sin god mit lenrechte uerdelt si eder het uppelaten hebbe, so si des herren tuch uorleghet. Al heuet de man dat god in gheweren mit der mit, dor dat nis sime herren de lenesche were deste uerner nicht.",
       "text_original": {
-        "text": "Mach auer de man dat tughen, dat deme herren sin god mit lenrechte uerdelt si eder het uppelaten hebbe, so si des herren tuch uorleghet. Al heuet de man dat god in gheweren mit der mit, dor dat nis sime herren de lenesche were deste uerner nicht.",
-        "provenienz": "quelle"
+        "text": "Mach auer de man dat tughen, dat deme herren sin god mit lenrechte uerdelt si eder het uppelaten hebbe, so si des herren tuch uorleghet. Al heuet de man dat god in gheweren mit der nut, dor dat nis sime herren de lenesche were deste uerner nicht.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mit,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nut,",
+          "beleg_druck": "Druckbild Lübben S. 118"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deste uerner",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 118",
+          "hinweis": "„r“ kursiv; Fn. 3: Hs. uerne"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Kann aber der Mann bezeugen, dass dem Herrn sein Gut nach Lehnrecht abgesprochen wurde oder er es aufgelassen hat, so ist das Zeugnis des Herrn abgewiesen. Auch wenn der Mann das Gut in Gewere hat, ist es darum dem Herrn als Lehnsgewere nicht entzogen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-38-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Kann aber der Mann bezeugen, dass dem Herrn sein Gut nach Lehnrecht abgesprochen wurde oder er es aufgelassen hat, so ist das Zeugnis des Herrn abgewiesen.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "das Zeugnis des Herrn durch Beweis von Urteil oder Auflassung abweisen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Mach auer de man dat tughen, dat deme herren sin god mit lenrechte uerdelt si eder het uppelaten hebbe, so si des herren tuch uorleghet.",
+          "beleg": "lehnrecht-38 § 2",
+          "begriffe": [
+            "begriff:zeugenbeweis",
+            "begriff:auflassung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-38-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Lnr. 38 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "118",
         "zeile": 32,
@@ -116,22 +234,65 @@
       },
       "text_ocr": "Lenes were ne mach ninman ! tuch sin ane de uan deme herren belent is. Ghemener ghewere si tuch iewelik umbeschulden man an sime rechte.",
       "text_original": {
-        "text": "Lenes were ne mach ninman ! tuch sin ane de uan deme herren belent is. Ghemener ghewere si tuch iewelik umbeschulden man an sime rechte.",
-        "provenienz": "quelle"
+        "text": "Lenes were ne mach ninman tuch sin ane de uan deme herren belent is. Ghemener ghewere si tuch iewelik umbeschulden man an sime rechte.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "! tuch",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tuch",
+          "beleg_druck": "Druckbild Lübben S. 118"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Lenes were",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 118",
+          "hinweis": "Fn. 4: Hs. Ienes"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Zeuge der Lehnsgewere kann nur sein, wer vom Herrn belehnt ist. Für gewöhnliche Gewere ist jeder unbescholtene Mann in seinem Recht Zeuge.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-38-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Zeuge der Lehnsgewere kann nur sein, wer vom Herrn belehnt ist. Für gewöhnliche Gewere ist jeder unbescholtene Mann in seinem Recht Zeuge.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "allein Zeuge der Lehnsgewere sein, gewöhnlicher Gewere jeder Unbescholtene",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Lenes were ne mach ninman tuch sin ane de uan deme herren belent is. Ghemener ghewere si tuch iewelik umbeschulden man an sime rechte.",
+          "beleg": "lehnrecht-38 § 3",
+          "begriffe": [
+            "begriff:zeugenbeweis",
+            "begriff:lehnsgewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-38-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Lnr. 38 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "118",
         "zeile": 35,
@@ -147,15 +308,52 @@
       },
       "text_ocr": "Men ne sal nimanne uan sinen gheweren wiseu, se ne si eme mit rechte afgkewunneD.",
       "text_original": {
-        "text": "Men ne sal nimanne uan sinen gheweren wiseu, se ne si eme mit rechte afgkewunneD.",
-        "provenienz": "quelle"
+        "text": "Men ne sal nimanne uan sinen gheweren wisen, se ne si eme mit rechte afghewunnen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wiseu,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wisen,",
+          "beleg_druck": "Druckbild Lübben S. 118–119"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "afgkewunneD.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "afghewunnen.",
+          "beleg_druck": "Druckbild Lübben S. 118–119"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Man soll niemanden aus seiner Gewere weisen, sie sei ihm denn mit Recht abgewonnen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-38-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Man soll niemanden aus seiner Gewere weisen, sie sei ihm denn mit Recht abgewonnen.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "aus ihrer Gewere gewiesen werden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn sie ihr mit Recht abgewonnen ist",
+          "wortlaut": "Men ne sal nimanne uan sinen gheweren wisen, se ne si eme mit rechte afghewunnen.",
+          "beleg": "lehnrecht-38 § 4",
+          "begriffe": [
+            "begriff:gewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-29",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 29,
   "zitierform": "Ldr. II 29",
@@ -17,21 +17,40 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:fund",
+      "begriff:diebstahl",
+      "begriff:schadensersatz",
+      "begriff:gewette",
+      "begriff:busse-wergeld"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-37",
+      "art": "inhaltlich",
+      "grund": "Fundsachen",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-29-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 29 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "50",
         "zeile": 7,
@@ -50,15 +69,172 @@
       },
       "text_ocr": "Swen oc enes andren mannes uarende haue in watere to vlut, de sal se ghcnen weder gheuen, erste he sie dar to te alse en recht is, unde he eme sine cost ghelde na goder lüde core. He sal se oc upbeden unde halden unuordan ses weken. Vraghet dar ieman na, he sal des bekennen. Besect lies, so men dar na uraghet, so is it duuich, ofte ment seder under ene uint, unde mot it mit böte weder gheuen unde mit wedde, wante het divfliken ghehalden lieft. Nine düue ne heuet he dar an ghedan, de eme an lif eder an ere eder an sunt gha, wante het unduflike unde unrorlike ut des mannes were brachte,",
       "text_original": {
-        "text": "Swen oc enes andren mannes uarende haue in watere to vlut, de sal se ghcnen weder gheuen, erste he sie dar to te alse en recht is, unde he eme sine cost ghelde na goder lüde core. He sal se oc upbeden unde halden unuordan ses weken. Vraghet dar ieman na, he sal des bekennen. Besect lies, so men dar na uraghet, so is it duuich, ofte ment seder under ene uint, unde mot it mit böte weder gheuen unde mit wedde, wante het divfliken ghehalden lieft. Nine düue ne heuet he dar an ghedan, de eme an lif eder an ere eder an sunt gha, wante het unduflike unde unrorlike ut des mannes were brachte,",
-        "provenienz": "quelle"
+        "text": "Swen oc enes andren mannes uarende haue in watere to vlut, de sal se ghenen weder gheuen, erste he sic dar to te alse en recht is, unde he eme sine cost ghelde na goder lüde core. He sal se oc upbeden unde halden unuordan ses weken. Vraghet dar ieman na, he sal des bekennen. Besect hes, so men dar na uraghet, so is it düuich, ofte ment seder under ene uint, unde mot it mit bote weder gheuen unde mit wedde, wante het dufliken ghehalden heft. Nine düue ne heuet he dar an ghedan, de eme an lif eder an ere eder an sunt gha, wante het unduflike unde unroflike ut des mannes were brachte.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghcnen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghenen",
+          "beleg_druck": "Druckbild Lübben S. 50"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 50"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lies,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hes,",
+          "beleg_druck": "Druckbild Lübben S. 50"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "duuich,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "düuich,",
+          "beleg_druck": "Druckbild Lübben S. 50"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote",
+          "beleg_druck": "Druckbild Lübben S. 50"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "divfliken",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dufliken",
+          "beleg_druck": "Druckbild Lübben S. 50"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lieft.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "heft.",
+          "beleg_druck": "Druckbild Lübben S. 50"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "unrorlike",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unroflike",
+          "beleg_druck": "Druckbild Lübben S. 50"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "brachte,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "brachte.",
+          "beleg_druck": "Druckbild Lübben S. 50"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wante het unduflike",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 50",
+          "hinweis": "„het“ kursiv, fehlt Hs. (Fn. 1)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Treibt eines anderen Mannes fahrende Habe im Wasser zu jemandem, so soll er sie jenem zurückgeben, sofern dieser sein Recht daran nachweist, wie es Recht ist, und ihm seine Kosten nach Schätzung guter Leute ersetzt. Er soll sie auch aufbieten und sechs Wochen unverbraucht aufbewahren. Fragt jemand danach, so soll er es bekennen. Leugnet er es, wenn man danach fragt, so gilt es als Diebesgut, wenn man es später bei ihm findet, und er muss es mit Buße und Gewette zurückgeben, weil er es diebisch behalten hat. Einen Diebstahl, der ihm an Leib, Ehre oder Gesundheit ginge, hat er aber nicht begangen, weil er es nicht diebisch und nicht räuberisch aus der Gewere des Mannes gebracht hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-29-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Treibt eines anderen Mannes fahrende Habe im Wasser zu jemandem, so soll er sie jenem zurückgeben, sofern dieser sein Recht daran nachweist, wie es Recht ist, und ihm seine Kosten nach Schätzung guter Leute ersetzt.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "angeschwemmte Habe dem Berechtigten gegen Kostenersatz zurückgeben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swen oc enes andren mannes uarende haue in watere to vlut, de sal se ghenen weder gheuen, erste he sic dar to te alse en recht is, unde he eme sine cost ghelde na goder lüde core.",
+          "beleg": "lr-ii-29 § 1",
+          "begriffe": [
+            "begriff:fund"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-29-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Er soll sie auch aufbieten und sechs Wochen unverbraucht aufbewahren. Fragt jemand danach, so soll er es bekennen.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "angeschwemmte Habe aufbieten, sechs Wochen verwahren und auf Nachfrage bekennen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "He sal se oc upbeden unde halden unuordan ses weken. Vraghet dar ieman na, he sal des bekennen.",
+          "beleg": "lr-ii-29 § 1",
+          "begriffe": [
+            "begriff:fund"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-29-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Leugnet er es, wenn man danach fragt, so gilt es als Diebesgut, wenn man es später bei ihm findet, und er muss es mit Buße und Gewette zurückgeben, weil er es diebisch behalten hat. Einen Diebstahl, der ihm an Leib, Ehre oder Gesundheit ginge, hat er aber nicht begangen, weil er es nicht diebisch und nicht räuberisch aus der Gewere des Mannes gebracht hat.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "geleugnete Habe mit Buße und Gewette zurückgeben, ohne als Dieb gestraft zu werden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Besect hes, so men dar na uraghet, so is it düuich, ofte ment seder under ene uint, unde mot it mit bote weder gheuen unde mit wedde, wante het dufliken ghehalden heft. Nine düue ne heuet he dar an ghedan, de eme an lif eder an ere eder an sunt gha, wante het unduflike unde unroflike ut des mannes were brachte.",
+          "beleg": "lr-ii-29 § 1",
+          "begriffe": [
+            "begriff:fund",
+            "begriff:diebstahl",
+            "begriff:busse-wergeld",
+            "begriff:gewette"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

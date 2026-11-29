@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-65",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 65,
   "zitierform": "Lnr. 65",
@@ -13,25 +13,56 @@
     "provenienz": "ki-entwurf"
   },
   "beschreibung_modern": {
-    "text": "Ausführlichste Verfahrensordnung des Lehnrechts mit wörtlichen Formeln.",
+    "text": "Ablauf des Lehnsgerichts: Der Herr lädt mit Urteil über vierzehn Nächte an einen benannten Ort, verfährt vor Mittag unter freiem Himmel mit Vorsprecher und Urteilsfragen, heischt den Mann dreimal an drei Tagen, bezeugt die Ladungen und lässt ihm bei Ausbleiben das Gut absprechen; binnen Jahr und Tag kann der Mann es ausziehen.",
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:lehnsgericht",
+      "begriff:lehnstag",
+      "begriff:ladung",
+      "begriff:gewette",
+      "begriff:echte-not",
+      "begriff:zeugenbeweis",
+      "begriff:ausziehen",
+      "begriff:pfaendung"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsherr",
+      "rolle:lehnsmann",
+      "rolle:vorsprecher",
+      "rolle:zinsmann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-66",
+      "art": "inhaltlich",
+      "grund": "Ausziehen",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lehnrecht-67",
+      "art": "inhaltlich",
+      "grund": "Verfahren",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-65-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 65 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "129",
         "zeile": 4,
@@ -49,15 +80,70 @@
       },
       "text_ocr": "Umme iewelike scult mot de berre sime manne to lenrecbte wol degbedingben, of de scult gbeweddes wert is.",
       "text_original": {
-        "text": "Umme iewelike scult mot de berre sime manne to lenrecbte wol degbedingben, of de scult gbeweddes wert is.",
-        "provenienz": "quelle"
+        "text": "Umme iewelike scult mot de herre sime manne to lenrechte wol deghedinghen, of de scult gheweddes wert is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lenrecbte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lenrechte",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "degbedingben,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deghedinghen,",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbeweddes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheweddes",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wegen jeder Schuld kann der Herr seinen Mann nach Lehnrecht laden, wenn die Schuld ein Gewette wert ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-65-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wegen jeder Schuld kann der Herr seinen Mann nach Lehnrecht laden, wenn die Schuld ein Gewette wert ist.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf",
+          "handlung": "wegen jeder gewettewürdigen Schuld zum Lehngericht laden",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Umme iewelike scult mot de herre sime manne to lenrechte wol deghedinghen, of de scult gheweddes wert is.",
+          "beleg": "lehnrecht-65 § 1",
+          "begriffe": [
+            "begriff:lehnsgericht",
+            "begriff:lehnstag",
+            "begriff:gewette"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-65-s2",
@@ -82,22 +168,137 @@
       },
       "text_ocr": "Uor middagbe unde baten bundenen dagben uude in allen Steden mot de berre wol sines dcgbedingbes begbinnen am in kerken unde in kercbouen.",
       "text_original": {
-        "text": "Uor middagbe unde baten bundenen dagben uude in allen Steden mot de berre wol sines dcgbedingbes begbinnen am in kerken unde in kercbouen.",
-        "provenienz": "quelle"
+        "text": "Uor middaghe unde buten bundenen daghen unde in allen steden mot de herre wol sines deghedinghes beghinnen ane in kerken unde in kerchouen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "middagbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "middaghe",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "baten",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "buten",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dagben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "daghen",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uude",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Steden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "steden",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dcgbedingbes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deghedinghes",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "begbinnen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "beghinnen",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "am",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ane",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "kercbouen.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "kerchouen.",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "kerken",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 129",
+          "hinweis": "„ane in kerken“: „ane“ kursiv, fehlt Hs. (Fn. 1)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Vor Mittag und außerhalb gebundener Tage und an allen Orten kann der Herr sein Verfahren beginnen, außer in Kirchen und auf Kirchhöfen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-65-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Vor Mittag und außerhalb gebundener Tage und an allen Orten kann der Herr sein Verfahren beginnen, außer in Kirchen und auf Kirchhöfen.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf",
+          "handlung": "vor Mittag außerhalb gebundener Tage überall Lehngericht halten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "Kirchen und Kirchhöfe",
+          "wortlaut": "Uor middaghe unde buten bundenen daghen unde in allen steden mot de herre wol sines deghedinghes beghinnen ane in kerken unde in kerchouen.",
+          "beleg": "lehnrecht-65 § 2",
+          "begriffe": [
+            "begriff:lehnsgericht",
+            "begriff:gebundene-tage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-65-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Lnr. 65 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXIII, XXIIII"
+      },
       "luebben": {
         "seite": "129",
         "zeile": 8,
@@ -116,22 +317,211 @@
       },
       "text_ocr": "Alse de berre degbedingbe begbinnen wil, so uragbe he sinen man, dat it twe sin er man boren eder mer, of be eneme sinen manne to lenrecbte degbedingben mote umme sine scbuldegingbe. Swenne dat ordel gbevunden wirt uude gheuolghet, so sal eme de berre degbedingben uan deme suluen dagbe mit ordelen eder uan den nesten ses dagben ouer uerteynacht in en benomcden dorpe unde in ene benomde wort, de des herren ledicb eder uerleghen si. Vraghet de man den herren, war dat dorp ligghe, dar be eme heuet ghedegedingbet, he sal ene des berichten, wente uele dorp hebbet enen namen, de doch uerre untwe ligget.",
       "text_original": {
-        "text": "Alse de berre degbedingbe begbinnen wil, so uragbe he sinen man, dat it twe sin er man boren eder mer, of be eneme sinen manne to lenrecbte degbedingben mote umme sine scbuldegingbe. Swenne dat ordel gbevunden wirt uude gheuolghet, so sal eme de berre degbedingben uan deme suluen dagbe mit ordelen eder uan den nesten ses dagben ouer uerteynacht in en benomcden dorpe unde in ene benomde wort, de des herren ledicb eder uerleghen si. Vraghet de man den herren, war dat dorp ligghe, dar be eme heuet ghedegedingbet, he sal ene des berichten, wente uele dorp hebbet enen namen, de doch uerre untwe ligget.",
-        "provenienz": "quelle"
+        "text": "Alse de herre deghedinghe beghinnen wil, so uraghe he sinen man, dat it twe siner man horen eder mer, of he eneme sinen manne to lenrechte deghedinghen mote umme sine schuldeginghe. Swenne dat ordel ghevunden wirt unde gheuolghet, so sal eme de herre deghedinghen uan deme suluen daghe mit ordelen eder uan den nesten ses daghen ouer uerteynacht in en benomeden dorpe unde in ene benomde wort, de des herren ledich eder uerleghen si. Vraghet de man den herren, war dat dorp ligghe, dar he eme heuet ghedegedinghet, he sal ene des berichten, wente uele dorp hebbet enen namen, de doch uerre untwe ligget.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre degbedingbe begbinnen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre deghedinghe beghinnen",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uragbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uraghe",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sin er",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "siner",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "boren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "horen",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be eneme",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he eneme",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lenrecbte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lenrechte",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "degbedingben mote",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deghedinghen mote",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "scbuldegingbe.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schuldeginghe.",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbevunden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghevunden",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uude",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre degbedingben uan",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre deghedinghen uan",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dagbe mit",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "daghe mit",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dagben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "daghen",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "benomcden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "benomeden",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ledicb",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ledich",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be eme",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he eme",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghedegedingbet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghedegedinghet,",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "untwe ligget",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 129",
+          "hinweis": "Fn. 2: benomed?; Fn. 3: Hier folgt noch, aber durchstrichen: „len to burmesterscap ghelent erft de burmester uppen sone …“. Diese Worte gehören zu Art. 77."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wenn der Herr ein Verfahren beginnen will, so frage er seinen Mann – so dass es zwei seiner Mannen oder mehr hören –, ob er einen seiner Mannen nach Lehnrecht wegen seiner Beschuldigung laden dürfe. Wird das Urteil gefunden und ihm gefolgt, so soll der Herr ihn mit Urteilen vom selben Tag an oder auf die nächsten sechs Tage über vierzehn Nächte in ein benanntes Dorf und an einen benannten Ort laden, der dem Herrn frei oder verliehen sei. Fragt der Mann den Herrn, wo das Dorf liege, in das er ihn geladen hat, so soll er ihm Auskunft geben, denn viele Dörfer haben einen Namen und liegen doch weit auseinander.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-65-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wenn der Herr ein Verfahren beginnen will, so frage er seinen Mann – so dass es zwei seiner Mannen oder mehr hören –, ob er einen seiner Mannen nach Lehnrecht wegen seiner Beschuldigung laden dürfe. Wird das Urteil gefunden und ihm gefolgt, so soll der Herr ihn mit Urteilen vom selben Tag an oder auf die nächsten sechs Tage über vierzehn Nächte in ein benanntes Dorf und an einen benannten Ort laden, der dem Herrn frei oder verliehen sei.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "nach Urteilsfrage den Mann über vierzehn Nächte an einen benannten Ort laden",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Alse de herre deghedinghe beghinnen wil, so uraghe he sinen man, dat it twe siner man horen eder mer, of he eneme sinen manne to lenrechte deghedinghen mote umme sine schuldeginghe. Swenne dat ordel ghevunden wirt unde gheuolghet, so sal eme de herre deghedinghen uan deme suluen daghe mit ordelen eder uan den nesten ses daghen ouer uerteynacht in en benomeden dorpe unde in ene benomde wort, de des herren ledich eder uerleghen si.",
+          "beleg": "lehnrecht-65 § 3",
+          "begriffe": [
+            "begriff:lehnstag",
+            "begriff:ladung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-65-s3-r2",
+          "typ": "Rechtssatz",
+          "satz": "Fragt der Mann den Herrn, wo das Dorf liege, in das er ihn geladen hat, so soll er ihm Auskunft geben, denn viele Dörfer haben einen Namen und liegen doch weit auseinander.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "auf Frage die Lage des Dorfes angeben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vraghet de man den herren, war dat dorp ligghe, dar he eme heuet ghedegedinghet, he sal ene des berichten, wente uele dorp hebbet enen namen, de doch uerre untwe ligget.",
+          "beleg": "lehnrecht-65 § 3",
+          "begriffe": [
+            "begriff:lehnstag"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-65-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Lnr. 65 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "129",
         "zeile": 19,
@@ -149,22 +539,104 @@
       },
       "text_ocr": "Heuet de man des rikes göd van mer heren, be sal eme degbedingben uppes rikes göd. Heuet auer be sin eghen to lene, be sal eme degbedingben uppet eghen. Heuet auer he göd uan mer herren, dat len is des herren, al si it wol eghen, de berre mot wol degbedingben uppe iewelicb sin rechte len.",
       "text_original": {
-        "text": "Heuet de man des rikes göd van mer heren, be sal eme degbedingben uppes rikes göd. Heuet auer be sin eghen to lene, be sal eme degbedingben uppet eghen. Heuet auer he göd uan mer herren, dat len is des herren, al si it wol eghen, de berre mot wol degbedingben uppe iewelicb sin rechte len.",
-        "provenienz": "quelle"
+        "text": "Heuet de man des rikes göd van mer heren, he sal eme deghedinghen uppes rikes göd. Heuet auer he sin eghen to lene, he sal eme deghedinghen uppet eghen. Heuet auer he göd uan mer herren, dat len is des herren, al si it wol eghen, de herre mot wol deghedinghen uppe iewelich sin rechte len.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be sal eme degbedingben uppes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he sal eme deghedinghen uppes",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be sin",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he sin",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be sal eme degbedingben uppet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he sal eme deghedinghen uppet",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "degbedingben uppe iewelicb",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deghedinghen uppe iewelich",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "van mer heren",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 129",
+          "hinweis": "„it“ kursiv, fehlt Hs. (Fn. 1); Fn. 4: Die anderen Hss. richtiger: van eneme (von 'me, von sime); Fn. 5: Die anderen Hss.: herren, al si't egen, dat sines herren len is, dar umme mut ime de herre etc."
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Hat der Mann Reichsgut von mehreren Herren, so soll er ihn auf das Reichsgut laden. Hat er aber sein Eigen zu Lehen, so soll er ihn auf das Eigen laden. Hat er aber Gut von mehreren Herren, so ist das Lehen des Herrn, auch wenn es sein Eigen ist; der Herr kann ihn auf jedes seiner rechten Lehen laden.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-65-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Hat der Mann Reichsgut von mehreren Herren, so soll er ihn auf das Reichsgut laden. Hat er aber sein Eigen zu Lehen, so soll er ihn auf das Eigen laden.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "auf Reichsgut laden, wenn der Mann Reichsgut, auf Eigen, wenn er Eigen zu Lehen hat",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Heuet de man des rikes göd van mer heren, he sal eme deghedinghen uppes rikes göd. Heuet auer he sin eghen to lene, he sal eme deghedinghen uppet eghen.",
+          "beleg": "lehnrecht-65 § 4",
+          "begriffe": [
+            "begriff:lehnstag"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-65-s5",
       "typ": "Paragraph",
       "nr": 5,
       "zitierform": "Lnr. 65 § 5",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXVII"
+      },
       "luebben": {
         "seite": "129",
         "zeile": 24,
@@ -182,22 +654,158 @@
       },
       "text_ocr": "Swan de berre sinen manne aldus deghedinget, he mot wol sinen mannen, de dar to ieghenwarde sin, mit ordelen bedeu, dat se to sinen lenrecbte comen. Wellie ere nicht ne cumpt, den delt men wTeddehaft den herren, it ne erre ene eebtnot, dat he nicht comen ne moghe. Deman ne wirt nicht weddehaft, of be uor mitdaghe in dat lenxqcM cumpt, al si it uore begrepen.",
       "text_original": {
-        "text": "Swan de berre sinen manne aldus deghedinget, he mot wol sinen mannen, de dar to ieghenwarde sin, mit ordelen bedeu, dat se to sinen lenrecbte comen. Wellie ere nicht ne cumpt, den delt men wTeddehaft den herren, it ne erre ene eebtnot, dat he nicht comen ne moghe. Deman ne wirt nicht weddehaft, of be uor mitdaghe in dat lenxqcM cumpt, al si it uore begrepen.",
-        "provenienz": "quelle"
+        "text": "Swan de herre sinen manne aldus deghedinget, he mot wol sinen mannen, de dar to ieghenwarde sin, mit ordelen beden, dat se to sinen lenrechte comen. Wellic ere nicht ne cumpt, den delt men weddehaft den herren, it ne erre ene echtnot, dat he nicht comen ne moghe. Deman ne wirt nicht weddehaft, of he uor mitdaghe in dat lenrecht cumpt, al si it uore begrepen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bedeu,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "beden,",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lenrecbte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lenrechte",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Wellie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Wellic",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wTeddehaft",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "weddehaft",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eebtnot,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "echtnot,",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be uor",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he uor",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lenxqcM",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lenrecht",
+          "beleg_druck": "Druckbild Lübben S. 129"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dat",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 129",
+          "hinweis": "„in dat lenrecht“: „cht“ kursiv; Fn. 6: Hs. len re."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wenn der Herr seinen Mann so lädt, kann er seinen Mannen, die dabei anwesend sind, mit Urteilen gebieten, zu seinem Lehngericht zu kommen. Wer von ihnen nicht kommt, den erklärt man dem Herrn gegenüber gewettepflichtig, es sei denn, echte Not hindert ihn zu kommen. Der Mann wird nicht gewettepflichtig, wenn er vor Mittag zum Lehngericht kommt, auch wenn es schon begonnen hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-65-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wenn der Herr seinen Mann so lädt, kann er seinen Mannen, die dabei anwesend sind, mit Urteilen gebieten, zu seinem Lehngericht zu kommen.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf",
+          "handlung": "anwesenden Mannen den Besuch des Lehngerichts gebieten",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swan de herre sinen manne aldus deghedinget, he mot wol sinen mannen, de dar to ieghenwarde sin, mit ordelen beden, dat se to sinen lenrechte comen.",
+          "beleg": "lehnrecht-65 § 5",
+          "begriffe": [
+            "begriff:lehnsgericht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-65-s5-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wer von ihnen nicht kommt, den erklärt man dem Herrn gegenüber gewettepflichtig, es sei denn, echte Not hindert ihn zu kommen.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "bei Ausbleiben gewettepflichtig",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "echte Not",
+          "wortlaut": "Wellic ere nicht ne cumpt, den delt men weddehaft den herren, it ne erre ene echtnot, dat he nicht comen ne moghe.",
+          "beleg": "lehnrecht-65 § 5",
+          "begriffe": [
+            "begriff:lehnsgericht",
+            "begriff:gewette"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-65-s5-r3",
+          "typ": "Rechtssatz",
+          "satz": "Der Mann wird nicht gewettepflichtig, wenn er vor Mittag zum Lehngericht kommt, auch wenn es schon begonnen hat.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "bis Mittag ohne Gewette erscheinen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Deman ne wirt nicht weddehaft, of he uor mitdaghe in dat lenrecht cumpt, al si it uore begrepen.",
+          "beleg": "lehnrecht-65 § 5",
+          "begriffe": [
+            "begriff:lehnsgericht",
+            "begriff:gewette"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-65-s6",
       "typ": "Paragraph",
       "nr": 6,
       "zitierform": "Lnr. 65 § 6",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "129",
         "zeile": 37,
@@ -215,22 +823,96 @@
       },
       "text_ocr": "De berre wint ghewedde uppen man, den dar ghedeghedinghet is mit ordelen in siner ieghenwarde, of lic tome daghe nicht ne cumpt, it nc erre ene echtnot, unde sines gbeweddes sal de herre uppes mannes god scn, dat lic uan eme heuet.",
       "text_original": {
-        "text": "De berre wint ghewedde uppen man, den dar ghedeghedinghet is mit ordelen in siner ieghenwarde, of lic tome daghe nicht ne cumpt, it nc erre ene echtnot, unde sines gbeweddes sal de herre uppes mannes god scn, dat lic uan eme heuet.",
-        "provenienz": "quelle"
+        "text": "De herre wint ghewedde uppen man, den dar ghedeghedinghet is mit ordelen in siner ieghenwarde, of he tome daghe nicht ne cumpt, it ne erre ene echtnot, unde sines gheweddes sal de herre uppes mannes god sen, dat he uan eme heuet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre",
+          "beleg_druck": "Druckbild Lübben S. 129–130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lic tome",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he tome",
+          "beleg_druck": "Druckbild Lübben S. 129–130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ne",
+          "beleg_druck": "Druckbild Lübben S. 129–130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbeweddes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheweddes",
+          "beleg_druck": "Druckbild Lübben S. 129–130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "scn,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sen,",
+          "beleg_druck": "Druckbild Lübben S. 129–130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lic uan",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he uan",
+          "beleg_druck": "Druckbild Lübben S. 129–130"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Herr gewinnt ein Gewette gegen den Mann, der mit Urteilen in seiner Gegenwart geladen ist, wenn er zum Termin nicht kommt, es sei denn, echte Not hindert ihn; und sein Gewette soll der Herr auf das Gut des Mannes setzen, das dieser von ihm hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-65-s6-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Herr gewinnt ein Gewette gegen den Mann, der mit Urteilen in seiner Gegenwart geladen ist, wenn er zum Termin nicht kommt, es sei denn, echte Not hindert ihn; und sein Gewette soll der Herr auf das Gut des Mannes setzen, das dieser von ihm hat.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf",
+          "handlung": "für das Ausbleiben Gewette am Gut des Mannes nehmen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": "echte Not",
+          "wortlaut": "De herre wint ghewedde uppen man, den dar ghedeghedinghet is mit ordelen in siner ieghenwarde, of he tome daghe nicht ne cumpt, it ne erre ene echtnot, unde sines gheweddes sal de herre uppes mannes god sen, dat he uan eme heuet.",
+          "beleg": "lehnrecht-65 § 6",
+          "begriffe": [
+            "begriff:gewette",
+            "begriff:lehnstag"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-65-s7",
       "typ": "Paragraph",
       "nr": 7,
       "zitierform": "Lnr. 65 § 7",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "130",
         "zeile": 4,
@@ -248,22 +930,120 @@
       },
       "text_ocr": "De tinsglielde nc snl uor sinen herren nin pant liden, wen nor also ucle gheldes, alsc lic deine herren iarlikes gheuen sal, im de of het noch under eme heuet.",
       "text_original": {
-        "text": "De tinsglielde nc snl uor sinen herren nin pant liden, wen nor also ucle gheldes, alsc lic deine herren iarlikes gheuen sal, im de of het noch under eme heuet.",
-        "provenienz": "quelle"
+        "text": "De tinsghelde ne sal uor sinen herren nin pant liden, wen uor also uele gheldes, alse he deme herren iarlikes gheuen sal, unde of het noch under eme heuet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tinsglielde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tinsghelde",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ne",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "snl",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sal",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nor",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uor",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ucle",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uele",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "alsc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "alse",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lic",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deme",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "im de",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Zinspflichtige soll vor seinem Herrn kein Pfand erleiden außer für so viel Geld, wie er dem Herrn jährlich zu geben hat, sofern er noch unter ihm sitzt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-65-s7-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Zinspflichtige soll vor seinem Herrn kein Pfand erleiden außer für so viel Geld, wie er dem Herrn jährlich zu geben hat, sofern er noch unter ihm sitzt.",
+          "adressat": "rolle:zinsmann",
+          "modalitaet": "muss",
+          "handlung": "vor seinem Herrn Pfändung nur bis zum Jahreszins dulden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De tinsghelde ne sal uor sinen herren nin pant liden, wen uor also uele gheldes, alse he deme herren iarlikes gheuen sal, unde of het noch under eme heuet.",
+          "beleg": "lehnrecht-65 § 7",
+          "begriffe": [
+            "begriff:pfaendung",
+            "begriff:zins"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-65-s8",
       "typ": "Paragraph",
       "nr": 8,
       "zitierform": "Lnr. 65 § 8",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "130",
         "zeile": 7,
@@ -282,22 +1062,113 @@
       },
       "text_ocr": "Swar de herre sin ghewedde nicht ut panden nc mach in deme gode, dat de man uan cm heuet, dar underwinde he sie des godes vor dat wedde. Nc untredet de man dat ghewedde nicht na rechte binnen iarc unde daghe, men uordelt eme sin god dar umrae.",
       "text_original": {
-        "text": "Swar de herre sin ghewedde nicht ut panden nc mach in deme gode, dat de man uan cm heuet, dar underwinde he sie des godes vor dat wedde. Nc untredet de man dat ghewedde nicht na rechte binnen iarc unde daghe, men uordelt eme sin god dar umrae.",
-        "provenienz": "quelle"
+        "text": "Swar de herre sin ghewedde nicht ut panden ne mach in deme gode, dat de man uan em heuet, dar underwinde he sic des gödes vor dat wedde. Ne untredet de man dat ghewedde nicht na rechte binnen iare unde daghe, men uordelt eme sin göd dar umme.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ne",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "cm",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "em",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "godes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gödes",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Nc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Ne",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "iarc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "iare",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "god dar",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göd dar",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "umrae.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "umme.",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wo der Herr sein Gewette an dem Gut, das der Mann von ihm hat, nicht auspfänden kann, da bemächtige er sich des Gutes für das Gewette. Löst der Mann das Gewette nicht binnen Jahr und Tag nach Recht aus, so spricht man ihm sein Gut darum ab.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-65-s8-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wo der Herr sein Gewette an dem Gut, das der Mann von ihm hat, nicht auspfänden kann, da bemächtige er sich des Gutes für das Gewette. Löst der Mann das Gewette nicht binnen Jahr und Tag nach Recht aus, so spricht man ihm sein Gut darum ab.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf",
+          "handlung": "sich für nicht pfändbares Gewette des Gutes bemächtigen; nach Jahr und Tag wird es abgesprochen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swar de herre sin ghewedde nicht ut panden ne mach in deme gode, dat de man uan em heuet, dar underwinde he sic des gödes vor dat wedde. Ne untredet de man dat ghewedde nicht na rechte binnen iare unde daghe, men uordelt eme sin göd dar umme.",
+          "beleg": "lehnrecht-65 § 8",
+          "begriffe": [
+            "begriff:gewette",
+            "begriff:pfaendung",
+            "begriff:lehnsfrist"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-65-s9",
       "typ": "Paragraph",
       "nr": 9,
       "zitierform": "Lnr. 65 § 9",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXXI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXXII, XXXIII"
+      },
       "luebben": {
         "seite": "130",
         "zeile": 12,
@@ -315,22 +1186,230 @@
       },
       "text_ocr": "Is de man dar to iegenwarde, dar eme sin herre deghedinghet, also na dat he sine deghedinghe hären mach, of hes nicht hören nc wil unde sine oren bchut, dar mede ne mach he nicht weygheren sines heren deghedinghe to sokenc. Nis auer de man dar to ieghenwarde nicht, de herre sal eme den dach cundeghen eder sin bode, dat it twe sine man boren, eme suluen oder in sinen hone, dar sin utuare oder inuare si. Nc vint men auer sin nicht, unde ne heuet he soghedanes houes nicht, men snl cundeghen dit cZeghedinc up alsodan god, alse he uan deme heren heuet, uerteynacht er den utghelcgheden daghe. Dar sal de herre hringhen ton minnesten sesse siner manne vnde enen boden, de den man eschc, deme dar ghedeghedineghet is,",
       "text_original": {
-        "text": "Is de man dar to iegenwarde, dar eme sin herre deghedinghet, also na dat he sine deghedinghe hären mach, of hes nicht hören nc wil unde sine oren bchut, dar mede ne mach he nicht weygheren sines heren deghedinghe to sokenc. Nis auer de man dar to ieghenwarde nicht, de herre sal eme den dach cundeghen eder sin bode, dat it twe sine man boren, eme suluen oder in sinen hone, dar sin utuare oder inuare si. Nc vint men auer sin nicht, unde ne heuet he soghedanes houes nicht, men snl cundeghen dit cZeghedinc up alsodan god, alse he uan deme heren heuet, uerteynacht er den utghelcgheden daghe. Dar sal de herre hringhen ton minnesten sesse siner manne vnde enen boden, de den man eschc, deme dar ghedeghedineghet is,",
-        "provenienz": "quelle"
+        "text": "Is de man dar to iegenwarde, dar eme sin herre deghedinghet, also na dat he sine deghedinghe horen mach, of hes nicht horen ne wil unde sine oren behüt, dar mede ne mach he nicht weygheren sines heren deghedinghe to sokene. Nis auer de man dar to ieghenwarde nicht, de herre sal eme den dach cundeghen eder sin bode, dat it twe sine man horen, eme suluen oder in sinen houe, dar sin utuare oder inuare si. Ne vint men auer sin nicht, unde ne heuet he soghedanes houes nicht, men sal cundeghen dit deghedinc up alsodan göd, alse he uan deme heren heuet, uerteynacht er den utghelegheden daghe. Dar sal de herre bringhen ton minnesten sesse siner manne vnde enen boden, de den man esche, deme dar ghedeghedincghet is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hären",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "horen",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hören",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "horen",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nc wil",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ne wil",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bchut,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "behüt,",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sokenc.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sokene.",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "boren,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "horen,",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hone,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "houe,",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Nc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Ne",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "snl",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sal",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "cZeghedinc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deghedinc",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "god,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göd,",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "utghelcgheden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "utghelegheden",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hringhen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bringhen",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eschc,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "esche,",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghedeghedineghet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghedeghedincghet",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "is,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "is.",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Nis auer",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 130",
+          "hinweis": "Fn. 1: Hs. Nes; Fn. 2: Die anderen Hss. fügen noch hinzu: dar men ime deghedinghet; Fn. 3: Hs. ghedinc; Fn. 4: Hs. ghedincghet"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Ist der Mann anwesend, wo ihn sein Herr lädt, so nahe, dass er die Ladung hören kann, und will er sie nicht hören und hält sich die Ohren zu, so kann er sich damit nicht weigern, der Ladung seines Herrn zu folgen. Ist aber der Mann nicht anwesend, so soll der Herr oder sein Bote ihm den Tag ankündigen, so dass es zwei seiner Mannen hören, ihm selbst oder in seinem Hof, wo seine Aus- und Einfahrt ist. Findet man ihn aber nicht und hat er keinen solchen Hof, so soll man die Ladung auf solchem Gut ankündigen, wie er es vom Herrn hat, vierzehn Nächte vor dem angesetzten Tag. Dorthin soll der Herr mindestens sechs seiner Mannen bringen und einen Boten, der den Mann heische, der dort geladen ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-65-s9-r1",
+          "typ": "Rechtssatz",
+          "satz": "Ist der Mann anwesend, wo ihn sein Herr lädt, so nahe, dass er die Ladung hören kann, und will er sie nicht hören und hält sich die Ohren zu, so kann er sich damit nicht weigern, der Ladung seines Herrn zu folgen.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf_nicht",
+          "handlung": "die Ladung durch Zuhalten der Ohren umgehen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Is de man dar to iegenwarde, dar eme sin herre deghedinghet, also na dat he sine deghedinghe horen mach, of hes nicht horen ne wil unde sine oren behüt, dar mede ne mach he nicht weygheren sines heren deghedinghe to sokene.",
+          "beleg": "lehnrecht-65 § 9",
+          "begriffe": [
+            "begriff:lehnstag",
+            "begriff:ladung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-65-s9-r2",
+          "typ": "Rechtssatz",
+          "satz": "Ist aber der Mann nicht anwesend, so soll der Herr oder sein Bote ihm den Tag ankündigen, so dass es zwei seiner Mannen hören, ihm selbst oder in seinem Hof, wo seine Aus- und Einfahrt ist. Findet man ihn aber nicht und hat er keinen solchen Hof, so soll man die Ladung auf solchem Gut ankündigen, wie er es vom Herrn hat, vierzehn Nächte vor dem angesetzten Tag.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "dem Abwesenden die Ladung selbst, in seinem Hof oder auf dem Gut künden, vierzehn Nächte vorher",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Nis auer de man dar to ieghenwarde nicht, de herre sal eme den dach cundeghen eder sin bode, dat it twe sine man horen, eme suluen oder in sinen houe, dar sin utuare oder inuare si. Ne vint men auer sin nicht, unde ne heuet he soghedanes houes nicht, men sal cundeghen dit deghedinc up alsodan göd, alse he uan deme heren heuet, uerteynacht er den utghelegheden daghe.",
+          "beleg": "lehnrecht-65 § 9",
+          "begriffe": [
+            "begriff:lehnstag",
+            "begriff:ladung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-65-s9-r3",
+          "typ": "Rechtssatz",
+          "satz": "Dorthin soll der Herr mindestens sechs seiner Mannen bringen und einen Boten, der den Mann heische, der dort geladen ist.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "mindestens sechs Mannen und einen Boten zum Lehnstag bringen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Dar sal de herre bringhen ton minnesten sesse siner manne vnde enen boden, de den man esche, deme dar ghedeghedincghet is.",
+          "beleg": "lehnrecht-65 § 9",
+          "begriffe": [
+            "begriff:lehnstag"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-65-s10",
       "typ": "Paragraph",
       "nr": 10,
       "zitierform": "Lnr. 65 § 10",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXXIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "130",
         "zeile": 25,
@@ -348,15 +1427,60 @@
       },
       "text_ocr": "Alse de herre beginnt siner deghedinghe, so vraghe he erst, of it deghedinghes tid si. Alse eme dat ghevunden wirt, so vraghe he, of hc nemen mote enen sinen man, de to lenrechte sin wort spreke. Swan dat ordel vunden si, so vraghe be io sine man, of ses uolghen.",
       "text_original": {
-        "text": "Alse de herre beginnt siner deghedinghe, so vraghe he erst, of it deghedinghes tid si. Alse eme dat ghevunden wirt, so vraghe he, of hc nemen mote enen sinen man, de to lenrechte sin wort spreke. Swan dat ordel vunden si, so vraghe be io sine man, of ses uolghen.",
-        "provenienz": "quelle"
+        "text": "Alse de herre beghint siner deghedinghe, so vraghe he erst, of it deghedinghes tid si. Alse eme dat ghevunden wirt, so vraghe he, of he nemen mote enen sinen man, de to lenrechte sin wort spreke. Swan dat ordel vunden si, so vraghe he io sine man, of ses uolghen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beginnt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "beghint",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be io",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he io",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wenn der Herr sein Verfahren beginnt, so frage er zuerst, ob es Gerichtszeit sei. Wird ihm das gefunden, so frage er, ob er einen seiner Mannen nehmen dürfe, der im Lehngericht für ihn spreche. Wenn das Urteil gefunden ist, so frage er jedes Mal seine Mannen, ob sie folgen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-65-s10-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wenn der Herr sein Verfahren beginnt, so frage er zuerst, ob es Gerichtszeit sei. Wird ihm das gefunden, so frage er, ob er einen seiner Mannen nehmen dürfe, der im Lehngericht für ihn spreche. Wenn das Urteil gefunden ist, so frage er jedes Mal seine Mannen, ob sie folgen.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "nach Gerichtszeit, Vorsprecher und Folge der Mannen fragen",
+          "objekt": null,
+          "objekt_rolle": "rolle:vorsprecher",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Alse de herre beghint siner deghedinghe, so vraghe he erst, of it deghedinghes tid si. Alse eme dat ghevunden wirt, so vraghe he, of he nemen mote enen sinen man, de to lenrechte sin wort spreke. Swan dat ordel vunden si, so vraghe he io sine man, of ses uolghen.",
+          "beleg": "lehnrecht-65 § 10",
+          "begriffe": [
+            "begriff:lehnsgericht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-65-s11",
@@ -382,22 +1506,80 @@
       },
       "text_ocr": "Ne cunnen de man to bant des ordclcs nicht uinden, gewinnet verteynacht dach, erste ir iewelich, den men vraghe na den andren, sin recht dar to do. Gheschet dit, so is dat lenrecht ghevrist verteynacht-, hir under sal men dat ordel uinden.",
       "text_original": {
-        "text": "Ne cunnen de man to bant des ordclcs nicht uinden, gewinnet verteynacht dach, erste ir iewelich, den men vraghe na den andren, sin recht dar to do. Gheschet dit, so is dat lenrecht ghevrist verteynacht-, hir under sal men dat ordel uinden.",
-        "provenienz": "quelle"
+        "text": "Ne cunnen de man to hant des ordeles nicht uinden, se winnet verteynacht dach, erste ir iewelich, den men vraghe na den andren, sin recht dar to do. Gheschet dit, so is dat lenrecht ghevrist verteynacht; hir under sal men dat ordel uinden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bant",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hant",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ordclcs",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ordeles",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gewinnet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "se winnet",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "verteynacht-,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "verteynacht;",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Können die Mannen das Urteil nicht sofort finden, so gewinnen sie einen Tag über vierzehn Nächte, sofern jeder, den man nach dem anderen fragt, dazu seinen Eid leistet. Geschieht das, so ist das Lehngericht vierzehn Nächte vertagt; in dieser Zeit soll man das Urteil finden.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-65-s11-r1",
+          "typ": "Rechtssatz",
+          "satz": "Können die Mannen das Urteil nicht sofort finden, so gewinnen sie einen Tag über vierzehn Nächte, sofern jeder, den man nach dem anderen fragt, dazu seinen Eid leistet. Geschieht das, so ist das Lehngericht vierzehn Nächte vertagt; in dieser Zeit soll man das Urteil finden.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "als Urteilsfinder vierzehn Nächte Frist nehmen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn jeder sein Unwissen beschwört",
+          "ausnahme": null,
+          "wortlaut": "Ne cunnen de man to hant des ordeles nicht uinden, se winnet verteynacht dach, erste ir iewelich, den men vraghe na den andren, sin recht dar to do. Gheschet dit, so is dat lenrecht ghevrist verteynacht; hir under sal men dat ordel uinden.",
+          "beleg": "lehnrecht-65 § 11",
+          "begriffe": [
+            "begriff:lehnsgericht",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-65-s12",
       "typ": "Paragraph",
       "nr": 12,
       "zitierform": "Lnr. 65 § 12",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXXV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "130",
         "zeile": 34,
@@ -415,15 +1597,69 @@
       },
       "text_ocr": "De herre ne mach ninc vrist gheuen na modwillen ane des clegheres willen vnde des, uppe den de daghe gad,",
       "text_original": {
-        "text": "De herre ne mach ninc vrist gheuen na modwillen ane des clegheres willen vnde des, uppe den de daghe gad,",
-        "provenienz": "quelle"
+        "text": "De herre ne mach nine vrist gheuen na modwillen ane des clegheres willen vnde des, uppe den de claghe gad.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ninc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nine",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "daghe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "claghe",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gad,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gad.",
+          "beleg_druck": "Druckbild Lübben S. 130"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vrist",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 130",
+          "hinweis": "„nine vrist“: Fn. 5: Hs. ninen"
+        }
+      ],
       "uebersetzung_frei": {
-        "text": "Der Herr kann keine Frist nach Belieben geben ohne den Willen des Klägers und dessen, gegen den das Verfahren geht.",
+        "text": "Der Herr kann keine Frist nach Belieben geben ohne den Willen des Klägers und dessen, gegen den die Klage geht.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-65-s12-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Herr kann keine Frist nach Belieben geben ohne den Willen des Klägers und dessen, gegen den die Klage geht.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf_nicht",
+          "handlung": "ohne Willen beider Parteien Frist geben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De herre ne mach nine vrist gheuen na modwillen ane des clegheres willen vnde des, uppe den de claghe gad.",
+          "beleg": "lehnrecht-65 § 12",
+          "begriffe": [
+            "begriff:lehnsgericht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-65-s13",
@@ -448,22 +1684,64 @@
       },
       "text_ocr": "Wel de herre den man schuldeghen ener andren rede, alse de erste schuldeghinghe mit ordelen ghevrist wirt J), de man ne sal eme mit rechte nicht antworden, de wile de erste schuldeghinghe ungheendet is.",
       "text_original": {
-        "text": "Wel de herre den man schuldeghen ener andren rede, alse de erste schuldeghinghe mit ordelen ghevrist wirt J), de man ne sal eme mit rechte nicht antworden, de wile de erste schuldeghinghe ungheendet is.",
-        "provenienz": "quelle"
+        "text": "Wel de herre den man schuldeghen ener andren rede, alse de erste schuldeghinghe mit ordelen ghevrist wirt, de man ne sal eme mit rechte nicht antworden, de wile de erste schuldeghinghe ungheendet is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wirt J),",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wirt,",
+          "beleg_druck": "Druckbild Lübben S. 131"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghevrist wirt",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 131",
+          "hinweis": "Fn. 1: Hs. virt, aber mit übergeschriebenem v"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Will der Herr den Mann einer anderen Sache beschuldigen, während die erste Beschuldigung mit Urteilen vertagt ist, so soll der Mann ihm von Rechts wegen nicht antworten, solange die erste Beschuldigung unbeendet ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-65-s13-r1",
+          "typ": "Rechtssatz",
+          "satz": "Will der Herr den Mann einer anderen Sache beschuldigen, während die erste Beschuldigung mit Urteilen vertagt ist, so soll der Mann ihm von Rechts wegen nicht antworten, solange die erste Beschuldigung unbeendet ist.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "die Antwort auf eine weitere Beschuldigung verweigern, solange die erste unbeendet ist",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wel de herre den man schuldeghen ener andren rede, alse de erste schuldeghinghe mit ordelen ghevrist wirt, de man ne sal eme mit rechte nicht antworden, de wile de erste schuldeghinghe ungheendet is.",
+          "beleg": "lehnrecht-65 § 13",
+          "begriffe": [
+            "begriff:lehnsgericht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-65-s14",
       "typ": "Paragraph",
       "nr": 14,
       "zitierform": "Lnr. 65 § 14",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXXVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "131",
         "zeile": 4,
@@ -481,22 +1759,97 @@
       },
       "text_ocr": "Alse de sunne vndergad unde de dach ende nimpt, so nis de man nicht mer plichtich deme herren to leurechte to antwordene, noch sine man ordei to vindene. Is auer des herren schuldeghinghe nngheendet, so mot he mit ordelen deghedinghen gheneme ouer verteynacht, de dar is hcsclmldeghet.",
       "text_original": {
-        "text": "Alse de sunne vndergad unde de dach ende nimpt, so nis de man nicht mer plichtich deme herren to leurechte to antwordene, noch sine man ordei to vindene. Is auer des herren schuldeghinghe nngheendet, so mot he mit ordelen deghedinghen gheneme ouer verteynacht, de dar is hcsclmldeghet.",
-        "provenienz": "quelle"
+        "text": "Alse de sunne vndergad unde de dach ende nimpt, so nis de man nicht mer plichtich deme herren to lenrechte to antwordene, noch sine man ordel to vindene. Is auer des herren schuldeghinghe ungheendet, so mot he mit ordelen deghedinghen gheneme ouer verteynacht, de dar is beschuldeghet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "leurechte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lenrechte",
+          "beleg_druck": "Druckbild Lübben S. 131"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ordei",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ordel",
+          "beleg_druck": "Druckbild Lübben S. 131"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nngheendet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ungheendet,",
+          "beleg_druck": "Druckbild Lübben S. 131"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hcsclmldeghet.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "beschuldeghet.",
+          "beleg_druck": "Druckbild Lübben S. 131"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wenn die Sonne untergeht und der Tag endet, ist der Mann nicht mehr verpflichtet, dem Herrn im Lehngericht zu antworten, noch seine Mannen, Urteil zu finden. Ist aber die Beschuldigung des Herrn unbeendet, so muss er den Beschuldigten mit Urteilen über vierzehn Nächte neu laden.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-65-s14-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wenn die Sonne untergeht und der Tag endet, ist der Mann nicht mehr verpflichtet, dem Herrn im Lehngericht zu antworten, noch seine Mannen, Urteil zu finden.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "nach Sonnenuntergang die Antwort verweigern",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Alse de sunne vndergad unde de dach ende nimpt, so nis de man nicht mer plichtich deme herren to lenrechte to antwordene, noch sine man ordel to vindene.",
+          "beleg": "lehnrecht-65 § 14",
+          "begriffe": [
+            "begriff:lehnsgericht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-65-s14-r2",
+          "typ": "Rechtssatz",
+          "satz": "Ist aber die Beschuldigung des Herrn unbeendet, so muss er den Beschuldigten mit Urteilen über vierzehn Nächte neu laden.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "bei unbeendeter Sache über vierzehn Nächte neu laden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Is auer des herren schuldeghinghe ungheendet, so mot he mit ordelen deghedinghen gheneme ouer verteynacht, de dar is beschuldeghet.",
+          "beleg": "lehnrecht-65 § 14",
+          "begriffe": [
+            "begriff:lehnstag"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-65-s15",
       "typ": "Paragraph",
       "nr": 15,
       "zitierform": "Lnr. 65 § 15",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXXVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XXXVIII, XXXIX, XL, XLI"
+      },
       "luebben": {
         "seite": "131",
         "zeile": 9,
@@ -515,22 +1868,98 @@
       },
       "text_ocr": "Vor middaghe mot de herre sines deghedinghes wol beghinnen. Als eme de deghedinghes tid irdelt is unde he uorespreken ghenomen heuet, so vraghe he, of he icht mote laten eschen to leurechte enen sinen man, den he dar ghedeghedinghet heuet vmme schuldeghinghe. Als it ghevunden wirt, so vraghe he, we ene sole eschen. So vint men, cn sin bode, dar it hören twe sine man uppet ende des houes, dar de herre deghedinghet, unde spreke aldus: XXXIX. ich esche vor minen herren N. enewarue, anderwarue, driddewarue vmme sodane schuldeghinghe, als eme her ghedeghedinghet is. Nis he den dar nicht, so come de bode weder to deme herren unde segghe: herre, he ne was dar nicht noch nyn man, de sine not beschermde. Alse des de bode becant, so vraghe de herre, wat dar rechtes vmme si. So uinde men to rechte, dat men ene anderwarue esche vnde sint derdewarue. Dit mot men wol don mit enen boden, swe he si. Men mot sunderlike man hebben, also dicke alse men ene eschen sal.",
       "text_original": {
-        "text": "Vor middaghe mot de herre sines deghedinghes wol beghinnen. Als eme de deghedinghes tid irdelt is unde he uorespreken ghenomen heuet, so vraghe he, of he icht mote laten eschen to leurechte enen sinen man, den he dar ghedeghedinghet heuet vmme schuldeghinghe. Als it ghevunden wirt, so vraghe he, we ene sole eschen. So vint men, cn sin bode, dar it hören twe sine man uppet ende des houes, dar de herre deghedinghet, unde spreke aldus: XXXIX. ich esche vor minen herren N. enewarue, anderwarue, driddewarue vmme sodane schuldeghinghe, als eme her ghedeghedinghet is. Nis he den dar nicht, so come de bode weder to deme herren unde segghe: herre, he ne was dar nicht noch nyn man, de sine not beschermde. Alse des de bode becant, so vraghe de herre, wat dar rechtes vmme si. So uinde men to rechte, dat men ene anderwarue esche vnde sint derdewarue. Dit mot men wol don mit enen boden, swe he si. Men mot sunderlike man hebben, also dicke alse men ene eschen sal.",
-        "provenienz": "quelle"
+        "text": "Vor middaghe mot de herre sines deghedinghes wol beghinnen. Als eme de deghedinghes tid irdelt is unde he uorespreken ghenomen heuet, so vraghe he, of he icht mote laten eschen to lenrechte enen sinen man, den he dar ghedeghedinghet heuet vmme schuldeghinghe. Als it ghevunden wirt, so vraghe he, we ene sole eschen. So vint men, en sin bode, dar it horen twe sine man uppet ende des houes, dar de herre deghedinghet, unde spreke aldus: ich esche vor minen herren N. enewarue, anderwarue, driddewarue vmme sodane schuldeghinghe, als eme her ghedeghedinghet is. Nis he den dar nicht, so come de bode weder to deme herren unde segghe: herre, he ne was dar nicht noch nyn man, de sine not beschermde. Alse des de bode becant, so vraghe de herre, wat dar rechtes vmme si. So uinde men to rechte, dat men ene anderwarue esche vnde sint derdewarue. Dit mot men wol don mit enen boden, swe he si. Men mot sunderlike man hebben, also dicke alse men ene eschen sal.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "leurechte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lenrechte",
+          "beleg_druck": "Druckbild Lübben S. 131"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "cn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "en",
+          "beleg_druck": "Druckbild Lübben S. 131"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hören",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "horen",
+          "beleg_druck": "Druckbild Lübben S. 131"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "XXXIX. ich",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ich",
+          "beleg_druck": "Druckbild Lübben S. 131"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "So uinde men",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 131",
+          "hinweis": "Fn. 2: Hs. uinden"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Vor Mittag kann der Herr sein Verfahren wohl beginnen. Ist ihm die Gerichtszeit zuerkannt und hat er einen Vorsprecher genommen, so frage er, ob er einen seiner Mannen, den er wegen einer Beschuldigung geladen hat, zum Lehngericht heischen lassen dürfe. Wird es gefunden, so frage er, wer ihn heischen solle. Dann findet man: ein Bote von ihm, so dass es zwei seiner Mannen am Ende des Hofes hören, wo der Herr Gericht hält, und er spreche so: „Ich heische vor meinen Herrn N. zum ersten, zum zweiten, zum dritten Mal wegen solcher Beschuldigung, wie ihm hierher geladen ist.“ Ist er dann nicht da, so komme der Bote zum Herrn zurück und sage: „Herr, er war nicht da, noch irgendein Mann, der seine Not vertrat.“ Wenn der Bote das bestätigt, so frage der Herr, was darum Recht sei. Dann findet man zu Recht, dass man ihn ein zweites und danach ein drittes Mal heische. Das kann man mit einem Boten tun, wer er auch sei. Man muss aber jedes Mal, so oft man ihn heischen soll, besondere Mannen (als Zeugen) haben.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-65-s15-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Herr lässt den geladenen Mann nach Urteil durch einen Boten vor zwei Mannen dreimal heischen; für jedes Heischen braucht er besondere Mannen als Zeugen.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "den geladenen Mann durch Boten dreimal heischen lassen, jedes Mal mit zwei besonderen Mannen als Zeugen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "So vint men, en sin bode, dar it horen twe sine man uppet ende des houes, dar de herre deghedinghet, unde spreke aldus: ich esche vor minen herren N. enewarue, anderwarue, driddewarue vmme sodane schuldeghinghe, als eme her ghedeghedinghet is. Nis he den dar nicht, so come de bode weder to deme herren unde segghe: herre, he ne was dar nicht noch nyn man, de sine not beschermde. Alse des de bode becant, so vraghe de herre, wat dar rechtes vmme si. So uinde men to rechte, dat men ene anderwarue esche vnde sint derdewarue. Dit mot men wol don mit enen boden, swe he si. Men mot sunderlike man hebben, also dicke alse men ene eschen sal.",
+          "beleg": "lehnrecht-65 § 15",
+          "begriffe": [
+            "begriff:lehnstag",
+            "begriff:ladung",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-65-s16",
       "typ": "Paragraph",
       "nr": 16,
       "zitierform": "Lnr. 65 § 16",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XLII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: XLIII"
+      },
       "luebben": {
         "seite": "131",
         "zeile": 26,
@@ -548,15 +1977,139 @@
       },
       "text_ocr": "Swcnne men ene derdewarue esched unde he nicht ne cumpt, so vraghe de herre, wat dar rechtes vmme si. So vint men to rechte, he sole sines Warden, weilte de sunne nider ga, dat is to middaghe. Dar na vraghe de herre, of he sin ghewardet hebbe alse lenrecht si. Wanne dat ghevunden wirt, so deghedinghe eme dan de herre to enen andren male, unde wurde sin, alse he to dem ersten male dedc. Dit do he to deme derden male. Swellekern deser daghe de herre uorsumet unde deme manne nicht ne uolghet, alse lenrecht is, he bcuct al sine deghedinghe uorlorn. Dat erste degliedinc sal men cundeghen deme manne unde anders nyn.",
       "text_original": {
-        "text": "Swcnne men ene derdewarue esched unde he nicht ne cumpt, so vraghe de herre, wat dar rechtes vmme si. So vint men to rechte, he sole sines Warden, weilte de sunne nider ga, dat is to middaghe. Dar na vraghe de herre, of he sin ghewardet hebbe alse lenrecht si. Wanne dat ghevunden wirt, so deghedinghe eme dan de herre to enen andren male, unde wurde sin, alse he to dem ersten male dedc. Dit do he to deme derden male. Swellekern deser daghe de herre uorsumet unde deme manne nicht ne uolghet, alse lenrecht is, he bcuct al sine deghedinghe uorlorn. Dat erste degliedinc sal men cundeghen deme manne unde anders nyn.",
-        "provenienz": "quelle"
+        "text": "Swenne men ene derdewarue esched unde he nicht ne cumpt, so vraghe de herre, wat dar rechtes vmme si. So vint men to rechte, he sole sines warden, wente de sunne nider ga, dat is to middaghe. Dar na vraghe de herre, of he sin ghewardet hebbe alse lenrecht si. Wanne dat ghevunden wirt, so deghedinghe eme dan de herre to enen andren male, unde warde sin, alse he to dem ersten male dede. Dit do he to deme derden male. Swellekern deser daghe de herre uorsumet unde deme manne nicht ne uolghet, alse lenrecht is, he heuet al sine deghedinghe uorlorn. Dat erste deghedinc sal men cundeghen deme manne unde anders nyn.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Swcnne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Swenne",
+          "beleg_druck": "Druckbild Lübben S. 131–132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Warden,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "warden,",
+          "beleg_druck": "Druckbild Lübben S. 131–132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "weilte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wente",
+          "beleg_druck": "Druckbild Lübben S. 131–132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wurde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "warde",
+          "beleg_druck": "Druckbild Lübben S. 131–132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dedc.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dede.",
+          "beleg_druck": "Druckbild Lübben S. 131–132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bcuct",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "heuet",
+          "beleg_druck": "Druckbild Lübben S. 131–132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "degliedinc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deghedinc",
+          "beleg_druck": "Druckbild Lübben S. 131–132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "alse lenrecht si",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 131–132",
+          "hinweis": "Fn. 3: Hs. lenrechet"
+        }
+      ],
       "uebersetzung_frei": {
-        "text": "Wenn man ihn zum dritten Mal geheischt hat und er nicht kommt, so frage der Herr, was darum Recht sei. Dann findet man zu Recht, er solle auf ihn warten, bis die Sonne untergeht, das heißt nach Mittag. Danach frage der Herr, ob er auf ihn gewartet habe, wie es Lehnrecht ist. Wird das gefunden, so lade ihn der Herr ein zweites Mal und verfahre, wie er es beim ersten Mal tat. Das tue er auch zum dritten Mal. Versäumt der Herr einen dieser Tage und verfährt er gegen den Mann nicht, wie es Lehnrecht ist, so hat er sein ganzes Verfahren verloren. Den ersten Gerichtstag soll man dem Mann ankündigen und keinen anderen.",
+        "text": "Wenn man ihn zum dritten Mal geheischt hat und er nicht kommt, so frage der Herr, was darum Recht sei. Dann findet man zu Recht, er solle auf ihn warten, bis die Sonne niedergeht, das ist zu Mittag. Danach frage der Herr, ob er auf ihn gewartet habe, wie es Lehnrecht ist. Wird das gefunden, so lade ihn der Herr ein zweites Mal und warte auf ihn, wie er es beim ersten Mal tat. Das tue er auch zum dritten Mal. Versäumt der Herr einen dieser Tage und verfährt er gegen den Mann nicht, wie es Lehnrecht ist, so hat er sein ganzes Verfahren verloren. Den ersten Gerichtstag soll man dem Mann ankündigen und keinen anderen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-65-s16-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wenn man ihn zum dritten Mal geheischt hat und er nicht kommt, so frage der Herr, was darum Recht sei. Dann findet man zu Recht, er solle auf ihn warten, bis die Sonne niedergeht, das ist zu Mittag. Danach frage der Herr, ob er auf ihn gewartet habe, wie es Lehnrecht ist. Wird das gefunden, so lade ihn der Herr ein zweites Mal und warte auf ihn, wie er es beim ersten Mal tat. Das tue er auch zum dritten Mal.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "an drei Lehnstagen bis Mittag warten und jeweils neu laden",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swenne men ene derdewarue esched unde he nicht ne cumpt, so vraghe de herre, wat dar rechtes vmme si. So vint men to rechte, he sole sines warden, wente de sunne nider ga, dat is to middaghe. Dar na vraghe de herre, of he sin ghewardet hebbe alse lenrecht si. Wanne dat ghevunden wirt, so deghedinghe eme dan de herre to enen andren male, unde warde sin, alse he to dem ersten male dede. Dit do he to deme derden male.",
+          "beleg": "lehnrecht-65 § 16",
+          "begriffe": [
+            "begriff:lehnstag",
+            "begriff:ladung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-65-s16-r2",
+          "typ": "Rechtssatz",
+          "satz": "Versäumt der Herr einen dieser Tage und verfährt er gegen den Mann nicht, wie es Lehnrecht ist, so hat er sein ganzes Verfahren verloren.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "wird",
+          "handlung": "sein Verfahren verlieren, wenn er einen Tag versäumt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swellekern deser daghe de herre uorsumet unde deme manne nicht ne uolghet, alse lenrecht is, he heuet al sine deghedinghe uorlorn.",
+          "beleg": "lehnrecht-65 § 16",
+          "begriffe": [
+            "begriff:lehnstag"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-65-s16-r3",
+          "typ": "Rechtssatz",
+          "satz": "Den ersten Gerichtstag soll man dem Mann ankündigen und keinen anderen.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "nur den ersten Tag dem Mann ankündigen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Dat erste deghedinc sal men cundeghen deme manne unde anders nyn.",
+          "beleg": "lehnrecht-65 § 16",
+          "begriffe": [
+            "begriff:lehnstag",
+            "begriff:ladung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-65-s17",
@@ -581,22 +2134,105 @@
       },
       "text_ocr": "In beslotencn hone noch linder dake noch in burghen ne raot de berre nin lenrecht halden.",
       "text_original": {
-        "text": "In beslotencn hone noch linder dake noch in burghen ne raot de berre nin lenrecht halden.",
-        "provenienz": "quelle"
+        "text": "In beslotenen houe noch under dake noch in bürghen ne mot de herre nin lenrecht halden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beslotencn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "beslotenen",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hone",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "houe",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "linder",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "under",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "burghen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bürghen",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "raot",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mot",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "noch in",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 132",
+          "hinweis": "S. 132 Fn. 1: Hs. under"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "In geschlossenen Höfen, unter Dach und in Burgen darf der Herr kein Lehngericht halten.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-65-s17-r1",
+          "typ": "Rechtssatz",
+          "satz": "In geschlossenen Höfen, unter Dach und in Burgen darf der Herr kein Lehngericht halten.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf_nicht",
+          "handlung": "in geschlossenem Hof, unter Dach oder in Burgen Lehngericht halten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "In beslotenen houe noch under dake noch in bürghen ne mot de herre nin lenrecht halden.",
+          "beleg": "lehnrecht-65 § 17",
+          "begriffe": [
+            "begriff:lehnsgericht",
+            "begriff:burg"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-65-s18",
       "typ": "Paragraph",
       "nr": 18,
       "zitierform": "Lnr. 65 § 18",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XLIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: I, II"
+      },
       "luebben": {
         "seite": "132",
         "zeile": 4,
@@ -615,22 +2251,201 @@
       },
       "text_ocr": "Alse de herre des derden daghee sincs mannes wardet, bet de sunne undergad, so vragbe he, wat dar rechtes vmrac si. So vint men, dat be sine degbedinc tughen sal, dat erste, dat ander unde dat derde, ir iewelik mit twen sunderliken mannen. Dese tneb sal aldus luden: I. herc, ich plcgbe mi des bi iuwen hulden, dat gy N. deghedineghen in dese stat unde sin dar Warden, alse lenreebt is; dat sacb ik unde bordet unde bin des iuwe tuch. Na iewelkes mannes tugbe uraghe de berre, of he mit eme vulcomen si, alse it eme helpcnc si to sime rechte*",
       "text_original": {
-        "text": "Alse de herre des derden daghee sincs mannes wardet, bet de sunne undergad, so vragbe he, wat dar rechtes vmrac si. So vint men, dat be sine degbedinc tughen sal, dat erste, dat ander unde dat derde, ir iewelik mit twen sunderliken mannen. Dese tneb sal aldus luden: I. herc, ich plcgbe mi des bi iuwen hulden, dat gy N. deghedineghen in dese stat unde sin dar Warden, alse lenreebt is; dat sacb ik unde bordet unde bin des iuwe tuch. Na iewelkes mannes tugbe uraghe de berre, of he mit eme vulcomen si, alse it eme helpcnc si to sime rechte*",
-        "provenienz": "quelle"
+        "text": "Alse de herre des derden daghes sines mannes wardet, bet de sunne undergad, so vraghe he, wat dar rechtes vmme si. So vint men, dat he sine deghedinc tughen sal, dat erste, dat ander unde dat derde, ir iewelik mit twen sunderliken mannen. Dese tuch sal aldus luden: here, ich pleghe mi des bi iuwen hulden, dat gy N. deghedincghen in dese stat unde sin dar warden, alse lenrecht is; dat sach ik unde hordet unde bin des iuwe tuch. Na iewelkes mannes tughe uraghe de herre, of he mit eme vulcomen si, alse it eme helpene si to sime rechte.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "daghee",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "daghes",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sincs",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sines",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vragbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vraghe",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vmrac",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vmme",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be sine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he sine",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "degbedinc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deghedinc",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tneb",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tuch",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "I. herc,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "here,",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "plcgbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "pleghe",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deghedineghen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deghedincghen",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Warden,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "warden,",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lenreebt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lenrecht",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sacb",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sach",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bordet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hordet",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tugbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tughe",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre,",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "helpcnc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "helpene",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "rechte*",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "rechte.",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Dese",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 132",
+          "hinweis": "„Dese tuch“: Fn. 2: deser?; Fn. 3: Hs. wardene"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wenn der Herr am dritten Tag auf seinen Mann gewartet hat, bis die Sonne untergeht, so frage er, was darum Recht sei. Dann findet man, dass er seine Ladungen bezeugen soll, die erste, die zweite und die dritte, jede mit zwei besonderen Mannen. Dieses Zeugnis soll so lauten: „Herr, ich versichere bei Eurer Huld, dass Ihr N. an diesen Ort geladen habt und auf ihn gewartet habt, wie es Lehnrecht ist; das sah und hörte ich und bin dafür Euer Zeuge.“ Nach dem Zeugnis jedes Mannes frage der Herr, ob er damit vollkommen bewiesen habe, so dass es ihm zu seinem Recht helfe.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-65-s18-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wenn der Herr am dritten Tag auf seinen Mann gewartet hat, bis die Sonne untergeht, so frage er, was darum Recht sei. Dann findet man, dass er seine Ladungen bezeugen soll, die erste, die zweite und die dritte, jede mit zwei besonderen Mannen.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "nach dem dritten Tag jede der drei Ladungen mit zwei besonderen Mannen bezeugen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Alse de herre des derden daghes sines mannes wardet, bet de sunne undergad, so vraghe he, wat dar rechtes vmme si. So vint men, dat he sine deghedinc tughen sal, dat erste, dat ander unde dat derde, ir iewelik mit twen sunderliken mannen.",
+          "beleg": "lehnrecht-65 § 18",
+          "begriffe": [
+            "begriff:lehnstag",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-65-s19",
       "typ": "Paragraph",
       "nr": 19,
       "zitierform": "Lnr. 65 § 19",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "III",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "132",
         "zeile": 13,
@@ -648,22 +2463,131 @@
       },
       "text_ocr": "Swanne de tuch bi des herren bulden segbet, dat be wet uan der rede, der be gbevragbet is, oder bi des herren hulden sie vorpleget, dat he dar af nicht nc wete, so ne sal men cne nicht uorbat vraghen. De herre mot wol vraghen, wo manighen sinen man he wil, went he sinen tuch vulbringhe«",
       "text_original": {
-        "text": "Swanne de tuch bi des herren bulden segbet, dat be wet uan der rede, der be gbevragbet is, oder bi des herren hulden sie vorpleget, dat he dar af nicht nc wete, so ne sal men cne nicht uorbat vraghen. De herre mot wol vraghen, wo manighen sinen man he wil, went he sinen tuch vulbringhe«",
-        "provenienz": "quelle"
+        "text": "Swanne de tuch bi des herren hulden seghet, dat he wet uan der rede, der he ghevraghet is, oder bi des herren hulden sic vorpleget, dat he dar af nicht ne wete, so ne sal men ene nicht uorbat vraghen. De herre mot wol vraghen, wo manighen sinen man he wil, went he sinen tuch vülbringhe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bulden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hulden",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "segbet,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "seghet,",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be wet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he wet",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be gbevragbet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he ghevraghet",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ne",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "cne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ene",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vulbringhe«",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vülbringhe.",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wenn der Zeuge bei der Huld des Herrn sagt, dass er von der Sache weiß, nach der er gefragt ist, oder bei der Huld des Herrn versichert, dass er davon nichts weiß, so soll man ihn nicht weiter fragen. Der Herr kann so viele seiner Mannen fragen, wie er will, bis er sein Zeugnis vollbringt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-65-s19-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Herr kann so viele seiner Mannen fragen, wie er will, bis er sein Zeugnis vollbringt.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf",
+          "handlung": "so viele Mannen befragen, bis sein Zeugnis vollbracht ist",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De herre mot wol vraghen, wo manighen sinen man he wil, went he sinen tuch vülbringhe.",
+          "beleg": "lehnrecht-65 § 19",
+          "begriffe": [
+            "begriff:zeugenbeweis",
+            "begriff:lehnsgericht"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-65-s19-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wenn der Zeuge bei der Huld des Herrn sagt, dass er von der Sache weiß, nach der er gefragt ist, oder bei der Huld des Herrn versichert, dass er davon nichts weiß, so soll man ihn nicht weiter fragen.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf_nicht",
+          "handlung": "als Zeuge nach Aussage bei der Huld des Herrn weiter befragt werden",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swanne de tuch bi des herren hulden seghet, dat he wet uan der rede, der he ghevraghet is, oder bi des herren hulden sic vorpleget, dat he dar af nicht ne wete, so ne sal men ene nicht uorbat vraghen.",
+          "beleg": "lehnrecht-65 § 19",
+          "begriffe": [
+            "begriff:zeugenbeweis",
+            "begriff:lehnsgericht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-65-s20",
       "typ": "Paragraph",
       "nr": 20,
       "zitierform": "Lnr. 65 § 20",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "IIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: V"
+      },
       "luebben": {
         "seite": "132",
         "zeile": 18,
@@ -681,22 +2605,129 @@
       },
       "text_ocr": "Swanne de herre ghetugbet aldus dre sine deghedinghe, so vragbe be, wat dar rechtes vmmc si, dat he beschuldeghe den man, de nicht uore comen nis. So uint men, dat men eme sin göd uordele, dat he uan dem hei reu heuet. So vraghe de herre, wer he dat don sole oder en sin man» So uint men eme, en sin man. De spreke aldus: V. alse minen herren to rechte is ghevunden, also uordele ik N. soghedan göd, alse he uan minen herren ghebat heuet.",
       "text_original": {
-        "text": "Swanne de herre ghetugbet aldus dre sine deghedinghe, so vragbe be, wat dar rechtes vmmc si, dat he beschuldeghe den man, de nicht uore comen nis. So uint men, dat men eme sin göd uordele, dat he uan dem hei reu heuet. So vraghe de herre, wer he dat don sole oder en sin man» So uint men eme, en sin man. De spreke aldus: V. alse minen herren to rechte is ghevunden, also uordele ik N. soghedan göd, alse he uan minen herren ghebat heuet.",
-        "provenienz": "quelle"
+        "text": "Swanne de herre ghetughet aldus dre sine deghedinghe, so vraghe he, wat dar rechtes vmme si, dat he beschuldeghe den man, de nicht uore comen nis. So uint men, dat men eme sin göd uordele, dat he uan dem herren heuet. So vraghe de herre, wer he dat don sole oder en sin man. So uint men eme, en sin man. De spreke aldus: alse minen herren to rechte is ghevunden, also uordele ik N. soghedan göd, alse he uan minen herren ghehat heuet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghetugbet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghetughet",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vragbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vraghe",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he,",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vmmc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vmme",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "hei reu",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herren",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "man»",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "man.",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "V. alse",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "alse",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghebat",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghehat",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nicht uore comen",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 132",
+          "hinweis": "Fn. 4: Die anderen Hss. wohl richtiger: dat de geschuldeghede man nicht uore comen nis"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wenn der Herr so seine drei Ladungen bezeugt hat, so frage er, was darum Recht sei, dass er den Mann beschuldige, der nicht erschienen ist. Dann findet man, dass man ihm sein Gut abspreche, das er vom Herrn hat. Dann frage der Herr, ob er das tun solle oder einer seiner Mannen. Dann findet man ihm: einer seiner Mannen. Der spreche so: „Wie meinem Herrn zu Recht gefunden ist, so spreche ich N. solches Gut ab, wie er es von meinem Herrn gehabt hat.“",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-65-s20-r1",
+          "typ": "Rechtssatz",
+          "satz": "Hat der Herr seine drei Ladungen bezeugt, findet man, dass dem nicht erschienenen Mann das Gut abgesprochen wird; das Absprechen vollzieht einer der Mannen mit fester Formel.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "darf",
+          "handlung": "nach bezeugten Ladungen dem Ausgebliebenen das Gut durch einen Mann absprechen lassen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swanne de herre ghetughet aldus dre sine deghedinghe, so vraghe he, wat dar rechtes vmme si, dat he beschuldeghe den man, de nicht uore comen nis. So uint men, dat men eme sin göd uordele, dat he uan dem herren heuet. So vraghe de herre, wer he dat don sole oder en sin man. So uint men eme, en sin man. De spreke aldus: alse minen herren to rechte is ghevunden, also uordele ik N. soghedan göd, alse he uan minen herren ghehat heuet.",
+          "beleg": "lehnrecht-65 § 20",
+          "begriffe": [
+            "begriff:lehnsgericht",
+            "begriff:lehnstag"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-65-s21",
       "typ": "Paragraph",
       "nr": 21,
       "zitierform": "Lnr. 65 § 21",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: VII"
+      },
       "luebben": {
         "seite": "132",
         "zeile": 26,
@@ -715,22 +2746,131 @@
       },
       "text_ocr": "So vraghe de herre, wat he mit dem gode don sole, dat sime manne vordelt is. So vint men eme, he soles sie suluen underwinden oder en sin bode, dar twe sine man to ieghenwarde sin, unde sal it bebalden ane mit unde anc ghclt iar unde dach. Ne tud it de man dar under niebt ut, alse de iartale irgad, men uordelt eme alle sine ansprake an (lerne gode.",
       "text_original": {
-        "text": "So vraghe de herre, wat he mit dem gode don sole, dat sime manne vordelt is. So vint men eme, he soles sie suluen underwinden oder en sin bode, dar twe sine man to ieghenwarde sin, unde sal it bebalden ane mit unde anc ghclt iar unde dach. Ne tud it de man dar under niebt ut, alse de iartale irgad, men uordelt eme alle sine ansprake an (lerne gode.",
-        "provenienz": "quelle"
+        "text": "So vraghe de herre, wat he mit dem gode don sole, dat sime manne vordelt is. So vint men eme, he soles sic suluen underwinden oder en sin bode, dar twe sine man to ieghenwarde sin, unde sal it behalden ane nut unde ane ghelt iar unde dach. Ne tud it de man dar under nicht ut, alse de iartale irgad, men uordelt eme alle sine ansprake an deme göde.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bebalden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "behalden",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mit unde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nut unde",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "anc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ane",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghclt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghelt",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "niebt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nicht",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "(lerne",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deme",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gode.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göde.",
+          "beleg_druck": "Druckbild Lübben S. 132"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Dann frage der Herr, was er mit dem Gut tun solle, das seinem Mann abgesprochen ist. Dann findet man ihm, er solle sich dessen selbst oder durch seinen Boten bemächtigen, wobei zwei seiner Mannen anwesend sind, und es ohne Nutzung und ohne Einkünfte Jahr und Tag behalten. Zieht der Mann es in dieser Zeit nicht heraus und verstreicht die Jahresfrist, so spricht man ihm jeden Anspruch an dem Gut ab.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-65-s21-r1",
+          "typ": "Rechtssatz",
+          "satz": "Dann findet man ihm, er solle sich dessen selbst oder durch seinen Boten bemächtigen, wobei zwei seiner Mannen anwesend sind, und es ohne Nutzung und ohne Einkünfte Jahr und Tag behalten.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "das abgesprochene Gut Jahr und Tag ohne Nutzung halten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "So vint men eme, he soles sic suluen underwinden oder en sin bode, dar twe sine man to ieghenwarde sin, unde sal it behalden ane nut unde ane ghelt iar unde dach.",
+          "beleg": "lehnrecht-65 § 21",
+          "begriffe": [
+            "begriff:ausziehen",
+            "begriff:lehnsfrist"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-65-s21-r2",
+          "typ": "Rechtssatz",
+          "satz": "Zieht der Mann es in dieser Zeit nicht heraus und verstreicht die Jahresfrist, so spricht man ihm jeden Anspruch an dem Gut ab.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "wird",
+          "handlung": "jeden Anspruch verlieren, wenn er das Gut binnen Jahr und Tag nicht auszieht",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ne tud it de man dar under nicht ut, alse de iartale irgad, men uordelt eme alle sine ansprake an deme göde.",
+          "beleg": "lehnrecht-65 § 21",
+          "begriffe": [
+            "begriff:ausziehen",
+            "begriff:verschweigung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-65-s22",
       "typ": "Paragraph",
       "nr": 22,
       "zitierform": "Lnr. 65 § 22",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "132",
         "zeile": 32,
@@ -748,15 +2888,109 @@
       },
       "text_ocr": "De herre vnderwinde sie des gödes, dat deme manne uordelt is, sunderliken, swar it legbet. Sint dar auer dorp eder boue, de in ene borchwere oder in enen hof boret, swar de herre sie des boues vnderwint, dar mede heuet he sie underwunden al der houe inide al der borchwere, de in den hof höret",
       "text_original": {
-        "text": "De herre vnderwinde sie des gödes, dat deme manne uordelt is, sunderliken, swar it legbet. Sint dar auer dorp eder boue, de in ene borchwere oder in enen hof boret, swar de herre sie des boues vnderwint, dar mede heuet he sie underwunden al der houe inide al der borchwere, de in den hof höret",
-        "provenienz": "quelle"
+        "text": "De herre vnderwinde sic des gödes, dat deme manne uordelt is, sunderliken, swar it leghet. Sint dar auer dorp eder houe, de in ene borchwere oder in enen hof horet, swar de herre sic des houes vnderwint, dar mede heuet he sic underwunden al der houe unde al der borchwere, de in den hof horet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie des gödes,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic des gödes,",
+          "beleg_druck": "Druckbild Lübben S. 132–133"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "legbet.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "leghet.",
+          "beleg_druck": "Druckbild Lübben S. 132–133"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "boue,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "houe,",
+          "beleg_druck": "Druckbild Lübben S. 132–133"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "boret,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "horet,",
+          "beleg_druck": "Druckbild Lübben S. 132–133"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie des boues",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic des houes",
+          "beleg_druck": "Druckbild Lübben S. 132–133"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie underwunden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic underwunden",
+          "beleg_druck": "Druckbild Lübben S. 132–133"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "inide",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 132–133"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "höret",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "horet.",
+          "beleg_druck": "Druckbild Lübben S. 132–133"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Der Herr bemächtige sich des Gutes, das dem Mann abgesprochen ist, Stück für Stück, wo es liegt. Sind aber Dörfer oder Höfe dabei, die zu einem Burgbezirk oder zu einem Hof gehören, so hat er sich, wo er sich des Hofes bemächtigt, damit aller Hufen und des ganzen Burgbezirks bemächtigt, die zu dem Hof gehören.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-65-s22-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Herr bemächtige sich des Gutes, das dem Mann abgesprochen ist, Stück für Stück, wo es liegt. Sind aber Dörfer oder Höfe dabei, die zu einem Burgbezirk oder zu einem Hof gehören, so hat er sich, wo er sich des Hofes bemächtigt, damit aller Hufen und des ganzen Burgbezirks bemächtigt, die zu dem Hof gehören.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "sich des abgesprochenen Gutes einzeln bemächtigen, bei Höfen mit Zubehör genügt der Haupthof",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De herre vnderwinde sic des gödes, dat deme manne uordelt is, sunderliken, swar it leghet. Sint dar auer dorp eder houe, de in ene borchwere oder in enen hof horet, swar de herre sic des houes vnderwint, dar mede heuet he sic underwunden al der houe unde al der borchwere, de in den hof horet.",
+          "beleg": "lehnrecht-65 § 22",
+          "begriffe": [
+            "begriff:lehnsgewere",
+            "begriff:lehnsgericht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-43",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 43,
   "zitierform": "Ldr. II 43",
@@ -17,21 +17,40 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:eigen",
+      "begriff:lehen",
+      "begriff:zeugenbeweis",
+      "begriff:gewere"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:schoeffe",
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-42",
+      "art": "inhaltlich",
+      "grund": "Streit um Lehen",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-43-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 43 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "54",
         "zeile": 30,
@@ -49,15 +68,54 @@
       },
       "text_ocr": "Swe eme en göd segghet to lene unde en ander segghet, it si sin eghen, spreket set mit liker were an, ghene mot it bet to eghene behalden mit twier schepenen tughe, den de andere to lene»",
       "text_original": {
-        "text": "Swe eme en göd segghet to lene unde en ander segghet, it si sin eghen, spreket set mit liker were an, ghene mot it bet to eghene behalden mit twier schepenen tughe, den de andere to lene»",
-        "provenienz": "quelle"
+        "text": "Swe eme en göd segghet to lene unde en ander segghet, it si sin eghen, spreket set mit liker were an, ghene mot it bet to eghene behalden mit twier schepenen tughe, den de andere to lene.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lene»",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lene.",
+          "beleg_druck": "Druckbild Lübben S. 54"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Erklärt einer ein Gut für sein Lehen und ein anderer für sein Eigen, und sprechen sie es mit gleicher Gewere an, so kann der es eher als Eigen behalten, der zwei Schöffen als Zeugen hat, als der andere als Lehen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-43-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Erklärt einer ein Gut für sein Lehen und ein anderer für sein Eigen, und sprechen sie es mit gleicher Gewere an, so kann der es eher als Eigen behalten, der zwei Schöffen als Zeugen hat, als der andere als Lehen.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "Eigen mit zwei Schöffen als Zeugen eher behaupten als der andere Lehen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe eme en göd segghet to lene unde en ander segghet, it si sin eghen, spreket set mit liker were an, ghene mot it bet to eghene behalden mit twier schepenen tughe, den de andere to lene.",
+          "beleg": "lr-ii-43 § 1",
+          "begriffe": [
+            "begriff:eigen",
+            "begriff:lehen",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-43-s2",
@@ -81,14 +139,34 @@
       "text_ocr": "Erf eghen mot oc en man bet behalden den en andere coft eghen eder ghegheuen.",
       "text_original": {
         "text": "Erf eghen mot oc en man bet behalden den en andere coft eghen eder ghegheuen.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Ererbtes Eigen kann ein Mann auch eher behalten als ein anderer gekauftes oder geschenktes Eigen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-43-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Ererbtes Eigen kann ein Mann auch eher behalten als ein anderer gekauftes oder geschenktes Eigen.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "Erbeigen eher behaupten als ein anderer gekauftes oder geschenktes Eigen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Erf eghen mot oc en man bet behalden den en andere coft eghen eder ghegheuen.",
+          "beleg": "lr-ii-43 § 2",
+          "begriffe": [
+            "begriff:eigen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

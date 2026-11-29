@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-22",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 22,
   "zitierform": "Lnr. 22",
@@ -17,21 +17,48 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:mutung",
+      "begriff:huldigung",
+      "begriff:lehnsfrist",
+      "begriff:lehnsgewere",
+      "begriff:klage"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:sohn",
+      "rolle:lehnsherr",
+      "rolle:lehnsmann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-25",
+      "art": "inhaltlich",
+      "grund": "Jahresfristen",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lehnrecht-3",
+      "art": "inhaltlich",
+      "grund": "Huldigung",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-22-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 22 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "V",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "110",
         "zeile": 1,
@@ -49,24 +76,143 @@
       },
       "text_ocr": "Na des uader dode de sone come binnen iare linde daghe to sime herren unde bede eme sine manscap mit ghesamneden handen unde ga eme also na, of de herre sta, dat, he ene rcken moghe. Sit he auer, so sal lie uor eine sie knen. Summe lude segget, dat he de hande solc wegghen deme herren to, des nis nielif; wante alse de man geyt to den Zu rren, dar lie stat, ( der knet uor ene dar he sit, so weghet {.2. al sin lif unde moten ok de bände waghen.",
       "text_original": {
-        "text": "Na des uader dode de sone come binnen iare linde daghe to sime herren unde bede eme sine manscap mit ghesamneden handen unde ga eme also na, of de herre sta, dat, he ene rcken moghe. Sit he auer, so sal lie uor eine sie knen. Summe lude segget, dat he de hande solc wegghen deme herren to, des nis nielif; wante alse de man geyt to den Zu rren, dar lie stat, ( der knet uor ene dar he sit, so weghet {.2. al sin lif unde moten ok de bände waghen.",
-        "provenienz": "quelle"
+        "text": "Na des uader dode de sone come binnen iare unde daghe to sime herren unde bede eme sine manscap mit ghesamneden handen unde ga eme also na, of de herre sta, dat, he ene reken moghe. Sit he auer, so sal he uor eme sic knen. Summe lude segget, dat he de hande sole wegghen deme herren to, des nis nicht; wante alse de man geyt to den herren, dar he stat, eder knet uor ene dar he sit, so weghet al sin lif unde moten ok de hande waghen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "weghet {.2. al sin lif",
-          "lesung": "weghet al sin lif",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "linde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "rcken",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "reken",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lie uor",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he uor",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "solc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sole",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nielif;",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nicht;",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Zu rren,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herren,",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lie stat,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he stat,",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "( der",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eder",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "{.2. al",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "al",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bände",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hande",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "herren",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 110",
+          "hinweis": "„geyt to den herren“: „to den herren“ kursiv, fehlt Hs., auch in der Qu. (Fn. 1); Fn. 2: Hs. dar he sic to so weghede al sin lif"
         }
       ],
       "uebersetzung_frei": {
         "text": "Nach dem Tod des Vaters komme der Sohn binnen Jahr und Tag zu seinem Herrn und biete ihm seine Mannschaft mit zusammengelegten Händen an und gehe so nah an ihn heran, wenn der Herr steht, dass er ihn erreichen kann. Sitzt er aber, so soll er vor ihm knien. Manche Leute sagen, er solle die Hände zum Herrn hin bewegen; das stimmt nicht; denn wenn der Mann zum Herrn geht, wo er steht, oder vor ihm kniet, wo er sitzt, so bewegt sich sein ganzer Leib, und also müssen sich auch die Hände bewegen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-22-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Nach dem Tod des Vaters komme der Sohn binnen Jahr und Tag zu seinem Herrn und biete ihm seine Mannschaft mit zusammengelegten Händen an und gehe so nah an ihn heran, wenn der Herr steht, dass er ihn erreichen kann. Sitzt er aber, so soll er vor ihm knien.",
+          "adressat": "rolle:sohn",
+          "modalitaet": "muss",
+          "handlung": "binnen Jahr und Tag nach des Vaters Tod dem Herrn Mannschaft mit zusammengelegten Händen anbieten",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Na des uader dode de sone come binnen iare unde daghe to sime herren unde bede eme sine manscap mit ghesamneden handen unde ga eme also na, of de herre sta, dat, he ene reken moghe. Sit he auer, so sal he uor eme sic knen.",
+          "beleg": "lehnrecht-22 § 1",
+          "begriffe": [
+            "begriff:mutung",
+            "begriff:huldigung",
+            "begriff:lehnsfrist"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-22-s2",
@@ -92,22 +238,104 @@
       },
       "text_ocr": "Dus spreke de man, also he siues herren godes sint mit gheualdeden | handen: berre, ik sinne in iu soghedanes godes, als ik mit rechte an iu ghebracht bebbe, vnde bede iu mine manscap dar ummc enewarue, anderwarue, driddewarue, unde sette des iuwe man to tughe.",
       "text_original": {
-        "text": "Dus spreke de man, also he siues herren godes sint mit gheualdeden | handen: berre, ik sinne in iu soghedanes godes, als ik mit rechte an iu ghebracht bebbe, vnde bede iu mine manscap dar ummc enewarue, anderwarue, driddewarue, unde sette des iuwe man to tughe.",
-        "provenienz": "quelle"
+        "text": "Dus spreke de man, alse he sines herren godes sint mit gheualdeden handen: herre, ik sinne in iu soghedanes gödes, als ik mit rechte an iu ghebracht hebbe, vnde bede iu mine manscap dar umme enewarue, anderwarue, driddewarue, unde sette des iuwe man to tughe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "also",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "alse",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "siues",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sines",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "| handen:",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "handen:",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre,",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "godes,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gödes,",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bebbe,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hebbe,",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ummc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "umme",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "So spreche der Mann, wenn er das Gut seines Herrn mit gefalteten Händen mutet: „Herr, ich begehre von Euch solches Gut, wie ich es mit Recht an Euch gebracht habe, und biete Euch meine Mannschaft dafür einmal, zweimal, dreimal, und setze dafür Eure Mannen zu Zeugen.“",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-22-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "So spreche der Mann, wenn er das Gut seines Herrn mit gefalteten Händen mutet: „Herr, ich begehre von Euch solches Gut, wie ich es mit Recht an Euch gebracht habe, und biete Euch meine Mannschaft dafür einmal, zweimal, dreimal, und setze dafür Eure Mannen zu Zeugen.“",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "das Gut dreimal mit fester Formel muten und die Mannen zu Zeugen setzen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Dus spreke de man, alse he sines herren godes sint mit gheualdeden handen: herre, ik sinne in iu soghedanes gödes, als ik mit rechte an iu ghebracht hebbe, vnde bede iu mine manscap dar umme enewarue, anderwarue, driddewarue, unde sette des iuwe man to tughe.",
+          "beleg": "lehnrecht-22 § 2",
+          "begriffe": [
+            "begriff:mutung",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-22-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Lnr. 22 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: VII"
+      },
       "luebben": {
         "seite": "110",
         "zeile": 13,
@@ -125,16 +353,98 @@
       },
       "text_ocr": "Of de berre weygheret mit unrechte, dat he ene to manne Untfa, de man sal behalden dat göd, dar he sine manschap umme bot, unde besitte ane denest, unde ne darf es nimber gbesinnen; de wile be des leueude orcunde heuet, VIL vnde erft dat god an sin kint, unde mach dar mede belenen sine man, wante he heuet mit rechte behalden sin göd, dar eme rechtes af ghcweygheret was. De mau ne darf nicht anderwarue beden sine manscap, it ne si dat eme*) sin tueb sterue.",
       "text_original": {
-        "text": "Of de berre weygheret mit unrechte, dat he ene to manne Untfa, de man sal behalden dat göd, dar he sine manschap umme bot, unde besitte ane denest, unde ne darf es nimber gbesinnen; de wile be des leueude orcunde heuet, VIL vnde erft dat god an sin kint, unde mach dar mede belenen sine man, wante he heuet mit rechte behalden sin göd, dar eme rechtes af ghcweygheret was. De mau ne darf nicht anderwarue beden sine manscap, it ne si dat eme*) sin tueb sterue.",
-        "provenienz": "quelle"
+        "text": "Of de herre weygheret mit unrechte, dat he ene to manne untfa, de man sal behalden dat göd, dar he sine manschap umme bot, unde besitte ane denest, unde ne darf es nimber ghesinnen; de wile he des leueude orcunde heuet, vnde erft dat god an sin kint, unde mach dar mede belenen sine man, wante he heuet mit rechte behalden sin göd, dar eme rechtes af gheweygheret was. De man ne darf nicht anderwarue beden sine manscap, it ne si dat eme sin tuch sterue.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "orcunde heuet, VIL vnde",
-          "lesung": "orcunde heuet, vnde",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
+          "ocr": "berre",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Untfa,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "untfa,",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbesinnen;",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghesinnen;",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be des",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he des",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "VIL vnde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vnde",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ghcweygheret",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheweygheret",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mau",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "man",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eme*)",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tueb",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tuch",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ne darf es nimber",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 110",
+          "hinweis": "Fn. 3: „ghesinnen“ steht doppelt; „god“ und „eme“ kursiv, fehlen Hs. (Fn. 4)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
           "provenienz": "ki-entwurf"
         }
       ],
@@ -142,14 +452,38 @@
         "text": "Verweigert der Herr zu Unrecht, ihn als Mann aufzunehmen, so soll der Mann das Gut behalten, für das er seine Mannschaft anbot, und es ohne Dienst besitzen, und braucht es nie wieder zu muten, solange er lebende Zeugen dafür hat; er vererbt das Gut auf sein Kind und kann damit seine Mannen belehnen, denn er hat sein Gut mit Recht behalten, dessen Recht ihm verweigert worden war. Der Mann braucht seine Mannschaft nicht ein zweites Mal anzubieten, es sei denn, ihm stirbt sein Zeuge.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-22-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Verweigert der Herr zu Unrecht, ihn als Mann aufzunehmen, so soll der Mann das Gut behalten, für das er seine Mannschaft anbot, und es ohne Dienst besitzen, und braucht es nie wieder zu muten, solange er lebende Zeugen dafür hat; er vererbt das Gut auf sein Kind und kann damit seine Mannen belehnen, denn er hat sein Gut mit Recht behalten, dessen Recht ihm verweigert worden war.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "bei unrecht verweigerter Annahme das Gut ohne Dienst behalten, vererben und verleihen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": "solange er lebende Zeugen hat",
+          "ausnahme": null,
+          "wortlaut": "Of de herre weygheret mit unrechte, dat he ene to manne untfa, de man sal behalden dat göd, dar he sine manschap umme bot, unde besitte ane denest, unde ne darf es nimber ghesinnen; de wile he des leueude orcunde heuet, vnde erft dat god an sin kint, unde mach dar mede belenen sine man, wante he heuet mit rechte behalden sin göd, dar eme rechtes af gheweygheret was.",
+          "beleg": "lehnrecht-22 § 3",
+          "begriffe": [
+            "begriff:mutung",
+            "begriff:lehnserbrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-22-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Lnr. 22 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "110",
         "zeile": 21,
@@ -167,15 +501,69 @@
       },
       "text_ocr": "Swar auer den manne sin god mit gbewalt nomen wird, de sal sine claghc iarlikes uornyen, dor dat be der ghewere daruet.",
       "text_original": {
-        "text": "Swar auer den manne sin god mit gbewalt nomen wird, de sal sine claghc iarlikes uornyen, dor dat be der ghewere daruet.",
-        "provenienz": "quelle"
+        "text": "Swar auer den manne sin göd mit ghewalt nomen wird, de sal sine claghe iarlikes uornyen, dor dat he der ghewere daruet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "god",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göd",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbewalt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghewalt",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "claghc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "claghe",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be der",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he der",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wo aber dem Mann sein Gut mit Gewalt genommen wird, soll er seine Klage jährlich erneuern, weil er der Gewere entbehrt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-22-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wo aber dem Mann sein Gut mit Gewalt genommen wird, soll er seine Klage jährlich erneuern, weil er der Gewere entbehrt.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "bei gewaltsam genommenem Gut die Klage jährlich erneuern",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swar auer den manne sin göd mit ghewalt nomen wird, de sal sine claghe iarlikes uornyen, dor dat he der ghewere daruet.",
+          "beleg": "lehnrecht-22 § 4",
+          "begriffe": [
+            "begriff:klage",
+            "begriff:lehnsgewere"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-22-s5",
@@ -200,15 +588,86 @@
       },
       "text_ocr": "Ghebut auer de berre den manne sin god, he sal dat altohant un/fan, eder he uorsumet sie dar an, wante de berre brect eme sine iartale mit den bedene, also de man sc lenghet mit deme sinnene.",
       "text_original": {
-        "text": "Ghebut auer de berre den manne sin god, he sal dat altohant un/fan, eder he uorsumet sie dar an, wante de berre brect eme sine iartale mit den bedene, also de man sc lenghet mit deme sinnene.",
-        "provenienz": "quelle"
+        "text": "Ghebut auer de herre den manne sin god, he sal dat altohant untfan, eder he uorsumet sic dar an, wante de herre brect eme sine iartale mit den bedene, also de man se lenghet mit deme sinnene.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre den",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre den",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "un/fan,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "untfan,",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre brect",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre brect",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "se",
+          "beleg_druck": "Druckbild Lübben S. 110"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Ghebut",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 110",
+          "hinweis": "„untfan“: „t“ kursiv; Fn. 5: Hs. unfan"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Bietet aber der Herr dem Mann sein Gut an, so soll er es sofort empfangen, sonst versäumt er sich daran; denn der Herr bricht ihm seine Jahresfrist mit dem Anbieten, so wie der Mann sie mit dem Muten verlängert.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-22-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Bietet aber der Herr dem Mann sein Gut an, so soll er es sofort empfangen, sonst versäumt er sich daran; denn der Herr bricht ihm seine Jahresfrist mit dem Anbieten, so wie der Mann sie mit dem Muten verlängert.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "das vom Herrn angebotene Gut sofort empfangen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Ghebut auer de herre den manne sin god, he sal dat altohant untfan, eder he uorsumet sic dar an, wante de herre brect eme sine iartale mit den bedene, also de man se lenghet mit deme sinnene.",
+          "beleg": "lehnrecht-22 § 5",
+          "begriffe": [
+            "begriff:mutung",
+            "begriff:lehnsfrist"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

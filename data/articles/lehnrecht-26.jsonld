@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-26",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 26,
   "zitierform": "Lnr. 26",
@@ -17,21 +17,50 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:muendigkeit",
+      "begriff:anfall",
+      "begriff:vormundschaft",
+      "begriff:lehnsgewere",
+      "begriff:lehnsfrist",
+      "begriff:belehnung"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:kind",
+      "rolle:vormund",
+      "rolle:lehnsherr",
+      "rolle:lehnsmann"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-42",
+      "art": "inhaltlich",
+      "grund": "Mündigkeit",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lehnrecht-58",
+      "art": "inhaltlich",
+      "grund": "Anfall",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-26-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 26 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "IIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: V"
+      },
       "luebben": {
         "seite": "113",
         "zeile": 32,
@@ -49,22 +78,141 @@
       },
       "text_ocr": "Uli. Kindere iartale is drutteyn iar unde ses weken uan erer bort. Doch doruen se des dar na, of se ieman bedeghedinghen wil uinine ere len, de wile se to eren daghen nicht comen ne sin, dat is en iar unde twintich, so moten sc nemen uoremunden encn eres herren man, de se uorsta to lenrechte; deme solen se de were mit vingheren unde mit tunghen loucn to behaldene unde to uorlescne. Des kindes iar ne sal men nicht rekenen uan der tid; dat it de moder untfenc, mer uan der tid, dat se it ghewan, unde leuendich in de werlt quam.",
       "text_original": {
-        "text": "Uli. Kindere iartale is drutteyn iar unde ses weken uan erer bort. Doch doruen se des dar na, of se ieman bedeghedinghen wil uinine ere len, de wile se to eren daghen nicht comen ne sin, dat is en iar unde twintich, so moten sc nemen uoremunden encn eres herren man, de se uorsta to lenrechte; deme solen se de were mit vingheren unde mit tunghen loucn to behaldene unde to uorlescne. Des kindes iar ne sal men nicht rekenen uan der tid; dat it de moder untfenc, mer uan der tid, dat se it ghewan, unde leuendich in de werlt quam.",
-        "provenienz": "quelle"
+        "text": "Kindere iartale is drutteyn iar unde ses weken uan erer bort. Doch doruen se des dar na, of se ieman bedeghedinghen wil umme ere len, de wile se to eren daghen nicht comen ne sin, dat is en iar unde twintich, so moten se nemen uoremunden enen eres herren man, de se uorsta to lenrechte; deme solen se de were mit vingheren unde mit tunghen louen to behaldene unde to uorlesene. Des kindes iar ne sal men nicht rekenen uan der tid, dat it de moder untfenc, mer uan der tid, dat se it ghewan, unde leuendich in de werlt quam.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Uli. Kindere",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Kindere",
+          "beleg_druck": "Druckbild Lübben S. 113–114"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uinine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "umme",
+          "beleg_druck": "Druckbild Lübben S. 113–114"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sc nemen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "se nemen",
+          "beleg_druck": "Druckbild Lübben S. 113–114"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "encn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "enen",
+          "beleg_druck": "Druckbild Lübben S. 113–114"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "loucn",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "louen",
+          "beleg_druck": "Druckbild Lübben S. 113–114"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uorlescne.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uorlesene.",
+          "beleg_druck": "Druckbild Lübben S. 113–114"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tid;",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tid,",
+          "beleg_druck": "Druckbild Lübben S. 113–114"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Die Jahresfrist der Kinder ist dreizehn Jahre und sechs Wochen von ihrer Geburt an. Doch brauchen sie danach, wenn jemand sie wegen ihres Lehens belangen will, solange sie nicht zu ihren Tagen gekommen sind – das ist einundzwanzig Jahre –, einen Vormund aus den Mannen ihres Herrn, der sie im Lehnrecht vertritt; ihm sollen sie die Gewere mit Fingern und Zungen zum Behalten und Verlieren geloben. Die Jahre des Kindes soll man nicht von der Zeit an rechnen, da die Mutter es empfing, sondern von der Zeit, da sie es gebar und es lebend zur Welt kam.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-26-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Die Jahresfrist der Kinder ist dreizehn Jahre und sechs Wochen von ihrer Geburt an.",
+          "adressat": "rolle:kind",
+          "modalitaet": "ist",
+          "handlung": "mit dreizehn Jahren und sechs Wochen im Lehnrecht zu seinen Jahren gekommen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Kindere iartale is drutteyn iar unde ses weken uan erer bort.",
+          "beleg": "lehnrecht-26 § 1",
+          "begriffe": [
+            "begriff:muendigkeit",
+            "begriff:lehnsfrist"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-26-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Doch brauchen sie danach, wenn jemand sie wegen ihres Lehens belangen will, solange sie nicht zu ihren Tagen gekommen sind – das ist einundzwanzig Jahre –, einen Vormund aus den Mannen ihres Herrn, der sie im Lehnrecht vertritt; ihm sollen sie die Gewere mit Fingern und Zungen zum Behalten und Verlieren geloben.",
+          "adressat": "rolle:kind",
+          "modalitaet": "muss",
+          "handlung": "bis einundzwanzig bei Streit um sein Lehen einen Mann des Herrn zum Vormund nehmen",
+          "objekt": null,
+          "objekt_rolle": "rolle:vormund",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Doch doruen se des dar na, of se ieman bedeghedinghen wil umme ere len, de wile se to eren daghen nicht comen ne sin, dat is en iar unde twintich, so moten se nemen uoremunden enen eres herren man, de se uorsta to lenrechte; deme solen se de were mit vingheren unde mit tunghen louen to behaldene unde to uorlesene.",
+          "beleg": "lehnrecht-26 § 1",
+          "begriffe": [
+            "begriff:muendigkeit",
+            "begriff:vormundschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-26-s1-r3",
+          "typ": "Rechtssatz",
+          "satz": "Die Jahre des Kindes soll man nicht von der Zeit an rechnen, da die Mutter es empfing, sondern von der Zeit, da sie es gebar und es lebend zur Welt kam.",
+          "adressat": "rolle:kind",
+          "modalitaet": "ist",
+          "handlung": "in seinen Jahren ab der Geburt zu rechnen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Des kindes iar ne sal men nicht rekenen uan der tid, dat it de moder untfenc, mer uan der tid, dat se it ghewan, unde leuendich in de werlt quam.",
+          "beleg": "lehnrecht-26 § 1",
+          "begriffe": [
+            "begriff:muendigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-26-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Lnr. 26 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen; weitere Kapitelzahlen im Abschnitt: VII"
+      },
       "luebben": {
         "seite": "114",
         "zeile": 6,
@@ -83,22 +231,108 @@
       },
       "text_ocr": "Sprict ieman dat kint len an binnen sinen iaren, des men eme nicht bekant, dat mot de herre in des kindes stat bescheden mit des kindes mannen eder des kindes uoremunden, of deme kinde eder eine suluen dat aneuelle ghelent is. De herre is ymmer des kindes uoremunde in deme gode, dat dat kint uan eme heuet, de wile dat he dat aneuelle unuorlent heuet, unde sal dat ghelt des gtfdes nemen, bet dat kint corae to sinen iaren. Binnen sinen iaren ne mach dat kint sie nicht uorsumen to lenrechte.",
       "text_original": {
-        "text": "Sprict ieman dat kint len an binnen sinen iaren, des men eme nicht bekant, dat mot de herre in des kindes stat bescheden mit des kindes mannen eder des kindes uoremunden, of deme kinde eder eine suluen dat aneuelle ghelent is. De herre is ymmer des kindes uoremunde in deme gode, dat dat kint uan eme heuet, de wile dat he dat aneuelle unuorlent heuet, unde sal dat ghelt des gtfdes nemen, bet dat kint corae to sinen iaren. Binnen sinen iaren ne mach dat kint sie nicht uorsumen to lenrechte.",
-        "provenienz": "quelle"
+        "text": "Sprict ieman dat kint len an binnen sinen iaren, des men eme nicht bekant, dat mot de herre in des kindes stat bescheden mit des kindes mannen eder des kindes uoremunden, of deme kinde eder eme suluen dat aneuelle ghelent is. De herre is ymmer des kindes uoremunde in deme gode, dat dat kint uan eme heuet, de wile dat he dat aneuelle unuorlent heuet, unde sal dat ghelt des gödes nemen, bet dat kint come to sinen iaren. Binnen sinen iaren ne mach dat kint sic nicht uorsumen to lenrechte.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme",
+          "beleg_druck": "Druckbild Lübben S. 114"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gtfdes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gödes",
+          "beleg_druck": "Druckbild Lübben S. 114"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "corae",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "come",
+          "beleg_druck": "Druckbild Lübben S. 114"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 114"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ieman dat kint",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 114",
+          "hinweis": "Fn. 1: „dat“ steht doppelt."
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Spricht jemand Lehen des Kindes während seiner Unmündigkeit an, das man ihm nicht anerkennt, so muss der Herr das an Stelle des Kindes mit den Mannen des Kindes oder dessen Vormund entscheiden, wenn dem Kind oder ihm selbst der Anfall verliehen ist. Der Herr ist immer Vormund des Kindes an dem Gut, das das Kind von ihm hat, solange er den Anfall unverliehen hat, und soll den Ertrag des Gutes nehmen, bis das Kind mündig wird. Während seiner Unmündigkeit kann sich das Kind im Lehnrecht nicht versäumen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-26-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Der Herr ist immer Vormund des Kindes an dem Gut, das das Kind von ihm hat, solange er den Anfall unverliehen hat, und soll den Ertrag des Gutes nehmen, bis das Kind mündig wird.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "ist",
+          "handlung": "Vormund des Kindes an dessen Lehnsgut und nimmt den Ertrag, solange er den Anfall nicht verliehen hat",
+          "objekt": null,
+          "objekt_rolle": "rolle:kind",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De herre is ymmer des kindes uoremunde in deme gode, dat dat kint uan eme heuet, de wile dat he dat aneuelle unuorlent heuet, unde sal dat ghelt des gödes nemen, bet dat kint come to sinen iaren.",
+          "beleg": "lehnrecht-26 § 2",
+          "begriffe": [
+            "begriff:anfall",
+            "begriff:vormundschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-26-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Während seiner Unmündigkeit kann sich das Kind im Lehnrecht nicht versäumen.",
+          "adressat": "rolle:kind",
+          "modalitaet": "darf_nicht",
+          "handlung": "unmündig sich im Lehnrecht versäumen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Binnen sinen iaren ne mach dat kint sic nicht uorsumen to lenrechte.",
+          "beleg": "lehnrecht-26 § 2",
+          "begriffe": [
+            "begriff:muendigkeit",
+            "begriff:verschweigung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-26-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Lnr. 26 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "114",
         "zeile": 15,
@@ -116,22 +350,65 @@
       },
       "text_ocr": "Of de herre nicht truvven ne wil, dat dat kint to sinen iaren si comen, dat mot gheweren uppen hilghen dat kint, eder sin uoremunde eder en des herren man; sint ne mot de herre ut des kindes göde nin ghelt nemen.",
       "text_original": {
-        "text": "Of de herre nicht truvven ne wil, dat dat kint to sinen iaren si comen, dat mot gheweren uppen hilghen dat kint, eder sin uoremunde eder en des herren man; sint ne mot de herre ut des kindes göde nin ghelt nemen.",
-        "provenienz": "quelle"
+        "text": "Of de herre nicht truwen ne wil, dat dat kint to sinen iaren si comen, dat mot gheweren uppen hilghen dat kint, eder sin uoremunde eder en des herren man; sint ne mot de herre ut des kindes göde nin ghelt nemen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "truvven",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "truwen",
+          "beleg_druck": "Druckbild Lübben S. 114"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Will der Herr nicht glauben, dass das Kind mündig geworden ist, so muss das Kind oder sein Vormund oder ein Mann des Herrn das auf die Heiligen beschwören; danach darf der Herr aus dem Gut des Kindes kein Geld mehr nehmen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-26-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Will der Herr nicht glauben, dass das Kind mündig geworden ist, so muss das Kind oder sein Vormund oder ein Mann des Herrn das auf die Heiligen beschwören; danach darf der Herr aus dem Gut des Kindes kein Geld mehr nehmen.",
+          "adressat": "rolle:kind",
+          "modalitaet": "muss",
+          "handlung": "seine Mündigkeit beschwören, oder sein Vormund oder ein Mann des Herrn",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn der Herr sie nicht glaubt",
+          "ausnahme": null,
+          "wortlaut": "Of de herre nicht truwen ne wil, dat dat kint to sinen iaren si comen, dat mot gheweren uppen hilghen dat kint, eder sin uoremunde eder en des herren man; sint ne mot de herre ut des kindes göde nin ghelt nemen.",
+          "beleg": "lehnrecht-26 § 3",
+          "begriffe": [
+            "begriff:muendigkeit",
+            "begriff:eid",
+            "begriff:anfall"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-26-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Lnr. 26 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "IX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "114",
         "zeile": 19,
@@ -150,14 +427,35 @@
       "text_ocr": "Niman mach des andren tuch sin to lenrechte, de siluen binnen sinen iaren is.",
       "text_original": {
         "text": "Niman mach des andren tuch sin to lenrechte, de siluen binnen sinen iaren is.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [],
       "uebersetzung_frei": {
         "text": "Niemand kann im Lehnrecht des anderen Zeuge sein, der selbst unmündig ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-26-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Niemand kann im Lehnrecht des anderen Zeuge sein, der selbst unmündig ist.",
+          "adressat": "rolle:kind",
+          "modalitaet": "darf_nicht",
+          "handlung": "im Lehnrecht Zeuge sein",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Niman mach des andren tuch sin to lenrechte, de siluen binnen sinen iaren is.",
+          "beleg": "lehnrecht-26 § 4",
+          "begriffe": [
+            "begriff:muendigkeit",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-26-s5",
@@ -183,21 +481,75 @@
       "text_ocr": "Swo iunc dat kint is na sines uader dode, of it sin uoremunde to deme herren brinet unde sines lenes an ene na rechte sint, de herre sal eme sin god lenen. Men sal auer eme borghen setten, of der kindere mer is dan en, dat de herre umbedeghedinghet bliue umme dat len.",
       "text_original": {
         "text": "Swo iunc dat kint is na sines uader dode, of it sin uoremunde to deme herren brinet unde sines lenes an ene na rechte sint, de herre sal eme sin god lenen. Men sal auer eme borghen setten, of der kindere mer is dan en, dat de herre umbedeghedinghet bliue umme dat len.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Swo iunc",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 114",
+          "hinweis": "Fn. 2: Hs. Swe; Fn. 3: Hs. dat"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wie jung das Kind nach dem Tod seines Vaters auch ist, wenn sein Vormund es zum Herrn bringt und sein Lehen nach Recht von ihm mutet, so soll der Herr ihm sein Gut verleihen. Man soll ihm aber Bürgen stellen, wenn mehr als ein Kind da ist, damit der Herr wegen des Lehens unbelangt bleibt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-26-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wie jung das Kind nach dem Tod seines Vaters auch ist, wenn sein Vormund es zum Herrn bringt und sein Lehen nach Recht von ihm mutet, so soll der Herr ihm sein Gut verleihen.",
+          "adressat": "rolle:lehnsherr",
+          "modalitaet": "muss",
+          "handlung": "auch dem jüngsten Kind das durch den Vormund gemutete Lehen leihen",
+          "objekt": null,
+          "objekt_rolle": "rolle:kind",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swo iunc dat kint is na sines uader dode, of it sin uoremunde to deme herren brinet unde sines lenes an ene na rechte sint, de herre sal eme sin god lenen.",
+          "beleg": "lehnrecht-26 § 5",
+          "begriffe": [
+            "begriff:belehnung",
+            "begriff:mutung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-26-s5-r2",
+          "typ": "Rechtssatz",
+          "satz": "Man soll ihm aber Bürgen stellen, wenn mehr als ein Kind da ist, damit der Herr wegen des Lehens unbelangt bleibt.",
+          "adressat": "rolle:vormund",
+          "modalitaet": "muss",
+          "handlung": "bei mehreren Kindern dem Herrn Bürgen stellen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Men sal auer eme borghen setten, of der kindere mer is dan en, dat de herre umbedeghedinghet bliue umme dat len.",
+          "beleg": "lehnrecht-26 § 5",
+          "begriffe": [
+            "begriff:buergschaft",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-26-s6",
       "typ": "Paragraph",
       "nr": 6,
       "zitierform": "Lnr. 26 § 6",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "X",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "114",
         "zeile": 25,
@@ -215,22 +567,92 @@
       },
       "text_ocr": "Swen it kint binnen sinen iaren belent wird, dar gad tohant an der manne iartale ir göd to untfände uan deme kinde. De solen auer dar af denen den oueren herren, als en dat denest gheboden wird uan deme kinde eder uan des kindes uoremunde, alse recht is, of de herre dat aneuelle unuorlent heuet.",
       "text_original": {
-        "text": "Swen it kint binnen sinen iaren belent wird, dar gad tohant an der manne iartale ir göd to untfände uan deme kinde. De solen auer dar af denen den oueren herren, als en dat denest gheboden wird uan deme kinde eder uan des kindes uoremunde, alse recht is, of de herre dat aneuelle unuorlent heuet.",
-        "provenienz": "quelle"
+        "text": "Swen it kint binnen sinen iaren belent wird, dar gad tohant an der manne iartale ir göd to untfande uan deme kinde. De solen auer dar af denen den oueren herren, als en dat denest gheboden wird uan deme kinde eder uan des kindes uoremunde, alse recht is, of de herre dat aneuelle unuorlent heuet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "untfände",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "untfande",
+          "beleg_druck": "Druckbild Lübben S. 114"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Swen it kint",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 114",
+          "hinweis": "Fn. 4: Taf. dat"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wenn ein Kind in seiner Unmündigkeit belehnt wird, beginnt sofort die Jahresfrist der Mannen, ihr Gut von dem Kind zu empfangen. Sie sollen aber davon dem oberen Herrn dienen, wenn ihnen der Dienst vom Kind oder dessen Vormund geboten wird, wie es Recht ist, falls der Herr den Anfall unverliehen hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-26-s6-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wenn ein Kind in seiner Unmündigkeit belehnt wird, beginnt sofort die Jahresfrist der Mannen, ihr Gut von dem Kind zu empfangen.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "ab Belehnung des Kindes binnen der Jahresfrist sein Gut vom Kind empfangen",
+          "objekt": null,
+          "objekt_rolle": "rolle:kind",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swen it kint binnen sinen iaren belent wird, dar gad tohant an der manne iartale ir göd to untfande uan deme kinde.",
+          "beleg": "lehnrecht-26 § 6",
+          "begriffe": [
+            "begriff:lehnsfrist",
+            "begriff:mutung"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-26-s6-r2",
+          "typ": "Rechtssatz",
+          "satz": "Sie sollen aber davon dem oberen Herrn dienen, wenn ihnen der Dienst vom Kind oder dessen Vormund geboten wird, wie es Recht ist, falls der Herr den Anfall unverliehen hat.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "dem oberen Herrn dienen, wenn Kind oder Vormund es gebieten",
+          "objekt": null,
+          "objekt_rolle": "rolle:oberherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De solen auer dar af denen den oueren herren, als en dat denest gheboden wird uan deme kinde eder uan des kindes uoremunde, alse recht is, of de herre dat aneuelle unuorlent heuet.",
+          "beleg": "lehnrecht-26 § 6",
+          "begriffe": [
+            "begriff:reichsdienst",
+            "begriff:anfall"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-26-s7",
       "typ": "Paragraph",
       "nr": 7,
       "zitierform": "Lnr. 26 § 7",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "114",
         "zeile": 30,
@@ -249,22 +671,81 @@
       },
       "text_ocr": "In aneuelle nis nin lenrecht noch nin volghe an dat len. Doch mot men in gherichte dat aneuelle vorlenen, dar nis auer nin uolghe au; men ne erft it nicht an den sone, so it nimpt ende, swen dat beiende kint sterft eder to sinen iaren campt.",
       "text_original": {
-        "text": "In aneuelle nis nin lenrecht noch nin volghe an dat len. Doch mot men in gherichte dat aneuelle vorlenen, dar nis auer nin uolghe au; men ne erft it nicht an den sone, so it nimpt ende, swen dat beiende kint sterft eder to sinen iaren campt.",
-        "provenienz": "quelle"
+        "text": "In aneuelle nis nin lenrecht noch nin volghe an dat len. Doch mot men in gherichte dat aneuelle vorlenen, dar nis auer nin uolghe an; men ne erft it nicht an den sone, so it nimpt ende, swen dat belende kint sterft eder to sinen iaren cumpt.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "au;",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "an;",
+          "beleg_druck": "Druckbild Lübben S. 114"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beiende",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "belende",
+          "beleg_druck": "Druckbild Lübben S. 114"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "campt.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "cumpt.",
+          "beleg_druck": "Druckbild Lübben S. 114"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "aneuelle",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 114",
+          "hinweis": "„in aneuelle“: Fn. 5: Hs. ane; Fn. 6: Hs. vollenen"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Am Anfall gibt es kein Lehnrecht und keine Folge des Lehens. Doch kann man den Anfall an einem Gericht verleihen, aber auch daran gibt es keine Folge; man vererbt ihn nicht auf den Sohn, und er endet, wenn das belehnte Kind stirbt oder mündig wird.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-26-s7-r1",
+          "typ": "Rechtssatz",
+          "satz": "Am Anfall gibt es kein Lehnrecht und keine Folge des Lehens. Doch kann man den Anfall an einem Gericht verleihen, aber auch daran gibt es keine Folge; man vererbt ihn nicht auf den Sohn, und er endet, wenn das belehnte Kind stirbt oder mündig wird.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "am Anfall Lehnrecht, Folge oder Erbrecht haben; er endet mit Tod oder Mündigkeit des Kindes",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "In aneuelle nis nin lenrecht noch nin volghe an dat len. Doch mot men in gherichte dat aneuelle vorlenen, dar nis auer nin uolghe an; men ne erft it nicht an den sone, so it nimpt ende, swen dat belende kint sterft eder to sinen iaren cumpt.",
+          "beleg": "lehnrecht-26 § 7",
+          "begriffe": [
+            "begriff:anfall",
+            "begriff:lehnsfolge"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-26-s8",
       "typ": "Paragraph",
       "nr": 8,
       "zitierform": "Lnr. 26 § 8",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "114",
         "zeile": 34,
@@ -282,22 +763,64 @@
       },
       "text_ocr": "De wile dat kint uan ghenaden eder uan rechte nicht ne heuet dat aneuelle, de wile nis it plichtich dat göd to benoniene, dat eme de herre ghelent heuet.",
       "text_original": {
-        "text": "De wile dat kint uan ghenaden eder uan rechte nicht ne heuet dat aneuelle, de wile nis it plichtich dat göd to benoniene, dat eme de herre ghelent heuet.",
-        "provenienz": "quelle"
+        "text": "De wile dat kint uan ghenaden eder uan rechte nicht ne heuet dat aneuelle, de wile nis it plichtich dat göd to benomene, dat eme de herre ghelent heuet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "benoniene,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "benomene,",
+          "beleg_druck": "Druckbild Lübben S. 114–115"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Solange das Kind den Anfall nicht aus Gnade oder Recht hat, ist es nicht verpflichtet, das Gut zu benennen, das ihm der Herr verliehen hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-26-s8-r1",
+          "typ": "Rechtssatz",
+          "satz": "Solange das Kind den Anfall nicht aus Gnade oder Recht hat, ist es nicht verpflichtet, das Gut zu benennen, das ihm der Herr verliehen hat.",
+          "adressat": "rolle:kind",
+          "modalitaet": "darf",
+          "handlung": "ohne Anfall die Benennung des Gutes verweigern",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "De wile dat kint uan ghenaden eder uan rechte nicht ne heuet dat aneuelle, de wile nis it plichtich dat göd to benomene, dat eme de herre ghelent heuet.",
+          "beleg": "lehnrecht-26 § 8",
+          "begriffe": [
+            "begriff:anfall",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-26-s9",
       "typ": "Paragraph",
       "nr": 9,
       "zitierform": "Lnr. 26 § 9",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "115",
         "zeile": 2,
@@ -315,22 +838,137 @@
       },
       "text_ocr": "Nin mau ue mach ene rechte were winnen mit leuiughe eder mit settinghe uoch mit uplatinghe au eues kindes göde, dat up it is irstoruen to lan^rechte eder to leurechte binnen sineu iaren, dar he eme sine rechten unde ersten were mede breken inoghe, de uppet kint erfd is, noch de, uppe den dat gheerfd wird mit unrechte binnen des kindes iaren.",
       "text_original": {
-        "text": "Nin mau ue mach ene rechte were winnen mit leuiughe eder mit settinghe uoch mit uplatinghe au eues kindes göde, dat up it is irstoruen to lan^rechte eder to leurechte binnen sineu iaren, dar he eme sine rechten unde ersten were mede breken inoghe, de uppet kint erfd is, noch de, uppe den dat gheerfd wird mit unrechte binnen des kindes iaren.",
-        "provenienz": "quelle"
+        "text": "Nin man ne mach ene rechte were winnen mit leninghe eder mit settinghe noch mit uplatinghe an enes kindes göde, dat up it is irstoruen to lantrechte eder to lenrechte binnen sinen iaren, dar he eme sine rechten unde ersten were mede breken moghe, de uppet kint erfd is, noch de, uppe den dat gheerfd wird mit unrechte binnen des kindes iaren.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mau",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "man",
+          "beleg_druck": "Druckbild Lübben S. 115"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ue mach",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ne mach",
+          "beleg_druck": "Druckbild Lübben S. 115"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "leuiughe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "leninghe",
+          "beleg_druck": "Druckbild Lübben S. 115"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uoch",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "noch",
+          "beleg_druck": "Druckbild Lübben S. 115"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "au eues",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "an enes",
+          "beleg_druck": "Druckbild Lübben S. 115"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lan^rechte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lantrechte",
+          "beleg_druck": "Druckbild Lübben S. 115"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "leurechte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lenrechte",
+          "beleg_druck": "Druckbild Lübben S. 115"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sineu",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sinen",
+          "beleg_druck": "Druckbild Lübben S. 115"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "inoghe,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "moghe,",
+          "beleg_druck": "Druckbild Lübben S. 115"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "to",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 115",
+          "hinweis": "„to lantrechte“: „t“ kursiv; Fn. 1: Hs. lanrechte"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Niemand kann durch Belehnung, Verpfändung oder Auflassung eine rechte Gewere an dem Gut eines Kindes gewinnen, das ihm in seiner Unmündigkeit nach Landrecht oder Lehnrecht angefallen ist, so dass er ihm damit seine rechte und erste Gewere brechen könnte, die auf das Kind vererbt ist; ebenso wenig der, auf den es während der Unmündigkeit des Kindes zu Unrecht vererbt wurde.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-26-s9-r1",
+          "typ": "Rechtssatz",
+          "satz": "Niemand kann durch Belehnung, Verpfändung oder Auflassung eine rechte Gewere an dem Gut eines Kindes gewinnen, das ihm in seiner Unmündigkeit nach Landrecht oder Lehnrecht angefallen ist, so dass er ihm damit seine rechte und erste Gewere brechen könnte, die auf das Kind vererbt ist; ebenso wenig der, auf den es während der Unmündigkeit des Kindes zu Unrecht vererbt wurde.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "rechte Gewere am Gut eines Unmündigen gewinnen",
+          "objekt": null,
+          "objekt_rolle": "rolle:kind",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Nin man ne mach ene rechte were winnen mit leninghe eder mit settinghe noch mit uplatinghe an enes kindes göde, dat up it is irstoruen to lantrechte eder to lenrechte binnen sinen iaren, dar he eme sine rechten unde ersten were mede breken moghe, de uppet kint erfd is, noch de, uppe den dat gheerfd wird mit unrechte binnen des kindes iaren.",
+          "beleg": "lehnrecht-26 § 9",
+          "begriffe": [
+            "begriff:rechte-gewere",
+            "begriff:muendigkeit"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-26-s10",
       "typ": "Paragraph",
       "nr": 10,
       "zitierform": "Lnr. 26 § 10",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "115",
         "zeile": 8,
@@ -348,22 +986,98 @@
       },
       "text_ocr": "Let men auer eu uorlent göd eme kinde up, also beschedenlike, dat het eme andren lene, leut het unde halt het stede, alse he to sinen iaren cumpt, so is de leninghe recht. Brect auer it de leninghe mit rechte, als it to sinen iaren cumpt, so behalt it de, det ghelaten hadde, wente het let also beschedenlike, dat men it ghenen lende unde anders nicht; durch dat, swen de leninghe mit rechte broken wird, de men do dede, so nis oc dat latent nicht, dat ghene do dede, wente het anders nicht ue let, mer dat men it gheneme leude.",
       "text_original": {
-        "text": "Let men auer eu uorlent göd eme kinde up, also beschedenlike, dat het eme andren lene, leut het unde halt het stede, alse he to sinen iaren cumpt, so is de leninghe recht. Brect auer it de leninghe mit rechte, als it to sinen iaren cumpt, so behalt it de, det ghelaten hadde, wente het let also beschedenlike, dat men it ghenen lende unde anders nicht; durch dat, swen de leninghe mit rechte broken wird, de men do dede, so nis oc dat latent nicht, dat ghene do dede, wente het anders nicht ue let, mer dat men it gheneme leude.",
-        "provenienz": "quelle"
+        "text": "Let men auer en uorlent göd eme kinde up, also beschedenlike, dat het eme andren lene, lent het unde halt het stede, alse he to sinen iaren cumpt, so is de leninghe recht. Brect auer it de leninghe mit rechte, als it to sinen iaren cumpt, so behalt it de, det ghelaten hadde, wente het let also beschedenlike, dat men it ghenen lende unde anders nicht; durch dat, swen de leninghe mit rechte broken wird, de men do dede, so nis oc dat latent nicht, dat ghene do dede, wente het anders nicht ne let, mer dat men it gheneme lende.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eu uorlent",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "en uorlent",
+          "beleg_druck": "Druckbild Lübben S. 115"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "leut",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lent",
+          "beleg_druck": "Druckbild Lübben S. 115"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ue let,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ne let,",
+          "beleg_druck": "Druckbild Lübben S. 115"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "leude.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lende.",
+          "beleg_druck": "Druckbild Lübben S. 115"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "up, also",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 115",
+          "hinweis": "Fn. 2: Hs. also de besc.; Fn. 3: Hs. do men de"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Lässt man aber einem Kind ein verliehenes Gut auf unter der Bedingung, dass es dieses einem anderen verleihe, und verleiht es dieses und hält die Belehnung aufrecht, wenn es mündig wird, so ist die Belehnung rechtsgültig. Bricht es die Belehnung aber mit Recht, wenn es mündig wird, so behält das Gut der, der es aufgelassen hatte, weil er es nur unter dieser Bedingung aufließ, dass man es jenem verleihe, und nicht anders; darum ist, wenn die damalige Belehnung mit Recht gebrochen wird, auch die Auflassung nicht wirksam, die jener damals vornahm.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-26-s10-r1",
+          "typ": "Rechtssatz",
+          "satz": "Lässt man aber einem Kind ein verliehenes Gut auf unter der Bedingung, dass es dieses einem anderen verleihe, und verleiht es dieses und hält die Belehnung aufrecht, wenn es mündig wird, so ist die Belehnung rechtsgültig. Bricht es die Belehnung aber mit Recht, wenn es mündig wird, so behält das Gut der, der es aufgelassen hatte, weil er es nur unter dieser Bedingung aufließ, dass man es jenem verleihe, und nicht anders; darum ist, wenn die damalige Belehnung mit Recht gebrochen wird, auch die Auflassung nicht wirksam, die jener damals vornahm.",
+          "adressat": "rolle:kind",
+          "modalitaet": "darf",
+          "handlung": "bedingt aufgelassenes Gut weiterverleihen; bricht es dies mündig, fällt das Gut an den Auflassenden zurück",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Let men auer en uorlent göd eme kinde up, also beschedenlike, dat het eme andren lene, lent het unde halt het stede, alse he to sinen iaren cumpt, so is de leninghe recht. Brect auer it de leninghe mit rechte, als it to sinen iaren cumpt, so behalt it de, det ghelaten hadde",
+          "beleg": "lehnrecht-26 § 10",
+          "begriffe": [
+            "begriff:auflassung",
+            "begriff:muendigkeit",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-26-s11",
       "typ": "Paragraph",
       "nr": 11,
       "zitierform": "Lnr. 26 § 11",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "115",
         "zeile": 17,
@@ -381,15 +1095,78 @@
       },
       "text_ocr": "We}'gheret dat kint lenrecht to donde sinen mannen, so it erst to sineu iaren cumpt, so solen se is anderwarue sinnen, eder se uoriaret sie keghen dat kiut.",
       "text_original": {
-        "text": "We}'gheret dat kint lenrecht to donde sinen mannen, so it erst to sineu iaren cumpt, so solen se is anderwarue sinnen, eder se uoriaret sie keghen dat kiut.",
-        "provenienz": "quelle"
+        "text": "Weygheret dat kint lenrecht to donde sinen mannen, so it erst to sinen iaren cumpt, so solen se is anderwarue sinnen, eder se uoriaret sic keghen dat kint.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "We}'gheret",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Weygheret",
+          "beleg_druck": "Druckbild Lübben S. 115"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sineu",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sinen",
+          "beleg_druck": "Druckbild Lübben S. 115"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 115"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "kiut.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "kint.",
+          "beleg_druck": "Druckbild Lübben S. 115"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "so solen se",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 115",
+          "hinweis": "Fn. 4: Hs. so"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Verweigert das Kind seinen Mannen das Lehnrecht, sobald es mündig wird, so sollen sie es ein zweites Mal muten, sonst verschweigen sie sich gegen das Kind.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-26-s11-r1",
+          "typ": "Rechtssatz",
+          "satz": "Verweigert das Kind seinen Mannen das Lehnrecht, sobald es mündig wird, so sollen sie es ein zweites Mal muten, sonst verschweigen sie sich gegen das Kind.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "vom mündig gewordenen Kind erneut muten, wenn es Lehnrecht verweigert",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Weygheret dat kint lenrecht to donde sinen mannen, so it erst to sinen iaren cumpt, so solen se is anderwarue sinnen, eder se uoriaret sic keghen dat kint.",
+          "beleg": "lehnrecht-26 § 11",
+          "begriffe": [
+            "begriff:mutung",
+            "begriff:verschweigung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

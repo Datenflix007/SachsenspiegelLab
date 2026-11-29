@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-59",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 59,
   "zitierform": "Ldr. III 59",
@@ -17,21 +17,40 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:belehnung",
+      "begriff:heerschild",
+      "begriff:lehnrecht"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:geistliche",
+      "rolle:kaiser",
+      "rolle:fuerst"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-60",
+      "art": "inhaltlich",
+      "grund": "Belehnung mit dem Zepter",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-59-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 59 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "83",
         "zeile": 24,
@@ -49,15 +68,64 @@
       },
       "text_ocr": "Swen men kuset bischope eder abbate eder ebbedischen, de den hereschilt hebben, dat len solen se uore untfan unde de bisorghe dar na. Wan se dat len untfanghen hebbet, so moghen se lenrecht dou unde nicht er.",
       "text_original": {
-        "text": "Swen men kuset bischope eder abbate eder ebbedischen, de den hereschilt hebben, dat len solen se uore untfan unde de bisorghe dar na. Wan se dat len untfanghen hebbet, so moghen se lenrecht dou unde nicht er.",
-        "provenienz": "quelle"
+        "text": "Swen men kuset bischope eder abbate eder ebbedischen, de den hereschilt hebben, dat len solen se uore untfan unde de bisorghe dar na. Wan se dat len untfanghen hebbet, so moghen se lenrecht don unde nicht er.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dou",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "don",
+          "beleg_druck": "Druckbild Lübben S. 83"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wenn man Bischöfe, Äbte oder Äbtissinnen wählt, die den Heerschild haben, so sollen sie zuerst das Lehen empfangen und danach die geistliche Weihe. Wenn sie das Lehen empfangen haben, können sie Lehnrecht üben, nicht vorher.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-59-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wenn man Bischöfe, Äbte oder Äbtissinnen wählt, die den Heerschild haben, so sollen sie zuerst das Lehen empfangen und danach die geistliche Weihe.",
+          "adressat": "rolle:geistliche",
+          "modalitaet": "muss",
+          "handlung": "als gewählter Bischof, Abt oder Äbtissin zuerst das Lehen, dann die Seelsorge empfangen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swen men kuset bischope eder abbate eder ebbedischen, de den hereschilt hebben, dat len solen se uore untfan unde de bisorghe dar na.",
+          "beleg": "lr-iii-59 § 1",
+          "begriffe": [
+            "begriff:belehnung",
+            "begriff:heerschild"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-iii-59-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wenn sie das Lehen empfangen haben, können sie Lehnrecht üben, nicht vorher.",
+          "adressat": "rolle:geistliche",
+          "modalitaet": "darf",
+          "handlung": "erst nach Empfang des Lehens Lehnrecht üben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wan se dat len untfanghen hebbet, so moghen se lenrecht don unde nicht er.",
+          "beleg": "lr-iii-59 § 1",
+          "begriffe": [
+            "begriff:belehnung",
+            "begriff:lehnrecht"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-59-s2",
@@ -82,15 +150,69 @@
       },
       "text_ocr": "Swar men biscope eder abbate eder ebbedischen nicht ne cuset binnen ses weken, dar de Urninge an den leijser gat, he lent it, wen he wil, de sie redeliken ghehandelet heuet.",
       "text_original": {
-        "text": "Swar men biscope eder abbate eder ebbedischen nicht ne cuset binnen ses weken, dar de Urninge an den leijser gat, he lent it, wen he wil, de sie redeliken ghehandelet heuet.",
-        "provenienz": "quelle"
+        "text": "Swar men biscope eder abbate eder ebbedischen nicht ne cuset binnen ses weken, dar de leninge an den keyser gat, he lent it, wen he wil, de sic redeliken ghehandelet heuet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Urninge",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "leninge",
+          "beleg_druck": "Druckbild Lübben S. 83"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "leijser",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "keyser",
+          "beleg_druck": "Druckbild Lübben S. 83"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 83"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dar",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 83",
+          "hinweis": "„dar de leninge“: „dar de leninge an den keyser gat“ kursiv, fehlt Hs. (Fn. 2)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wo man Bischöfe, Äbte oder Äbtissinnen nicht binnen sechs Wochen wählt, fällt die Verleihung an den Kaiser; er verleiht es, wem er will, der sich ordnungsgemäß verhalten hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-59-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wo man Bischöfe, Äbte oder Äbtissinnen nicht binnen sechs Wochen wählt, fällt die Verleihung an den Kaiser; er verleiht es, wem er will, der sich ordnungsgemäß verhalten hat.",
+          "adressat": "rolle:kaiser",
+          "modalitaet": "darf",
+          "handlung": "das Amt verleihen, wenn nicht binnen sechs Wochen gewählt wird",
+          "objekt": null,
+          "objekt_rolle": "rolle:geistliche",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swar men biscope eder abbate eder ebbedischen nicht ne cuset binnen ses weken, dar de leninge an den keyser gat, he lent it, wen he wil, de sic redeliken ghehandelet heuet.",
+          "beleg": "lr-iii-59 § 2",
+          "begriffe": [
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-90",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 90,
   "zitierform": "Ldr. III 90",
@@ -17,21 +17,41 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:bestattung",
+      "begriff:klage",
+      "begriff:totschlag"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:person",
+      "rolle:erbe",
+      "rolle:klaeger",
+      "rolle:richter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-64",
+      "art": "inhaltlich",
+      "grund": "Klage mit dem Toten",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-90-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 90 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "95",
         "zeile": 1,
@@ -49,22 +69,72 @@
       },
       "text_ocr": "Wirt en man ghemordet Uppen uelde, unde ne wet men den nicht, we it gliedan hebbe, we den begrauet uppen uelde eder in deine dorpe mit witschap siner bure, he ne misdot nicht.",
       "text_original": {
-        "text": "Wirt en man ghemordet Uppen uelde, unde ne wet men den nicht, we it gliedan hebbe, we den begrauet uppen uelde eder in deine dorpe mit witschap siner bure, he ne misdot nicht.",
-        "provenienz": "quelle"
+        "text": "Wirt en man ghemordet uppen uelde, unde ne wet men den nicht, we it ghedan hebbe, we den begrauet uppen uelde eder in deme dorpe mit witschap siner bure, he ne misdot nicht.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Uppen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uppen",
+          "beleg_druck": "Druckbild Lübben S. 95"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gliedan",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghedan",
+          "beleg_druck": "Druckbild Lübben S. 95"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "deine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "deme",
+          "beleg_druck": "Druckbild Lübben S. 95"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wird ein Mann auf dem Feld ermordet, und weiß man nicht, wer es getan hat, so vergeht sich nicht, wer ihn auf dem Feld oder im Dorf mit Wissen seiner Nachbarn begräbt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-90-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wird ein Mann auf dem Feld ermordet, und weiß man nicht, wer es getan hat, so vergeht sich nicht, wer ihn auf dem Feld oder im Dorf mit Wissen seiner Nachbarn begräbt.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "einen von Unbekannten Ermordeten mit Wissen der Nachbarn begraben",
+          "objekt": null,
+          "objekt_rolle": "rolle:bauer",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wirt en man ghemordet uppen uelde, unde ne wet men den nicht, we it ghedan hebbe, we den begrauet uppen uelde eder in deme dorpe mit witschap siner bure, he ne misdot nicht.",
+          "beleg": "lr-iii-90 § 1",
+          "begriffe": [
+            "begriff:bestattung",
+            "begriff:totschlag"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-90-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. III 90 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "95",
         "zeile": 5,
@@ -82,22 +152,65 @@
       },
       "text_ocr": "Wirt oc enen manne sin mach eder sin urent gheslaghen, he mot ene wol begrauen, dennoch he wol wet, we ene heuet gheslaghen, he ne hebbe der claghe mit den doden uor richte begunt, so mot he mit eine vul claghen, unde ne mot sin nicht begrauen ane des richteres orlof, de wile de claghe unghelent is.",
       "text_original": {
-        "text": "Wirt oc enen manne sin mach eder sin urent gheslaghen, he mot ene wol begrauen, dennoch he wol wet, we ene heuet gheslaghen, he ne hebbe der claghe mit den doden uor richte begunt, so mot he mit eine vul claghen, unde ne mot sin nicht begrauen ane des richteres orlof, de wile de claghe unghelent is.",
-        "provenienz": "quelle"
+        "text": "Wirt oc enen manne sin mach eder sin urent gheslaghen, he mot ene wol begrauen, dennoch he wol wet, we ene heuet gheslaghen, he ne hebbe der claghe mit den doden uor richte begunt, so mot he mit eme vul claghen, unde ne mot sin nicht begrauen ane des richteres orlof, de wile de claghe unghelent is.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme",
+          "beleg_druck": "Druckbild Lübben S. 95"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dennoch he wol",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 95",
+          "hinweis": "„n“ kursiv; Fn. 1: Hs. denoch"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wird einem Mann auch sein Verwandter oder Freund erschlagen, so darf er ihn begraben, obwohl er weiß, wer ihn erschlagen hat, es sei denn, er hat die Klage mit dem Toten vor Gericht begonnen; dann muss er sie mit ihm zu Ende führen und darf ihn nicht ohne Erlaubnis des Richters begraben, solange die Klage nicht beendet ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-90-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wird einem Mann auch sein Verwandter oder Freund erschlagen, so darf er ihn begraben, obwohl er weiß, wer ihn erschlagen hat, es sei denn, er hat die Klage mit dem Toten vor Gericht begonnen; dann muss er sie mit ihm zu Ende führen und darf ihn nicht ohne Erlaubnis des Richters begraben, solange die Klage nicht beendet ist.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "den erschlagenen Verwandten oder Freund begraben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": "wenn die Klage mit dem Toten begonnen ist: nur mit Erlaubnis des Richters",
+          "wortlaut": "Wirt oc enen manne sin mach eder sin urent gheslaghen, he mot ene wol begrauen, dennoch he wol wet, we ene heuet gheslaghen, he ne hebbe der claghe mit den doden uor richte begunt, so mot he mit eme vul claghen, unde ne mot sin nicht begrauen ane des richteres orlof, de wile de claghe unghelent is.",
+          "beleg": "lr-iii-90 § 2",
+          "begriffe": [
+            "begriff:bestattung",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-90-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. III 90 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "95",
         "zeile": 10,
@@ -115,15 +228,76 @@
       },
       "text_ocr": "Valt sie en man eder wert he ghewundet eder gheslaghen also sere, dat he tö dorpe nicht comen ne mach, swe den indreghet, unde sterft he den in sinen weren, he blift es ane schaden. Sine eruen solen eine den sine cost ghelden, of sin göd, dat he bi eme heuet, min wert is dan de. cost, de he mit eme heuet ghehat.",
       "text_original": {
-        "text": "Valt sie en man eder wert he ghewundet eder gheslaghen also sere, dat he tö dorpe nicht comen ne mach, swe den indreghet, unde sterft he den in sinen weren, he blift es ane schaden. Sine eruen solen eine den sine cost ghelden, of sin göd, dat he bi eme heuet, min wert is dan de. cost, de he mit eme heuet ghehat.",
-        "provenienz": "quelle"
+        "text": "Valt sic en man eder wert he ghewundet eder gheslaghen also sere, dat he to dorpe nicht comen ne mach, swe den indreghet, unde sterft he den in sinen weren, he blift es ane schaden. Sine eruen solen eme den sine cost ghelden, of sin göd, dat he bi eme heuet, min wert is dan de cost, de he mit eme heuet ghehat.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 95"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tö",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "to",
+          "beleg_druck": "Druckbild Lübben S. 95"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "eine",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme",
+          "beleg_druck": "Druckbild Lübben S. 95"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "de.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "de",
+          "beleg_druck": "Druckbild Lübben S. 95"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Fällt ein Mann oder wird er so schwer verwundet oder geschlagen, dass er nicht ins Dorf kommen kann, und trägt ihn jemand hinein, und stirbt er dann in dessen Gewere, so bleibt dieser ohne Schaden. Seine Erben sollen ihm dann seine Kosten ersetzen, sofern sein Gut, das er bei sich hat, weniger wert ist als die Kosten, die er mit ihm hatte.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-90-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Fällt ein Mann oder wird er so schwer verwundet oder geschlagen, dass er nicht ins Dorf kommen kann, und trägt ihn jemand hinein, und stirbt er dann in dessen Gewere, so bleibt dieser ohne Schaden. Seine Erben sollen ihm dann seine Kosten ersetzen, sofern sein Gut, das er bei sich hat, weniger wert ist als die Kosten, die er mit ihm hatte.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "für den Tod eines aufgenommenen Verletzten nicht haften; die Erben ersetzen die Kosten",
+          "objekt": null,
+          "objekt_rolle": "rolle:erbe",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Valt sic en man eder wert he ghewundet eder gheslaghen also sere, dat he to dorpe nicht comen ne mach, swe den indreghet, unde sterft he den in sinen weren, he blift es ane schaden. Sine eruen solen eme den sine cost ghelden, of sin göd, dat he bi eme heuet, min wert is dan de cost, de he mit eme heuet ghehat.",
+          "beleg": "lr-iii-90 § 3",
+          "begriffe": [
+            "begriff:schadensersatz"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

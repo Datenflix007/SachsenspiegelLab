@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-61",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 61,
   "zitierform": "Ldr. II 61",
@@ -17,21 +17,47 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:jagd",
+      "begriff:koenigsbann",
+      "begriff:gewette",
+      "begriff:nutzung"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:koenig",
+      "rolle:person",
+      "rolle:reisender"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-62",
+      "art": "inhaltlich",
+      "grund": "Wilde Tiere",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-ii-28",
+      "art": "inhaltlich",
+      "grund": "Holz und Fischerei",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-61-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 61 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "60",
         "zeile": 30,
@@ -49,22 +75,72 @@
       },
       "text_ocr": "Do got den miuschen scop, do gaf he eme de walt ouer uische, ouer uoghele, ouer wilde der. Dor dat hebbe wi orcunde des uan gode, dat lif noch ghesunt an dessen dingben ninian uorwerken ne mach.",
       "text_original": {
-        "text": "Do got den miuschen scop, do gaf he eme de walt ouer uische, ouer uoghele, ouer wilde der. Dor dat hebbe wi orcunde des uan gode, dat lif noch ghesunt an dessen dingben ninian uorwerken ne mach.",
-        "provenienz": "quelle"
+        "text": "Do got den minschen scop, do gaf he eme de walt ouer uische, ouer uoghele, ouer wilde der. Dor dat hebbe wi orcunde des uan gode, dat lif noch ghesunt an dessen dinghen niman uorwerken ne mach.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "miuschen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "minschen",
+          "beleg_druck": "Druckbild Lübben S. 60"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dingben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dinghen",
+          "beleg_druck": "Druckbild Lübben S. 60"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ninian",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "niman",
+          "beleg_druck": "Druckbild Lübben S. 60"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Als Gott den Menschen schuf, gab er ihm Gewalt über Fische, Vögel und wilde Tiere. Darum haben wir von Gott die Gewissheit, dass niemand an diesen Dingen Leben oder Gesundheit verwirken kann.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-61-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Darum haben wir von Gott die Gewissheit, dass niemand an diesen Dingen Leben oder Gesundheit verwirken kann.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "Fische, Vögel und wilde Tiere jagen, ohne Leben oder Gesundheit zu verwirken",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Dor dat hebbe wi orcunde des uan gode, dat lif noch ghesunt an dessen dinghen niman uorwerken ne mach.",
+          "beleg": "lr-ii-61 § 1",
+          "begriffe": [
+            "begriff:jagd",
+            "begriff:nutzung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-61-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. II 61 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "60",
         "zeile": 33,
@@ -82,31 +158,124 @@
       },
       "text_ocr": "Doch sin die stede in sassen, dar den wilden deren urede wracht is bi coninghes banne, ane beren, wuluen unde uossen; dit betet IL 61 banuorste. Dat ene is de heyde to coyne, dat andre de hart, de derde de maghet heyde, Swe trir binnen wilt veyt, de sal wedden des coninghes bau, dat sin sestieb schillinghe*",
       "text_original": {
-        "text": "Doch sin die stede in sassen, dar den wilden deren urede wracht is bi coninghes banne, ane beren, wuluen unde uossen; dit betet IL 61 banuorste. Dat ene is de heyde to coyne, dat andre de hart, de derde de maghet heyde, Swe trir binnen wilt veyt, de sal wedden des coninghes bau, dat sin sestieb schillinghe*",
-        "provenienz": "quelle"
+        "text": "Doch sin dre stede in sassen, dar den wilden deren urede wracht is bi coninghes banne, ane beren, wuluen unde uossen; dit hetet banuorste. Dat ene is de heyde to coyne, dat andre de hart, de derde de maghet heyde. Swe hir binnen wilt veyt, de sal wedden des coninghes ban, dat sin sestich schillinghe.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "IL 61 ",
-          "lesung": "",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "die",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dre",
+          "beleg_druck": "Druckbild Lübben S. 60–61"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "betet IL 61",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hetet",
+          "beleg_druck": "Druckbild Lübben S. 60–61"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "heyde,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "heyde.",
+          "beleg_druck": "Druckbild Lübben S. 60–61"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "trir",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hir",
+          "beleg_druck": "Druckbild Lübben S. 60–61"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bau,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ban,",
+          "beleg_druck": "Druckbild Lübben S. 60–61"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sestieb",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sestich",
+          "beleg_druck": "Druckbild Lübben S. 60–61"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "schillinghe*",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schillinghe.",
+          "beleg_druck": "Druckbild Lübben S. 60–61"
         }
       ],
       "uebersetzung_frei": {
-        "text": "Doch gibt es Stätten in Sachsen, an denen den wilden Tieren unter Königsbann Frieden gewirkt ist, ausgenommen Bären, Wölfen und Füchsen; diese heißen Bannforste. Das eine ist die Heide bei Coyne, das andere der Harz, das dritte die Magetheide. Wer darin Wild fängt, soll den Königsbann verwetten, das sind sechzig Schillinge.",
+        "text": "Doch gibt es drei Stätten in Sachsen, an denen den wilden Tieren unter Königsbann Frieden gewirkt ist, ausgenommen Bären, Wölfen und Füchsen; diese heißen Bannforste. Das eine ist die Heide bei Coyne, das andere der Harz, das dritte die Magetheide. Wer darin Wild fängt, soll den Königsbann verwetten, das sind sechzig Schillinge.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-61-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Doch gibt es drei Stätten in Sachsen, an denen den wilden Tieren unter Königsbann Frieden gewirkt ist, ausgenommen Bären, Wölfen und Füchsen; diese heißen Bannforste. Das eine ist die Heide bei Coyne, das andere der Harz, das dritte die Magetheide.",
+          "adressat": "rolle:person",
+          "modalitaet": "ist",
+          "handlung": "Bannforste sind die Heide zu Coyne, der Harz und die Magetheide",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Doch sin dre stede in sassen, dar den wilden deren urede wracht is bi coninghes banne, ane beren, wuluen unde uossen; dit hetet banuorste. Dat ene is de heyde to coyne, dat andre de hart, de derde de maghet heyde.",
+          "beleg": "lr-ii-61 § 2",
+          "begriffe": [
+            "begriff:jagd",
+            "begriff:koenigsbann"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-61-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wer darin Wild fängt, soll den Königsbann verwetten, das sind sechzig Schillinge.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "für Wildfang im Bannforst sechzig Schillinge Königsbann wetten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe hir binnen wilt veyt, de sal wedden des coninghes ban, dat sin sestich schillinghe.",
+          "beleg": "lr-ii-61 § 2",
+          "begriffe": [
+            "begriff:jagd",
+            "begriff:koenigsbann",
+            "begriff:gewette"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-61-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. II 61 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "61",
         "zeile": 4,
@@ -124,15 +293,62 @@
       },
       "text_ocr": "Swe dor den banuorst rid, sin boghe unde sin armborst sal ungbespannen sin, sin koker bidan; sine bracken unde winde up gheuanghen, sine bunde ghecoppelt.",
       "text_original": {
-        "text": "Swe dor den banuorst rid, sin boghe unde sin armborst sal ungbespannen sin, sin koker bidan; sine bracken unde winde up gheuanghen, sine bunde ghecoppelt.",
-        "provenienz": "quelle"
+        "text": "Swe dor den banuorst rid, sin boghe unde sin armborst sal unghespannen sin, sin koker bidan; sine bracken unde winde up gheuanghen, sine hunde ghecoppelt.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ungbespannen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unghespannen",
+          "beleg_druck": "Druckbild Lübben S. 61"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bunde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hunde",
+          "beleg_druck": "Druckbild Lübben S. 61"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sine bracken",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 61",
+          "hinweis": "Fn. 1: Hs. sine unde sine"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer durch den Bannforst reitet, dessen Bogen und Armbrust sollen ungespannt sein, sein Köcher bedeckt, seine Bracken und Windhunde aufgefangen und seine Hunde gekoppelt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-61-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer durch den Bannforst reitet, dessen Bogen und Armbrust sollen ungespannt sein, sein Köcher bedeckt, seine Bracken und Windhunde aufgefangen und seine Hunde gekoppelt.",
+          "adressat": "rolle:reisender",
+          "modalitaet": "muss",
+          "handlung": "im Bannforst Bogen ungespannt, Köcher bedeckt und Hunde gekoppelt führen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe dor den banuorst rid, sin boghe unde sin armborst sal unghespannen sin, sin koker bidan; sine bracken unde winde up gheuanghen, sine hunde ghecoppelt.",
+          "beleg": "lr-ii-61 § 3",
+          "begriffe": [
+            "begriff:jagd",
+            "begriff:waffen"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-61-s4",
@@ -158,15 +374,52 @@
       },
       "text_ocr": "Iaghet en man wild buten den uorste unde uolgbet de bunde binnen den uorste, de man mot wol uolghen, so dat he nicht ne blase noch de hunde nicht ne grote, unde ne misdot nicht dar an, ofte he dan dat wilt uat; sine hunde mot he wol wederropen.",
       "text_original": {
-        "text": "Iaghet en man wild buten den uorste unde uolgbet de bunde binnen den uorste, de man mot wol uolghen, so dat he nicht ne blase noch de hunde nicht ne grote, unde ne misdot nicht dar an, ofte he dan dat wilt uat; sine hunde mot he wol wederropen.",
-        "provenienz": "quelle"
+        "text": "Iaghet en man wild buten den uorste unde uolghet de hunde binnen den uorste, de man mot wol uolghen, so dat he nicht ne blase noch de hunde nicht ne grote, unde ne misdot nicht dar an, ofte he dan dat wilt uat; sine hunde mot he wol wederropen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uolgbet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uolghet",
+          "beleg_druck": "Druckbild Lübben S. 61"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "bunde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hunde",
+          "beleg_druck": "Druckbild Lübben S. 61"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Jagt ein Mann Wild außerhalb des Forstes und folgen die Hunde in den Forst, so darf der Mann folgen, sofern er nicht bläst und die Hunde nicht anfeuert, und er vergeht sich nicht, wenn er das Wild dann fängt; seine Hunde darf er zurückrufen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-61-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Jagt ein Mann Wild außerhalb des Forstes und folgen die Hunde in den Forst, so darf der Mann folgen, sofern er nicht bläst und die Hunde nicht anfeuert, und er vergeht sich nicht, wenn er das Wild dann fängt; seine Hunde darf er zurückrufen.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "seinen Hunden in den Forst folgen, ohne zu blasen oder zu hetzen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Iaghet en man wild buten den uorste unde uolghet de hunde binnen den uorste, de man mot wol uolghen, so dat he nicht ne blase noch de hunde nicht ne grote, unde ne misdot nicht dar an, ofte he dan dat wilt uat; sine hunde mot he wol wederropen.",
+          "beleg": "lr-ii-61 § 4",
+          "begriffe": [
+            "begriff:jagd"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-61-s5",
@@ -191,15 +444,45 @@
       },
       "text_ocr": "Niman ne mot de sat tredden dor iagbent noch dor hizzent na der tid, dat dat corn ledeken heuet.",
       "text_original": {
-        "text": "Niman ne mot de sat tredden dor iagbent noch dor hizzent na der tid, dat dat corn ledeken heuet.",
-        "provenienz": "quelle"
+        "text": "Niman ne mot de sat tredden dor iaghent noch dor hizzent na der tid, dat dat corn ledeken heuet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "iagbent",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "iaghent",
+          "beleg_druck": "Druckbild Lübben S. 61"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Niemand darf die Saat durch Jagen oder Hetzen zertreten, nachdem das Korn Glieder (Halme) getrieben hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-61-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Niemand darf die Saat durch Jagen oder Hetzen zertreten, nachdem das Korn Glieder (Halme) getrieben hat.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf_nicht",
+          "handlung": "durch Jagen oder Hetzen Saat zertreten, sobald das Korn Glieder hat",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Niman ne mot de sat tredden dor iaghent noch dor hizzent na der tid, dat dat corn ledeken heuet.",
+          "beleg": "lr-ii-61 § 5",
+          "begriffe": [
+            "begriff:jagd",
+            "begriff:ackerbau"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

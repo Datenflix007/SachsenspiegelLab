@@ -1,0 +1,367 @@
+[
+ {
+  "id": "rolle:muenzmeister",
+  "label": "Münzmeister",
+  "alt": [
+   "Münzer"
+  ],
+  "orig": [
+   "muntere"
+  ],
+  "def": "Prägt die Pfennige; haftet mit dem Hals für ausgegebene falsche Pfennige und muss sie gleich schwer und gleich weiß halten (Ldr. II 26).",
+  "broader": [
+   "rolle:person"
+  ],
+  "related": [
+   "begriff:muenze"
+  ]
+ },
+ {
+  "id": "rolle:dienstherr",
+  "label": "Dienstherr",
+  "alt": [
+   "Herr des Knechts"
+  ],
+  "orig": [
+   "herre"
+  ],
+  "def": "Herr, in dessen Dienst ein Knecht oder Gesinde steht; schuldet Lohn und haftet für den Knecht nur bis zum Lohn (Ldr. II 32).",
+  "broader": [
+   "rolle:person"
+  ],
+  "related": [
+   "rolle:gesinde"
+  ]
+ },
+ {
+  "id": "rolle:gewaehrsmann",
+  "label": "Gewährsmann",
+  "alt": [
+   "Gewere",
+   "Vormann"
+  ],
+  "orig": [
+   "weren",
+   "were",
+   "werre"
+  ],
+  "def": "Wer einem anderen für Gut einsteht, das dieser von ihm erhalten hat; antwortet an seiner Stelle, wenn das Gut angesprochen wird (Ldr. II 36, 42).",
+  "broader": [
+   "rolle:person"
+  ],
+  "related": [
+   "begriff:gewaehrschaft"
+  ]
+ },
+ {
+  "id": "rolle:tierhalter",
+  "label": "Tierhalter",
+  "alt": [
+   "Halter von Vieh",
+   "Hundehalter"
+  ],
+  "orig": [
+   "sin herre"
+  ],
+  "def": "Wem ein Tier gehört oder wer es in seiner Gewere hält.",
+  "broader": [
+   "rolle:person"
+  ],
+  "related": [
+   "begriff:tierschaden"
+  ]
+ },
+ {
+  "id": "rolle:geschaedigter",
+  "label": "Geschädigter",
+  "alt": [
+   "Verletzter",
+   "Bestohlener"
+  ],
+  "orig": [
+   "ghene"
+  ],
+  "def": "Wem durch Tat, Unachtsamkeit oder Tiere eines anderen Schaden entstanden ist.",
+  "broader": [
+   "rolle:person"
+  ],
+  "related": []
+ },
+ {
+  "id": "rolle:reisender",
+  "label": "Reisender",
+  "alt": [
+   "Wegfahrender",
+   "Reiter",
+   "Fuhrmann"
+  ],
+  "orig": [
+   "wechuerdich man"
+  ],
+  "def": "Wer auf der Straße unterwegs ist.",
+  "broader": [
+   "rolle:person"
+  ],
+  "related": []
+ },
+ {
+  "id": "begriff:muenze",
+  "label": "Münzrecht",
+  "alt": [
+   "Münze",
+   "Pfennige",
+   "Falschgeld",
+   "Geldfälschung"
+  ],
+  "orig": [
+   "munte",
+   "penninghe"
+  ],
+  "def": "Recht, Pfennige zu schlagen, zu verrufen und zu erneuern, sowie Strafen für Falschgeld (Ldr. II 26).",
+  "broader": [],
+  "related": [
+   "rolle:muenzmeister"
+  ]
+ },
+ {
+  "id": "begriff:markt",
+  "label": "Markt",
+  "alt": [
+   "Marktrecht"
+  ],
+  "orig": [
+   "market"
+  ],
+  "def": "Markt darf nur mit Willen des Richters und unter dem Handschuh des Königs bestehen (Ldr. II 26 § 4).",
+  "broader": [],
+  "related": [
+   "rolle:koenig"
+  ]
+ },
+ {
+  "id": "begriff:zoll",
+  "label": "Zoll",
+  "alt": [
+   "Brückenzoll",
+   "Wasserzoll",
+   "Marktzoll",
+   "Maut"
+  ],
+  "orig": [
+   "tolne",
+   "bruggentolne",
+   "watertolne",
+   "markettolne"
+  ],
+  "def": "Abgabe für Brücken, Fähren und Märkte; Priester, Ritter und ihr Gesinde sind zollfrei (Ldr. II 27).",
+  "broader": [],
+  "related": [
+   "begriff:geleit"
+  ]
+ },
+ {
+  "id": "begriff:geleit",
+  "label": "Geleit",
+  "alt": [
+   "Geleitrecht"
+  ],
+  "orig": [
+   "gheleyde",
+   "leydes"
+  ],
+  "def": "Schutz auf der Reise; wer Geleit gibt, haftet für Schaden (Ldr. II 27 § 2).",
+  "broader": [],
+  "related": [
+   "begriff:zoll"
+  ]
+ },
+ {
+  "id": "begriff:schadensersatz",
+  "label": "Schadensersatz",
+  "alt": [
+   "Schaden ersetzen",
+   "Wandel",
+   "Haftung",
+   "Flurschaden"
+  ],
+  "orig": [
+   "scaden gelden",
+   "beteren",
+   "wandel"
+  ],
+  "def": "Ausgleich für verursachten Schaden nach seinem Wert, oft neben Wandel oder Buße.",
+  "broader": [],
+  "related": [
+   "begriff:busse-wergeld"
+  ]
+ },
+ {
+  "id": "begriff:nutzung",
+  "label": "Wald-, Wasser- und Weidenutzung",
+  "alt": [
+   "Fischerei",
+   "Holzschlag",
+   "Gras",
+   "Wasser",
+   "Forst"
+  ],
+  "orig": [
+   "vischet",
+   "holt",
+   "gras",
+   "water"
+  ],
+  "def": "Befugnis, Wald, Wasser, Gras und Fische zu nutzen, und Bußen für unbefugte Nutzung (Ldr. II 28).",
+  "broader": [],
+  "related": [
+   "begriff:schadensersatz"
+  ]
+ },
+ {
+  "id": "begriff:fund",
+  "label": "Fund",
+  "alt": [
+   "Fundsache",
+   "angeschwemmtes Gut",
+   "Strandgut"
+  ],
+  "orig": [
+   "uint",
+   "vint"
+  ],
+  "def": "Gefundene, angeschwemmte oder Dieben abgejagte Habe; ist aufzubieten und sechs Wochen zu verwahren (Ldr. II 29, 37).",
+  "broader": [],
+  "related": [
+   "begriff:diebstahl",
+   "begriff:anefang"
+  ]
+ },
+ {
+  "id": "begriff:anefang",
+  "label": "Anefang",
+  "alt": [
+   "Verfolgung gestohlener Sachen",
+   "Sachverfolgung"
+  ],
+  "orig": [
+   "anuan",
+   "aneuanghen"
+  ],
+  "def": "Anfassen gestohlenen oder geraubten Gutes beim Besitzer, um es nach Recht zurückzufordern; der Besitzer kann sich auf eigene Herstellung, Aufzucht, Marktkauf oder Gewährsmann berufen (Ldr. II 36).",
+  "broader": [],
+  "related": [
+   "begriff:diebstahl",
+   "begriff:gewaehrschaft",
+   "rolle:gewaehrsmann"
+  ]
+ },
+ {
+  "id": "begriff:dienst-lohn",
+  "label": "Dienst und Lohn",
+  "alt": [
+   "Lohn",
+   "Gesinderecht",
+   "Dienstvertrag"
+  ],
+  "orig": [
+   "lon",
+   "denest"
+  ],
+  "def": "Dienstverhältnis zwischen Herr und Knecht mit Lohn, Vertreibung, Entlaufen und vorzeitigem Ausscheiden (Ldr. II 32–33).",
+  "broader": [],
+  "related": [
+   "rolle:gesinde",
+   "rolle:dienstherr"
+  ]
+ },
+ {
+  "id": "begriff:fahrlaessigkeit",
+  "label": "Fahrlässigkeit (Warlose)",
+  "alt": [
+   "Unachtsamkeit",
+   "Warlosigkeit",
+   "Versehen"
+  ],
+  "orig": [
+   "warlose"
+  ],
+  "def": "Schaden durch mangelnde Sorgfalt; er ist zu ersetzen, geht aber nicht an Leib oder Gesundheit (Ldr. II 38).",
+  "broader": [],
+  "related": [
+   "begriff:schadensersatz"
+  ]
+ },
+ {
+  "id": "begriff:tierschaden",
+  "label": "Tierschaden",
+  "alt": [
+   "Schaden durch Tiere",
+   "Hund",
+   "Vieh"
+  ],
+  "orig": [
+   "ue",
+   "hunt"
+  ],
+  "def": "Schaden, den ein Tier anrichtet; der Herr haftet, wenn er es in seine Gewere zurücknimmt (Ldr. II 40).",
+  "broader": [],
+  "related": [
+   "begriff:schadensersatz",
+   "rolle:tierhalter"
+  ]
+ },
+ {
+  "id": "begriff:gebaeude",
+  "label": "Gebäude",
+  "alt": [
+   "Bau",
+   "Haus"
+  ],
+  "orig": [
+   "buwe"
+  ],
+  "def": "Gebäude auf Eigen, Lehen, Zinsgut oder Leibzucht.",
+  "broader": [],
+  "related": [
+   "begriff:zins",
+   "begriff:lehen",
+   "begriff:leibzucht"
+  ]
+ },
+ {
+  "id": "begriff:fronung",
+  "label": "Fronung",
+  "alt": [
+   "Beschlagnahme"
+  ],
+  "orig": [
+   "beuronen"
+  ],
+  "def": "Beschlagnahme von Eigen durch den Fronboten (mit aufgestecktem Kreuz) für Gewette und Schuld; nach Jahr und Tag geht das Recht verloren (Ldr. II 41).",
+  "broader": [],
+  "related": [
+   "begriff:pfaendung",
+   "rolle:fronbote"
+  ]
+ },
+ {
+  "id": "begriff:ehe",
+  "label": "Ehe",
+  "alt": [
+   "Heirat",
+   "Wiederheirat",
+   "Eheschließung"
+  ],
+  "orig": [
+   "echte wif",
+   "eghte wif"
+  ],
+  "def": "Eheliche Verbindung von Mann und Frau; auch mehrfach wiederholbar (Ldr. II 23).",
+  "broader": [],
+  "related": [
+   "rolle:ehemann",
+   "rolle:ehefrau",
+   "begriff:ehelichkeit"
+  ]
+ }
+]

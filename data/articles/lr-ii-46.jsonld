@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-46",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 46,
   "zitierform": "Ldr. II 46",
@@ -17,21 +17,39 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:ackerbau",
+      "begriff:schadensersatz",
+      "begriff:zins",
+      "begriff:busse-wergeld"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:person"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-iii-20",
+      "art": "inhaltlich",
+      "grund": "Pflügen fremden Landes",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-46-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 46 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "55",
         "zeile": 17,
@@ -49,31 +67,91 @@
       },
       "text_ocr": "Swe so eret IJ, 45, enes andren mannes lant vnwetene, eder dat eme en andere ghedan heuet, wirt he dar umme gheschuldeghet, de wile het eret, sin arebeyt uerlusct he dar an, oft it ghene behalt. We it eme auer heuet ghedan, de sal eme irstaden sinen schaden.",
       "text_original": {
-        "text": "Swe so eret IJ, 45, enes andren mannes lant vnwetene, eder dat eme en andere ghedan heuet, wirt he dar umme gheschuldeghet, de wile het eret, sin arebeyt uerlusct he dar an, oft it ghene behalt. We it eme auer heuet ghedan, de sal eme irstaden sinen schaden.",
-        "provenienz": "quelle"
+        "text": "Swe so eret enes andren mannes lant vnwetene, eder dat eme en andere ghedan heuet, wirt he dar umme gheschuldeghet, de wile het eret, sin arebeyt uerluset he dar an, oft it ghene behalt. We it eme auer heuet ghedan, de sal eme irstaden sinen schaden.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
       "ocr_hinweise": [
         {
           "typ": "OcrHinweis",
-          "art": "unsicher",
-          "ocr": "IJ, 45, ",
-          "lesung": "",
-          "hinweis": "Korrekturvorschlag aus corrections.json, nicht am Druckbild geprüft",
-          "provenienz": "ki-entwurf"
+          "ocr": "IJ, 45, enes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "enes",
+          "beleg_druck": "Druckbild Lübben S. 55"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uerlusct",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "uerluset",
+          "beleg_druck": "Druckbild Lübben S. 55"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Swe so eret",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 55",
+          "hinweis": "Randzahl im Druck „II, 45, §. 1“ (Druckfehler für II 46)"
         }
       ],
       "uebersetzung_frei": {
         "text": "Wer eines anderen Mannes Land unwissentlich pflügt oder es ihm ein anderer gepflügt hat und er deshalb beschuldigt wird, während er pflügt, verliert seine Arbeit daran, wenn der andere das Land behält. Wer es ihm aber verschafft hat, der soll ihm seinen Schaden ersetzen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-46-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer eines anderen Mannes Land unwissentlich pflügt oder es ihm ein anderer gepflügt hat und er deshalb beschuldigt wird, während er pflügt, verliert seine Arbeit daran, wenn der andere das Land behält.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "beim unwissentlichen Pflügen fremden Landes die Arbeit verlieren",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe so eret enes andren mannes lant vnwetene, eder dat eme en andere ghedan heuet, wirt he dar umme gheschuldeghet, de wile het eret, sin arebeyt uerluset he dar an, oft it ghene behalt.",
+          "beleg": "lr-ii-46 § 1",
+          "begriffe": [
+            "begriff:ackerbau"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-46-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Wer es ihm aber verschafft hat, der soll ihm seinen Schaden ersetzen.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "Schaden ersetzen, wenn er einem anderen fremdes Land verschafft hat",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "We it eme auer heuet ghedan, de sal eme irstaden sinen schaden.",
+          "beleg": "lr-ii-46 § 1",
+          "begriffe": [
+            "begriff:ackerbau",
+            "begriff:schadensersatz"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-46-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. II 46 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "55",
         "zeile": 22,
@@ -92,15 +170,64 @@
       },
       "text_ocr": "Swe so dat lant seyt under claghe, de uerluset arebeyt unde sad dar an. Wat he seyt unuorclaghet, he behalt de sat unde ghift sinen tins ghenen, de dat laut behalt.",
       "text_original": {
-        "text": "Swe so dat lant seyt under claghe, de uerluset arebeyt unde sad dar an. Wat he seyt unuorclaghet, he behalt de sat unde ghift sinen tins ghenen, de dat laut behalt.",
-        "provenienz": "quelle"
+        "text": "Swe so dat lant seyt under claghe, de uerluset arebeyt unde sad dar an. Wat he seyt unuorclaghet, he behalt de sat unde ghift sinen tins ghenen, de dat lant behalt.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "laut",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lant",
+          "beleg_druck": "Druckbild Lübben S. 55"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer Land sät, das in Klage steht, verliert Arbeit und Saat daran. Was er unverklagt sät, dessen Saat behält er und gibt seinen Zins dem, der das Land behält.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-46-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer Land sät, das in Klage steht, verliert Arbeit und Saat daran.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "Arbeit und Saat verlieren, wenn er streitbefangenes Land sät",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe so dat lant seyt under claghe, de uerluset arebeyt unde sad dar an.",
+          "beleg": "lr-ii-46 § 2",
+          "begriffe": [
+            "begriff:ackerbau",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-46-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Was er unverklagt sät, dessen Saat behält er und gibt seinen Zins dem, der das Land behält.",
+          "adressat": "rolle:person",
+          "modalitaet": "darf",
+          "handlung": "unverklagt Gesätes behalten und gibt Zins",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wat he seyt unuorclaghet, he behalt de sat unde ghift sinen tins ghenen, de dat lant behalt.",
+          "beleg": "lr-ii-46 § 2",
+          "begriffe": [
+            "begriff:ackerbau",
+            "begriff:zins"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-46-s3",
@@ -125,15 +252,63 @@
       },
       "text_ocr": "Swe beseyet lant enes anderen mannes anderwaruen eret, he sal den scaden gelden uppe recht, unde oc böte gheuen.",
       "text_original": {
-        "text": "Swe beseyet lant enes anderen mannes anderwaruen eret, he sal den scaden gelden uppe recht, unde oc böte gheuen.",
-        "provenienz": "quelle"
+        "text": "Swe beseyet lant enes anderen mannes anderwaruen eret, he sal den scaden gelden uppe recht, unde oc bote gheuen.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote",
+          "beleg_druck": "Druckbild Lübben S. 55"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gelden",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 55",
+          "hinweis": "Fn. 2: „gelden“ steht doppelt."
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer besätes Land eines anderen Mannes erneut pflügt, soll den Schaden nach Recht ersetzen und auch Buße geben.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-46-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer besätes Land eines anderen Mannes erneut pflügt, soll den Schaden nach Recht ersetzen und auch Buße geben.",
+          "adressat": "rolle:person",
+          "modalitaet": "muss",
+          "handlung": "für erneutes Pflügen besäten fremden Landes Schaden und Buße zahlen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe beseyet lant enes anderen mannes anderwaruen eret, he sal den scaden gelden uppe recht, unde oc bote gheuen.",
+          "beleg": "lr-ii-46 § 3",
+          "begriffe": [
+            "begriff:ackerbau",
+            "begriff:schadensersatz",
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

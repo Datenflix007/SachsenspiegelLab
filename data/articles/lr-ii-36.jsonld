@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-ii-36",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-ii",
   "artikel": 36,
   "zitierform": "Ldr. II 36",
@@ -17,21 +17,50 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:anefang",
+      "begriff:diebstahl",
+      "begriff:raub",
+      "begriff:zeugenbeweis",
+      "begriff:gewaehrschaft",
+      "begriff:eid"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:geschaedigter",
+      "rolle:gewaehrsmann",
+      "rolle:richter",
+      "rolle:beklagter"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-ii-35",
+      "art": "inhaltlich",
+      "grund": "Handhafte Tat",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-ii-29",
+      "art": "inhaltlich",
+      "grund": "Angeschwemmte Habe",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-ii-36-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. II 36 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": null,
       "handschrift": {
         "seiten": [
@@ -41,22 +70,91 @@
       },
       "text_ocr": "Swe so ouer den andren dach sine duue eder sinen rof under enen manne uint, de dat openbare ghecoft heuet unde unhalinghes gehalden heft unde des tuch heuet, den ne mach men niiier hanthaften dat schuldeghen, alne uindemen de duue under eme, he ne hebbe uore sin recht uorlorn, wante mit des richteres orloue mot he sin god wol anuan mit rechte.",
       "text_original": {
-        "text": "Swe so ouer den andren dach sine duue eder sinen rof under enen manne uint, de dat openbare ghecoft heuet unde unhalinghes gehalden heft unde des tuch heuet, den ne mach men niiier hanthaften dat schuldeghen, alne uindemen de duue under eme, he ne hebbe uore sin recht uorlorn, wante mit des richteres orloue mot he sin god wol anuan mit rechte.",
-        "provenienz": "quelle"
+        "text": "Swe so ouer den andren dach sine duue eder sinen rof under enen manne uint, de dat openbare ghecoft heuet unde unhalinghes gehalden heft unde des tuch heuet, den ne mach men niner hanthaften dat schuldeghen, alne uindemen de düue under eme, he ne hebbe uore sin recht uorlorn, wante mit des richteres orloue mot he sin göd wol anuan mit rechte.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "niiier",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "niner",
+          "beleg_druck": "Druckbild Lübben S. 51"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "duue under",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "düue under",
+          "beleg_druck": "Druckbild Lübben S. 51"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "god",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göd",
+          "beleg_druck": "Druckbild Lübben S. 51"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer am nächsten Tag sein Diebes- oder Raubgut bei einem Mann findet, der es öffentlich gekauft, nicht heimlich verwahrt und dafür Zeugen hat, den kann man keiner handhaften Tat beschuldigen, auch wenn man das Gut bei ihm findet, es sei denn, er hat vorher sein Recht verloren; denn mit Erlaubnis des Richters darf er sein Gut mit Recht anfassen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-36-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer Diebes- oder Raubgut öffentlich gekauft, unverhohlen gehalten und dafür Zeugen hat, kann nicht der handhaften Tat beschuldigt werden, es sei denn, er hat sein Recht zuvor verloren.",
+          "adressat": "rolle:beklagter",
+          "modalitaet": "darf_nicht",
+          "handlung": "handhafter Tat beschuldigt werden, wenn er öffentlich gekauft, nicht verheimlicht und Zeugen hat",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe so ouer den andren dach sine duue eder sinen rof under enen manne uint, de dat openbare ghecoft heuet unde unhalinghes gehalden heft unde des tuch heuet, den ne mach men niner hanthaften dat schuldeghen, alne uindemen de düue under eme, he ne hebbe uore sin recht uorlorn",
+          "beleg": "lr-ii-36 § 1",
+          "begriffe": [
+            "begriff:anefang",
+            "begriff:handhafte-tat",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-36-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Mit Erlaubnis des Richters darf der Bestohlene sein Gut nach Recht anfassen.",
+          "adressat": "rolle:geschaedigter",
+          "modalitaet": "darf",
+          "handlung": "sein Gut mit Erlaubnis des Richters anfassen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "wante mit des richteres orloue mot he sin göd wol anuan mit rechte.",
+          "beleg": "lr-ii-36 § 1",
+          "begriffe": [
+            "begriff:anefang"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-36-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. II 36 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": null,
       "handschrift": {
         "seiten": [
@@ -66,15 +164,88 @@
       },
       "text_ocr": "Wil auer ghene sin god eme weren, er it uor richte come, so bidde he ene weder keren uor gherichte; weygheret hes, he scrie ene dat ruchte unde gripe ene an uor sinen def, alse ofte de dat hanthafte si, wente he sie schuldich heuet ghemaket mit der vlucht. Cumpt auer ghene willendes uor gherichte, he sal sie underwinden sines gödes to rechte.",
       "text_original": {
-        "text": "Wil auer ghene sin god eme weren, er it uor richte come, so bidde he ene weder keren uor gherichte; weygheret hes, he scrie ene dat ruchte unde gripe ene an uor sinen def, alse ofte de dat hanthafte si, wente he sie schuldich heuet ghemaket mit der vlucht. Cumpt auer ghene willendes uor gherichte, he sal sie underwinden sines gödes to rechte.",
-        "provenienz": "quelle"
+        "text": "Wil auer ghene sin göd eme weren, er it uor richte come, so bidde he ene weder keren uor gherichte; weygheret hes, he scrie ene dat ruchte unde gripe ene an uor sinen def, alse ofte de dat hanthafte si, wente he sic schuldich heuet ghemaket mit der vlucht. Cumpt auer ghene willendes uor gherichte, he sal sic underwinden sines gödes to rechte.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "god",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göd",
+          "beleg_druck": "Druckbild Lübben S. 51"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie schuldich",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic schuldich",
+          "beleg_druck": "Druckbild Lübben S. 51"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie underwinden",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic underwinden",
+          "beleg_druck": "Druckbild Lübben S. 51"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Will jener ihm sein Gut aber verweigern, bevor es vor Gericht kommt, so bitte er ihn, mit ihm vor Gericht zu gehen; verweigert er das, so beschreie er ihn mit dem Gerüfte und ergreife ihn als seinen Dieb, als wäre die Tat handhaft, denn jener hat sich durch die Flucht schuldig gemacht. Kommt jener aber freiwillig vor Gericht, so soll er sich seines Gutes nach Recht bemächtigen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-36-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Will jener ihm sein Gut aber verweigern, bevor es vor Gericht kommt, so bitte er ihn, mit ihm vor Gericht zu gehen; verweigert er das, so beschreie er ihn mit dem Gerüfte und ergreife ihn als seinen Dieb, als wäre die Tat handhaft, denn jener hat sich durch die Flucht schuldig gemacht.",
+          "adressat": "rolle:geschaedigter",
+          "modalitaet": "darf",
+          "handlung": "den, der nicht mit vor Gericht geht, mit dem Gerüfte als Dieb ergreifen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wil auer ghene sin göd eme weren, er it uor richte come, so bidde he ene weder keren uor gherichte; weygheret hes, he scrie ene dat ruchte unde gripe ene an uor sinen def, alse ofte de dat hanthafte si, wente he sic schuldich heuet ghemaket mit der vlucht.",
+          "beleg": "lr-ii-36 § 2",
+          "begriffe": [
+            "begriff:anefang",
+            "begriff:geruefte",
+            "begriff:diebstahl"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-36-s2-r2",
+          "typ": "Rechtssatz",
+          "satz": "Kommt jener aber freiwillig vor Gericht, so soll er sich seines Gutes nach Recht bemächtigen.",
+          "adressat": "rolle:geschaedigter",
+          "modalitaet": "darf",
+          "handlung": "sich seines Gutes bemächtigen, wenn der andere freiwillig vor Gericht kommt",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Cumpt auer ghene willendes uor gherichte, he sal sic underwinden sines gödes to rechte.",
+          "beleg": "lr-ii-36 § 2",
+          "begriffe": [
+            "begriff:anefang"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-36-s3",
@@ -92,22 +263,56 @@
       },
       "text_ocr": "Sprict auer ghene dar weder, oft it laken is, he hebbet gewrocht laten, oft it pert eder ue is, he hebbet in sinen stalle toghen, he mot it mit merren rechte behalden, ghene, det in gheweren heuet, of het sulf derde siner bure tughen mach, den ghene, det angbeuanghen heuet.",
       "text_original": {
-        "text": "Sprict auer ghene dar weder, oft it laken is, he hebbet gewrocht laten, oft it pert eder ue is, he hebbet in sinen stalle toghen, he mot it mit merren rechte behalden, ghene, det in gheweren heuet, of het sulf derde siner bure tughen mach, den ghene, det angbeuanghen heuet.",
-        "provenienz": "quelle"
+        "text": "Sprict auer ghene dar weder, oft it laken is, he hebbet gewrocht laten, oft it pert eder ue is, he hebbet in sinen stalle toghen, he mot it mit merren rechte behalden, ghene, det in gheweren heuet, of het sulf derde siner bure tughen mach, den ghene, det angheuanghen heuet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "angbeuanghen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "angheuanghen",
+          "beleg_druck": "Druckbild Lübben S. 51"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Sagt aber jener dagegen, wenn es Tuch ist, er habe es weben lassen, oder wenn es ein Pferd oder Vieh ist, er habe es in seinem Stall aufgezogen, so kann er es mit besserem Recht behalten – derjenige, der es in Gewere hat –, wenn er das selbdritt mit seinen Nachbarn bezeugen kann, als der, der es angefasst hat.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-36-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Sagt aber jener dagegen, wenn es Tuch ist, er habe es weben lassen, oder wenn es ein Pferd oder Vieh ist, er habe es in seinem Stall aufgezogen, so kann er es mit besserem Recht behalten – derjenige, der es in Gewere hat –, wenn er das selbdritt mit seinen Nachbarn bezeugen kann, als der, der es angefasst hat.",
+          "adressat": "rolle:beklagter",
+          "modalitaet": "darf",
+          "handlung": "selbstgewebtes Tuch oder aufgezogenes Vieh selbdritt mit Nachbarn behaupten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sprict auer ghene dar weder, oft it laken is, he hebbet gewrocht laten, oft it pert eder ue is, he hebbet in sinen stalle toghen, he mot it mit merren rechte behalden, ghene, det in gheweren heuet, of het sulf derde siner bure tughen mach, den ghene, det angheuanghen heuet.",
+          "beleg": "lr-ii-36 § 3",
+          "begriffe": [
+            "begriff:anefang",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-36-s4",
       "typ": "Paragraph",
       "nr": 4,
       "zitierform": "Ldr. II 36 § 4",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXIIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": null,
       "handschrift": {
         "seiten": [
@@ -117,22 +322,142 @@
       },
       "text_ocr": "Sprect auer ghene, he hebbet gheeoft up enen menen markete, he ne wete weder wene, so is he duue unschuldich, erste he de stad bewise unde sin recht dar to do. Sine penninghe uerluset he auer, de he darumme gaf, unde ghene behalt sin göd, dat eme uerstolen was, ofte he sie dar to tud uppen hilighen sulf derde vulneomener lüde |J an eren rechte, det weten, dat it eme duflike eder roflikc loset si.",
       "text_original": {
-        "text": "Sprect auer ghene, he hebbet gheeoft up enen menen markete, he ne wete weder wene, so is he duue unschuldich, erste he de stad bewise unde sin recht dar to do. Sine penninghe uerluset he auer, de he darumme gaf, unde ghene behalt sin göd, dat eme uerstolen was, ofte he sie dar to tud uppen hilighen sulf derde vulneomener lüde |J an eren rechte, det weten, dat it eme duflike eder roflikc loset si.",
-        "provenienz": "quelle"
+        "text": "Sprect auer ghene, he hebbet ghecoft up enen menen markete, he ne wete weder wene, so is he düue unschuldich, erste he de stad bewise unde sin recht dar to do. Sine penninghe uerluset he auer, de he darumme gaf, unde ghene behalt sin göd, dat eme uerstolen was, ofte he sic dar to tud uppen hilighen sulf derde vulncomener lüde an eren rechte, det weten, dat it eme duflike eder roflike loset si.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gheeoft",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghecoft",
+          "beleg_druck": "Druckbild Lübben S. 51–52"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "duue",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "düue",
+          "beleg_druck": "Druckbild Lübben S. 51–52"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 51–52"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vulneomener",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vulncomener",
+          "beleg_druck": "Druckbild Lübben S. 51–52"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "|J an",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "an",
+          "beleg_druck": "Druckbild Lübben S. 51–52"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "roflikc",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "roflike",
+          "beleg_druck": "Druckbild Lübben S. 51–52"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "uerluset he",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 51–52",
+          "hinweis": "„he“ und „ghene“ kursiv, fehlen Hs. (Fn. 1)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Sagt aber jener, er habe es auf einem offenen Markt gekauft und wisse nicht, von wem, so ist er des Diebstahls unschuldig, sofern er den Ort nachweist und seinen Eid dazu leistet. Sein Geld, das er dafür gab, verliert er aber, und der andere behält sein Gut, das ihm gestohlen war, wenn er selbdritt mit an ihrem Recht vollkommenen Leuten, die wissen, dass es ihm diebisch oder räuberisch abhandengekommen ist, darauf auf die Heiligen schwört.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-36-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Sagt aber jener, er habe es auf einem offenen Markt gekauft und wisse nicht, von wem, so ist er des Diebstahls unschuldig, sofern er den Ort nachweist und seinen Eid dazu leistet. Sein Geld, das er dafür gab, verliert er aber, und der andere behält sein Gut, das ihm gestohlen war, wenn er selbdritt mit an ihrem Recht vollkommenen Leuten, die wissen, dass es ihm diebisch oder räuberisch abhandengekommen ist, darauf auf die Heiligen schwört.",
+          "adressat": "rolle:beklagter",
+          "modalitaet": "wird",
+          "handlung": "beim Kauf auf offenem Markt des Diebstahls frei, verliert aber sein Geld",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sprect auer ghene, he hebbet ghecoft up enen menen markete, he ne wete weder wene, so is he düue unschuldich, erste he de stad bewise unde sin recht dar to do. Sine penninghe uerluset he auer, de he darumme gaf, unde ghene behalt sin göd, dat eme uerstolen was",
+          "beleg": "lr-ii-36 § 4",
+          "begriffe": [
+            "begriff:anefang",
+            "begriff:markt",
+            "begriff:diebstahl"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-36-s4-r2",
+          "typ": "Rechtssatz",
+          "satz": "Der Bestohlene behält sein Gut, wenn er selbdritt mit unbescholtenen Leuten beschwört, dass es ihm diebisch oder räuberisch abhandenkam.",
+          "adressat": "rolle:geschaedigter",
+          "modalitaet": "muss",
+          "handlung": "sein gestohlenes Gut selbdritt beschwören",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "unde ghene behalt sin göd, dat eme uerstolen was, ofte he sic dar to tud uppen hilighen sulf derde vulncomener lüde an eren rechte, det weten, dat it eme duflike eder roflike loset si.",
+          "beleg": "lr-ii-36 § 4",
+          "begriffe": [
+            "begriff:anefang",
+            "begriff:eid",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-36-s5",
       "typ": "Paragraph",
       "nr": 5,
       "zitierform": "Ldr. II 36 § 5",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXV",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": null,
       "handschrift": {
         "seiten": [
@@ -142,22 +467,244 @@
       },
       "text_ocr": "Segnet aucr ghene, it si 'j eine gbeuen eder he hebbet ghecoft, so mot he benomen sinen weren, weder den het ghecoft hebbe, unde de stat, dar het inne cofte; he mot auer sweren, dat het te to rechter thncbt. So mot emc ghene uolghen ouer uerteynacht war he tut, ane ouer scbiprike water» Wirt hes gheweret also en recht is, de were mot antworden an siner stede uor dat god. Wirt auer emc borst an den weren, he mot dat god mit wedele unde mit böte laten, unde tyet men ene düue eder roues dar an, des mot he sie untschuldeghen na rechte. Verluset it oc de, det aneuanghen heuet, he mot it laten mit böte unde mit wedde.",
       "text_original": {
-        "text": "Segnet aucr ghene, it si 'j eine gbeuen eder he hebbet ghecoft, so mot he benomen sinen weren, weder den het ghecoft hebbe, unde de stat, dar het inne cofte; he mot auer sweren, dat het te to rechter thncbt. So mot emc ghene uolghen ouer uerteynacht war he tut, ane ouer scbiprike water» Wirt hes gheweret also en recht is, de were mot antworden an siner stede uor dat god. Wirt auer emc borst an den weren, he mot dat god mit wedele unde mit böte laten, unde tyet men ene düue eder roues dar an, des mot he sie untschuldeghen na rechte. Verluset it oc de, det aneuanghen heuet, he mot it laten mit böte unde mit wedde.",
-        "provenienz": "quelle"
+        "text": "Seghet auer ghene, it si eme gheuen eder he hebbet ghecoft, so mot he benomen sinen weren, weder den het ghecoft hebbe, unde de stat, dar het inne cofte; he mot auer sweren, dat het te to rechter thucht. So mot eme ghene uolghen ouer uerteynacht war he tut, ane ouer schiprike water. Wirt hes gheweret also en recht is, de were mot antworden an siner stede uor dat göd. Wirt auer eme borst an den weren, he mot dat göd mit wedde unde mit bote laten, unde tyet men ene düue eder roues dar an, des mot he sic untschuldeghen na rechte. Verluset it oc de, det aneuanghen heuet, he mot it laten mit bote unde mit wedde.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Segnet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Seghet",
+          "beleg_druck": "Druckbild Lübben S. 52"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "aucr",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "auer",
+          "beleg_druck": "Druckbild Lübben S. 52"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "'j eine gbeuen",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme gheuen",
+          "beleg_druck": "Druckbild Lübben S. 52"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "thncbt.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "thucht.",
+          "beleg_druck": "Druckbild Lübben S. 52"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "emc ghene",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme ghene",
+          "beleg_druck": "Druckbild Lübben S. 52"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "scbiprike",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "schiprike",
+          "beleg_druck": "Druckbild Lübben S. 52"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "water»",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "water.",
+          "beleg_druck": "Druckbild Lübben S. 52"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "god.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göd.",
+          "beleg_druck": "Druckbild Lübben S. 52"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "emc borst",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "eme borst",
+          "beleg_druck": "Druckbild Lübben S. 52"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "god mit",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göd mit",
+          "beleg_druck": "Druckbild Lübben S. 52"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wedele",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wedde",
+          "beleg_druck": "Druckbild Lübben S. 52"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte laten,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote laten,",
+          "beleg_druck": "Druckbild Lübben S. 52"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 52"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "böte unde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "bote unde",
+          "beleg_druck": "Druckbild Lübben S. 52"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "it",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 52",
+          "hinweis": "„it si eme“: Fn. 1: Hs. se; Fn. 2: Hs. he"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Sagt aber jener, es sei ihm geschenkt worden oder er habe es gekauft, so muss er seinen Gewährsmann benennen, von dem er es gekauft hat, und den Ort, an dem er es kaufte; er muss aber schwören, dass er es zu rechtem Zeugnis ziehe. Dann muss ihm der andere binnen vierzehn Nächten folgen, wohin er zieht, außer über schiffbares Wasser. Wird ihm die Gewähr geleistet, wie es Recht ist, so muss der Gewährsmann an seiner Stelle für das Gut antworten. Fehlt ihm aber der Gewährsmann, so muss er das Gut mit Gewette und Buße herausgeben, und zeiht man ihn deshalb des Diebstahls oder Raubes, so muss er sich nach Recht davon reinigen. Verliert es auch derjenige, der es angefasst hat, so muss er es mit Buße und Gewette lassen.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-36-s5-r1",
+          "typ": "Rechtssatz",
+          "satz": "Sagt aber jener, es sei ihm geschenkt worden oder er habe es gekauft, so muss er seinen Gewährsmann benennen, von dem er es gekauft hat, und den Ort, an dem er es kaufte; er muss aber schwören, dass er es zu rechtem Zeugnis ziehe.",
+          "adressat": "rolle:beklagter",
+          "modalitaet": "muss",
+          "handlung": "den Gewährsmann und den Ort des Kaufs benennen und beschwören",
+          "objekt": null,
+          "objekt_rolle": "rolle:gewaehrsmann",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Seghet auer ghene, it si eme gheuen eder he hebbet ghecoft, so mot he benomen sinen weren, weder den het ghecoft hebbe, unde de stat, dar het inne cofte; he mot auer sweren, dat het te to rechter thucht.",
+          "beleg": "lr-ii-36 § 5",
+          "begriffe": [
+            "begriff:anefang",
+            "begriff:gewaehrschaft",
+            "begriff:eid"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-36-s5-r2",
+          "typ": "Rechtssatz",
+          "satz": "Dann muss ihm der andere binnen vierzehn Nächten folgen, wohin er zieht, außer über schiffbares Wasser.",
+          "adressat": "rolle:geschaedigter",
+          "modalitaet": "muss",
+          "handlung": "dem Gewährszug binnen vierzehn Nächten folgen, außer über schiffbares Wasser",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "So mot eme ghene uolghen ouer uerteynacht war he tut, ane ouer schiprike water.",
+          "beleg": "lr-ii-36 § 5",
+          "begriffe": [
+            "begriff:anefang",
+            "begriff:gewaehrschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-36-s5-r3",
+          "typ": "Rechtssatz",
+          "satz": "Wird ihm die Gewähr geleistet, wie es Recht ist, so muss der Gewährsmann an seiner Stelle für das Gut antworten.",
+          "adressat": "rolle:gewaehrsmann",
+          "modalitaet": "muss",
+          "handlung": "an Stelle des Beklagten für das Gut antworten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wirt hes gheweret also en recht is, de were mot antworden an siner stede uor dat göd.",
+          "beleg": "lr-ii-36 § 5",
+          "begriffe": [
+            "begriff:anefang",
+            "begriff:gewaehrschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-36-s5-r4",
+          "typ": "Rechtssatz",
+          "satz": "Fehlt ihm aber der Gewährsmann, so muss er das Gut mit Gewette und Buße herausgeben, und zeiht man ihn deshalb des Diebstahls oder Raubes, so muss er sich nach Recht davon reinigen.",
+          "adressat": "rolle:beklagter",
+          "modalitaet": "muss",
+          "handlung": "ohne Gewährsmann das Gut mit Gewette und Buße herausgeben",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Wirt auer eme borst an den weren, he mot dat göd mit wedde unde mit bote laten, unde tyet men ene düue eder roues dar an, des mot he sic untschuldeghen na rechte.",
+          "beleg": "lr-ii-36 § 5",
+          "begriffe": [
+            "begriff:anefang",
+            "begriff:gewette",
+            "begriff:busse-wergeld"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-36-s6",
       "typ": "Paragraph",
       "nr": 6,
       "zitierform": "Ldr. II 36 § 6",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XXVI",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": null,
       "handschrift": {
         "seiten": [
@@ -168,14 +715,45 @@
       "text_ocr": "Men mot wol ten uppe meninghen weren, de ene uppe den andren also langhe, bet men come uppe den, det an sinen stalle toghen heuet, of it ue is, eder ofte het suluen ghetoghen hebbe eder ghetucht, oft it laken is.",
       "text_original": {
         "text": "Men mot wol ten uppe meninghen weren, de ene uppe den andren also langhe, bet men come uppe den, det an sinen stalle toghen heuet, of it ue is, eder ofte het suluen ghetoghen hebbe eder ghetucht, oft it laken is.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "meninghen",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 52",
+          "hinweis": "Fn. 3: Tafel: manegen"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Man darf sich wohl auf mehrere Gewährsleute berufen, einen nach dem anderen, so lange, bis man zu dem kommt, der es in seinem Stall aufgezogen hat, wenn es Vieh ist, oder der es selbst aufgezogen oder gewebt hat, wenn es Tuch ist.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-36-s6-r1",
+          "typ": "Rechtssatz",
+          "satz": "Man darf sich wohl auf mehrere Gewährsleute berufen, einen nach dem anderen, so lange, bis man zu dem kommt, der es in seinem Stall aufgezogen hat, wenn es Vieh ist, oder der es selbst aufgezogen oder gewebt hat, wenn es Tuch ist.",
+          "adressat": "rolle:beklagter",
+          "modalitaet": "darf",
+          "handlung": "sich auf mehrere Gewährsleute nacheinander berufen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Men mot wol ten uppe meninghen weren, de ene uppe den andren also langhe, bet men come uppe den, det an sinen stalle toghen heuet, of it ue is, eder ofte het suluen ghetoghen hebbe eder ghetucht, oft it laken is.",
+          "beleg": "lr-ii-36 § 6",
+          "begriffe": [
+            "begriff:anefang",
+            "begriff:gewaehrschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-36-s7",
@@ -192,15 +770,45 @@
       },
       "text_ocr": "Sulf derde sal he sie dar to ten, det aneuanghen heuet, ofte eme borst werde in den weren.",
       "text_original": {
-        "text": "Sulf derde sal he sie dar to ten, det aneuanghen heuet, ofte eme borst werde in den weren.",
-        "provenienz": "quelle"
+        "text": "Sulf derde sal he sic dar to ten, det aneuanghen heuet, ofte eme borst werde in den weren.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "sie",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "sic",
+          "beleg_druck": "Druckbild Lübben S. 52"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Selbdritt soll sich derjenige darauf berufen, der es angefasst hat, wenn ihm der Gewährsmann ausfällt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-36-s7-r1",
+          "typ": "Rechtssatz",
+          "satz": "Selbdritt soll sich derjenige darauf berufen, der es angefasst hat, wenn ihm der Gewährsmann ausfällt.",
+          "adressat": "rolle:geschaedigter",
+          "modalitaet": "muss",
+          "handlung": "sich bei Ausfall des Gewährsmanns selbdritt zu dem Gut ziehen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Sulf derde sal he sic dar to ten, det aneuanghen heuet, ofte eme borst werde in den weren.",
+          "beleg": "lr-ii-36 § 7",
+          "begriffe": [
+            "begriff:anefang",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-ii-36-s8",
@@ -217,15 +825,80 @@
       },
       "text_ocr": "Vnder den dat göd aneuanghen wTirt, de sal dat halden in siner were, bet it eme mit rechte afghewunnen werde. Swat ieman vint, besect hes, ofte men dar na uraghet, so is it duuich.",
       "text_original": {
-        "text": "Vnder den dat göd aneuanghen wTirt, de sal dat halden in siner were, bet it eme mit rechte afghewunnen werde. Swat ieman vint, besect hes, ofte men dar na uraghet, so is it duuich.",
-        "provenienz": "quelle"
+        "text": "Vnder den dat göd aneuanghen wirt, de sal dat halden in siner were, bet it eme mit rechte afghewunnen werde. Swat ieman vint, besect hes, ofte men dar na uraghet, so is it düuich.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "wTirt,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "wirt,",
+          "beleg_druck": "Druckbild Lübben S. 52"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "duuich.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "düuich.",
+          "beleg_druck": "Druckbild Lübben S. 52"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Bei wem das Gut angefasst wird, der soll es in seiner Gewere behalten, bis es ihm mit Recht abgewonnen wird. Was jemand findet und leugnet, wenn man danach fragt, das gilt als Diebesgut.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-ii-36-s8-r1",
+          "typ": "Rechtssatz",
+          "satz": "Bei wem das Gut angefasst wird, der soll es in seiner Gewere behalten, bis es ihm mit Recht abgewonnen wird.",
+          "adressat": "rolle:beklagter",
+          "modalitaet": "darf",
+          "handlung": "das angefasste Gut bis zum Urteil in seiner Gewere behalten",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Vnder den dat göd aneuanghen wirt, de sal dat halden in siner were, bet it eme mit rechte afghewunnen werde.",
+          "beleg": "lr-ii-36 § 8",
+          "begriffe": [
+            "begriff:anefang",
+            "begriff:gewere"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lr-ii-36-s8-r2",
+          "typ": "Rechtssatz",
+          "satz": "Was jemand findet und leugnet, wenn man danach fragt, das gilt als Diebesgut.",
+          "adressat": "rolle:person",
+          "modalitaet": "wird",
+          "handlung": "für verleugneten Fund wie für Diebesgut haften",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swat ieman vint, besect hes, ofte men dar na uraghet, so is it düuich.",
+          "beleg": "lr-ii-36 § 8",
+          "begriffe": [
+            "begriff:fund",
+            "begriff:diebstahl"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

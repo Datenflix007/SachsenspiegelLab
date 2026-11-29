@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lr-iii-85",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lr-iii",
   "artikel": 85,
   "zitierform": "Ldr. III 85",
@@ -17,21 +17,47 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:gesamtschuld",
+      "begriff:buergschaft",
+      "begriff:zahlung",
+      "begriff:zeugenbeweis"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:schuldner",
+      "rolle:glaeubiger",
+      "rolle:buerge"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lr-i-7",
+      "art": "inhaltlich",
+      "grund": "Gelöbnis",
+      "provenienz": "ki-entwurf"
+    },
+    {
+      "ziel": "lr-iii-9",
+      "art": "inhaltlich",
+      "grund": "Bürgschaft",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lr-iii-85-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Ldr. III 85 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "92",
         "zeile": 33,
@@ -49,22 +75,96 @@
       },
       "text_ocr": "Swar lüde mer den en to samende louet en wereghelt eder en ander ghelt, alle sin se dat pliehtich to lestene, de wile it unuorgulden is, unde nicht ir iewelich al, mer manlik also uele also eme boret, nnde alse uerre men ene dar to dwingben inach uan ricbtes haluen, de, deme it ghelouet is eder det mit eme louede, ofte het uor ene uorgulden heuet.",
       "text_original": {
-        "text": "Swar lüde mer den en to samende louet en wereghelt eder en ander ghelt, alle sin se dat pliehtich to lestene, de wile it unuorgulden is, unde nicht ir iewelich al, mer manlik also uele also eme boret, nnde alse uerre men ene dar to dwingben inach uan ricbtes haluen, de, deme it ghelouet is eder det mit eme louede, ofte het uor ene uorgulden heuet.",
-        "provenienz": "quelle"
+        "text": "Swar lüde mer den en to samende louet en wereghelt eder en ander ghelt, alle sin se dat plichtich to lestene, de wile it unuorgulden is, unde nicht ir iewelich al, mer manlik also uele also eme boret, unde alse uerre men ene dar to dwinghen mach uan richtes haluen, de, deme it ghelouet is eder det mit eme louede, ofte het uor ene uorgulden heuet.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "pliehtich",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "plichtich",
+          "beleg_druck": "Druckbild Lübben S. 92–93"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "nnde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "unde",
+          "beleg_druck": "Druckbild Lübben S. 92–93"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "dwingben",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dwinghen",
+          "beleg_druck": "Druckbild Lübben S. 92–93"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "inach",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "mach",
+          "beleg_druck": "Druckbild Lübben S. 92–93"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ricbtes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "richtes",
+          "beleg_druck": "Druckbild Lübben S. 92–93"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
-        "text": "Wo mehrere Leute zusammen ein Wergeld oder ein anderes Geld geloben, sind sie alle verpflichtet, es zu leisten, solange es unbezahlt ist, aber nicht jeder das Ganze, sondern jeder so viel, wie auf ihn fällt, und so weit man ihn von Gerichts wegen dazu zwingen kann, es sei denn, der, dem es gelobt ist, oder der, der mit ihm gelobte, hat es für ihn bezahlt.",
+        "text": "Wo mehrere Leute zusammen ein Wergeld oder ein anderes Geld geloben, sind sie alle verpflichtet, es zu leisten, solange es unbezahlt ist, aber nicht jeder das Ganze, sondern jeder so viel, wie auf ihn fällt, und so weit ihn der, dem es gelobt ist, oder der, der mit ihm gelobte und für ihn bezahlt hat, von Gerichts wegen dazu zwingen kann.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-85-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wo mehrere Leute zusammen ein Wergeld oder ein anderes Geld geloben, sind sie alle verpflichtet, es zu leisten, solange es unbezahlt ist, aber nicht jeder das Ganze, sondern jeder so viel, wie auf ihn fällt, und so weit ihn der, dem es gelobt ist, oder der, der mit ihm gelobte und für ihn bezahlt hat, von Gerichts wegen dazu zwingen kann.",
+          "adressat": "rolle:schuldner",
+          "modalitaet": "muss",
+          "handlung": "von gemeinsam gelobter Schuld seinen Teil zahlen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swar lüde mer den en to samende louet en wereghelt eder en ander ghelt, alle sin se dat plichtich to lestene, de wile it unuorgulden is, unde nicht ir iewelich al, mer manlik also uele also eme boret, unde alse uerre men ene dar to dwinghen mach uan richtes haluen, de, deme it ghelouet is eder det mit eme louede, ofte het uor ene uorgulden heuet.",
+          "beleg": "lr-iii-85 § 1",
+          "begriffe": [
+            "begriff:gesamtschuld",
+            "begriff:buergschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-85-s2",
       "typ": "Paragraph",
       "nr": 2,
       "zitierform": "Ldr. III 85 § 2",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "VIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "93",
         "zeile": 4,
@@ -83,21 +183,55 @@
       "text_ocr": "Louet oc uele lüde ene schult to geldene, unde untfat de louede mer lüde, swar men ghenen lestet, den men ghelden sal, eder mit sinen minnen sid, dar heuet men en allen ghelestet, den dat ghelouet was.",
       "text_original": {
         "text": "Louet oc uele lüde ene schult to geldene, unde untfat de louede mer lüde, swar men ghenen lestet, den men ghelden sal, eder mit sinen minnen sid, dar heuet men en allen ghelestet, den dat ghelouet was.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Geloben auch viele Leute eine Schuld zu zahlen und empfangen mehrere das Gelöbnis, so hat man allen geleistet, wenn man dem leistet, dem man zahlen soll, oder sich mit ihm gütlich einigt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-85-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Geloben auch viele Leute eine Schuld zu zahlen und empfangen mehrere das Gelöbnis, so hat man allen geleistet, wenn man dem leistet, dem man zahlen soll, oder sich mit ihm gütlich einigt.",
+          "adressat": "rolle:schuldner",
+          "modalitaet": "wird",
+          "handlung": "allen Gläubigern gegenüber frei, wenn er einem leistet oder sich mit ihm einigt",
+          "objekt": null,
+          "objekt_rolle": "rolle:glaeubiger",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Louet oc uele lüde ene schult to geldene, unde untfat de louede mer lüde, swar men ghenen lestet, den men ghelden sal, eder mit sinen minnen sid, dar heuet men en allen ghelestet, den dat ghelouet was.",
+          "beleg": "lr-iii-85 § 2",
+          "begriffe": [
+            "begriff:gesamtschuld",
+            "begriff:zahlung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-85-s3",
       "typ": "Paragraph",
       "nr": 3,
       "zitierform": "Ldr. III 85 § 3",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "IX",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "93",
         "zeile": 7,
@@ -116,15 +250,54 @@
       },
       "text_ocr": "Swe borghen sat also, dat he suluen ghelde eder sin borghe uor ene, mach het vul bringhen, dat het uorgulden hebbe, he heuet sine borghen ghelost.",
       "text_original": {
-        "text": "Swe borghen sat also, dat he suluen ghelde eder sin borghe uor ene, mach het vul bringhen, dat het uorgulden hebbe, he heuet sine borghen ghelost.",
-        "provenienz": "quelle"
+        "text": "Swe borghen sat also, dat he suluen ghelde eder sin borghe uor ene, mach het vulbringhen, dat het uorgulden hebbe, he heuet sine borghen ghelost.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "vul bringhen,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "vulbringhen,",
+          "beleg_druck": "Druckbild Lübben S. 93"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "mach het vul",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 93",
+          "hinweis": "Fn. 1: Hs. wol"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer Bürgen so stellt, dass er selbst zahlt oder sein Bürge für ihn, der hat, wenn er beweisen kann, dass er bezahlt hat, seine Bürgen gelöst.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-85-s3-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer Bürgen so stellt, dass er selbst zahlt oder sein Bürge für ihn, der hat, wenn er beweisen kann, dass er bezahlt hat, seine Bürgen gelöst.",
+          "adressat": "rolle:schuldner",
+          "modalitaet": "wird",
+          "handlung": "seine Bürgen durch bewiesene Zahlung lösen",
+          "objekt": null,
+          "objekt_rolle": "rolle:buerge",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe borghen sat also, dat he suluen ghelde eder sin borghe uor ene, mach het vulbringhen, dat het uorgulden hebbe, he heuet sine borghen ghelost.",
+          "beleg": "lr-iii-85 § 3",
+          "begriffe": [
+            "begriff:buergschaft",
+            "begriff:zahlung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lr-iii-85-s4",
@@ -149,15 +322,46 @@
       },
       "text_ocr": "8we auer borghe wirt uor den andren unde louet en besceden gelt to geldene, dat mot he suluen vulbringhen mit ghetughe, dat het ghegulden hebbe, eder ieman uan siner weghene.",
       "text_original": {
-        "text": "8we auer borghe wirt uor den andren unde louet en besceden gelt to geldene, dat mot he suluen vulbringhen mit ghetughe, dat het ghegulden hebbe, eder ieman uan siner weghene.",
-        "provenienz": "quelle"
+        "text": "Swe auer borghe wirt uor den andren unde louet en besceden gelt to geldene, dat mot he suluen vulbringhen mit ghetughe, dat het ghegulden hebbe, eder ieman uan siner weghene.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "8we",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "Swe",
+          "beleg_druck": "Druckbild Lübben S. 93"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Wer aber Bürge für einen anderen wird und gelobt, ein bestimmtes Geld zu zahlen, der muss selbst mit Zeugen beweisen, dass er bezahlt hat oder jemand in seinem Auftrag.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lr-iii-85-s4-r1",
+          "typ": "Rechtssatz",
+          "satz": "Wer aber Bürge für einen anderen wird und gelobt, ein bestimmtes Geld zu zahlen, der muss selbst mit Zeugen beweisen, dass er bezahlt hat oder jemand in seinem Auftrag.",
+          "adressat": "rolle:buerge",
+          "modalitaet": "muss",
+          "handlung": "die Zahlung der gelobten Summe mit Zeugen beweisen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Swe auer borghe wirt uor den andren unde louet en besceden gelt to geldene, dat mot he suluen vulbringhen mit ghetughe, dat het ghegulden hebbe, eder ieman uan siner weghene.",
+          "beleg": "lr-iii-85 § 4",
+          "begriffe": [
+            "begriff:buergschaft",
+            "begriff:zahlung",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

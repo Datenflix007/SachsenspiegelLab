@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-49",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 49,
   "zitierform": "Lnr. 49",
@@ -17,21 +17,41 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:rechtsverweigerung",
+      "begriff:belehnung",
+      "begriff:gewaehrschaft",
+      "begriff:gedinge"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsmann",
+      "rolle:lehnsherr",
+      "rolle:oberherr"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-65",
+      "art": "inhaltlich",
+      "grund": "Lehnsverfahren",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-49-s1",
       "typ": "Paragraph",
       "nr": 1,
       "zitierform": "Lnr. 49 § 1",
-      "kapitel_oldenburg": null,
+      "kapitel_oldenburg": {
+        "text": "XIII",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Kapitelzahl der Oldenburger Hs. vor dem Abschnitt, am Druckbild gelesen"
+      },
       "luebben": {
         "seite": "122",
         "zeile": 13,
@@ -49,15 +69,201 @@
       },
       "text_ocr": "Nimpt en berre sime manne god eder weygberet be eme lenrechtes eder untfalt be eme der werescap, alse be ene gbeweren sal, dat clagbe de man sime oueren berren uor sinen mannen, de sal eme mit ordelen beden, suluen eder sin bode, dar dat twe sine man boren, dat be rcebt do unde des godes reebte gbewere si. Ne dot lies niebt, so lent eme de ouere berre unde si es sin gbewere, of it de man tugbet na lenreebte.",
       "text_original": {
-        "text": "Nimpt en berre sime manne god eder weygberet be eme lenrechtes eder untfalt be eme der werescap, alse be ene gbeweren sal, dat clagbe de man sime oueren berren uor sinen mannen, de sal eme mit ordelen beden, suluen eder sin bode, dar dat twe sine man boren, dat be rcebt do unde des godes reebte gbewere si. Ne dot lies niebt, so lent eme de ouere berre unde si es sin gbewere, of it de man tugbet na lenreebte.",
-        "provenienz": "quelle"
+        "text": "Nimpt en herre sime manne göd eder weygheret he eme lenrechtes eder untfalt he eme der werescap, alse he ene gheweren sal, dat claghe de man sime oueren herren uor sinen mannen, de sal eme mit ordelen beden, suluen eder sin bode, dar dat twe sine man horen, dat he recht do unde des godes rechte ghewere si. Ne dot hes nicht, so lent eme de ouere herre unde si es sin ghewere, of it de man tughet na lenrechte.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre sime",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre sime",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "god eder",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "göd eder",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "weygberet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "weygheret",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be eme lenrechtes",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he eme lenrechtes",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be eme der",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he eme der",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be ene",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he ene",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbeweren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "gheweren",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "clagbe",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "claghe",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herren",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "boren,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "horen,",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "be rcebt",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "he recht",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "reebte gbewere si.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "rechte ghewere si.",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lies",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "hes",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "niebt,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "nicht,",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "berre unde",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "herre unde",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "gbewere,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ghewere,",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tugbet",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tughet",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "lenreebte.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "lenrechte.",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Nimmt ein Herr seinem Mann Gut oder verweigert er ihm das Lehnrecht oder entzieht er ihm die Gewährschaft, die er ihm leisten soll, so klage das der Mann seinem oberen Herrn vor dessen Mannen. Dieser soll ihm mit Urteilen gebieten, selbst oder durch seinen Boten, so dass es zwei seiner Mannen hören, dass er Recht tue und für das Gut rechte Gewähr leiste. Tut er das nicht, so belehnt ihn der obere Herr und leistet ihm Gewähr, wenn der Mann es nach Lehnrecht bezeugt.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-49-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Nimmt ein Herr seinem Mann Gut oder verweigert er ihm das Lehnrecht oder entzieht er ihm die Gewährschaft, die er ihm leisten soll, so klage das der Mann seinem oberen Herrn vor dessen Mannen.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "bei Entzug oder Rechtsverweigerung beim oberen Herrn klagen",
+          "objekt": null,
+          "objekt_rolle": "rolle:oberherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Nimpt en herre sime manne göd eder weygheret he eme lenrechtes eder untfalt he eme der werescap, alse he ene gheweren sal, dat claghe de man sime oueren herren uor sinen mannen",
+          "beleg": "lehnrecht-49 § 1",
+          "begriffe": [
+            "begriff:rechtsverweigerung",
+            "begriff:klage"
+          ],
+          "provenienz": "ki-entwurf"
+        },
+        {
+          "id": "lehnrecht-49-s1-r2",
+          "typ": "Rechtssatz",
+          "satz": "Dieser soll ihm mit Urteilen gebieten, selbst oder durch seinen Boten, so dass es zwei seiner Mannen hören, dass er Recht tue und für das Gut rechte Gewähr leiste. Tut er das nicht, so belehnt ihn der obere Herr und leistet ihm Gewähr, wenn der Mann es nach Lehnrecht bezeugt.",
+          "adressat": "rolle:oberherr",
+          "modalitaet": "muss",
+          "handlung": "dem Herrn Recht gebieten und bei Weigerung selbst belehnen",
+          "objekt": null,
+          "objekt_rolle": "rolle:lehnsherr",
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "de sal eme mit ordelen beden, suluen eder sin bode, dar dat twe sine man horen, dat he recht do unde des godes rechte ghewere si. Ne dot hes nicht, so lent eme de ouere herre unde si es sin ghewere, of it de man tughet na lenrechte.",
+          "beleg": "lehnrecht-49 § 1",
+          "begriffe": [
+            "begriff:rechtsverweigerung",
+            "begriff:belehnung",
+            "begriff:gewaehrschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-49-s2",
@@ -82,15 +288,78 @@
       },
       "text_ocr": "Lent en herre twen mannen eder (Iren god, swar dat eme erst ledieh wirt, de dar erst belent wirt, de sal des ersten godes worden, dat eme ledieh wirt.",
       "text_original": {
-        "text": "Lent en herre twen mannen eder (Iren god, swar dat eme erst ledieh wirt, de dar erst belent wirt, de sal des ersten godes worden, dat eme ledieh wirt.",
-        "provenienz": "quelle"
+        "text": "Lent en herre twen mannen eder dren god, swar dat eme erst ledich wirt, de dar erst belent wirt, de sal des ersten godes warden, dat eme ledich wirt.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "(Iren",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "dren",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ledieh wirt,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ledich wirt,",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "worden,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "warden,",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "ledieh wirt.",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "ledich wirt.",
+          "beleg_druck": "Druckbild Lübben S. 122"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Lent en herre",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 122",
+          "hinweis": "§ 2 kursiv: fehlt im Text; auch in der Tafel (Fn. 2)"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Verleiht ein Herr zwei oder drei Mannen Gut, wo es ihm zuerst frei wird, so soll der, der zuerst belehnt wurde, das erste Gut bekommen, das ihm frei wird.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-49-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Verleiht ein Herr zwei oder drei Mannen Gut, wo es ihm zuerst frei wird, so soll der, der zuerst belehnt wurde, das erste Gut bekommen, das ihm frei wird.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "darf",
+          "handlung": "als zuerst Belehnter das erste ledig werdende Gut nehmen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Lent en herre twen mannen eder dren god, swar dat eme erst ledich wirt, de dar erst belent wirt, de sal des ersten godes warden, dat eme ledich wirt.",
+          "beleg": "lehnrecht-49 § 2",
+          "begriffe": [
+            "begriff:gedinge",
+            "begriff:belehnung"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }

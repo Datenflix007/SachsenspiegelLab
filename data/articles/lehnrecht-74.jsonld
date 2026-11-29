@@ -2,7 +2,7 @@
   "@context": "../context.jsonld",
   "id": "lehnrecht-74",
   "typ": "Artikel",
-  "stufe": "basis",
+  "stufe": "vertieft",
   "buch": "lehnrecht",
   "artikel": 74,
   "zitierform": "Lnr. 74",
@@ -17,14 +17,30 @@
     "provenienz": "ki-entwurf"
   },
   "begriffe": {
-    "ids": [],
+    "ids": [
+      "begriff:lehnsgewere",
+      "begriff:zeugenbeweis",
+      "begriff:vormundschaft",
+      "begriff:gedinge"
+    ],
     "provenienz": "ki-entwurf"
   },
   "rollen": {
-    "ids": [],
+    "ids": [
+      "rolle:lehnsmann",
+      "rolle:lehnsherr",
+      "rolle:bruder"
+    ],
     "provenienz": "ki-entwurf"
   },
-  "querverweise": [],
+  "querverweise": [
+    {
+      "ziel": "lehnrecht-13",
+      "art": "inhaltlich",
+      "grund": "Beweis der Lehnsgewere",
+      "provenienz": "ki-entwurf"
+    }
+  ],
   "paragraphen": [
     {
       "id": "lehnrecht-74-s1",
@@ -49,15 +65,71 @@
       },
       "text_ocr": "Heuet en man göd in gheweren ane leninghe uan uoremuntschap sines wiues oder kindes oder let en man sime brodere göd in gheweren ane des herren willen unde witschap, sterft de beiende man de wile, ghene, de de were dar an heuet, sprict he dar len an, dat ne mach he al ene uppen hilghen nicht behalden, he mot it tughen, of ghene, det ghedinghe dar an hadde, oder de herre, den it ledich wird, but to tilgende, dat sin man dat göd in sinen leneschen weren hadde bet an sinen dot.",
       "text_original": {
-        "text": "Heuet en man göd in gheweren ane leninghe uan uoremuntschap sines wiues oder kindes oder let en man sime brodere göd in gheweren ane des herren willen unde witschap, sterft de beiende man de wile, ghene, de de were dar an heuet, sprict he dar len an, dat ne mach he al ene uppen hilghen nicht behalden, he mot it tughen, of ghene, det ghedinghe dar an hadde, oder de herre, den it ledich wird, but to tilgende, dat sin man dat göd in sinen leneschen weren hadde bet an sinen dot.",
-        "provenienz": "quelle"
+        "text": "Heuet en man göd in gheweren ane leninghe uan uoremuntschap sines wiues oder kindes oder let en man sime brodere göd in gheweren ane des herren willen unde witschap, sterft de belende man de wile, ghene, de de were dar an heuet, sprict he dar len an, dat ne mach he al ene uppen hilghen nicht behalden, he mot it tughen, of ghene, det ghedinghe dar an hadde, oder de herre, den it ledich wird, but to tugende, dat sin man dat göd in sinen leneschen weren hadde bet an sinen dot.",
+        "provenienz": "ki-entwurf",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "ocr": "beiende",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "belende",
+          "beleg_druck": "Druckbild Lübben S. 143"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "tilgende,",
+          "provenienz": "ki-entwurf",
+          "art": "korrigiert",
+          "lesung": "tugende,",
+          "beleg_druck": "Druckbild Lübben S. 143"
+        },
+        {
+          "typ": "OcrHinweis",
+          "ocr": "Heuet en",
+          "provenienz": "ki-entwurf",
+          "art": "fussnote",
+          "lesung": null,
+          "beleg_druck": "Druckbild Lübben S. 143",
+          "hinweis": "Fn. 7: Hs. Leuet; „sines“ fehlt Hs. (Fn. 2)"
+        },
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ö",
+          "lesung": null,
+          "hinweis": "Im Druck steht o mit übergesetztem Zeichen (ő); das OCR gibt es als ö wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Hat ein Mann Gut in Gewere ohne Belehnung aus der Vormundschaft für seine Frau oder sein Kind, oder lässt ein Mann seinem Bruder Gut in Gewere ohne Willen und Wissen des Herrn, und stirbt der Belehnte inzwischen, und spricht der, der die Gewere daran hat, Lehen daran an, so kann er das nicht allein auf die Heiligen behaupten; er muss es bezeugen, wenn der, der das Gedinge daran hatte, oder der Herr, dem es frei wird, anbietet zu beweisen, dass sein Mann das Gut bis zu seinem Tod in seiner Lehnsgewere hatte.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-74-s1-r1",
+          "typ": "Rechtssatz",
+          "satz": "Hat ein Mann Gut in Gewere ohne Belehnung aus der Vormundschaft für seine Frau oder sein Kind, oder lässt ein Mann seinem Bruder Gut in Gewere ohne Willen und Wissen des Herrn, und stirbt der Belehnte inzwischen, und spricht der, der die Gewere daran hat, Lehen daran an, so kann er das nicht allein auf die Heiligen behaupten; er muss es bezeugen, wenn der, der das Gedinge daran hatte, oder der Herr, dem es frei wird, anbietet zu beweisen, dass sein Mann das Gut bis zu seinem Tod in seiner Lehnsgewere hatte.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "angesprochenes Lehen bezeugen, wenn er die Gewere nur aus Vormundschaft oder vom Bruder hat",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": "wenn der Inhaber des Gedinges oder der Herr die Gewere des Verstorbenen bezeugen will",
+          "ausnahme": null,
+          "wortlaut": "Heuet en man göd in gheweren ane leninghe uan uoremuntschap sines wiues oder kindes oder let en man sime brodere göd in gheweren ane des herren willen unde witschap, sterft de belende man de wile, ghene, de de were dar an heuet, sprict he dar len an, dat ne mach he al ene uppen hilghen nicht behalden, he mot it tughen, of ghene, det ghedinghe dar an hadde, oder de herre, den it ledich wird, but to tugende, dat sin man dat göd in sinen leneschen weren hadde bet an sinen dot.",
+          "beleg": "lehnrecht-74 § 1",
+          "begriffe": [
+            "begriff:lehnsgewere",
+            "begriff:zeugenbeweis",
+            "begriff:vormundschaft"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     },
     {
       "id": "lehnrecht-74-s2",
@@ -83,14 +155,44 @@
       "text_ocr": "Lenesche were mot men tughen mit ses mannen des herren. Ene blote were tughet en man sulf seuede unbeschuldener lüde an eren rechte, swe se sin.",
       "text_original": {
         "text": "Lenesche were mot men tughen mit ses mannen des herren. Ene blote were tughet en man sulf seuede unbeschuldener lüde an eren rechte, swe se sin.",
-        "provenienz": "quelle"
+        "provenienz": "quelle",
+        "hinweis": "Am Druckbild Lübben 1879 gegengelesen (KI); korrigiert nur, wo der Druck eindeutig ist"
       },
-      "ocr_hinweise": [],
+      "ocr_hinweise": [
+        {
+          "typ": "OcrHinweis",
+          "art": "zeichen",
+          "ocr": "ü",
+          "lesung": null,
+          "hinweis": "Im Druck steht u mit übergesetztem o (ů); das OCR gibt es als ü wieder.",
+          "provenienz": "ki-entwurf"
+        }
+      ],
       "uebersetzung_frei": {
         "text": "Lehnsgewere muss man mit sechs Mannen des Herrn bezeugen. Eine bloße Gewere bezeugt ein Mann selbsiebent mit unbescholtenen Leuten in ihrem Recht, wer sie auch seien.",
         "provenienz": "ki-entwurf"
       },
-      "rechtssaetze": []
+      "rechtssaetze": [
+        {
+          "id": "lehnrecht-74-s2-r1",
+          "typ": "Rechtssatz",
+          "satz": "Lehnsgewere muss man mit sechs Mannen des Herrn bezeugen. Eine bloße Gewere bezeugt ein Mann selbsiebent mit unbescholtenen Leuten in ihrem Recht, wer sie auch seien.",
+          "adressat": "rolle:lehnsmann",
+          "modalitaet": "muss",
+          "handlung": "Lehnsgewere mit sechs Mannen, bloße Gewere selbsiebt bezeugen",
+          "objekt": null,
+          "objekt_rolle": null,
+          "bedingung": null,
+          "ausnahme": null,
+          "wortlaut": "Lenesche were mot men tughen mit ses mannen des herren. Ene blote were tughet en man sulf seuede unbeschuldener lüde an eren rechte, swe se sin.",
+          "beleg": "lehnrecht-74 § 2",
+          "begriffe": [
+            "begriff:lehnsgewere",
+            "begriff:zeugenbeweis"
+          ],
+          "provenienz": "ki-entwurf"
+        }
+      ]
     }
   ]
 }
