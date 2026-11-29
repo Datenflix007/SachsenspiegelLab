@@ -310,19 +310,18 @@ mark, .hit { background: var(--mark); color: inherit; border-radius: 3px; paddin
 .flag--heuristic { color: var(--accent-2); border-color: currentColor; }
 .flag--recon { color: var(--warn); border-color: currentColor; }
 
-.ladder-table-wrap { margin-top: 16px; border: 1px solid var(--line-strong); border-radius: 12px; }
+.ladder-table-wrap { margin-top: 16px; border: 0; }
 .ladder-table { width: 100%; min-width: 900px; table-layout: fixed; border-collapse: collapse; font-size: .82rem; }
-.ladder-table__rank-col { width: 26%; }
-.ladder-table__icon-col { width: 5%; }
+.ladder-table__rank-col { width: 22%; }
 .ladder-table th, .ladder-table td { padding: 10px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
 .ladder-table thead th { position: sticky; top: 0; z-index: 2; background: var(--bar); color: var(--bar-text); font-weight: 700; }
-.ladder-table thead th:first-child { left: 0; z-index: 4; border-top-left-radius: 10px; }
-.ladder-table thead th:last-child { border-top-right-radius: 10px; }
-.ladder-table tbody th[scope="row"] { position: sticky; left: 0; z-index: 1; background: var(--surface); font-weight: 400; }
+.ladder-table thead th:first-child { left: 0; z-index: 4; padding-left: 0; border-bottom: 0; background: transparent; color: var(--muted); font-size: .74rem; text-transform: uppercase; letter-spacing: .06em; }
+.ladder-table thead th:nth-child(2) { border-top: 1px solid var(--line-strong); border-left: 1px solid var(--line); }
+.ladder-table thead th:last-child { border-top: 1px solid var(--line-strong); border-right: 1px solid var(--line-strong); }
+.ladder-table tbody th[scope="row"] { position: sticky; left: 0; z-index: 1; padding-left: 0; border-bottom: 0; background: var(--surface); font-weight: 400; }
 .ladder-table tbody tr:last-child > * { border-bottom: 0; }
 .ladder-table tbody td[data-ladder-field] { border-left: 1px solid var(--line); color: var(--text-2); line-height: 1.48; }
-.ladder-table__icon { padding: 12px 4px !important; text-align: center !important; }
-.ladder-table__icon span { display: inline-grid; place-items: center; width: 30px; height: 30px; border: 1px solid color-mix(in srgb, var(--c-lehn) 55%, var(--line)); border-radius: 50%; background: color-mix(in srgb, var(--c-lehn) 12%, var(--surface)); color: var(--c-lehn); font-size: 1.12rem; line-height: 1; }
+.ladder-table tbody td[data-ladder-field]:last-child { border-right: 1px solid var(--line-strong); }
 .ladder__row:hover td[data-ladder-field] { background: color-mix(in srgb, var(--surface-2) 65%, transparent); }
 .ladder__rank { display: grid; gap: 6px; margin-left: calc(var(--level, 0) * clamp(8px, 2vw, 24px)); min-width: 0; }
 .ladder__step {
@@ -332,7 +331,6 @@ mark, .hit { background: var(--mark); color: inherit; border-radius: 3px; paddin
 }
 .ladder__number { display: grid; place-items: center; width: 26px; height: 26px; flex: 0 0 26px; border-radius: 50%; background: var(--c-lehn); color: var(--heading); font-size: .82rem; }
 .ladder__step.is-open { border-style: dashed; }
-.ladder__note { margin: 0; color: var(--text-2); font-size: .9rem; }
 .ladder__foot { margin-top: 10px; padding: 12px; text-align: left; border-radius: 10px; border: 1px solid var(--c-lehn); background: color-mix(in srgb, var(--c-lehn) 9%, var(--surface)); color: var(--text-2); font-size: .88rem; }
 .diagram__prose { max-width: 92ch; margin: 0 0 14px; color: var(--text-2); }
 .shield-explorer h3 { margin: 0 0 8px; color: var(--heading); font-family: var(--font-display); font-size: 1.15rem; }
@@ -456,6 +454,8 @@ dialog.modal .row { display: flex; gap: 8px; justify-content: flex-end; flex-wra
   .ladder__rank { margin-left: calc(var(--level, 0) * clamp(4px, 1vw, 8px)); }
   .society-comparison { grid-template-columns: 1fr; gap: 8px; }
   .society-comparison__divider { min-height: 18px; }
+  .ladder-table { min-width: 760px; }
+  .ladder-table__rank-col { width: 20%; }
   .model-flow { display: flex; flex-direction: column; }
   .model-flow__node, .model-flow__result { min-height: 92px; }
   .model-flow__node, .model-flow__result, .model-flow__join, .model-flow__arrow { flex: 1 1 auto; width: 100%; }
