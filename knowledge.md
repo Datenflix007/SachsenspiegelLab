@@ -233,6 +233,34 @@ ergab sich aus mehreren Merkmalen zugleich: Freiheit oder Unfreiheit, Geburt, Ge
 Gericht, Ehrbarkeit, Religion und Volkszugehörigkeit. Ein Dienstmann konnte unfrei und zugleich mächtig sein, ein Freier arm. Wer
 oben oder unten steht, hängt deshalb davon ab, nach welchem Merkmal gefragt wird.
 
+## Soziale Stellung nach dem Sachsenspiegel
+
+Status: KI-Entwurf · Quellen: Referat Staacke 10.11.2026 (Handout); Ssp. Ldr. I 2–3, III 45, Lnr. 1–2; Lück, Heerschild, in: HRG² 2 (2012), Sp. 859–861 (nach Handout)
+
+Die soziale Stellung eines Menschen ergibt sich aus dem Zusammenspiel von fünf Dimensionen: Lehnsrang (Heerschild), Freiheit oder
+Unfreiheit, Rechtsstatus im Landrecht, Besitz mit Herkunft und Gerichtsstand sowie Bindung und Dienst gegenüber einem Herrn. Eine
+Person gehört mehreren Ordnungen zugleich an. Rechtsstatus und Ansehen können auseinanderfallen: Ein unfreier Ministerialer konnte
+mächtiger sein als ein freier Landsasse. Eine geschlossene Rangordnung aller Menschen bietet der Sachsenspiegel nicht.
+
+## Soziale Gruppen im Vergleich
+
+Status: KI-Entwurf · Quellen: Referat Staacke 10.11.2026 (Handout); Ssp. Ldr. I 2–3, III 42–45, Lnr. 1–2, Lnr. 63
+
+**König:** Spitze der Lehnsordnung, oberster Richter. **Geistliche und weltliche Fürsten:** zweiter und dritter Heerschild, eigene
+Herrschaft. **Freie Herren:** vierter Schild. **Schöffenbarfreie:** fünfter Schild, frei, mit Eigen, Grafengericht. **Pfleghafte:** frei,
+Eigen mit Abgabe, Schultheißengericht. **Landsassen:** frei, ohne Eigen im Land, Gogericht. **Ministeriale:** unfrei und an einen Herrn
+gebunden, aber oft ritterlich und aufstiegsfähig. **Laten und Eigenleute:** an Herrn und oft an Land gebunden. Die letzten Gruppen ab
+den Pfleghaften haben als solche keinen eigenen Heerschild.
+
+## Wen die Heerschildordnung nicht erfasst
+
+Status: KI-Entwurf · Quellen: Referat Staacke 10.11.2026 (Handout); Ssp. Ldr. I 2–3, III 2, III 7, Lnr. 1–2
+
+Die Heerschilde ordnen den Lehnsverband und nicht die Gesellschaft. Frauen bilden keine eigene Stufe; ihre Stellung folgt aus Geburt,
+Ehe und Vormundschaft, Ausnahmen sind die Äbtissinnen. Juden sind über Königsschutz und Sonderregeln eingeordnet. Bauern werden über
+Freiheit und Grundherrschaft erfasst, Handwerker und Patrizier über das Stadtrecht. Für die soziale Schichtung müssen deshalb
+Landrecht, Freiheit, Grundherrschaft, Geschlecht, Religion und Stadt mitgelesen werden.
+
 ## Drei Gruppen von Freien
 
 Status: KI-Entwurf · Quellen: Ssp. Ldr. I 2, III 45

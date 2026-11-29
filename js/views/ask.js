@@ -331,7 +331,7 @@ export function renderAsk(ctx) {
         <div class="chat-a">
           ${r.pending ? `<div class="ask-answer__text is-streaming" data-stream>${r.streamText ? formatAnswer(r.streamText, null) : `<p class="meta-source">${esc(r.pending)}</p>`}</div>` : answer}
           ${conceptLine(r)}
-          ${r.belege?.length ? `<details class="chat-ev" ${latest ? "open" : ""}><summary>Belege (${r.belege.filter((b) => !b.begriff).length}${r.belege.some((b) => b.begriff) ? ` + ${r.belege.filter((b) => b.begriff).length} Begriffe` : ""})</summary>${evidenceHtml(r)}</details>` : ""}
+          ${r.belege?.length ? `<details class="chat-ev"><summary>Belege (${r.belege.filter((b) => !b.begriff).length}${r.belege.some((b) => b.begriff) ? ` + ${r.belege.filter((b) => b.begriff).length} Begriffe` : ""})</summary>${evidenceHtml(r)}</details>` : ""}
           ${r.pending ? "" : feedbackHtml(r)}
         </div>
       </article>`;
@@ -370,7 +370,7 @@ export function renderAsk(ctx) {
       current.geaendert = new Date().toISOString();
       renderSide();
       renderThread();
-      scrollToEnd();
+      scrollToRound();
       try {
         const res = await engine.retrieve(q, { verlauf });
         Object.assign(r, {
@@ -397,11 +397,11 @@ export function renderAsk(ctx) {
       saveChats(chats);
       busy = false;
       $("[data-send]", root).disabled = false;
-      renderThread();
-      scrollToEnd();
+      renderThread(); // nicht scrollen: die Antwort soll von oben lesbar sein
       return r;
     }
-    const scrollToEnd = () => thread.lastElementChild?.scrollIntoView({ block: "end", behavior: "smooth" });
+    /** Neue Frage an den oberen Rand holen (nur beim Absenden, nie nach der Antwort). */
+    const scrollToRound = () => thread.lastElementChild?.scrollIntoView({ block: "start", behavior: "smooth" });
 
     // ---------- Rückmeldung / Wissensbeiträge ----------
     root.addEventListener("click", (e) => {
