@@ -36,12 +36,15 @@ export function withLineRegionOverrides(base, overrides) {
 export async function loadData() {
   const entries = await Promise.all(Object.entries(FILES).map(async ([k, url]) => [k, await getJson(url)]));
   // Wissensgraph (optional): neue Felder für die Artikelansicht; fehlt er, bleibt alles wie bisher
-  const kg = await getJson("build/kg.json").catch(() => null);
-  return buildData(Object.fromEntries(entries), kg);
+  const [kg, kgManifest] = await Promise.all([
+    getJson("build/kg.json").catch(() => null),
+    getJson("build/manifest.json").catch(() => null),
+  ]);
+  return buildData(Object.fromEntries(entries), kg, kgManifest);
 }
 
 /** Indizes aus den Rohdaten (ohne fetch/DOM – auch im Build nutzbar). raw: Inhalt der FILES. */
-export function buildData(raw, kg = null) {
+export function buildData(raw, kg = null, kgManifest = null) {
   const articles = raw.articles.articles;
   const books = raw.articles.books;
   const articleById = new Map(articles.map((a) => [a.id, a]));
@@ -97,6 +100,7 @@ export function buildData(raw, kg = null) {
     synonymGroups,
     projectAnnotations: raw.projectAnnotations.annotations || [],
     kg: kg ? { articles: kg.articles, conceptById: new Map(kg.concepts.map((c) => [c.id, c])) } : null,
+    graphDataPoints: Number.isFinite(kgManifest?.counts?.triples) ? kgManifest.counts.triples : null,
   };
 }
 

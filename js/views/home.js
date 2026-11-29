@@ -13,8 +13,8 @@ function themeCard(t) {
 
 export function renderHome(ctx) {
   const { data } = ctx;
-  const c = data.meta.counts;
   const total = data.articles.length;
+  const leaves = Math.ceil(data.pages.length / 2);
   const heroPage = data.pageByNumber.get(15);
   const heroImg = `${heroPage.imageServiceUrl}/pct:3,1,48,30/900,/0/default.jpg`;
   const groups = [
@@ -35,11 +35,10 @@ export function renderHome(ctx) {
           <a class="btn" href="#manuscript">Handschrift durchblättern</a>
           <a class="btn btn--ghost" href="#search">Volltextsuche</a>
         </div>
-        <div class="stat-row" aria-label="Bearbeitungsstand">
-          <div class="stat"><b>${total}</b><span>Artikel im Verzeichnis</span></div>
-          <div class="stat"><b>${c.draft + c.verified}</b><span>mit Text (${c.verified} geprüft · ${c.draft} Entwurf)</span></div>
-          <div class="stat"><b>${c.missing}</b><span>noch ohne Transkription</span></div>
-          <div class="stat"><b>${data.pages.length}</b><span>Seiten der Handschrift</span></div>
+        <div class="stat-row" aria-label="Umfang des Sachsenspiegels und seiner digitalen Erschließung">
+          <div class="stat"><b>${total.toLocaleString("de-DE")}</b><span>Artikel im Sachsenspiegel</span></div>
+          <div class="stat"><b>${leaves.toLocaleString("de-DE")}</b><span>Blätter der Handschrift</span></div>
+          ${data.graphDataPoints !== null ? html`<div class="stat"><b>${data.graphDataPoints.toLocaleString("de-DE")}</b><span>Datenpunkte im Wissensgraphen</span></div>` : ""}
         </div>
       </div>
       <figure class="hero__visual" style="margin:0">
@@ -52,7 +51,6 @@ export function renderHome(ctx) {
 
     <div class="section-head">
       <h2>Themenfelder</h2>
-      <p>Ein Klick zeigt die zugehörigen Artikel. „v. a.“ = Schwerpunkte, keine vollständige Liste.</p>
     </div>
     <div class="theme-groups">
       ${groups.map(
