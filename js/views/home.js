@@ -1,6 +1,7 @@
 // Startseite: Einstieg, Kennzahlen, Themenkarten, vollständiges Verzeichnis.
 
-import { html, statusBadge } from "../util.js";
+import { html, raw, statusBadge, storage } from "../util.js";
+import { exportModeOptions } from "../export.js";
 import { articlesForTheme } from "../data.js";
 
 function themeCard(t) {
@@ -68,6 +69,11 @@ export function renderHome(ctx) {
         <span class="toc-dot toc-dot--draft" style="display:inline-block"></span> Entwurf ·
         <span class="toc-dot toc-dot--missing" style="display:inline-block"></span> noch ohne Transkription
       </p>
+    </div>
+    <div class="export-bar" role="group" aria-label="Gesamttext herunterladen">
+      <span class="export-bar__label">Gesamttext als .txt:</span>
+      ${raw(exportModeOptions(storage.get("ssl.exportMode"), "exportMode-home"))}
+      <button type="button" class="btn btn--small btn--primary" data-export="all">⤓ Herunterladen</button>
     </div>
     ${lawIndex(data)}
   </div>`;

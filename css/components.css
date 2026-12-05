@@ -801,3 +801,23 @@ dialog.modal .row { display: flex; gap: 8px; justify-content: flex-end; flex-wra
 .cite--begriff { color: var(--ok); }
 .ask-ev--begriffe dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 12px; margin: 6px 0; font-size: .9rem; }
 .ask-ev--begriffe dd { margin: 0; color: var(--text-2); }
+
+/* ---------- Textexport (.txt) ---------- */
+.icon-btn--tiny { width: 26px; height: 26px; font-size: .82rem; margin-left: auto; color: var(--muted); }
+.icon-btn--tiny:hover { color: var(--accent); }
+.export-menu { position: relative; }
+.export-menu > summary { list-style: none; cursor: pointer; }
+.export-menu > summary::-webkit-details-marker { display: none; }
+.export-menu__panel {
+  position: absolute; right: 0; top: calc(100% + 6px); z-index: 20; width: min(300px, 86vw);
+  display: grid; gap: 12px; padding: 14px; border-radius: var(--radius);
+  background: var(--surface-2); border: 1px solid var(--line-strong); box-shadow: 0 12px 32px rgba(0, 0, 0, .28);
+}
+.export-menu__modes { border: 0; margin: 0; padding: 0; display: grid; gap: 6px; }
+.export-menu__modes legend { font-size: .74rem; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin-bottom: 4px; }
+.export-menu__opt { display: flex; gap: 8px; align-items: center; font-size: .88rem; cursor: pointer; }
+.export-menu__actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.export-menu__hint { margin: 0; font-size: .76rem; color: var(--muted); }
+.export-bar { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin: 0 0 14px; font-size: .88rem; }
+.export-bar__label { color: var(--muted); font-weight: 600; }
+.export-bar .export-menu__opt { font-size: .86rem; }

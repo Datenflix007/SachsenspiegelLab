@@ -109,6 +109,10 @@ Annotationskoordinaten bleiben dabei normiert und damit lagegleich.
 - **Wissensgraph in der Artikelansicht** – für ausgewertete Artikel: moderner Titel und Beschreibung, Rollen, Begriffe,
   Querverweise, je § die atomaren Rechtssätze mit Wortlaut-Anker, die am Druckbild geprüften OCR-Korrekturen und die
   Fundstelle bei Lübben (Seite/Zeile, Link ins Digitalisat). Jedes Feld zeigt seine Provenienz (Quelle, KI-Entwurf, geprüft).
+- **Textexport (.txt)** – einzelne Paragraphen (⤓ neben der §-Nummer), ganze Artikel oder der gesamte Text
+  („⤓ Als .txt herunterladen“ in der Artikelansicht, Leiste über dem Gesamtverzeichnis der Startseite).
+  Wahlweise Originaltext (Edition Lübben), Übertragung oder beides; der Text wird unverändert übernommen,
+  ergänzt nur um Überschriften, Seitenangabe der Dresdner Hs. und Quellenhinweis (`js/export.js`).
 - **Notizen** – Annotationen je §, Artikel oder Seite mit Tags, automatisch im `localStorage`;
   Export/Import als JSON (Zusammenführen oder Ersetzen).
 - Dunkles Design passend zur Hauptseite, umschaltbar auf ein helles „Pergament“-Theme; mobil mit Tabs
