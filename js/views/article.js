@@ -1,6 +1,6 @@
 // Lese-Ansicht „Artikel“: Inhaltsverzeichnis | Original · Übertragung · Annotationen | Handschrift.
 
-import { html, raw, esc, toHtml, statusBadge, MISSING_TEXT, $, $$ } from "../util.js";
+import { html, raw, esc, toHtml, statusBadge, MISSING_TEXT, $, $$, storage } from "../util.js";
 import { tocHtml } from "../components/toc.js";
 import { noteBlock } from "../components/notes.js";
 import { altText } from "../components/viewer.js";
@@ -8,6 +8,7 @@ import { pageLabel } from "../data.js";
 import { makeMatcher, highlightAll } from "../search.js";
 import { alignSentences, sectionLines, cropHtml, paintCropMarks } from "../components/crop.js";
 import { curationPageHash, kurationStatus } from "../curate/gate.js";
+import { secLabel, exportModeOptions } from "../export.js";
 
 /** Editionstext mit Satz-Spans (Bereiche aus der Satzzuordnung), Lücken bleiben schlichter Text. */
 function origWithSentences(text, items, fmt) {
@@ -22,8 +23,6 @@ function origWithSentences(text, items, fmt) {
   return raw(out);
 }
 
-const PROLOG_LABEL = { 1: "Prologus", 2: "Prologus (Forts.)", 3: "Textus prologi" };
-const secLabel = (a, n) => (a.id === "lr-prolog" ? PROLOG_LABEL[n] || `Teil ${n}` : `§ ${n}`);
 
 const METHOD_LABEL = {
   "claude-visual": "am Bild abgeglichen (Claude), noch nicht bestätigt",
@@ -117,6 +116,21 @@ export function renderArticle(ctx, id, params) {
     ${pagesHtml}
     ${method ? html`<span class="meta-source" style="margin:0">Seitenzuordnung: ${METHOD_LABEL[method] || method}</span>` : ""}
     <span class="kur-slot" data-kur-slot></span>
+    <span class="spacer"></span>
+    <details class="export-menu">
+      <summary class="btn btn--small" title="Text als .txt-Datei herunterladen">⤓ Als .txt herunterladen</summary>
+      <div class="export-menu__panel" role="group" aria-label="Textexport">
+        <fieldset class="export-menu__modes">
+          <legend>Inhalt</legend>
+          ${raw(exportModeOptions(storage.get("ssl.exportMode"), "exportMode-article"))}
+        </fieldset>
+        <div class="export-menu__actions">
+          <button type="button" class="btn btn--small btn--primary" data-export="article" data-id="${a.id}"${sections.length ? "" : " disabled"}>Diesen Artikel</button>
+          <button type="button" class="btn btn--small" data-export="all">Gesamten Text</button>
+        </div>
+        <p class="export-menu__hint">Einzelne Paragraphen: ⤓ neben der §-Nummer.</p>
+      </div>
+    </details>
   </div>`;
 
   const tabs = html`<div class="mobile-tabs" role="tablist" aria-label="Spalten">
@@ -155,6 +169,7 @@ export function renderArticle(ctx, id, params) {
                   <b id="sh-${t.section}"><a href="#article/${a.id}?s=${t.section}" data-sec-link="${t.section}" title="Link zu diesem Abschnitt">${secLabel(a, t.section)}</a></b>
                   ${pg ? html`<a class="chip chip--link" href="#page/${pg.pageNumber}?s=${encodeURIComponent(t.sectionId)}" title="${t.pageMapping === "estimate-text-length" ? "Seite geschätzt" : "Seite abgeglichen"} – im Handschriften-Viewer öffnen">${pageLabel(pg)}${t.pageMapping === "estimate-text-length" ? " ≈" : ""}</a>` : ""}
                   ${statusBadge(t.status)}
+                  <button type="button" class="icon-btn icon-btn--tiny" data-export="section" data-id="${t.sectionId}" title="${secLabel(a, t.section)} als .txt herunterladen" aria-label="${secLabel(a, t.section)} als .txt herunterladen">⤓</button>
                 </div>
                 ${crops
                   ? html`<div class="ms-crops">${raw(crops)}</div>

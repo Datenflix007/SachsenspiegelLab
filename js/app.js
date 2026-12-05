@@ -17,7 +17,8 @@ import { buildIndex } from "./search.js";
 import * as store from "./annotations/store.js";
 import { bindNotes, setLabelResolver } from "./components/notes.js";
 import { bindEditors, editorHtml, readEditor } from "./components/editor.js";
-import { html, toHtml, esc, $, $$, storage } from "./util.js";
+import { html, toHtml, esc, $, $$, storage, download, toast } from "./util.js";
+import { exportSection, exportArticle, exportAll, normMode } from "./export.js";
 import { renderHome, renderTheme } from "./views/home.js";
 import { renderArticle } from "./views/article.js";
 import { renderGallery, renderPage, resolvePage } from "./views/manuscript.js";
@@ -197,9 +198,41 @@ function initQuickSearch() {
   });
 }
 
+/** Textexport (.txt): Paragraph, Artikel oder Gesamttext – per Delegation für alle Ansichten. */
+function initExport() {
+  document.addEventListener("change", (e) => {
+    const r = e.target.closest("[data-export-mode]");
+    if (!r) return;
+    storage.set("ssl.exportMode", normMode(r.value));
+    // andere Auswahlfelder auf derselben Seite angleichen
+    $$(`[data-export-mode][value="${r.value}"]`).forEach((x) => (x.checked = true));
+  });
+  document.addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-export]");
+    if (!btn || !ctx || btn.disabled) return;
+    e.preventDefault();
+    const mode = normMode(storage.get("ssl.exportMode"));
+    const opts = {
+      date: new Date().toLocaleDateString("de-DE", { dateStyle: "long" }),
+      url: location.href.split("#")[0],
+    };
+    const kind = btn.dataset.export;
+    const file =
+      kind === "section" ? exportSection(ctx.data, btn.dataset.id, mode, opts)
+      : kind === "article" ? exportArticle(ctx.data, btn.dataset.id, mode, opts)
+      : kind === "all" ? exportAll(ctx.data, mode, opts)
+      : null;
+    if (!file) return toast("Export nicht möglich: Text nicht gefunden.");
+    download(file.filename, file.text, "text/plain;charset=utf-8");
+    toast(`${file.filename} wird heruntergeladen.`);
+    btn.closest("details.export-menu")?.removeAttribute("open");
+  });
+}
+
 async function start() {
   initTheme();
   initQuickSearch();
+  initExport();
   try {
     const data = await loadData();
     ctx = { data, index: buildIndex(data), store, formDialog, params: new URLSearchParams() };
