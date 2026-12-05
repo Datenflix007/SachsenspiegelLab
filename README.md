@@ -110,7 +110,7 @@ Annotationskoordinaten bleiben dabei normiert und damit lagegleich.
   Querverweise, je § die atomaren Rechtssätze mit Wortlaut-Anker, die am Druckbild geprüften OCR-Korrekturen und die
   Fundstelle bei Lübben (Seite/Zeile, Link ins Digitalisat). Jedes Feld zeigt seine Provenienz (Quelle, KI-Entwurf, geprüft).
 - **Textexport (.txt)** – einzelne Paragraphen (⤓ neben der §-Nummer), ganze Artikel oder der gesamte Text
-  („⤓ Als .txt herunterladen“ in der Artikelansicht, Leiste über dem Gesamtverzeichnis der Startseite).
+  („⤓ Als .txt herunterladen“ in der Artikelansicht; auf der Startseite „⤓ Text herunterladen“ im Einstieg sowie ⤓ je Artikel und Paragraph im Gesamtverzeichnis).
   Wahlweise Originaltext (Edition Lübben), Übertragung oder beides; der Text wird unverändert übernommen,
   ergänzt nur um Überschriften, Seitenangabe der Dresdner Hs. und Quellenhinweis (`js/export.js`).
 - **Notizen** – Annotationen je §, Artikel oder Seite mit Tags, automatisch im `localStorage`;

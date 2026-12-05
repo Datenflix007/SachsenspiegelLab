@@ -37,3 +37,13 @@ test("Graph-Kennzahl bleibt aus, wenn kein Wissensgraph-Manifest verfügbar ist"
   const markup = toHtml(renderHome({ data: buildData(raw) }));
   assert.doesNotMatch(markup, /Datenpunkte im Wissensgraphen/);
 });
+
+test("Startseite bietet Export für Gesamttext, jeden Artikel mit Text und jeden Paragraphen", () => {
+  const data = buildData(raw);
+  const markup = toHtml(renderHome({ data }));
+  assert.match(markup, /data-export="all"/);
+  const withText = data.articles.filter((a) => (data.sectionsByArticle.get(a.id) || []).length);
+  for (const a of withText) assert.ok(markup.includes(`data-export="article" data-id="${a.id}"`), a.id);
+  const multi = withText.flatMap((a) => (data.sectionsByArticle.get(a.id).length > 1 ? data.sectionsByArticle.get(a.id) : []));
+  for (const t of multi) assert.ok(markup.includes(`data-export="section" data-id="${t.sectionId}"`), t.sectionId);
+});
