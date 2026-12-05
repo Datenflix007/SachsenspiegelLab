@@ -1,7 +1,7 @@
 // Startseite: Einstieg, Kennzahlen, Themenkarten, vollständiges Verzeichnis.
 
 import { html, raw, statusBadge, storage } from "../util.js";
-import { exportModeOptions } from "../export.js";
+import { exportModeOptions, secLabel } from "../export.js";
 import { articlesForTheme } from "../data.js";
 
 function themeCard(t) {
@@ -35,6 +35,19 @@ export function renderHome(ctx) {
           <a class="btn btn--primary" href="#article/lr-i-1">Lesen: Landrecht I 1</a>
           <a class="btn" href="#manuscript">Handschrift durchblättern</a>
           <a class="btn btn--ghost" href="#search">Volltextsuche</a>
+          <details class="export-menu export-menu--left">
+            <summary class="btn btn--ghost" title="Text als .txt-Datei herunterladen">⤓ Text herunterladen</summary>
+            <div class="export-menu__panel" role="group" aria-label="Textexport">
+              <fieldset class="export-menu__modes">
+                <legend>Inhalt</legend>
+                ${raw(exportModeOptions(storage.get("ssl.exportMode"), "exportMode-hero"))}
+              </fieldset>
+              <div class="export-menu__actions">
+                <button type="button" class="btn btn--small btn--primary" data-export="all">Gesamten Text (.txt)</button>
+              </div>
+              <p class="export-menu__hint">Einzelne Artikel und Paragraphen: ⤓ im <a href="#home" data-scroll-index>Gesamtverzeichnis</a>.</p>
+            </div>
+          </details>
         </div>
         <div class="stat-row" aria-label="Umfang des Sachsenspiegels und seiner digitalen Erschließung">
           <div class="stat"><b>${total.toLocaleString("de-DE")}</b><span>Artikel im Sachsenspiegel</span></div>
@@ -62,7 +75,7 @@ export function renderHome(ctx) {
       )}
     </div>
 
-    <div class="section-head">
+    <div class="section-head" id="gesamtverzeichnis">
       <h2>Gesamtverzeichnis</h2>
       <p>
         <span class="toc-dot toc-dot--verified" style="display:inline-block"></span> geprüft ·
@@ -70,10 +83,11 @@ export function renderHome(ctx) {
         <span class="toc-dot toc-dot--missing" style="display:inline-block"></span> noch ohne Transkription
       </p>
     </div>
-    <div class="export-bar" role="group" aria-label="Gesamttext herunterladen">
-      <span class="export-bar__label">Gesamttext als .txt:</span>
+    <div class="export-bar" role="group" aria-label="Textexport">
+      <span class="export-bar__label">Export als .txt:</span>
       ${raw(exportModeOptions(storage.get("ssl.exportMode"), "exportMode-home"))}
-      <button type="button" class="btn btn--small btn--primary" data-export="all">⤓ Herunterladen</button>
+      <button type="button" class="btn btn--small btn--primary" data-export="all">⤓ Gesamter Text</button>
+      <span class="export-menu__hint">Einzelne Artikel und Paragraphen: ⤓ am Ende der Zeile.</span>
     </div>
     ${lawIndex(data)}
   </div>`;
@@ -82,16 +96,21 @@ export function renderHome(ctx) {
 /** Gesamtverzeichnis im Stil von gesetze-im-internet.de: alles untereinander. */
 function lawIndex(data) {
   const prolog = data.articleById.get("lr-prolog");
-  const line = (a) => html`<li class="law-index__item"><a href="#article/${a.id}" class="${a.status === "missing" ? "is-missing" : ""}">
+  const dl = (kind, id, label) =>
+    html`<button type="button" class="law-index__dl" data-export="${kind}" data-id="${id}" title="${label} als .txt herunterladen" aria-label="${label} als .txt herunterladen">⤓</button>`;
+  const line = (a) => {
+    const secs = data.sectionsByArticle.get(a.id) || [];
+    return html`<li class="law-index__item"><div class="law-index__row"><a href="#article/${a.id}" class="${a.status === "missing" ? "is-missing" : ""}">
       <span class="law-index__num">${a.article === 0 ? "Vorrede" : `Art. ${a.article}`}</span>
       <span class="law-index__title">${a.status === "missing" ? "(noch ohne Transkription)" : a.title || ""}</span>
-    </a>
-    ${(data.sectionsByArticle.get(a.id) || []).length > 1
-      ? html`<ol class="law-index__paras">${data.sectionsByArticle.get(a.id).map(
-          (t) => html`<li><a href="#article/${a.id}?s=${t.section}">${a.id === "lr-prolog" ? ["", "Prologus", "Prologus (Forts.)", "Textus prologi"][t.section] : `§ ${t.section}`} <span>${t.translation.split(/(?<=[.;:])\s/)[0].slice(0, 90)}${t.translation.length > 90 ? " …" : ""}</span></a></li>`
+    </a>${secs.length ? dl("article", a.id, a.label) : ""}</div>
+    ${secs.length > 1
+      ? html`<ol class="law-index__paras">${secs.map(
+          (t) => html`<li><div class="law-index__row"><a href="#article/${a.id}?s=${t.section}">${secLabel(a, t.section)} <span>${t.translation.split(/(?<=[.;:])\s/)[0].slice(0, 90)}${t.translation.length > 90 ? " …" : ""}</span></a>${dl("section", t.sectionId, `${a.label} ${secLabel(a, t.section)}`)}</div></li>`
         )}</ol>`
       : ""}
     </li>`;
+  };
   const parts = [
     ["landrecht", "Landrecht", "Teil 1"],
     ["lehnrecht", "Lehnrecht", "Teil 2"],

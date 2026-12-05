@@ -821,3 +821,14 @@ dialog.modal .row { display: flex; gap: 8px; justify-content: flex-end; flex-wra
 .export-bar { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin: 0 0 14px; font-size: .88rem; }
 .export-bar__label { color: var(--muted); font-weight: 600; }
 .export-bar .export-menu__opt { font-size: .86rem; }
+.export-menu--left .export-menu__panel { right: auto; left: 0; }
+.hero .export-menu__panel p { margin: 0; max-width: none; }
+.law-index__row { display: flex; align-items: center; gap: 4px; }
+.law-index__row > a { flex: 1; min-width: 0; }
+.law-index__dl {
+  flex: 0 0 auto; width: 24px; height: 22px; padding: 0; border: 1px solid transparent; border-radius: 6px;
+  background: none; color: var(--muted); font-size: .8rem; cursor: pointer; opacity: .55;
+}
+.law-index__row:hover .law-index__dl, .law-index__dl:focus-visible { opacity: 1; }
+.law-index__dl:hover { color: var(--accent); border-color: var(--line-strong); background: var(--surface-2); }
+@media (hover: none) { .law-index__dl { opacity: 1; } }

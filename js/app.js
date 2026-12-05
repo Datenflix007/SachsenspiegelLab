@@ -208,6 +208,13 @@ function initExport() {
     $$(`[data-export-mode][value="${r.value}"]`).forEach((x) => (x.checked = true));
   });
   document.addEventListener("click", (e) => {
+    const jump = e.target.closest("[data-scroll-index]");
+    if (jump) {
+      e.preventDefault();
+      jump.closest("details.export-menu")?.removeAttribute("open");
+      document.getElementById("gesamtverzeichnis")?.scrollIntoView({ behavior: "smooth", block: "start" });
+      return;
+    }
     const btn = e.target.closest("[data-export]");
     if (!btn || !ctx || btn.disabled) return;
     e.preventDefault();
